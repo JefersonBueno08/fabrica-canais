@@ -54,13 +54,11 @@ jobs:
           ENV_LENDAS: ${{ secrets.ENV_LENDAS }}
           ENV_NICO: ${{ secrets.ENV_NICO }}
         run: |
-          printf '%s
-' "$ENV_LENDAS" > fabrica-terror/.env.local
-          printf '%s
-' "$ENV_NICO" > fabrica-nico/.env.local
-          for f in fabrica-terror/.env.local fabrica-nico/.env.local; do printf 'YT_PRIVACIDADE=public
-TT_DESLIGADO=1
-' >> $f; done
+          echo "$ENV_LENDAS" > fabrica-terror/.env.local
+          echo "$ENV_NICO" > fabrica-nico/.env.local
+          for f in fabrica-terror/.env.local fabrica-nico/.env.local; do
+            echo "" >> $f; echo "YT_PRIVACIDADE=public" >> $f; echo "TT_DESLIGADO=1" >> $f
+          done
 
       - name: Produzir (voz, render) e agendar
         if: steps.pend.outputs.n != '0'
