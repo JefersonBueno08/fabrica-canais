@@ -1,0 +1,13 @@
+node_modules/
+.env.local
+.env
+.perfil-tiktok/
+tiktok-prints/
+resultados/
+motions/
+referencias/
+*.mp4
+*.wav
+*.log
+.tmp-voz/
+render-bruto.mp4

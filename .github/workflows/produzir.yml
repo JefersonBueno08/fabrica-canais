@@ -1,0 +1,104 @@
+name: Produzir e agendar vídeos
+
+on:
+  push:
+    branches: [main]
+    paths: ["fila/**"]
+  schedule:
+    - cron: "17 */3 * * *"   # de 3 em 3 horas pega o que ficou pendente
+  workflow_dispatch:
+    inputs:
+      so:
+        description: "Só este item (ex.: nico/2026-12-01-braco). Vazio = tudo que estiver pendente"
+        required: false
+      max:
+        description: "Máximo de vídeos nesta rodada"
+        required: false
+        default: "6"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: produzir
+  cancel-in-progress: false
+
+jobs:
+  produzir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Ver se tem algo pendente
+        id: pend
+        run: |
+          n=0
+          for r in fila/*/*/roteiro.json; do [ -e "$r" ] || continue; d=$(dirname "$r"); [ -e "$d/feito.json" ] && continue; n=$((n+1)); done
+          echo "n=$n" >> "$GITHUB_OUTPUT"; echo "pendentes: $n"
+
+      - name: Instalar ffmpeg e dependências
+        if: steps.pend.outputs.n != '0'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-pip fonts-liberation > /dev/null
+          npm install --no-audit --no-fund
+          pip install --quiet kokoro-onnx soundfile numpy 2>/dev/null || true
+
+      - name: Escrever as chaves (só na máquina temporária, nunca no repositório)
+        if: steps.pend.outputs.n != '0'
+        env:
+          LENDAS_YT_CLIENT_ID: ${{ secrets.LENDAS_YT_CLIENT_ID }}
+          LENDAS_YT_CLIENT_SECRET: ${{ secrets.LENDAS_YT_CLIENT_SECRET }}
+          LENDAS_YT_REFRESH_TOKEN: ${{ secrets.LENDAS_YT_REFRESH_TOKEN }}
+          LENDAS_API_TOKEN: ${{ secrets.LENDAS_API_TOKEN }}
+          NICO_YT_CLIENT_ID: ${{ secrets.NICO_YT_CLIENT_ID }}
+          NICO_YT_CLIENT_SECRET: ${{ secrets.NICO_YT_CLIENT_SECRET }}
+          NICO_YT_REFRESH_TOKEN: ${{ secrets.NICO_YT_REFRESH_TOKEN }}
+        run: |
+          {
+            echo "YT_CLIENT_ID=$LENDAS_YT_CLIENT_ID"
+            echo "YT_CLIENT_SECRET=$LENDAS_YT_CLIENT_SECRET"
+            echo "YT_REFRESH_TOKEN=$LENDAS_YT_REFRESH_TOKEN"
+            echo "YT_PRIVACIDADE=public"
+            echo "LENDAS_API_TOKEN=$LENDAS_API_TOKEN"
+            echo "TT_DESLIGADO=1"
+          } > fabrica-terror/.env.local
+          {
+            echo "YT_CLIENT_ID=$NICO_YT_CLIENT_ID"
+            echo "YT_CLIENT_SECRET=$NICO_YT_CLIENT_SECRET"
+            echo "YT_REFRESH_TOKEN=$NICO_YT_REFRESH_TOKEN"
+            echo "YT_PRIVACIDADE=public"
+            echo "TT_DESLIGADO=1"
+          } > fabrica-nico/.env.local
+
+      - name: Produzir (voz, render) e agendar
+        if: steps.pend.outputs.n != '0'
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_LENDAS: ${{ secrets.ELEVENLABS_VOICE_LENDAS }}
+          ELEVENLABS_VOICE_NICO: ${{ secrets.ELEVENLABS_VOICE_NICO }}
+          TIKTOK_ATIVO: ${{ vars.TIKTOK_ATIVO }}
+          CHROME_PATH: /usr/bin/google-chrome
+          HYPERFRAMES_PYTHON: python3
+        run: |
+          ARGS="--max ${{ github.event.inputs.max || '6' }}"
+          if [ -n "${{ github.event.inputs.so }}" ]; then ARGS="$ARGS --so ${{ github.event.inputs.so }}"; fi
+          node fabrica-comum/processar-fila.mjs $ARGS
+
+      - name: Guardar o resultado no repositório
+        if: always() && steps.pend.outputs.n != '0'
+        run: |
+          git config user.name "fabrica-bot"
+          git config user.email "fabrica-bot@users.noreply.github.com"
+          git add fila
+          git diff --cached --quiet || git commit -m "fila: resultado da rodada" -q
+          git pull --rebase -q || true
+          git push -q || true
+
+      - name: Atualizar o painel
+        if: always() && steps.pend.outputs.n != '0' && hashFiles('fabrica-terror/estado.json') != ''
+        run: node fabrica-terror/enviar-site.mjs || true

@@ -1,0 +1,1537 @@
+{
+ "canal": "Grana com Nico",
+ "horario_curto": "19:30",
+ "horario_longo": "21:00",
+ "fuso": "America/Sao_Paulo",
+ "regra": "Por dia 1 tema: 5 Shorts/TikTok (07h30,10h30,13h30,16h30,19h30) + 1 vídeo completo 16:9 às 21h. Pasta do episódio termina em -<id>.",
+ "dias": [
+  {
+   "data": "2026-11-29",
+   "tipo": "curto",
+   "lenda": "Juros compostos",
+   "parte": 0,
+   "hora": "20:30",
+   "id": "mesmo-salario",
+   "gancho": "Mesmo salário, duas escolhas"
+  },
+  {
+   "data": "2026-11-30",
+   "tipo": "curto",
+   "lenda": "Primeiros passos com dinheiro",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-11-30-c1"
+  },
+  {
+   "data": "2026-11-30",
+   "tipo": "curto",
+   "lenda": "Primeiros passos com dinheiro",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-11-30-c2"
+  },
+  {
+   "data": "2026-11-30",
+   "tipo": "curto",
+   "lenda": "Primeiros passos com dinheiro",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-11-30-c3"
+  },
+  {
+   "data": "2026-11-30",
+   "tipo": "curto",
+   "lenda": "Primeiros passos com dinheiro",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-11-30-c4"
+  },
+  {
+   "data": "2026-11-30",
+   "tipo": "curto",
+   "lenda": "Primeiros passos com dinheiro",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-11-30-c5"
+  },
+  {
+   "data": "2026-11-30",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Primeiros passos com dinheiro",
+   "hora": "21:00",
+   "id": "2026-11-30-longo",
+   "gancho": "Do zero à primeira reserva: o guia do Nico"
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "curto",
+   "lenda": "Juros compostos",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-01-c1"
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "curto",
+   "lenda": "Juros compostos",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-01-c2"
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "curto",
+   "lenda": "Juros compostos",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-01-c3"
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "curto",
+   "lenda": "Juros compostos",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-01-c4"
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "curto",
+   "lenda": "Juros compostos",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-01-c5"
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Juros compostos",
+   "hora": "21:00",
+   "id": "2026-12-01-longo",
+   "gancho": "O dinheiro que trabalha enquanto você dorme"
+  },
+  {
+   "data": "2026-12-02",
+   "tipo": "curto",
+   "lenda": "Cartão de crédito",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-02-c1"
+  },
+  {
+   "data": "2026-12-02",
+   "tipo": "curto",
+   "lenda": "Cartão de crédito",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-02-c2"
+  },
+  {
+   "data": "2026-12-02",
+   "tipo": "curto",
+   "lenda": "Cartão de crédito",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-02-c3"
+  },
+  {
+   "data": "2026-12-02",
+   "tipo": "curto",
+   "lenda": "Cartão de crédito",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-02-c4"
+  },
+  {
+   "data": "2026-12-02",
+   "tipo": "curto",
+   "lenda": "Cartão de crédito",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-02-c5"
+  },
+  {
+   "data": "2026-12-02",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Cartão de crédito",
+   "hora": "21:00",
+   "id": "2026-12-02-longo",
+   "gancho": "O rotativo: a dívida mais cara do Brasil"
+  },
+  {
+   "data": "2026-12-03",
+   "tipo": "curto",
+   "lenda": "Reserva de emergência",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-03-c1"
+  },
+  {
+   "data": "2026-12-03",
+   "tipo": "curto",
+   "lenda": "Reserva de emergência",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-03-c2"
+  },
+  {
+   "data": "2026-12-03",
+   "tipo": "curto",
+   "lenda": "Reserva de emergência",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-03-c3"
+  },
+  {
+   "data": "2026-12-03",
+   "tipo": "curto",
+   "lenda": "Reserva de emergência",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-03-c4"
+  },
+  {
+   "data": "2026-12-03",
+   "tipo": "curto",
+   "lenda": "Reserva de emergência",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-03-c5"
+  },
+  {
+   "data": "2026-12-03",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Reserva de emergência",
+   "hora": "21:00",
+   "id": "2026-12-03-longo",
+   "gancho": "Quanto guardar antes de investir"
+  },
+  {
+   "data": "2026-12-04",
+   "tipo": "curto",
+   "lenda": "Os 5 níveis do dinheiro",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-04-c1"
+  },
+  {
+   "data": "2026-12-04",
+   "tipo": "curto",
+   "lenda": "Os 5 níveis do dinheiro",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-04-c2"
+  },
+  {
+   "data": "2026-12-04",
+   "tipo": "curto",
+   "lenda": "Os 5 níveis do dinheiro",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-04-c3"
+  },
+  {
+   "data": "2026-12-04",
+   "tipo": "curto",
+   "lenda": "Os 5 níveis do dinheiro",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-04-c4"
+  },
+  {
+   "data": "2026-12-04",
+   "tipo": "curto",
+   "lenda": "Os 5 níveis do dinheiro",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-04-c5"
+  },
+  {
+   "data": "2026-12-04",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Os 5 níveis do dinheiro",
+   "hora": "21:00",
+   "id": "2026-12-04-longo",
+   "gancho": "Em qual nível você está?"
+  },
+  {
+   "data": "2026-12-05",
+   "tipo": "curto",
+   "lenda": "Inflação",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-05-c1"
+  },
+  {
+   "data": "2026-12-05",
+   "tipo": "curto",
+   "lenda": "Inflação",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-05-c2"
+  },
+  {
+   "data": "2026-12-05",
+   "tipo": "curto",
+   "lenda": "Inflação",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-05-c3"
+  },
+  {
+   "data": "2026-12-05",
+   "tipo": "curto",
+   "lenda": "Inflação",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-05-c4"
+  },
+  {
+   "data": "2026-12-05",
+   "tipo": "curto",
+   "lenda": "Inflação",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-05-c5"
+  },
+  {
+   "data": "2026-12-05",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Inflação",
+   "hora": "21:00",
+   "id": "2026-12-05-longo",
+   "gancho": "Por que o dinheiro parado encolhe"
+  },
+  {
+   "data": "2026-12-06",
+   "tipo": "curto",
+   "lenda": "Parcelado x à vista",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-06-c1"
+  },
+  {
+   "data": "2026-12-06",
+   "tipo": "curto",
+   "lenda": "Parcelado x à vista",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-06-c2"
+  },
+  {
+   "data": "2026-12-06",
+   "tipo": "curto",
+   "lenda": "Parcelado x à vista",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-06-c3"
+  },
+  {
+   "data": "2026-12-06",
+   "tipo": "curto",
+   "lenda": "Parcelado x à vista",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-06-c4"
+  },
+  {
+   "data": "2026-12-06",
+   "tipo": "curto",
+   "lenda": "Parcelado x à vista",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-06-c5"
+  },
+  {
+   "data": "2026-12-06",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Parcelado x à vista",
+   "hora": "21:00",
+   "id": "2026-12-06-longo",
+   "gancho": "A conta que a loja não te mostra"
+  },
+  {
+   "data": "2026-12-07",
+   "tipo": "curto",
+   "lenda": "Regra 50-30-20",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-07-c1"
+  },
+  {
+   "data": "2026-12-07",
+   "tipo": "curto",
+   "lenda": "Regra 50-30-20",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-07-c2"
+  },
+  {
+   "data": "2026-12-07",
+   "tipo": "curto",
+   "lenda": "Regra 50-30-20",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-07-c3"
+  },
+  {
+   "data": "2026-12-07",
+   "tipo": "curto",
+   "lenda": "Regra 50-30-20",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-07-c4"
+  },
+  {
+   "data": "2026-12-07",
+   "tipo": "curto",
+   "lenda": "Regra 50-30-20",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-07-c5"
+  },
+  {
+   "data": "2026-12-07",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Regra 50-30-20",
+   "hora": "21:00",
+   "id": "2026-12-07-longo",
+   "gancho": "O jeito mais simples de dividir o salário"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "curto",
+   "lenda": "Gastos invisíveis",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-08-c1"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "curto",
+   "lenda": "Gastos invisíveis",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-08-c2"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "curto",
+   "lenda": "Gastos invisíveis",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-08-c3"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "curto",
+   "lenda": "Gastos invisíveis",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-08-c4"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "curto",
+   "lenda": "Gastos invisíveis",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-08-c5"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Gastos invisíveis",
+   "hora": "21:00",
+   "id": "2026-12-08-longo",
+   "gancho": "Assinaturas, delivery e taxinhas que somam um salário"
+  },
+  {
+   "data": "2026-12-09",
+   "tipo": "curto",
+   "lenda": "Sair das dívidas",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-09-c1"
+  },
+  {
+   "data": "2026-12-09",
+   "tipo": "curto",
+   "lenda": "Sair das dívidas",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-09-c2"
+  },
+  {
+   "data": "2026-12-09",
+   "tipo": "curto",
+   "lenda": "Sair das dívidas",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-09-c3"
+  },
+  {
+   "data": "2026-12-09",
+   "tipo": "curto",
+   "lenda": "Sair das dívidas",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-09-c4"
+  },
+  {
+   "data": "2026-12-09",
+   "tipo": "curto",
+   "lenda": "Sair das dívidas",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-09-c5"
+  },
+  {
+   "data": "2026-12-09",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Sair das dívidas",
+   "hora": "21:00",
+   "id": "2026-12-09-longo",
+   "gancho": "O método bola de neve, passo a passo"
+  },
+  {
+   "data": "2026-12-10",
+   "tipo": "curto",
+   "lenda": "Poupança x Tesouro Selic",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-10-c1"
+  },
+  {
+   "data": "2026-12-10",
+   "tipo": "curto",
+   "lenda": "Poupança x Tesouro Selic",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-10-c2"
+  },
+  {
+   "data": "2026-12-10",
+   "tipo": "curto",
+   "lenda": "Poupança x Tesouro Selic",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-10-c3"
+  },
+  {
+   "data": "2026-12-10",
+   "tipo": "curto",
+   "lenda": "Poupança x Tesouro Selic",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-10-c4"
+  },
+  {
+   "data": "2026-12-10",
+   "tipo": "curto",
+   "lenda": "Poupança x Tesouro Selic",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-10-c5"
+  },
+  {
+   "data": "2026-12-10",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Poupança x Tesouro Selic",
+   "hora": "21:00",
+   "id": "2026-12-10-longo",
+   "gancho": "Onde o dinheiro rende mais com o mesmo risco"
+  },
+  {
+   "data": "2026-12-11",
+   "tipo": "curto",
+   "lenda": "Cheque especial",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-11-c1"
+  },
+  {
+   "data": "2026-12-11",
+   "tipo": "curto",
+   "lenda": "Cheque especial",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-11-c2"
+  },
+  {
+   "data": "2026-12-11",
+   "tipo": "curto",
+   "lenda": "Cheque especial",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-11-c3"
+  },
+  {
+   "data": "2026-12-11",
+   "tipo": "curto",
+   "lenda": "Cheque especial",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-11-c4"
+  },
+  {
+   "data": "2026-12-11",
+   "tipo": "curto",
+   "lenda": "Cheque especial",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-11-c5"
+  },
+  {
+   "data": "2026-12-11",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Cheque especial",
+   "hora": "21:00",
+   "id": "2026-12-11-longo",
+   "gancho": "O limite que não é seu"
+  },
+  {
+   "data": "2026-12-12",
+   "tipo": "curto",
+   "lenda": "Começar com pouco",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-12-c1"
+  },
+  {
+   "data": "2026-12-12",
+   "tipo": "curto",
+   "lenda": "Começar com pouco",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-12-c2"
+  },
+  {
+   "data": "2026-12-12",
+   "tipo": "curto",
+   "lenda": "Começar com pouco",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-12-c3"
+  },
+  {
+   "data": "2026-12-12",
+   "tipo": "curto",
+   "lenda": "Começar com pouco",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-12-c4"
+  },
+  {
+   "data": "2026-12-12",
+   "tipo": "curto",
+   "lenda": "Começar com pouco",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-12-c5"
+  },
+  {
+   "data": "2026-12-12",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Começar com pouco",
+   "hora": "21:00",
+   "id": "2026-12-12-longo",
+   "gancho": "O que R$ 50 por mês fazem em 10 anos"
+  },
+  {
+   "data": "2026-12-13",
+   "tipo": "curto",
+   "lenda": "Renda extra",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-13-c1"
+  },
+  {
+   "data": "2026-12-13",
+   "tipo": "curto",
+   "lenda": "Renda extra",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-13-c2"
+  },
+  {
+   "data": "2026-12-13",
+   "tipo": "curto",
+   "lenda": "Renda extra",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-13-c3"
+  },
+  {
+   "data": "2026-12-13",
+   "tipo": "curto",
+   "lenda": "Renda extra",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-13-c4"
+  },
+  {
+   "data": "2026-12-13",
+   "tipo": "curto",
+   "lenda": "Renda extra",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-13-c5"
+  },
+  {
+   "data": "2026-12-13",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Renda extra",
+   "hora": "21:00",
+   "id": "2026-12-13-longo",
+   "gancho": "Como fazer os primeiros R$ 500 a mais"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "curto",
+   "lenda": "Carro",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-14-c1"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "curto",
+   "lenda": "Carro",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-14-c2"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "curto",
+   "lenda": "Carro",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-14-c3"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "curto",
+   "lenda": "Carro",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-14-c4"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "curto",
+   "lenda": "Carro",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-14-c5"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Carro",
+   "hora": "21:00",
+   "id": "2026-12-14-longo",
+   "gancho": "O custo real de ter um carro"
+  },
+  {
+   "data": "2026-12-15",
+   "tipo": "curto",
+   "lenda": "Aluguel x casa própria",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-15-c1"
+  },
+  {
+   "data": "2026-12-15",
+   "tipo": "curto",
+   "lenda": "Aluguel x casa própria",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-15-c2"
+  },
+  {
+   "data": "2026-12-15",
+   "tipo": "curto",
+   "lenda": "Aluguel x casa própria",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-15-c3"
+  },
+  {
+   "data": "2026-12-15",
+   "tipo": "curto",
+   "lenda": "Aluguel x casa própria",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-15-c4"
+  },
+  {
+   "data": "2026-12-15",
+   "tipo": "curto",
+   "lenda": "Aluguel x casa própria",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-15-c5"
+  },
+  {
+   "data": "2026-12-15",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Aluguel x casa própria",
+   "hora": "21:00",
+   "id": "2026-12-15-longo",
+   "gancho": "A conta que ninguém faz direito"
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "curto",
+   "lenda": "13º salário",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-16-c1"
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "curto",
+   "lenda": "13º salário",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-16-c2"
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "curto",
+   "lenda": "13º salário",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-16-c3"
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "curto",
+   "lenda": "13º salário",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-16-c4"
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "curto",
+   "lenda": "13º salário",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-16-c5"
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "13º salário",
+   "hora": "21:00",
+   "id": "2026-12-16-longo",
+   "gancho": "O que fazer com ele antes de gastar"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "curto",
+   "lenda": "Promoções",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-17-c1"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "curto",
+   "lenda": "Promoções",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-17-c2"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "curto",
+   "lenda": "Promoções",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-17-c3"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "curto",
+   "lenda": "Promoções",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-17-c4"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "curto",
+   "lenda": "Promoções",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-17-c5"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Promoções",
+   "hora": "21:00",
+   "id": "2026-12-17-longo",
+   "gancho": "As armadilhas do desconto"
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "curto",
+   "lenda": "Golpes do Pix",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-18-c1"
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "curto",
+   "lenda": "Golpes do Pix",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-18-c2"
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "curto",
+   "lenda": "Golpes do Pix",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-18-c3"
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "curto",
+   "lenda": "Golpes do Pix",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-18-c4"
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "curto",
+   "lenda": "Golpes do Pix",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-18-c5"
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Golpes do Pix",
+   "hora": "21:00",
+   "id": "2026-12-18-longo",
+   "gancho": "Como não cair"
+  },
+  {
+   "data": "2026-12-19",
+   "tipo": "curto",
+   "lenda": "Nome sujo",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-19-c1"
+  },
+  {
+   "data": "2026-12-19",
+   "tipo": "curto",
+   "lenda": "Nome sujo",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-19-c2"
+  },
+  {
+   "data": "2026-12-19",
+   "tipo": "curto",
+   "lenda": "Nome sujo",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-19-c3"
+  },
+  {
+   "data": "2026-12-19",
+   "tipo": "curto",
+   "lenda": "Nome sujo",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-19-c4"
+  },
+  {
+   "data": "2026-12-19",
+   "tipo": "curto",
+   "lenda": "Nome sujo",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-19-c5"
+  },
+  {
+   "data": "2026-12-19",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Nome sujo",
+   "hora": "21:00",
+   "id": "2026-12-19-longo",
+   "gancho": "Como limpar o nome e voltar a ter crédito"
+  },
+  {
+   "data": "2026-12-20",
+   "tipo": "curto",
+   "lenda": "Primeiro salário",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-20-c1"
+  },
+  {
+   "data": "2026-12-20",
+   "tipo": "curto",
+   "lenda": "Primeiro salário",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-20-c2"
+  },
+  {
+   "data": "2026-12-20",
+   "tipo": "curto",
+   "lenda": "Primeiro salário",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-20-c3"
+  },
+  {
+   "data": "2026-12-20",
+   "tipo": "curto",
+   "lenda": "Primeiro salário",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-20-c4"
+  },
+  {
+   "data": "2026-12-20",
+   "tipo": "curto",
+   "lenda": "Primeiro salário",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-20-c5"
+  },
+  {
+   "data": "2026-12-20",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Primeiro salário",
+   "hora": "21:00",
+   "id": "2026-12-20-longo",
+   "gancho": "O que fazer com o primeiro salário"
+  },
+  {
+   "data": "2026-12-21",
+   "tipo": "curto",
+   "lenda": "Dinheiro de casal",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-21-c1"
+  },
+  {
+   "data": "2026-12-21",
+   "tipo": "curto",
+   "lenda": "Dinheiro de casal",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-21-c2"
+  },
+  {
+   "data": "2026-12-21",
+   "tipo": "curto",
+   "lenda": "Dinheiro de casal",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-21-c3"
+  },
+  {
+   "data": "2026-12-21",
+   "tipo": "curto",
+   "lenda": "Dinheiro de casal",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-21-c4"
+  },
+  {
+   "data": "2026-12-21",
+   "tipo": "curto",
+   "lenda": "Dinheiro de casal",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-21-c5"
+  },
+  {
+   "data": "2026-12-21",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Dinheiro de casal",
+   "hora": "21:00",
+   "id": "2026-12-21-longo",
+   "gancho": "Como dividir as contas sem briga"
+  },
+  {
+   "data": "2026-12-22",
+   "tipo": "curto",
+   "lenda": "Aposentadoria",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-22-c1"
+  },
+  {
+   "data": "2026-12-22",
+   "tipo": "curto",
+   "lenda": "Aposentadoria",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-22-c2"
+  },
+  {
+   "data": "2026-12-22",
+   "tipo": "curto",
+   "lenda": "Aposentadoria",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-22-c3"
+  },
+  {
+   "data": "2026-12-22",
+   "tipo": "curto",
+   "lenda": "Aposentadoria",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-22-c4"
+  },
+  {
+   "data": "2026-12-22",
+   "tipo": "curto",
+   "lenda": "Aposentadoria",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-22-c5"
+  },
+  {
+   "data": "2026-12-22",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Aposentadoria",
+   "hora": "21:00",
+   "id": "2026-12-22-longo",
+   "gancho": "Quanto juntar pra parar de trabalhar"
+  },
+  {
+   "data": "2026-12-23",
+   "tipo": "curto",
+   "lenda": "Metas",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-23-c1"
+  },
+  {
+   "data": "2026-12-23",
+   "tipo": "curto",
+   "lenda": "Metas",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-23-c2"
+  },
+  {
+   "data": "2026-12-23",
+   "tipo": "curto",
+   "lenda": "Metas",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-23-c3"
+  },
+  {
+   "data": "2026-12-23",
+   "tipo": "curto",
+   "lenda": "Metas",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-23-c4"
+  },
+  {
+   "data": "2026-12-23",
+   "tipo": "curto",
+   "lenda": "Metas",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-23-c5"
+  },
+  {
+   "data": "2026-12-23",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Metas",
+   "hora": "21:00",
+   "id": "2026-12-23-longo",
+   "gancho": "Como juntar pra uma viagem ou um sonho"
+  },
+  {
+   "data": "2026-12-24",
+   "tipo": "curto",
+   "lenda": "Hábitos de quem junta dinheiro",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-24-c1"
+  },
+  {
+   "data": "2026-12-24",
+   "tipo": "curto",
+   "lenda": "Hábitos de quem junta dinheiro",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-24-c2"
+  },
+  {
+   "data": "2026-12-24",
+   "tipo": "curto",
+   "lenda": "Hábitos de quem junta dinheiro",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-24-c3"
+  },
+  {
+   "data": "2026-12-24",
+   "tipo": "curto",
+   "lenda": "Hábitos de quem junta dinheiro",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-24-c4"
+  },
+  {
+   "data": "2026-12-24",
+   "tipo": "curto",
+   "lenda": "Hábitos de quem junta dinheiro",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-24-c5"
+  },
+  {
+   "data": "2026-12-24",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Hábitos de quem junta dinheiro",
+   "hora": "21:00",
+   "id": "2026-12-24-longo",
+   "gancho": "O que eles fazem diferente"
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "curto",
+   "lenda": "Empréstimo",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-25-c1"
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "curto",
+   "lenda": "Empréstimo",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-25-c2"
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "curto",
+   "lenda": "Empréstimo",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-25-c3"
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "curto",
+   "lenda": "Empréstimo",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-25-c4"
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "curto",
+   "lenda": "Empréstimo",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-25-c5"
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Empréstimo",
+   "hora": "21:00",
+   "id": "2026-12-25-longo",
+   "gancho": "Quando vale e quando é cilada"
+  },
+  {
+   "data": "2026-12-26",
+   "tipo": "curto",
+   "lenda": "Consórcio x financiamento",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-26-c1"
+  },
+  {
+   "data": "2026-12-26",
+   "tipo": "curto",
+   "lenda": "Consórcio x financiamento",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-26-c2"
+  },
+  {
+   "data": "2026-12-26",
+   "tipo": "curto",
+   "lenda": "Consórcio x financiamento",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-26-c3"
+  },
+  {
+   "data": "2026-12-26",
+   "tipo": "curto",
+   "lenda": "Consórcio x financiamento",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-26-c4"
+  },
+  {
+   "data": "2026-12-26",
+   "tipo": "curto",
+   "lenda": "Consórcio x financiamento",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-26-c5"
+  },
+  {
+   "data": "2026-12-26",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Consórcio x financiamento",
+   "hora": "21:00",
+   "id": "2026-12-26-longo",
+   "gancho": "Qual sai mais barato"
+  },
+  {
+   "data": "2026-12-27",
+   "tipo": "curto",
+   "lenda": "Juros ao contrário",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-27-c1"
+  },
+  {
+   "data": "2026-12-27",
+   "tipo": "curto",
+   "lenda": "Juros ao contrário",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-27-c2"
+  },
+  {
+   "data": "2026-12-27",
+   "tipo": "curto",
+   "lenda": "Juros ao contrário",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-27-c3"
+  },
+  {
+   "data": "2026-12-27",
+   "tipo": "curto",
+   "lenda": "Juros ao contrário",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-27-c4"
+  },
+  {
+   "data": "2026-12-27",
+   "tipo": "curto",
+   "lenda": "Juros ao contrário",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-27-c5"
+  },
+  {
+   "data": "2026-12-27",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Juros ao contrário",
+   "hora": "21:00",
+   "id": "2026-12-27-longo",
+   "gancho": "Quando os juros trabalham contra você"
+  },
+  {
+   "data": "2026-12-28",
+   "tipo": "curto",
+   "lenda": "Erros do primeiro investimento",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-28-c1"
+  },
+  {
+   "data": "2026-12-28",
+   "tipo": "curto",
+   "lenda": "Erros do primeiro investimento",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-28-c2"
+  },
+  {
+   "data": "2026-12-28",
+   "tipo": "curto",
+   "lenda": "Erros do primeiro investimento",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-28-c3"
+  },
+  {
+   "data": "2026-12-28",
+   "tipo": "curto",
+   "lenda": "Erros do primeiro investimento",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-28-c4"
+  },
+  {
+   "data": "2026-12-28",
+   "tipo": "curto",
+   "lenda": "Erros do primeiro investimento",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-28-c5"
+  },
+  {
+   "data": "2026-12-28",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Erros do primeiro investimento",
+   "hora": "21:00",
+   "id": "2026-12-28-longo",
+   "gancho": "O que quase todo mundo faz errado"
+  },
+  {
+   "data": "2026-12-29",
+   "tipo": "curto",
+   "lenda": "Planejamento de 2027",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-29-c1"
+  },
+  {
+   "data": "2026-12-29",
+   "tipo": "curto",
+   "lenda": "Planejamento de 2027",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-29-c2"
+  },
+  {
+   "data": "2026-12-29",
+   "tipo": "curto",
+   "lenda": "Planejamento de 2027",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-29-c3"
+  },
+  {
+   "data": "2026-12-29",
+   "tipo": "curto",
+   "lenda": "Planejamento de 2027",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-29-c4"
+  },
+  {
+   "data": "2026-12-29",
+   "tipo": "curto",
+   "lenda": "Planejamento de 2027",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-29-c5"
+  },
+  {
+   "data": "2026-12-29",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Planejamento de 2027",
+   "hora": "21:00",
+   "id": "2026-12-29-longo",
+   "gancho": "Comece o ano no azul"
+  },
+  {
+   "data": "2026-12-30",
+   "tipo": "curto",
+   "lenda": "Revisão do mês",
+   "parte": 1,
+   "hora": "07:30",
+   "id": "2026-12-30-c1"
+  },
+  {
+   "data": "2026-12-30",
+   "tipo": "curto",
+   "lenda": "Revisão do mês",
+   "parte": 2,
+   "hora": "10:30",
+   "id": "2026-12-30-c2"
+  },
+  {
+   "data": "2026-12-30",
+   "tipo": "curto",
+   "lenda": "Revisão do mês",
+   "parte": 3,
+   "hora": "13:30",
+   "id": "2026-12-30-c3"
+  },
+  {
+   "data": "2026-12-30",
+   "tipo": "curto",
+   "lenda": "Revisão do mês",
+   "parte": 4,
+   "hora": "16:30",
+   "id": "2026-12-30-c4"
+  },
+  {
+   "data": "2026-12-30",
+   "tipo": "curto",
+   "lenda": "Revisão do mês",
+   "parte": 5,
+   "hora": "19:30",
+   "id": "2026-12-30-c5"
+  },
+  {
+   "data": "2026-12-30",
+   "tipo": "longo",
+   "formato": "completo",
+   "lenda": "Revisão do mês",
+   "hora": "21:00",
+   "id": "2026-12-30-longo",
+   "gancho": "O que mudou no seu bolso"
+  }
+ ]
+}

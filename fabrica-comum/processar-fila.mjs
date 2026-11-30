@@ -1,0 +1,77 @@
+#!/usr/bin/env node
+// Processa a fila: para cada fila/<canal>/<id>/ com roteiro.json e SEM feito.json:
+//   voz → legenda → música → render (auto.mjs) → agenda no YouTube (publicar.mjs --agendar) [+ TikTok se ligado].
+// agendar.json (opcional): { "shorts": "2026-12-01T08:00:00-03:00", "longo": "...", "tiktok": "..." }  (sem ele: publica já)
+// Uso: node processar-fila.mjs [--max 6] [--so <canal/id>]
+import fs from "node:fs";
+import path from "node:path";
+import { spawnSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+
+const AQUI = path.dirname(fileURLToPath(import.meta.url));
+const RAIZ = path.resolve(AQUI, "..");
+const FILA = path.join(RAIZ, "fila");
+const args = process.argv.slice(2);
+const MAX = args.includes("--max") ? +args[args.indexOf("--max") + 1] : 6;
+const SO = args.includes("--so") ? args[args.indexOf("--so") + 1] : null;
+const TIKTOK = process.env.TIKTOK_ATIVO === "1";
+const lerJ = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return d; } };
+
+const itens = [];
+for (const canal of ["lendas", "nico"]) {
+  const d = path.join(FILA, canal);
+  if (!fs.existsSync(d)) continue;
+  for (const id of fs.readdirSync(d).sort()) {
+    const p = path.join(d, id);
+    if (!fs.existsSync(path.join(p, "roteiro.json")) || fs.existsSync(path.join(p, "feito.json"))) continue;
+    if (SO && SO !== `${canal}/${id}`) continue;
+    const err = lerJ(path.join(p, "erro.json"), { tentativas: 0 });
+    if (err.tentativas >= 3) continue;
+    itens.push({ canal, id, p, tentativas: err.tentativas });
+  }
+}
+console.log(`fila: ${itens.length} pendente(s), vou fazer até ${MAX}`);
+let falhas = 0;
+for (const it of itens.slice(0, MAX)) {
+  const nome = `${it.canal}-${it.id}`;
+  const pasta = path.join(RAIZ, "motions", nome);
+  const FAB = path.join(RAIZ, it.canal === "nico" ? "fabrica-nico" : "fabrica-terror");
+  console.log(`\n=== ${nome}`);
+  try {
+    fs.mkdirSync(pasta, { recursive: true });
+    fs.copyFileSync(path.join(it.p, "roteiro.json"), path.join(pasta, "roteiro.json"));
+    const rot = lerJ(path.join(pasta, "roteiro.json"));
+    rot.canal = it.canal;
+    fs.writeFileSync(path.join(pasta, "roteiro.json"), JSON.stringify(rot));
+    const a = spawnSync(process.execPath, [path.join(AQUI, "auto.mjs"), pasta], { stdio: "inherit", cwd: RAIZ, env: process.env });
+    const longo = (rot.formatos || ["9x16"]).includes("16x9");
+    const res = (f) => path.join(RAIZ, "resultados", `${nome}-${f}.mp4`);
+    if (!fs.existsSync(res("9x16")) && !(longo && fs.existsSync(res("16x9")))) throw new Error("render não gerou o vídeo (auto.mjs status " + a.status + ")");
+    const ag = lerJ(path.join(it.p, "agendar.json"), {});
+    const feito = { quando: new Date().toISOString(), publicado: {} };
+    const dests = [];
+    if ((rot.formatos || ["9x16"]).includes("9x16")) dests.push(["--shorts", ag.shorts]);
+    if (longo) dests.push(["--longo", ag.longo || ag.shorts]);
+    if (TIKTOK && ag.tiktok !== "nao") dests.push(["--tiktok", ag.tiktok || ag.shorts]);
+    let alguma = false;
+    for (const [flag, quando] of dests) {
+      const pa = [path.join(FAB, "publicar.mjs"), pasta, flag, ...(quando ? ["--agendar", quando] : [])];
+      const r = spawnSync(process.execPath, pa, { cwd: FAB, encoding: "utf8", env: process.env });
+      console.log((r.stdout || "").trim(), (r.stderr || "").trim().slice(-300));
+      if (r.status === 0) alguma = true; else feito.erros = [...(feito.erros || []), flag];
+    }
+    feito.publicado = lerJ(path.join(pasta, "publicado.json"), {});
+    if (!alguma && dests.length) throw new Error("nada foi publicado/agendado: " + JSON.stringify(feito.erros));
+    fs.writeFileSync(path.join(it.p, "feito.json"), JSON.stringify(feito, null, 1));
+    fs.rmSync(path.join(it.p, "erro.json"), { force: true });
+    const th = path.join(pasta, "thumb-youtube.png");
+    if (fs.existsSync(th)) fs.copyFileSync(th, path.join(it.p, "thumb.png"));
+    // libera espaço do runner
+    for (const f of ["9x16", "16x9"]) fs.rmSync(path.join(pasta, f), { recursive: true, force: true });
+  } catch (e) {
+    falhas++;
+    console.log("ERRO:", e.message);
+    fs.writeFileSync(path.join(it.p, "erro.json"), JSON.stringify({ tentativas: it.tentativas + 1, erro: String(e.message).slice(0, 500), quando: new Date().toISOString() }, null, 1));
+  }
+}
+process.exit(falhas && falhas === Math.min(itens.length, MAX) ? 1 : 0);

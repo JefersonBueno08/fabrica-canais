@@ -1,0 +1,1399 @@
+{
+ "canal": "Lendas do Brasil",
+ "horario_curto": "20:00",
+ "horario_longo": "21:30",
+ "fuso": "America/Sao_Paulo",
+ "dias": [
+  {
+   "data": "2026-11-29",
+   "tipo": "curto",
+   "lenda": "Pisadeira",
+   "parte": 1,
+   "pasta": "07-terror-pisadeira-p1",
+   "gancho": "Em Minas, nunca durma de barriga pra cima depois de jantar",
+   "publicado_antes": true
+  },
+  {
+   "data": "2026-11-29",
+   "tipo": "curto",
+   "lenda": "Pisadeira",
+   "parte": 2,
+   "gancho": "O que estava em cima de mim naquela noite",
+   "publicado_antes": true
+  },
+  {
+   "data": "2026-11-29",
+   "tipo": "curto",
+   "lenda": "Pisadeira",
+   "parte": 3,
+   "gancho": "O jeito que meu avô ensinou pra ela nunca voltar",
+   "publicado_antes": true
+  },
+  {
+   "data": "2026-11-29",
+   "tipo": "curto",
+   "lenda": "Corpo-Seco",
+   "parte": 1,
+   "gancho": "Se um homem bater na própria mãe, a terra não aceita o corpo dele",
+   "publicado_antes": true
+  },
+  {
+   "data": "2026-11-29",
+   "tipo": "curto",
+   "lenda": "Corpo-Seco",
+   "parte": 2,
+   "gancho": "A árvore seca na beira da estrada que ninguém corta",
+   "publicado_antes": true
+  },
+  {
+   "data": "2026-11-29",
+   "tipo": "curto",
+   "lenda": "Corpo-Seco",
+   "parte": 3,
+   "gancho": "Por que nunca se encosta numa árvore morta à noite"
+  },
+  {
+   "data": "2026-11-30",
+   "tipo": "curto",
+   "lenda": "Mula sem Cabeça",
+   "parte": 1,
+   "hora": "08:00",
+   "gancho": "Se você ouvir galope e cheiro de enxofre numa quinta à noite"
+  },
+  {
+   "data": "2026-11-30",
+   "tipo": "curto",
+   "lenda": "Mula sem Cabeça",
+   "parte": 2,
+   "hora": "11:00",
+   "gancho": "O fogo que sai de onde devia ter cabeça"
+  },
+  {
+   "data": "2026-11-30",
+   "tipo": "curto",
+   "lenda": "Mula sem Cabeça",
+   "parte": 3,
+   "hora": "14:00",
+   "gancho": "O único jeito de quebrar o encanto"
+  },
+  {
+   "data": "2026-11-30",
+   "tipo": "curto",
+   "lenda": "Mula sem Cabeça",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-11-30",
+   "tipo": "curto",
+   "lenda": "Mula sem Cabeça",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-11-30",
+   "tipo": "longo",
+   "lenda": "Pisadeira + Corpo-Seco",
+   "junta": [
+    "Pisadeira",
+    "Corpo-Seco"
+   ],
+   "gancho": "2 lendas mineiras que você nunca deve testar",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "curto",
+   "lenda": "Pisadeira",
+   "parte": 4,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "curto",
+   "lenda": "Pisadeira",
+   "parte": 5,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "curto",
+   "lenda": "Pisadeira",
+   "parte": 6,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "curto",
+   "lenda": "Pisadeira",
+   "parte": 7,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "curto",
+   "lenda": "Pisadeira",
+   "parte": 8,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Pisadeira",
+   "criatura": "pisadeira",
+   "gancho": "E se Pisadeira te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-02",
+   "tipo": "curto",
+   "lenda": "Corpo-Seco",
+   "parte": 4,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-02",
+   "tipo": "curto",
+   "lenda": "Corpo-Seco",
+   "parte": 5,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-02",
+   "tipo": "curto",
+   "lenda": "Corpo-Seco",
+   "parte": 6,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-02",
+   "tipo": "curto",
+   "lenda": "Corpo-Seco",
+   "parte": 7,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-02",
+   "tipo": "curto",
+   "lenda": "Corpo-Seco",
+   "parte": 8,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-02",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Corpo-Seco",
+   "criatura": "corposeco",
+   "gancho": "E se Corpo-Seco te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-03",
+   "tipo": "curto",
+   "lenda": "Mula sem Cabeça",
+   "parte": 6,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-03",
+   "tipo": "curto",
+   "lenda": "Mula sem Cabeça",
+   "parte": 7,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-03",
+   "tipo": "curto",
+   "lenda": "Mula sem Cabeça",
+   "parte": 8,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-03",
+   "tipo": "curto",
+   "lenda": "Mula sem Cabeça",
+   "parte": 9,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-03",
+   "tipo": "curto",
+   "lenda": "Mula sem Cabeça",
+   "parte": 10,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-03",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Mula sem Cabeça",
+   "criatura": null,
+   "gancho": "E se Mula sem Cabeça te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-04",
+   "tipo": "curto",
+   "lenda": "Lobisomem",
+   "parte": 1,
+   "hora": "08:00",
+   "gancho": "O sétimo filho homem nunca dorme em sexta de lua cheia"
+  },
+  {
+   "data": "2026-12-04",
+   "tipo": "curto",
+   "lenda": "Lobisomem",
+   "parte": 2,
+   "hora": "11:00",
+   "gancho": "As galinhas sumindo do terreiro"
+  },
+  {
+   "data": "2026-12-04",
+   "tipo": "curto",
+   "lenda": "Lobisomem",
+   "parte": 3,
+   "hora": "14:00",
+   "gancho": "Como saber quem é na manhã seguinte"
+  },
+  {
+   "data": "2026-12-04",
+   "tipo": "curto",
+   "lenda": "Lobisomem",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-04",
+   "tipo": "curto",
+   "lenda": "Lobisomem",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-04",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Lobisomem",
+   "criatura": null,
+   "gancho": "E se Lobisomem te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-05",
+   "tipo": "curto",
+   "lenda": "Curupira",
+   "parte": 1,
+   "hora": "08:00",
+   "gancho": "Se os pés virados pra trás aparecerem na trilha, NÃO siga"
+  },
+  {
+   "data": "2026-12-05",
+   "tipo": "curto",
+   "lenda": "Curupira",
+   "parte": 2,
+   "hora": "11:00",
+   "gancho": "O caçador que andou em círculos até o amanhecer"
+  },
+  {
+   "data": "2026-12-05",
+   "tipo": "curto",
+   "lenda": "Curupira",
+   "parte": 3,
+   "hora": "14:00",
+   "gancho": "O presente que você deixa na mata pra sair vivo"
+  },
+  {
+   "data": "2026-12-05",
+   "tipo": "curto",
+   "lenda": "Curupira",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-05",
+   "tipo": "curto",
+   "lenda": "Curupira",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-05",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Curupira",
+   "criatura": null,
+   "gancho": "E se Curupira te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-06",
+   "tipo": "curto",
+   "lenda": "Boitatá",
+   "parte": 1,
+   "hora": "08:00",
+   "gancho": "Se você vir uma cobra de fogo no pasto, feche os olhos"
+  },
+  {
+   "data": "2026-12-06",
+   "tipo": "curto",
+   "lenda": "Boitatá",
+   "parte": 2,
+   "hora": "11:00",
+   "gancho": "Quem tocou fogo no mato aquela noite"
+  },
+  {
+   "data": "2026-12-06",
+   "tipo": "curto",
+   "lenda": "Boitatá",
+   "parte": 3,
+   "hora": "14:00",
+   "gancho": "Por que os olhos dele cegam quem encara"
+  },
+  {
+   "data": "2026-12-06",
+   "tipo": "curto",
+   "lenda": "Boitatá",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-06",
+   "tipo": "curto",
+   "lenda": "Boitatá",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-06",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Boitatá",
+   "criatura": null,
+   "gancho": "E se Boitatá te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-07",
+   "tipo": "curto",
+   "lenda": "Loira do Banheiro",
+   "parte": 1,
+   "hora": "08:00",
+   "gancho": "Nunca chame o nome dela três vezes no banheiro da escola"
+  },
+  {
+   "data": "2026-12-07",
+   "tipo": "curto",
+   "lenda": "Loira do Banheiro",
+   "parte": 2,
+   "hora": "11:00",
+   "gancho": "O algodão no nariz"
+  },
+  {
+   "data": "2026-12-07",
+   "tipo": "curto",
+   "lenda": "Loira do Banheiro",
+   "parte": 3,
+   "hora": "14:00",
+   "gancho": "A aluna que chamou de brincadeira"
+  },
+  {
+   "data": "2026-12-07",
+   "tipo": "curto",
+   "lenda": "Loira do Banheiro",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-07",
+   "tipo": "curto",
+   "lenda": "Loira do Banheiro",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-07",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Loira do Banheiro",
+   "criatura": null,
+   "gancho": "E se Loira do Banheiro te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "curto",
+   "lenda": "Iara",
+   "parte": 1,
+   "hora": "08:00",
+   "gancho": "Se uma voz cantar seu nome no rio, NÃO responda"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "curto",
+   "lenda": "Iara",
+   "parte": 2,
+   "hora": "11:00",
+   "gancho": "O pescador que voltou diferente"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "curto",
+   "lenda": "Iara",
+   "parte": 3,
+   "hora": "14:00",
+   "gancho": "O que as mães do Norte ensinam pros filhos"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "curto",
+   "lenda": "Iara",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "curto",
+   "lenda": "Iara",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Iara",
+   "criatura": null,
+   "gancho": "E se Iara te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-09",
+   "tipo": "curto",
+   "lenda": "Comadre Fulozinha",
+   "parte": 1,
+   "hora": "08:00",
+   "gancho": "No Nordeste, se o cabelo amanhecer trançado, ela esteve aqui"
+  },
+  {
+   "data": "2026-12-09",
+   "tipo": "curto",
+   "lenda": "Comadre Fulozinha",
+   "parte": 2,
+   "hora": "11:00",
+   "gancho": "O fumo e o mel na porteira"
+  },
+  {
+   "data": "2026-12-09",
+   "tipo": "curto",
+   "lenda": "Comadre Fulozinha",
+   "parte": 3,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-09",
+   "tipo": "curto",
+   "lenda": "Comadre Fulozinha",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-09",
+   "tipo": "curto",
+   "lenda": "Comadre Fulozinha",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-09",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Comadre Fulozinha",
+   "criatura": null,
+   "gancho": "E se Comadre Fulozinha te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-10",
+   "tipo": "curto",
+   "lenda": "Saci",
+   "parte": 1,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-10",
+   "tipo": "curto",
+   "lenda": "Saci",
+   "parte": 2,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-10",
+   "tipo": "curto",
+   "lenda": "Saci",
+   "parte": 3,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-10",
+   "tipo": "curto",
+   "lenda": "Saci",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-10",
+   "tipo": "curto",
+   "lenda": "Saci",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-10",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Saci",
+   "criatura": null,
+   "gancho": "E se Saci te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-11",
+   "tipo": "curto",
+   "lenda": "Mapinguari",
+   "parte": 1,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-11",
+   "tipo": "curto",
+   "lenda": "Mapinguari",
+   "parte": 2,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-11",
+   "tipo": "curto",
+   "lenda": "Mapinguari",
+   "parte": 3,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-11",
+   "tipo": "curto",
+   "lenda": "Mapinguari",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-11",
+   "tipo": "curto",
+   "lenda": "Mapinguari",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-11",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Mapinguari",
+   "criatura": null,
+   "gancho": "E se Mapinguari te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-12",
+   "tipo": "curto",
+   "lenda": "Papa-Figo",
+   "parte": 1,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-12",
+   "tipo": "curto",
+   "lenda": "Papa-Figo",
+   "parte": 2,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-12",
+   "tipo": "curto",
+   "lenda": "Papa-Figo",
+   "parte": 3,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-12",
+   "tipo": "curto",
+   "lenda": "Papa-Figo",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-12",
+   "tipo": "curto",
+   "lenda": "Papa-Figo",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-12",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Papa-Figo",
+   "criatura": null,
+   "gancho": "E se Papa-Figo te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-13",
+   "tipo": "curto",
+   "lenda": "Matinta Perera",
+   "parte": 1,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-13",
+   "tipo": "curto",
+   "lenda": "Matinta Perera",
+   "parte": 2,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-13",
+   "tipo": "curto",
+   "lenda": "Matinta Perera",
+   "parte": 3,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-13",
+   "tipo": "curto",
+   "lenda": "Matinta Perera",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-13",
+   "tipo": "curto",
+   "lenda": "Matinta Perera",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-13",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Matinta Perera",
+   "criatura": null,
+   "gancho": "E se Matinta Perera te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "curto",
+   "lenda": "Boto",
+   "parte": 1,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "curto",
+   "lenda": "Boto",
+   "parte": 2,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "curto",
+   "lenda": "Boto",
+   "parte": 3,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "curto",
+   "lenda": "Boto",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "curto",
+   "lenda": "Boto",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Boto",
+   "criatura": null,
+   "gancho": "E se Boto te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-15",
+   "tipo": "curto",
+   "lenda": "Caipora",
+   "parte": 1,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-15",
+   "tipo": "curto",
+   "lenda": "Caipora",
+   "parte": 2,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-15",
+   "tipo": "curto",
+   "lenda": "Caipora",
+   "parte": 3,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-15",
+   "tipo": "curto",
+   "lenda": "Caipora",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-15",
+   "tipo": "curto",
+   "lenda": "Caipora",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-15",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Caipora",
+   "criatura": null,
+   "gancho": "E se Caipora te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "curto",
+   "lenda": "Mulher de Branco",
+   "parte": 1,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "curto",
+   "lenda": "Mulher de Branco",
+   "parte": 2,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "curto",
+   "lenda": "Mulher de Branco",
+   "parte": 3,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "curto",
+   "lenda": "Mulher de Branco",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "curto",
+   "lenda": "Mulher de Branco",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Mulher de Branco",
+   "criatura": null,
+   "gancho": "E se Mulher de Branco te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "curto",
+   "lenda": "Cabeça de Cuia",
+   "parte": 1,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "curto",
+   "lenda": "Cabeça de Cuia",
+   "parte": 2,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "curto",
+   "lenda": "Cabeça de Cuia",
+   "parte": 3,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "curto",
+   "lenda": "Cabeça de Cuia",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "curto",
+   "lenda": "Cabeça de Cuia",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Cabeça de Cuia",
+   "criatura": null,
+   "gancho": "E se Cabeça de Cuia te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "curto",
+   "lenda": "Pé de Garrafa",
+   "parte": 1,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "curto",
+   "lenda": "Pé de Garrafa",
+   "parte": 2,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "curto",
+   "lenda": "Pé de Garrafa",
+   "parte": 3,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "curto",
+   "lenda": "Pé de Garrafa",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "curto",
+   "lenda": "Pé de Garrafa",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Pé de Garrafa",
+   "criatura": null,
+   "gancho": "E se Pé de Garrafa te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-19",
+   "tipo": "curto",
+   "lenda": "Porca dos Sete Leitões",
+   "parte": 1,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-19",
+   "tipo": "curto",
+   "lenda": "Porca dos Sete Leitões",
+   "parte": 2,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-19",
+   "tipo": "curto",
+   "lenda": "Porca dos Sete Leitões",
+   "parte": 3,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-19",
+   "tipo": "curto",
+   "lenda": "Porca dos Sete Leitões",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-19",
+   "tipo": "curto",
+   "lenda": "Porca dos Sete Leitões",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-19",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Porca dos Sete Leitões",
+   "criatura": null,
+   "gancho": "E se Porca dos Sete Leitões te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-20",
+   "tipo": "curto",
+   "lenda": "Bradador",
+   "parte": 1,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-20",
+   "tipo": "curto",
+   "lenda": "Bradador",
+   "parte": 2,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-20",
+   "tipo": "curto",
+   "lenda": "Bradador",
+   "parte": 3,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-20",
+   "tipo": "curto",
+   "lenda": "Bradador",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-20",
+   "tipo": "curto",
+   "lenda": "Bradador",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-20",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Bradador",
+   "criatura": null,
+   "gancho": "E se Bradador te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-21",
+   "tipo": "curto",
+   "lenda": "Mão de Cabelo",
+   "parte": 1,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-21",
+   "tipo": "curto",
+   "lenda": "Mão de Cabelo",
+   "parte": 2,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-21",
+   "tipo": "curto",
+   "lenda": "Mão de Cabelo",
+   "parte": 3,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-21",
+   "tipo": "curto",
+   "lenda": "Mão de Cabelo",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-21",
+   "tipo": "curto",
+   "lenda": "Mão de Cabelo",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-21",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Mão de Cabelo",
+   "criatura": null,
+   "gancho": "E se Mão de Cabelo te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-22",
+   "tipo": "curto",
+   "lenda": "Homem do Saco",
+   "parte": 1,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-22",
+   "tipo": "curto",
+   "lenda": "Homem do Saco",
+   "parte": 2,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-22",
+   "tipo": "curto",
+   "lenda": "Homem do Saco",
+   "parte": 3,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-22",
+   "tipo": "curto",
+   "lenda": "Homem do Saco",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-22",
+   "tipo": "curto",
+   "lenda": "Homem do Saco",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-22",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Homem do Saco",
+   "criatura": null,
+   "gancho": "E se Homem do Saco te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-23",
+   "tipo": "curto",
+   "lenda": "Corpo-Seco",
+   "parte": 9,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-23",
+   "tipo": "curto",
+   "lenda": "Corpo-Seco",
+   "parte": 10,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-23",
+   "tipo": "curto",
+   "lenda": "Corpo-Seco",
+   "parte": 11,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-23",
+   "tipo": "curto",
+   "lenda": "Corpo-Seco",
+   "parte": 12,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-23",
+   "tipo": "curto",
+   "lenda": "Corpo-Seco",
+   "parte": 13,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-23",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Corpo-Seco (Parte 2)",
+   "criatura": "corposeco",
+   "gancho": "E se Corpo-Seco te visitasse 7 noites seguidas? (Parte 2)",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-24",
+   "tipo": "curto",
+   "lenda": "Pisadeira",
+   "parte": 9,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-24",
+   "tipo": "curto",
+   "lenda": "Pisadeira",
+   "parte": 10,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-24",
+   "tipo": "curto",
+   "lenda": "Pisadeira",
+   "parte": 11,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-24",
+   "tipo": "curto",
+   "lenda": "Pisadeira",
+   "parte": 12,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-24",
+   "tipo": "curto",
+   "lenda": "Pisadeira",
+   "parte": 13,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-24",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Pisadeira (Parte 2)",
+   "criatura": "pisadeira",
+   "gancho": "E se Pisadeira te visitasse 7 noites seguidas? (Parte 2)",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "curto",
+   "lenda": "Bicho-Papão",
+   "parte": 1,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "curto",
+   "lenda": "Bicho-Papão",
+   "parte": 2,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "curto",
+   "lenda": "Bicho-Papão",
+   "parte": 3,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "curto",
+   "lenda": "Bicho-Papão",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "curto",
+   "lenda": "Bicho-Papão",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Bicho-Papão",
+   "criatura": null,
+   "gancho": "E se Bicho-Papão te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-26",
+   "tipo": "curto",
+   "lenda": "Cuca",
+   "parte": 1,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-26",
+   "tipo": "curto",
+   "lenda": "Cuca",
+   "parte": 2,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-26",
+   "tipo": "curto",
+   "lenda": "Cuca",
+   "parte": 3,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-26",
+   "tipo": "curto",
+   "lenda": "Cuca",
+   "parte": 4,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-26",
+   "tipo": "curto",
+   "lenda": "Cuca",
+   "parte": 5,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-26",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Cuca",
+   "criatura": null,
+   "gancho": "E se Cuca te visitasse 7 noites seguidas?",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-27",
+   "tipo": "curto",
+   "lenda": "Lobisomem",
+   "parte": 6,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-27",
+   "tipo": "curto",
+   "lenda": "Lobisomem",
+   "parte": 7,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-27",
+   "tipo": "curto",
+   "lenda": "Lobisomem",
+   "parte": 8,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-27",
+   "tipo": "curto",
+   "lenda": "Lobisomem",
+   "parte": 9,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-27",
+   "tipo": "curto",
+   "lenda": "Lobisomem",
+   "parte": 10,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-27",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Lobisomem (Parte 2)",
+   "criatura": null,
+   "gancho": "E se Lobisomem te visitasse 7 noites seguidas? (Parte 2)",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-28",
+   "tipo": "curto",
+   "lenda": "Iara",
+   "parte": 6,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-28",
+   "tipo": "curto",
+   "lenda": "Iara",
+   "parte": 7,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-28",
+   "tipo": "curto",
+   "lenda": "Iara",
+   "parte": 8,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-28",
+   "tipo": "curto",
+   "lenda": "Iara",
+   "parte": 9,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-28",
+   "tipo": "curto",
+   "lenda": "Iara",
+   "parte": 10,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-28",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Iara (Parte 2)",
+   "criatura": null,
+   "gancho": "E se Iara te visitasse 7 noites seguidas? (Parte 2)",
+   "hora": "21:30"
+  },
+  {
+   "data": "2026-12-29",
+   "tipo": "curto",
+   "lenda": "Curupira",
+   "parte": 6,
+   "hora": "08:00"
+  },
+  {
+   "data": "2026-12-29",
+   "tipo": "curto",
+   "lenda": "Curupira",
+   "parte": 7,
+   "hora": "11:00"
+  },
+  {
+   "data": "2026-12-29",
+   "tipo": "curto",
+   "lenda": "Curupira",
+   "parte": 8,
+   "hora": "14:00"
+  },
+  {
+   "data": "2026-12-29",
+   "tipo": "curto",
+   "lenda": "Curupira",
+   "parte": 9,
+   "hora": "17:00"
+  },
+  {
+   "data": "2026-12-29",
+   "tipo": "curto",
+   "lenda": "Curupira",
+   "parte": 10,
+   "hora": "20:00"
+  },
+  {
+   "data": "2026-12-29",
+   "tipo": "longo",
+   "formato": "7noites",
+   "lenda": "Curupira (Parte 2)",
+   "criatura": null,
+   "gancho": "E se Curupira te visitasse 7 noites seguidas? (Parte 2)",
+   "hora": "21:30"
+  }
+ ],
+ "regra": "5 curtos (08h,11h,14h,17h,20h) da lenda do dia + 1 longo 7 noites da mesma lenda às 21h30"
+}

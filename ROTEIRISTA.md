@@ -1,0 +1,25 @@
+# Manual do roteirista (rotina na nuvem do Claude)
+
+Objetivo: todo dia deixar na pasta `fila/` os roteiros prontos do dia seguinte. O GitHub Actions faz o resto sozinho (voz, render, agendamento no YouTube).
+
+## 1. Radar (engenharia reversa, nunca cópia)
+Perfis de referência (últimos virais): TikTok ＠aprendendocomvitinho1, ＠stickerando, ＠.tudoencaixa · Instagram ＠felipez4x__ · YouTube ＠nicoinveste-t1v. Mais `node fabrica-comum/radar.mjs nico|lendas` (precisa do segredo do YouTube; se não rodar, use só os perfis).
+De cada vídeo viral anote: gancho (1ª frase), regra absurda, estrutura, CTA. Escreva do ZERO: premissa, cidade, personagens e frases novas. Nunca reuse texto nem a premissa de alguém.
+
+## 2. Formato "Nessa cidade / Na minha cidade"
+Ordem: **regra absurda** → **exemplos** (2 a 4) → **a família** (o personagem fala da casa dele) → **o segredo** → **a crise** → **a virada** → **frase final** (fecha o loop e vira pergunta pro comentário).
+- Curtos: ~1,5 min (≈ 20 a 30 trechos, frases de até 15 palavras). Lendas = terror/folclore brasileiro; Nico = dinheiro (a lição de finanças fica escondida na história: juros, parcelas, reserva…).
+- Modelos prontos: `fabrica-terror/series/historia-01-prato.mjs` (Lendas) e `fabrica-nico/series/historia-01-braco.mjs` (Nico). COPIE a estrutura deles, mude premissa e texto. Cenas e elementos que existem estão nesses arquivos e em `fabrica-terror/cenas*.mjs`, `fabrica-terror/personagem.mjs` e `fabrica-nico/nico.mjs` (use só tipos/elementos que já existem; `node -e` não precisa, é só ler).
+- Narração ÚNICA por vídeo (ElevenLabs): ponha tags de emoção dentro de `fala`, sempre no começo da frase: `[sussurrando]`, `[nervoso]`, `[pausa]`, `[rindo]`, `[triste]`, `[assustado]`, `[firme]`. Uma tag a cada 2 ou 3 frases, não em todas. Quem lê o texto depois (legenda) não vê as tags.
+- Efeitos sonoros nas viradas: campo `sons` do trecho, arquivos de `sons/efeitos/biblioteca-sfx/` (veja `GUIA-DE-USO.md`; use só caminhos que existem). Música: `musicaVol` baixo (Nico 0.14, Lendas 0.5).
+- `textos` do roteiro: `youtube_titulo`, `shorts_titulo`, `descricao`, `tags[]`, `tiktok` (legenda). Título curioso, sem clickbait mentiroso. No Nico sempre "valores ilustrativos, não é recomendação".
+- Conteúdo original, sem personagens de terceiros nem texto copiado.
+
+## 3. Como entregar
+1. Crie `fabrica-terror/series/AAAA-MM-DD-slug.mjs` (ou `fabrica-nico/...`) no molde dos modelos. Rode `node <arquivo>`: ele grava `motions/<pasta>/roteiro.json`.
+2. Copie para `fila/<lendas|nico>/<AAAA-MM-DD>-<slug>/roteiro.json` e crie ao lado `agendar.json`:
+   `{ "shorts": "2026-12-02T07:30:00-03:00" }`
+3. Horários: leia `fabrica-terror/calendario.json` (Lendas: curtos 20:00 e demais slots) e `fabrica-nico/calendario.json` (Nico: 07:30, 10:30, 13:30, 16:30, 19:30; longo 21:00). Meta: **5 curtos por dia por canal**, cada um com horário diferente do calendário, sempre no futuro (mínimo 1 hora à frente).
+4. Longos (16:9, voz grátis): `"formatos": ["16x9"]` no roteiro e `agendar.json` com `"longo"`. Para voz grátis nos longos ponha `"sem_elevenlabs": true` no roteiro.
+5. `git add fila && git commit && git push` . O push dispara o workflow "Produzir e agendar vídeos".
+Não mexa em `feito.json` / `erro.json` (o robô escreve). Se houver `erro.json`, leia o erro, corrija o roteiro e apague o `erro.json`.

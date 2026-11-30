@@ -1,0 +1,2362 @@
+[
+  {
+    "arquivo": "Bells/Bell Ding Reversed.wav",
+    "categoria": "Bells",
+    "nome": "Bell Ding Reversed",
+    "duracao_s": 0,
+    "pico_s": 0,
+    "pico_db": -99
+  },
+  {
+    "arquivo": "Bells/Little Shine 04.wav",
+    "categoria": "Bells",
+    "nome": "Little Shine 04",
+    "duracao_s": 1.61,
+    "pico_s": 0,
+    "pico_db": -0.8
+  },
+  {
+    "arquivo": "Bells/Reverse Shine Delay.wav",
+    "categoria": "Bells",
+    "nome": "Reverse Shine Delay",
+    "duracao_s": 5.39,
+    "pico_s": 1.11,
+    "pico_db": -0.5
+  },
+  {
+    "arquivo": "Bells/Reverse Shine Repeats.wav",
+    "categoria": "Bells",
+    "nome": "Reverse Shine Repeats",
+    "duracao_s": 5.99,
+    "pico_s": 1.67,
+    "pico_db": -0.5
+  },
+  {
+    "arquivo": "Bells/Shining.mp3",
+    "categoria": "Bells",
+    "nome": "Shining",
+    "duracao_s": 4.47,
+    "pico_s": 1.28,
+    "pico_db": -16.9
+  },
+  {
+    "arquivo": "Bells/Sparkle Shine.wav",
+    "categoria": "Bells",
+    "nome": "Sparkle Shine",
+    "duracao_s": 3.9,
+    "pico_s": 0.28,
+    "pico_db": -6.6
+  },
+  {
+    "arquivo": "Cameras/Camera 1.wav",
+    "categoria": "Cameras",
+    "nome": "Camera 1",
+    "duracao_s": 1.37,
+    "pico_s": 0.28,
+    "pico_db": -4.6
+  },
+  {
+    "arquivo": "Cameras/Camera 6.wav",
+    "categoria": "Cameras",
+    "nome": "Camera 6",
+    "duracao_s": 12,
+    "pico_s": 2.97,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Cameras/Camera Shot 1.mp3",
+    "categoria": "Cameras",
+    "nome": "Camera Shot 1",
+    "duracao_s": 1.05,
+    "pico_s": 0.08,
+    "pico_db": -0.7
+  },
+  {
+    "arquivo": "Cameras/camera shot flash 6.wav",
+    "categoria": "Cameras",
+    "nome": "camera shot flash 6",
+    "duracao_s": 1.12,
+    "pico_s": 0.28,
+    "pico_db": -4.7
+  },
+  {
+    "arquivo": "Cameras/Camera shutter 2.wav",
+    "categoria": "Cameras",
+    "nome": "Camera shutter 2",
+    "duracao_s": 1,
+    "pico_s": 0.19,
+    "pico_db": -0.7
+  },
+  {
+    "arquivo": "Cameras/Camera Shutter Click 12.wav",
+    "categoria": "Cameras",
+    "nome": "Camera Shutter Click 12",
+    "duracao_s": 0.46,
+    "pico_s": 0,
+    "pico_db": -6.4
+  },
+  {
+    "arquivo": "Cameras/Camera Shutter.mp3",
+    "categoria": "Cameras",
+    "nome": "Camera Shutter",
+    "duracao_s": 0.86,
+    "pico_s": 0.65,
+    "pico_db": -0.1
+  },
+  {
+    "arquivo": "Cameras/camera-shutter-sound-effect.mp3",
+    "categoria": "Cameras",
+    "nome": "camera-shutter-sound-effect",
+    "duracao_s": 0.86,
+    "pico_s": 0.65,
+    "pico_db": -0.4
+  },
+  {
+    "arquivo": "Cameras/camera-shutter2.mp3",
+    "categoria": "Cameras",
+    "nome": "camera-shutter2",
+    "duracao_s": 1,
+    "pico_s": 0.18,
+    "pico_db": -1.1
+  },
+  {
+    "arquivo": "Cameras/ES_Camera Shutter 8 - SFX Producer.mp3",
+    "categoria": "Cameras",
+    "nome": "ES_Camera Shutter 8 - SFX Producer",
+    "duracao_s": 0.42,
+    "pico_s": 0.22,
+    "pico_db": -7.4
+  },
+  {
+    "arquivo": "Cameras/Film Burn 2.mp3",
+    "categoria": "Cameras",
+    "nome": "Film Burn 2",
+    "duracao_s": 1.8,
+    "pico_s": 0.58,
+    "pico_db": -4.4
+  },
+  {
+    "arquivo": "Cameras/Film Burn 3.mp3",
+    "categoria": "Cameras",
+    "nome": "Film Burn 3",
+    "duracao_s": 1.31,
+    "pico_s": 0.26,
+    "pico_db": -9.6
+  },
+  {
+    "arquivo": "Cameras/Film burn.mp3",
+    "categoria": "Cameras",
+    "nome": "Film burn",
+    "duracao_s": 0.73,
+    "pico_s": 0.17,
+    "pico_db": -24.9
+  },
+  {
+    "arquivo": "Cameras/film-burn.wav",
+    "categoria": "Cameras",
+    "nome": "film-burn",
+    "duracao_s": 1.78,
+    "pico_s": 0.28,
+    "pico_db": -0.7
+  },
+  {
+    "arquivo": "Cameras/Flash.mp3",
+    "categoria": "Cameras",
+    "nome": "Flash",
+    "duracao_s": 1.8,
+    "pico_s": 0.07,
+    "pico_db": -11.9
+  },
+  {
+    "arquivo": "Cameras/Flash2.mp3",
+    "categoria": "Cameras",
+    "nome": "Flash2",
+    "duracao_s": 1.18,
+    "pico_s": 0.12,
+    "pico_db": -1.9
+  },
+  {
+    "arquivo": "Cameras/Old Movie Projector.mp3",
+    "categoria": "Cameras",
+    "nome": "Old Movie Projector",
+    "duracao_s": 10.03,
+    "pico_s": 9.38,
+    "pico_db": 0.8
+  },
+  {
+    "arquivo": "Cameras/Rec.wav",
+    "categoria": "Cameras",
+    "nome": "Rec",
+    "duracao_s": 0.16,
+    "pico_s": 0,
+    "pico_db": -23.2
+  },
+  {
+    "arquivo": "Cameras/Shutter verb.mp3",
+    "categoria": "Cameras",
+    "nome": "Shutter verb",
+    "duracao_s": 2.24,
+    "pico_s": 0.07,
+    "pico_db": -14.2
+  },
+  {
+    "arquivo": "Cameras/StingerCameraShut SDT012702.wav",
+    "categoria": "Cameras",
+    "nome": "StingerCameraShut SDT012702",
+    "duracao_s": 1.58,
+    "pico_s": 0.28,
+    "pico_db": -5.1
+  },
+  {
+    "arquivo": "Cinematics/ Digital Thunder - Sound_.wav",
+    "categoria": "Cinematics",
+    "nome": " Digital Thunder - Sound_",
+    "duracao_s": 14.25,
+    "pico_s": 0.65,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Cinematics/ Low Reverse Cinematic Accent.mp3",
+    "categoria": "Cinematics",
+    "nome": " Low Reverse Cinematic Accent",
+    "duracao_s": 14.04,
+    "pico_s": 0.89,
+    "pico_db": -0.4
+  },
+  {
+    "arquivo": "Cinematics/02527 spooky appear.wav",
+    "categoria": "Cinematics",
+    "nome": "02527 spooky appear",
+    "duracao_s": 13.75,
+    "pico_s": 10.4,
+    "pico_db": -0.1
+  },
+  {
+    "arquivo": "Cinematics/Agressive clock.wav",
+    "categoria": "Cinematics",
+    "nome": "Agressive clock",
+    "duracao_s": 17.14,
+    "pico_s": 12.54,
+    "pico_db": -1.9
+  },
+  {
+    "arquivo": "Cinematics/Bass Drop.wav",
+    "categoria": "Cinematics",
+    "nome": "Bass Drop",
+    "duracao_s": 5.84,
+    "pico_s": 0.68,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Cinematics/Boom.wav",
+    "categoria": "Cinematics",
+    "nome": "Boom",
+    "duracao_s": 9,
+    "pico_s": 1.96,
+    "pico_db": -0.2
+  },
+  {
+    "arquivo": "Cinematics/Braam Metal.wav",
+    "categoria": "Cinematics",
+    "nome": "Braam Metal",
+    "duracao_s": 12.01,
+    "pico_s": 1.39,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Cinematics/Button.wav",
+    "categoria": "Cinematics",
+    "nome": "Button",
+    "duracao_s": 3.62,
+    "pico_s": 0.09,
+    "pico_db": 2.9
+  },
+  {
+    "arquivo": "Cinematics/Cinematic Riser Abrupt Stop.wav",
+    "categoria": "Cinematics",
+    "nome": "Cinematic Riser Abrupt Stop",
+    "duracao_s": 5.96,
+    "pico_s": 3.99,
+    "pico_db": -0.7
+  },
+  {
+    "arquivo": "Cinematics/Cinematic Stutter Riser Impact.mp3",
+    "categoria": "Cinematics",
+    "nome": "Cinematic Stutter Riser Impact",
+    "duracao_s": 0,
+    "pico_s": 0,
+    "pico_db": -99
+  },
+  {
+    "arquivo": "Cinematics/Combo Piano.wav",
+    "categoria": "Cinematics",
+    "nome": "Combo Piano",
+    "duracao_s": 6.74,
+    "pico_s": 0.65,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Cinematics/Cymbal Whoosh 02.wav",
+    "categoria": "Cinematics",
+    "nome": "Cymbal Whoosh 02",
+    "duracao_s": 9.01,
+    "pico_s": 3.44,
+    "pico_db": -0.6
+  },
+  {
+    "arquivo": "Cinematics/Deep Growl.wav",
+    "categoria": "Cinematics",
+    "nome": "Deep Growl",
+    "duracao_s": 6.37,
+    "pico_s": 0.37,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Cinematics/Deep Hit 3.wav",
+    "categoria": "Cinematics",
+    "nome": "Deep Hit 3",
+    "duracao_s": 5.14,
+    "pico_s": 0,
+    "pico_db": -0.2
+  },
+  {
+    "arquivo": "Cinematics/Digital Downer 3.mp3",
+    "categoria": "Cinematics",
+    "nome": "Digital Downer 3",
+    "duracao_s": 5.44,
+    "pico_s": 0.63,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Cinematics/Downer.wav",
+    "categoria": "Cinematics",
+    "nome": "Downer",
+    "duracao_s": 4,
+    "pico_s": 1.88,
+    "pico_db": -0.2
+  },
+  {
+    "arquivo": "Cinematics/drawing-lines-using-pencil-SBA-300055968.mp3",
+    "categoria": "Cinematics",
+    "nome": "drawing-lines-using-pencil-SBA-300055968",
+    "duracao_s": 10.29,
+    "pico_s": 0.37,
+    "pico_db": -0.1
+  },
+  {
+    "arquivo": "Cinematics/Fast Metal Slice.mp3",
+    "categoria": "Cinematics",
+    "nome": "Fast Metal Slice",
+    "duracao_s": 1.99,
+    "pico_s": 1.01,
+    "pico_db": -3.9
+  },
+  {
+    "arquivo": "Cinematics/Impact.wav",
+    "categoria": "Cinematics",
+    "nome": "Impact",
+    "duracao_s": 4.25,
+    "pico_s": 0.19,
+    "pico_db": -0.1
+  },
+  {
+    "arquivo": "Cinematics/Jet_Whoosh.wav",
+    "categoria": "Cinematics",
+    "nome": "Jet_Whoosh",
+    "duracao_s": 4,
+    "pico_s": 0.46,
+    "pico_db": -3
+  },
+  {
+    "arquivo": "Cinematics/Paasagem rápida.wav",
+    "categoria": "Cinematics",
+    "nome": "Paasagem rápida",
+    "duracao_s": 5.12,
+    "pico_s": 1.45,
+    "pico_db": -1.5
+  },
+  {
+    "arquivo": "Cinematics/reverse_metal_03.wav",
+    "categoria": "Cinematics",
+    "nome": "reverse_metal_03",
+    "duracao_s": 11.39,
+    "pico_s": 4.18,
+    "pico_db": -2.9
+  },
+  {
+    "arquivo": "Cinematics/RISE_Digital_Fear.wav",
+    "categoria": "Cinematics",
+    "nome": "RISE_Digital_Fear",
+    "duracao_s": 12.82,
+    "pico_s": 5.29,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Cinematics/Snap.wav",
+    "categoria": "Cinematics",
+    "nome": "Snap",
+    "duracao_s": 1.05,
+    "pico_s": 0,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Cinematics/Speed clock.wav",
+    "categoria": "Cinematics",
+    "nome": "Speed clock",
+    "duracao_s": 4,
+    "pico_s": 3.07,
+    "pico_db": -1.5
+  },
+  {
+    "arquivo": "Cinematics/Tense Pulses.wav",
+    "categoria": "Cinematics",
+    "nome": "Tense Pulses",
+    "duracao_s": 16.08,
+    "pico_s": 2.51,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Cinematics/Trailer Punch 1.mp3",
+    "categoria": "Cinematics",
+    "nome": "Trailer Punch 1",
+    "duracao_s": 5.02,
+    "pico_s": 0.03,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Cinematics/Trailer Punch 2.mp3",
+    "categoria": "Cinematics",
+    "nome": "Trailer Punch 2",
+    "duracao_s": 4.84,
+    "pico_s": 0.05,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Cinematics/Vintage Camera.wav",
+    "categoria": "Cinematics",
+    "nome": "Vintage Camera",
+    "duracao_s": 2.46,
+    "pico_s": 0,
+    "pico_db": -9.4
+  },
+  {
+    "arquivo": "Computer/1 Click Mouse.wav",
+    "categoria": "Computer",
+    "nome": "1 Click Mouse",
+    "duracao_s": 0.31,
+    "pico_s": 0.19,
+    "pico_db": -10.3
+  },
+  {
+    "arquivo": "Computer/Click Button.mp3",
+    "categoria": "Computer",
+    "nome": "Click Button",
+    "duracao_s": 0.24,
+    "pico_s": 0.05,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Computer/click casual digital.wav",
+    "categoria": "Computer",
+    "nome": "click casual digital",
+    "duracao_s": 0.11,
+    "pico_s": 0,
+    "pico_db": -2.8
+  },
+  {
+    "arquivo": "Computer/Digital click.wav",
+    "categoria": "Computer",
+    "nome": "Digital click",
+    "duracao_s": 0.89,
+    "pico_s": 0.09,
+    "pico_db": -1.6
+  },
+  {
+    "arquivo": "Computer/enter.wav",
+    "categoria": "Computer",
+    "nome": "enter",
+    "duracao_s": 0.31,
+    "pico_s": 0,
+    "pico_db": -0.2
+  },
+  {
+    "arquivo": "Computer/Mechanical Keyboard.wav",
+    "categoria": "Computer",
+    "nome": "Mechanical Keyboard",
+    "duracao_s": 0,
+    "pico_s": 0,
+    "pico_db": -99
+  },
+  {
+    "arquivo": "Computer/Mouse click.wav",
+    "categoria": "Computer",
+    "nome": "Mouse click",
+    "duracao_s": 0,
+    "pico_s": 0,
+    "pico_db": -99
+  },
+  {
+    "arquivo": "Computer/Teclado.wav",
+    "categoria": "Computer",
+    "nome": "Teclado",
+    "duracao_s": 44.22,
+    "pico_s": 25.08,
+    "pico_db": -0.6
+  },
+  {
+    "arquivo": "Diversos/Bolhas/Bubble 01.wav",
+    "categoria": "Diversos/Bolhas",
+    "nome": "Bubble 01",
+    "duracao_s": 0.43,
+    "pico_s": 0.09,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Diversos/Bolhas/Bubble 02.wav",
+    "categoria": "Diversos/Bolhas",
+    "nome": "Bubble 02",
+    "duracao_s": 0.5,
+    "pico_s": 0.09,
+    "pico_db": -1.1
+  },
+  {
+    "arquivo": "Diversos/Bolhas/Bubble 03.wav",
+    "categoria": "Diversos/Bolhas",
+    "nome": "Bubble 03",
+    "duracao_s": 0.65,
+    "pico_s": 0.09,
+    "pico_db": -1.4
+  },
+  {
+    "arquivo": "Diversos/Bolhas/Bubble 04.wav",
+    "categoria": "Diversos/Bolhas",
+    "nome": "Bubble 04",
+    "duracao_s": 0.74,
+    "pico_s": 0.09,
+    "pico_db": -1.6
+  },
+  {
+    "arquivo": "Diversos/Bolhas/Bubble 05.wav",
+    "categoria": "Diversos/Bolhas",
+    "nome": "Bubble 05",
+    "duracao_s": 0.92,
+    "pico_s": 0.09,
+    "pico_db": -1.2
+  },
+  {
+    "arquivo": "Diversos/Cash.wav",
+    "categoria": "Diversos",
+    "nome": "Cash",
+    "duracao_s": 3.82,
+    "pico_s": 0.56,
+    "pico_db": -2.3
+  },
+  {
+    "arquivo": "Diversos/censura.mp3",
+    "categoria": "Diversos",
+    "nome": "censura",
+    "duracao_s": 10.08,
+    "pico_s": 0.05,
+    "pico_db": -9.5
+  },
+  {
+    "arquivo": "Diversos/Clock.mp3",
+    "categoria": "Diversos",
+    "nome": "Clock",
+    "duracao_s": 60.45,
+    "pico_s": 54.73,
+    "pico_db": -6.1
+  },
+  {
+    "arquivo": "Diversos/Coins/Coins_1.mp3",
+    "categoria": "Diversos/Coins",
+    "nome": "Coins_1",
+    "duracao_s": 3.98,
+    "pico_s": 0,
+    "pico_db": -4.8
+  },
+  {
+    "arquivo": "Diversos/Coins/Coins_3.mp3",
+    "categoria": "Diversos/Coins",
+    "nome": "Coins_3",
+    "duracao_s": 4.48,
+    "pico_s": 0.34,
+    "pico_db": -0.7
+  },
+  {
+    "arquivo": "Diversos/Coins/Coins_4.mp3",
+    "categoria": "Diversos/Coins",
+    "nome": "Coins_4",
+    "duracao_s": 2.59,
+    "pico_s": 0.94,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Diversos/Coins/Coins_5.mp3",
+    "categoria": "Diversos/Coins",
+    "nome": "Coins_5",
+    "duracao_s": 4.15,
+    "pico_s": 0.07,
+    "pico_db": -0.5
+  },
+  {
+    "arquivo": "Diversos/Confirmation Tone.mp3",
+    "categoria": "Diversos",
+    "nome": "Confirmation Tone",
+    "duracao_s": 2.72,
+    "pico_s": 0.21,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Diversos/Cut_Slice_138.wav",
+    "categoria": "Diversos",
+    "nome": "Cut_Slice_138",
+    "duracao_s": 2.16,
+    "pico_s": 0.28,
+    "pico_db": -3.1
+  },
+  {
+    "arquivo": "Diversos/Data/DigitalDataCounter_01_Loop.wav",
+    "categoria": "Diversos/Data",
+    "nome": "DigitalDataCounter_01_Loop",
+    "duracao_s": 1.02,
+    "pico_s": 0,
+    "pico_db": -5.9
+  },
+  {
+    "arquivo": "Diversos/Data/DigitalDataCounter_02_Loop.wav",
+    "categoria": "Diversos/Data",
+    "nome": "DigitalDataCounter_02_Loop",
+    "duracao_s": 1.02,
+    "pico_s": 0,
+    "pico_db": -6
+  },
+  {
+    "arquivo": "Diversos/Data/DigitalDataCounter_03_Loop.wav",
+    "categoria": "Diversos/Data",
+    "nome": "DigitalDataCounter_03_Loop",
+    "duracao_s": 0.99,
+    "pico_s": 0,
+    "pico_db": -3
+  },
+  {
+    "arquivo": "Diversos/Data/DigitalDataCounter_04_Loop.wav",
+    "categoria": "Diversos/Data",
+    "nome": "DigitalDataCounter_04_Loop",
+    "duracao_s": 0.98,
+    "pico_s": 0,
+    "pico_db": -9
+  },
+  {
+    "arquivo": "Diversos/Data/DigitalDataCounter_05_Loop.wav",
+    "categoria": "Diversos/Data",
+    "nome": "DigitalDataCounter_05_Loop",
+    "duracao_s": 1.01,
+    "pico_s": 0,
+    "pico_db": -3
+  },
+  {
+    "arquivo": "Diversos/Data/DigitalDataCounter_06_Loop.wav",
+    "categoria": "Diversos/Data",
+    "nome": "DigitalDataCounter_06_Loop",
+    "duracao_s": 1,
+    "pico_s": 0,
+    "pico_db": -6.4
+  },
+  {
+    "arquivo": "Diversos/Data/DigitalDataCounter_07_Loop.wav",
+    "categoria": "Diversos/Data",
+    "nome": "DigitalDataCounter_07_Loop",
+    "duracao_s": 1.01,
+    "pico_s": 0,
+    "pico_db": -3
+  },
+  {
+    "arquivo": "Diversos/Data/DigitalDataCounter_08_Loop.wav",
+    "categoria": "Diversos/Data",
+    "nome": "DigitalDataCounter_08_Loop",
+    "duracao_s": 0.98,
+    "pico_s": 0,
+    "pico_db": -5.8
+  },
+  {
+    "arquivo": "Diversos/falha na luz.wav",
+    "categoria": "Diversos",
+    "nome": "falha na luz",
+    "duracao_s": 11.15,
+    "pico_s": 3.34,
+    "pico_db": -2.1
+  },
+  {
+    "arquivo": "Diversos/Game Quest Right.wav",
+    "categoria": "Diversos",
+    "nome": "Game Quest Right",
+    "duracao_s": 0,
+    "pico_s": 0,
+    "pico_db": -99
+  },
+  {
+    "arquivo": "Diversos/game quest/Game Quest Idea.wav",
+    "categoria": "Diversos/game quest",
+    "nome": "Game Quest Idea",
+    "duracao_s": 1.35,
+    "pico_s": 0.19,
+    "pico_db": -0.3
+  },
+  {
+    "arquivo": "Diversos/Glitchs.mp3",
+    "categoria": "Diversos",
+    "nome": "Glitchs",
+    "duracao_s": 6.15,
+    "pico_s": 4.97,
+    "pico_db": -2.4
+  },
+  {
+    "arquivo": "Diversos/Iphone 2.m4a",
+    "categoria": "Diversos",
+    "nome": "Iphone 2",
+    "duracao_s": 1.9,
+    "pico_s": 0.19,
+    "pico_db": -7.6
+  },
+  {
+    "arquivo": "Diversos/Iphone.mp3",
+    "categoria": "Diversos",
+    "nome": "Iphone",
+    "duracao_s": 2.66,
+    "pico_s": 1.13,
+    "pico_db": -14.6
+  },
+  {
+    "arquivo": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+    "categoria": "Diversos",
+    "nome": "LG_Sound - Clock Ticking (Wav)",
+    "duracao_s": 60.39,
+    "pico_s": 56.19,
+    "pico_db": -6
+  },
+  {
+    "arquivo": "Diversos/Olho piscando/Wink 1.mp3",
+    "categoria": "Diversos/Olho piscando",
+    "nome": "Wink 1",
+    "duracao_s": 0.57,
+    "pico_s": 0.03,
+    "pico_db": -2.2
+  },
+  {
+    "arquivo": "Diversos/Olho piscando/Wink 2.mp3",
+    "categoria": "Diversos/Olho piscando",
+    "nome": "Wink 2",
+    "duracao_s": 0.97,
+    "pico_s": 0.31,
+    "pico_db": -1.1
+  },
+  {
+    "arquivo": "Diversos/Olho piscando/Wink 3.mp3",
+    "categoria": "Diversos/Olho piscando",
+    "nome": "Wink 3",
+    "duracao_s": 0.76,
+    "pico_s": 0.03,
+    "pico_db": -1.4
+  },
+  {
+    "arquivo": "Diversos/Olho piscando/Wink 4.mp3",
+    "categoria": "Diversos/Olho piscando",
+    "nome": "Wink 4",
+    "duracao_s": 0.97,
+    "pico_s": 0.03,
+    "pico_db": -1.4
+  },
+  {
+    "arquivo": "Diversos/Papel voando/__MACOSX/._Paper-Kite-Flying_6Ext10-2215.wav",
+    "categoria": "Diversos/Papel voando/__MACOSX",
+    "nome": "._Paper-Kite-Flying_6Ext10-2215",
+    "duracao_s": 0,
+    "pico_s": 0,
+    "pico_db": -99
+  },
+  {
+    "arquivo": "Diversos/Papel voando/Paper-Kite-Flying_6Ext10-2215.wav",
+    "categoria": "Diversos/Papel voando",
+    "nome": "Paper-Kite-Flying_6Ext10-2215",
+    "duracao_s": 27.02,
+    "pico_s": 0.93,
+    "pico_db": -1.8
+  },
+  {
+    "arquivo": "Diversos/Paper Crumble.wav",
+    "categoria": "Diversos",
+    "nome": "Paper Crumble",
+    "duracao_s": 3.69,
+    "pico_s": 3.24,
+    "pico_db": -0.1
+  },
+  {
+    "arquivo": "Diversos/Paper Page Flip.wav",
+    "categoria": "Diversos",
+    "nome": "Paper Page Flip",
+    "duracao_s": 2.03,
+    "pico_s": 0.56,
+    "pico_db": -0.7
+  },
+  {
+    "arquivo": "Diversos/Paper.wav",
+    "categoria": "Diversos",
+    "nome": "Paper",
+    "duracao_s": 0,
+    "pico_s": 0,
+    "pico_db": -99
+  },
+  {
+    "arquivo": "Diversos/Pop.wav",
+    "categoria": "Diversos",
+    "nome": "Pop",
+    "duracao_s": 0.72,
+    "pico_s": 0.09,
+    "pico_db": -1.3
+  },
+  {
+    "arquivo": "Diversos/Radar.mp3",
+    "categoria": "Diversos",
+    "nome": "Radar",
+    "duracao_s": 0,
+    "pico_s": 0,
+    "pico_db": -99
+  },
+  {
+    "arquivo": "Diversos/Rebobinar.mp3",
+    "categoria": "Diversos",
+    "nome": "Rebobinar",
+    "duracao_s": 2.38,
+    "pico_s": 1.05,
+    "pico_db": -3.8
+  },
+  {
+    "arquivo": "Diversos/Success Notification .wav",
+    "categoria": "Diversos",
+    "nome": "Success Notification ",
+    "duracao_s": 2.4,
+    "pico_s": 0,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Diversos/VIRAL SFX DIGITAL TEXT - DATA.mp3",
+    "categoria": "Diversos",
+    "nome": "VIRAL SFX DIGITAL TEXT - DATA",
+    "duracao_s": 0.56,
+    "pico_s": 0.37,
+    "pico_db": -7.4
+  },
+  {
+    "arquivo": "Diversos/Whoosh Pops.wav",
+    "categoria": "Diversos",
+    "nome": "Whoosh Pops",
+    "duracao_s": 1.25,
+    "pico_s": 0.28,
+    "pico_db": -1.4
+  },
+  {
+    "arquivo": "Hits - impacts/Boom 1.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Boom 1",
+    "duracao_s": 6.09,
+    "pico_s": 0.89,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Hits - impacts/Boom 2.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Boom 2",
+    "duracao_s": 6.04,
+    "pico_s": 0.31,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Hits - impacts/Boom 3.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Boom 3",
+    "duracao_s": 7.03,
+    "pico_s": 0.73,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Hits - impacts/Boom 4.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Boom 4",
+    "duracao_s": 8.18,
+    "pico_s": 0.91,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Hits - impacts/Boom 5.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Boom 5",
+    "duracao_s": 7.08,
+    "pico_s": 0.71,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Hits - impacts/Boom 6.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Boom 6",
+    "duracao_s": 6.64,
+    "pico_s": 0.08,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Hits - impacts/Boom 7.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Boom 7",
+    "duracao_s": 7.4,
+    "pico_s": 0.05,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Hits - impacts/Boom 8.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Boom 8",
+    "duracao_s": 7.08,
+    "pico_s": 0.08,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Hits - impacts/Cinematic Boom.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Cinematic Boom",
+    "duracao_s": 5.28,
+    "pico_s": 0.05,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Hits - impacts/Explosion Boom.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Explosion Boom",
+    "duracao_s": 5.33,
+    "pico_s": 0.6,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Hits - impacts/Futuristic Boom.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Futuristic Boom",
+    "duracao_s": 4.76,
+    "pico_s": 0.05,
+    "pico_db": 0.1
+  },
+  {
+    "arquivo": "Hits - impacts/Impact 01.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Impact 01",
+    "duracao_s": 4.35,
+    "pico_s": 0.11,
+    "pico_db": -0.4
+  },
+  {
+    "arquivo": "Hits - impacts/Impact 02.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Impact 02",
+    "duracao_s": 4.42,
+    "pico_s": 0.08,
+    "pico_db": -0.4
+  },
+  {
+    "arquivo": "Hits - impacts/Impact 05.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Impact 05",
+    "duracao_s": 4.59,
+    "pico_s": 0.31,
+    "pico_db": -0.7
+  },
+  {
+    "arquivo": "Hits - impacts/Reverse Boom.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Reverse Boom",
+    "duracao_s": 3.11,
+    "pico_s": 1.8,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Hits - impacts/Reverse Boom.wav",
+    "categoria": "Hits - impacts",
+    "nome": "Reverse Boom",
+    "duracao_s": 3.07,
+    "pico_s": 1.49,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Hits - impacts/Sub Boom.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Sub Boom",
+    "duracao_s": 6.56,
+    "pico_s": 0.18,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Hits - impacts/Sub Swoosh.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Sub Swoosh",
+    "duracao_s": 4.5,
+    "pico_s": 0.44,
+    "pico_db": 0.1
+  },
+  {
+    "arquivo": "Hits - impacts/Trailer Boom.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Trailer Boom",
+    "duracao_s": 5.44,
+    "pico_s": 0.42,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Hits - impacts/Whoosh Boom.mp3",
+    "categoria": "Hits - impacts",
+    "nome": "Whoosh Boom",
+    "duracao_s": 5.46,
+    "pico_s": 1.25,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Risers/Acute Whoosh.mp3",
+    "categoria": "Risers",
+    "nome": "Acute Whoosh",
+    "duracao_s": 1.88,
+    "pico_s": 1.86,
+    "pico_db": 0.3
+  },
+  {
+    "arquivo": "Risers/Breath Riser 1.mp3",
+    "categoria": "Risers",
+    "nome": "Breath Riser 1",
+    "duracao_s": 10.19,
+    "pico_s": 4.02,
+    "pico_db": -0.6
+  },
+  {
+    "arquivo": "Risers/Breath Riser 2.mp3",
+    "categoria": "Risers",
+    "nome": "Breath Riser 2",
+    "duracao_s": 9.22,
+    "pico_s": 3.11,
+    "pico_db": -0.1
+  },
+  {
+    "arquivo": "Risers/China riser.wav",
+    "categoria": "Risers",
+    "nome": "China riser",
+    "duracao_s": 1.67,
+    "pico_s": 1.54,
+    "pico_db": -2.6
+  },
+  {
+    "arquivo": "Risers/Cinematic Riser Abrupt Stop.wav",
+    "categoria": "Risers",
+    "nome": "Cinematic Riser Abrupt Stop",
+    "duracao_s": 5.96,
+    "pico_s": 3.99,
+    "pico_db": -0.7
+  },
+  {
+    "arquivo": "Risers/Cymbal Riser.wav",
+    "categoria": "Risers",
+    "nome": "Cymbal Riser",
+    "duracao_s": 4.64,
+    "pico_s": 3.84,
+    "pico_db": -1.5
+  },
+  {
+    "arquivo": "Risers/Dark Riser 1.mp3",
+    "categoria": "Risers",
+    "nome": "Dark Riser 1",
+    "duracao_s": 0,
+    "pico_s": 0,
+    "pico_db": -99
+  },
+  {
+    "arquivo": "Risers/Dark Riser 2.mp3",
+    "categoria": "Risers",
+    "nome": "Dark Riser 2",
+    "duracao_s": 0,
+    "pico_s": 0,
+    "pico_db": -99
+  },
+  {
+    "arquivo": "Risers/Deep Riser.wav",
+    "categoria": "Risers",
+    "nome": "Deep Riser",
+    "duracao_s": 5.75,
+    "pico_s": 5.63,
+    "pico_db": -2.5
+  },
+  {
+    "arquivo": "Risers/Epic movie riser.wav",
+    "categoria": "Risers",
+    "nome": "Epic movie riser",
+    "duracao_s": 7,
+    "pico_s": 4.18,
+    "pico_db": -2
+  },
+  {
+    "arquivo": "Risers/Fast Metal Slice.mp3",
+    "categoria": "Risers",
+    "nome": "Fast Metal Slice",
+    "duracao_s": 1.99,
+    "pico_s": 1.01,
+    "pico_db": -3.9
+  },
+  {
+    "arquivo": "Risers/Horror riser.wav",
+    "categoria": "Risers",
+    "nome": "Horror riser",
+    "duracao_s": 4.6,
+    "pico_s": 3.67,
+    "pico_db": -1.5
+  },
+  {
+    "arquivo": "Risers/Medium riser.wav",
+    "categoria": "Risers",
+    "nome": "Medium riser",
+    "duracao_s": 3.8,
+    "pico_s": 2.99,
+    "pico_db": -3.9
+  },
+  {
+    "arquivo": "Risers/Mountain Audio - Dark Guitar Riser.wav",
+    "categoria": "Risers",
+    "nome": "Mountain Audio - Dark Guitar Riser",
+    "duracao_s": 12,
+    "pico_s": 4.55,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Risers/Mountain Audio - Short Synthesized Riser 4.mp3",
+    "categoria": "Risers",
+    "nome": "Mountain Audio - Short Synthesized Riser 4",
+    "duracao_s": 8.06,
+    "pico_s": 1.99,
+    "pico_db": -1.4
+  },
+  {
+    "arquivo": "Risers/punch riser.wav",
+    "categoria": "Risers",
+    "nome": "punch riser",
+    "duracao_s": 5.77,
+    "pico_s": 2.65,
+    "pico_db": -1.6
+  },
+  {
+    "arquivo": "Risers/Reverse Bell 1.wav",
+    "categoria": "Risers",
+    "nome": "Reverse Bell 1",
+    "duracao_s": 3.01,
+    "pico_s": 2.97,
+    "pico_db": -1.5
+  },
+  {
+    "arquivo": "Risers/Reverse Shine.wav",
+    "categoria": "Risers",
+    "nome": "Reverse Shine",
+    "duracao_s": 4.52,
+    "pico_s": 4.46,
+    "pico_db": -0.9
+  },
+  {
+    "arquivo": "Risers/Reversed Shine.wav",
+    "categoria": "Risers",
+    "nome": "Reversed Shine",
+    "duracao_s": 5.33,
+    "pico_s": 5.2,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Risers/Riser 1.wav",
+    "categoria": "Risers",
+    "nome": "Riser 1",
+    "duracao_s": 4.26,
+    "pico_s": 4.18,
+    "pico_db": -2.4
+  },
+  {
+    "arquivo": "Risers/Riser 2.mp3",
+    "categoria": "Risers",
+    "nome": "Riser 2",
+    "duracao_s": 3.73,
+    "pico_s": 3.38,
+    "pico_db": -0.4
+  },
+  {
+    "arquivo": "Risers/Riser.wav",
+    "categoria": "Risers",
+    "nome": "Riser",
+    "duracao_s": 6.01,
+    "pico_s": 2.97,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Risers/Sharp Detail Riser.mp3",
+    "categoria": "Risers",
+    "nome": "Sharp Detail Riser",
+    "duracao_s": 0.97,
+    "pico_s": 0.82,
+    "pico_db": -4.6
+  },
+  {
+    "arquivo": "Risers/Sharp Knife Reverse.wav",
+    "categoria": "Risers",
+    "nome": "Sharp Knife Reverse",
+    "duracao_s": 4.06,
+    "pico_s": 1.11,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Risers/Silver Sliced Riser.wav",
+    "categoria": "Risers",
+    "nome": "Silver Sliced Riser",
+    "duracao_s": 2.39,
+    "pico_s": 1.86,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Risers/Transition Riser Sweep.wav",
+    "categoria": "Risers",
+    "nome": "Transition Riser Sweep",
+    "duracao_s": 5.25,
+    "pico_s": 2.23,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Risers/Tremolo riser.wav",
+    "categoria": "Risers",
+    "nome": "Tremolo riser",
+    "duracao_s": 6.75,
+    "pico_s": 3.24,
+    "pico_db": -11.9
+  },
+  {
+    "arquivo": "Risers/Woosh riser.wav",
+    "categoria": "Risers",
+    "nome": "Woosh riser",
+    "duracao_s": 4.78,
+    "pico_s": 4.52,
+    "pico_db": -1.9
+  },
+  {
+    "arquivo": "SFX Memes/Bob esponja .mp3",
+    "categoria": "SFX Memes",
+    "nome": "Bob esponja ",
+    "duracao_s": 3.66,
+    "pico_s": 0.18,
+    "pico_db": -0.4
+  },
+  {
+    "arquivo": "SFX Memes/bonk.mp3",
+    "categoria": "SFX Memes",
+    "nome": "bonk",
+    "duracao_s": 1.02,
+    "pico_s": 0.37,
+    "pico_db": -0.5
+  },
+  {
+    "arquivo": "SFX Memes/boom.mp3",
+    "categoria": "SFX Memes",
+    "nome": "boom",
+    "duracao_s": 1.76,
+    "pico_s": 0.5,
+    "pico_db": -0.7
+  },
+  {
+    "arquivo": "SFX Memes/bruh.mp3",
+    "categoria": "SFX Memes",
+    "nome": "bruh",
+    "duracao_s": 0.87,
+    "pico_s": 0.37,
+    "pico_db": -6.5
+  },
+  {
+    "arquivo": "SFX Memes/correto.mp3",
+    "categoria": "SFX Memes",
+    "nome": "correto",
+    "duracao_s": 1.55,
+    "pico_s": 0.31,
+    "pico_db": -11.4
+  },
+  {
+    "arquivo": "SFX Memes/DBZ punch.mp3",
+    "categoria": "SFX Memes",
+    "nome": "DBZ punch",
+    "duracao_s": 1.52,
+    "pico_s": 0.34,
+    "pico_db": -10.3
+  },
+  {
+    "arquivo": "SFX Memes/DBZ teleport.mp3",
+    "categoria": "SFX Memes",
+    "nome": "DBZ teleport",
+    "duracao_s": 1.34,
+    "pico_s": 0.37,
+    "pico_db": -12.1
+  },
+  {
+    "arquivo": "SFX Memes/errado.mp3",
+    "categoria": "SFX Memes",
+    "nome": "errado",
+    "duracao_s": 1.44,
+    "pico_s": 0.39,
+    "pico_db": -8.7
+  },
+  {
+    "arquivo": "SFX Memes/FAAAH 1.mp3",
+    "categoria": "SFX Memes",
+    "nome": "FAAAH 1",
+    "duracao_s": 2.59,
+    "pico_s": 0.39,
+    "pico_db": -9.7
+  },
+  {
+    "arquivo": "SFX Memes/FAAH 2.mp3",
+    "categoria": "SFX Memes",
+    "nome": "FAAH 2",
+    "duracao_s": 2.07,
+    "pico_s": 0.29,
+    "pico_db": -3.9
+  },
+  {
+    "arquivo": "SFX Memes/FAAH 3.mp3",
+    "categoria": "SFX Memes",
+    "nome": "FAAH 3",
+    "duracao_s": 3.04,
+    "pico_s": 0.57,
+    "pico_db": -3.2
+  },
+  {
+    "arquivo": "SFX Memes/FAAH 4.mp3",
+    "categoria": "SFX Memes",
+    "nome": "FAAH 4",
+    "duracao_s": 1.34,
+    "pico_s": 0.34,
+    "pico_db": -3.4
+  },
+  {
+    "arquivo": "SFX Memes/FAAH 5.mp3",
+    "categoria": "SFX Memes",
+    "nome": "FAAH 5",
+    "duracao_s": 1.99,
+    "pico_s": 0.44,
+    "pico_db": -3.7
+  },
+  {
+    "arquivo": "SFX Memes/galinha gritando.mp3",
+    "categoria": "SFX Memes",
+    "nome": "galinha gritando",
+    "duracao_s": 6.07,
+    "pico_s": 3.06,
+    "pico_db": -6.5
+  },
+  {
+    "arquivo": "SFX Memes/get out.mp3",
+    "categoria": "SFX Memes",
+    "nome": "get out",
+    "duracao_s": 1.08,
+    "pico_s": 0.1,
+    "pico_db": -4.2
+  },
+  {
+    "arquivo": "SFX Memes/godzila.mp3",
+    "categoria": "SFX Memes",
+    "nome": "godzila",
+    "duracao_s": 3.04,
+    "pico_s": 0.86,
+    "pico_db": -4.7
+  },
+  {
+    "arquivo": "SFX Memes/grito_1.mp3",
+    "categoria": "SFX Memes",
+    "nome": "grito_1",
+    "duracao_s": 1.52,
+    "pico_s": 0.39,
+    "pico_db": -11.7
+  },
+  {
+    "arquivo": "SFX Memes/grito.mp3",
+    "categoria": "SFX Memes",
+    "nome": "grito",
+    "duracao_s": 6.72,
+    "pico_s": 0.65,
+    "pico_db": -17
+  },
+  {
+    "arquivo": "SFX Memes/helicopter.mp3",
+    "categoria": "SFX Memes",
+    "nome": "helicopter",
+    "duracao_s": 3.9,
+    "pico_s": 2.17,
+    "pico_db": -11
+  },
+  {
+    "arquivo": "SFX Memes/minecraft cave.mp3",
+    "categoria": "SFX Memes",
+    "nome": "minecraft cave",
+    "duracao_s": 3.06,
+    "pico_s": 0.29,
+    "pico_db": -5.5
+  },
+  {
+    "arquivo": "SFX Memes/minecraft damage.mp3",
+    "categoria": "SFX Memes",
+    "nome": "minecraft damage",
+    "duracao_s": 0.79,
+    "pico_s": 0.31,
+    "pico_db": -6.3
+  },
+  {
+    "arquivo": "SFX Memes/oh my god.mp3",
+    "categoria": "SFX Memes",
+    "nome": "oh my god",
+    "duracao_s": 1.94,
+    "pico_s": 0.97,
+    "pico_db": -0.2
+  },
+  {
+    "arquivo": "SFX Memes/oi oi oi ei.mp3",
+    "categoria": "SFX Memes",
+    "nome": "oi oi oi ei",
+    "duracao_s": 5.18,
+    "pico_s": 2.61,
+    "pico_db": -4.5
+  },
+  {
+    "arquivo": "SFX Memes/piano.mp3",
+    "categoria": "SFX Memes",
+    "nome": "piano",
+    "duracao_s": 2.36,
+    "pico_s": 1.18,
+    "pico_db": -4.7
+  },
+  {
+    "arquivo": "SFX Memes/Piscada.mp3",
+    "categoria": "SFX Memes",
+    "nome": "Piscada",
+    "duracao_s": 0.63,
+    "pico_s": 0.13,
+    "pico_db": -9.5
+  },
+  {
+    "arquivo": "SFX Memes/plankton aaah.mp3",
+    "categoria": "SFX Memes",
+    "nome": "plankton aaah",
+    "duracao_s": 5.18,
+    "pico_s": 5.15,
+    "pico_db": -9.7
+  },
+  {
+    "arquivo": "SFX Memes/pokemon .mp3",
+    "categoria": "SFX Memes",
+    "nome": "pokemon ",
+    "duracao_s": 0.66,
+    "pico_s": 0.24,
+    "pico_db": -7.2
+  },
+  {
+    "arquivo": "SFX Memes/Prato.mp3",
+    "categoria": "SFX Memes",
+    "nome": "Prato",
+    "duracao_s": 3.19,
+    "pico_s": 0.42,
+    "pico_db": -3.9
+  },
+  {
+    "arquivo": "SFX Memes/pum reverb.mp3",
+    "categoria": "SFX Memes",
+    "nome": "pum reverb",
+    "duracao_s": 4.63,
+    "pico_s": 0.42,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "SFX Memes/punch anime 2.mp3",
+    "categoria": "SFX Memes",
+    "nome": "punch anime 2",
+    "duracao_s": 3.4,
+    "pico_s": 0.78,
+    "pico_db": -7.7
+  },
+  {
+    "arquivo": "SFX Memes/punch anime.mp3",
+    "categoria": "SFX Memes",
+    "nome": "punch anime",
+    "duracao_s": 0.87,
+    "pico_s": 0.47,
+    "pico_db": -9.7
+  },
+  {
+    "arquivo": "SFX Memes/raar.mp3",
+    "categoria": "SFX Memes",
+    "nome": "raar",
+    "duracao_s": 1.62,
+    "pico_s": 0.68,
+    "pico_db": -5.1
+  },
+  {
+    "arquivo": "SFX Memes/regular show .mp3",
+    "categoria": "SFX Memes",
+    "nome": "regular show ",
+    "duracao_s": 4.5,
+    "pico_s": 4.26,
+    "pico_db": -2.3
+  },
+  {
+    "arquivo": "SFX Memes/risada do gatinho.mp3",
+    "categoria": "SFX Memes",
+    "nome": "risada do gatinho",
+    "duracao_s": 3.66,
+    "pico_s": 3.11,
+    "pico_db": -4.6
+  },
+  {
+    "arquivo": "SFX Memes/sirene.mp3",
+    "categoria": "SFX Memes",
+    "nome": "sirene",
+    "duracao_s": 6.27,
+    "pico_s": 0.34,
+    "pico_db": -3.6
+  },
+  {
+    "arquivo": "SFX Memes/Slap.mp3",
+    "categoria": "SFX Memes",
+    "nome": "Slap",
+    "duracao_s": 0.87,
+    "pico_s": 0.39,
+    "pico_db": -11.4
+  },
+  {
+    "arquivo": "SFX Memes/Surprise 2.mp3",
+    "categoria": "SFX Memes",
+    "nome": "Surprise 2",
+    "duracao_s": 1.83,
+    "pico_s": 0.76,
+    "pico_db": -8.2
+  },
+  {
+    "arquivo": "SFX Memes/Surprise.mp3",
+    "categoria": "SFX Memes",
+    "nome": "Surprise",
+    "duracao_s": 1.83,
+    "pico_s": 0.68,
+    "pico_db": -10.3
+  },
+  {
+    "arquivo": "SFX Memes/Throw cartoon .mp3",
+    "categoria": "SFX Memes",
+    "nome": "Throw cartoon ",
+    "duracao_s": 1.02,
+    "pico_s": 0.16,
+    "pico_db": -7.7
+  },
+  {
+    "arquivo": "SFX Memes/tiktok core.mp3",
+    "categoria": "SFX Memes",
+    "nome": "tiktok core",
+    "duracao_s": 1.15,
+    "pico_s": 0.26,
+    "pico_db": -4
+  },
+  {
+    "arquivo": "SFX Memes/UAU.mp3",
+    "categoria": "SFX Memes",
+    "nome": "UAU",
+    "duracao_s": 3.48,
+    "pico_s": 0.97,
+    "pico_db": -15.8
+  },
+  {
+    "arquivo": "SFX Memes/ugh.mp3",
+    "categoria": "SFX Memes",
+    "nome": "ugh",
+    "duracao_s": 0.55,
+    "pico_s": 0.18,
+    "pico_db": -10.7
+  },
+  {
+    "arquivo": "SFX Memes/UH.mp3",
+    "categoria": "SFX Memes",
+    "nome": "UH",
+    "duracao_s": 0.84,
+    "pico_s": 0.5,
+    "pico_db": -16.1
+  },
+  {
+    "arquivo": "SFX Memes/violino suspense.mp3",
+    "categoria": "SFX Memes",
+    "nome": "violino suspense",
+    "duracao_s": 3.56,
+    "pico_s": 1.72,
+    "pico_db": -2.8
+  },
+  {
+    "arquivo": "SFX Memes/What.mp3",
+    "categoria": "SFX Memes",
+    "nome": "What",
+    "duracao_s": 1.15,
+    "pico_s": 0.37,
+    "pico_db": -3.6
+  },
+  {
+    "arquivo": "SFX Memes/windows desligando.mp3",
+    "categoria": "SFX Memes",
+    "nome": "windows desligando",
+    "duracao_s": 2.51,
+    "pico_s": 1.12,
+    "pico_db": -11.9
+  },
+  {
+    "arquivo": "SFX Memes/windows error.mp3",
+    "categoria": "SFX Memes",
+    "nome": "windows error",
+    "duracao_s": 1.08,
+    "pico_s": 0.18,
+    "pico_db": -7.9
+  },
+  {
+    "arquivo": "SFX Memes/Yoooo.mp3",
+    "categoria": "SFX Memes",
+    "nome": "Yoooo",
+    "duracao_s": 3.06,
+    "pico_s": 0.6,
+    "pico_db": -7.3
+  },
+  {
+    "arquivo": "Ui/Button game.wav",
+    "categoria": "Ui",
+    "nome": "Button game",
+    "duracao_s": 2.6,
+    "pico_s": 0.17,
+    "pico_db": -2.2
+  },
+  {
+    "arquivo": "Ui/Cancel.wav",
+    "categoria": "Ui",
+    "nome": "Cancel",
+    "duracao_s": 2,
+    "pico_s": 0.09,
+    "pico_db": -1.5
+  },
+  {
+    "arquivo": "Ui/Click  (1).wav",
+    "categoria": "Ui",
+    "nome": "Click  (1)",
+    "duracao_s": 0.84,
+    "pico_s": 0,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Ui/Click  (2).wav",
+    "categoria": "Ui",
+    "nome": "Click  (2)",
+    "duracao_s": 1.22,
+    "pico_s": 0,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Ui/Click  (3).wav",
+    "categoria": "Ui",
+    "nome": "Click  (3)",
+    "duracao_s": 1,
+    "pico_s": 0.09,
+    "pico_db": -7.7
+  },
+  {
+    "arquivo": "Ui/Click  (4).wav",
+    "categoria": "Ui",
+    "nome": "Click  (4)",
+    "duracao_s": 0.96,
+    "pico_s": 0,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Ui/Click  (5).wav",
+    "categoria": "Ui",
+    "nome": "Click  (5)",
+    "duracao_s": 1.16,
+    "pico_s": 0,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Ui/Click digital.mp3",
+    "categoria": "Ui",
+    "nome": "Click digital",
+    "duracao_s": 1.95,
+    "pico_s": 0.05,
+    "pico_db": -5.1
+  },
+  {
+    "arquivo": "Ui/Confirm Entering Blip.wav",
+    "categoria": "Ui",
+    "nome": "Confirm Entering Blip",
+    "duracao_s": 1.32,
+    "pico_s": 0.17,
+    "pico_db": -1.5
+  },
+  {
+    "arquivo": "Ui/Correct  (1).wav",
+    "categoria": "Ui",
+    "nome": "Correct  (1)",
+    "duracao_s": 3.6,
+    "pico_s": 0.09,
+    "pico_db": -5.7
+  },
+  {
+    "arquivo": "Ui/Correct  (2).wav",
+    "categoria": "Ui",
+    "nome": "Correct  (2)",
+    "duracao_s": 3.76,
+    "pico_s": 0.34,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Ui/Correct  (3).wav",
+    "categoria": "Ui",
+    "nome": "Correct  (3)",
+    "duracao_s": 2,
+    "pico_s": 0.09,
+    "pico_db": -4
+  },
+  {
+    "arquivo": "Ui/Correct  (4).wav",
+    "categoria": "Ui",
+    "nome": "Correct  (4)",
+    "duracao_s": 1.8,
+    "pico_s": 0.09,
+    "pico_db": -4
+  },
+  {
+    "arquivo": "Ui/Correct  (5).wav",
+    "categoria": "Ui",
+    "nome": "Correct  (5)",
+    "duracao_s": 2.92,
+    "pico_s": 0,
+    "pico_db": -4
+  },
+  {
+    "arquivo": "Ui/Counting.wav",
+    "categoria": "Ui",
+    "nome": "Counting",
+    "duracao_s": 6.9,
+    "pico_s": 4.18,
+    "pico_db": -9.9
+  },
+  {
+    "arquivo": "Ui/Desativar.wav",
+    "categoria": "Ui",
+    "nome": "Desativar",
+    "duracao_s": 1.93,
+    "pico_s": 0,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Ui/Digital click.wav",
+    "categoria": "Ui",
+    "nome": "Digital click",
+    "duracao_s": 0.89,
+    "pico_s": 0.09,
+    "pico_db": -1.6
+  },
+  {
+    "arquivo": "Ui/Fast Glitch 1.mp3",
+    "categoria": "Ui",
+    "nome": "Fast Glitch 1",
+    "duracao_s": 1.06,
+    "pico_s": 0.46,
+    "pico_db": -5.1
+  },
+  {
+    "arquivo": "Ui/Hologram 1.mp3",
+    "categoria": "Ui",
+    "nome": "Hologram 1",
+    "duracao_s": 4.11,
+    "pico_s": 0.65,
+    "pico_db": -2.8
+  },
+  {
+    "arquivo": "Ui/Hologram 2.mp3",
+    "categoria": "Ui",
+    "nome": "Hologram 2",
+    "duracao_s": 5.15,
+    "pico_s": 0.6,
+    "pico_db": -2.5
+  },
+  {
+    "arquivo": "Ui/Interface.wav",
+    "categoria": "Ui",
+    "nome": "Interface",
+    "duracao_s": 1.86,
+    "pico_s": 1.02,
+    "pico_db": -8.1
+  },
+  {
+    "arquivo": "Ui/Interface2.wav",
+    "categoria": "Ui",
+    "nome": "Interface2",
+    "duracao_s": 3.45,
+    "pico_s": 0.37,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Ui/Little Shine 05.wav",
+    "categoria": "Ui",
+    "nome": "Little Shine 05",
+    "duracao_s": 2.12,
+    "pico_s": 0.09,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Ui/Magic Shine.wav",
+    "categoria": "Ui",
+    "nome": "Magic Shine",
+    "duracao_s": 1.77,
+    "pico_s": 0.19,
+    "pico_db": -5.6
+  },
+  {
+    "arquivo": "Ui/Modern Interface Activate.mp3",
+    "categoria": "Ui",
+    "nome": "Modern Interface Activate",
+    "duracao_s": 2.41,
+    "pico_s": 0.13,
+    "pico_db": -0.1
+  },
+  {
+    "arquivo": "Ui/Mountain Audio - Counter Beeps - Sound (1).mp3",
+    "categoria": "Ui",
+    "nome": "Mountain Audio - Counter Beeps - Sound (1)",
+    "duracao_s": 0.08,
+    "pico_s": 0,
+    "pico_db": -12.6
+  },
+  {
+    "arquivo": "Ui/Negative (1).wav",
+    "categoria": "Ui",
+    "nome": "Negative (1)",
+    "duracao_s": 1.8,
+    "pico_s": 0,
+    "pico_db": -5
+  },
+  {
+    "arquivo": "Ui/Negative (2).wav",
+    "categoria": "Ui",
+    "nome": "Negative (2)",
+    "duracao_s": 1.64,
+    "pico_s": 0,
+    "pico_db": -4.7
+  },
+  {
+    "arquivo": "Ui/Negative (3).wav",
+    "categoria": "Ui",
+    "nome": "Negative (3)",
+    "duracao_s": 1.72,
+    "pico_s": 0.19,
+    "pico_db": -8.4
+  },
+  {
+    "arquivo": "Ui/Negative (4).wav",
+    "categoria": "Ui",
+    "nome": "Negative (4)",
+    "duracao_s": 2.24,
+    "pico_s": 0.09,
+    "pico_db": -6.7
+  },
+  {
+    "arquivo": "Ui/Negative (5).wav",
+    "categoria": "Ui",
+    "nome": "Negative (5)",
+    "duracao_s": 0.6,
+    "pico_s": 0.17,
+    "pico_db": -1.9
+  },
+  {
+    "arquivo": "Ui/Notification Glitch.wav",
+    "categoria": "Ui",
+    "nome": "Notification Glitch",
+    "duracao_s": 1.3,
+    "pico_s": 0.09,
+    "pico_db": -13.5
+  },
+  {
+    "arquivo": "Ui/Pop up 2.wav",
+    "categoria": "Ui",
+    "nome": "Pop up 2",
+    "duracao_s": 1.74,
+    "pico_s": 0.28,
+    "pico_db": -1.8
+  },
+  {
+    "arquivo": "Ui/Pop up.wav",
+    "categoria": "Ui",
+    "nome": "Pop up",
+    "duracao_s": 2.2,
+    "pico_s": 0.93,
+    "pico_db": -14.1
+  },
+  {
+    "arquivo": "Ui/Pop-up (1).wav",
+    "categoria": "Ui",
+    "nome": "Pop-up (1)",
+    "duracao_s": 1.56,
+    "pico_s": 0.37,
+    "pico_db": -5.2
+  },
+  {
+    "arquivo": "Ui/Pop-up (2).wav",
+    "categoria": "Ui",
+    "nome": "Pop-up (2)",
+    "duracao_s": 1.84,
+    "pico_s": 0,
+    "pico_db": -0.1
+  },
+  {
+    "arquivo": "Ui/Pop-up (3).wav",
+    "categoria": "Ui",
+    "nome": "Pop-up (3)",
+    "duracao_s": 1.88,
+    "pico_s": 0,
+    "pico_db": -0.2
+  },
+  {
+    "arquivo": "Ui/Pop-up (4).wav",
+    "categoria": "Ui",
+    "nome": "Pop-up (4)",
+    "duracao_s": 1.44,
+    "pico_s": 0,
+    "pico_db": -0.2
+  },
+  {
+    "arquivo": "Ui/Pop-up (5).wav",
+    "categoria": "Ui",
+    "nome": "Pop-up (5)",
+    "duracao_s": 2.6,
+    "pico_s": 0,
+    "pico_db": -0.1
+  },
+  {
+    "arquivo": "Ui/pop-up.mp3",
+    "categoria": "Ui",
+    "nome": "pop-up",
+    "duracao_s": 1.25,
+    "pico_s": 0.11,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Ui/Pure Gold Shining.wav",
+    "categoria": "Ui",
+    "nome": "Pure Gold Shining",
+    "duracao_s": 2.22,
+    "pico_s": 0.09,
+    "pico_db": -2.6
+  },
+  {
+    "arquivo": "Ui/Right.mp3",
+    "categoria": "Ui",
+    "nome": "Right",
+    "duracao_s": 4.95,
+    "pico_s": 0.19,
+    "pico_db": -8
+  },
+  {
+    "arquivo": "Ui/RISE_Digital_Fear.wav",
+    "categoria": "Ui",
+    "nome": "RISE_Digital_Fear",
+    "duracao_s": 12.82,
+    "pico_s": 5.29,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Ui/Sci Fi UI Sounds.mp3",
+    "categoria": "Ui",
+    "nome": "Sci Fi UI Sounds",
+    "duracao_s": 32.14,
+    "pico_s": 6.22,
+    "pico_db": 0.9
+  },
+  {
+    "arquivo": "Ui/Select.wav",
+    "categoria": "Ui",
+    "nome": "Select",
+    "duracao_s": 0.6,
+    "pico_s": 0,
+    "pico_db": -2
+  },
+  {
+    "arquivo": "Ui/Spacey zing.wav",
+    "categoria": "Ui",
+    "nome": "Spacey zing",
+    "duracao_s": 5.47,
+    "pico_s": 0.68,
+    "pico_db": -0.8
+  },
+  {
+    "arquivo": "Ui/Tech Message.mp3",
+    "categoria": "Ui",
+    "nome": "Tech Message",
+    "duracao_s": 3.5,
+    "pico_s": 0.05,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Ui/Tech Message.wav",
+    "categoria": "Ui",
+    "nome": "Tech Message",
+    "duracao_s": 3.46,
+    "pico_s": 0,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Ui/Type iphone 2.mp3",
+    "categoria": "Ui",
+    "nome": "Type iphone 2",
+    "duracao_s": 0.15,
+    "pico_s": 0.05,
+    "pico_db": -11.8
+  },
+  {
+    "arquivo": "Ui/Type iphone.mp3",
+    "categoria": "Ui",
+    "nome": "Type iphone",
+    "duracao_s": 1.3,
+    "pico_s": 0.48,
+    "pico_db": -12
+  },
+  {
+    "arquivo": "Ui/UI - Digital Whoosh.wav",
+    "categoria": "Ui",
+    "nome": "UI - Digital Whoosh",
+    "duracao_s": 0.66,
+    "pico_s": 0.6,
+    "pico_db": -2.5
+  },
+  {
+    "arquivo": "Ui/Ui click.wav",
+    "categoria": "Ui",
+    "nome": "Ui click",
+    "duracao_s": 0.91,
+    "pico_s": 0.09,
+    "pico_db": -2.3
+  },
+  {
+    "arquivo": "Ui/Ui confirm.wav",
+    "categoria": "Ui",
+    "nome": "Ui confirm",
+    "duracao_s": 0.82,
+    "pico_s": 0.17,
+    "pico_db": -3
+  },
+  {
+    "arquivo": "Ui/Ui open.wav",
+    "categoria": "Ui",
+    "nome": "Ui open",
+    "duracao_s": 0.7,
+    "pico_s": 0.09,
+    "pico_db": -6.6
+  },
+  {
+    "arquivo": "Ui/UI open(1).wav",
+    "categoria": "Ui",
+    "nome": "UI open(1)",
+    "duracao_s": 1.61,
+    "pico_s": 0.51,
+    "pico_db": -2.5
+  },
+  {
+    "arquivo": "Wooshes/Acute Whoosh 2.mp3",
+    "categoria": "Wooshes",
+    "nome": "Acute Whoosh 2",
+    "duracao_s": 3.25,
+    "pico_s": 0.24,
+    "pico_db": -0.5
+  },
+  {
+    "arquivo": "Wooshes/best Whoosh 2.mpeg",
+    "categoria": "Wooshes",
+    "nome": "best Whoosh 2",
+    "duracao_s": 2.82,
+    "pico_s": 0.76,
+    "pico_db": -0.3
+  },
+  {
+    "arquivo": "Wooshes/Best Whoosh.wav",
+    "categoria": "Wooshes",
+    "nome": "Best Whoosh",
+    "duracao_s": 1.33,
+    "pico_s": 0.46,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Wooshes/Cymbal Metallic.wav",
+    "categoria": "Wooshes",
+    "nome": "Cymbal Metallic",
+    "duracao_s": 5.47,
+    "pico_s": 1.58,
+    "pico_db": -5.7
+  },
+  {
+    "arquivo": "Wooshes/Deep Sub Whoosh.wav",
+    "categoria": "Wooshes",
+    "nome": "Deep Sub Whoosh",
+    "duracao_s": 6.87,
+    "pico_s": 1.58,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Wooshes/Deep.wav",
+    "categoria": "Wooshes",
+    "nome": "Deep",
+    "duracao_s": 1.32,
+    "pico_s": 0.65,
+    "pico_db": -4.2
+  },
+  {
+    "arquivo": "Wooshes/Epic Woosh 1.wav",
+    "categoria": "Wooshes",
+    "nome": "Epic Woosh 1",
+    "duracao_s": 2.73,
+    "pico_s": 0.19,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Wooshes/Epic Woosh 2.wav",
+    "categoria": "Wooshes",
+    "nome": "Epic Woosh 2",
+    "duracao_s": 2.44,
+    "pico_s": 0.28,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Wooshes/Epic Woosh 3.wav",
+    "categoria": "Wooshes",
+    "nome": "Epic Woosh 3",
+    "duracao_s": 2.87,
+    "pico_s": 0.19,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Wooshes/Fast deep.wav",
+    "categoria": "Wooshes",
+    "nome": "Fast deep",
+    "duracao_s": 1.6,
+    "pico_s": 1.02,
+    "pico_db": -0.5
+  },
+  {
+    "arquivo": "Wooshes/Fast Swoosh 3.wav",
+    "categoria": "Wooshes",
+    "nome": "Fast Swoosh 3",
+    "duracao_s": 1.4,
+    "pico_s": 0.19,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Wooshes/Fast Swoosh 7.wav",
+    "categoria": "Wooshes",
+    "nome": "Fast Swoosh 7",
+    "duracao_s": 1.68,
+    "pico_s": 0.19,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Wooshes/Fire Flare.wav",
+    "categoria": "Wooshes",
+    "nome": "Fire Flare",
+    "duracao_s": 3.41,
+    "pico_s": 2.14,
+    "pico_db": -0.2
+  },
+  {
+    "arquivo": "Wooshes/Fireball 01 Whoosh.mp3",
+    "categoria": "Wooshes",
+    "nome": "Fireball 01 Whoosh",
+    "duracao_s": 1.09,
+    "pico_s": 0.24,
+    "pico_db": -3.8
+  },
+  {
+    "arquivo": "Wooshes/Fireball 02 Explosion.mp3",
+    "categoria": "Wooshes",
+    "nome": "Fireball 02 Explosion",
+    "duracao_s": 1.65,
+    "pico_s": 0.16,
+    "pico_db": -3.9
+  },
+  {
+    "arquivo": "Wooshes/Gears 1.wav",
+    "categoria": "Wooshes",
+    "nome": "Gears 1",
+    "duracao_s": 0,
+    "pico_s": 0,
+    "pico_db": -99
+  },
+  {
+    "arquivo": "Wooshes/Giro whoosh.wav",
+    "categoria": "Wooshes",
+    "nome": "Giro whoosh",
+    "duracao_s": 2.09,
+    "pico_s": 0.37,
+    "pico_db": -3
+  },
+  {
+    "arquivo": "Wooshes/Giro.wav",
+    "categoria": "Wooshes",
+    "nome": "Giro",
+    "duracao_s": 2.06,
+    "pico_s": 0.37,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Wooshes/Low Sub Whoosh Effect.mp3",
+    "categoria": "Wooshes",
+    "nome": "Low Sub Whoosh Effect",
+    "duracao_s": 6.19,
+    "pico_s": 1.04,
+    "pico_db": -1
+  },
+  {
+    "arquivo": "Wooshes/Mid deep.wav",
+    "categoria": "Wooshes",
+    "nome": "Mid deep",
+    "duracao_s": 3.1,
+    "pico_s": 1.19,
+    "pico_db": -0.5
+  },
+  {
+    "arquivo": "Wooshes/Normal Deep.wav",
+    "categoria": "Wooshes",
+    "nome": "Normal Deep",
+    "duracao_s": 1.6,
+    "pico_s": 0.43,
+    "pico_db": -0.5
+  },
+  {
+    "arquivo": "Wooshes/Pulsing Whoosh 1.mp3",
+    "categoria": "Wooshes",
+    "nome": "Pulsing Whoosh 1",
+    "duracao_s": 5.04,
+    "pico_s": 0.29,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Wooshes/Pulsing Whoosh 1.wav",
+    "categoria": "Wooshes",
+    "nome": "Pulsing Whoosh 1",
+    "duracao_s": 4.99,
+    "pico_s": 0.28,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Wooshes/Pulsing Whoosh 2.mp3",
+    "categoria": "Wooshes",
+    "nome": "Pulsing Whoosh 2",
+    "duracao_s": 4.47,
+    "pico_s": 0.34,
+    "pico_db": -0.1
+  },
+  {
+    "arquivo": "Wooshes/Pulsing Whoosh 2.wav",
+    "categoria": "Wooshes",
+    "nome": "Pulsing Whoosh 2",
+    "duracao_s": 4.41,
+    "pico_s": 0.28,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Wooshes/Pulsing Whoosh 3.wav",
+    "categoria": "Wooshes",
+    "nome": "Pulsing Whoosh 3",
+    "duracao_s": 4.01,
+    "pico_s": 0.19,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Wooshes/Pulsing Whoosh 4.wav",
+    "categoria": "Wooshes",
+    "nome": "Pulsing Whoosh 4",
+    "duracao_s": 4.66,
+    "pico_s": 0.19,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Wooshes/Reverse Whoosh 1.mp3",
+    "categoria": "Wooshes",
+    "nome": "Reverse Whoosh 1",
+    "duracao_s": 3.06,
+    "pico_s": 1.67,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Wooshes/Reverse Whoosh 2.wav",
+    "categoria": "Wooshes",
+    "nome": "Reverse Whoosh 2",
+    "duracao_s": 4.25,
+    "pico_s": 2.41,
+    "pico_db": 0
+  },
+  {
+    "arquivo": "Wooshes/Whoosh 03.wav",
+    "categoria": "Wooshes",
+    "nome": "Whoosh 03",
+    "duracao_s": 1.92,
+    "pico_s": 0.65,
+    "pico_db": -0.3
+  },
+  {
+    "arquivo": "Wooshes/Whoosh 04.wav",
+    "categoria": "Wooshes",
+    "nome": "Whoosh 04",
+    "duracao_s": 2.79,
+    "pico_s": 0.74,
+    "pico_db": -2.7
+  },
+  {
+    "arquivo": "Wooshes/Whoosh 07.mp3",
+    "categoria": "Wooshes",
+    "nome": "Whoosh 07",
+    "duracao_s": 2.56,
+    "pico_s": 0.91,
+    "pico_db": -0.2
+  },
+  {
+    "arquivo": "Wooshes/Whoosh 2.wav",
+    "categoria": "Wooshes",
+    "nome": "Whoosh 2",
+    "duracao_s": 2.39,
+    "pico_s": 0.93,
+    "pico_db": -1.5
+  },
+  {
+    "arquivo": "Wooshes/Whoosh deep impact.mp3",
+    "categoria": "Wooshes",
+    "nome": "Whoosh deep impact",
+    "duracao_s": 4.08,
+    "pico_s": 0.55,
+    "pico_db": -0.4
+  },
+  {
+    "arquivo": "Wooshes/Whoosh long.wav",
+    "categoria": "Wooshes",
+    "nome": "Whoosh long",
+    "duracao_s": 5.16,
+    "pico_s": 0.77,
+    "pico_db": -0.2
+  },
+  {
+    "arquivo": "Wooshes/Whoosh Metallic.wav",
+    "categoria": "Wooshes",
+    "nome": "Whoosh Metallic",
+    "duracao_s": 5.75,
+    "pico_s": 1.49,
+    "pico_db": -3.9
+  },
+  {
+    "arquivo": "Wooshes/Woosh Standard.mp3",
+    "categoria": "Wooshes",
+    "nome": "Woosh Standard",
+    "duracao_s": 3.77,
+    "pico_s": 0.86,
+    "pico_db": -0.2
+  }
+]
