@@ -1,0 +1,287 @@
+{
+ "canal": "lendas",
+ "titulo": "Na minha cidade, toda sexta a gente deixa um prato na porteira",
+ "voz": "pm_alex",
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, toda sexta-feira a gente deixa um prato de comida na porteira.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "vazia": true
+    }
+   },
+   "destaques": [
+    "prato"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quem esquece, escuta passos no telhado a noite inteira.",
+   "cena": {
+    "tipo": "telhado"
+   },
+   "destaques": [
+    "telhado"
+   ]
+  },
+  {
+   "fala": "Ninguém sabe pra quem é. Só sabe que de manhã o prato tá vazio.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "vazia": true
+    }
+   },
+   "destaques": [
+    "vazio"
+   ]
+  },
+  {
+   "fala": "Lá em casa, quem levava o prato era o meu avô.",
+   "cena": {
+    "tipo": "avo"
+   }
+  },
+  {
+   "fala": "Toda sexta, sem falhar. Até com chuva.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   }
+  },
+  {
+   "fala": "Eu achava bobagem. Coisa de gente antiga.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   }
+  },
+  {
+   "fala": "Até que o vô ficou doente e não conseguiu mais levantar da cama.",
+   "cena": {
+    "tipo": "avo"
+   }
+  },
+  {
+   "fala": "E a minha mãe decidiu: esse ano ninguém leva nada. Isso é crendice.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "crendice"
+   ]
+  },
+  {
+   "fala": "Naquela sexta, ninguém levou o prato.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "ninguém"
+   ]
+  },
+  {
+   "fala": "Meia-noite. Os passos começaram no telhado.",
+   "cena": {
+    "tipo": "telhado"
+   },
+   "destaques": [
+    "passos"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.6,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "Um. Dois. Três. E pararam bem em cima do quarto do vô.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "vô"
+   ]
+  },
+  {
+   "fala": "Eu peguei o prato da janta e corri pra porteira, no escuro.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "determinado",
+     "lanterna": true
+    }
+   },
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quando cheguei, tinha alguém sentado no mourão.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "alguém"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "Magro. Comprido. Esperando.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1.15,
+     "ate": 1.3
+    }
+   }
+  },
+  {
+   "fala": "Eu deixei o prato no chão e fechei os olhos.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   }
+  },
+  {
+   "fala": "Quando abri, o prato tava vazio. E ele tinha sumido.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "vazia": true
+    }
+   },
+   "destaques": [
+    "vazio"
+   ]
+  },
+  {
+   "fala": "Voltei pra casa correndo. Os passos tinham parado.",
+   "cena": {
+    "tipo": "casa"
+   }
+  },
+  {
+   "fala": "De manhã, o vô tava sentado na mesa. Melhor. Comendo.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "melhor"
+   ]
+  },
+  {
+   "fala": "Ele olhou pra mim e disse: eu sei que foi você.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "você"
+   ]
+  },
+  {
+   "fala": "E me contou de quem era a comida.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   }
+  },
+  {
+   "fala": "Não era pra assombração. Era pra quem segura a assombração longe da nossa casa.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "vulto": true
+    }
+   },
+   "destaques": [
+    "segura"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "Na minha cidade, tem quem passe a noite na porteira pra gente dormir em paz.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "vazia": true
+    }
+   },
+   "destaques": [
+    "porteira"
+   ]
+  },
+  {
+   "fala": "Comenta qual regra estranha tem na sua cidade.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "normal"
+    }
+   }
+  }
+ ],
+ "fim": {
+  "titulo": "SUA CIDADE?",
+  "sub": "comenta a regra"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, toda sexta a gente deixa um prato na porteira 😨 #shorts",
+  "youtube_titulo": "Na minha cidade, toda sexta a gente deixa um prato na porteira",
+  "tiktok": "Na minha cidade, toda sexta a gente deixa um prato na porteira... 😨 #naminhacidade #historiasdeterror #lendas",
+  "descricao": "Na minha cidade, toda sexta-feira a gente deixa um prato de comida na porteira. Quem esquece, escuta passos no telhado.\n\nSegue o canal: histórias do interior do Brasil, contadas do jeito que dá medo.",
+  "tags": [
+   "na minha cidade",
+   "histórias de terror",
+   "lendas brasileiras",
+   "folclore",
+   "terror",
+   "lendas do brasil"
+  ]
+ }
+}

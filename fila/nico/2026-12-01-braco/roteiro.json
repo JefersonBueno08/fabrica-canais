@@ -1,0 +1,770 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "titulo": "Na minha cidade, toda parcela fica no braço",
+ "voz": "pm_santa",
+ "velocidade": 1.18,
+ "formatos": [
+  "9x16"
+ ],
+ "aviso": false,
+ "musicaVol": 0.14,
+ "trechos": [
+  {
+   "fala": "Na minha cidade, toda compra parcelada fica escrita no braço.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "braco",
+      "x": 540,
+      "y": 640,
+      "marcas": [
+       "3x",
+       "10x",
+       "12x"
+      ]
+     }
+    ],
+    "texto": {
+     "pre": "Na minha cidade…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "braço"
+   ]
+  },
+  {
+   "fala": "E só some quando você paga a última parcela.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "braco",
+      "x": 540,
+      "y": 640,
+      "marcas": [
+       "3x",
+       "10x"
+      ]
+     }
+    ]
+   },
+   "destaques": [
+    "última"
+   ]
+  },
+  {
+   "fala": "O tênis do Lucas? Dez vezes. Tá no pulso dele até hoje.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 780,
+      "y": 380,
+      "rotulo": "TÊNIS",
+      "valor": "10x",
+      "cor": "verm"
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.6,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Tem gente que anda de manga comprida até no calor.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 300,
+      "camisa": "#3a3d46"
+     },
+     {
+      "el": "tia",
+      "x": 560
+     },
+     {
+      "el": "vo",
+      "x": 820
+     }
+    ]
+   }
+  },
+  {
+   "fala": "E quem não deve nada anda de braço de fora, que nem rei.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true,
+      "camisa": "#5a5d66"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "A minha mãe sempre usou manga comprida.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "mãe"
+   ]
+  },
+  {
+   "fala": "Ela dizia que era frio. Em janeiro.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 400
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "pensa",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "janeiro"
+   ]
+  },
+  {
+   "fala": "Eu tinha vergonha. Achava que ela comprava coisas pra ela, escondido.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Um dia, a professora pediu pra gente desenhar o braço dos pais.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 260
+     },
+     {
+      "el": "nico",
+      "x": 560,
+      "s": 0.7
+     },
+     {
+      "el": "lucas",
+      "x": 820,
+      "s": 0.7
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Todo mundo riu do meu desenho. Um braço todo coberto.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 260,
+      "pose": "feliz",
+      "s": 0.7
+     },
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "s": 0.7
+     },
+     {
+      "el": "tia",
+      "x": 820
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.6,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite, eu perguntei: mãe, o que você compra tanto?",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "pensa",
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 720
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Ela não respondeu. Só mandou eu ir dormir.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Mas eu fiquei acordado. E vi ela dobrando a manga na cozinha.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 700,
+      "luz": true
+     },
+     {
+      "el": "nico",
+      "x": 230,
+      "s": 0.7,
+      "apagado": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O braço dela estava cheio. Até o ombro.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "braco",
+      "x": 540,
+      "y": 560,
+      "marcas": [
+       "12x",
+       "10x",
+       "3x",
+       "6x",
+       "8x",
+       "12x",
+       "5x",
+       "4x",
+       "10x"
+      ]
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cheio"
+   ]
+  },
+  {
+   "fala": "Mochila. Doze vezes.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 330,
+      "rotulo": "MOCHILA",
+      "valor": "12x",
+      "cor": "verm",
+      "w": 460,
+      "h": 170,
+      "tam": 90
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Tênis da escola. Dez vezes.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 330,
+      "rotulo": "TÊNIS DA ESCOLA",
+      "valor": "10x",
+      "cor": "verm",
+      "w": 460,
+      "h": 170,
+      "tam": 90
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O bolo do meu aniversário. Três vezes.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 330,
+      "rotulo": "BOLO DE ANIVERSÁRIO",
+      "valor": "3x",
+      "cor": "verm",
+      "w": 520,
+      "h": 170,
+      "tam": 90
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Não tinha nada dela. Era tudo meu.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "meu"
+   ]
+  },
+  {
+   "fala": "E no meio, uma palavra maior que as outras: juros.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "valor": "JUROS",
+      "cor": "verm",
+      "w": 520,
+      "h": 170,
+      "tam": 110
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.5,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "juros"
+   ]
+  },
+  {
+   "fala": "Cada parcela que atrasava ganhava mais uma linha.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "braco",
+      "x": 540,
+      "y": 560,
+      "marcas": [
+       "+ juros",
+       "+ juros",
+       "+ juros",
+       "+ juros",
+       "+ juros",
+       "+ juros"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fala": "No outro dia, eu fui na loja com o meu cofrinho.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 360,
+      "pose": "pensa",
+      "luz": true
+     },
+     {
+      "el": "pote",
+      "x": 760,
+      "de": 0.08,
+      "ate": 0.08,
+      "rotulo": "COFRINHO",
+      "s": 0.6
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.4,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Perguntei quanto faltava pra apagar o braço da minha mãe.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "s": 0.8
+     },
+     {
+      "el": "pai",
+      "x": 760,
+      "camisa": "#4a4d57"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "O moço fez a conta. Mil e duzentos reais.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FALTA PAGAR",
+      "valor": "R$ 1.200",
+      "cor": "verm",
+      "w": 560,
+      "h": 180,
+      "tam": 96
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.4,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No meu cofrinho tinha trinta e sete.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "COFRINHO",
+      "valor": "R$ 37",
+      "cor": "ouro",
+      "w": 460,
+      "h": 180,
+      "tam": 96
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu voltei chorando. Mas no caminho, eu tive uma ideia.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.9,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "ideia"
+   ]
+  },
+  {
+   "fala": "Eu parei de pedir as coisas parceladas.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "cruzado"
+     },
+     {
+      "el": "mae",
+      "x": 740,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "parei"
+   ]
+  },
+  {
+   "fala": "E a gente começou a juntar antes de comprar. Um pote, em cima da geladeira.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta",
+      "s": 0.8
+     },
+     {
+      "el": "pote",
+      "x": 720,
+      "de": 0.1,
+      "ate": 0.7,
+      "ouro": true,
+      "rotulo": "PRIMEIRO JUNTA"
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.8,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Demorou um ano. A última linha sumiu numa terça-feira.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "braco",
+      "x": 540,
+      "y": 560,
+      "marcas": [],
+      "cor": "ouro"
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.6,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sumiu"
+   ]
+  },
+  {
+   "fala": "E pela primeira vez, a minha mãe foi na feira de manga curta.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 440,
+      "pose": "feliz",
+      "luz": true
+     },
+     {
+      "el": "nico",
+      "x": 760,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Na minha cidade, tem gente que carrega no braço o que deu pra gente.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ],
+    "texto": {
+     "it": "na cidade do Nico"
+    }
+   },
+   "destaques": [
+    "braço"
+   ]
+  },
+  {
+   "fala": "Segue o Nico. Amanhã tem outra história da minha cidade.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.4,
+     "vol": 0.25
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "selo": "NA CIDADE DO NICO",
+  "linhas": [
+   "TODA PARCELA",
+   "*FICA NO BRAÇO*"
+  ],
+  "palco": [
+   {
+    "el": "mae",
+    "x": 420,
+    "luz": true
+   },
+   {
+    "el": "placa",
+    "x": 820,
+    "y": 360,
+    "valor": "12x",
+    "cor": "verm"
+   }
+  ]
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, toda parcela fica escrita no braço 😢 #shorts",
+  "youtube_titulo": "Na minha cidade, toda parcela fica escrita no braço",
+  "tiktok": "Na minha cidade, toda compra parcelada fica escrita no braço 😢 #naminhacidade #historiasanimadas #mae",
+  "descricao": "Na cidade do Nico, toda compra parcelada fica escrita no braço. E só some quando você paga a última parcela.\n\nSegue o canal: toda semana uma história nova da cidade do Nico.",
+  "tags": [
+   "histórias animadas",
+   "na minha cidade",
+   "educação financeira",
+   "mãe",
+   "grana com nico",
+   "parcelas"
+  ]
+ }
+}
