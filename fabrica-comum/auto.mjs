@@ -40,8 +40,8 @@ const EL_KEY = process.env.ELEVENLABS_API_KEY;
 const EL_VOZ = R.voz_id || process.env[`ELEVENLABS_VOICE_${canal.toUpperCase()}`] || process.env.ELEVENLABS_VOICE;
 if (EL_KEY && EL_VOZ && !process.env.SEM_ELEVENLABS && !R.sem_elevenlabs) {
   try {
-    // modelo padrão: Flash v2.5 (metade do crédito por letra do v3, cabe no plano Creator). Só o v3 entende [tags] de emoção.
-    const MODELO = R.modelo_voz || process.env.ELEVENLABS_MODELO || "eleven_flash_v2_5";
+    // modelo padrão: Multilingual v2 (português natural e estável; 1 crédito por letra). Só o v3 entende [tags] de emoção.
+    const MODELO = R.modelo_voz || process.env.ELEVENLABS_MODELO || "eleven_multilingual_v2";
     if (MODELO !== "eleven_v3") R.trechos.forEach((t) => { t.fala = t.fala.replace(/\[[^\]]*\]\s*/g, ""); });
     const sep = " ", texto = R.trechos.map((t) => t.fala).join(sep);
     // créditos: sem saldo → cai na voz grátis só deste vídeo; passou de 80% do mês → grava aviso em fila/aviso-creditos.json
