@@ -23,3 +23,8 @@ Ordem: **regra absurda** → **exemplos** (2 a 4) → **a família** (o personag
 4. Longos (16:9, voz grátis): `"formatos": ["16x9"]` no roteiro e `agendar.json` com `"longo"`. Para voz grátis nos longos ponha `"sem_elevenlabs": true` no roteiro.
 5. `git add fila && git commit && git push` . O push dispara o workflow "Produzir e agendar vídeos".
 Não mexa em `feito.json` / `erro.json` (o robô escreve). Se houver `erro.json`, leia o erro, corrija o roteiro e apague o `erro.json`.
+
+## 4. Regra do dono: NENHUM dia sem publicar (desde 30/11/2026)
+- Os DOIS canais publicam TODO dia, sem exceção, e todo vídeo produzido é agendado (nada fica parado só em rascunho).
+- Todo dia a rotina confere `fila/` e os `feito.json`: o dia seguinte e os 2 dias depois de cada canal precisam ter os 5 curtos agendados (e o longo quando houver). Se faltar algum, escreva e agende ainda hoje. Mantenha sempre uns 3 dias de folga na frente.
+- Se um `erro.json` travar um vídeo, conserte ou troque por outro roteiro no mesmo horário, pra o dia não ficar vazio.
