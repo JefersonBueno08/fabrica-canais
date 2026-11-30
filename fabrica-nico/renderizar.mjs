@@ -21,7 +21,8 @@ for (const arg of process.argv.slice(2)) {
     const tmp = path.join(proj, "render-bruto.mp4");
     const r = run(process.execPath, [CLI, "render", "-o", tmp], proj);
     if (!fs.existsSync(tmp)) { console.log(`${nome} ${f}: ERRO no render ${(r.stderr || r.stdout || "").slice(-300)}`); continue; }
-    run("ffmpeg", ["-v", "error", "-y", "-i", tmp, "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", fim]);
+    const ff = run("ffmpeg", ["-v", "error", "-y", "-i", tmp, "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", fim]);
+    if (!fs.existsSync(fim)) { console.log(`${nome} ${f}: ERRO no ffmpeg ${(ff.stderr || "").slice(-400)}`); continue; }
     fs.rmSync(tmp, { force: true });
     console.log(`${nome} ${f}: ok → ${fim}`);
   }

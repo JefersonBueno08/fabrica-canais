@@ -6,8 +6,7 @@ tiktok-prints/
 resultados/
 motions/
 referencias/
-*.mp4
-*.wav
+resultados/
 *.log
 .tmp-voz/
 render-bruto.mp4
