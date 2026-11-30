@@ -40,6 +40,9 @@ const EL_KEY = process.env.ELEVENLABS_API_KEY;
 const EL_VOZ = R.voz_id || process.env[`ELEVENLABS_VOICE_${canal.toUpperCase()}`] || process.env.ELEVENLABS_VOICE;
 if (EL_KEY && EL_VOZ && !process.env.SEM_ELEVENLABS && !R.sem_elevenlabs) {
   try {
+    // modelo padrão: Flash v2.5 (metade do crédito por letra do v3, cabe no plano Creator). Só o v3 entende [tags] de emoção.
+    const MODELO = R.modelo_voz || process.env.ELEVENLABS_MODELO || "eleven_flash_v2_5";
+    if (MODELO !== "eleven_v3") R.trechos.forEach((t) => { t.fala = t.fala.replace(/\[[^\]]*\]\s*/g, ""); });
     const sep = " ", texto = R.trechos.map((t) => t.fala).join(sep);
     // créditos: sem saldo → cai na voz grátis só deste vídeo; passou de 80% do mês → grava aviso em fila/aviso-creditos.json
     const sub = await fetch("https://api.elevenlabs.io/v1/user/subscription", { headers: { "xi-api-key": EL_KEY } }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
@@ -50,7 +53,7 @@ if (EL_KEY && EL_VOZ && !process.env.SEM_ELEVENLABS && !R.sem_elevenlabs) {
     }
     const resp = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${EL_VOZ}/with-timestamps?output_format=mp3_44100_128`, {
       method: "POST", headers: { "xi-api-key": EL_KEY, "content-type": "application/json" },
-      body: JSON.stringify({ text: texto, model_id: R.modelo_voz || "eleven_v3", language_code: "pt", voice_settings: { stability: R.estabilidade ?? 0.4, similarity_boost: 0.8, style: 0.35, use_speaker_boost: true, speed: R.velocidade_el ?? 1.0 } }) });
+      body: JSON.stringify({ text: texto, model_id: MODELO, language_code: "pt", voice_settings: { stability: R.estabilidade ?? 0.4, similarity_boost: 0.8, style: 0.35, use_speaker_boost: true, speed: R.velocidade_el ?? 1.0 } }) });
     if (!resp.ok) throw new Error("HTTP " + resp.status + " " + (await resp.text()).slice(0, 200));
     const j = await resp.json(); const al = j.alignment || j.normalized_alignment;
     if (!al || al.characters.length !== texto.length) throw new Error("alinhamento não bate com o texto (" + (al?.characters.length) + " x " + texto.length + ")");
