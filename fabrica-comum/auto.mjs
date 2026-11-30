@@ -41,6 +41,13 @@ const EL_VOZ = R.voz_id || process.env[`ELEVENLABS_VOICE_${canal.toUpperCase()}`
 if (EL_KEY && EL_VOZ && !process.env.SEM_ELEVENLABS && !R.sem_elevenlabs) {
   try {
     const sep = " ", texto = R.trechos.map((t) => t.fala).join(sep);
+    // créditos: sem saldo → cai na voz grátis só deste vídeo; passou de 80% do mês → grava aviso em fila/aviso-creditos.json
+    const sub = await fetch("https://api.elevenlabs.io/v1/user/subscription", { headers: { "xi-api-key": EL_KEY } }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    if (sub?.character_limit) {
+      const resta = sub.character_limit - sub.character_count, uso = sub.character_count / sub.character_limit;
+      if (resta < texto.length) throw new Error(`sem créditos (restam ${resta})`);
+      if (uso >= 0.8) fs.writeFileSync(path.join(BASE, "fila", "aviso-creditos.json"), JSON.stringify({ uso_pct: Math.round(uso * 100), usados: sub.character_count, limite: sub.character_limit, quando: new Date().toISOString() }, null, 1));
+    }
     const resp = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${EL_VOZ}/with-timestamps?output_format=mp3_44100_128`, {
       method: "POST", headers: { "xi-api-key": EL_KEY, "content-type": "application/json" },
       body: JSON.stringify({ text: texto, model_id: R.modelo_voz || "eleven_v3", language_code: "pt", voice_settings: { stability: R.estabilidade ?? 0.4, similarity_boost: 0.8, style: 0.35, use_speaker_boost: true, speed: R.velocidade_el ?? 1.0 } }) });
