@@ -51,36 +51,21 @@ jobs:
       - name: Escrever as chaves (só na máquina temporária, nunca no repositório)
         if: steps.pend.outputs.n != '0'
         env:
-          LENDAS_YT_CLIENT_ID: ${{ secrets.LENDAS_YT_CLIENT_ID }}
-          LENDAS_YT_CLIENT_SECRET: ${{ secrets.LENDAS_YT_CLIENT_SECRET }}
-          LENDAS_YT_REFRESH_TOKEN: ${{ secrets.LENDAS_YT_REFRESH_TOKEN }}
-          LENDAS_API_TOKEN: ${{ secrets.LENDAS_API_TOKEN }}
-          NICO_YT_CLIENT_ID: ${{ secrets.NICO_YT_CLIENT_ID }}
-          NICO_YT_CLIENT_SECRET: ${{ secrets.NICO_YT_CLIENT_SECRET }}
-          NICO_YT_REFRESH_TOKEN: ${{ secrets.NICO_YT_REFRESH_TOKEN }}
+          ENV_LENDAS: ${{ secrets.ENV_LENDAS }}
+          ENV_NICO: ${{ secrets.ENV_NICO }}
         run: |
-          {
-            echo "YT_CLIENT_ID=$LENDAS_YT_CLIENT_ID"
-            echo "YT_CLIENT_SECRET=$LENDAS_YT_CLIENT_SECRET"
-            echo "YT_REFRESH_TOKEN=$LENDAS_YT_REFRESH_TOKEN"
-            echo "YT_PRIVACIDADE=public"
-            echo "LENDAS_API_TOKEN=$LENDAS_API_TOKEN"
-            echo "TT_DESLIGADO=1"
-          } > fabrica-terror/.env.local
-          {
-            echo "YT_CLIENT_ID=$NICO_YT_CLIENT_ID"
-            echo "YT_CLIENT_SECRET=$NICO_YT_CLIENT_SECRET"
-            echo "YT_REFRESH_TOKEN=$NICO_YT_REFRESH_TOKEN"
-            echo "YT_PRIVACIDADE=public"
-            echo "TT_DESLIGADO=1"
-          } > fabrica-nico/.env.local
+          printf '%s
+' "$ENV_LENDAS" > fabrica-terror/.env.local
+          printf '%s
+' "$ENV_NICO" > fabrica-nico/.env.local
+          for f in fabrica-terror/.env.local fabrica-nico/.env.local; do printf 'YT_PRIVACIDADE=public
+TT_DESLIGADO=1
+' >> $f; done
 
       - name: Produzir (voz, render) e agendar
         if: steps.pend.outputs.n != '0'
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-          ELEVENLABS_VOICE_LENDAS: ${{ secrets.ELEVENLABS_VOICE_LENDAS }}
-          ELEVENLABS_VOICE_NICO: ${{ secrets.ELEVENLABS_VOICE_NICO }}
           TIKTOK_ATIVO: ${{ vars.TIKTOK_ATIVO }}
           CHROME_PATH: /usr/bin/google-chrome
           HYPERFRAMES_PYTHON: python3
