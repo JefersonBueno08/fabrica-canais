@@ -26,8 +26,8 @@ Narração rápida, frases curtas, **cena nova a cada 3 a 4 segundos**, legenda 
 ## Regras de originalidade
 Premissa NOVA e original em todo roteiro. Nunca copiar a premissa nem o texto dos perfis de referência. Antes de escrever, conferir `fila/` e `fabrica-*/series/` pra não repetir.
 
-## Modo aprovação (enquanto o dono não aprovar o modelo)
-Escreva **apenas 1 roteiro por canal** e ponha no `agendar.json` `{"revisao": true}`. O robô faz o vídeo e sobe **privado, sem agendar**, pro dono assistir. Só depois do OK do dono (via sessão do Claude no PC) é que se solta a semana (`agendar.json` normal com horários).
+## Modo aprovação: ENCERRADO (01/12/2026)
+O dono mandou publicar o mais rápido possível, sem esperar aprovação. Todo roteiro novo vai com horário em `agendar.json` (sem `revisao`).
 
 ## VÍDEOS DEITADOS (16:9, longos) — complemento do dono (01/12/2026)
 Seguem a onda do canal **"E Se?"** do YouTube (@ESeocifial). Antes de escrever o primeiro, a rotina faz a engenharia reversa dos vídeos mais vistos dele: título "E se você…?", duração, estrutura, ritmo, thumb (frase gigante + personagem). Só a estrutura, **nunca copiar premissa nem texto**.
@@ -37,3 +37,11 @@ Seguem a onda do canal **"E Se?"** do YouTube (@ESeocifial). Antes de escrever o
 - **Título, thumb e descrição no padrão do canal de referência:** título curto "E se você…?", thumb com frase gigante + personagem.
 - Premissas e textos 100% originais. Voz: ElevenLabs só quando houver crédito sobrando; senão voz grátis.
 - Em modo aprovação, longos só depois do OK do dono nos curtos.
+
+## PLANO E Se? (urgente, 01/12/2026): radar em radar/eseo.md e radar/eseo.json (atualiza de 4 em 4 horas)
+O que está bombando no E Se?: títulos **"E se você/sua [atributo] DOBRASSE todo dia?"** (uma palavra em MAIÚSCULA), premissa que **escala dia a dia** (dia 1, dia 2, dia 3… cada dia com uma consequência pior ou mais absurda), duração de 9 a 23 min, e hoje o mais rápido é "E se você TROCASSE de corpo com um bilionário?". Use essas premissas só como TIPO: invente as nossas, nunca o mesmo tema nem texto.
+Por canal, cada dia: **1 longo 16:9 + 2 a 3 Shorts do mesmo tema que puxam pro longo.**
+- Longo: `"formatos": ["16x9"]`, `"sem_elevenlabs": false`, ~4 a 6 minutos (≈4.000 a 5.500 caracteres de fala, 60 a 90 cenas de 3 a 4 s), título "E se você …?" com uma palavra em MAIÚSCULA no `textos.youtube_titulo`, descrição curta e tags; `agendar.json` com `{"longo":"AAAA-MM-DDT20:00:00-03:00"}` (noite). Personagem: Nico (Grana com Nico) ou Tião (Lendas), no mesmo universo dos curtos "Na minha cidade".
+- Shorts: `"formatos": ["9x16"]`, ~45 s, mesma premissa, terminam puxando "o vídeo completo está no canal"; `agendar.json` com `{"shorts":"..."}` nos próximos horários livres do calendario.json.
+- Lendas mantém tom de mistério/suspense do Breu Histórias; Nico mantém dinheiro/escolhas com lição escondida.
+- Todo dia a rotina lê radar/eseo.md e os perfis do TikTok de referência; o que estiver bombando vira o próximo vídeo nosso.
