@@ -45,3 +45,6 @@ Por canal, cada dia: **1 longo 16:9 + 2 a 3 Shorts do mesmo tema que puxam pro l
 - Shorts: `"formatos": ["9x16"]`, ~45 s, mesma premissa, terminam puxando "o vídeo completo está no canal"; `agendar.json` com `{"shorts":"..."}` nos próximos horários livres do calendario.json.
 - Lendas mantém tom de mistério/suspense do Breu Histórias; Nico mantém dinheiro/escolhas com lição escondida.
 - Todo dia a rotina lê radar/eseo.md e os perfis do TikTok de referência; o que estiver bombando vira o próximo vídeo nosso.
+
+## Plano Creator da ElevenLabs (decisão do dono, 01/12/2026)
+Os Shorts usam sempre a voz paga (Daniel). Os LONGOS usam a voz grátis por padrão (10 min gastam ~10 mil créditos). Só use `"voz_paga": true` num longo se o dono pedir.
