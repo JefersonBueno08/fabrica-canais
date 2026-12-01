@@ -5,7 +5,7 @@
  "aviso": false,
  "musicaVol": 0.14,
  "titulo": "E se o seu dinheiro DOBRASSE todo dia?",
- "velocidade": 1.12,
+ "velocidade": 1,
  "formatos": [
   "16x9"
  ],
@@ -106,6 +106,58 @@
    ],
    "destaques": [
     "parado"
+   ]
+  },
+  {
+   "fala": "Quem inventou essa regra foi um padeiro, há muito tempo, que cansou de ver o povo gastar tudo no mesmo dia.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "camisa": "#3a3d46"
+     }
+    ]
+   },
+   "destaques": [
+    "padeiro"
+   ]
+  },
+  {
+   "fala": "Ele falou: quem aprender a esperar um dia, aprende a esperar a vida inteira.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "esperar"
+   ]
+  },
+  {
+   "fala": "E ninguém acreditou. Mas todo mundo testou. E a regra pegou.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 300
+     },
+     {
+      "el": "lucas",
+      "x": 780,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "pegou"
    ]
   },
   {
@@ -301,6 +353,45 @@
    ]
   },
   {
+   "fala": "Na escola, a professora fez uma aposta com a turma: quem chegasse ao dia dez sem gastar ganhava um caderno novo.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "aposta"
+   ]
+  },
+  {
+   "fala": "Só o Nico e uma menina chamada Bia toparam. O resto riu e foi comprar figurinha.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 360,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "Bia"
+   ]
+  },
+  {
    "fala": "Dia três. Quatro reais. Ainda dava só pra um pão de queijo.",
    "cena": {
     "fundo": "loja",
@@ -406,6 +497,60 @@
    ]
   },
   {
+   "fala": "Naquele dia, o Nico passou na padaria e sentiu o cheiro de pão quente. A barriga roncou alto.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "roncou"
+   ]
+  },
+  {
+   "fala": "A moça do caixa perguntou: vai querer? E o Nico respondeu: hoje não, mas amanhã eu volto com mais.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 300
+     },
+     {
+      "el": "nico",
+      "x": 760,
+      "pose": "cruzado",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "amanhã"
+   ]
+  },
+  {
+   "fala": "Ela achou graça. Mas guardou o pãozinho mais bonito pra ele.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "guardou"
+   ]
+  },
+  {
    "fala": "Dia seis. Trinta e dois reais. A mãe falou: gasta um pouco, meu filho.",
    "cena": {
     "fundo": "cozinha",
@@ -475,6 +620,93 @@
    ]
   },
   {
+   "fala": "À noite, ele fez uma lista com tudo que poderia comprar com cada valor. E viu que a lista crescia a cada dia.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "lista"
+   ]
+  },
+  {
+   "fala": "Com sessenta e quatro reais, ele comprava um tênis usado. Com quinhentos, uma bicicleta. Com dois mil, uma moto velha.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "O QUE DÁ PRA COMPRAR",
+      "valor": "CRESCE",
+      "cor": "ouro",
+      "w": 520,
+      "h": 170,
+      "tam": 64
+     }
+    ]
+   },
+   "destaques": [
+    "bicicleta"
+   ]
+  },
+  {
+   "fala": "A lista sempre melhorava se ele esperasse mais um dia. Era uma competição entre o Nico de hoje e o Nico de amanhã.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 400,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 760,
+      "pose": "comemora",
+      "s": 0.8,
+      "apagado": true
+     }
+    ]
+   },
+   "destaques": [
+    "amanhã"
+   ]
+  },
+  {
+   "fala": "E o Nico de amanhã sempre ganhava. Desde que o de hoje tivesse paciência.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.4,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "paciência"
+   ]
+  },
+  {
    "fala": "O Lucas apareceu com um sorvete e uma proposta: me empresta o seu dinheiro, eu te devolvo amanhã.",
    "cena": {
     "fundo": "escola",
@@ -537,6 +769,116 @@
    ],
    "destaques": [
     "não"
+   ]
+  },
+  {
+   "fala": "Naquela mesma tarde, apareceu um moço de terno, com um papel brilhante na mão.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "camisa": "#1d1f26",
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "terno"
+   ]
+  },
+  {
+   "fala": "Ele prometeu: me dá o seu dinheiro que eu faço ele triplicar em três dias. Sem risco nenhum.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PROMESSA",
+      "valor": "x3 EM 3 DIAS",
+      "cor": "verm",
+      "w": 520,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "triplicar"
+   ]
+  },
+  {
+   "fala": "O Nico fez a conta: o dinheiro dele já dobrava sozinho. Triplicar em três dias, com risco zero, era bom demais.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "bom demais"
+   ]
+  },
+  {
+   "fala": "Quando uma promessa é maior que a regra da cidade, o problema não é a regra. É a promessa.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "promessa"
+   ]
+  },
+  {
+   "fala": "Ele recusou. E dois dias depois, o moço de terno sumiu da cidade, com o dinheiro de metade da rua.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste"
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.4,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sumiu"
    ]
   },
   {
@@ -732,6 +1074,63 @@
    ]
   },
   {
+   "fala": "Nessa semana, a cidade ganhou um novo costume: todo mundo passou a cumprimentar o Nico com a mão no bolso, como se segurasse um tesouro.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 260
+     },
+     {
+      "el": "pai",
+      "x": 540
+     },
+     {
+      "el": "lucas",
+      "x": 820
+     }
+    ]
+   },
+   "destaques": [
+    "tesouro"
+   ]
+  },
+  {
+   "fala": "Mas o Nico estava ficando cansado de ser o centro das atenções. Só queria um dia normal.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "cansado"
+   ]
+  },
+  {
+   "fala": "Foi a vó Dora quem o convidou pra tomar café e contar histórias de quando ela era criança.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "café"
+   ]
+  },
+  {
    "fala": "Dia doze. Dois mil e quarenta e oito reais. A bicicleta dos sonhos custava menos que isso.",
    "cena": {
     "fundo": "loja",
@@ -764,6 +1163,63 @@
    ],
    "destaques": [
     "bicicleta"
+   ]
+  },
+  {
+   "fala": "A Bia, que também tinha esperado, apareceu na casa dele com um pote de doce e uma pergunta: como você aguenta?",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 360,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "tia",
+      "x": 760,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "aguenta"
+   ]
+  },
+  {
+   "fala": "O Nico pensou um pouco. E respondeu: eu olho o pote e lembro que cada dia vale o dobro do anterior.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "dobro"
+   ]
+  },
+  {
+   "fala": "Gastar hoje é comprar uma coisa pequena e perder a grande. Todo mundo sabe, mas ninguém sente.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "sente"
    ]
   },
   {
@@ -1256,6 +1712,66 @@
    ]
   },
   {
+   "fala": "Depois que a geladeira chegou, a família fez um jantar de comemoração. Arroz, feijão, ovo frito e bolo de cenoura.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 260
+     },
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 820,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "jantar"
+   ]
+  },
+  {
+   "fala": "Foi o jantar mais simples e mais gostoso da vida do Nico. E ele nem tinha gastado quase nada.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "simples"
+   ]
+  },
+  {
+   "fala": "A mãe disse, baixinho: obrigada por ter esperado, filho. E obrigada por saber a hora de tirar.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "obrigada"
+   ]
+  },
+  {
    "fala": "Dia quinze. Onze mil e quinhentos e oitenta e quatro reais. O dinheiro continuava dobrando.",
    "cena": {
     "fundo": "banco",
@@ -1434,6 +1950,110 @@
    ]
   },
   {
+   "fala": "Nessa altura, os jornais da cidade já falavam dele. Menino de doze anos que dobra o dinheiro todo dia.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "jornais"
+   ]
+  },
+  {
+   "fala": "Uma empresa apareceu e ofereceu um emprego pra ele, com salário de seis mil por mês.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SALÁRIO",
+      "valor": "R$ 6.000",
+      "cor": "ouro",
+      "w": 520,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "emprego"
+   ]
+  },
+  {
+   "fala": "O Nico rejeitou. Disse que o pote dele pagava mais, enquanto ninguém mexesse.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "cruzado",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "rejeitou"
+   ]
+  },
+  {
+   "fala": "Só que a mãe puxou a orelha: um pote não paga o aluguel de ninguém, meu filho. E se a regra mudar?",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "regra"
+   ]
+  },
+  {
+   "fala": "Foi a primeira vez que o Nico entendeu: nenhum dinheiro substitui o trabalho, o estudo e o plano B.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.4,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "plano B"
+   ]
+  },
+  {
    "fala": "Porque quanto mais o dinheiro cresce, mais caro fica o arrependimento.",
    "cena": {
     "fundo": "loja",
@@ -1573,6 +2193,112 @@
    ]
   },
   {
+   "fala": "Na noite do vigésimo primeiro dia, o Nico sentou na calçada com a Bia e ficou olhando a rua vazia.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 400,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "tia",
+      "x": 760,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "calçada"
+   ]
+  },
+  {
+   "fala": "Ele disse: o difícil não é dobrar. É continuar sendo a mesma pessoa quando o número fica grande.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "mesma pessoa"
+   ]
+  },
+  {
+   "fala": "Quando o dinheiro cresce, muita gente muda o jeito de gastar, de falar e de tratar os amigos.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "pai",
+      "x": 780
+     }
+    ]
+   },
+   "destaques": [
+    "muda"
+   ]
+  },
+  {
+   "fala": "Ele decidiu doar uma parte pro asilo da cidade. Só uma parte pequena, que ele nem sentia falta.",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DOAÇÃO",
+      "valor": "R$ 5.000",
+      "cor": "ouro",
+      "w": 520,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "doar"
+   ]
+  },
+  {
+   "fala": "Mas o mais bonito foi ver o rosto dos velhinhos. Eles esperaram a vida inteira por um pouquinho de atenção.",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "atenção"
+   ]
+  },
+  {
    "fala": "Dia vinte e dois. Um milhão e quatrocentos mil. E aqui o Nico percebeu uma coisa estranha.",
    "cena": {
     "fundo": "banco",
@@ -1605,6 +2331,69 @@
    ],
    "destaques": [
     "estranha"
+   ]
+  },
+  {
+   "fala": "No dia vinte e três, o pote dobrou de novo. Quase três milhões. E o Nico olhou pro número e não sentiu nada.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 23",
+      "valor": "R$ 2,9 mi",
+      "cor": "ouro",
+      "w": 520,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "nada"
+   ]
+  },
+  {
+   "fala": "Foi estranho. Ele esperou tanto por aquilo, e quando chegou, parecia um número qualquer.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "número"
+   ]
+  },
+  {
+   "fala": "Porque o que ele ganhou de verdade não estava no pote. Estava na paciência, no plano e nas pessoas.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.5,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "paciência"
    ]
   },
   {

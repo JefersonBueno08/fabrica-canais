@@ -77,6 +77,69 @@ const longo = [
   t("E você? Se o seu dinheiro dobrasse todo dia, você aguentava esperar até o dia vinte?", "rua", [P("nico", 540, { pose: "pensa", luz: true })], { dest: ["aguentava"] }),
   t("Comenta aqui embaixo em que dia você ia gastar. E segue o canal pro próximo E se.", "rua", [P("nico", 540, { pose: "aponta", luz: true })], { dest: ["Comenta"], sons: s("pop3", 0.4) }),
 ];
+
+const ins = (a, k, xs) => { const i = a.findIndex((x) => x.fala.startsWith(k)); if (i < 0) throw new Error("âncora " + k); a.splice(i + 1, 0, ...xs); };
+ins(longo, "Na minha cidade, o dinheiro que fica", [
+  t("Quem inventou essa regra foi um padeiro, há muito tempo, que cansou de ver o povo gastar tudo no mesmo dia.", "rua", [P("pai", 540, { camisa: "#3a3d46" })], { dest: ["padeiro"] }),
+  t("Ele falou: quem aprender a esperar um dia, aprende a esperar a vida inteira.", "rua", [P("vo", 540, { luz: true })], { dest: ["esperar"] }),
+  t("E ninguém acreditou. Mas todo mundo testou. E a regra pegou.", "rua", [P("tia", 300), P("lucas", 780, { pose: "feliz" })], { dest: ["pegou"] }),
+]);
+ins(longo, "Dia dois. Dois reais", [
+  t("Na escola, a professora fez uma aposta com a turma: quem chegasse ao dia dez sem gastar ganhava um caderno novo.", "escola", [P("tia", 540, { pose: "aponta" })], { dest: ["aposta"] }),
+  t("Só o Nico e uma menina chamada Bia toparam. O resto riu e foi comprar figurinha.", "escola", [P("nico", 360, { pose: "feliz", s: .8 }), P("lucas", 760, { pose: "feliz", s: .8 })], { dest: ["Bia"] }),
+]);
+ins(longo, "Dia cinco. Dezesseis reais", [
+  t("Naquele dia, o Nico passou na padaria e sentiu o cheiro de pão quente. A barriga roncou alto.", "loja", [P("nico", 540, { pose: "triste", luz: true })], { dest: ["roncou"] }),
+  t("A moça do caixa perguntou: vai querer? E o Nico respondeu: hoje não, mas amanhã eu volto com mais.", "loja", [P("tia", 300), P("nico", 760, { pose: "cruzado", s: .8 })], { dest: ["amanhã"] }),
+  t("Ela achou graça. Mas guardou o pãozinho mais bonito pra ele.", "loja", [P("tia", 540, { pose: "feliz" })], { dest: ["guardou"] }),
+]);
+ins(longo, "Ele disse não. O Lucas", [
+  t("Naquela mesma tarde, apareceu um moço de terno, com um papel brilhante na mão.", "rua", [P("pai", 540, { camisa: "#1d1f26", pose: "aponta" })], { dest: ["terno"] }),
+  t("Ele prometeu: me dá o seu dinheiro que eu faço ele triplicar em três dias. Sem risco nenhum.", "rua", [pl(300, "PROMESSA", "x3 EM 3 DIAS", "verm", 70)], { dest: ["triplicar"], sons: s("pop3", 0.3) }),
+  t("O Nico fez a conta: o dinheiro dele já dobrava sozinho. Triplicar em três dias, com risco zero, era bom demais.", "rua", [P("nico", 540, { pose: "pensa", luz: true })], { dest: ["bom demais"] }),
+  t("Quando uma promessa é maior que a regra da cidade, o problema não é a regra. É a promessa.", "rua", [P("nico", 540, { pose: "aponta", luz: true })], { dest: ["promessa"], sons: s("shine", 0.3) }),
+  t("Ele recusou. E dois dias depois, o moço de terno sumiu da cidade, com o dinheiro de metade da rua.", "rua", [P("lucas", 540, { pose: "triste" })], { dest: ["sumiu"], sons: s("neg", 0.4) }),
+]);
+ins(longo, "Dia doze. Dois mil", [
+  t("A Bia, que também tinha esperado, apareceu na casa dele com um pote de doce e uma pergunta: como você aguenta?", "sala", [P("nico", 360, { pose: "feliz", s: .8 }), P("tia", 760, { pose: "feliz", s: .8 })], { dest: ["aguenta"] }),
+  t("O Nico pensou um pouco. E respondeu: eu olho o pote e lembro que cada dia vale o dobro do anterior.", "sala", [P("nico", 540, { pose: "pensa", luz: true })], { dest: ["dobro"] }),
+  t("Gastar hoje é comprar uma coisa pequena e perder a grande. Todo mundo sabe, mas ninguém sente.", "sala", [P("nico", 540, { pose: "aponta", luz: true })], { dest: ["sente"] }),
+]);
+ins(longo, "Dia dezoito. Noventa", [
+  t("Nessa altura, os jornais da cidade já falavam dele. Menino de doze anos que dobra o dinheiro todo dia.", "rua", [P("nico", 300, { pose: "surpreso", s: .8 })], { dest: ["jornais"] }),
+  t("Uma empresa apareceu e ofereceu um emprego pra ele, com salário de seis mil por mês.", "banco", [pl(300, "SALÁRIO", "R$ 6.000", "ouro", 80)], { dest: ["emprego"], sons: s("cash", 0.3) }),
+  t("O Nico rejeitou. Disse que o pote dele pagava mais, enquanto ninguém mexesse.", "banco", [P("nico", 540, { pose: "cruzado", luz: true })], { dest: ["rejeitou"] }),
+  t("Só que a mãe puxou a orelha: um pote não paga o aluguel de ninguém, meu filho. E se a regra mudar?", "cozinha", [P("mae", 540, { pose: "aponta", luz: true })], { dest: ["regra"] }),
+  t("Foi a primeira vez que o Nico entendeu: nenhum dinheiro substitui o trabalho, o estudo e o plano B.", "cozinha", [P("nico", 540, { pose: "pensa", luz: true })], { dest: ["plano B"], sons: s("shine", 0.4) }),
+]);
+ins(longo, "Dia vinte e um.", [
+  t("Na noite do vigésimo primeiro dia, o Nico sentou na calçada com a Bia e ficou olhando a rua vazia.", "rua", [P("nico", 400, { pose: "feliz", s: .8 }), P("tia", 760, { pose: "feliz", s: .8 })], { dest: ["calçada"] }),
+  t("Ele disse: o difícil não é dobrar. É continuar sendo a mesma pessoa quando o número fica grande.", "rua", [P("nico", 540, { pose: "pensa", luz: true })], { dest: ["mesma pessoa"] }),
+  t("Quando o dinheiro cresce, muita gente muda o jeito de gastar, de falar e de tratar os amigos.", "rua", [P("lucas", 300, { pose: "triste" }), P("pai", 780)], { dest: ["muda"] }),
+  t("Ele decidiu doar uma parte pro asilo da cidade. Só uma parte pequena, que ele nem sentia falta.", "hospital", [pl(300, "DOAÇÃO", "R$ 5.000", "ouro", 80)], { dest: ["doar"], sons: s("coin", 0.3) }),
+  t("Mas o mais bonito foi ver o rosto dos velhinhos. Eles esperaram a vida inteira por um pouquinho de atenção.", "hospital", [P("vo", 540, { pose: "feliz", luz: true })], { dest: ["atenção"] }),
+]);
+ins(longo, "Dia sete. Sessenta", [
+  t("À noite, ele fez uma lista com tudo que poderia comprar com cada valor. E viu que a lista crescia a cada dia.", "quarto", [P("nico", 540, { pose: "pensa", luz: true })], { dest: ["lista"] }),
+  t("Com sessenta e quatro reais, ele comprava um tênis usado. Com quinhentos, uma bicicleta. Com dois mil, uma moto velha.", "quarto", [pl(300, "O QUE DÁ PRA COMPRAR", "CRESCE", "ouro", 64)], { dest: ["bicicleta"] }),
+  t("A lista sempre melhorava se ele esperasse mais um dia. Era uma competição entre o Nico de hoje e o Nico de amanhã.", "quarto", [P("nico", 400, { pose: "triste", s: .8 }), P("nico", 760, { pose: "comemora", s: .8, apagado: true })], { dest: ["amanhã"] }),
+  t("E o Nico de amanhã sempre ganhava. Desde que o de hoje tivesse paciência.", "quarto", [P("nico", 540, { pose: "aponta", luz: true })], { dest: ["paciência"], sons: s("shine", 0.4) }),
+]);
+ins(longo, "Dia onze. Mil", [
+  t("Nessa semana, a cidade ganhou um novo costume: todo mundo passou a cumprimentar o Nico com a mão no bolso, como se segurasse um tesouro.", "rua", [P("tia", 260), P("pai", 540), P("lucas", 820)], { dest: ["tesouro"] }),
+  t("Mas o Nico estava ficando cansado de ser o centro das atenções. Só queria um dia normal.", "rua", [P("nico", 540, { pose: "triste", luz: true })], { dest: ["cansado"] }),
+  t("Foi a vó Dora quem o convidou pra tomar café e contar histórias de quando ela era criança.", "sala", [P("vo", 540, { pose: "feliz", luz: true })], { dest: ["café"] }),
+]);
+ins(longo, "A mãe chorou quando viu", [
+  t("Depois que a geladeira chegou, a família fez um jantar de comemoração. Arroz, feijão, ovo frito e bolo de cenoura.", "cozinha", [P("pai", 260), P("mae", 540, { pose: "feliz" }), P("nico", 820, { pose: "comemora", s: .8 })], { dest: ["jantar"] }),
+  t("Foi o jantar mais simples e mais gostoso da vida do Nico. E ele nem tinha gastado quase nada.", "cozinha", [P("nico", 540, { pose: "feliz", luz: true })], { dest: ["simples"] }),
+  t("A mãe disse, baixinho: obrigada por ter esperado, filho. E obrigada por saber a hora de tirar.", "cozinha", [P("mae", 540, { pose: "feliz", luz: true })], { dest: ["obrigada"] }),
+]);
+ins(longo, "Dia vinte e dois.", [
+  t("No dia vinte e três, o pote dobrou de novo. Quase três milhões. E o Nico olhou pro número e não sentiu nada.", "banco", [pl(300, "DIA 23", "R$ 2,9 mi", "ouro", 80)], { dest: ["nada"] }),
+  t("Foi estranho. Ele esperou tanto por aquilo, e quando chegou, parecia um número qualquer.", "banco", [P("nico", 540, { pose: "pensa", luz: true })], { dest: ["número"] }),
+  t("Porque o que ele ganhou de verdade não estava no pote. Estava na paciência, no plano e nas pessoas.", "banco", [P("nico", 540, { pose: "aponta", luz: true })], { dest: ["paciência"], sons: s("shine", 0.5) }),
+]);
 const short1 = [
   t("Na minha cidade, o dinheiro dobra todo dia. Mas só se você não encostar nele.", "rua", [P("nico", 540, { pose: "aponta", luz: true })], { texto: { pre: "Na minha cidade…" }, dest: ["dobra"], sons: s("pop") }),
   t("Dia um, um real. Dia dois, dois reais.", "quarto", [pl(300, "DIA 2", "R$ 2")], { dest: ["dois"], sons: s("coin") }),
@@ -103,7 +166,7 @@ const short2 = [
 const base = { canal: "nico", modo: "historia", voz: "pm_santa", aviso: false, musicaVol: 0.14 };
 const tx = (titulo, desc, extraTags = []) => ({ shorts_titulo: titulo + " 💸 #shorts", youtube_titulo: titulo, tiktok: titulo + " 💸 #naminhacidade #educacaofinanceira #dinheiro #juroscompostos", descricao: desc + "\n\nValores ilustrativos, não é recomendação financeira.\n\nO vídeo completo está no canal: E se o seu dinheiro DOBRASSE todo dia?", tags: ["na minha cidade", "educação financeira", "grana com nico", "juros compostos", "e se", ...extraTags] });
 const items = [
-  ["nico/2026-12-02-dinheiro-dobra-longo", { ...base, titulo: "E se o seu dinheiro DOBRASSE todo dia?", velocidade: 1.12, formatos: ["16x9"], sem_elevenlabs: false, trechos: longo,
+  ["nico/2026-12-02-dinheiro-dobra-longo", { ...base, titulo: "E se o seu dinheiro DOBRASSE todo dia?", velocidade: 1.0, formatos: ["16x9"], sem_elevenlabs: false, trechos: longo,
     thumb: { selo: "NA CIDADE DO NICO", linhas: ["DINHEIRO", "*DOBRANDO*", "TODO DIA"], palco: [P("nico", 420, { pose: "surpreso", luz: true }), P("placa", 840, { y: 360, rotulo: "DIA 20", valor: "R$ 370 MIL", cor: "ouro", w: 520, h: 190, tam: 70 })] },
     textos: { youtube_titulo: "E se o seu dinheiro DOBRASSE todo dia?", descricao: "Na cidade do Nico, o dinheiro que fica parado dobra todo dia. Mas se você tirar um centavo, o monte volta pra um real. O Nico aguentou a tentação, a fila de pedintes e até uma geladeira queimada.\n\nValores ilustrativos, não é recomendação financeira.\n\nComenta: em que dia você ia gastar?", tags: ["e se", "e se você", "dinheiro dobrando", "educação financeira", "juros compostos", "grana com nico", "na minha cidade", "reserva de emergência"] } }, { longo: "2026-12-02T20:00:00-03:00" }],
   ["nico/2026-12-02-dinheiro-dobra-curto1", { ...base, titulo: "Na minha cidade, o dinheiro dobra todo dia", velocidade: 1.18, formatos: ["9x16"], trechos: short1, textos: tx("Na minha cidade, o dinheiro dobra todo dia", "Na minha cidade, o dinheiro dobra todo dia, mas só se você não encostar nele.") }, { shorts: "2026-12-02T07:30:00-03:00" }],

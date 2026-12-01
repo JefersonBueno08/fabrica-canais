@@ -87,6 +87,70 @@ const longo = [
   T("E você? Qual verdade a sua sombra está carregando por aí?", c("tiaoRosto", { pose: "normal" }), ["verdade"]),
   T("Comenta aqui embaixo. E segue o canal pra ver o próximo E se do Tião.", c("tiaoCampo", { pose: "determinado" }), ["Comenta"]),
 ];
+
+const ins = (a, k, xs) => { const i = a.findIndex((x) => x.fala.startsWith(k)); if (i < 0) throw new Error("âncora " + k); a.splice(i + 1, 0, ...xs); };
+const tn = (f, tp, d, sons) => T(f, c(tp.t || tp, tp.o), d, sons);
+ins(longo, "Ninguém nunca passou", [
+  tn("Dizem que a regra nasceu há mais de cem anos, quando um fazendeiro mentiu sobre a divisa das terras.", "estrada", ["fazendeiro"]),
+  tn("Naquele dia, a sombra dele ficou pra trás e nunca mais alcançou o dono.", "arvore", ["nunca"], sw),
+  tn("Na divisa, hoje, tem uma pedra. E quem passa ali de tarde jura que vê uma sombra sentada em cima dela, esperando.", "porteira", ["pedra"]),
+  tn("As crianças da cidade crescem ouvindo isso antes de aprender a ler.", "mae", ["crianças"]),
+  tn("No primeiro dia de aula, a professora manda todo mundo sentar no sol e olhar o próprio chão.", "casa", ["professora"]),
+  tn("É como uma chamada. Só que quem responde é a sombra.", "tiaoRosto", ["responde"]),
+  tn("Quem chega com a sombra atrasada ganha um recado do padre e uma bronca da mãe.", "igreja", ["recado"]),
+  tn("Mas ninguém é castigado de verdade. A cidade só quer que a pessoa conte logo.", "avo", ["conte"]),
+  tn("Porque o atraso dobra. E o que dobra todo dia, ninguém aguenta por muito tempo.", "estrada", ["dobra"]),
+  tn("Um minuto parece pouco. Mas é só fazer a conta.", "tiaoRosto", ["conta"]),
+  tn("No sétimo dia, passa de uma hora. No décimo, passa de oito horas.", "casa", ["décimo"], boom(0.4)),
+  tn("E no décimo quarto, a sombra já está mais de cinco dias atrasada. Aí ninguém sabe o que acontece, porque ninguém chegou lá.", "porteira", ["cinco"]),
+  tn("Por isso, ali, mentira é como brasa: se você segura, queima a mão.", "mesa", ["brasa"]),
+  tn("O Tião sabia disso desde pequeno. Mas na hora do susto, esqueceu tudo.", "tiaoRosto", ["susto"]),
+]);
+ins(longo, "Ninguém viu. O Tião", [
+  tn("À noite, ele ficou olhando a parede do quarto, com a lamparina acesa.", "tiaoQuarto", ["lamparina"]),
+  tn("A sombra dele, desenhada no reboco, demorou pra chegar. Ficou um instante só com a luz.", "camaLado", ["demorou"]),
+  tn("Depois apareceu, devagar, e se encaixou no lugar. Como um cachorro que volta de cabeça baixa.", "camaCima", ["cachorro"]),
+  tn("O Tião virou pro canto e fingiu que estava dormindo.", "olhoFechado", ["fingiu"]),
+]);
+ins(longo, "Em cidade pequena", [
+  tn("Ele tentou compensar sendo bonzinho. Varreu o terreiro e tirou leite da vaca sem ninguém pedir.", "tiaoCampo", ["compensar"]),
+  tn("O avô agradeceu. Mas a sombra continuou atrasada, do mesmo jeito.", "avo", ["continuou"]),
+  tn("Porque sombra não quer presente. Ela quer a verdade.", "tiaoRosto", ["verdade"]),
+  tn("Mas o Tião só ia entender isso muitos dias depois.", "estrada", ["depois"]),
+]);
+ins(longo, "Ele tentou se esconder debaixo", [
+  tn("No quinto dia, ele foi falar com o padre. Mas em vez de confessar, perguntou se existia reza pra consertar sombra.", "igreja", ["reza"]),
+  tn("O padre olhou o chão. Depois olhou o Tião. E respondeu: reza não conserta o que a boca estragou.", "igreja", ["boca"], boom(0.4)),
+  tn("O Tião agradeceu e saiu sem falar a verdade. Foi o pior erro daquela semana.", "estrada", ["erro"]),
+  tn("Naquela noite, ele sonhou que a sombra tinha ficado em casa, e ele andava sozinho por uma estrada sem fim.", "camaLado", ["sonhou"]),
+]);
+ins(longo, "Os cachorros latiam", [
+  tn("Ele quis se esconder da cidade. Fechou as janelas e passou a tarde no escuro, só com a lamparina.", "tiaoQuarto", ["escuro"]),
+  tn("Na penumbra, ele não tinha sombra nenhuma. Só um desenho tremido na parede, que não mexia quando ele mexia.", "forro", ["tremido"]),
+  tn("Aquilo era pior do que ser visto. O Tião abriu a janela de novo.", "tiaoPorta", ["janela"]),
+  tn("Do outro lado da rua, a vizinha estava apontando o chão e chorando. Ela também tinha mentido, anos atrás.", "porteira", ["vizinha"]),
+  tn("Ela contou depois que a dela demorou onze anos pra voltar. E só voltou quando ela pediu perdão a quem enganou.", "mae", ["onze"]),
+]);
+ins(longo, "Era a dele.", [
+  tn("O avô olhou o quintal um tempão. Depois disse: eu podia ter falado a verdade no velório. Mas achei que ela já sabia.", "avo", ["velório"]),
+  tn("Ninguém sabe nada pra sempre, meu filho. Quem ama quer ouvir.", "avo", ["ouvir"]),
+  tn("E ele começou a chorar, sentado, com o relógio nas mãos. O Tião nunca tinha visto o avô chorar.", "mesa", ["chorar"]),
+  tn("Naquele instante, o Tião entendeu que a mentira dele era só mais um silêncio numa família cheia de silêncios.", "tiaoRosto", ["silêncios"]),
+]);
+ins(longo, "As duas sombras", [
+  tn("No domingo, a cidade inteira soube. Mas ninguém comentou. Só deram um bom dia mais comprido.", "igreja", ["domingo"]),
+  tn("A vizinha apareceu com um bolo de fubá e uma sombra que já tinha voltado inteira.", "porteira", ["bolo"]),
+  tn("O padre começou a missa dizendo: hoje todo mundo pode olhar pro chão, que não tem do que ter medo.", "igreja", ["padre"]),
+  tn("O Tião passou o resto da semana ajudando o avô a consertar o relógio de vez.", "mesa", ["relógio"]),
+  tn("Quando o ponteiro andou de novo, o avô deu um sorriso que o Tião nunca tinha visto.", "avo", ["sorriso"]),
+  tn("Na hora de ir embora, o Tião olhou a própria sombra. Ela estava um passo à frente, como quem tem pressa de chegar.", "estrada", ["pressa"]),
+]);
+ins(longo, "Dia dez. Oito horas", [
+  tn("Naquela madrugada, o Tião lembrou da vovó. Ela fazia pão de queijo aos domingos e deixava ele roubar o primeiro da bandeja.", "mesa", ["vovó"]),
+  tn("Ela nunca brigou com ele por nada. Só pedia uma coisa: conta a verdade, que eu aguento.", "mae", ["aguento"]),
+  tn("E ele tinha mentido justamente pra uma pessoa que só queria ouvir a verdade.", "tiaoRosto", ["mentido"]),
+  tn("A sombra dele, sentada no pé da cama, parecia estar pensando a mesma coisa.", "camaLado", ["pensando"], boom(0.4)),
+]);
 const corpo = (n) => n.map((t) => t.fala).join(" ");
 const short1 = [
   T("Na minha cidade, a sombra de quem mente chega atrasada.", c("estrada"), ["sombra"], sw),

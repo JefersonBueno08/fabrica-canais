@@ -160,6 +160,146 @@
    ]
   },
   {
+   "fala": "Dizem que a regra nasceu há mais de cem anos, quando um fazendeiro mentiu sobre a divisa das terras.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "fazendeiro"
+   ]
+  },
+  {
+   "fala": "Naquele dia, a sombra dele ficou pra trás e nunca mais alcançou o dono.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "nunca"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Na divisa, hoje, tem uma pedra. E quem passa ali de tarde jura que vê uma sombra sentada em cima dela, esperando.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "pedra"
+   ]
+  },
+  {
+   "fala": "As crianças da cidade crescem ouvindo isso antes de aprender a ler.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "crianças"
+   ]
+  },
+  {
+   "fala": "No primeiro dia de aula, a professora manda todo mundo sentar no sol e olhar o próprio chão.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "professora"
+   ]
+  },
+  {
+   "fala": "É como uma chamada. Só que quem responde é a sombra.",
+   "cena": {
+    "tipo": "tiaoRosto"
+   },
+   "destaques": [
+    "responde"
+   ]
+  },
+  {
+   "fala": "Quem chega com a sombra atrasada ganha um recado do padre e uma bronca da mãe.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "recado"
+   ]
+  },
+  {
+   "fala": "Mas ninguém é castigado de verdade. A cidade só quer que a pessoa conte logo.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "conte"
+   ]
+  },
+  {
+   "fala": "Porque o atraso dobra. E o que dobra todo dia, ninguém aguenta por muito tempo.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "dobra"
+   ]
+  },
+  {
+   "fala": "Um minuto parece pouco. Mas é só fazer a conta.",
+   "cena": {
+    "tipo": "tiaoRosto"
+   },
+   "destaques": [
+    "conta"
+   ]
+  },
+  {
+   "fala": "No sétimo dia, passa de uma hora. No décimo, passa de oito horas.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "décimo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E no décimo quarto, a sombra já está mais de cinco dias atrasada. Aí ninguém sabe o que acontece, porque ninguém chegou lá.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "cinco"
+   ]
+  },
+  {
+   "fala": "Por isso, ali, mentira é como brasa: se você segura, queima a mão.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "brasa"
+   ]
+  },
+  {
+   "fala": "O Tião sabia disso desde pequeno. Mas na hora do susto, esqueceu tudo.",
+   "cena": {
+    "tipo": "tiaoRosto"
+   },
+   "destaques": [
+    "susto"
+   ]
+  },
+  {
    "fala": "Tudo começou numa terça-feira, no sítio do avô.",
    "cena": {
     "tipo": "casa",
@@ -278,6 +418,42 @@
    }
   },
   {
+   "fala": "À noite, ele ficou olhando a parede do quarto, com a lamparina acesa.",
+   "cena": {
+    "tipo": "tiaoQuarto"
+   },
+   "destaques": [
+    "lamparina"
+   ]
+  },
+  {
+   "fala": "A sombra dele, desenhada no reboco, demorou pra chegar. Ficou um instante só com a luz.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "demorou"
+   ]
+  },
+  {
+   "fala": "Depois apareceu, devagar, e se encaixou no lugar. Como um cachorro que volta de cabeça baixa.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "cachorro"
+   ]
+  },
+  {
+   "fala": "O Tião virou pro canto e fingiu que estava dormindo.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "fingiu"
+   ]
+  },
+  {
    "fala": "Dia dois. Dois minutos de atraso. Agora já dava pra notar.",
    "cena": {
     "tipo": "estrada",
@@ -310,6 +486,42 @@
    },
    "destaques": [
     "silêncio"
+   ]
+  },
+  {
+   "fala": "Ele tentou compensar sendo bonzinho. Varreu o terreiro e tirou leite da vaca sem ninguém pedir.",
+   "cena": {
+    "tipo": "tiaoCampo"
+   },
+   "destaques": [
+    "compensar"
+   ]
+  },
+  {
+   "fala": "O avô agradeceu. Mas a sombra continuou atrasada, do mesmo jeito.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "continuou"
+   ]
+  },
+  {
+   "fala": "Porque sombra não quer presente. Ela quer a verdade.",
+   "cena": {
+    "tipo": "tiaoRosto"
+   },
+   "destaques": [
+    "verdade"
+   ]
+  },
+  {
+   "fala": "Mas o Tião só ia entender isso muitos dias depois.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "depois"
    ]
   },
   {
@@ -419,6 +631,49 @@
      "em": 0,
      "vol": 0.28
     }
+   ]
+  },
+  {
+   "fala": "No quinto dia, ele foi falar com o padre. Mas em vez de confessar, perguntou se existia reza pra consertar sombra.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "reza"
+   ]
+  },
+  {
+   "fala": "O padre olhou o chão. Depois olhou o Tião. E respondeu: reza não conserta o que a boca estragou.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "boca"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Tião agradeceu e saiu sem falar a verdade. Foi o pior erro daquela semana.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "erro"
+   ]
+  },
+  {
+   "fala": "Naquela noite, ele sonhou que a sombra tinha ficado em casa, e ele andava sozinho por uma estrada sem fim.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "sonhou"
    ]
   },
   {
@@ -556,6 +811,51 @@
    ]
   },
   {
+   "fala": "Ele quis se esconder da cidade. Fechou as janelas e passou a tarde no escuro, só com a lamparina.",
+   "cena": {
+    "tipo": "tiaoQuarto"
+   },
+   "destaques": [
+    "escuro"
+   ]
+  },
+  {
+   "fala": "Na penumbra, ele não tinha sombra nenhuma. Só um desenho tremido na parede, que não mexia quando ele mexia.",
+   "cena": {
+    "tipo": "forro"
+   },
+   "destaques": [
+    "tremido"
+   ]
+  },
+  {
+   "fala": "Aquilo era pior do que ser visto. O Tião abriu a janela de novo.",
+   "cena": {
+    "tipo": "tiaoPorta"
+   },
+   "destaques": [
+    "janela"
+   ]
+  },
+  {
+   "fala": "Do outro lado da rua, a vizinha estava apontando o chão e chorando. Ela também tinha mentido, anos atrás.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "vizinha"
+   ]
+  },
+  {
+   "fala": "Ela contou depois que a dela demorou onze anos pra voltar. E só voltou quando ela pediu perdão a quem enganou.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "onze"
+   ]
+  },
+  {
    "fala": "Dia nove. Quatro horas e dezesseis minutos.",
    "cena": {
     "tipo": "tiaoCampo",
@@ -621,6 +921,49 @@
    },
    "destaques": [
     "dez"
+   ]
+  },
+  {
+   "fala": "Naquela madrugada, o Tião lembrou da vovó. Ela fazia pão de queijo aos domingos e deixava ele roubar o primeiro da bandeja.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "vovó"
+   ]
+  },
+  {
+   "fala": "Ela nunca brigou com ele por nada. Só pedia uma coisa: conta a verdade, que eu aguento.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "aguento"
+   ]
+  },
+  {
+   "fala": "E ele tinha mentido justamente pra uma pessoa que só queria ouvir a verdade.",
+   "cena": {
+    "tipo": "tiaoRosto"
+   },
+   "destaques": [
+    "mentido"
+   ]
+  },
+  {
+   "fala": "A sombra dele, sentada no pé da cama, parecia estar pensando a mesma coisa.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "pensando"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
    ]
   },
   {
@@ -783,6 +1126,42 @@
    ]
   },
   {
+   "fala": "O avô olhou o quintal um tempão. Depois disse: eu podia ter falado a verdade no velório. Mas achei que ela já sabia.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "velório"
+   ]
+  },
+  {
+   "fala": "Ninguém sabe nada pra sempre, meu filho. Quem ama quer ouvir.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "ouvir"
+   ]
+  },
+  {
+   "fala": "E ele começou a chorar, sentado, com o relógio nas mãos. O Tião nunca tinha visto o avô chorar.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "chorar"
+   ]
+  },
+  {
+   "fala": "Naquele instante, o Tião entendeu que a mentira dele era só mais um silêncio numa família cheia de silêncios.",
+   "cena": {
+    "tipo": "tiaoRosto"
+   },
+   "destaques": [
+    "silêncios"
+   ]
+  },
+  {
    "fala": "Ele contou que mentiu pra vovó, no último dia dela. Disse que ia ficar tudo bem. Não ficou.",
    "cena": {
     "tipo": "mae"
@@ -910,6 +1289,60 @@
    },
    "destaques": [
     "juntas"
+   ]
+  },
+  {
+   "fala": "No domingo, a cidade inteira soube. Mas ninguém comentou. Só deram um bom dia mais comprido.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "domingo"
+   ]
+  },
+  {
+   "fala": "A vizinha apareceu com um bolo de fubá e uma sombra que já tinha voltado inteira.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "bolo"
+   ]
+  },
+  {
+   "fala": "O padre começou a missa dizendo: hoje todo mundo pode olhar pro chão, que não tem do que ter medo.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "padre"
+   ]
+  },
+  {
+   "fala": "O Tião passou o resto da semana ajudando o avô a consertar o relógio de vez.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "relógio"
+   ]
+  },
+  {
+   "fala": "Quando o ponteiro andou de novo, o avô deu um sorriso que o Tião nunca tinha visto.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "sorriso"
+   ]
+  },
+  {
+   "fala": "Na hora de ir embora, o Tião olhou a própria sombra. Ela estava um passo à frente, como quem tem pressa de chegar.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "pressa"
    ]
   },
   {
