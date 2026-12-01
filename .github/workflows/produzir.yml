@@ -68,7 +68,7 @@ jobs:
           CHROME_PATH: /usr/bin/google-chrome
           HYPERFRAMES_PYTHON: python3
         run: |
-          ARGS="--max ${{ github.event.inputs.max || '6' }}"
+          ARGS="--max ${{ github.event.inputs.max || '14' }}"
           if [ -n "${{ github.event.inputs.so }}" ]; then ARGS="$ARGS --so ${{ github.event.inputs.so }}"; fi
           node fabrica-comum/processar-fila.mjs $ARGS
 
