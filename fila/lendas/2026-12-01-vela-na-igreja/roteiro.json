@@ -1,0 +1,157 @@
+{
+ "canal": "lendas",
+ "titulo": "Nessa cidade, cada pessoa tem uma vela acesa na igreja",
+ "voz": "pm_alex",
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Nessa cidade, cada pessoa tem uma vela acesa na igreja.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "vela"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quando a vela apaga, a pessoa dorme e nunca mais acorda.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "apaga"
+   ]
+  },
+  {
+   "fala": "Lá em casa, a vela do meu irmão pequeno nasceu fininha.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "fininha"
+   ]
+  },
+  {
+   "fala": "Meu pai sumia toda madrugada. Uma noite, eu o segui.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "sumia"
+   ]
+  },
+  {
+   "fala": "Ele estava lá, de joelhos, na frente de duas velas.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "A do meu irmão tava quase no fim. A dele, enorme.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "enorme"
+   ]
+  },
+  {
+   "fala": "Meu pai encostou a vela dele na do menino, e a cera escorreu.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "cera"
+   ]
+  },
+  {
+   "fala": "A chama do meu irmão cresceu. A dele encolheu.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "Eu gritei: pai, para! Você vai apagar!",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "apagar"
+   ]
+  },
+  {
+   "fala": "Eu me ajoelhei do lado dele e encostei a minha também.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   }
+  },
+  {
+   "fala": "Nessa cidade, a vela mais comprida é a de quem aprendeu a dividir. E a sua, de quem é?",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "dividir"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.32
+    }
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "SUA CIDADE?",
+  "sub": "comenta a regra"
+ },
+ "textos": {
+  "shorts_titulo": "Nessa cidade, cada pessoa tem uma vela acesa na igreja 🕯️ #shorts",
+  "youtube_titulo": "Nessa cidade, cada pessoa tem uma vela acesa na igreja",
+  "tiktok": "Nessa cidade, cada pessoa tem uma vela acesa na igreja... 🕯️ #nessacidade #misterio #historiasdeterror",
+  "descricao": "Nessa cidade, cada pessoa tem uma vela acesa na igreja. Quando a vela apaga, a pessoa dorme e nunca mais acorda.\n\nSegue o canal: regras estranhas de cidades que não existem, contadas do jeito que dá arrepio.",
+  "tags": [
+   "nessa cidade",
+   "mistério",
+   "histórias de terror",
+   "suspense",
+   "lendas do brasil",
+   "regra absurda"
+  ]
+ }
+}

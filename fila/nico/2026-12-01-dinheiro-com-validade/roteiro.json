@@ -1,0 +1,276 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "titulo": "Na minha cidade, todo dinheiro tem validade de 30 dias",
+ "voz": "pm_santa",
+ "velocidade": 1.18,
+ "formatos": [
+  "9x16"
+ ],
+ "aviso": false,
+ "musicaVol": 0.14,
+ "trechos": [
+  {
+   "fala": "Na minha cidade, todo dinheiro tem validade de trinta dias.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 380,
+      "rotulo": "VALIDADE",
+      "valor": "30 dias",
+      "cor": "verm"
+     }
+    ],
+    "texto": {
+     "pre": "Na minha cidade…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "validade"
+   ]
+  },
+  {
+   "fala": "Passou o prazo, a nota vira pó.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.4,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pó"
+   ]
+  },
+  {
+   "fala": "Minha vó era diferente. Nunca faltava nada pra ela.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "vó"
+   ]
+  },
+  {
+   "fala": "Ela entrou num prédio pequeno, com um carimbo na porta.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 360,
+      "rotulo": "CARIMBO",
+      "valor": "RENOVA",
+      "cor": "ouro"
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dinheiro renovado antes de vencer não some. Cresce.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 340,
+      "rotulo": "RENOVADO",
+      "valor": "+5%",
+      "cor": "ouro"
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cresce"
+   ]
+  },
+  {
+   "fala": "Aí o meu pai perdeu o emprego.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "emprego"
+   ]
+  },
+  {
+   "fala": "Minha vó chegou com uma sacola de notas carimbadas.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sacola"
+   ]
+  },
+  {
+   "fala": "Meu pai chorou e disse: vó, eu não posso aceitar.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "triste"
+     },
+     {
+      "el": "vo",
+      "x": 740
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Ela respondeu: dinheiro parado envelhece. Dinheiro dividido volta.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "dividido"
+   ]
+  },
+  {
+   "fala": "Na minha cidade, o dinheiro que dura é o que alguém soube guardar. E na sua, quanto vale?",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ],
+    "texto": {
+     "it": "na cidade do Nico"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.4,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "guardar"
+   ]
+  }
+ ],
+ "thumb": {
+  "selo": "NA CIDADE DO NICO",
+  "linhas": [
+   "DINHEIRO COM",
+   "*VALIDADE*"
+  ],
+  "palco": [
+   {
+    "el": "vo",
+    "x": 420,
+    "luz": true
+   },
+   {
+    "el": "placa",
+    "x": 820,
+    "y": 360,
+    "valor": "30 dias",
+    "cor": "verm"
+   }
+  ]
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, todo dinheiro tem validade de 30 dias ⏳ #shorts",
+  "youtube_titulo": "Na minha cidade, todo dinheiro tem validade de 30 dias",
+  "tiktok": "Na minha cidade, todo dinheiro tem validade de 30 dias... ⏳ #naminhacidade #historiasanimadas #educacaofinanceira",
+  "descricao": "Na cidade do Nico, todo dinheiro tem validade de 30 dias. Quem deixa parado, perde.\n\nValores ilustrativos, não é recomendação de investimento.\n\nSegue o canal: toda semana uma regra nova da cidade do Nico.",
+  "tags": [
+   "histórias animadas",
+   "na minha cidade",
+   "educação financeira",
+   "investir",
+   "grana com nico",
+   "valores ilustrativos"
+  ]
+ }
+}
