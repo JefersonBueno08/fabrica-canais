@@ -1,5 +1,0 @@
-{
- "tentativas": 1,
- "erro": "render não gerou o vídeo (auto.mjs status 0) :: voz 89.2s, 31 cenas, 294 palavras | aviso: check 9x16 com 2 erro(s) — renderizando mesmo assim, conferir | nico-2026-12-01-braco 9x16: ERRO no ffmpeg [out#0/mp4 @ 0x574f037a9680] Error opening output /home/runner/work/fabrica-canais/fabrica-canais/resultados/nico-2026-12-01-braco-9x16.mp4: No such file or directory | Error opening output file /home/runner/work/fabrica-canais/fabrica-canais/resultados/nico-2026-12-01-braco-9x16.mp4. | Error opening output files: No such file or directory |  | nico-2026-12-01-braco 16x9: não montado (rode montar.mjs) | nico-2026-12-01-braco thumb: ok thumb-youtube.png | ",
- "quando": "2026-12-01T01:08:57.778Z"
-}

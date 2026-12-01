@@ -1,5 +1,0 @@
-{
- "tentativas": 1,
- "erro": "render não gerou o vídeo (auto.mjs status 0) :: voz 73.2s, 23 cenas, 228 palavras | lendas-2026-12-01-prato 9x16: ERRO no ffmpeg [out#0/mp4 @ 0x57315fe65c40] Error opening output /home/runner/work/fabrica-canais/fabrica-canais/resultados/lendas-2026-12-01-prato-9x16.mp4: No such file or directory | Error opening output file /home/runner/work/fabrica-canais/fabrica-canais/resultados/lendas-2026-12-01-prato-9x16.mp4. | Error opening output files: No such file or directory |  | lendas-2026-12-01-prato 16x9: não montado (rode montar.mjs) | lendas-2026-12-01-prato thumb: Node.js v22.23.5 | ",
- "quando": "2026-12-01T01:04:06.442Z"
-}

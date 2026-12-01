@@ -9,6 +9,7 @@ import { fileURLToPath } from "node:url";
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const RES = path.resolve(AQUI, "../resultados");
+fs.mkdirSync(RES, { recursive: true });
 const CLI = process.env.HYPERFRAMES_CLI || path.join(process.env.USERPROFILE || "", ".claude/skills/hyperframes/scripts/plugin-cli.mjs");
 const run = (cmd, args, cwd) => spawnSync(cmd, args, { cwd, encoding: "utf8", maxBuffer: 1e9 });
 
