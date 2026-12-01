@@ -1,0 +1,35 @@
+name: Radar E Se? e referências
+on:
+  push:
+    branches: [main]
+    paths: ["radar/gatilho/**"]
+  schedule:
+    - cron: "40 */4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: radar
+  cancel-in-progress: false
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Chave temporária
+        env:
+          ENV_NICO: ${{ secrets.ENV_NICO }}
+        run: echo "$ENV_NICO" > fabrica-nico/.env.local
+      - name: Ler o canal E Se?
+        run: node fabrica-comum/radar-eses.mjs ESeocifial
+      - name: Guardar
+        run: |
+          git config user.name "fabrica-bot"
+          git config user.email "fabrica-bot@users.noreply.github.com"
+          git add radar
+          git diff --cached --quiet || git commit -m "radar: E Se? atualizado" -q
+          git pull --rebase -q || true
+          git push -q || true
