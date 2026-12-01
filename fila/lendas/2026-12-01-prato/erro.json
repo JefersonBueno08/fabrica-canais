@@ -1,0 +1,5 @@
+{
+ "tentativas": 1,
+ "erro": "render não gerou o vídeo (auto.mjs status 0) :: voz 73.2s, 23 cenas, 228 palavras |  | lendas-2026-12-01-prato 16x9: não montado (rode montar.mjs) | lendas-2026-12-01-prato thumb: Node.js v22.23.5 | ",
+ "quando": "2026-12-01T00:30:34.600Z"
+}
