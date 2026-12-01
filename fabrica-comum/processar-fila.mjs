@@ -47,8 +47,7 @@ for (const it of itens.slice(0, MAX)) {
     const saidaAuto = (a.stdout || "") + (a.stderr || ""); console.log(saidaAuto.slice(-6000));
     const longo = (rot.formatos || ["9x16"]).includes("16x9");
     const res = (f) => path.join(RAIZ, "resultados", `${nome}-${f}.mp4`);
-    if (!fs.existsSync(res("9x16")) && !(longo && fs.existsSync(res("16x9")))) throw new Error("render não gerou o vídeo (auto.mjs status " + a.status + ") :: " + saidaAuto.split("
-").filter((l) => !/efeito pulado/.test(l)).join(" | ").slice(-1800));
+    if (!fs.existsSync(res("9x16")) && !(longo && fs.existsSync(res("16x9")))) throw new Error("render não gerou o vídeo (auto.mjs status " + a.status + ") :: " + saidaAuto.split(/\r?\n/).filter((l) => !/efeito pulado/.test(l)).join(" | ").slice(-1800));
     const ag = lerJ(path.join(it.p, "agendar.json"), {});
     const feito = { quando: new Date().toISOString(), publicado: {} };
     const dests = [];
