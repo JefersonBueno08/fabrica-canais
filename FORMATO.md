@@ -28,3 +28,12 @@ Premissa NOVA e original em todo roteiro. Nunca copiar a premissa nem o texto do
 
 ## Modo aprovação (enquanto o dono não aprovar o modelo)
 Escreva **apenas 1 roteiro por canal** e ponha no `agendar.json` `{"revisao": true}`. O robô faz o vídeo e sobe **privado, sem agendar**, pro dono assistir. Só depois do OK do dono (via sessão do Claude no PC) é que se solta a semana (`agendar.json` normal com horários).
+
+## VÍDEOS DEITADOS (16:9, longos) — complemento do dono (01/12/2026)
+Seguem a onda do canal **"E Se?"** do YouTube (@ESeocifial). Antes de escrever o primeiro, a rotina faz a engenharia reversa dos vídeos mais vistos dele: título "E se você…?", duração, estrutura, ritmo, thumb (frase gigante + personagem). Só a estrutura, **nunca copiar premissa nem texto**.
+- **Premissa "E se…?"** que **escala passo a passo** e prende até o fim.
+- **O nosso personagem vive a história:** Nico no Grana com Nico, o Tião no Lendas do Brasil.
+- **Mesmo universo dos curtos "Na minha cidade":** o curto mostra a regra da cidade; o longo é "E se você morasse numa cidade onde…?".
+- **Título, thumb e descrição no padrão do canal de referência:** título curto "E se você…?", thumb com frase gigante + personagem.
+- Premissas e textos 100% originais. Voz: ElevenLabs só quando houver crédito sobrando; senão voz grátis.
+- Em modo aprovação, longos só depois do OK do dono nos curtos.
