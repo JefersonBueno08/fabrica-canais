@@ -49,6 +49,8 @@ if (EL_KEY && EL_VOZ && !process.env.SEM_ELEVENLABS && !R.sem_elevenlabs) {
     if (sub?.character_limit) {
       const resta = sub.character_limit - sub.character_count, uso = sub.character_count / sub.character_limit;
       if (resta < texto.length) throw new Error(`sem créditos (restam ${resta})`);
+      // reserva: vídeo LONGO (>4000 caracteres) só usa a voz paga se sobrar pelo menos 30% do mês pros curtos
+      if (texto.length > 4000 && resta - texto.length < 0.3 * sub.character_limit) throw new Error(`reserva de créditos pros curtos (restam ${resta}); longo vai na voz grátis`);
       if (uso >= 0.8) fs.writeFileSync(path.join(BASE, "fila", "aviso-creditos.json"), JSON.stringify({ uso_pct: Math.round(uso * 100), usados: sub.character_count, limite: sub.character_limit, quando: new Date().toISOString() }, null, 1));
     }
     const resp = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${EL_VOZ}/with-timestamps?output_format=mp3_44100_128`, {
