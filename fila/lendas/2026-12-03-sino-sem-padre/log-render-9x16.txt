@@ -1,0 +1,82 @@
+status=0 signal=null error=undefined
+--stdout--
+███████████████░░░░░░  78%  Streaming frame 1340/1401
+@hf-progress {"code":"capture","done":1340,"total":1401,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 1343/1401
+@hf-progress {"code":"capture","done":1343,"total":1401,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 1346/1401
+@hf-progress {"code":"capture","done":1346,"total":1401,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 1349/1401
+@hf-progress {"code":"capture","done":1349,"total":1401,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 1352/1401
+@hf-progress {"code":"capture","done":1352,"total":1401,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 1355/1401
+@hf-progress {"code":"capture","done":1355,"total":1401,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 1358/1401
+@hf-progress {"code":"capture","done":1358,"total":1401,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 1361/1401
+@hf-progress {"code":"capture","done":1361,"total":1401,"pct":78}
+  ███████████████████░░░░░░  79%  Streaming frame 1364/1401
+@hf-progress {"code":"capture","done":1364,"total":1401,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 1367/1401
+@hf-progress {"code":"capture","done":1367,"total":1401,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 1370/1401
+@hf-progress {"code":"capture","done":1370,"total":1401,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 1373/1401
+@hf-progress {"code":"capture","done":1373,"total":1401,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 1376/1401
+@hf-progress {"code":"capture","done":1376,"total":1401,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 1379/1401
+@hf-progress {"code":"capture","done":1379,"total":1401,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 1382/1401
+@hf-progress {"code":"capture","done":1382,"total":1401,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 1385/1401
+@hf-progress {"code":"capture","done":1385,"total":1401,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 1388/1401
+@hf-progress {"code":"capture","done":1388,"total":1401,"pct":79}
+  ████████████████████░░░░░  80%  Streaming frame 1391/1401
+@hf-progress {"code":"capture","done":1391,"total":1401,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 1394/1401
+@hf-progress {"code":"capture","done":1394,"total":1401,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 1397/1401
+@hf-progress {"code":"capture","done":1397,"total":1401,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 1400/1401
+@hf-progress {"code":"capture","done":1400,"total":1401,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 1401/1401
+@hf-progress {"code":"capture","done":1401,"total":1401,"pct":80}
+  ██████████████████████░░░  90%  Encoding frame 1353/1401
+@hf-progress {"code":"encode","done":1353,"total":1401,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 1367/1401
+@hf-progress {"code":"encode","done":1367,"total":1401,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 1388/1401
+@hf-progress {"code":"encode","done":1388,"total":1401,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 1401/1401
+@hf-progress {"code":"encode","done":1401,"total":1401,"pct":90}
+  ██████████████████████░░░  90%  Assembling final video
+@hf-progress {"code":"assemble","done":0,"total":46.67,"pct":90}
+  ████████████████████████░  99%  Assembling final video
+@hf-progress {"code":"assemble","done":46.67,"total":46.67,"pct":99}
+  █████████████████████████  100%  Render complete
+
+◇  /home/runner/work/fabrica-canais/fabrica-canais/motions/lendas-2026-12-03-sino-sem-padre/9x16/render-bruto.mp4
+   33.3 MB · 46.7s video · rendered in 2m 33.9s
+   beginframe capture · software gpu · compile 1.3s · extract 0.0s · audio 9.4s · probe 0.1s · setup 1.6s · capture 2m 30.4s · encode (during capture) 2m 30.4s · assemble 0.4s
+@hf-result {"version":1,"operation":"render","reference_background":{"kind":"solid","rgb":[0,0,0]}}
+
+--stderr--
+edMs":2944,"message":"resolved","forceScreenshot":false,"browserGpuMode":"software","multiplier":1,"p95Ms":130,"medianMs":108}
+[INFO] [Render:trace] {"renderJobId":"431497d0-2f38-47ad-9011-9ea5b31f212e","phase":"worker_resolution","status":"checkpoint","elapsedMs":2945,"message":"resolved","workerCount":1}
+[INFO] streaming-encode gate {"renderJobId":"431497d0-2f38-47ad-9011-9ea5b31f212e","enabled":true,"reason":"single_worker","configFlag":true,"durationCapEnabled":false,"outputFormat":"mp4","workerCount":1,"durationSeconds":46.67,"maxDurationSeconds":240}
+[INFO] [Render:trace] {"renderJobId":"431497d0-2f38-47ad-9011-9ea5b31f212e","phase":"capture_strategy","status":"checkpoint","elapsedMs":2946,"message":"resolved","workerCount":1,"forceScreenshot":false,"captureBeyondViewport":null,"useStreamingEncode":true,"useLayeredComposite":false,"usePageSideCompositing":false,"hasHdrContent":false,"hasShaderTransitions":false,"isPngSequence":false}
+[INFO] [Render:trace] {"renderJobId":"431497d0-2f38-47ad-9011-9ea5b31f212e","phase":"capture_streaming","status":"start","elapsedMs":2947,"stagePhase":"capturing","workerCount":1,"forceScreenshot":false,"totalFrames":1401,"framesCompleted":0,"captureMode":"beginframe","captureOperation":"beginFrame"}
+[Browser:WARN] GSAP target #s9-cs-olhos not found. https://gsap.com
+[INFO] [audio] phases {"renderJobId":"431497d0-2f38-47ad-9011-9ea5b31f212e","prepare":928,"groups":0,"mix":193,"master":0,"encode":2113,"guard":6145}
+[INFO] [Render:trace] {"renderJobId":"431497d0-2f38-47ad-9011-9ea5b31f212e","phase":"audio_process","status":"end","elapsedMs":10738,"durationMs":9382,"audioCount":5}
+[INFO] [Render:trace] {"renderJobId":"431497d0-2f38-47ad-9011-9ea5b31f212e","phase":"capture_streaming","status":"checkpoint","elapsedMs":32948,"message":"stage still running","stagePhase":"capturing","workerCount":1,"forceScreenshot":false,"totalFrames":1401,"framesCompleted":270,"captureMode":"beginframe","captureOperation":"beginFrame","heartbeatIndex":1,"stageElapsedMs":30001}
+[INFO] [Render:trace] {"renderJobId":"431497d0-2f38-47ad-9011-9ea5b31f212e","phase":"capture_streaming","status":"checkpoint","elapsedMs":62958,"message":"stage still running","stagePhase":"capturing","workerCount":1,"forceScreenshot":false,"totalFrames":1401,"framesCompleted":554,"captureMode":"beginframe","captureOperation":"beginFrame","heartbeatIndex":2,"stageElapsedMs":60011}
+[Browser:WARN] GSAP target  not found. https://gsap.com
+[INFO] [Render:trace] {"renderJobId":"431497d0-2f38-47ad-9011-9ea5b31f212e","phase":"capture_streaming","status":"checkpoint","elapsedMs":122962,"message":"stage still running","stagePhase":"capturing","workerCount":1,"forceScreenshot":false,"totalFrames":1401,"framesCompleted":1120,"captureMode":"beginframe","captureOperation":"beginFrame","heartbeatIndex":3,"stageElapsedMs":120015}
+[INFO] [Render:trace] {"renderJobId":"431497d0-2f38-47ad-9011-9ea5b31f212e","phase":"capture_streaming","status":"end","elapsedMs":153351,"durationMs":150404,"stagePhase":"capturing","workerCount":1,"forceScreenshot":false,"totalFrames":1401,"framesCompleted":1401,"captureMode":"beginframe","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"431497d0-2f38-47ad-9011-9ea5b31f212e","phase":"assemble","status":"start","elapsedMs":153352,"stagePhase":"capturing","hasAudio":true,"workerCount":1,"forceScreenshot":false,"totalFrames":1401,"framesCompleted":1401,"captureMode":"beginframe","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"431497d0-2f38-47ad-9011-9ea5b31f212e","phase":"assemble","status":"end","elapsedMs":153779,"durationMs":426,"stagePhase":"capturing","hasAudio":true,"workerCount":1,"forceScreenshot":false,"totalFrames":1401,"framesCompleted":1401,"captureMode":"beginframe","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"431497d0-2f38-47ad-9011-9ea5b31f212e","phase":"pipeline","status":"checkpoint","elapsedMs":153830,"message":"artifact validated","totalElapsedMs":153829}
