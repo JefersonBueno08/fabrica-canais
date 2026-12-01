@@ -37,7 +37,7 @@ const GAP = R.pausa ?? 0.28;
 //     palavra sai do alinhamento por letra que a própria API devolve. Se falhar ou não houver chave, cai no Kokoro (grátis).
 const segs = []; let palavrasEL = null;
 const EL_KEY = process.env.ELEVENLABS_API_KEY;
-const EL_VOZ = R.voz_id || process.env[`ELEVENLABS_VOICE_${canal.toUpperCase()}`] || process.env.ELEVENLABS_VOICE;
+const EL_VOZ = R.voz_id || process.env[`ELEVENLABS_VOICE_${canal.toUpperCase()}`] || process.env.ELEVENLABS_VOICE || "8GmsjNWRZ3Rk8VmRpvBZ"; // Daniel - Warm, Confident & Compelling (escolha do dono; id não é segredo)
 if (EL_KEY && EL_VOZ && !process.env.SEM_ELEVENLABS && !R.sem_elevenlabs) {
   try {
     // modelo padrão: Multilingual v2 (português natural e estável; 1 crédito por letra). Só o v3 entende [tags] de emoção.
