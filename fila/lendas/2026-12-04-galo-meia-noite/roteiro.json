@@ -1,0 +1,137 @@
+{
+ "canal": "lendas",
+ "titulo": "Na minha cidade, se o galo cantar à meia-noite, ninguém abre a porta",
+ "voz": "pm_alex",
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, se o galo cantar à meia-noite, ninguém abre a porta.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "meia-noite"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Nem pra parente, nem pra vizinho, nem pra pedir ajuda.",
+   "cena": {
+    "tipo": "estrada"
+   }
+  },
+  {
+   "fala": "Porque o galo não está cantando pra gente.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "gente"
+   ]
+  },
+  {
+   "fala": "Lá em casa, a minha mãe jurava que ele canta pra chamar quem já morreu.",
+   "cena": {
+    "tipo": "mesa"
+   }
+  },
+  {
+   "fala": "Uma noite, o galo cantou, e bateram na porta.",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "Era a voz do meu primo, que morava longe, pedindo pra entrar.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "primo"
+   ]
+  },
+  {
+   "fala": "Eu quase abri. Mas a minha mãe tapou a minha boca.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   }
+  },
+  {
+   "fala": "De manhã, a ligação: meu primo tinha falecido naquela noite, a mil quilômetros.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "falecido"
+   ]
+  },
+  {
+   "fala": "Quem bate depois do galo não vem visitar. Vem se despedir.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "Você abriria a porta? Comenta.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   }
+  }
+ ],
+ "fim": {
+  "titulo": "SUA CIDADE?",
+  "sub": "comenta a regra"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, se o galo cantar à meia-noite, ninguém abre a porta 😨 #shorts",
+  "youtube_titulo": "Na minha cidade, se o galo cantar à meia-noite, ninguém abre a porta",
+  "tiktok": "Na minha cidade, se o galo cantar à meia-noite, ninguém abre a porta... 😨 #naminhacidade #lendas #folclore",
+  "descricao": "Na minha cidade, se o galo cantar à meia-noite, ninguém abre a porta.\n\nSegue o canal: histórias do interior do Brasil, contadas do jeito que dá medo.",
+  "tags": [
+   "na minha cidade",
+   "histórias de terror",
+   "lendas brasileiras",
+   "folclore",
+   "galo",
+   "meia-noite",
+   "lendas do brasil"
+  ]
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "titulo": "Na minha cidade, o cartão de crédito tem fome",
+ "voz": "pm_santa",
+ "velocidade": 1.18,
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "aviso": false,
+ "musicaVol": 0.14,
+ "trechos": [
+  {
+   "fala": "Na minha cidade, o cartão de crédito tem fome.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ],
+    "texto": {
+     "pre": "Na minha cidade…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "fome"
+   ]
+  },
+  {
+   "fala": "Se você paga a fatura inteira, ele fica quietinho.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "inteira"
+   ]
+  },
+  {
+   "fala": "Mas se você paga só o mínimo, ele come o resto.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 330,
+      "rotulo": "SÓ O MÍNIMO",
+      "valor": "R$ 150",
+      "cor": "verm",
+      "w": 520,
+      "h": 170,
+      "tam": 90
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.4,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mínimo"
+   ]
+  },
+  {
+   "fala": "O Lucas devia mil reais e pagou só o mínimo.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "No mês seguinte, o cartão cobrou juros sobre o que sobrou.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 330,
+      "rotulo": "JUROS",
+      "valor": "14% ao mês",
+      "cor": "verm",
+      "w": 520,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "juros"
+   ]
+  },
+  {
+   "fala": "Em um ano, aquela dívida de mil virou quase cinco mil.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 330,
+      "rotulo": "DÍVIDA DE R$ 1.000",
+      "valor": "R$ 4.818",
+      "cor": "verm",
+      "w": 520,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.5,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cinco mil"
+   ]
+  },
+  {
+   "fala": "Fatura inteira, sempre que der. Senão, o cartão engorda.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.5,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "inteira"
+   ]
+  },
+  {
+   "fala": "Valores ilustrativos, não é recomendação. Segue o Nico.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "shorts_titulo": "Na minha cidade, o cartão de crédito tem fome 💸 #shorts",
+  "youtube_titulo": "Na minha cidade, o cartão de crédito tem fome",
+  "tiktok": "Na minha cidade, o cartão de crédito tem fome 💸 #naminhacidade #educacaofinanceira #dinheiro",
+  "descricao": "Na minha cidade, o cartão de crédito tem fome.\n\nValores ilustrativos, não é recomendação financeira.\n\nSegue o canal: toda semana uma história nova da cidade do Nico.",
+  "tags": [
+   "histórias animadas",
+   "na minha cidade",
+   "educação financeira",
+   "grana com nico",
+   "cartão de crédito",
+   "juros"
+  ]
+ }
+}

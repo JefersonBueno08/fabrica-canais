@@ -1,0 +1,149 @@
+{
+ "canal": "lendas",
+ "titulo": "Na minha cidade, o retrato de quem morreu fica virado pra parede",
+ "voz": "pm_alex",
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, o retrato de quem morreu fica virado pra parede por sete dias.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "parede"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quem desvira antes da hora escuta passos na sala.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "passos"
+   ]
+  },
+  {
+   "fala": "Lá em casa, o retrato era do meu tio.",
+   "cena": {
+    "tipo": "avo"
+   }
+  },
+  {
+   "fala": "Na quinta noite, eu fiquei com saudade e virei o retrato.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "normal"
+    }
+   }
+  },
+  {
+   "fala": "Ele sorria. Mas o sorriso estava um pouco diferente.",
+   "cena": {
+    "tipo": "rostoDela"
+   },
+   "destaques": [
+    "diferente"
+   ]
+  },
+  {
+   "fala": "Foi quando ouvi a cadeira da sala arrastando.",
+   "cena": {
+    "tipo": "ouvido"
+   },
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "Passos. Devagar. Parando atrás da minha porta.",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "atrás"
+   ]
+  },
+  {
+   "fala": "Virei o retrato de volta, tremendo, e pedi desculpa.",
+   "cena": {
+    "tipo": "mesa"
+   }
+  },
+  {
+   "fala": "Os passos foram embora. E ficou o cheiro do cigarro dele.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "cigarro"
+   ]
+  },
+  {
+   "fala": "Quem vai embora precisa de sete dias pra se despedir sem ser visto.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "vazia": true
+    }
+   },
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "Na sua cidade, o que fazem com os retratos? Comenta aí.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   }
+  }
+ ],
+ "fim": {
+  "titulo": "SUA CIDADE?",
+  "sub": "comenta a regra"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, o retrato de quem morreu fica virado pra parede 😨 #shorts",
+  "youtube_titulo": "Na minha cidade, o retrato de quem morreu fica virado pra parede",
+  "tiktok": "Na minha cidade, o retrato de quem morreu fica virado pra parede... 😨 #naminhacidade #lendas #folclore",
+  "descricao": "Na minha cidade, o retrato de quem morreu fica virado pra parede.\n\nSegue o canal: histórias do interior do Brasil, contadas do jeito que dá medo.",
+  "tags": [
+   "na minha cidade",
+   "histórias de terror",
+   "lendas brasileiras",
+   "folclore",
+   "retrato",
+   "luto",
+   "lendas do brasil"
+  ]
+ }
+}

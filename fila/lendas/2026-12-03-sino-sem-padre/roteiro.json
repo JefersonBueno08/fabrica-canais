@@ -1,0 +1,146 @@
+{
+ "canal": "lendas",
+ "titulo": "Na minha cidade, o sino toca sozinho e a gente conta as badaladas",
+ "voz": "pm_alex",
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, o sino da igreja toca sozinho, sem padre.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "sozinho"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Todo mundo para o que está fazendo e conta as badaladas.",
+   "cena": {
+    "tipo": "estrada"
+   }
+  },
+  {
+   "fala": "Três é pra dormir tranquilo. Sete é pra trancar a casa.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "sete"
+   ]
+  },
+  {
+   "fala": "Lá em casa, o meu pai sempre contava em voz alta.",
+   "cena": {
+    "tipo": "mesa"
+   }
+  },
+  {
+   "fala": "Uma noite, o sino tocou, e eu contei junto.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "normal"
+    }
+   }
+  },
+  {
+   "fala": "Cinco. Seis. Sete. Oito. Nove. Dez.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "dez"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "Dez. Ninguém na cidade nunca tinha ouvido dez.",
+   "cena": {
+    "tipo": "telhado"
+   }
+  },
+  {
+   "fala": "Meu pai ficou pálido e apagou todas as luzes.",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "assustado"
+    }
+   }
+  },
+  {
+   "fala": "De manhã, uma casa da rua de cima estava vazia. Sem ninguém. Com a porta aberta.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "vazia": true
+    }
+   },
+   "destaques": [
+    "vazia"
+   ]
+  },
+  {
+   "fala": "O sino não avisa a hora. Ele avisa quantos vão embora.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "Comenta quantas badaladas você ouviu.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   }
+  }
+ ],
+ "fim": {
+  "titulo": "SUA CIDADE?",
+  "sub": "comenta a regra"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, o sino toca sozinho e a gente conta as badaladas 😨 #shorts",
+  "youtube_titulo": "Na minha cidade, o sino toca sozinho e a gente conta as badaladas",
+  "tiktok": "Na minha cidade, o sino toca sozinho e a gente conta as badaladas... 😨 #naminhacidade #lendas #folclore",
+  "descricao": "Na minha cidade, o sino toca sozinho e a gente conta as badaladas.\n\nSegue o canal: histórias do interior do Brasil, contadas do jeito que dá medo.",
+  "tags": [
+   "na minha cidade",
+   "histórias de terror",
+   "lendas brasileiras",
+   "folclore",
+   "sino",
+   "igreja",
+   "lendas do brasil"
+  ]
+ }
+}

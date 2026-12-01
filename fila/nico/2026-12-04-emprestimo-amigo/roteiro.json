@@ -1,0 +1,205 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "titulo": "Na minha cidade, quem empresta dinheiro pro amigo perde os dois",
+ "voz": "pm_santa",
+ "velocidade": 1.18,
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "aviso": false,
+ "musicaVol": 0.14,
+ "trechos": [
+  {
+   "fala": "Na minha cidade, quem empresta dinheiro pro amigo perde os dois.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ],
+    "texto": {
+     "pre": "Na minha cidade…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "perde"
+   ]
+  },
+  {
+   "fala": "O dinheiro vai embora. E a amizade vai junto, de vergonha.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "nico",
+      "x": 780,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "vergonha"
+   ]
+  },
+  {
+   "fala": "O meu tio emprestou quinhentos reais pro compadre.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "camisa": "#3a3d46"
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "quinhentos"
+   ]
+  },
+  {
+   "fala": "O compadre não pagou. E passou a atravessar a rua quando via ele.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste"
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Agora o meu tio só empresta o que pode dar de presente.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "camisa": "#3a3d46",
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "presente"
+   ]
+  },
+  {
+   "fala": "Se voltar, é bônus. Se não voltar, a amizade fica intacta.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "pote",
+      "x": 540,
+      "de": 0.1,
+      "ate": 0.6,
+      "ouro": true,
+      "rotulo": "SE VOLTAR, BÔNUS"
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.4,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "bônus"
+   ]
+  },
+  {
+   "fala": "Só empresta o que você aguenta nunca ver de novo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Valores ilustrativos, não é recomendação. Segue o Nico.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "shorts_titulo": "Na minha cidade, quem empresta dinheiro pro amigo perde os dois 💸 #shorts",
+  "youtube_titulo": "Na minha cidade, quem empresta dinheiro pro amigo perde os dois",
+  "tiktok": "Na minha cidade, quem empresta dinheiro pro amigo perde os dois 💸 #naminhacidade #educacaofinanceira #dinheiro",
+  "descricao": "Na minha cidade, quem empresta dinheiro pro amigo perde os dois.\n\nValores ilustrativos, não é recomendação financeira.\n\nSegue o canal: toda semana uma história nova da cidade do Nico.",
+  "tags": [
+   "histórias animadas",
+   "na minha cidade",
+   "educação financeira",
+   "grana com nico",
+   "empréstimo",
+   "amizade"
+  ]
+ }
+}

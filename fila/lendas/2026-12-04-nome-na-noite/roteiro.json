@@ -1,0 +1,140 @@
+{
+ "canal": "lendas",
+ "titulo": "Na minha cidade, ninguém responde quando chamam o nome de noite",
+ "voz": "pm_alex",
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, ninguém responde quando chamam o nome de noite.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "responde"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Se for gente de verdade, chama de novo. E vem com lanterna.",
+   "cena": {
+    "tipo": "casa"
+   }
+  },
+  {
+   "fala": "Se for outra coisa, chama uma vez só.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "uma vez"
+   ]
+  },
+  {
+   "fala": "Lá em casa, o meu avô ensinou isso desde pequeno.",
+   "cena": {
+    "tipo": "avo"
+   }
+  },
+  {
+   "fala": "Uma noite, eu estava na varanda e ouvi: Tião.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "Tião"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "Era a voz da minha mãe. Mas ela estava dormindo.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "dormindo"
+   ]
+  },
+  {
+   "fala": "Eu quase respondi. A boca já estava aberta.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   }
+  },
+  {
+   "fala": "Então o meu avô apareceu e respondeu por mim: ele não está.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "não está"
+   ]
+  },
+  {
+   "fala": "A voz riu. E nunca mais chamou.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "Quem responde dá o endereço. Comenta se você já respondeu.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   }
+  }
+ ],
+ "fim": {
+  "titulo": "SUA CIDADE?",
+  "sub": "comenta a regra"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, ninguém responde quando chamam o nome de noite 😨 #shorts",
+  "youtube_titulo": "Na minha cidade, ninguém responde quando chamam o nome de noite",
+  "tiktok": "Na minha cidade, ninguém responde quando chamam o nome de noite... 😨 #naminhacidade #lendas #folclore",
+  "descricao": "Na minha cidade, ninguém responde quando chamam o nome de noite.\n\nSegue o canal: histórias do interior do Brasil, contadas do jeito que dá medo.",
+  "tags": [
+   "na minha cidade",
+   "histórias de terror",
+   "lendas brasileiras",
+   "folclore",
+   "nome",
+   "noite",
+   "lendas do brasil"
+  ]
+ }
+}

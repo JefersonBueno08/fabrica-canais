@@ -1,0 +1,146 @@
+{
+ "canal": "lendas",
+ "titulo": "Na minha cidade, ninguém assobia depois das seis da tarde",
+ "voz": "pm_alex",
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, ninguém assobia depois das seis da tarde.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "assobia"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Nem criança, nem velho, nem o padeiro.",
+   "cena": {
+    "tipo": "casa"
+   }
+  },
+  {
+   "fala": "Quem assobia, ouve outro assobio responder, bem mais perto.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "responder"
+   ]
+  },
+  {
+   "fala": "Lá em casa, a regra era do meu avô.",
+   "cena": {
+    "tipo": "avo"
+   }
+  },
+  {
+   "fala": "Eu achei besteira e assobiei no quintal, de noite.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "normal"
+    }
+   }
+  },
+  {
+   "fala": "Do mato, veio a resposta. Igualzinho ao meu.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "resposta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "Assobiei de novo. Ele respondeu de novo. Mais perto.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "perto"
+   ]
+  },
+  {
+   "fala": "Corri pra dentro e o meu avô fechou a porta sem dizer nada.",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "assustado"
+    }
+   }
+  },
+  {
+   "fala": "Só depois ele contou: quem responde nunca é o dono do assobio.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "nunca"
+   ]
+  },
+  {
+   "fala": "É quem está aprendendo a chamar a gente pelo nome.",
+   "cena": {
+    "tipo": "telhado"
+   },
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "Comenta qual regra estranha tem na sua cidade.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   }
+  }
+ ],
+ "fim": {
+  "titulo": "SUA CIDADE?",
+  "sub": "comenta a regra"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, ninguém assobia depois das seis da tarde 😨 #shorts",
+  "youtube_titulo": "Na minha cidade, ninguém assobia depois das seis da tarde",
+  "tiktok": "Na minha cidade, ninguém assobia depois das seis da tarde... 😨 #naminhacidade #lendas #folclore",
+  "descricao": "Na minha cidade, ninguém assobia depois das seis da tarde.\n\nSegue o canal: histórias do interior do Brasil, contadas do jeito que dá medo.",
+  "tags": [
+   "na minha cidade",
+   "histórias de terror",
+   "lendas brasileiras",
+   "folclore",
+   "assobio",
+   "saci",
+   "lendas do brasil"
+  ]
+ }
+}

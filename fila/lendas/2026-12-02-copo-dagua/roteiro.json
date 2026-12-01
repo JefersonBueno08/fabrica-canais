@@ -1,0 +1,146 @@
+{
+ "canal": "lendas",
+ "titulo": "Na minha cidade, todo mundo deixa um copo d'água debaixo da cama",
+ "voz": "pm_alex",
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, todo mundo dorme com um copo d'água debaixo da cama.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "copo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Se de manhã o copo estiver vazio, a casa inteira fica quieta.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "vazio"
+   ]
+  },
+  {
+   "fala": "Ninguém comenta. Só troca a água e segue o dia.",
+   "cena": {
+    "tipo": "casa"
+   }
+  },
+  {
+   "fala": "Lá em casa, quem enchia os copos era a minha avó.",
+   "cena": {
+    "tipo": "avo"
+   }
+  },
+  {
+   "fala": "Uma noite, ela estava no hospital e ninguém encheu o copo.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "ninguém"
+   ]
+  },
+  {
+   "fala": "Eu acordei com sede. E ouvi alguém bebendo debaixo da cama.",
+   "cena": {
+    "tipo": "ouvido"
+   },
+   "destaques": [
+    "bebendo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "Devagar. Gole por gole. Depois, um suspiro de alívio.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "alívio"
+   ]
+  },
+  {
+   "fala": "Fiquei duas horas sem respirar.",
+   "cena": {
+    "tipo": "olhoFechado"
+   }
+  },
+  {
+   "fala": "Na manhã seguinte, a minha avó ligou: tinha melhorado na madrugada.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   }
+  },
+  {
+   "fala": "Quem mora debaixo da cama cuida da gente, desde que tenha água.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "água"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.32
+    }
+   ]
+  },
+  {
+   "fala": "E você, enche o seu copo? Conta nos comentários.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   }
+  }
+ ],
+ "fim": {
+  "titulo": "SUA CIDADE?",
+  "sub": "comenta a regra"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, todo mundo deixa um copo d'água debaixo da cama 😨 #shorts",
+  "youtube_titulo": "Na minha cidade, todo mundo deixa um copo d'água debaixo da cama",
+  "tiktok": "Na minha cidade, todo mundo deixa um copo d'água debaixo da cama... 😨 #naminhacidade #lendas #folclore",
+  "descricao": "Na minha cidade, todo mundo deixa um copo d'água debaixo da cama.\n\nSegue o canal: histórias do interior do Brasil, contadas do jeito que dá medo.",
+  "tags": [
+   "na minha cidade",
+   "histórias de terror",
+   "lendas brasileiras",
+   "folclore",
+   "copo d'água",
+   "assombração",
+   "lendas do brasil"
+  ]
+ }
+}
