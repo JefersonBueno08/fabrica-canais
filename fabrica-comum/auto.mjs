@@ -156,5 +156,5 @@ for (const f of ep.formatos) {
   if (erros) console.log(`aviso: check ${f} com ${erros} erro(s) — renderizando mesmo assim, conferir`);
 }
 const rr = run(process.execPath, [path.join(FAB, "renderizar.mjs"), pasta], { cwd: FAB, ok: true });
-console.log((rr.stdout || "").trim().split("\n").slice(-3).join(" | "));
+console.log(((rr.stdout || "") + " " + (rr.stderr || "")).trim().split("\n").join(" | ").slice(-2500));
 fs.rmSync(TMP, { recursive: true, force: true });
