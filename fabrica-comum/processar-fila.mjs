@@ -43,10 +43,12 @@ for (const it of itens.slice(0, MAX)) {
     const rot = lerJ(path.join(pasta, "roteiro.json"));
     rot.canal = it.canal;
     fs.writeFileSync(path.join(pasta, "roteiro.json"), JSON.stringify(rot));
-    const a = spawnSync(process.execPath, [path.join(AQUI, "auto.mjs"), pasta], { stdio: "inherit", cwd: RAIZ, env: process.env });
+    const a = spawnSync(process.execPath, [path.join(AQUI, "auto.mjs"), pasta], { encoding: "utf8", maxBuffer: 1e9, cwd: RAIZ, env: process.env });
+    const saidaAuto = (a.stdout || "") + (a.stderr || ""); console.log(saidaAuto.slice(-6000));
     const longo = (rot.formatos || ["9x16"]).includes("16x9");
     const res = (f) => path.join(RAIZ, "resultados", `${nome}-${f}.mp4`);
-    if (!fs.existsSync(res("9x16")) && !(longo && fs.existsSync(res("16x9")))) throw new Error("render não gerou o vídeo (auto.mjs status " + a.status + ")");
+    if (!fs.existsSync(res("9x16")) && !(longo && fs.existsSync(res("16x9")))) throw new Error("render não gerou o vídeo (auto.mjs status " + a.status + ") :: " + saidaAuto.split("
+").filter((l) => !/efeito pulado/.test(l)).join(" | ").slice(-1800));
     const ag = lerJ(path.join(it.p, "agendar.json"), {});
     const feito = { quando: new Date().toISOString(), publicado: {} };
     const dests = [];
@@ -71,7 +73,7 @@ for (const it of itens.slice(0, MAX)) {
   } catch (e) {
     falhas++;
     console.log("ERRO:", e.message);
-    fs.writeFileSync(path.join(it.p, "erro.json"), JSON.stringify({ tentativas: it.tentativas + 1, erro: String(e.message).slice(0, 500), quando: new Date().toISOString() }, null, 1));
+    fs.writeFileSync(path.join(it.p, "erro.json"), JSON.stringify({ tentativas: it.tentativas + 1, erro: String(e.message).slice(0, 2500), quando: new Date().toISOString() }, null, 1));
   }
 }
 process.exit(falhas && falhas === Math.min(itens.length, MAX) ? 1 : 0);
