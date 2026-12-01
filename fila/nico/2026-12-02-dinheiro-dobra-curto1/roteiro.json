@@ -1,0 +1,258 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "Na minha cidade, o dinheiro dobra todo dia",
+ "velocidade": 1.18,
+ "formatos": [
+  "9x16"
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, o dinheiro dobra todo dia. Mas só se você não encostar nele.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ],
+    "texto": {
+     "pre": "Na minha cidade…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dobra"
+   ]
+  },
+  {
+   "fala": "Dia um, um real. Dia dois, dois reais.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 2",
+      "valor": "R$ 2",
+      "cor": "ouro",
+      "w": 520,
+      "h": 170,
+      "tam": 90
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dois"
+   ]
+  },
+  {
+   "fala": "Todo mundo gasta no primeiro dia. Em bala, chiclete, figurinha.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "gasta"
+   ]
+  },
+  {
+   "fala": "Eu decidi esperar. O Lucas riu da minha cara.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 400,
+      "pose": "cruzado",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "esperar"
+   ]
+  },
+  {
+   "fala": "Dia cinco, dezesseis reais. Dia sete, sessenta e quatro.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 7",
+      "valor": "R$ 64",
+      "cor": "ouro",
+      "w": 520,
+      "h": 170,
+      "tam": 90
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sessenta"
+   ]
+  },
+  {
+   "fala": "Quando bati cinco mil, as pessoas faziam fila na minha porta pedindo emprestado.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 260
+     },
+     {
+      "el": "pai",
+      "x": 540
+     },
+     {
+      "el": "lucas",
+      "x": 820
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "fila"
+   ]
+  },
+  {
+   "fala": "Mas se eu tirasse um único centavo, o monte voltava pra um real.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "MEXEU",
+      "valor": "R$ 1",
+      "cor": "verm",
+      "w": 520,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "centavo"
+   ]
+  },
+  {
+   "fala": "Tentação é o preço de esperar. Só que no dia catorze, a minha geladeira queimou.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "geladeira"
+   ]
+  },
+  {
+   "fala": "O vídeo completo está no canal: e se o seu dinheiro dobrasse todo dia?",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "canal"
+   ]
+  }
+ ],
+ "textos": {
+  "shorts_titulo": "Na minha cidade, o dinheiro dobra todo dia 💸 #shorts",
+  "youtube_titulo": "Na minha cidade, o dinheiro dobra todo dia",
+  "tiktok": "Na minha cidade, o dinheiro dobra todo dia 💸 #naminhacidade #educacaofinanceira #dinheiro #juroscompostos",
+  "descricao": "Na minha cidade, o dinheiro dobra todo dia, mas só se você não encostar nele.\n\nValores ilustrativos, não é recomendação financeira.\n\nO vídeo completo está no canal: E se o seu dinheiro DOBRASSE todo dia?",
+  "tags": [
+   "na minha cidade",
+   "educação financeira",
+   "grana com nico",
+   "juros compostos",
+   "e se"
+  ]
+ }
+}

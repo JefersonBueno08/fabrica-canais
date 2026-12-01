@@ -1,0 +1,173 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Na minha cidade, a sua sombra fala por você",
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, a sua sombra não mente. Mas ela pode falar por você.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "falar"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "No nono dia de atraso, meu avô perguntou do relógio no jantar.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "nono"
+   ]
+  },
+  {
+   "fala": "E eu escutei a minha voz dizer: não fui eu.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "voz"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Só que a minha boca estava fechada.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "fechada"
+   ]
+  },
+  {
+   "fala": "Era a minha sombra, falando da janela. Repetindo a minha mentira.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1.05,
+     "ate": 1.2
+    }
+   },
+   "destaques": [
+    "janela"
+   ]
+  },
+  {
+   "fala": "Ela já estava oito horas atrasada. Mais comprida, mais magra, mais parecida comigo.",
+   "cena": {
+    "tipo": "rostoDela"
+   },
+   "destaques": [
+    "oito"
+   ]
+  },
+  {
+   "fala": "Quem fica sem sombra ali some do retrato e da cabeça dos outros.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "some"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Eu bati na porta do avô, tremendo. E ele estava com o relógio colado nas mãos.",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "relógio"
+   ]
+  },
+  {
+   "fala": "Ele disse: não é a mentira que atrasa a sombra. É o medo de contar.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "medo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu falei a verdade. E a minha sombra levantou a cabeça.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "verdade"
+   ]
+  },
+  {
+   "fala": "O que o meu avô fez depois eu só conto no vídeo completo, que está no canal.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "canal"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, a sua sombra fala por você 😨 #shorts",
+  "youtube_titulo": "Na minha cidade, a sua sombra fala por você",
+  "tiktok": "Na minha cidade, a sua sombra fala por você... 😨 #naminhacidade #lendas #sombra #misterio",
+  "descricao": "Quando a sombra atrasa demais, ela passa a repetir a mentira por você.\n\nO vídeo completo está no canal: E se o atraso da sua SOMBRA DOBRASSE todo dia?",
+  "tags": [
+   "na minha cidade",
+   "sombra",
+   "histórias de terror",
+   "mistério",
+   "lendas do brasil",
+   "e se"
+  ]
+ }
+}
