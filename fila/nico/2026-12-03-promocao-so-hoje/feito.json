@@ -1,0 +1,21 @@
+{
+ "quando": "2026-12-01T16:13:33.787Z",
+ "publicado": {
+  "youtube_shorts": {
+   "id": "GkN1XHik5Y4",
+   "link": "https://youtu.be/GkN1XHik5Y4",
+   "status": "uploaded",
+   "privacidade": "private",
+   "agendado": "2026-12-03T13:30:00Z",
+   "quando": "2026-12-01T16:13:35.550Z"
+  },
+  "youtube_longo": {
+   "id": "UkpJHWPLxHg",
+   "link": "https://youtu.be/UkpJHWPLxHg",
+   "status": "uploaded",
+   "privacidade": "private",
+   "agendado": "2026-12-03T13:50:00Z",
+   "quando": "2026-12-01T16:13:37.664Z"
+  }
+ }
+}
