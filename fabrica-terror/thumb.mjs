@@ -13,7 +13,7 @@ import { CHROME, CHROME_ARGS } from "../ambiente.mjs";
 
 const pasta = path.resolve(process.argv[2] || ".");
 const ep = JSON.parse(fs.readFileSync(path.join(pasta, "episodio.json"), "utf8"));
-const t = ep.thumb;
+const t = ep.thumb || { cena: ep.cenas[0].tipo, o: ep.cenas[0].o, linhas: String(ep.titulo).toUpperCase().match(/.{1,22}(s|$)/g).slice(0, 3).map((s) => s.trim()) };
 const fonte = new URL("../fontes/oswald-700.woff2", import.meta.url);
 const fonteUrl = "data:font/woff2;base64," + fs.readFileSync(fonte).toString("base64");
 const { svg } = cena(t.cena, "th", t.o || {});
