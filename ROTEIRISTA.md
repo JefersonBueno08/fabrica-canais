@@ -1,3 +1,5 @@
+# LEIA PRIMEIRO: FORMATO.md (novo formato obrigatório desde 01/12/2026). Onde este manual falar de lendas regionais ou Minas, vale o FORMATO.md.
+
 # Manual do roteirista (rotina na nuvem do Claude)
 
 Objetivo: todo dia deixar na pasta `fila/` os roteiros prontos do dia seguinte. O GitHub Actions faz o resto sozinho (voz, render, agendamento no YouTube).
