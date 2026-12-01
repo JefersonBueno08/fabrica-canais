@@ -44,7 +44,9 @@ for (const it of itens.slice(0, MAX)) {
     rot.canal = it.canal;
     fs.writeFileSync(path.join(pasta, "roteiro.json"), JSON.stringify(rot));
     const a = spawnSync(process.execPath, [path.join(AQUI, "auto.mjs"), pasta], { encoding: "utf8", maxBuffer: 1e9, cwd: RAIZ, env: process.env });
-    const saidaAuto = (a.stdout || "") + (a.stderr || ""); console.log(saidaAuto.slice(-6000));
+    const saidaAuto = (a.stdout || "") + (a.stderr || "");
+    fs.writeFileSync(path.join(it.p, "log-auto.txt"), saidaAuto.slice(-8000));
+    for (const fl of fs.existsSync(pasta) ? fs.readdirSync(pasta).filter((n) => n.startsWith("log-render-")) : []) fs.copyFileSync(path.join(pasta, fl), path.join(it.p, fl)); console.log(saidaAuto.slice(-6000));
     const longo = (rot.formatos || ["9x16"]).includes("16x9");
     const res = (f) => path.join(RAIZ, "resultados", `${nome}-${f}.mp4`);
     if (!fs.existsSync(res("9x16")) && !(longo && fs.existsSync(res("16x9")))) throw new Error("render não gerou o vídeo (auto.mjs status " + a.status + ") :: " + saidaAuto.split(/\r?\n/).filter((l) => !/efeito pulado/.test(l)).join(" | ").slice(-1800));

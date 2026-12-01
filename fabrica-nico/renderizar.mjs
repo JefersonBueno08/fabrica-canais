@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const RES = path.resolve(AQUI, "../resultados");
 const CLI = process.env.HYPERFRAMES_CLI || path.join(process.env.USERPROFILE || "", ".claude/skills/hyperframes/scripts/plugin-cli.mjs");
-const run = (cmd, args, cwd) => spawnSync(cmd, args, { cwd, encoding: "utf8" });
+const run = (cmd, args, cwd) => spawnSync(cmd, args, { cwd, encoding: "utf8", maxBuffer: 1e9 });
 
 for (const arg of process.argv.slice(2)) {
   const pasta = path.resolve(arg), nome = path.basename(pasta);
@@ -20,6 +20,11 @@ for (const arg of process.argv.slice(2)) {
     if (!fs.existsSync(path.join(proj, "index.html"))) { console.log(`${nome} ${f}: não montado (rode montar.mjs)`); continue; }
     const tmp = path.join(proj, "render-bruto.mp4");
     const r = run(process.execPath, [CLI, "render", "-o", tmp], proj);
+    fs.writeFileSync(path.join(pasta, `log-render-${f}.txt`), `status=${r.status} signal=${r.signal} error=${r.error}
+--stdout--
+${(r.stdout||"").slice(-4000)}
+--stderr--
+${(r.stderr||"").slice(-4000)}`);
     if (!fs.existsSync(tmp)) { console.log(`${nome} ${f}: ERRO no render ${(r.stderr || r.stdout || "").slice(-300)}`); continue; }
     const ff = run("ffmpeg", ["-v", "error", "-y", "-i", tmp, "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", fim]);
     if (!fs.existsSync(fim)) { console.log(`${nome} ${f}: ERRO no ffmpeg ${(ff.stderr || "").slice(-400)}`); continue; }
