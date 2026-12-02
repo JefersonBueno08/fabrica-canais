@@ -60,11 +60,11 @@ for (const it of itens.slice(0, MAX)) {
     for (const [flag, quando] of dests) {
       const pa = [path.join(FAB, "publicar.mjs"), pasta, flag, ...(ag.revisao ? ["--privado"] : quando ? ["--agendar", quando] : [])];
       const r = spawnSync(process.execPath, pa, { cwd: FAB, encoding: "utf8", env: process.env });
-      console.log((r.stdout || "").trim(), (r.stderr || "").trim().slice(-300));
+      const sp = ((r.stdout || "") + " " + (r.stderr || "")).trim(); console.log(sp.slice(-800)); (feito.saidas ||= []).push(sp.slice(-500));
       if (r.status === 0) alguma = true; else feito.erros = [...(feito.erros || []), flag];
     }
     feito.publicado = lerJ(path.join(pasta, "publicado.json"), {});
-    if (!alguma && dests.length) throw new Error("nada foi publicado/agendado: " + JSON.stringify(feito.erros));
+    if (!alguma && dests.length) throw new Error("nada foi publicado/agendado: " + JSON.stringify(feito.erros) + " :: " + (feito.saidas || []).join(" | ").replace(/s+/g, " ").slice(0, 1500));
     fs.writeFileSync(path.join(it.p, "feito.json"), JSON.stringify(feito, null, 1));
     fs.rmSync(path.join(it.p, "erro.json"), { force: true });
     const th = path.join(pasta, "thumb-youtube.png");
