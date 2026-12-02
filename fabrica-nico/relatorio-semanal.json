@@ -1,0 +1,97 @@
+{
+ "canal": "nico",
+ "periodo": [
+  "2026-11-24",
+  "2026-12-01"
+ ],
+ "gerado": "2026-12-02T21:04:27.864Z",
+ "melhores_variantes": [],
+ "todas_variantes": [],
+ "videos": [
+  {
+   "id": "L5NFegB_TMY",
+   "link": "https://youtu.be/L5NFegB_TMY",
+   "views": 1019,
+   "minutos": 192,
+   "retencao_pct": 59.7,
+   "inscritos": 3,
+   "item": null,
+   "tipo": null,
+   "titulo": null,
+   "variante": null
+  },
+  {
+   "id": "wvU_eJnUZ88",
+   "link": "https://youtu.be/wvU_eJnUZ88",
+   "views": 101,
+   "minutos": 8,
+   "retencao_pct": 79.9,
+   "inscritos": 1,
+   "item": null,
+   "tipo": null,
+   "titulo": null,
+   "variante": null
+  },
+  {
+   "id": "ynSQ8moxx5U",
+   "link": "https://youtu.be/ynSQ8moxx5U",
+   "views": 97,
+   "minutos": 5,
+   "retencao_pct": 28.7,
+   "inscritos": 0,
+   "item": null,
+   "tipo": null,
+   "titulo": null,
+   "variante": null
+  },
+  {
+   "id": "5ltj5pf7mJU",
+   "link": "https://youtu.be/5ltj5pf7mJU",
+   "views": 29,
+   "minutos": 1,
+   "retencao_pct": 22.3,
+   "inscritos": 0,
+   "item": null,
+   "tipo": null,
+   "titulo": null,
+   "variante": null
+  },
+  {
+   "id": "E3b9zDcxtwc",
+   "link": "https://youtu.be/E3b9zDcxtwc",
+   "views": 6,
+   "minutos": 0,
+   "retencao_pct": 17.1,
+   "inscritos": 0,
+   "item": null,
+   "tipo": null,
+   "titulo": null,
+   "variante": null
+  },
+  {
+   "id": "e3tXkjhAEBQ",
+   "link": "https://youtu.be/e3tXkjhAEBQ",
+   "views": 5,
+   "minutos": 0,
+   "retencao_pct": 12,
+   "inscritos": 0,
+   "item": null,
+   "tipo": null,
+   "titulo": null,
+   "variante": null
+  },
+  {
+   "id": "clXJf_ttX70",
+   "link": "https://youtu.be/clXJf_ttX70",
+   "views": 1,
+   "minutos": 0,
+   "retencao_pct": 13.3,
+   "inscritos": 0,
+   "item": null,
+   "tipo": null,
+   "titulo": null,
+   "variante": null
+  }
+ ],
+ "leitura": "Ainda sem vídeos com variante gravada: os próximos roteiros trazem o campo variante."
+}
