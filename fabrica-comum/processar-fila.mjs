@@ -27,6 +27,8 @@ for (const canal of ["lendas", "nico"]) {
     if (SO && SO !== `${canal}/${id}`) continue;
     const err = lerJ(path.join(p, "erro.json"), { tentativas: 0 });
     if (err.tentativas >= 3) continue;
+    const ag0 = lerJ(path.join(p, "agendar.json"), {}); const t0 = Math.min(...[ag0.shorts, ag0.longo].filter(Boolean).map((x) => +new Date(x)), Infinity);
+    if (t0 > Date.now() + 30 * 3600e3) continue; // longe demais: espera (limite diário de envios do YouTube)
     itens.push({ canal, id, p, tentativas: err.tentativas });
   }
 }
@@ -74,7 +76,8 @@ for (const it of itens.slice(0, MAX)) {
   } catch (e) {
     falhas++;
     console.log("ERRO:", e.message);
-    fs.writeFileSync(path.join(it.p, "erro.json"), JSON.stringify({ tentativas: it.tentativas + 1, erro: String(e.message).slice(0, 2500), quando: new Date().toISOString() }, null, 1));
+    const limite = /uploadLimitExceeded/.test(e.message); if (limite) console.log("uploadLimitExceeded");
+    fs.writeFileSync(path.join(it.p, "erro.json"), JSON.stringify({ tentativas: limite ? it.tentativas : it.tentativas + 1, erro: String(e.message).slice(0, 2500), quando: new Date().toISOString() }, null, 1));
   }
 }
 process.exit(falhas && falhas === Math.min(itens.length, MAX) ? 1 : 0);

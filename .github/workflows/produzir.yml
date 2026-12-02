@@ -79,6 +79,7 @@ jobs:
             git diff --cached --quiet || git commit -m "fila: resultado" -q
             for t in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
             grep -q "fila: 0 pendente" /tmp/saida.txt && break
+            grep -q "uploadLimitExceeded" /tmp/saida.txt && break
           done
 
       - name: Guardar o resultado no repositório
