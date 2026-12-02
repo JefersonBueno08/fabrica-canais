@@ -22,9 +22,14 @@ jobs:
       - name: Chave temporária
         env:
           ENV_NICO: ${{ secrets.ENV_NICO }}
-        run: echo "$ENV_NICO" > fabrica-nico/.env.local
+          ENV_LENDAS: ${{ secrets.ENV_LENDAS }}
+        run: |
+          echo "$ENV_NICO" > fabrica-nico/.env.local
+          echo "$ENV_LENDAS" > fabrica-terror/.env.local
       - name: Ler o canal E Se?
         run: node fabrica-comum/radar-eses.mjs ESeocifial
+      - name: Listar o que já está no nosso YouTube
+        run: node fabrica-comum/listar-yt.mjs
       - name: Guardar
         run: |
           git config user.name "fabrica-bot"

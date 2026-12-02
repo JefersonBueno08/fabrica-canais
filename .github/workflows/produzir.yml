@@ -68,9 +68,18 @@ jobs:
           CHROME_PATH: /usr/bin/google-chrome
           HYPERFRAMES_PYTHON: python3
         run: |
-          ARGS="--max ${{ github.event.inputs.max || '14' }}"
-          if [ -n "${{ github.event.inputs.so }}" ]; then ARGS="$ARGS --so ${{ github.event.inputs.so }}"; fi
-          node fabrica-comum/processar-fila.mjs $ARGS
+          ARGS=""
+          if [ -n "${{ github.event.inputs.so }}" ]; then ARGS="--so ${{ github.event.inputs.so }}"; fi
+          git config user.name "fabrica-bot"
+          git config user.email "fabrica-bot@users.noreply.github.com"
+          # um vídeo por vez: depois de cada um grava o resultado no repositório (com tentativas), pra nunca perder o registro
+          for i in $(seq 1 ${{ github.event.inputs.max || 14 }}); do
+            node fabrica-comum/processar-fila.mjs --max 1 $ARGS | tee /tmp/saida.txt || true
+            git add fila
+            git diff --cached --quiet || git commit -m "fila: resultado" -q
+            for t in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
+            grep -q "fila: 0 pendente" /tmp/saida.txt && break
+          done
 
       - name: Guardar o resultado no repositório
         if: always() && steps.pend.outputs.n != '0'
