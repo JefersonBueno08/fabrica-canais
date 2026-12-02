@@ -1,4 +1,4 @@
-voz: ElevenLabs 45.0s
-voz 45.0s, 10 cenas, 114 palavras
+voz: ElevenLabs 44.1s
+voz 44.1s, 10 cenas, 114 palavras
 aviso: check 9x16 com 1 erro(s) — renderizando mesmo assim, conferir
-nico-2026-12-02-dinheiro-dobra-curto2 9x16: ok → /home/runner/work/fabrica-canais/fabrica-canais/resultados/nico-2026-12-02-dinheiro-dobra-curto2-9x16.mp4 | nico-2026-12-02-dinheiro-dobra-curto2 16x9: não montado (rode montar.mjs) | nico-2026-12-02-dinheiro-dobra-curto2 thumb: ok thumb-youtube.png
+nico-2026-12-02-dinheiro-dobra-curto2 9x16: já existe | nico-2026-12-02-dinheiro-dobra-curto2 16x9: não montado (rode montar.mjs)
