@@ -37,50 +37,69 @@ const GAP = R.pausa ?? 0.28;
 //     palavra sai do alinhamento por letra que a própria API devolve. Se falhar ou não houver chave, cai no Kokoro (grátis).
 const segs = []; let palavrasEL = null;
 const EL_KEY = process.env.ELEVENLABS_API_KEY;
-const EL_VOZ = R.voz_id || process.env[`ELEVENLABS_VOICE_${canal.toUpperCase()}`] || process.env.ELEVENLABS_VOICE || "8GmsjNWRZ3Rk8VmRpvBZ"; // Daniel - Warm, Confident & Compelling (escolha do dono; id não é segredo)
+const VOZ_PADRAO = { nico: "dX7gRq1dIvLTgUaWpEFn", lendas: "GIuLCSVfgJaUuh7hYOY8" }; // Rafael Valente (Nico) e Lucas (Lendas): vozes nativas do Brasil; ids não são segredo
+const EL_VOZ = R.voz_id || process.env[`ELEVENLABS_VOICE_${canal.toUpperCase()}`] || process.env.ELEVENLABS_VOICE || VOZ_PADRAO[canal];
 if (EL_KEY && EL_VOZ && !process.env.SEM_ELEVENLABS && !R.sem_elevenlabs) {
   try {
-    // modelo padrão: Multilingual v2 (português natural e estável; 1 crédito por letra). Só o v3 entende [tags] de emoção.
-    const MODELO = R.modelo_voz || process.env.ELEVENLABS_MODELO || "eleven_multilingual_v2";
-    if (MODELO !== "eleven_v3") R.trechos.forEach((t) => { t.fala = t.fala.replace(/\[[^\]]*\]\s*/g, ""); });
-    const sep = " ", texto = R.trechos.map((t) => t.fala).join(sep);
+    // Modelos em ordem de preferência: v4 (o mais natural) → v3 → Multilingual v2. Só v3/v4 entendem [tags] de emoção.
+    const MODELOS = R.modelo_voz ? [R.modelo_voz] : process.env.ELEVENLABS_MODELO ? [process.env.ELEVENLABS_MODELO] : ["eleven_v4", "eleven_v3", "eleven_multilingual_v2"];
+    const comTags = (m) => m === "eleven_v3" || m === "eleven_v4";
+    const semTags = (s) => s.replace(/\[[^\]]*\]\s*/g, "");
+    const totalChars = R.trechos.reduce((s, t) => s + semTags(t.fala).length + 1, 0);
     // créditos: sem saldo → cai na voz grátis só deste vídeo; passou de 80% do mês → grava aviso em fila/aviso-creditos.json
     const sub = await fetch("https://api.elevenlabs.io/v1/user/subscription", { headers: { "xi-api-key": EL_KEY } }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
     if (sub?.character_limit) {
       const resta = sub.character_limit - sub.character_count, uso = sub.character_count / sub.character_limit;
-      if (resta < texto.length) throw new Error(`sem créditos (restam ${resta})`);
-      // plano Creator: vídeo LONGO (>4000 caracteres) usa a voz grátis, a não ser que o roteiro tenha "voz_paga": true (pra proteger os curtos)
-      if (texto.length > 4000 && !R.voz_paga) throw new Error("longo na voz gratis (plano Creator protege os curtos)");
+      if (resta < totalChars) throw new Error(`sem créditos (restam ${resta})`);
       if (uso >= 0.8) fs.writeFileSync(path.join(BASE, "fila", "aviso-creditos.json"), JSON.stringify({ uso_pct: Math.round(uso * 100), usados: sub.character_count, limite: sub.character_limit, quando: new Date().toISOString() }, null, 1));
     }
-    const resp = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${EL_VOZ}/with-timestamps?output_format=mp3_44100_128`, {
-      method: "POST", headers: { "xi-api-key": EL_KEY, "content-type": "application/json" },
-      body: JSON.stringify({ text: texto, model_id: MODELO, language_code: "pt", voice_settings: { stability: R.estabilidade ?? 0.4, similarity_boost: 0.8, style: 0.35, use_speaker_boost: true, speed: R.velocidade_el ?? 1.0 } }) });
-    if (!resp.ok) throw new Error("HTTP " + resp.status + " " + (await resp.text()).slice(0, 200));
-    const j = await resp.json(); const al = j.alignment || j.normalized_alignment;
-    if (!al || al.characters.length !== texto.length) throw new Error("alinhamento não bate com o texto (" + (al?.characters.length) + " x " + texto.length + ")");
-    const bruto = path.join(TMP, "el.mp3"); fs.writeFileSync(bruto, Buffer.from(j.audio_base64, "base64"));
-    run("ffmpeg", ["-v", "error", "-y", "-i", bruto, "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "44100", "-b:a", "192k", path.join(AUD, "narracao.mp3")]);
-    const S = al.character_start_times_seconds, E = al.character_end_times_seconds, totalAudio = dur(path.join(AUD, "narracao.mp3"));
-    palavrasEL = []; let off = 0;
-    R.trechos.forEach((t, i) => {
-      const nextOff = off + t.fala.length + sep.length, ini = i === 0 ? 0 : S[off];
-      const fimT = i + 1 < R.trechos.length ? S[nextOff] : totalAudio;
-      segs.push({ ini, d: fimT - ini });
-      // palavras fora das tags [ ... ]
-      let dentro = false, w = "", ws = 0, we = 0;
-      const fecha = () => { if (w) { palavrasEL.push({ w, s: +ws.toFixed(2), e: +we.toFixed(2), tr: i }); w = ""; } };
-      for (let k = 0; k < t.fala.length; k++) {
-        const ch = t.fala[k], ix = off + k;
-        if (ch === "[") { fecha(); dentro = true; continue; }
-        if (ch === "]") { dentro = false; continue; }
-        if (dentro) continue;
-        if (/\s/.test(ch)) { fecha(); continue; }
-        if (!w) ws = S[ix]; w += ch; we = E[ix];
+    // grupos de trechos de até 4500 caracteres (vídeo longo = vários pedidos, com o texto anterior como contexto pra manter o tom)
+    const grupos = []; let gAtual = [], nAtual = 0;
+    R.trechos.forEach((t, i) => { if (nAtual + t.fala.length + 1 > 4500 && gAtual.length) { grupos.push(gAtual); gAtual = []; nAtual = 0; } gAtual.push(i); nAtual += t.fala.length + 1; });
+    grupos.push(gAtual);
+    const sintetizar = async (M) => {
+      const falas = R.trechos.map((t) => (comTags(M) ? t.fala : semTags(t.fala)));
+      const mp3s = [], segsTmp = [], palTmp = []; let base = 0, textoAnterior = "";
+      for (const [gi, idx] of grupos.entries()) {
+        const texto = idx.map((i) => falas[i]).join(" ");
+        const corpo = { text: texto, model_id: M, language_code: "pt", voice_settings: comTags(M) ? { stability: R.estabilidade ?? 0.5 } : { stability: R.estabilidade ?? 0.4, similarity_boost: 0.8, style: 0.35, use_speaker_boost: true, speed: R.velocidade_el ?? 1.0 } };
+        if (textoAnterior && M !== "eleven_v3") corpo.previous_text = textoAnterior.slice(-400);
+        const url = `https://api.elevenlabs.io/v1/text-to-speech/${EL_VOZ}/with-timestamps?output_format=mp3_44100_128`;
+        let resp = await fetch(url, { method: "POST", headers: { "xi-api-key": EL_KEY, "content-type": "application/json" }, body: JSON.stringify(corpo) });
+        if (resp.status === 400 || resp.status === 422) { delete corpo.previous_text; resp = await fetch(url, { method: "POST", headers: { "xi-api-key": EL_KEY, "content-type": "application/json" }, body: JSON.stringify({ text: texto, model_id: M, language_code: "pt" }) }); }
+        if (!resp.ok) throw new Error(`${M}: HTTP ${resp.status} ${(await resp.text()).slice(0, 200)}`);
+        const j = await resp.json(); const al = j.alignment || j.normalized_alignment;
+        if (!al || al.characters.length !== texto.length) throw new Error(`${M}: alinhamento não bate (${al?.characters.length} x ${texto.length})`);
+        const mp3 = path.join(TMP, `el${gi}.mp3`); fs.writeFileSync(mp3, Buffer.from(j.audio_base64, "base64")); mp3s.push(mp3);
+        const dG = dur(mp3), S = al.character_start_times_seconds, E = al.character_end_times_seconds;
+        let off = 0;
+        idx.forEach((i, pos) => {
+          const fala = falas[i], nextOff = off + fala.length + 1;
+          const ini = base + (gi === 0 && pos === 0 ? 0 : S[off]);
+          const fimT = pos + 1 < idx.length ? base + S[nextOff] : base + dG;
+          segsTmp[i] = { ini, d: fimT - ini };
+          let dentro = false, w = "", ws = 0, we = 0;
+          const fecha = () => { if (w) { palTmp.push({ w, s: +ws.toFixed(2), e: +we.toFixed(2), tr: i }); w = ""; } };
+          for (let k = 0; k < fala.length; k++) {
+            const ch = fala[k], ix = off + k;
+            if (ch === "[") { fecha(); dentro = true; continue; }
+            if (ch === "]") { dentro = false; continue; }
+            if (dentro) continue;
+            if (/\s/.test(ch)) { fecha(); continue; }
+            if (!w) ws = base + S[ix]; w += ch; we = base + E[ix];
+          }
+          fecha(); off = nextOff;
+        });
+        base += dG; textoAnterior = texto;
       }
-      fecha(); off = nextOff;
-    });
-    console.log("voz: ElevenLabs", totalAudio.toFixed(1) + "s");
+      fs.writeFileSync(path.join(TMP, "el-lista.txt"), mp3s.map((f) => `file '${f.replace(/\\/g, "/")}'`).join("\n"));
+      run("ffmpeg", ["-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", path.join(TMP, "el-lista.txt"), "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "44100", "-b:a", "192k", path.join(AUD, "narracao.mp3")]);
+      return { segsTmp, palTmp };
+    };
+    let res = null, erroM = "";
+    for (const M of MODELOS) { try { res = await sintetizar(M); console.log("voz: ElevenLabs", M, "·", EL_VOZ, "·", grupos.length, "parte(s)"); break; } catch (e) { erroM += e.message + " | "; console.log("modelo falhou:", e.message); } }
+    if (!res) throw new Error(erroM);
+    res.segsTmp.forEach((s) => segs.push(s)); palavrasEL = res.palTmp;
   } catch (e) { console.log("ElevenLabs falhou, usando Kokoro:", e.message); segs.length = 0; palavrasEL = null; }
 }
 // 1b) voz por trecho no Kokoro (reserva grátis; o tempo de cada cena sai do tamanho de cada pedaço de áudio)
