@@ -1,0 +1,1813 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "E se a sua casa GANHASSE um cômodo novo toda noite?",
+ "velocidade": 0.9,
+ "formatos": [
+  "16x9"
+ ],
+ "pausa": 0.55,
+ "sem_elevenlabs": false,
+ "coracao": [
+  380,
+  560
+ ],
+ "trechos": [
+  {
+   "fala": "Na quinta noite, o Tião abriu uma porta que não existia e ouviu a própria voz chamando lá de dentro.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "porta"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "E se a sua casa ganhasse um cômodo novo toda noite?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "cômodo"
+   ]
+  },
+  {
+   "fala": "Parece sonho de quem mora apertado. Mas na cidade do Tião, esse sonho tem dono.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "dono"
+   ]
+  },
+  {
+   "fala": "Fique até o fim. Porque no décimo dia, a casa já era maior que a cidade inteira.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "décimo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na cidade do Tião existe uma regra que as crianças aprendem antes de aprender a rezar.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.12
+    }
+   },
+   "destaques": [
+    "regra"
+   ]
+  },
+  {
+   "fala": "Nunca diga em voz alta que a sua casa é pequena.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "pequena"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Porque a casa escuta. E a casa gosta de agradar.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "escuta"
+   ]
+  },
+  {
+   "fala": "Quem reclama do espaço na hora errada acorda com um cômodo a mais.",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "cômodo"
+   ]
+  },
+  {
+   "fala": "Um por noite. Sempre uma porta nova, onde antes só tinha parede.",
+   "cena": {
+    "tipo": "forro"
+   },
+   "destaques": [
+    "porta"
+   ]
+  },
+  {
+   "fala": "E ninguém nunca conseguiu devolver nenhum.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "devolver"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Tião morava com a mãe, o avô e o irmão pequeno, o Zeca, numa casa de dois cômodos.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.1
+    }
+   },
+   "destaques": [
+    "dois"
+   ]
+  },
+  {
+   "fala": "Um quarto pra todo mundo dormir, e uma cozinha com o fogão a lenha.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "quarto"
+   ]
+  },
+  {
+   "fala": "De noite, os quatro dormiam grudados, cada um com o pé do outro na cara.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "grudados"
+   ]
+  },
+  {
+   "fala": "O avô roncava como um motor velho. O Zeca chutava dormindo. A mãe falava sozinha.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "roncava"
+   ]
+  },
+  {
+   "fala": "O Tião tinha doze anos. E já estava cansado de nunca ficar sozinho.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "sozinho"
+   ]
+  },
+  {
+   "fala": "Numa terça-feira, depois de levar um chute no olho, ele não aguentou.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "chute"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ficou olhando o teto e falou baixinho, só pra si mesmo: queria um quarto só meu.",
+   "cena": {
+    "tipo": "forro"
+   },
+   "destaques": [
+    "quarto"
+   ]
+  },
+  {
+   "fala": "Falou baixinho. Mas a casa tem ouvido de gente grande.",
+   "cena": {
+    "tipo": "ouvido"
+   },
+   "destaques": [
+    "ouvido"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O Tião virou de lado e dormiu com a cara no travesseiro de palha, sem imaginar o que tinha acabado de fazer.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "palha"
+   ]
+  },
+  {
+   "fala": "Na casa dos outros também já tinha acontecido. Só que ninguém falava disso em voz alta.",
+   "cena": {
+    "tipo": "telhado"
+   },
+   "destaques": [
+    "voz"
+   ]
+  },
+  {
+   "fala": "Dia um. De manhã, o Tião foi buscar água e a mãe chamou ele no corredor.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.1
+    }
+   },
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Ele parou. Corredor? Naquela casa nunca teve corredor.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "Corredor"
+   ]
+  },
+  {
+   "fala": "Entre o quarto e a cozinha, onde antes tinha uma parede de pau a pique, agora tinha uma porta de madeira escura.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "porta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele abriu devagar. Dentro, uma cama de solteiro, uma janela e um cheiro de capim cortado.",
+   "cena": {
+    "tipo": "tiaoQuarto"
+   },
+   "destaques": [
+    "cama"
+   ]
+  },
+  {
+   "fala": "Era exatamente o quarto que ele tinha imaginado. Até o lençol azul.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "lençol"
+   ]
+  },
+  {
+   "fala": "O avô espiou da porta, coçou a barba e não disse nada. Só ficou pálido.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "pálido"
+   ]
+  },
+  {
+   "fala": "A mãe achou bênção. Disse que Deus tinha ouvido a reza dela.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "bênção"
+   ]
+  },
+  {
+   "fala": "Ela rezou, agradeceu e fez um café mais forte. Ninguém lembrou de perguntar de onde veio a porta.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "café"
+   ]
+  },
+  {
+   "fala": "O Zeca bateu na parede nova pra ver se era de verdade. A parede bateu de volta. Fraquinho, mas bateu.",
+   "cena": {
+    "tipo": "ouvido"
+   },
+   "destaques": [
+    "bateu"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Tião dormiu sozinho pela primeira vez na vida. E foi a melhor noite dele.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "sozinho"
+   ]
+  },
+  {
+   "fala": "Dia dois. Quando acordou, tinha outra porta no corredor.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1.05,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "outra"
+   ]
+  },
+  {
+   "fala": "Dessa vez, uma salinha com sofá, tapete e um relógio de parede que marcava a hora certa.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "salinha"
+   ]
+  },
+  {
+   "fala": "O Zeca correu pra lá e pulou no sofá. A mãe sorriu pela primeira vez em meses.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "Zeca"
+   ]
+  },
+  {
+   "fala": "Na hora do almoço, a família comeu na salinha pela primeira vez, em pratos de louça que também não eram deles.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "louça"
+   ]
+  },
+  {
+   "fala": "A mãe passou o dedo na borda do prato e tirou uma lasca de alegria de dentro do peito.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "alegria"
+   ]
+  },
+  {
+   "fala": "Ninguém na rua comentou. Mas o Tião percebeu os vizinhos olhando pro telhado.",
+   "cena": {
+    "tipo": "telhado"
+   },
+   "destaques": [
+    "telhado"
+   ]
+  },
+  {
+   "fala": "Era só um telhado maior que o de ontem. Ou ele estava enxergando coisa.",
+   "cena": {
+    "tipo": "telhado",
+    "o": {
+     "de": 1,
+     "ate": 1.12
+    }
+   },
+   "destaques": [
+    "maior"
+   ]
+  },
+  {
+   "fala": "Naquela noite, ele deitou no quarto novo e escutou a casa respirar.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "respirar"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Um estalo no madeiramento, como quem se espreguiça.",
+   "cena": {
+    "tipo": "forro"
+   },
+   "destaques": [
+    "estalo"
+   ]
+  },
+  {
+   "fala": "Dia três. Um banheiro de verdade, com bacia, pia e água quente.",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "banheiro"
+   ]
+  },
+  {
+   "fala": "O avô entrou, olhou a pia e voltou calado. Falou só uma coisa: não peçam mais nada.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "peçam"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele lavou o rosto no espelho redondo e ficou muito tempo olhando a própria cara.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "espelho"
+   ]
+  },
+  {
+   "fala": "Dizem que, quando a casa é boa demais pra ser verdade, a gente deve estranhar. O avô estranhava.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "estranhar"
+   ]
+  },
+  {
+   "fala": "O Tião não entendeu. Como alguém reclama de ganhar um banheiro?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "reclama"
+   ]
+  },
+  {
+   "fala": "Porque o avô conhecia a regra melhor que ninguém. Só ainda não tinha contado por quê.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "regra"
+   ]
+  },
+  {
+   "fala": "Dia quatro. Um escritório, com mesa de cedro, estante e livros que ninguém ali sabia ler.",
+   "cena": {
+    "tipo": "forro"
+   },
+   "destaques": [
+    "escritório"
+   ]
+  },
+  {
+   "fala": "Os livros tinham nomes de gente da cidade na capa. Ele pegou um e viu o próprio nome.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "nome"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dentro, só páginas em branco. Menos a última, que dizia: ainda cabe mais.",
+   "cena": {
+    "tipo": "tesoura"
+   },
+   "destaques": [
+    "última"
+   ]
+  },
+  {
+   "fala": "O Tião fechou o livro rápido e foi pro quintal respirar.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "quintal"
+   ]
+  },
+  {
+   "fala": "Foi quando ele viu os vizinhos parados na cerca, olhando pra casa sem piscar.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "cerca"
+   ]
+  },
+  {
+   "fala": "A dona Cida, do outro lado, cochichou: cuidado, menino. A minha casa também cresceu uma vez.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "cresceu"
+   ]
+  },
+  {
+   "fala": "Ela só contou isso. E entrou chorando.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1.05,
+     "ate": 1.2
+    }
+   },
+   "destaques": [
+    "chorando"
+   ]
+  },
+  {
+   "fala": "Dia cinco. Uma cozinha nova, só de azulejo branco. E uma despensa cheia de pote vazio.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "despensa"
+   ]
+  },
+  {
+   "fala": "O Tião achou que era generosidade da casa. Mas os potes tinham etiqueta: um pra cada morador.",
+   "cena": {
+    "tipo": "tiaoQuarto"
+   },
+   "destaques": [
+    "etiqueta"
+   ]
+  },
+  {
+   "fala": "A etiqueta do Zeca estava rabiscada. A dele, quase apagada.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "apagada"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Tião passou o dedo na etiqueta apagada e percebeu que ela era feita de poeira, não de tinta.",
+   "cena": {
+    "tipo": "tesoura"
+   },
+   "destaques": [
+    "poeira"
+   ]
+  },
+  {
+   "fala": "A poeira vinha subindo de uma fresta no chão. Uma fresta que dava pra um porão que ninguém conhecia.",
+   "cena": {
+    "tipo": "forro"
+   },
+   "destaques": [
+    "porão"
+   ]
+  },
+  {
+   "fala": "Naquela noite, a casa estava mais comprida. Pra ir do quarto da mãe até o dele, eram trinta passos.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "trinta"
+   ]
+  },
+  {
+   "fala": "Quem dormia no quarto velho só escutava os outros por um fio de voz.",
+   "cena": {
+    "tipo": "ouvido"
+   },
+   "destaques": [
+    "fio"
+   ]
+  },
+  {
+   "fala": "O avô começou a dormir sentado, na cadeira da cozinha, olhando pra porta.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "cadeira"
+   ]
+  },
+  {
+   "fala": "O Tião passou a levar comida pro velho de manhã. Ele recusava. Dizia que já tinha comido o bastante de memória.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "comida"
+   ]
+  },
+  {
+   "fala": "Foi a primeira vez que o Tião teve medo de perder o avô de um jeito que não era morrer.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "perder"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia seis. Um quarto idêntico ao primeiro. Mesma cama, mesmo lençol azul. Mas com alguém deitado.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "idêntico"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Um menino de costas, com o cobertor até a cabeça. Respirando devagar.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "costas"
+   ]
+  },
+  {
+   "fala": "O Tião não teve coragem de chegar perto. Fechou a porta e passou a chave.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "chave"
+   ]
+  },
+  {
+   "fala": "No outro dia, a chave estava do lado de dentro. E a porta, entreaberta.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "entreaberta"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Dia sete. A casa já tinha vinte e um cômodos. E não cabia mais no terreno.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "vinte"
+   ]
+  },
+  {
+   "fala": "O telhado passou da cerca, da vala e do pé de goiaba. Vinha engolindo o quintal inteiro.",
+   "cena": {
+    "tipo": "telhado"
+   },
+   "destaques": [
+    "engolindo"
+   ]
+  },
+  {
+   "fala": "O vizinho do lado acordou com uma parede nova no quarto dele. Era parede da casa do Tião.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "parede"
+   ]
+  },
+  {
+   "fala": "O povo da cidade se juntou na frente do portão. Ninguém falava. Só olhavam.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "portão"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O padre apareceu com a água benta, tremendo, e jogou na porta. A porta bebeu a água.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "padre"
+   ]
+  },
+  {
+   "fala": "Ele benzeu três vezes e foi embora dizendo que aquilo não era coisa do mal. Era coisa de vontade.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "vontade"
+   ]
+  },
+  {
+   "fala": "Antes de ir, ele falou baixo com a mãe: se a casa pedir mais, não responda. Casa também tem fome.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "fome"
+   ]
+  },
+  {
+   "fala": "A mãe assentiu. Mas quem tem saudade escuta o que quer.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "saudade"
+   ]
+  },
+  {
+   "fala": "Vontade de quem? O Tião ainda não sabia.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "quem"
+   ]
+  },
+  {
+   "fala": "Dia oito. Um corredor sem fim. Quarenta portas de cada lado, todas iguais.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "Quarenta"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O Zeca se perdeu logo de manhã. A mãe passou duas horas chamando, e a voz dela voltava de todas as portas.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "perdeu"
+   ]
+  },
+  {
+   "fala": "Quando acharam o menino, ele estava rindo, escondido atrás de um armário de fraldas.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "armário"
+   ]
+  },
+  {
+   "fala": "Mas disse uma coisa estranha: tem um moço me chamando pelo nome do papai.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "moço"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O pai deles tinha ido embora antes do Zeca nascer. Ninguém falava dele naquela casa.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "pai"
+   ]
+  },
+  {
+   "fala": "O Tião percebeu que a casa não estava só aumentando. Estava procurando.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "procurando"
+   ]
+  },
+  {
+   "fala": "Procurando o quê? Ele fez essa pergunta pro avô naquela madrugada.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "pergunta"
+   ]
+  },
+  {
+   "fala": "E o avô, de olho fundo, respondeu: a casa procura quem foi embora, filho.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "embora"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Cada cômodo é uma cadeira vazia. Ela tenta encher o lugar de quem falta.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "cadeira"
+   ]
+  },
+  {
+   "fala": "Dia nove. O número de portas já passava de cem.",
+   "cena": {
+    "tipo": "forro"
+   },
+   "destaques": [
+    "cem"
+   ]
+  },
+  {
+   "fala": "O Tião perdeu a conta das horas. Dentro da casa, o dia e a noite eram a mesma coisa.",
+   "cena": {
+    "tipo": "forro"
+   },
+   "destaques": [
+    "horas"
+   ]
+  },
+  {
+   "fala": "Ele tentou riscar a parede com um carvão pra marcar o caminho. O carvão sumia assim que ele soltava.",
+   "cena": {
+    "tipo": "tesoura"
+   },
+   "destaques": [
+    "carvão"
+   ]
+  },
+  {
+   "fala": "Dentro de cada uma, um cômodo diferente. Uma sala de costura, uma capela, um estábulo, uma sala de aula.",
+   "cena": {
+    "tipo": "tiaoPorta"
+   },
+   "destaques": [
+    "capela"
+   ]
+  },
+  {
+   "fala": "E em cada cômodo, um objeto que alguém da família tinha perdido ao longo da vida.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "perdido"
+   ]
+  },
+  {
+   "fala": "Uma aliança. Uma carta sem selo. Um pé de sapato. Uma viola quebrada.",
+   "cena": {
+    "tipo": "tesoura"
+   },
+   "destaques": [
+    "aliança"
+   ]
+  },
+  {
+   "fala": "A mãe achou a foto do casamento dela, que tinha sumido havia treze anos.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "foto"
+   ]
+  },
+  {
+   "fala": "Ela abraçou o retrato e só falou: obrigada. E ficou olhando a casa com um ar de quem quer mais.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "obrigada"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quando a gente ganha o que perdeu, a gente quer o resto. Foi aí que o Tião teve medo de verdade.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "resto"
+   ]
+  },
+  {
+   "fala": "Porque a mãe, naquela noite, falou sozinha, em voz alta: ah, se tivesse um quarto pro pai deles.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "pai"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia dez. Acordaram sem parede. A casa era uma cidade de portas, e a cidade de verdade tinha sumido.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1.05,
+     "ate": 1.2
+    }
+   },
+   "destaques": [
+    "sumido"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Lá fora, só uma noite sem fim. E a casa, enorme, acesa por dentro.",
+   "cena": {
+    "tipo": "telhado"
+   },
+   "destaques": [
+    "noite"
+   ]
+  },
+  {
+   "fala": "O Zeca sumiu de novo. Dessa vez, ninguém conseguiu chamar. A voz não ia pra lugar nenhum.",
+   "cena": {
+    "tipo": "ouvido"
+   },
+   "destaques": [
+    "sumiu"
+   ]
+  },
+  {
+   "fala": "A mãe correu por trás de uma porta. E o Tião nunca mais viu o fim do corredor onde ela entrou.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "correu"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Naquela hora, ele estava sozinho no corredor das cem portas. Exatamente como queria no primeiro dia.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "sozinho"
+   ]
+  },
+  {
+   "fala": "Ele gritou o nome da mãe. Gritou o do Zeca. Gritou até a garganta secar.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "gritou"
+   ]
+  },
+  {
+   "fala": "Só o eco respondeu. Mas era o eco de uma voz mais velha, que repetia: eu sei, eu sei.",
+   "cena": {
+    "tipo": "ouvido"
+   },
+   "destaques": [
+    "eco"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Era isso. A casa tinha atendido o pedido dele ao pé da letra.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "pedido"
+   ]
+  },
+  {
+   "fala": "Sozinho, com todo o espaço do mundo, e ninguém pra dividir.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "ninguém"
+   ]
+  },
+  {
+   "fala": "O Tião sentou no chão e chorou. Chorou alto, sem vergonha.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "chorou"
+   ]
+  },
+  {
+   "fala": "E então ouviu, bem longe, a roncada do avô.",
+   "cena": {
+    "tipo": "ouvido"
+   },
+   "destaques": [
+    "roncada"
+   ]
+  },
+  {
+   "fala": "O avô roncava como um motor velho, e era o único som da casa que vinha de gente de verdade.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "motor"
+   ]
+  },
+  {
+   "fala": "O Tião seguiu o barulho. Porta por porta, de olho fechado, só ouvindo.",
+   "cena": {
+    "tipo": "tiaoPorta"
+   },
+   "destaques": [
+    "barulho"
+   ]
+  },
+  {
+   "fala": "Chegou numa porta no fim do corredor. Maior que as outras, com uma maçaneta de latão.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "latão"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O avô estava na frente dela, sentado na cadeira da cozinha, com uma vela na mão.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "vela"
+   ]
+  },
+  {
+   "fala": "Ele disse: eu sabia que você ia chegar. Pega um banco, filho. Eu preciso te contar o que tem aí dentro.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "banco"
+   ]
+  },
+  {
+   "fala": "Quando eu tinha a sua idade, eu falei a mesma coisa. Que a casa era pequena. Que eu queria espaço.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "idade"
+   ]
+  },
+  {
+   "fala": "Ganhei um quarto só meu. Depois outro. Depois, a sala de costura da minha mãe.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "costura"
+   ]
+  },
+  {
+   "fala": "Sua avó entrou na minha vida numa dessas portas. Ela era moça da casa vizinha, que também cresceu.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "avó"
+   ]
+  },
+  {
+   "fala": "A gente casou, e a casa parou de crescer. Porque a gente já cabia um no outro.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "cabia"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas quando ela morreu, eu voltei a falar. Baixinho. Que sentia falta dela, que precisava de um canto pra guardar as coisas dela.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "morreu"
+   ]
+  },
+  {
+   "fala": "E a casa me deu esse canto. Essa porta aqui. E eu nunca tive coragem de abrir.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "canto"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Tião olhou a maçaneta. Estava quente, como uma mão.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "quente"
+   ]
+  },
+  {
+   "fala": "Foi essa porta que ficou aberta a vida toda. Cada cômodo novo que apareceu na nossa casa saiu de dentro dela.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "aberta"
+   ]
+  },
+  {
+   "fala": "Porque a casa não cresce sozinha. Ela cresce a partir do que a gente não consegue largar.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "largar"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Cada cômodo é uma saudade que a gente não deixou ir embora.",
+   "cena": {
+    "tipo": "tiaoRosto"
+   },
+   "destaques": [
+    "saudade"
+   ]
+  },
+  {
+   "fala": "O Tião ficou olhando pro avô. Ele nunca tinha parecido tão velho nem tão pequeno.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "pequeno"
+   ]
+  },
+  {
+   "fala": "Ele perguntou: então pra casa parar, alguém tem que largar o que não larga?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "largar"
+   ]
+  },
+  {
+   "fala": "O avô fez que sim. E mostrou uma chave dourada, pendurada no pescoço.",
+   "cena": {
+    "tipo": "tesoura"
+   },
+   "destaques": [
+    "chave"
+   ]
+  },
+  {
+   "fala": "Mas tem um preço. Quem abre a última porta fica pra trás, no cômodo que ele mesmo criou.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "preço"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele não queria deixar o neto escolher. Mas o Tião já tinha esticado a mão.",
+   "cena": {
+    "tipo": "tiaoPorta"
+   },
+   "destaques": [
+    "mão"
+   ]
+  },
+  {
+   "fala": "O avô segurou a mão dele com força e disse: eu criei essa casa. Quem fecha sou eu.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "fecha"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Então o Tião fez uma coisa que nunca tinha feito. Se agarrou no velho e não soltou.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "agarrou"
+   ]
+  },
+  {
+   "fala": "Quarenta anos de saudade guardada naquela chave. E o neto, pendurado no pescoço do avô.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "Quarenta"
+   ]
+  },
+  {
+   "fala": "O avô riu e chorou ao mesmo tempo. Disse: tá bom. A gente abre junto.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "junto"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Os dois giraram a chave. A porta abriu devagar, com um rangido de dobradiça seca.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "giraram"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Lá dentro, uma sala pequena. Uma cadeira de balanço, um novelo de lã, óculos em cima do braço da cadeira.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "cadeira"
+   ]
+  },
+  {
+   "fala": "E uma luz de fim de tarde, que não vinha de janela nenhuma.",
+   "cena": {
+    "tipo": "forro"
+   },
+   "destaques": [
+    "luz"
+   ]
+  },
+  {
+   "fala": "O avô entrou de joelhos e pegou o novelo. Cheirava a sabão de coco.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "novelo"
+   ]
+  },
+  {
+   "fala": "Ele falou com a sala, bem baixinho, como quem conversa com gente: Maria, eu aprendi a viver sem você, mas não aprendi a te largar.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "Maria"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu agradeço por tudo que você deixou. Mas a casa tá comendo os nossos filhos.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "agradeço"
+   ]
+  },
+  {
+   "fala": "Eu preciso devolver o que é seu. E aprender a lembrar sem guardar.",
+   "cena": {
+    "tipo": "tiaoRosto"
+   },
+   "destaques": [
+    "lembrar"
+   ]
+  },
+  {
+   "fala": "O Tião viu a sala ficar mais clara. Depois, mais fina. Depois, mais um desenho de sala que uma sala.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1.05,
+     "ate": 1.2
+    }
+   },
+   "destaques": [
+    "fina"
+   ]
+  },
+  {
+   "fala": "O avô soltou o novelo. E a cadeira de balanço ficou balançando sozinha por um instante.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "balançando"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi nesse instante que a casa inteira estremeceu, de ponta a ponta.",
+   "cena": {
+    "tipo": "telhado"
+   },
+   "destaques": [
+    "estremeceu"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "As portas começaram a bater, uma depois da outra, como um aplauso seco.",
+   "cena": {
+    "tipo": "ouvido"
+   },
+   "destaques": [
+    "bater"
+   ]
+  },
+  {
+   "fala": "O corredor foi diminuindo. Quarenta portas, vinte, dez. O chão subindo.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1.1,
+     "ate": 1.25
+    }
+   },
+   "destaques": [
+    "diminuindo"
+   ]
+  },
+  {
+   "fala": "O Tião saiu correndo, puxando o avô pela mão. Atrás deles, os cômodos sumiam como se nunca tivessem existido.",
+   "cena": {
+    "tipo": "tiaoCampo"
+   },
+   "destaques": [
+    "correndo"
+   ]
+  },
+  {
+   "fala": "Na última porta, uma fresta de lua. E dentro da fresta, a mãe e o Zeca, chamando.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "fresta"
+   ]
+  },
+  {
+   "fala": "Eles se jogaram pra fora quase juntos. A casa se fechou atrás deles com um estalo grande.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "estalo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E quando olharam, estavam no quintal. Na casa de sempre. Dois cômodos e um fogão a lenha.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1.1,
+     "ate": 1
+    }
+   },
+   "destaques": [
+    "sempre"
+   ]
+  },
+  {
+   "fala": "A mãe segurava o retrato do casamento. O Zeca segurava o pé do Tião, com um riso de quem acordou do sonho.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "retrato"
+   ]
+  },
+  {
+   "fala": "Ninguém falou nada por um bom tempo. O silêncio era tão bom que ninguém quis quebrar.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "silêncio"
+   ]
+  },
+  {
+   "fala": "Quando amanheceu, o avô pegou o violão velho, que também tinha reaparecido, e tocou uma moda.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "violão"
+   ]
+  },
+  {
+   "fala": "A mãe cantou. O Zeca bateu palma errada. O Tião chorou outra vez, mas rindo.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "cantou"
+   ]
+  },
+  {
+   "fala": "Naquela noite, os quatro dormiram juntos, no mesmo quarto. Cada um com o pé do outro na cara.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "juntos"
+   ]
+  },
+  {
+   "fala": "E foi a melhor noite da vida do Tião. Porque ele não estava sozinho.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "sorrindo"
+    }
+   },
+   "destaques": [
+    "melhor"
+   ]
+  },
+  {
+   "fala": "Hoje a casa é do mesmo tamanho. E os vizinhos sabem que a regra é uma só.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "tamanho"
+   ]
+  },
+  {
+   "fala": "Nunca peça espaço em voz alta sem saber quem você vai deixar pra trás.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "peça"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A casa da gente tem o tamanho da saudade que a gente carrega. E o conforto é caber junto.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "saudade"
+   ]
+  },
+  {
+   "fala": "E você? Que cômodo a sua casa já guardou sem você perceber?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "cômodo"
+   ]
+  },
+  {
+   "fala": "Comenta aqui embaixo. E segue o canal pra ver o próximo E se do Tião.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "Comenta"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "SUA CASA?",
+  "sub": "comenta o que você guarda"
+ },
+ "thumb": {
+  "cena": "tiaoThumb",
+  "o": {},
+  "linhas": [
+   "CASA",
+   "*CRESCENDO*",
+   "TODA NOITE"
+  ],
+  "selo": "LENDAS DO BRASIL"
+ },
+ "textos": {
+  "youtube_titulo": "E se a sua casa GANHASSE um cômodo novo toda noite?",
+  "descricao": "Na cidade do Tião, quem diz em voz alta que a casa é pequena acorda com um cômodo novo. Um por noite. Primeiro um quarto, depois uma sala, depois corredores sem fim. E se a sua casa ganhasse um cômodo novo toda noite? O Tião vai descobrir quem a casa está procurando.\n\nComenta: qual saudade a sua casa guarda?",
+  "tags": [
+   "e se",
+   "e se você",
+   "casa",
+   "histórias de terror",
+   "mistério",
+   "lendas do brasil",
+   "na minha cidade",
+   "suspense"
+  ]
+ }
+}

@@ -1,0 +1,240 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "Na minha cidade, cada compra deixa tudo mais caro",
+ "velocidade": 1.18,
+ "formatos": [
+  "9x16"
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, cada compra deixa tudo dez por cento mais caro pra você.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ],
+    "texto": {
+     "pre": "Na minha cidade…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dez por cento"
+   ]
+  },
+  {
+   "fala": "Um picolé. Uma figurinha. Um pão. Só três compras no primeiro dia.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 1",
+      "valor": "3 COMPRAS",
+      "cor": "ouro",
+      "w": 520,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "três"
+   ]
+  },
+  {
+   "fala": "No dia seguinte, o pão de um real custava um e trinta e três.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PÃO",
+      "valor": "R$ 1,33",
+      "cor": "verm",
+      "w": 520,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "trinta e três"
+   ]
+  },
+  {
+   "fala": "Eu dei de ombros. E comprei mais. Um gibi, um boné, um lanche.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "comprei"
+   ]
+  },
+  {
+   "fala": "No quinto dia, tudo custava três vezes mais.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 5",
+      "valor": "x 3,2",
+      "cor": "verm",
+      "w": 520,
+      "h": 170,
+      "tam": 90
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "três vezes"
+   ]
+  },
+  {
+   "fala": "Pra baixar o preço, só um dia sem comprar nada. Nem um chiclete.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "cruzado",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "sem comprar"
+   ]
+  },
+  {
+   "fala": "No décimo dia, eu tinha doze reais e um quarto cheio de coisa que nem usava.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "doze"
+   ]
+  },
+  {
+   "fala": "No décimo quinto, a minha avó passou mal. E o remédio custou quatro vezes mais pra mim.",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.5,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "avó"
+   ]
+  },
+  {
+   "fala": "O vídeo completo está no canal: e se tudo ficasse mais caro a cada compra sua? Valores ilustrativos.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "canal"
+   ]
+  }
+ ],
+ "textos": {
+  "shorts_titulo": "Na minha cidade, cada compra deixa tudo mais caro 💸 #shorts",
+  "youtube_titulo": "Na minha cidade, cada compra deixa tudo mais caro",
+  "tiktok": "Na minha cidade, cada compra deixa tudo mais caro 💸 #naminhacidade #educacaofinanceira #dinheiro #comprasporimpulso",
+  "descricao": "Na minha cidade, cada compra sobe em dez por cento o preço de tudo pra você. E ele só desce com um dia sem comprar.\n\nValores ilustrativos, não é recomendação financeira.\n\nO vídeo completo está no canal: E se tudo ficasse mais CARO a cada compra sua?",
+  "tags": [
+   "na minha cidade",
+   "educação financeira",
+   "grana com nico",
+   "compras por impulso",
+   "e se"
+  ]
+ }
+}

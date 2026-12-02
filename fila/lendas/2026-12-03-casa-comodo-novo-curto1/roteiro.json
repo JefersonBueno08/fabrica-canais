@@ -1,0 +1,147 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Na minha cidade, a casa cresce quando você reclama dela",
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, se você disser que a casa é pequena, ela cresce.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "cresce"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Um cômodo novo toda noite. Uma porta onde antes era parede.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "porta"
+   ]
+  },
+  {
+   "fala": "Eu dormia apertado com a minha família e reclamei baixinho.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "reclamei"
+   ]
+  },
+  {
+   "fala": "Na manhã seguinte, tinha um quarto só meu, com lençol azul.",
+   "cena": {
+    "tipo": "tiaoQuarto"
+   },
+   "destaques": [
+    "quarto"
+   ]
+  },
+  {
+   "fala": "No segundo dia, uma sala. No terceiro, um banheiro com água quente.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "terceiro"
+   ]
+  },
+  {
+   "fala": "Meu avô ficou pálido e disse: não peçam mais nada.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "pálido"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No quinto dia, a cozinha nova tinha potes com o nome de cada morador.",
+   "cena": {
+    "tipo": "tiaoPorta"
+   },
+   "destaques": [
+    "potes"
+   ]
+  },
+  {
+   "fala": "No sétimo, a casa já passava da cerca e engolia o quintal.",
+   "cena": {
+    "tipo": "telhado"
+   },
+   "destaques": [
+    "engolia"
+   ]
+  },
+  {
+   "fala": "No oitavo, o corredor tinha oitenta portas. E o meu irmão se perdeu.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "oitenta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O vídeo completo está no canal: e se a sua casa ganhasse um cômodo novo toda noite?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "canal"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, a casa cresce quando você reclama dela 😨 #shorts",
+  "youtube_titulo": "Na minha cidade, a casa cresce quando você reclama dela",
+  "tiktok": "Na minha cidade, a casa cresce quando você reclama dela... 😨 #naminhacidade #lendas #casa #misterio",
+  "descricao": "Na minha cidade, a casa ganha um cômodo novo toda noite. Mas ela nunca devolve.\n\nO vídeo completo está no canal: E se a sua casa GANHASSE um cômodo novo toda noite?",
+  "tags": [
+   "na minha cidade",
+   "casa",
+   "histórias de terror",
+   "mistério",
+   "lendas do brasil",
+   "e se"
+  ]
+ }
+}

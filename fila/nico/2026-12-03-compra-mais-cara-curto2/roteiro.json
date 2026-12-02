@@ -1,0 +1,242 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "Na minha cidade, o remédio da vó custou o quádruplo",
+ "velocidade": 1.18,
+ "formatos": [
+  "9x16"
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, a minha avó passou mal no dia quinze. E eu não tinha como pagar o remédio.",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ],
+    "texto": {
+     "pre": "Na minha cidade…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.4,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "quinze"
+   ]
+  },
+  {
+   "fala": "O remédio custava quarenta reais. Pra mim, saiu por cento e setenta e cinco.",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PRA MIM",
+      "valor": "R$ 175",
+      "cor": "verm",
+      "w": 520,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cento e setenta"
+   ]
+  },
+  {
+   "fala": "Eu tinha vinte e um reais no bolso. E uma lista de compras bobas na cabeça.",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "vinte e um"
+   ]
+  },
+  {
+   "fala": "A figurinha, o picolé, o gibi, a ficha do fliperama. Cada uma parecia pequena.",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "pequena"
+   ]
+  },
+  {
+   "fala": "Foi quando eu lembrei do conselho da vó: compra com a cabeça. E tive uma ideia.",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.4,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "ideia"
+   ]
+  },
+  {
+   "fala": "Em vez de uma pessoa pagar o remédio inteiro, cada vizinho pagou um pedacinho.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 300
+     },
+     {
+      "el": "pai",
+      "x": 540
+     },
+     {
+      "el": "lucas",
+      "x": 780,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pedacinho"
+   ]
+  },
+  {
+   "fala": "Em quarenta minutos, a cidade inteira estava na fila da farmácia.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FILA",
+      "valor": "40 MIN",
+      "cor": "ouro",
+      "w": 520,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.1,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cidade"
+   ]
+  },
+  {
+   "fala": "Quando o Lucas chegou com a mesada dele inteira, eu não consegui falar.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "mesada"
+   ]
+  },
+  {
+   "fala": "O vídeo completo está no canal. Lá eu conto como a vó ficou e o que eu aprendi sobre reserva.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "canal"
+   ]
+  }
+ ],
+ "textos": {
+  "shorts_titulo": "Na minha cidade, o remédio da vó custou o quádruplo 💸 #shorts",
+  "youtube_titulo": "Na minha cidade, o remédio da vó custou o quádruplo",
+  "tiktok": "Na minha cidade, o remédio da vó custou o quádruplo 💸 #naminhacidade #educacaofinanceira #dinheiro #comprasporimpulso",
+  "descricao": "Quando o preço sobe a cada compra, uma emergência pode virar uma conta impossível. A solução veio da cidade inteira.\n\nValores ilustrativos, não é recomendação financeira.\n\nO vídeo completo está no canal: E se tudo ficasse mais CARO a cada compra sua?",
+  "tags": [
+   "na minha cidade",
+   "educação financeira",
+   "grana com nico",
+   "compras por impulso",
+   "e se"
+  ]
+ }
+}

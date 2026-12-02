@@ -1,0 +1,145 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Na minha cidade, tinha alguém dormindo no meu quarto",
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, a casa não cresce por acaso. Ela cresce com o que a gente não larga.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "larga"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "No sexto dia, apareceu um quarto igual ao meu. Com alguém deitado.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "igual"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Um menino de costas, com o cobertor até a cabeça, respirando.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "costas"
+   ]
+  },
+  {
+   "fala": "Fechei a porta e passei a chave. No outro dia, a chave estava por dentro.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "chave"
+   ]
+  },
+  {
+   "fala": "No décimo dia, a minha mãe sumiu atrás de uma porta, procurando o meu irmão.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "sumiu"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu fiquei sozinho no corredor, como tinha pedido no primeiro dia.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "sozinho"
+   ]
+  },
+  {
+   "fala": "Foi quando eu escutei o ronco do meu avô, bem longe.",
+   "cena": {
+    "tipo": "ouvido"
+   },
+   "destaques": [
+    "ronco"
+   ]
+  },
+  {
+   "fala": "Ele estava na frente de uma porta de latão, com uma chave dourada no pescoço.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "chave"
+   ]
+  },
+  {
+   "fala": "Ele me disse o que tinha dentro daquela porta. Eu só conto no vídeo completo, no canal.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "canal"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, tinha alguém dormindo no meu quarto 😨 #shorts",
+  "youtube_titulo": "Na minha cidade, tinha alguém dormindo no meu quarto",
+  "tiktok": "Na minha cidade, tinha alguém dormindo no meu quarto... 😨 #naminhacidade #lendas #casa #misterio",
+  "descricao": "A casa que cresce cria quartos iguais ao seu. E tem gente dentro deles.\n\nO vídeo completo está no canal: E se a sua casa GANHASSE um cômodo novo toda noite?",
+  "tags": [
+   "na minha cidade",
+   "casa",
+   "histórias de terror",
+   "mistério",
+   "lendas do brasil",
+   "e se"
+  ]
+ }
+}
