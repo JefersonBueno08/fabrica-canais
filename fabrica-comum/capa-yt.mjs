@@ -13,6 +13,7 @@ const resultado = [];
 for (const p of pedidos) {
   const dirFila = path.join(RAIZ, "fila", p.item);
   let png = path.join(dirFila, "thumb.png");
+  if (p.regenerar) fs.rmSync(png, { force: true });
   try {
     if (!fs.existsSync(png)) {
       const rot = JSON.parse(fs.readFileSync(path.join(dirFila, "roteiro.json"), "utf8"));

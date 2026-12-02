@@ -19,7 +19,24 @@ const fonteUrl = "data:font/woff2;base64," + fs.readFileSync(fonte).toString("ba
 const { svg } = cena(t.cena, "th", t.o || {});
 const linhas = t.linhas.map((l) => l.replace(/\*(.+?)\*/g, "<em>$1</em>"));
 
+// ESE_ESTILO: capa deitada no padrão dos vídeos "E se…?" que mais bombam (cor forte, personagem/cena grande, frase gigante no alto)
+const _t = (typeof t !== "undefined" && t) || {};
+const _titulo = String((typeof ep !== "undefined" && ep.textos && ep.textos.youtube_titulo) || (typeof ep !== "undefined" && ep.titulo) || "");
+const _caps = (_titulo.match(/[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}/g) || []).filter((w) => w !== "SE").slice(0, 2).join(" ");
+const CURTA = String(_t.curta || _t.valor || (_caps ? _caps + "?" : "E SE...?")).toUpperCase().slice(0, 22);
 function pagina(fw, fh, vert) {
+  if (!vert && _t.estilo !== "antigo") {
+    const vw = 2133, vh = 1200, x0 = CX - vw * 0.5, y0 = 800 - vh * 0.56;
+    return `<!doctype html><html><head><meta charset="utf-8"><style>
+    @font-face { font-family: Oswald; src: url(${fonteUrl}); font-weight: 700; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { width:${fw}px; height:${fh}px; overflow:hidden; background:#2a0f4a; font-family:Oswald; position:relative; }
+    svg { position:absolute; inset:0; width:100%; height:100%; filter:saturate(1.35) brightness(1.25) contrast(1.05); }
+    .raios { position:absolute; inset:-50%; background:repeating-conic-gradient(from 0deg at 50% 66%, rgba(255,200,60,.30) 0deg 6deg, rgba(255,200,60,0) 6deg 18deg); mix-blend-mode:screen; }
+    .tom { position:absolute; inset:0; background:linear-gradient(180deg, rgba(90,30,160,.55) 0%, rgba(255,120,40,.0) 55%); }
+    .tit { position:absolute; left:0; right:0; top:10px; text-align:center; font-size:190px; line-height:1.02; color:#fff; text-transform:uppercase; -webkit-text-stroke:14px #111; paint-order:stroke fill; text-shadow:0 10px 0 #111; }
+    </style></head><body><svg viewBox="${x0} ${y0} ${vw} ${vh}" preserveAspectRatio="xMidYMid slice">${defs}<g>${svg}</g></svg><div class="tom"></div><div class="raios"></div><div class="tit">${CURTA}</div></body></html>`;
+  }
   // enquadra o assunto: no deitado fica à direita, no vertical em cima
   const vw = vert ? 1300 : 2133, vh = vert ? 2311 : 1200;
   const x0 = vert ? CX - vw / 2 : CX - vw * 0.72, y0 = vert ? 120 : 800 - vh * 0.52;
