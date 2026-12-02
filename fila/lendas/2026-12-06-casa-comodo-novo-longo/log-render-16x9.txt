@@ -1,0 +1,77 @@
+status=0 signal=null error=undefined
+--stdout--
+}
+  ████████████████████░░░░░  80%  Streaming frame 25312/25350
+@hf-progress {"code":"capture","done":25312,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25314/25350
+@hf-progress {"code":"capture","done":25314,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25316/25350
+@hf-progress {"code":"capture","done":25316,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25318/25350
+@hf-progress {"code":"capture","done":25318,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25320/25350
+@hf-progress {"code":"capture","done":25320,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25322/25350
+@hf-progress {"code":"capture","done":25322,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25324/25350
+@hf-progress {"code":"capture","done":25324,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25326/25350
+@hf-progress {"code":"capture","done":25326,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25328/25350
+@hf-progress {"code":"capture","done":25328,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25331/25350
+@hf-progress {"code":"capture","done":25331,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25333/25350
+@hf-progress {"code":"capture","done":25333,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25335/25350
+@hf-progress {"code":"capture","done":25335,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25337/25350
+@hf-progress {"code":"capture","done":25337,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25339/25350
+@hf-progress {"code":"capture","done":25339,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25341/25350
+@hf-progress {"code":"capture","done":25341,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25343/25350
+@hf-progress {"code":"capture","done":25343,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25345/25350
+@hf-progress {"code":"capture","done":25345,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25347/25350
+@hf-progress {"code":"capture","done":25347,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25349/25350
+@hf-progress {"code":"capture","done":25349,"total":25350,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 25350/25350
+@hf-progress {"code":"capture","done":25350,"total":25350,"pct":80}
+  ██████████████████████░░░  90%  Encoding frame 25303/25350
+@hf-progress {"code":"encode","done":25303,"total":25350,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 25314/25350
+@hf-progress {"code":"encode","done":25314,"total":25350,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 25331/25350
+@hf-progress {"code":"encode","done":25331,"total":25350,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 25348/25350
+@hf-progress {"code":"encode","done":25348,"total":25350,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 25350/25350
+@hf-progress {"code":"encode","done":25350,"total":25350,"pct":90}
+  ██████████████████████░░░  90%  Assembling final video
+@hf-progress {"code":"assemble","done":0,"total":844.99,"pct":90}
+  ████████████████████████░  99%  Assembling final video
+@hf-progress {"code":"assemble","done":844.99,"total":844.99,"pct":99}
+  █████████████████████████  100%  Render complete
+
+◇  /home/runner/work/fabrica-canais/fabrica-canais/motions/lendas-2026-12-06-casa-comodo-novo-longo/16x9/render-bruto.mp4
+   617.2 MB · 14m 5.0s video · rendered in 57m 25.7s
+   beginframe capture · software gpu · compile 8.3s · extract 0.0s · audio 2m 42.5s · probe 0.9s · setup 5.2s · capture 57m 8.8s · encode (during capture) 57m 8.8s · assemble 2.5s
+@hf-result {"version":1,"operation":"render","reference_background":{"kind":"solid","rgb":[0,0,0]}}
+
+--stderr--
+de":"beginframe","captureOperation":"beginFrame","heartbeatIndex":23,"stageElapsedMs":2520044}
+[INFO] [Render:trace] {"renderJobId":"b62d93e2-9023-4f8f-9372-1e4d71329269","phase":"capture_streaming","status":"checkpoint","elapsedMs":2653751,"message":"stage still running","stagePhase":"capturing","workerCount":1,"forceScreenshot":false,"totalFrames":25350,"framesCompleted":19471,"captureMode":"beginframe","captureOperation":"beginFrame","heartbeatIndex":24,"stageElapsedMs":2640045}
+[INFO] [Render:trace] {"renderJobId":"b62d93e2-9023-4f8f-9372-1e4d71329269","phase":"capture_streaming","status":"checkpoint","elapsedMs":2773752,"message":"stage still running","stagePhase":"capturing","workerCount":1,"forceScreenshot":false,"totalFrames":25350,"framesCompleted":20369,"captureMode":"beginframe","captureOperation":"beginFrame","heartbeatIndex":25,"stageElapsedMs":2760046}
+[INFO] [Render:trace] {"renderJobId":"b62d93e2-9023-4f8f-9372-1e4d71329269","phase":"capture_streaming","status":"checkpoint","elapsedMs":2893754,"message":"stage still running","stagePhase":"capturing","workerCount":1,"forceScreenshot":false,"totalFrames":25350,"framesCompleted":21260,"captureMode":"beginframe","captureOperation":"beginFrame","heartbeatIndex":26,"stageElapsedMs":2880048}
+[INFO] [Render:trace] {"renderJobId":"b62d93e2-9023-4f8f-9372-1e4d71329269","phase":"capture_streaming","status":"checkpoint","elapsedMs":3013756,"message":"stage still running","stagePhase":"capturing","workerCount":1,"forceScreenshot":false,"totalFrames":25350,"framesCompleted":22162,"captureMode":"beginframe","captureOperation":"beginFrame","heartbeatIndex":27,"stageElapsedMs":3000050}
+[INFO] [Render:trace] {"renderJobId":"b62d93e2-9023-4f8f-9372-1e4d71329269","phase":"capture_streaming","status":"checkpoint","elapsedMs":3133758,"message":"stage still running","stagePhase":"capturing","workerCount":1,"forceScreenshot":false,"totalFrames":25350,"framesCompleted":23132,"captureMode":"beginframe","captureOperation":"beginFrame","heartbeatIndex":28,"stageElapsedMs":3120052}
+[INFO] [Render:trace] {"renderJobId":"b62d93e2-9023-4f8f-9372-1e4d71329269","phase":"capture_streaming","status":"checkpoint","elapsedMs":3253759,"message":"stage still running","stagePhase":"capturing","workerCount":1,"forceScreenshot":false,"totalFrames":25350,"framesCompleted":23999,"captureMode":"beginframe","captureOperation":"beginFrame","heartbeatIndex":29,"stageElapsedMs":3240053}
+[INFO] [Render:trace] {"renderJobId":"b62d93e2-9023-4f8f-9372-1e4d71329269","phase":"capture_streaming","status":"checkpoint","elapsedMs":3373760,"message":"stage still running","stagePhase":"capturing","workerCount":1,"forceScreenshot":false,"totalFrames":25350,"framesCompleted":24865,"captureMode":"beginframe","captureOperation":"beginFrame","heartbeatIndex":30,"stageElapsedMs":3360054}
+[INFO] [Render:trace] {"renderJobId":"b62d93e2-9023-4f8f-9372-1e4d71329269","phase":"capture_streaming","status":"end","elapsedMs":3442481,"durationMs":3428775,"stagePhase":"capturing","workerCount":1,"forceScreenshot":false,"totalFrames":25350,"framesCompleted":25350,"captureMode":"beginframe","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"b62d93e2-9023-4f8f-9372-1e4d71329269","phase":"assemble","status":"start","elapsedMs":3442482,"stagePhase":"capturing","hasAudio":true,"workerCount":1,"forceScreenshot":false,"totalFrames":25350,"framesCompleted":25350,"captureMode":"beginframe","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"b62d93e2-9023-4f8f-9372-1e4d71329269","phase":"assemble","status":"end","elapsedMs":3444964,"durationMs":2482,"stagePhase":"capturing","hasAudio":true,"workerCount":1,"forceScreenshot":false,"totalFrames":25350,"framesCompleted":25350,"captureMode":"beginframe","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"b62d93e2-9023-4f8f-9372-1e4d71329269","phase":"pipeline","status":"checkpoint","elapsedMs":3445029,"message":"artifact validated","totalElapsedMs":3445028}
