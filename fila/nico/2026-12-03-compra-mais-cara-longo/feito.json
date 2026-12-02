@@ -1,0 +1,16 @@
+{
+ "quando": "2026-12-02T16:09:07.611Z",
+ "publicado": {
+  "youtube_longo": {
+   "id": "xPxQ0fPc8dc",
+   "link": "https://youtu.be/xPxQ0fPc8dc",
+   "status": "uploaded",
+   "privacidade": "private",
+   "agendado": "2026-12-03T23:00:00Z",
+   "quando": "2026-12-02T16:09:11.993Z"
+  }
+ },
+ "saidas": [
+  "thumbnail não entrou (o canal precisa estar verificado por telefone): thumbnail: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\nyoutube_longo: ok https://youtu.be/xPxQ0fPc8dc (private)"
+ ]
+}
