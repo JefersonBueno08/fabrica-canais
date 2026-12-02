@@ -37,7 +37,7 @@ const GAP = R.pausa ?? 0.28;
 //     palavra sai do alinhamento por letra que a própria API devolve. Se falhar ou não houver chave, cai no Kokoro (grátis).
 const segs = []; let palavrasEL = null;
 const EL_KEY = process.env.ELEVENLABS_API_KEY;
-const VOZ_PADRAO = { nico: "dX7gRq1dIvLTgUaWpEFn", lendas: "GIuLCSVfgJaUuh7hYOY8" }; // Rafael Valente (Nico) e Lucas (Lendas): vozes nativas do Brasil; ids não são segredo
+const VOZ_PADRAO = { nico: "dX7gRq1dIvLTgUaWpEFn", lendas: "dX7gRq1dIvLTgUaWpEFn" }; // Rafael Valente nos dois canais (escolha do dono, 02/12); voz nativa do Brasil; id não é segredo
 const EL_VOZ = R.voz_id || process.env[`ELEVENLABS_VOICE_${canal.toUpperCase()}`] || process.env.ELEVENLABS_VOICE || VOZ_PADRAO[canal];
 if (EL_KEY && EL_VOZ && !process.env.SEM_ELEVENLABS && !R.sem_elevenlabs) {
   try {
