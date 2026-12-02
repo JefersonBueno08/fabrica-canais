@@ -14,7 +14,7 @@ const ch = await get(`channels?part=contentDetails,snippet,statistics&forHandle=
 const c = ch.items?.[0]; if (!c) { console.log("canal não achado", JSON.stringify(ch).slice(0, 300)); process.exit(1); }
 const up = c.contentDetails.relatedPlaylists.uploads;
 const ids = []; let pt = "";
-for (let i = 0; i < 2; i++) { const r = await get(`playlistItems?part=contentDetails&maxResults=50&playlistId=${up}${pt ? "&pageToken=" + pt : ""}`); ids.push(...(r.items || []).map((x) => x.contentDetails.videoId)); pt = r.nextPageToken; if (!pt) break; }
+for (let i = 0; i < 8; i++) { const r = await get(`playlistItems?part=contentDetails&maxResults=50&playlistId=${up}${pt ? "&pageToken=" + pt : ""}`); ids.push(...(r.items || []).map((x) => x.contentDetails.videoId)); pt = r.nextPageToken; if (!pt) break; }
 const vids = [];
 for (let i = 0; i < ids.length; i += 50) { const r = await get(`videos?part=snippet,statistics,contentDetails&id=${ids.slice(i, i + 50).join(",")}`); vids.push(...(r.items || [])); }
 const agora = Date.now();
@@ -23,7 +23,10 @@ const lista = vids.map((v) => { const h = Math.max(1, (agora - new Date(v.snippe
 lista.sort((a, b) => b.vph - a.vph);
 fs.mkdirSync(path.join(RAIZ, "radar"), { recursive: true });
 const saida = { canal: c.snippet.title, inscritos: c.statistics.subscriberCount, atualizado: new Date().toISOString(), por_vph: lista.slice(0, 15), recentes: [...lista].sort((a, b) => new Date(b.publicado) - new Date(a.publicado)).slice(0, 10) };
+saida.top_geral = [...lista].sort((a, b) => b.views - a.views).slice(0, 40);
 fs.writeFileSync(path.join(RAIZ, "radar/eseo.json"), JSON.stringify(saida, null, 1));
+fs.writeFileSync(path.join(RAIZ, "radar/eseo-top-geral.md"), ["# E Se? — os 40 vídeos mais vistos de todos os tempos (premissa/título, duração, views, curtidas)", "Remodelar a PREMISSA no nosso universo (nunca copiar tema nem texto).", "", ...saida.top_geral.map((v, i) => `${i + 1}. ${v.titulo} — ${v.views} views, ${Math.round(v.duracao_s / 6) / 10} min, ${v.curtidas} curtidas · ${v.thumb}`)].join("
+"));
 const md = ["# Radar E Se? (views por hora)", `Atualizado ${saida.atualizado} · inscritos ${saida.inscritos}`, "", ...lista.slice(0, 15).map((v) => `- **${v.titulo}** — ${v.vph} views/h (${v.views} views em ${v.horas} h), ${Math.round(v.duracao_s / 60 * 10) / 10} min, ${v.curtidas} curtidas · https://youtu.be/${v.id}`)];
 fs.writeFileSync(path.join(RAIZ, "radar/eseo.md"), md.join("\n"));
 console.log(md.slice(0, 12).join("\n"));
