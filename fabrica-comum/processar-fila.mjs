@@ -28,7 +28,7 @@ for (const canal of ["lendas", "nico"]) {
     const err = lerJ(path.join(p, "erro.json"), { tentativas: 0 });
     if (err.tentativas >= 3) continue;
     const ag0 = lerJ(path.join(p, "agendar.json"), {}); const t0 = Math.min(...[ag0.shorts, ag0.longo].filter(Boolean).map((x) => +new Date(x)), Infinity);
-    if (t0 > Date.now() + 30 * 3600e3) continue; // longe demais: espera (limite diário de envios do YouTube)
+    if (t0 !== Infinity && t0 > Date.now() + 30 * 3600e3) continue; // longe demais: espera (limite diário de envios do YouTube)
     itens.push({ canal, id, p, tentativas: err.tentativas });
   }
 }
