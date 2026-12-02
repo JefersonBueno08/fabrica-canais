@@ -1,3 +1,5 @@
+# LEIA TAMBÉM: FORMATO-decisoes-02-12.md (tom divertido, campo "variante", análise semanal). Os vídeos antigos ficam.
+
 # NOVO FORMATO (decisão do dono, 01/12/2026) — vale pra TODOS os roteiros dos dois canais
 
 O dono NÃO gostou dos vídeos anteriores ("fala muito de Minas, histórias nada a ver"). **Proibido:** lenda regional, Minas, cidade real, folclore, "causo". Só mundos inventados: **"Na minha cidade / Nessa cidade, [regra absurda do mundo]"**.

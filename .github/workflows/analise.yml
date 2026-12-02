@@ -1,0 +1,36 @@
+name: Análise semanal
+on:
+  schedule:
+    - cron: "0 12 * * 5"   # sexta, 09:00 de Brasília
+  push:
+    branches: [main]
+    paths: ["radar/gatilho-analise/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: analise
+  cancel-in-progress: false
+jobs:
+  analise:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Chaves temporárias
+        env:
+          ENV_LENDAS: ${{ secrets.ENV_LENDAS }}
+          ENV_NICO: ${{ secrets.ENV_NICO }}
+        run: |
+          echo "$ENV_LENDAS" > fabrica-terror/.env.local
+          echo "$ENV_NICO" > fabrica-nico/.env.local
+      - run: node fabrica-comum/analise-semanal.mjs
+      - name: Guardar
+        run: |
+          git config user.name "fabrica-bot"
+          git config user.email "fabrica-bot@users.noreply.github.com"
+          git add radar fabrica-terror/relatorio-semanal.json fabrica-nico/relatorio-semanal.json
+          git diff --cached --quiet || git commit -m "análise semanal" -q
+          for t in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
