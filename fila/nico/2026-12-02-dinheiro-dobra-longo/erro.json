@@ -1,5 +1,0 @@
-{
- "tentativas": 2,
- "erro": "nada foi publicado/agendado: [\"--longo\"] :: youtube_longo: ERRO início do envio YouTube: HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"me age\": \"The u er ha  exceeded the number of video  they may upload.\",\n    \"error \": [\n      {\n        \"me age\": \"The u er ha  exceeded the number of video  they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"rea on\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}",
- "quando": "2026-12-02T08:02:10.242Z"
-}
