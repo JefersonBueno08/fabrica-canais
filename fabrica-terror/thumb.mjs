@@ -28,8 +28,8 @@ function pagina(fw, fh, vert) {
   if (!vert && _t.estilo !== "antigo") {
     // ESE_V2: texto gigante com contorno à esquerda (linhas do roteiro; a última em amarelo), cena inteira à direita
     const vw = 2133, vh = 1200, x0 = CX - vw * 0.72, y0 = 800 - vh * 0.52;
-    const ls = (t.linhas || [CURTA]).map((s) => String(s).replace(/*/g, "").toUpperCase());
-    const linhasHtml = ls.map((s, k) => `<div class="l${k === ls.length - 1 || /*/.test((t.linhas || [])[k] || "") ? " am" : ""}">${s}</div>`).join("");
+    const ls = (t.linhas || [CURTA]).map((s) => String(s).split("*").join("").toUpperCase());
+    const linhasHtml = ls.map((s, k) => `<div class="l${k === ls.length - 1 || String((t.linhas || [])[k] || "").includes("*") ? " am" : ""}">${s}</div>`).join("");
     return `<!doctype html><html><head><meta charset="utf-8"><style>
     @font-face { font-family: Oswald; src: url(${fonteUrl}); font-weight: 700; }
     * { margin:0; padding:0; box-sizing:border-box; }
