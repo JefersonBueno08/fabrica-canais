@@ -31,11 +31,10 @@ function pagina(fw, fh, vert) {
     @font-face { font-family: Oswald; src: url(${fonteUrl}); font-weight: 700; }
     * { margin:0; padding:0; box-sizing:border-box; }
     body { width:${fw}px; height:${fh}px; overflow:hidden; background:#2a0f4a; font-family:Oswald; position:relative; }
-    svg { position:absolute; inset:0; width:100%; height:100%; filter:saturate(1.35) brightness(1.25) contrast(1.05); }
-    .raios { position:absolute; inset:-50%; background:repeating-conic-gradient(from 0deg at 50% 66%, rgba(255,200,60,.30) 0deg 6deg, rgba(255,200,60,0) 6deg 18deg); mix-blend-mode:screen; }
-    .tom { position:absolute; inset:0; background:linear-gradient(180deg, rgba(90,30,160,.55) 0%, rgba(255,120,40,.0) 55%); }
-    .tit { position:absolute; left:0; right:0; top:10px; text-align:center; font-size:190px; line-height:1.02; color:#fff; text-transform:uppercase; -webkit-text-stroke:14px #111; paint-order:stroke fill; text-shadow:0 10px 0 #111; }
-    </style></head><body><svg viewBox="${x0} ${y0} ${vw} ${vh}" preserveAspectRatio="xMidYMid slice">${defs}<g>${svg}</g></svg><div class="tom"></div><div class="raios"></div><div class="tit">${CURTA}</div></body></html>`;
+    svg { position:absolute; inset:0; width:100%; height:100%; filter:saturate(1.25) contrast(1.08); }
+    .tom { position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.78) 0%, rgba(0,0,0,.35) 30%, rgba(0,0,0,0) 52%); }
+    .tit { position:absolute; left:0; right:0; top:10px; text-align:center; font-size:200px; line-height:1.02; color:#fff; text-transform:uppercase; -webkit-text-stroke:14px #111; paint-order:stroke fill; text-shadow:0 10px 0 #111; }
+    </style></head><body><svg viewBox="${x0} ${y0} ${vw} ${vh}" preserveAspectRatio="xMidYMid slice">${defs}<g>${svg}</g></svg><div class="tom"></div><div class="tit">${CURTA}</div></body></html>`;
   }
   // enquadra o assunto: no deitado fica à direita, no vertical em cima
   const vw = vert ? 1300 : 2133, vh = vert ? 2311 : 1200;

@@ -33,7 +33,7 @@ const _t = (typeof t !== "undefined" && t) || {};
 const _titulo = String((typeof ep !== "undefined" && ep.textos && ep.textos.youtube_titulo) || (typeof ep !== "undefined" && ep.titulo) || "");
 const _caps = (_titulo.match(/[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}/g) || []).filter((w) => w !== "SE").slice(0, 2).join(" ");
 const CURTA = String(_t.curta || _t.valor || (_caps ? _caps + "?" : "E SE...?")).toUpperCase().slice(0, 22);
-if (_t.estilo !== "antigo") {
+if (_t.estilo === "ese") {
   const hP = 800, wP = Math.round(hP * PW / PH);
   html = `<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@900&display=swap"><style>
   * { margin:0; padding:0; box-sizing:border-box; }
