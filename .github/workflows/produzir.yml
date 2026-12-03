@@ -77,7 +77,7 @@ jobs:
             node fabrica-comum/processar-fila.mjs --max 1 $ARGS | tee /tmp/saida.txt || true
             git add fila
             git diff --cached --quiet || git commit -m "fila: resultado" -q
-            for t in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
+            for t in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
             grep -q "fila: 0 pendente" /tmp/saida.txt && break
             grep -q "uploadLimitExceeded" /tmp/saida.txt && break
           done
