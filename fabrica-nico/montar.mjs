@@ -105,6 +105,7 @@ function construir(formato) {
   .leg span { display:inline-block; }
   .leg .dest { color:${COR.ouro}; }
   #marca { position:absolute; left:0; right:0; top:${vert ? 1400 : 1000}px; text-align:center; font-weight:800; font-size:${vert ? 30 : 26}px; letter-spacing:.3em; color:#8f929a; z-index:5; }
+${ep.gancho ? `  #gancho { position:absolute; left:40px; right:40px; top:${vert ? 150 : 60}px; z-index:40; text-align:center; font-family:Inter, sans-serif; font-weight:900; font-size:${vert ? 150 : 120}px; line-height:1.02; color:#fff; text-transform:uppercase; -webkit-text-stroke:12px #111; paint-order:stroke fill; text-shadow:0 8px 0 #111; }` : ""}
   #aviso { position:absolute; left:0; right:0; top:${vert ? 1442 : 1036}px; text-align:center; font-weight:700; font-size:28px; letter-spacing:.2em; color:#8f929a; z-index:5; }
 </style>
 </head>
@@ -112,7 +113,7 @@ function construir(formato) {
 <div id="root" data-composition-id="main" data-start="0" data-duration="${f(DUR)}" data-width="${FW}" data-height="${FH}">
 <svg width="0" height="0" style="position:absolute">${defs}</svg>
 ${html}
-<div id="marca"${hist ? ' style="top:46px;font-size:24px;opacity:.7"' : ""}>GRANA COM NICO</div>${ep.aviso !== false ? `<div id="aviso">VALORES ILUSTRATIVOS</div>` : ""}
+${ep.gancho ? `<div id="gancho" class="clip" data-start="0" data-duration="2.6" data-track-index="4">${esc(ep.gancho)}</div>` : ""}<div id="marca"${hist ? ' style="top:46px;font-size:24px;opacity:.7"' : ""}>GRANA COM NICO</div>${ep.aviso !== false ? `<div id="aviso">VALORES ILUSTRATIVOS</div>` : ""}
 ${aud}
 </div>
 <script>

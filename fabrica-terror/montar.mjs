@@ -106,6 +106,7 @@ function construir(formato) {
   .leg { position:absolute; left:${vert ? 90 : 240}px; right:${vert ? 90 : 240}px; top:${vert ? 1150 : 850}px; text-align:center;
     font-weight:700; font-size:${tamLeg}px; line-height:1.12; color:var(--creme); letter-spacing:.01em;
     text-shadow:0 6px 24px rgba(0,0,0,.95), 0 0 4px rgba(0,0,0,.9); }
+${ep.gancho ? `  #gancho { position:absolute; left:40px; right:40px; top:${vert ? 150 : 60}px; z-index:40; text-align:center; font-family:Oswald, sans-serif; font-weight:700; font-size:${vert ? 160 : 130}px; line-height:1.02; color:#fff; text-transform:uppercase; -webkit-text-stroke:12px #111; paint-order:stroke fill; text-shadow:0 8px 0 #111; }` : ""}
   #faixa-leg { position:absolute; left:0; right:0; top:${vert ? 1000 : 700}px; height:${vert ? 520 : 380}px; z-index:15; pointer-events:none;
     background:linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.62) 35%, rgba(0,0,0,.62) 65%, rgba(0,0,0,0)); }
   .leg span { display:inline-block; }
@@ -120,6 +121,7 @@ function construir(formato) {
 <div id="root" data-composition-id="main" data-start="0" data-duration="${fmt(DUR)}" data-width="${FW}" data-height="${FH}">
 <svg width="0" height="0" style="position:absolute">${defs}</svg>
 ${html}
+${ep.gancho ? `<div id="gancho" class="clip" data-start="0" data-duration="2.6" data-track-index="4">${String(ep.gancho).replace(/</g, "&lt;")}</div>` : ""}
 ${aud}
 </div>
 <script>

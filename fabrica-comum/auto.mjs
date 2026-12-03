@@ -159,7 +159,7 @@ const SFXDIR = path.join(BASE, "sons/efeitos/biblioteca-sfx");
 const sfxOk = (a) => fs.existsSync(path.join(SFXDIR, a)) && spawnSync("ffprobe", ["-v", "error", path.join(SFXDIR, a)]).status === 0; // pula efeito com defeito
 R.trechos.forEach((t, i) => (t.sons || []).forEach((s) => { if (sfxOk(s.arq)) sons.push({ arq: s.arq, t: +(segs[i].ini + (s.em || 0)).toFixed(2), vol: s.vol }); else console.log("efeito pulado (com defeito):", s.arq); }));
 const ep = {
-  titulo: R.titulo, modo: R.modo, duracao: DUR, atrasoVoz: 0.15, formatos: R.formatos || ["9x16"], palavras: "palavras.json",
+  titulo: R.titulo, gancho: R.gancho, modo: R.modo, duracao: DUR, atrasoVoz: 0.15, formatos: R.formatos || ["9x16"], palavras: "palavras.json",
   ambiente: canal === "nico" ? "trilha.wav" : "ambiente.wav", ambienteVol: R.musicaVol ?? (canal === "nico" ? 0.16 : 0.55),
   aviso: canal === "nico" ? R.aviso !== false : undefined, destaques,
   cenas: R.trechos.map((t, i) => ({ ini: +segs[i].ini.toFixed(2), ...t.cena })),
