@@ -13,6 +13,7 @@ const SITE = "https://lendas.admei.cloud/api.php";
 const lerJ = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return d; } };
 const envF = path.join(RAIZ, "fabrica-terror/.env.local");
 const env = fs.existsSync(envF) ? Object.fromEntries(fs.readFileSync(envF, "utf8").split(/\r?\n/).map((l) => l.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/)).filter(Boolean).map((m) => [m[1], m[2].replace(/^["']|["']$/g, "")])) : {};
+const F = (u, o = {}) => fetch(u, { ...o, signal: AbortSignal.timeout(25000) }); // nunca fica preso
 const H = { "x-token": env.LENDAS_API_TOKEN || "" };
 const sp = (iso) => new Date(new Date(iso).toLocaleString("en-US", { timeZone: "America/Sao_Paulo" }));
 const dataHora = (iso) => { const d = sp(iso); const p = (n) => String(n).padStart(2, "0"); return { data: `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`, hora: `${p(d.getHours())}:${p(d.getMinutes())}` }; };
@@ -25,7 +26,7 @@ async function thumbPara(slug, canal, dir) {
   spawnSync("ffmpeg", ["-v", "error", "-y", "-i", png, "-vf", "scale=640:-2", "-q:v", "4", jpg]);
   if (!fs.existsSync(jpg)) return null;
   if (!SECO && env.LENDAS_API_TOKEN) {
-    const r = await fetch(`${SITE}?acao=thumb&nome=${slug}`, { method: "POST", headers: H, body: fs.readFileSync(jpg) }).catch(() => null);
+    const r = await F(`${SITE}?acao=thumb&nome=${slug}`, { method: "POST", headers: H, body: fs.readFileSync(jpg) }).catch(() => null);
     if (!r || !r.ok) return null;
   }
   fs.rmSync(jpg, { force: true });
@@ -67,6 +68,6 @@ for (const canal of ["lendas", "nico"]) {
 const estado = { atualizado: new Date().toISOString(), dias: canais.lendas.dias, relatorio: canais.lendas.relatorio, radar: lerJ(path.join(RAIZ, "radar/eseo.json")), nico: { dias: canais.nico.dias, relatorio: canais.nico.relatorio } };
 if (SECO) { console.log(JSON.stringify(estado, null, 1).slice(0, 2500)); process.exit(0); }
 if (!env.LENDAS_API_TOKEN) { console.log("sem LENDAS_API_TOKEN: nada enviado"); process.exit(1); }
-const r = await fetch(`${SITE}?acao=estado`, { method: "POST", headers: { ...H, "content-type": "application/json" }, body: JSON.stringify(estado) });
+const r = await F(`${SITE}?acao=estado`, { method: "POST", headers: { ...H, "content-type": "application/json" }, body: JSON.stringify(estado) });
 console.log(r.ok ? `painel atualizado (${estado.dias.length} das Lendas, ${estado.nico.dias.length} do Nico)` : `erro ao atualizar o painel: HTTP ${r.status}`);
 process.exit(r.ok ? 0 : 1);
