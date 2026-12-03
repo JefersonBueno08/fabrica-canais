@@ -26,17 +26,23 @@ const _caps = (_titulo.match(/[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}/g) || []).filter
 const CURTA = String(_t.curta || _t.valor || (_caps ? _caps + "?" : "E SE...?")).toUpperCase().slice(0, 22);
 function pagina(fw, fh, vert) {
   if (!vert && _t.estilo !== "antigo") {
-    const vw = 2133, vh = 1200, x0 = CX - vw * 0.5, y0 = 800 - vh * 0.56;
+    // ESE_V2: texto gigante com contorno à esquerda (linhas do roteiro; a última em amarelo), cena inteira à direita
+    const vw = 2133, vh = 1200, x0 = CX - vw * 0.72, y0 = 800 - vh * 0.52;
+    const ls = (t.linhas || [CURTA]).map((s) => String(s).replace(/*/g, "").toUpperCase());
+    const linhasHtml = ls.map((s, k) => `<div class="l${k === ls.length - 1 || /*/.test((t.linhas || [])[k] || "") ? " am" : ""}">${s}</div>`).join("");
     return `<!doctype html><html><head><meta charset="utf-8"><style>
     @font-face { font-family: Oswald; src: url(${fonteUrl}); font-weight: 700; }
     * { margin:0; padding:0; box-sizing:border-box; }
-    body { width:${fw}px; height:${fh}px; overflow:hidden; background:#2a0f4a; font-family:Oswald; position:relative; }
-    svg { position:absolute; inset:0; width:100%; height:100%; filter:saturate(1.25) contrast(1.08); }
-    .tom { position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.78) 0%, rgba(0,0,0,.35) 30%, rgba(0,0,0,0) 52%); }
-    .tit { position:absolute; left:0; right:0; top:10px; text-align:center; font-size:200px; line-height:1.02; color:#fff; text-transform:uppercase; -webkit-text-stroke:14px #111; paint-order:stroke fill; text-shadow:0 10px 0 #111; }
-    </style></head><body><svg viewBox="${x0} ${y0} ${vw} ${vh}" preserveAspectRatio="xMidYMid slice">${defs}<g>${svg}</g></svg><div class="tom"></div><div class="tit">${CURTA}</div></body></html>`;
+    body { width:${fw}px; height:${fh}px; overflow:hidden; background:#101028; font-family:Oswald; position:relative; }
+    svg { position:absolute; inset:0; width:100%; height:100%; filter:saturate(1.2) contrast(1.06); }
+    .sombra { position:absolute; inset:0; background:linear-gradient(90deg, rgba(8,8,24,.96) 0%, rgba(8,8,24,.88) 34%, rgba(8,8,24,0) 62%); }
+    .txt { position:absolute; left:44px; top:50%; transform:translateY(-50%); width:720px; }
+    .selo { display:inline-block; margin-bottom:18px; padding:8px 20px; background:#e0392b; color:#fff; font-size:34px; letter-spacing:.08em; transform:rotate(-2deg); -webkit-text-stroke:0; }
+    .l { font-size:168px; line-height:.95; color:#fff; text-transform:uppercase; -webkit-text-stroke:14px #0a0a14; paint-order:stroke fill; text-shadow:0 9px 0 #0a0a14; }
+    .l.am { color:#ffd21f; }
+    </style></head><body><svg viewBox="${x0} ${y0} ${vw} ${vh}" preserveAspectRatio="xMidYMid slice">${defs}<g>${svg}</g></svg><div class="sombra"></div>
+    <div class="txt">${t.selo ? `<div class="selo">${t.selo}</div>` : ""}${linhasHtml}</div></body></html>`;
   }
-  // enquadra o assunto: no deitado fica à direita, no vertical em cima
   const vw = vert ? 1300 : 2133, vh = vert ? 2311 : 1200;
   const x0 = vert ? CX - vw / 2 : CX - vw * 0.72, y0 = vert ? 120 : 800 - vh * 0.52;
   const tam = vert ? 150 : 118;
