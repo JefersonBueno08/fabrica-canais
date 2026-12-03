@@ -1,0 +1,256 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "Imagina a sua mesada sumindo a cada palavra",
+ "velocidade": 1.18,
+ "formatos": [
+  "9x16"
+ ],
+ "trechos": [
+  {
+   "fala": "Imagina que a sua mesada fosse sumindo a cada palavra que você fala. Pois é, na minha cidade é assim.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ],
+    "texto": {
+     "pre": "Imagina…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mesada"
+   ]
+  },
+  {
+   "fala": "Eu tinha vinte reais. Disse eu quero um lanche. Plim. Eu quero um pirulito. Plim.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "lanche"
+   ]
+  },
+  {
+   "fala": "O Seu Tostão, o cobrador, sabia até quando eu só pensava. Ele usa um chapéu com antena.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "camisa": "#1d1f26",
+      "pose": "aponta"
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "antena"
+   ]
+  },
+  {
+   "fala": "No dia doze, eu já tinha pagado sessenta e oito reais. Só em palavras.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "JÁ PAGUEI",
+      "valor": "R$ 68",
+      "cor": "verm",
+      "w": 520,
+      "h": 170,
+      "tam": 90
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sessenta e oito"
+   ]
+  },
+  {
+   "fala": "Foi quando eu segui o Seu Tostão até a casa dele. E vi um quarto cheio de potes.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POTES",
+      "valor": "CENTENAS",
+      "cor": "ouro",
+      "w": 520,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "potes"
+   ]
+  },
+  {
+   "fala": "Ele me disse: se o seu querer durar vinte e quatro horas, eu devolvo tudo.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "camisa": "#1d1f26",
+      "pose": "aponta"
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "vinte e quatro"
+   ]
+  },
+  {
+   "fala": "Quase tudo que eu queria passou no dia seguinte. Só a bicicleta ficou.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "bicicleta"
+   ]
+  },
+  {
+   "fala": "Na vida real não tem cobrador. Mas você pode esperar um dia. Valores ilustrativos.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "esperar"
+   ]
+  },
+  {
+   "fala": "No canal tem o vídeo completo. Comenta qual foi o último eu quero que você esqueceu.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Comenta"
+   ]
+  }
+ ],
+ "variante": {
+  "gancho": "imagina-se",
+  "premissa": "dinheiro",
+  "cta": "comenta",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "Imagina a sua mesada sumindo a cada palavra que você fala 💸 #shorts",
+  "youtube_titulo": "Imagina a sua mesada sumindo a cada palavra que você fala",
+  "tiktok": "Imagina a sua mesada sumindo a cada palavra que você fala 💸 #naminhacidade #educacaofinanceira #dinheiro #mesada",
+  "descricao": "O segredo do Seu Tostão: quase tudo que a gente quer passa em vinte e quatro horas.\n\nValores ilustrativos, não é recomendação financeira.\n\nO vídeo completo está no canal: E se você pagasse um PEDÁGIO a cada eu quero?",
+  "tags": [
+   "na minha cidade",
+   "educação financeira",
+   "grana com nico",
+   "mesada",
+   "e se",
+   "pedágio"
+  ]
+ }
+}

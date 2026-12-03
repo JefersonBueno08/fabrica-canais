@@ -1,0 +1,275 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "Na minha cidade, toda vez que você diz eu quero, paga pedágio",
+ "velocidade": 1.18,
+ "formatos": [
+  "9x16"
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, toda vez que você diz eu quero, aparece um cobrador de pedágio.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ],
+    "texto": {
+     "pre": "Na minha cidade…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pedágio"
+   ]
+  },
+  {
+   "fala": "Ele sai de lixeira, de forno, de debaixo do sofá. Plim. Um real, por favor.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "camisa": "#1d1f26",
+      "pose": "aponta"
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Plim"
+   ]
+  },
+  {
+   "fala": "Eu disse eu quero uma figurinha. Plim. Um real.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "figurinha"
+   ]
+  },
+  {
+   "fala": "Falei eu quero ir ao banheiro. Plim. Mais um real.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "banheiro"
+   ]
+  },
+  {
+   "fala": "Tentei disfarçar: eu não quero nada. Plim. A palavra quero está lá, no meio.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "não quero"
+   ]
+  },
+  {
+   "fala": "Todo dia o preço sobe um real. No dia sete, sete reais por palavra.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 7",
+      "valor": "R$ 7",
+      "cor": "verm",
+      "w": 520,
+      "h": 170,
+      "tam": 90
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sobe"
+   ]
+  },
+  {
+   "fala": "Minha mãe disse eu queria uma cadeira boa. Plim. Sete reais pra falar da própria dor nas costas.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cadeira"
+   ]
+  },
+  {
+   "fala": "Eu anotei no caderninho em vez de falar. Escrever não custa nada.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "caderninho"
+   ]
+  },
+  {
+   "fala": "Mas o Seu Tostão tinha um segredo escondido na página trinta e sete.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "camisa": "#1d1f26",
+      "pose": "cruzado"
+     }
+    ]
+   },
+   "destaques": [
+    "segredo"
+   ]
+  },
+  {
+   "fala": "O vídeo completo está no canal: e se você pagasse um pedágio a cada eu quero?",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "canal"
+   ]
+  }
+ ],
+ "variante": {
+  "gancho": "na-minha-cidade",
+  "premissa": "jogo",
+  "cta": "parte-2",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, toda vez que você diz eu quero, paga pedágio 💸 #shorts",
+  "youtube_titulo": "Na minha cidade, toda vez que você diz eu quero, paga pedágio",
+  "tiktok": "Na minha cidade, toda vez que você diz eu quero, paga pedágio 💸 #naminhacidade #educacaofinanceira #dinheiro #mesada",
+  "descricao": "Na minha cidade, cada eu quero custa dinheiro. O preço sobe um real por dia.\n\nValores ilustrativos, não é recomendação financeira.\n\nO vídeo completo está no canal: E se você pagasse um PEDÁGIO a cada eu quero?",
+  "tags": [
+   "na minha cidade",
+   "educação financeira",
+   "grana com nico",
+   "mesada",
+   "e se",
+   "pedágio"
+  ]
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Imagina o seu reflexo fazendo greve",
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Imagina que o seu reflexo ficasse tão cansado de você que resolvesse fazer greve. Na minha cidade, aconteceu.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "greve"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Foi numa sexta-feira. Todos os espelhos amanheceram vazios. As poças, as vitrines, até as colheres.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "vazios"
+   ]
+  },
+  {
+   "fala": "O barbeiro errou o corte e deixou o prefeito careca de um lado só.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "careca"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi quando eu entendi: o reflexo não serve só pra gente se arrumar. Serve pra lembrar que a gente existe.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "existe"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Pra ele voltar, eu só precisava fazer uma coisa: me olhar com carinho.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "carinho"
+   ]
+  },
+  {
+   "fala": "Falei baixinho: pode voltar, eu prometo olhar mais vezes. E o vidro do espelho tremeu.",
+   "cena": {
+    "tipo": "rostoDela"
+   },
+   "destaques": [
+    "tremeu"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O que apareceu lá dentro foi o meu rosto. Sorrindo. E dizendo: demorou.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "demorou"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O vídeo completo está no canal. Comenta o que você falaria pro seu reflexo hoje.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "Comenta"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "variante": {
+  "gancho": "imagina-se",
+  "premissa": "outra",
+  "cta": "comenta",
+  "tom": "misterio"
+ },
+ "textos": {
+  "shorts_titulo": "Imagina o seu reflexo fazendo greve 😱 #shorts",
+  "youtube_titulo": "Imagina o seu reflexo fazendo greve",
+  "tiktok": "Imagina o seu reflexo fazendo greve... 😱 #naminhacidade #lendas #espelho #misterio",
+  "descricao": "Na minha cidade, todos os reflexos fizeram greve numa sexta-feira. E só um jeito trouxe todos de volta.\n\nO vídeo completo está no canal: E se o seu REFLEXO tirasse folga todo dia?",
+  "tags": [
+   "na minha cidade",
+   "espelho",
+   "reflexo",
+   "mistério",
+   "lendas do brasil",
+   "e se"
+  ]
+ }
+}

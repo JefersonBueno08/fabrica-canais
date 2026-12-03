@@ -1,0 +1,1646 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "E se o seu REFLEXO tirasse folga todo dia?",
+ "velocidade": 0.9,
+ "formatos": [
+  "16x9"
+ ],
+ "pausa": 0.55,
+ "sem_elevenlabs": false,
+ "coracao": [
+  380,
+  560
+ ],
+ "trechos": [
+  {
+   "fala": "No décimo dia, o Tião acordou e o espelho do quarto estava vazio. Sem ele. Sem reflexo nenhum.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "vazio"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Nem a cama aparecia lá dentro. Só o quarto, a cortina e uma cadeira. Como se o espelho tivesse saído pra dar uma volta.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "cadeira"
+   ]
+  },
+  {
+   "fala": "E se o seu reflexo tirasse folga todo dia?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "reflexo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Parece uma ideia engraçada. Até o dia em que ele não volta.",
+   "cena": {
+    "tipo": "rostoDela"
+   },
+   "destaques": [
+    "volta"
+   ]
+  },
+  {
+   "fala": "Na minha cidade, o espelho tem horário de almoço.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "almoço"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Todo dia, entre meio-dia e uma da tarde, o reflexo de todo mundo sai pra comer. E o espelho fica vazio.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "meio-dia"
+   ]
+  },
+  {
+   "fala": "Ninguém sabe aonde eles vão. Mas voltam sempre às uma em ponto, com migalha na camisa e cara de quem repetiu o prato.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "migalha"
+   ]
+  },
+  {
+   "fala": "Por isso, na cidade do Tião, ninguém faz a barba ao meio-dia. O barbeiro até pendura uma placa: fechado, o espelho está almoçando.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "barba"
+   ]
+  },
+  {
+   "fala": "As noivas cobrem o espelho na hora de se vestir. E os meninos fazem careta no vidro só pra ver se o reflexo responde.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "careta"
+   ]
+  },
+  {
+   "fala": "Até aí, tudo normal. A regra sempre foi uma hora. Uma hora só. Nem um minuto a mais.",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "uma hora"
+   ]
+  },
+  {
+   "fala": "Só que naquele ano, a regra mudou. E o Tião foi o primeiro a perceber.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "mudou"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Era uma segunda-feira de calor. O Tião estava na casa da avó, passando o tempo, quando deu meio-dia.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "segunda-feira"
+   ]
+  },
+  {
+   "fala": "A avó cobriu o espelho da sala com um pano de prato. É assim que se faz. Educação com o reflexo dos outros.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "pano"
+   ]
+  },
+  {
+   "fala": "O Tião espiou por baixo do pano. Viu o vidro vazio. E ficou ali, esperando, só pra ver a hora que o reflexo voltava.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "espiou"
+   ]
+  },
+  {
+   "fala": "Uma hora em ponto. O reflexo apareceu. Com uma mancha de molho na boca e um palito de dente na mão.",
+   "cena": {
+    "tipo": "rostoDela"
+   },
+   "destaques": [
+    "palito"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas algo estava errado. O reflexo estava sorrindo. E o Tião não.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "sorrindo"
+   ]
+  },
+  {
+   "fala": "Foi só um instante. O reflexo corrigiu a cara, copiou o Tião direitinho, e fingiu que nada tinha acontecido.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "instante"
+   ]
+  },
+  {
+   "fala": "Dia um. Uma hora de almoço. Tudo dentro da regra. Mas o Tião foi pra cama com a cabeça cheia.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "Dia um"
+   ]
+  },
+  {
+   "fala": "No dia dois, o reflexo voltou à uma e dez. Dez minutinhos de atraso. Com farinha no cabelo.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "Dia dois"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Farinha. O Tião não tinha mexido em farinha nenhuma. Onde será que o reflexo tinha estado?",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "Farinha"
+   ]
+  },
+  {
+   "fala": "Ele perguntou pra avó. E ela respondeu, olhando pro lado: reflexo é igual a gato. Vai aonde quer e volta quando quer.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "gato"
+   ]
+  },
+  {
+   "fala": "O Tião riu. A avó não. Ela apertou o pano de prato com tanta força que os nós dos dedos ficaram brancos.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "dedos"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia três. Reflexo de volta às duas e meia. Uma hora e meia de atraso. E com cheiro de pipoca de festa junina.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "Dia três"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Nessa época ainda não tinha festa nenhuma na cidade. Pelo menos, não que a gente soubesse.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "festa"
+   ]
+  },
+  {
+   "fala": "O Tião passou a cumprimentar o espelho de manhã, por educação. Bom dia, reflexo. E o reflexo respondia com a cabeça.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "Bom dia"
+   ]
+  },
+  {
+   "fala": "Mas um dia, o reflexo respondeu antes. O Tião ainda nem tinha aberto a boca, e o reflexo já estava acenando.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "antes"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Parecia um filme com o som adiantado. O Tião levantou o braço direito. O reflexo levantou os dois.",
+   "cena": {
+    "tipo": "rostoDela"
+   },
+   "destaques": [
+    "braço"
+   ]
+  },
+  {
+   "fala": "Dia quatro. O reflexo voltou às três da tarde. Duas horas de atraso. E trouxe um chapéu que o Tião nunca viu.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "chapéu"
+   ]
+  },
+  {
+   "fala": "O chapéu era de palha, com uma fita azul. Tinha uma plaquinha no meio: vendedor de sorvete, turno da tarde.",
+   "cena": {
+    "tipo": "tesoura"
+   },
+   "destaques": [
+    "plaquinha"
+   ]
+  },
+  {
+   "fala": "O reflexo do Tião tinha arrumado um emprego. Trabalhando de sorveteiro, enquanto o Tião dormia no sofá.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "emprego"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi aí que o Tião decidiu investigar. Se o reflexo saía mais cedo e voltava mais tarde, alguma coisa ele estava escondendo.",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "investigar"
+   ]
+  },
+  {
+   "fala": "Naquela noite, o Tião fingiu que dormia. Deixou a porta do quarto aberta e o espelho virado pra cama.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "fingiu"
+   ]
+  },
+  {
+   "fala": "Ficou olhando pelo canto do olho. E às onze e meia, o reflexo piscou e saiu andando pra fora da moldura.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "piscou"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Sem pressa. Com as mãos nos bolsos. Assobiando uma música que o Tião nem sabia que sabia.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "assobiando"
+   ]
+  },
+  {
+   "fala": "O Tião foi atrás, na ponta dos pés. O reflexo atravessou a sala, a cozinha e foi direto pro quintal.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "quintal"
+   ]
+  },
+  {
+   "fala": "No fundo do quintal tinha uma árvore velha. Ele nunca tinha reparado, mas tinha um espelho pregado no tronco.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "árvore"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Um espelho de cabo comprido, de moldura prateada, cheio de manchas. E nele passava uma fila.",
+   "cena": {
+    "tipo": "arvore",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "fila"
+   ]
+  },
+  {
+   "fala": "Uma fila de reflexos. Vários. De todo mundo da cidade. Todos entrando num espelho velho, um por um, como se fosse uma porta.",
+   "cena": {
+    "tipo": "rostoDela"
+   },
+   "destaques": [
+    "reflexos"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O reflexo do Tião cumprimentou o do padeiro, o da professora, o do delegado. Parecia uma festa de bairro.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "padeiro"
+   ]
+  },
+  {
+   "fala": "O Tião engoliu seco. Ele tinha achado, de graça, o maior segredo da cidade.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "segredo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E foi aí que um dedo cutucou o ombro dele. Era o reflexo do avô, de bengala e chinelo.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "avô"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O reflexo do avô fez sinal pra ele ficar quieto. Depois apontou pra uma placa pregada na árvore.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "quieto"
+   ]
+  },
+  {
+   "fala": "A placa dizia: Clube do Almoço. Reflexos de todas as idades. Entrada gratuita. Proibido entrar com gente.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "Clube"
+   ]
+  },
+  {
+   "fala": "Proibido entrar com gente. O Tião achou graça. Mas a graça passou rápido, porque o reflexo do avô sussurrou uma coisa.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "gente"
+   ]
+  },
+  {
+   "fala": "Ele disse: nós viemos aqui porque ninguém mais olha pra nós. Quem nos olha de verdade, hoje em dia?",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "olha"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Tião não soube responder. Ficou sem jeito. Voltou pro quarto antes que o reflexo percebesse e fingiu que dormia.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "sem jeito"
+   ]
+  },
+  {
+   "fala": "De manhã, o reflexo estava lá, como se nada tivesse acontecido. Mas com um brilho novo nos olhos.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "brilho"
+   ]
+  },
+  {
+   "fala": "Dia cinco. O Tião acordou com sono. E o espelho com bom humor demais.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "Dia cinco"
+   ]
+  },
+  {
+   "fala": "Reflexo descansado, cabelo penteado, sorriso de quem dormiu oito horas. Já o Tião estava com olheira até o queixo.",
+   "cena": {
+    "tipo": "rostoDela"
+   },
+   "destaques": [
+    "olheira"
+   ]
+  },
+  {
+   "fala": "Foi quando ele percebeu: o reflexo estava dormindo à noite. E ele não. Eles tinham trocado de turno, sem avisar.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "turno"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na escola, a professora chamou o Tião pra resolver uma conta. Ele ficou parado, olhando o quadro.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "professora"
+   ]
+  },
+  {
+   "fala": "Mas lá no fundo da sala, no vidro da janela, o reflexo dele levantou a mão. E gritou: eu sei a resposta!",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "vidro"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "A turma toda ouviu. A professora virou pra janela e perguntou: quem falou? E o reflexo respondeu: eu.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "turma"
+   ]
+  },
+  {
+   "fala": "Todo mundo olhou. O reflexo acertou a conta, os cálculos, até a vírgula. Tirou dez. E ficou com os parabéns.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "dez"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Tião, que tinha passado a noite sem dormir, ficou olhando pro teto, pensando: será que ele é melhor do que eu?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "melhor"
+   ]
+  },
+  {
+   "fala": "Dia seis. O reflexo não voltou à uma da tarde. Nem às duas, nem às três. Só voltou às seis da tarde, de banho tomado.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "Dia seis"
+   ]
+  },
+  {
+   "fala": "Contou que tinha ido a um aniversário. Uma festa de reflexo de criança que fazia cinco anos. Com bolo de espelho.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "aniversário"
+   ]
+  },
+  {
+   "fala": "O Tião riu, mas por dentro estava ficando com ciúme. Ele nunca tinha sido convidado pra festa de ninguém.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "ciúme"
+   ]
+  },
+  {
+   "fala": "Ele falou pro reflexo: eu quero ir também. E o reflexo balançou a cabeça. Gente não entra no espelho.",
+   "cena": {
+    "tipo": "rostoDela"
+   },
+   "destaques": [
+    "gente"
+   ]
+  },
+  {
+   "fala": "Mas ele podia fazer outra coisa. Podia ensinar o Tião a ficar parado por mais de dez minutos, sem nada na cabeça.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "dez minutos"
+   ]
+  },
+  {
+   "fala": "Foi a primeira aula. O reflexo ensinou: pra ser visto, você primeiro precisa se ver. E o Tião nunca tinha parado pra isso.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "aula"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia sete. O Tião ficou parado diante do espelho por meia hora. Só olhando a própria cara. E achou bem estranha.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "meia hora"
+   ]
+  },
+  {
+   "fala": "Tinha uma espinha no nariz, um dente torto e uma cicatriz no queixo da vez em que caiu da bicicleta.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "cicatriz"
+   ]
+  },
+  {
+   "fala": "O reflexo ficou olhando junto. E disse: eu gosto da cicatriz. É a parte mais interessante de você.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "cicatriz"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Tião sorriu. Foi a primeira vez em muito tempo que alguém disse uma coisa boa sobre ele.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "sorriu"
+   ]
+  },
+  {
+   "fala": "Mas na manhã do dia oito, ele acordou com um bilhete na mesa de cabeceira. Era do reflexo.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "bilhete"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O bilhete dizia: hoje eu vou almoçar um pouco mais. Volto de tardezinha. Não se preocupe.",
+   "cena": {
+    "tipo": "tesoura"
+   },
+   "destaques": [
+    "preocupe"
+   ]
+  },
+  {
+   "fala": "Mas o Tião se preocupou. Porque a letra do bilhete era dele. Só que mais bonita. Mais firme. Mais segura.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "letra"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia oito. Reflexo de volta às oito da noite. Sem bolso, sem chapéu. Mas com uma cara de quem tinha pensado muito.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "Dia oito"
+   ]
+  },
+  {
+   "fala": "O Tião perguntou: aonde você foi? E o reflexo respondeu: numa reunião. Todo mundo está cansado de ficar sem ser visto.",
+   "cena": {
+    "tipo": "rostoDela"
+   },
+   "destaques": [
+    "reunião"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No Clube do Almoço, os reflexos de todos os moradores estavam fazendo uma assembleia. Com ata, pauta e votação.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "assembleia"
+   ]
+  },
+  {
+   "fala": "E eles tinham decidido fazer uma greve. Uma greve geral dos reflexos, a partir do dia seguinte.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "greve"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Tião engasgou. Greve? E o reflexo, calmo: é isso mesmo. Ninguém mais vai copiar ninguém. Só quando alguém pedir com carinho.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "carinho"
+   ]
+  },
+  {
+   "fala": "Na sexta, a cidade acordou sem reflexos. Todos os espelhos vazios. As vitrines, as poças d'água, as colheres.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "vazios"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O barbeiro, sem espelho, errou o corte e deixou o prefeito careca de um lado só. A cidade parou pra rir.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "careca"
+   ]
+  },
+  {
+   "fala": "A dona Zefa, que usava batom todo dia, saiu de casa com a boca toda borrada. Nem percebeu até alguém avisar.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "batom"
+   ]
+  },
+  {
+   "fala": "No começo, foi engraçado. Mas aos poucos, as pessoas foram ficando inquietas. Faltava um pedacinho de si mesmas.",
+   "cena": {
+    "tipo": "igreja",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "inquietas"
+   ]
+  },
+  {
+   "fala": "O Tião foi falar com o prefeito. Mas o prefeito estava debaixo de uma mesa, murmurando: cadê meu reflexo? Cadê meu reflexo?",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "murmurando"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Todo mundo estava perdido. Sem o reflexo, ninguém sabia se estava bem ou mal. Se estava velho ou novo. Se estava triste.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "perdido"
+   ]
+  },
+  {
+   "fala": "Foi aí que o Tião entendeu: o reflexo não serve só pra gente se arrumar. Serve pra gente lembrar que existe.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "existe"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele correu pro quintal. A árvore estava lá. O espelho velho também. E a fila de reflexos tinha sumido.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "quintal"
+   ]
+  },
+  {
+   "fala": "Só sobrou o reflexo do avô, sentado no chão, de bengala no colo. Com cara de quem esperava alguém pra conversar.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "esperava"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Tião sentou do lado. E perguntou: o que eu preciso fazer pra todo mundo voltar? O reflexo do avô respondeu: olhar.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "olhar"
+   ]
+  },
+  {
+   "fala": "Olhar de verdade. Não de relance. Um bom dia, um como você está, um você está bonito hoje. De cara limpa, sem pressa.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "bom dia"
+   ]
+  },
+  {
+   "fala": "O Tião levantou, determinado. Voltou pra cidade e começou a bater de porta em porta, de espelho em espelho.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "porta em porta"
+   ]
+  },
+  {
+   "fala": "Na primeira casa, a dona Zefa. Ele disse: a senhora está linda, mesmo com o batom borrado. E o espelho dela piscou.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "linda"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O reflexo dela apareceu aos poucos, de dentro do vidro, com os olhos molhados. E passou um lencinho no batom.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "lencinho"
+   ]
+  },
+  {
+   "fala": "Na segunda casa, o barbeiro. O Tião disse: o senhor corta bem. Mesmo com o prefeito careca de um lado.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "barbeiro"
+   ]
+  },
+  {
+   "fala": "O espelho do barbeiro ficou embaçado de emoção. E o reflexo voltou com a tesoura na mão, pedindo desculpa pelo corte.",
+   "cena": {
+    "tipo": "tesoura"
+   },
+   "destaques": [
+    "tesoura"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi assim a tarde inteira. O Tião elogiando, cumprimentando, agradecendo. Um por um, os reflexos foram voltando.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "voltando"
+   ]
+  },
+  {
+   "fala": "Menos um. O mais importante de todos. O reflexo dele mesmo. Esse não aparecia em lugar nenhum.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "mais importante"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Tião olhou no espelho do quarto. Nada. No espelhinho do banheiro. Nada. Na colher de sopa da mãe. Nada.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "colher"
+   ]
+  },
+  {
+   "fala": "Ele se sentou na beira da cama e chorou. Porque percebeu que, de todo mundo, ele era o que menos tinha se olhado.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "chorou"
+   ]
+  },
+  {
+   "fala": "A mãe entrou no quarto, sem bater. Sentou do lado. E não disse nada. Só ficou ali, olhando pra ele com muito carinho.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "mãe"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela perguntou: filho, o que foi? E ele respondeu: o meu reflexo foi embora e eu acho que a culpa é minha.",
+   "cena": {
+    "tipo": "sentada"
+   },
+   "destaques": [
+    "culpa"
+   ]
+  },
+  {
+   "fala": "A mãe sorriu. Disse: não é culpa de ninguém. Eu também já fiquei sem o meu. Por mais de dez anos.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "dez anos"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi a vez do Tião ficar de boca aberta. A mãe, sem reflexo? Ela nunca tinha contado nada disso pra ninguém.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "boca aberta"
+   ]
+  },
+  {
+   "fala": "Quando eu tinha a sua idade, eu me achava feia. Cobri todos os espelhos da casa e nunca mais olhei de verdade.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "feia"
+   ]
+  },
+  {
+   "fala": "O meu reflexo foi se cansando de ser ignorado. Um dia ele fez as malas e foi embora. E eu nem percebi.",
+   "cena": {
+    "tipo": "sentada"
+   },
+   "destaques": [
+    "malas"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Só voltou quando a sua avó me olhou nos olhos e disse: você é a coisa mais bonita que eu já vi.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "avó"
+   ]
+  },
+  {
+   "fala": "O Tião entendeu. A avó sabia o segredo desde sempre. Por isso cobria o espelho com carinho, e não com medo.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "carinho"
+   ]
+  },
+  {
+   "fala": "Ele então se olhou. Primeiro de canto. Depois de frente. Tinha espinha, dente torto e uma cicatriz no queixo.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "espinha"
+   ]
+  },
+  {
+   "fala": "E disse, baixinho: eu me acho legal. Pode voltar, se quiser. Eu prometo olhar mais vezes.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "prometo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Silêncio. Passou um minuto. Dois. O Tião sentiu o coração bater no pescoço.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "silêncio"
+   ]
+  },
+  {
+   "fala": "Então o vidro do espelho do quarto tremeu. E de dentro dele, aos poucos, foi aparecendo um rosto. O dele.",
+   "cena": {
+    "tipo": "rostoDela"
+   },
+   "destaques": [
+    "tremeu"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O reflexo estava magro, com olheiras, de chapéu de palha na mão. Mas sorrindo. E disse: demorou.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "demorou"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Tião riu, chorou e riu de novo. Tinha dias que ele não ria assim. E o reflexo riu junto, na mesma hora, no mesmo tom.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "riu"
+   ]
+  },
+  {
+   "fala": "Dessa vez, não teve atraso. Os dois ficaram sincronizados, como se nunca tivessem se separado.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "sincronizados"
+   ]
+  },
+  {
+   "fala": "Mas o reflexo tinha uma condição. Quero meu horário de almoço de volta. E um dia de folga por mês, de livre escolha.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "condição"
+   ]
+  },
+  {
+   "fala": "O Tião aceitou. Fez questão de escrever num papel. E assinou do lado do reflexo, com a mesma letra.",
+   "cena": {
+    "tipo": "tesoura"
+   },
+   "destaques": [
+    "assinou"
+   ]
+  },
+  {
+   "fala": "Na cidade, uma por uma, as greves acabaram. Os reflexos voltaram aos espelhos, de bom humor e com muita fome.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "greves"
+   ]
+  },
+  {
+   "fala": "O prefeito apareceu de peruca, o barbeiro fez um corte novo e a dona Zefa nunca mais saiu sem se olhar no espelho.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "peruca"
+   ]
+  },
+  {
+   "fala": "Foi um dia de festa. Todo mundo se olhando, se cumprimentando e achando graça da própria cara.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "festa"
+   ]
+  },
+  {
+   "fala": "Mas ainda tinha uma coisa pendente. Uma que o Tião não tinha esquecido. O espelho velho da árvore, no fundo do quintal.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "pendente"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele voltou lá, com a mãe e a avó. O espelho estava rachado ao meio. E uma voz saía dele, fraquinha.",
+   "cena": {
+    "tipo": "arvore",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "rachado"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Era o reflexo da avó. Preso do outro lado, desde sempre. Porque ela tinha ficado tantos anos sem se olhar.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "preso"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A avó ficou muda. A mãe segurou a mão dela. E o Tião disse: vó, a senhora precisa se olhar também.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "muda"
+   ]
+  },
+  {
+   "fala": "A avó respirou fundo. Chegou perto do espelho, que ficava mais claro a cada passo. E sussurrou: oi, minha velha amiga.",
+   "cena": {
+    "tipo": "sentada"
+   },
+   "destaques": [
+    "amiga"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O espelho brilhou. O vidro rachado foi se fechando, como uma ferida que cicatriza. E o reflexo dela saiu, de braços abertos.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "cicatriza"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "As duas se abraçaram. Uma de cada lado do vidro. Choraram, riram e conversaram sobre cinquenta anos de saudade.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "cinquenta anos"
+   ]
+  },
+  {
+   "fala": "O Tião e a mãe ficaram só olhando. Porque tem coisa que não precisa de palavra. Só de testemunha.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "testemunha"
+   ]
+  },
+  {
+   "fala": "Na hora do jantar, a avó sentou com o reflexo do lado, os dois com o mesmo sorriso. E serviram duas porções de pudim.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "pudim"
+   ]
+  },
+  {
+   "fala": "Hoje, na cidade do Tião, o espelho continua almoçando de meio-dia à uma. Mas ninguém mais tem medo disso.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "meio-dia"
+   ]
+  },
+  {
+   "fala": "Porque agora todo mundo sabe: o reflexo só vai embora quando a gente deixa de se olhar com carinho.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "carinho"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E o Tião aprendeu a dizer bom dia pro espelho todo dia, antes mesmo de escovar os dentes.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "bom dia"
+   ]
+  },
+  {
+   "fala": "Se o seu reflexo tirasse folga amanhã, você ia sentir falta dele? Ou ia descobrir que nunca tinha olhado direito?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "folga"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Comenta aí embaixo o que você falaria pro seu reflexo hoje. E segue o canal pro próximo E se você.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "Comenta"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "SEU REFLEXO?",
+  "sub": "comenta o que você diria"
+ },
+ "variante": {
+  "gancho": "e-se",
+  "premissa": "outra",
+  "cta": "pergunta",
+  "tom": "engracado"
+ },
+ "thumb": {
+  "cena": "tiaoThumb",
+  "o": {},
+  "linhas": [
+   "REFLEXO",
+   "*DE FOLGA*",
+   "TODO DIA"
+  ],
+  "selo": "LENDAS DO BRASIL"
+ },
+ "textos": {
+  "youtube_titulo": "E se o seu REFLEXO tirasse folga todo dia?",
+  "descricao": "Na cidade do Tião, o espelho tem horário de almoço: de meio-dia à uma, o reflexo de todo mundo sai pra comer. Mas um dia o reflexo do Tião começou a voltar atrasado, de chapéu de sorveteiro e com farinha no cabelo. E se o seu reflexo tirasse folga todo dia?\n\nComenta: o que você falaria pro seu reflexo hoje?",
+  "tags": [
+   "e se",
+   "e se você",
+   "espelho",
+   "reflexo",
+   "mistério",
+   "lendas do brasil",
+   "na minha cidade",
+   "suspense"
+  ]
+ }
+}

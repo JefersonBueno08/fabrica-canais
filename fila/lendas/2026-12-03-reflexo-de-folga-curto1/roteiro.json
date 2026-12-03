@@ -1,0 +1,159 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Na minha cidade, o espelho tem horário de almoço",
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, o espelho tem horário de almoço. De meio-dia à uma, o seu reflexo some.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "almoço"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Ele sai pra comer e o espelho fica vazio. E volta às uma, com migalha na camisa.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "migalha"
+   ]
+  },
+  {
+   "fala": "Até que um dia, o meu reflexo voltou às duas e dez. Com farinha no cabelo.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "farinha"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No dia seguinte, voltou às três. Com chapéu de sorveteiro.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "chapéu"
+   ]
+  },
+  {
+   "fala": "Meu reflexo tinha arrumado um emprego. Enquanto eu dormia.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "emprego"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu o segui até o quintal. E vi uma fila de reflexos entrando num espelho velho, pregado numa árvore.",
+   "cena": {
+    "tipo": "arvore",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "fila"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O reflexo do meu avô me disse uma coisa que eu nunca esqueci. Mas isso eu só conto no vídeo completo.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "avô"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O vídeo completo está no canal: e se o seu reflexo tirasse folga todo dia?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "canal"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "variante": {
+  "gancho": "na-minha-cidade",
+  "premissa": "outra",
+  "cta": "parte-2",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, o espelho tem horário de almoço 😱 #shorts",
+  "youtube_titulo": "Na minha cidade, o espelho tem horário de almoço",
+  "tiktok": "Na minha cidade, o espelho tem horário de almoço... 😱 #naminhacidade #lendas #espelho #misterio",
+  "descricao": "De meio-dia à uma, o reflexo de todo mundo sai pra comer. Até o dia em que o meu voltou atrasado.\n\nO vídeo completo está no canal: E se o seu REFLEXO tirasse folga todo dia?",
+  "tags": [
+   "na minha cidade",
+   "espelho",
+   "reflexo",
+   "mistério",
+   "lendas do brasil",
+   "e se"
+  ]
+ }
+}
