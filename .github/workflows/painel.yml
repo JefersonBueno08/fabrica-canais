@@ -1,0 +1,29 @@
+name: Atualizar o painel (lendas.admei.cloud)
+on:
+  push:
+    branches: [main]
+    paths: ["fila/**", "radar/**", "fabrica-terror/relatorio-semanal.json", "fabrica-nico/relatorio-semanal.json"]
+  schedule:
+    - cron: "5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: painel
+  cancel-in-progress: true
+jobs:
+  painel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Chave temporária
+        env:
+          ENV_LENDAS: ${{ secrets.ENV_LENDAS }}
+        run: echo "$ENV_LENDAS" > fabrica-terror/.env.local
+      - name: Enviar o estado ao painel
+        run: node fabrica-comum/painel-estado.mjs
