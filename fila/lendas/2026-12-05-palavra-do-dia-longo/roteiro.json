@@ -1,0 +1,1634 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "E se você virasse a primeira PALAVRA que disser?",
+ "gancho": "VIROU A PALAVRA",
+ "serie": "palavra-do-dia",
+ "episodio": 3,
+ "velocidade": 0.9,
+ "formatos": [
+  "16x9"
+ ],
+ "pausa": 0.55,
+ "sem_elevenlabs": false,
+ "coracao": [
+  380,
+  560
+ ],
+ "trechos": [
+  {
+   "fala": "Numa manhã de quarta, meu irmão Dudu acordou, falou foguete, e saiu pelo telhado em chamas de mentirinha, gritando uiiii.",
+   "cena": {
+    "tipo": "telhado"
+   },
+   "destaques": [
+    "foguete"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Ele ficou foguete o dia inteiro. Passou três vezes por cima da igreja e uma por dentro da casa do padeiro.",
+   "cena": {
+    "tipo": "igreja",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "igreja"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E se você virasse a primeira palavra que disser ao acordar?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "palavra"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Parece invenção de criança. Mas na cidade do Tião, isso é uma quarta-feira qualquer.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "quarta-feira"
+   ]
+  },
+  {
+   "fala": "Na minha cidade, a primeira palavra que você fala ao acordar é o que você vira o dia inteiro.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "primeira palavra"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Não importa se foi bocejo, se foi susto, ou se foi sem querer. Falou, virou. Até meia-noite.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "falou, virou"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Por isso todo mundo aqui acorda com a boca fechada. Primeiro a gente pensa. Depois, bem devagarinho, a gente fala.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "boca fechada"
+   ]
+  },
+  {
+   "fala": "Quem é de fora não sabe. Já teve turista que acordou na pensão, falou ai, e virou um ai gigante que ecoou o dia todo.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "turista"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A minha família tira de letra. Ou quase. Tem o meu pai, que acorda sempre bravo e fala a primeira coisa que vê.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "meu pai"
+   ]
+  },
+  {
+   "fala": "Tem a minha mãe, que acorda calada e só fala depois do café. E tem o Dudu, que não pensa nunca, e fala tudo de uma vez.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "minha mãe"
+   ]
+  },
+  {
+   "fala": "Tem o cachorro, o Pipoca, que só late. E como latido não é palavra, ele nunca vira nada. É o único livre da casa.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "sorrindo"
+    }
+   },
+   "destaques": [
+    "Pipoca"
+   ]
+  },
+  {
+   "fala": "E tem a vó Zefa, que nunca fala nada de manhã. Ela acorda, escreve um bilhetinho e só depois conversa. Ninguém sabe por quê.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "vó Zefa"
+   ]
+  },
+  {
+   "fala": "Pra entender direitinho, vamos começar pelo dia mais engraçado da semana. Aquela quarta, às seis em ponto.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "seis em ponto"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O Dudu foi o primeiro. Acordou com o sol na cara e soltou: foguete! Nem deu tempo de fechar a boca.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "Dudu"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Em dois segundos, ele estava no teto, com fogo de mentirinha no pé, soltando fumaça de chiclete. Era pura alegria.",
+   "cena": {
+    "tipo": "forro"
+   },
+   "destaques": [
+    "teto"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O pai acordou com o barulho e gritou: que barulheira é essa! Mas a primeira palavra dele foi café. E ele virou um bule.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "bule"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Um bule de louça, branco, bem gordinho, com a alça pro lado e a tampa balançando. Fervendo de raiva, coitado.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "fervendo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A mãe olhou pro bule e falou, com a maior calma do mundo: marido, hoje você serve a família inteira.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "serve"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E serviu. Nove xícaras de café, direto da boca do bule. A casa inteira cheirava a pão de queijo e coragem.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "xícaras"
+   ]
+  },
+  {
+   "fala": "Já eu, o Tião, tentei bocejar devagar. Mas o bocejo escapou: pão! Foi a primeira palavra. E o pão virou eu.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "pão"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu era um pãozinho francês, quentinho, crocante, com um olho de cada lado. E com muita fome. Fome de mim mesmo.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "pãozinho"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Pipoca me olhou. Eu olhei o Pipoca. E eu corri. Corri no meio da casa, escorregando na manteiga.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "corri"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "A vó Zefa me pegou no ar, colocou num prato e disse: calma, menino. Hoje você vai ser pão. Mas ninguém come pão de família.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "pão de família"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A gente foi pra feira assim mesmo. Um bule, um foguete, um pão e uma vó de óculos, empurrando a mãe de carrinho.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "feira"
+   ]
+  },
+  {
+   "fala": "E todo mundo na rua olhou e achou normal. Na minha cidade, ver um pãozinho de olho aberto é só mais um bom dia.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "bom dia"
+   ]
+  },
+  {
+   "fala": "Só que nessa mesma tarde, a minha avó segurou o meu pulso, com os dedos tremendo, e me chamou pro quarto dela.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "meu pulso"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela abriu a gaveta da cômoda. Lá dentro, centenas de bilhetinhos, todos dobrados, todos escritos de manhã bem cedo.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "bilhetinhos"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Tião, ela falou. A palavra que você fala de manhã não se escolhe. Ela escolhe você. E às vezes escolhe errado.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "escolhe você"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas hoje não é dia de contar o resto. Amanhã é quinta. E na quinta, meu filho, eu vou precisar de você acordado.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "quinta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite, eu não consegui dormir direito. Treinei a minha primeira palavra de amanhã. Mas qual?",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "primeira palavra"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Quinta de manhã, eu abri o olho bem devagarinho. E o primeiro ruído foi o do meu próprio ronco, lá fora.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "ronco"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Segurei a respiração. Segurei a língua. Segurei até o espirro, que subiu quase me sufocando. E então eu soltei: nada!",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "nada"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Nada, eu pensei, é a palavra mais segura do mundo. Ninguém vira nada. Ledo engano.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "ledo engano"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Quando eu olhei no espelho, não vi nada. Nem rosto, nem camisa, nem chinelo. Eu tinha virado um grande nada. Invisível.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "invisível"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A minha mãe passou por mim. Não me viu. Falou pra mesa vazia: onde está o Tião? E a mesa, claro, não respondeu.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "mesa vazia"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Dudu me achou pelo cheiro. Eu fedia a pão de ontem. Ele me abraçou no vazio e gritou: achei! Achei o Tião!",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "sorrindo"
+    }
+   },
+   "destaques": [
+    "achei"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O pai tentou ser inteligente e pensou: preciso de uma palavra pesada. Falou: pedra. E virou uma pedra, no meio da sala.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "pedra"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Uma pedra de quarenta quilos, que ninguém conseguia mover. E a mãe teve que fazer o almoço em volta dela.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "quarenta quilos"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi um dia esquisito. Um nada, uma pedra, um foguete que descansava e um bule que ainda esfriava, no armário.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "esquisito"
+   ]
+  },
+  {
+   "fala": "E de noite, eu fui no quarto da vó. Ela estava de camisola, sentada na cama, com um bilhete novo na mão.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "bilhete novo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela me deu o bilhete e fechou a porta. Eu li, com a luz da vela, devagarinho. E meu coração parou.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "coração parou"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Tinha só uma frase, em letra miúda, de vó. Dizia: no dia em que eu falei saudade, a cidade inteira chorou.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "saudade"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi aí que eu entendi. A vó Zefa não acorda calada por mania. Ela acorda calada por medo. Medo de uma palavra só.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "medo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela me contou tudo naquela noite. Tinha acontecido há quarenta anos, num dia em que ela acordou chorando de saudade do meu avô.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "meu avô"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Meu avô, o Zé, tinha ido embora na véspera, sem avisar. Ela abriu o olho, e a primeira coisa que saiu da boca foi saudade.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "saudade"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na hora, ela virou a saudade. E saudade não é uma coisa que cabe numa pessoa só. Ela se espalhou pela cidade inteira.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "espalhou"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Todo mundo acordou chorando. O padeiro chorou na massa, o padre chorou no sino, até o delegado chorou no cassetete.",
+   "cena": {
+    "tipo": "igreja",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "chorou"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A cidade inteira sentiu falta de alguém, sem saber de quem. Foi o dia mais bonito e mais triste que já existiu aqui.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "mais triste"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Desde então, a vó Zefa nunca mais falou primeiro. Escreve um bilhetinho, lê, respira, e só depois dá bom dia.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "bilhetinho"
+   ]
+  },
+  {
+   "fala": "Eu fiquei calado um tempão. Aí perguntei a coisa mais boba: vó, e o vô Zé? Ela sorriu e apontou pra janela.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "vô Zé"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Lá fora, na árvore do quintal, tinha um sabiá cantando todo dia na mesma hora. Ela olhou e disse: ele nunca foi embora.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "sabiá"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Eu quis perguntar mais. Mas a vó pôs o dedo na minha boca e falou: amanhã é sexta. E sexta é o dia em que a gente escolhe.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "sexta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na sexta de manhã, fui acordado pelo barulho de panelas. Na cozinha, minha mãe ria de uma forma que eu nunca tinha visto.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "panelas"
+   ]
+  },
+  {
+   "fala": "O pai, que tinha virado pedra, ainda estava no mesmo lugar, mas agora, a mãe tinha enfeitado ele com um vaso de flores.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "flores"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu quis acordar bem. Sentei na cama, respirei fundo, contei até dez, e fechei os olhos pra pensar numa palavra boa.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "palavra boa"
+   ]
+  },
+  {
+   "fala": "Pensei em amor. Mas amor é grande demais pra um menino de dez anos. Pensei em coragem. Mas coragem pesa. Pensei em sorvete.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "sorvete"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Sorvete era perigoso. Eu ia virar sorvete, e o Pipoca era um bicho muito, muito guloso. Descartado.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "descartado"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E aí eu me lembrei do abraço da vó. Do cheiro de café com broa. E decidi que ia falar a palavra mais simples de todas.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "abraço"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Abri a boca, bem devagar, e sussurrei: casa. A primeira palavra da minha sexta-feira foi casa.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "casa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E eu virei a casa. Senti o telhado nos ombros, as janelas nos olhos, a porta no peito. Eu era a nossa casa inteirinha.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "casa inteirinha"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Foi a sensação mais bonita do mundo. Eu sentia cada pessoa dentro de mim. O pai-pedra no meio, a mãe cantando na cozinha.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "cada pessoa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Dudu dormindo no tapete. O Pipoca roncando no sofá. A vó Zefa de pé na porta, sorrindo com os olhos fechados.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "olhos fechados"
+   ]
+  },
+  {
+   "fala": "Aquela sexta foi o dia em que eu abracei a minha família sem usar os braços. E ninguém precisou falar nada.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "sem usar os braços"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Só que, bem de noite, quando o sol já tinha ido embora, a casa começou a tremer. Eu senti uma batida na porta. Três batidas.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "batida"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A vó Zefa abriu. Do outro lado, uma mulher de vestido branco, com um lenço na cabeça. Ela estava com a cara toda molhada.",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "vestido branco"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Era a dona Aurora, a vizinha de duas casas. Ela tinha acordado dizendo uma palavra que não sabia dizer. Chorando, ela perguntou: Zefa, o que é saudade?",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "saudade"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Minha avó segurou a mão dela, olhou pra mim, dentro da casa, e falou baixinho: Tião, hoje a gente vai ter visita.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "visita"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Hoje a cidade inteira vai querer saber por que a vó Zefa nunca mais falou primeiro. E eu vou ter que contar tudo.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "contar tudo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Sábado, seis da manhã. A casa estava cheia. Tinha gente na sala, na cozinha, no quintal, e até no telhado, de guarda-chuva.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "casa cheia"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "A cidade inteira tinha vindo. O padeiro, a costureira, o delegado, o padre, a dona Aurora, e até o prefeito, de chinelo.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "cidade inteira"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Todo mundo queria a mesma coisa. Saber por que a vó Zefa nunca mais falou primeiro. E por que, naquela sexta, ninguém chorou à toa.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "mesma coisa"
+   ]
+  },
+  {
+   "fala": "A vó sentou na poltrona de crochê, ajeitou o lenço, e respirou fundo. Foi a primeira vez que eu vi minha avó com medo.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "medo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela contou a história inteira, de cabo a rabo. Da saudade que escapou, do dia mais triste, do dia mais bonito, e do vô Zé.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "vô Zé"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quando terminou, ninguém falou nada. A sala ficou tão quieta que dava pra ouvir o relógio da parede pensando.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "quieta"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Foi a dona Aurora quem quebrou o silêncio. Ela se levantou, secou o rosto e falou: Zefa, naquele dia, eu senti saudade pela primeira vez.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "dona Aurora"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu nem sabia de quem. Mas desde aquele dia eu me lembro do meu pai. Foi a coisa mais bonita que já aconteceu na minha vida.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "meu pai"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Minha avó chorou. Mas chorou rindo. Porque durante quarenta anos ela achou que tinha feito mal à cidade inteira.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "chorou rindo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E, na verdade, tinha feito um presente. A saudade não machuca quando todo mundo sente junto. Ela vira abraço.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "abraço"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O padre pediu a palavra. Aliás, o padre sempre pede. Ele falou que a cidade devia ter um dia só pra isso: o Dia da Palavra Boa.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "Palavra Boa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Uma vez por ano, todo mundo acordaria falando uma palavra boa, de propósito. Pra ver no que a cidade ia virar.",
+   "cena": {
+    "tipo": "igreja",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "uma vez por ano"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "A ideia foi aprovada na hora. Teve aplauso, teve foto, e teve até um bolo de fubá que apareceu de ninguém sabe onde.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "bolo de fubá"
+   ]
+  },
+  {
+   "fala": "Só que na hora do bolo, o meu pai, a pedra, deu um estalo no meio da sala. Uma rachadura enorme, bem do lado do vaso de flores.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "rachadura"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Todo mundo gritou. A mãe correu, o Dudu se agarrou no foguete, e a vó deu um passo pra trás e apertou o terço.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "estalo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E então, do meio da rachadura, saiu uma voz grossa e bem cansada: eu só queria um pedaço de bolo. Era o meu pai.",
+   "cena": {
+    "tipo": "pes",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "pedaço de bolo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A pedra rachou e o pai saiu, todo empoeirado, com a cara de quem acabou de acordar de uma soneca de dezesseis horas.",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "empoeirado"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A pedra durava até a meia-noite. Mas a risada da cidade inteira, aparentemente, quebrava mais rápido que o relógio.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "risada"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Foi a maior festa que eu já vi. O Dudu foguete deu três voltas na igreja. A mãe e o pai dançaram, ele ainda cheio de pó.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "festa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu, que já tinha sido pão, nada e casa, fiquei sentado na escada, comendo o meu pedaço de bolo, olhando pra tudo aquilo.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "escada"
+   ]
+  },
+  {
+   "fala": "E a vó sentou do meu lado, com um bilhetinho dobrado na mão. Ela me entregou, e falou bem baixinho: esse é pra amanhã.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "pra amanhã"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu abri o bilhete. Na letra miúda dela estava escrito: amanhã, não escreva bilhete nenhum. Fale a primeira palavra que vier do coração.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "coração"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Domingo, meu último dia da semana das palavras. Eu fui dormir com o coração batendo na garganta, de tanta vontade de acordar.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "domingo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Se eu falasse errado, eu virava uma coisa boba. Se eu falasse certo, eu virava uma coisa grande. E eu não sabia a diferença.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "grande"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas aí eu me lembrei da vó, sentada no quintal, olhando o sabiá. E percebi que só existia uma palavra pra mim.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "sabiá"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Acordei no domingo com o sol pulando na cortina. Abri a boca devagar, olhei pro teto, e deixei sair a palavra. Vó.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "vó"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu não sei o que eu virei. Porque a luz do quarto ficou branca, o chão virou música, e a cama começou a cantar baixinho.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "luz branca"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E uma voz que eu conhecia muito bem disse no meu ouvido: bom dia, Tião. Mas aquela voz não era da minha avó.",
+   "cena": {
+    "tipo": "ouvido"
+   },
+   "destaques": [
+    "voz"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Era a voz do vô Zé. E ele estava rindo.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "vô Zé"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O que aconteceu no domingo você só vai saber no próximo episódio da novela da palavra do dia. Segue o canal pra não perder.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "próximo episódio"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E você, qual palavra falaria primeiro amanhã? Escreve aqui embaixo. A melhor vira o episódio quatro.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "comenta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "SUA PALAVRA?",
+  "sub": "comenta qual você falaria"
+ },
+ "variante": {
+  "gancho": "e-se",
+  "premissa": "outra",
+  "cta": "comenta",
+  "tom": "engracado"
+ },
+ "thumb": {
+  "cena": "tiaoThumb",
+  "o": {},
+  "curta": "VIROU A PALAVRA",
+  "linhas": [
+   "VIROU A",
+   "*PRIMEIRA*",
+   "PALAVRA"
+  ],
+  "selo": "LENDAS DO BRASIL"
+ },
+ "textos": {
+  "youtube_titulo": "E se você virasse a primeira PALAVRA que disser?",
+  "descricao": "Na cidade do Tião, a primeira palavra que você fala ao acordar é o que você vira o dia inteiro. O Dudu virou foguete, o pai virou bule e depois pedra, o Tião virou pão, depois nada, depois a própria casa. E a vó Zefa guarda um segredo de quarenta anos sobre a palavra que ela nunca mais disse. Episódio 3 da novela da palavra do dia, com os shorts dos episódios 1 e 2.\n\nComenta: qual palavra você falaria primeiro amanhã?",
+  "tags": [
+   "e se",
+   "e se você",
+   "palavra do dia",
+   "novela",
+   "humor",
+   "lendas do brasil",
+   "na minha cidade",
+   "família",
+   "saudade"
+  ]
+ }
+}

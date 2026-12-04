@@ -1,0 +1,251 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "E se uma dívida de R$ 50 virasse R$ 26 bilhões?",
+ "gancho": "R$ 50 VIRA R$ 26 BI",
+ "velocidade": 1.18,
+ "formatos": [
+  "9x16"
+ ],
+ "trechos": [
+  {
+   "fala": "Eu devia cinquenta reais. No dia trinta, eu devia vinte e seis bilhões.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 30",
+      "valor": "R$ 26.843.545.600",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 50
+     }
+    ],
+    "texto": {
+     "pre": "E se…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "bilhões"
+   ]
+  },
+  {
+   "fala": "Na minha cidade, o banco empresta pra criança. Só que a dívida dobra todo dia.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "R$ 50",
+      "valor": "× 2 POR DIA",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 64
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dobra"
+   ]
+  },
+  {
+   "fala": "Peguei cinquenta pra comprar uma pipa-dragão. Faltavam dez reais no meu cofrinho.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "dez reais"
+   ]
+  },
+  {
+   "fala": "Dia três. duzentos reais. Dia cinco. oitocentos reais. Eu já estava com frio na barriga.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 5",
+      "valor": "R$ 800",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "frio"
+   ]
+  },
+  {
+   "fala": "Dia sete. três mil e duzentos reais. Foi o mês de salário do meu pai, por causa de uma pipa.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 7",
+      "valor": "R$ 3.200",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "salário"
+   ]
+  },
+  {
+   "fala": "Minha vó fez vinte bolos, minha mãe costurou até de madrugada, e a gente pagou.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mutirão"
+   ]
+  },
+  {
+   "fala": "Já o meu amigo Lucas disse que pagava depois. No dia trinta, o painel quebrou.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "quebrou"
+   ]
+  },
+  {
+   "fala": "O que aconteceu com ele? O vídeo completo está no canal. E você, pagaria no dia um?",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dia um"
+   ]
+  }
+ ],
+ "variante": {
+  "gancho": "e-se",
+  "premissa": "dinheiro",
+  "cta": "pergunta",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "E se uma dívida de R$ 50 virasse R$ 26 bilhões? 💸 #shorts",
+  "youtube_titulo": "E se uma dívida de R$ 50 virasse R$ 26 bilhões?",
+  "tiktok": "E se uma dívida de R$ 50 virasse R$ 26 bilhões? 💸 #ese #dinheiro #educacaofinanceira #juroscompostos #divida",
+  "descricao": "Dia 7: R$ 3.200. Dia 30: R$ 26 bilhões. Tudo de uma pipa de R$ 50.\n\nValores ilustrativos, não é recomendação financeira.\n\nO vídeo completo está no canal: E se uma dívida de R$ 50 DOBRASSE todo dia?",
+  "tags": [
+   "e se",
+   "e se você",
+   "dívida",
+   "juros compostos",
+   "educação financeira",
+   "grana com nico",
+   "dinheiro",
+   "dobrar"
+  ]
+ }
+}

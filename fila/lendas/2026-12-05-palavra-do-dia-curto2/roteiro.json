@@ -1,0 +1,183 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Eu falei NADA e virei invisível",
+ "gancho": "FALEI NADA, SUMI",
+ "serie": "palavra-do-dia",
+ "episodio": 2,
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, a primeira palavra que você fala é o que você vira. Eu falei nada.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "nada"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Achei esperto. Ninguém vira nada. Só que eu virei nada. Invisível.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "invisível"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe passou por mim e perguntou pra mesa: cadê o Tião? A mesa não respondeu.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "mesa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Meu pai quis ser esperto também. Falou pedra. E virou uma pedra de quarenta quilos no meio da sala.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "pedra"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe fez o almoço em volta dele. Depois colocou um vaso de flor em cima.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "vaso"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "De noite, minha vó me deu um bilhete. Tinha uma frase só: no dia em que eu falei saudade, a cidade inteira chorou.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "saudade"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi aí que eu entendi por que ela nunca fala primeiro. O que será que ela virou?",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "virou"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A resposta está no vídeo completo, aqui no canal. E você, qual palavra falaria primeiro?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "palavra"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "variante": {
+  "gancho": "na-minha-cidade",
+  "premissa": "outra",
+  "cta": "pergunta",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "Eu falei NADA e virei invisível 😂 #shorts",
+  "youtube_titulo": "Eu falei NADA e virei invisível",
+  "tiktok": "Eu falei NADA e virei invisível 😂 #naminhacidade #novela #palavra #lendas",
+  "descricao": "Episódio 2: o Tião falou nada e sumiu, o pai falou pedra e virou pedra. E a vó Zefa guarda um bilhete misterioso.\n\nO vídeo completo está no canal: E se você virasse a primeira PALAVRA que disser?",
+  "tags": [
+   "na minha cidade",
+   "novela",
+   "palavra do dia",
+   "e se",
+   "lendas do brasil",
+   "humor"
+  ]
+ }
+}

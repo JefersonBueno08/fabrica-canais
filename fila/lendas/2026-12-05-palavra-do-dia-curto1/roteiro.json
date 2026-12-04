@@ -1,0 +1,178 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Na minha cidade, a primeira palavra que você fala vira você",
+ "gancho": "FALOU, VIROU",
+ "serie": "palavra-do-dia",
+ "episodio": 1,
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, a primeira palavra que você fala ao acordar é o que você vira o dia inteiro.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "primeira palavra"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Meu irmão Dudu acordou e falou foguete. Saiu pelo telhado soltando fumaça de chiclete.",
+   "cena": {
+    "tipo": "telhado"
+   },
+   "destaques": [
+    "foguete"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Meu pai acordou bravo e falou café. Virou um bule gordinho, fervendo de raiva.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "bule"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe olhou pro bule e disse: hoje você serve a família inteira. Nove xícaras de café.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "serve"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu bocejei e falei pão. Virei um pãozinho francês, quentinho, com um olho de cada lado.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "pãozinho"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O cachorro Pipoca me olhou. Eu olhei o Pipoca. E eu corri pela casa, escorregando na manteiga.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "corri"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Só a minha vó Zefa acorda calada. Escreve um bilhete, e só depois fala. Ninguém sabe por quê.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "bilhete"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Hoje ela me olhou e escreveu: amanhã eu preciso de você acordado. O que ela esconde?",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "esconde"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "variante": {
+  "gancho": "na-minha-cidade",
+  "premissa": "outra",
+  "cta": "parte-2",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, a primeira palavra que você fala vira você 😂 #shorts",
+  "youtube_titulo": "Na minha cidade, a primeira palavra que você fala vira você",
+  "tiktok": "Na minha cidade, a primeira palavra que você fala vira você 😂 #naminhacidade #novela #palavra #lendas",
+  "descricao": "Episódio 1: meu irmão falou foguete, meu pai falou café e eu falei pão. E a vó Zefa nunca fala primeiro.\n\nO vídeo completo está no canal: E se você virasse a primeira PALAVRA que disser?",
+  "tags": [
+   "na minha cidade",
+   "novela",
+   "palavra do dia",
+   "e se",
+   "lendas do brasil",
+   "humor"
+  ]
+ }
+}

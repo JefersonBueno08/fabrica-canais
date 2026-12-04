@@ -1,0 +1,242 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "Paguei R$ 3.200 por uma pipa de R$ 50",
+ "gancho": "PIPA DE R$ 3.200",
+ "velocidade": 1.18,
+ "formatos": [
+  "9x16"
+ ],
+ "trechos": [
+  {
+   "fala": "Cinquenta reais. Esse é o preço da pipa-dragão. Só que eu paguei três mil e duzentos.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ],
+    "texto": {
+     "pre": "E se…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "três mil"
+   ]
+  },
+  {
+   "fala": "Na minha cidade, o banco empresta sem papel. Mas tem um cartaz na parede que ninguém lê.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cartaz"
+   ]
+  },
+  {
+   "fala": "O cartaz diz: a dívida dobra todo dia. Dia um, cinquenta. Dia dois, cem. Dia três, duzentos.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 3",
+      "valor": "R$ 200",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dobra"
+   ]
+  },
+  {
+   "fala": "Dia dez, vinte e cinco mil e seiscentos reais. Meu amigo Lucas deve isso até hoje.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 25.600",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Lucas"
+   ]
+  },
+  {
+   "fala": "A dívida cresce devagar no começo. Depois ela corre. É igual a uma bola de neve rolando morro abaixo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "bola de neve"
+   ]
+  },
+  {
+   "fala": "A lição é simples: dívida pequena, paga cedo, não assusta ninguém.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "paga cedo"
+   ]
+  },
+  {
+   "fala": "Só que o Lucas escolheu fugir do número. O que ele ganhou? O vídeo completo está no canal.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "fugir"
+   ]
+  },
+  {
+   "fala": "Comenta: qual foi a maior dívida que você já deixou pra depois?",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "comenta"
+   ]
+  }
+ ],
+ "variante": {
+  "gancho": "na-minha-cidade",
+  "premissa": "dinheiro",
+  "cta": "comenta",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "Paguei R$ 3.200 por uma pipa de R$ 50 💸 #shorts",
+  "youtube_titulo": "Paguei R$ 3.200 por uma pipa de R$ 50",
+  "tiktok": "Paguei R$ 3.200 por uma pipa de R$ 50 💸 #ese #dinheiro #educacaofinanceira #juroscompostos #divida",
+  "descricao": "Na minha cidade, a dívida dobra todo dia. No dia 7, a pipa custava 64 vezes mais.\n\nValores ilustrativos, não é recomendação financeira.\n\nO vídeo completo está no canal: E se uma dívida de R$ 50 DOBRASSE todo dia?",
+  "tags": [
+   "e se",
+   "e se você",
+   "dívida",
+   "juros compostos",
+   "educação financeira",
+   "grana com nico",
+   "dinheiro",
+   "dobrar"
+  ]
+ }
+}

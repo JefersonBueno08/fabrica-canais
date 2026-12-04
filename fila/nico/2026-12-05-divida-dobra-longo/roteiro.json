@@ -1,0 +1,2733 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "E se uma dívida de R$ 50 DOBRASSE todo dia?",
+ "gancho": "R$ 50 VIRA R$ 26 BI",
+ "velocidade": 1,
+ "formatos": [
+  "16x9"
+ ],
+ "sem_elevenlabs": false,
+ "trechos": [
+  {
+   "fala": "No dia trinta, a dívida do Lucas era de vinte e seis bilhões de reais. Tudo começou com cinquenta reais.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 30",
+      "valor": "R$ 26.843.545.600",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 50
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "bilhões"
+   ]
+  },
+  {
+   "fala": "E se uma dívida de cinquenta reais dobrasse todo dia?",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "R$ 50",
+      "valor": "DOBRA TODO DIA",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 64
+     }
+    ],
+    "texto": {
+     "pre": "E se…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dobrasse"
+   ]
+  },
+  {
+   "fala": "Cinquenta reais. Menos que um jantar. Menos que um tênis de feira. Quase nada.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "quase nada"
+   ]
+  },
+  {
+   "fala": "Mas na cidade do Nico, existe um banco que empresta dinheiro pra qualquer criança. Sem papel, sem fila, sem pergunta.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sem pergunta"
+   ]
+  },
+  {
+   "fala": "A dona do banco é a Dona Cida. Simpática, de óculos, com um caderno enorme e uma caneta que nunca falha.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "Dona Cida"
+   ]
+  },
+  {
+   "fala": "E tem uma regra, escrita num cartaz bem grande na parede. A dívida dobra todo dia, até o dia em que você pagar.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "REGRA DA CASA",
+      "valor": "TODO DIA × 2",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 64
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dobra"
+   ]
+  },
+  {
+   "fala": "Ninguém leu o cartaz. Ninguém nunca lê o cartaz. A gente só quer o dinheiro.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "surpreso",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cartaz"
+   ]
+  },
+  {
+   "fala": "O Nico queria uma pipa-dragão. Aquelas gigantes, com cauda de vinte metros, que ganham a feira de pipas lá da praça.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pipa-dragão"
+   ]
+  },
+  {
+   "fala": "Ela custava cinquenta reais. No cofrinho dele, tinha quarenta. Faltavam dez reais. Dez!",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "COFRINHO",
+      "valor": "R$ 40",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dez reais"
+   ]
+  },
+  {
+   "fala": "Foi aí que o Lucas, o melhor amigo e maior palpiteiro da turma, deu a ideia: pega no banco, Nico! Paga depois!",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "aponta",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "pensa",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "paga depois"
+   ]
+  },
+  {
+   "fala": "O Lucas também queria uma coisa. Uma caixa de figurinhas raras. Cinquenta reais, igualzinho.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "figurinhas"
+   ]
+  },
+  {
+   "fala": "Os dois entraram no banco, de mãos dadas, rindo. E a Dona Cida carimbou o papel sem nem levantar o olho.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "carimbou"
+   ]
+  },
+  {
+   "fala": "Pronto. Dívida de cinquenta reais cada um. O Nico saiu pulando de alegria, com a pipa-dragão debaixo do braço.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pulando"
+   ]
+  },
+  {
+   "fala": "Em casa, a família do Nico tem regra pra tudo. O pai dirige entrega, a mãe costura, e a vó Dora sabe de tudo.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 260,
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 540,
+      "s": 0.8
+     },
+     {
+      "el": "vo",
+      "x": 820,
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "família"
+   ]
+  },
+  {
+   "fala": "Na hora do jantar, a mãe viu a pipa. Filho, de onde veio essa pipa? O Nico engoliu seco: peguei emprestado no banco.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 380,
+      "pose": "surpreso",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "triste",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "emprestado"
+   ]
+  },
+  {
+   "fala": "A mãe largou a colher. E quando vai pagar? O Nico deu de ombros: logo, mãe. Uma semana, no máximo.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 380,
+      "pose": "cruzado",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "pensa",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "uma semana"
+   ]
+  },
+  {
+   "fala": "A mãe pegou o caderno de costura e começou a fazer conta. Ela sempre faz conta quando está nervosa.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "conta"
+   ]
+  },
+  {
+   "fala": "Ela escreveu os números, um embaixo do outro. E quando terminou, virou o caderno pro Nico. Dia sete: três mil e duzentos reais.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 7",
+      "valor": "R$ 3.200",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "três mil"
+   ]
+  },
+  {
+   "fala": "O Nico riu. Mãe, é só cinquenta! A mãe respondeu baixinho: era. Agora ele dobra todo dia.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dobra todo dia"
+   ]
+  },
+  {
+   "fala": "Aquela noite, o Nico dormiu mal. Sonhou com uma pipa-dragão que cuspia notas de cinquenta e depois cobrava de volta.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "sonhou"
+   ]
+  },
+  {
+   "fala": "Dia um. Cinquenta reais. Era o primeiro dia. Uma dívida minúscula, quase simpática. O Nico olhou o painel e achou até bonitinho.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 1",
+      "valor": "R$ 50",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "O cofrinho tinha quarenta reais. Se ele tivesse juntado dez a mais, pagava naquele mesmo dia. E acabava a história.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FALTAVAM",
+      "valor": "R$ 10",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 90
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dez"
+   ]
+  },
+  {
+   "fala": "Dia dois. Cem reais. O Nico passou na frente do banco e nem entrou. Cem reais não pesam quando você acabou de ganhar uma pipa.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 2",
+      "valor": "R$ 100",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "O Lucas, esse sim, passou o dia na loja de figurinhas. Abriu cinquenta pacotes. Saiu com doze repetidas e uma dor de barriga.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "repetidas"
+   ]
+  },
+  {
+   "fala": "Dia três. Duzentos reais. Era dia de mesada. O Nico recebeu vinte reais e correu pro banco. Mas lá, o preço já era outro.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 3",
+      "valor": "R$ 200",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mesada"
+   ]
+  },
+  {
+   "fala": "Ele tinha quarenta mais vinte. Sessenta reais. E a dívida estava em duzentos. Faltava muito mais que dez reais.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sessenta"
+   ]
+  },
+  {
+   "fala": "A Dona Cida debruçou no balcão. Querido, volta amanhã. Mas amanhã vai ser mais caro. Eu não escrevo as regras, só carimbo.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mais caro"
+   ]
+  },
+  {
+   "fala": "Dia quatro. Quatrocentos reais. O Nico ficou olhando o painel. Cada vez que ele piscava, a dívida parecia ganhar mais um zero escondido.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 4",
+      "valor": "R$ 400",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Tem um truque nessa história que ninguém conta pra criança. O primeiro dia dobra pouco. O quinto dobra um monte. O décimo dobra uma casa.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dobra"
+   ]
+  },
+  {
+   "fala": "No começo, a dívida parece uma formiga. No fim, é um elefante que aprendeu a correr.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "elefante"
+   ]
+  },
+  {
+   "fala": "Dia cinco. Oitocentos reais. O Nico acordou com a barriga gelada. Ele já tinha entendido o tamanho do problema.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 5",
+      "valor": "R$ 800",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Ele contou pro pai. O pai contou os dedos. Depois contou a carteira. Depois tirou os dedos da carteira, porque a carteira estava vazia.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "triste",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "carteira"
+   ]
+  },
+  {
+   "fala": "Dia seis. Mil e seiscentos reais. Naquele dia, a vó Dora chamou o Nico na cozinha e serviu um pedaço de bolo. Sinal de que vinha conversa séria.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 6",
+      "valor": "R$ 1.600",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "bolo"
+   ]
+  },
+  {
+   "fala": "Sabe qual é a maior dívida da vida, meu neto? A que você deixa pra amanhã. Porque amanhã ela vem com juros, e com fome.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "amanhã"
+   ]
+  },
+  {
+   "fala": "O Nico engoliu o bolo e a vergonha juntos. E se a gente fizer um mutirão, vó? A vó sorriu: finalmente alguém falou a palavra mágica.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mutirão"
+   ]
+  },
+  {
+   "fala": "E o mutirão começou. A vó assou vinte bolos de fubá. A mãe costurou dez bandeirinhas de festa junina, fora de época.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "bolos"
+   ]
+  },
+  {
+   "fala": "O pai fez entregas até de madrugada. De bicicleta, de chinelo, de pijama. O Nico vendeu cada bolo na praça.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "madrugada"
+   ]
+  },
+  {
+   "fala": "E a pipa-dragão? O Nico levou pra feira e alugou por dez minutos. Cinco reais cada voo. Deu fila.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pipa"
+   ]
+  },
+  {
+   "fala": "Dia sete. Três mil e duzentos reais. Chegou o dia sete. O Nico entrou no banco com uma sacola de moedas e uma lata cheia de notas amassadas.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 7",
+      "valor": "R$ 3.200",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sacola"
+   ]
+  },
+  {
+   "fala": "A Dona Cida contou tudo. Moeda por moeda, nota por nota. Demorou quarenta minutos e ninguém na fila reclamou.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "contou"
+   ]
+  },
+  {
+   "fala": "Três mil e duzentos reais. Certinho. Ela carimbou: QUITADO. O Nico quase desmaiou de alívio.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "QUITADO",
+      "valor": "R$ 3.200",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "quitado"
+   ]
+  },
+  {
+   "fala": "Foram sete dias. Um tênis de feira custaria cinquenta. A pipa-dragão custou sessenta e quatro vezes mais.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PAGOU 64×",
+      "valor": "O QUE PEGOU",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sessenta e quatro"
+   ]
+  },
+  {
+   "fala": "O Nico saiu do banco e se sentou no meio-fio. Pela primeira vez, entendeu a diferença entre dever e dever com juros.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "juros"
+   ]
+  },
+  {
+   "fala": "Ele podia ter pagado no dia um. Com o cofrinho, a mesada e uma ajuda. Era só ter feito.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "dia um"
+   ]
+  },
+  {
+   "fala": "Mas o Nico aprendeu. E quem aprende não repete. A pipa-dragão ficou, e a lição também.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "lição"
+   ]
+  },
+  {
+   "fala": "E o Lucas? Ah, o Lucas. O Lucas tinha outra teoria. Eu pago só quando eu tiver dinheiro sobrando.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "cruzado",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sobrando"
+   ]
+  },
+  {
+   "fala": "Dia oito. Seis mil e quatrocentos reais. O painel do banco ficava na praça, bem no meio. Todo mundo via o nome do devedor e o valor. O Lucas passava de cabeça baixa.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 6.400",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Lucas"
+   ]
+  },
+  {
+   "fala": "Dia nove. Doze mil e oitocentos reais. O Lucas, pra esquecer o problema, abriu mais pacotes de figurinhas. Dinheiro dele, diz ele. Dívida é dívida, diz o painel.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 12.800",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "figurinhas"
+   ]
+  },
+  {
+   "fala": "Dia dez. Vinte e cinco mil e seiscentos reais. O Nico passou na praça e viu uma multidão em volta do painel, com o nome do Lucas piscando.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 25.600",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "multidão"
+   ]
+  },
+  {
+   "fala": "O Nico chamou o Lucas pra conversar. Lucas, paga agora! Dá pra fazer mutirão! O Lucas só balançou a cabeça.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "aponta",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 720,
+      "pose": "triste",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "paga agora"
+   ]
+  },
+  {
+   "fala": "Eu tô sem coragem, Nico. Toda vez que eu penso, o número cresce mais ainda. Se eu não olho, parece que não existe.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "não olho"
+   ]
+  },
+  {
+   "fala": "Essa é a maior pegadinha das dívidas. A gente foge do número. E o número, bem nutrido, só cresce.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "foge"
+   ]
+  },
+  {
+   "fala": "Dia onze. Cinquenta mil reais. O pai do Lucas descobriu. Ele ficou calado, branco, com os olhos arregalados, olhando o filho como quem olha um fantasma.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 51.200",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "fantasma"
+   ]
+  },
+  {
+   "fala": "Dia doze. O Lucas tentou vender a bicicleta. Ofereceram trezentos reais. A dívida já era de cem mil, e a bicicleta, de trezentos.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 102.400",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "bicicleta"
+   ]
+  },
+  {
+   "fala": "Vendeu o videogame. Vendeu o tênis que brilha. Vendeu até o pônei. O pônei, coitado, voltou sozinho no dia seguinte.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pônei"
+   ]
+  },
+  {
+   "fala": "Dia treze. Duzentos mil. O Lucas vendeu tudo o que tinha e juntou mil e oitocentos reais. A diferença era tamanha que ele riu de nervoso.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 204.800",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "riu"
+   ]
+  },
+  {
+   "fala": "Dia catorze. Quatrocentos mil. A cidade inteira já falava disso. No açougue, no ponto de ônibus, na fila da padaria.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 409.600",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cidade inteira"
+   ]
+  },
+  {
+   "fala": "O seu Tonico, da padaria, fez uma promoção: pão de sal a vinte centavos pra quem ajudasse o Lucas. Ajudou. Mas não resolveu.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "padaria"
+   ]
+  },
+  {
+   "fala": "Dia quinze. Oitocentos e dezenove mil. A Dona Cida chamou os dois, Nico e Lucas, pra uma conversa no fundo do banco.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 819.200",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "conversa"
+   ]
+  },
+  {
+   "fala": "Ela abriu o caderno enorme. Olhou nos olhos do Lucas e falou sem raiva, quase com carinho. Isso não é maldade, querido. É matemática.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 380,
+      "pose": "aponta",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 720,
+      "pose": "triste",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "matemática"
+   ]
+  },
+  {
+   "fala": "Se você pagar hoje, são oitocentos e dezenove mil. Amanhã, um milhão seiscentos e trinta e oito mil. É assim que funciona.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "amanhã"
+   ]
+  },
+  {
+   "fala": "O Lucas não chorou. Mas os olhos ficaram tão cheios que deu pra ver o reflexo do painel dentro deles.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "reflexo"
+   ]
+  },
+  {
+   "fala": "Foi quando o Nico, que não tinha obrigação nenhuma, apoiou a mão no ombro do amigo. Eu fico aqui com você.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 720,
+      "pose": "triste",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "ombro"
+   ]
+  },
+  {
+   "fala": "Só que ficar do lado não paga conta. O Lucas olhou o painel de novo, respirou fundo e decidiu não olhar mais.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "cruzado",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "não olhar"
+   ]
+  },
+  {
+   "fala": "Dia dezesseis. Um milhão e meio. Uma casa de campo, com piscina e cavalo, custava menos que aquilo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 1.638.400",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "casa de campo"
+   ]
+  },
+  {
+   "fala": "Dia dezessete. Três milhões e pouco. Dava pra comprar a pracinha inteira. Com banco, coreto, árvore e pombo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 3.276.800",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pracinha"
+   ]
+  },
+  {
+   "fala": "Dia dezoito. Seis milhões e meio. A mãe do Lucas começou a vender doce na porta de casa. Não adiantou muito. Mas ela não parou.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 6.553.600",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "doce"
+   ]
+  },
+  {
+   "fala": "Dia dezenove. Treze milhões. O Nico olhou o painel e disse: se a gente parar de dobrar, ainda dá pra respirar. Mas não parava.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 13.107.200",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "respirar"
+   ]
+  },
+  {
+   "fala": "Dia vinte. Vinte e seis milhões. O dia em que o painel ganhou um refletor e uma plaquinha: dívida mais cara da história do banco.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 20",
+      "valor": "R$ 26.214.400",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "refletor"
+   ]
+  },
+  {
+   "fala": "A cidade fez fila pra ver. Teve vendedor de pipoca, de algodão-doce e até de camiseta com o rosto do Lucas. Coitado.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "camiseta"
+   ]
+  },
+  {
+   "fala": "O Nico foi até o Lucas, com a vó Dora do lado. A vó entregou uma marmita e uma frase: a gente não paga a dívida do outro, mas pode ficar do lado.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "marmita"
+   ]
+  },
+  {
+   "fala": "O Lucas comeu em silêncio. Depois pediu desculpas por ter dado aquele palpite lá no começo. O Nico riu: a gente erra junto, aprende junto.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "desculpas"
+   ]
+  },
+  {
+   "fala": "Dia vinte e um. Cinquenta e dois milhões. O pai do Lucas chamou um advogado. O advogado leu o cartaz. Depois largou o caso.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 52.428.800",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "advogado"
+   ]
+  },
+  {
+   "fala": "Dia vinte e dois. Cento e quatro milhões. Tinha gente na cidade apostando se o painel ia aguentar o tamanho do número. Spoiler: não aguentou.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 104.857.600",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "painel"
+   ]
+  },
+  {
+   "fala": "Dia vinte e três. Duzentos e nove milhões. A Dona Cida teve que chamar um técnico. O painel estava rangendo, piscando e soltando uma fumacinha.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 209.715.200",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "fumacinha"
+   ]
+  },
+  {
+   "fala": "Dia vinte e quatro. Quatrocentos e dezenove milhões. O técnico instalou um painel novo, com dois zeros extras. Pra dívida não passar vergonha.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 419.430.400",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "zeros"
+   ]
+  },
+  {
+   "fala": "Dia vinte e cinco. Oitocentos e trinta e oito milhões. Quase um bilhão. A cidade parou. Era uma dívida maior que o orçamento da cidade inteira.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 838.860.800",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cidade inteira"
+   ]
+  },
+  {
+   "fala": "A prefeita foi até o banco. Dona Cida, isso é possível? Ela abriu o caderno e disse com a calma de sempre: é a regra, prefeita.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 380,
+      "pose": "pensa",
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 720,
+      "pose": "surpreso",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "prefeita"
+   ]
+  },
+  {
+   "fala": "Dia vinte e seis. Um bilhão seiscentos e setenta e sete milhões. O Lucas apareceu na televisão local. Entrevistaram até o pônei.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 1.677.721.600",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 50
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "televisão"
+   ]
+  },
+  {
+   "fala": "Dia vinte e sete. Três bilhões trezentos e cinquenta e cinco milhões. A cidade fez uma vaquinha de cinco reais por cabeça. Arrecadou quatro mil e trezentos.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 3.355.443.200",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 50
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "vaquinha"
+   ]
+  },
+  {
+   "fala": "Dia vinte e oito. Seis bilhões setecentos e dez milhões. O Lucas parou de fugir. Foi sozinho até a praça e sentou embaixo do painel.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 6.710.886.400",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 50
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sentou"
+   ]
+  },
+  {
+   "fala": "Dia vinte e nove. Treze bilhões quatrocentos e vinte e um milhões. O Nico sentou ao lado dele. A vó Dora, do outro. Depois a mãe, o pai, a Dona Cida.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS DEVE",
+      "valor": "R$ 13.421.772.800",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 50
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "ao lado"
+   ]
+  },
+  {
+   "fala": "Dia trinta. Vinte e seis bilhões, oitocentos e quarenta e três milhões. Na praça, um silêncio de igreja. O painel piscou três vezes. E apareceu uma palavra: ERRO.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 30",
+      "valor": "R$ 26.843.545.600",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 50
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "erro"
+   ]
+  },
+  {
+   "fala": "Ele tinha estourado. O número não cabia mais nas casinhas do painel. A multidão aplaudiu, riu, e alguém soltou um rojão.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "surpreso",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "surpreso",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "rojão"
+   ]
+  },
+  {
+   "fala": "A Dona Cida limpou a garganta e anunciou a única coisa que ela podia anunciar: a dívida continua. Mas o Lucas pode pagar em parcelas.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "parcelas"
+   ]
+  },
+  {
+   "fala": "Parcelas de quanto? Vinte reais por semana. A vó Dora ajudou a fazer a conta, e a mãe conferiu no caderno de costura.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 380,
+      "pose": "pensa",
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 720,
+      "pose": "pensa",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "vinte reais"
+   ]
+  },
+  {
+   "fala": "Vinte e seis bilhões, oitocentos e quarenta e três milhões, dividido por vinte reais por semana, dá mais de um bilhão de semanas.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SEMANAS",
+      "valor": "1,3 BI",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "bilhão de semanas"
+   ]
+  },
+  {
+   "fala": "Isso dá vinte e cinco milhões de anos. O Lucas fez as contas e riu de desespero. Terminar de pagar só no ano vinte e cinco milhões.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "milhões de anos"
+   ]
+  },
+  {
+   "fala": "Mas ele aceitou. E hoje, toda segunda, o Lucas varre a calçada do banco pra pagar a parcela. Com um sorriso. De vez em quando.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "varre"
+   ]
+  },
+  {
+   "fala": "No fim, o Nico sentou com o Lucas e escreveu no caderno duas frases. Uma pra cada um. Pra nunca esquecer.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "pensa",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 720,
+      "pose": "pensa",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "duas frases"
+   ]
+  },
+  {
+   "fala": "Dívida pequena, paga cedo, é só um incômodo. Dívida pequena, esquecida, é um monstro com dentes que cresce no escuro.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "monstro"
+   ]
+  },
+  {
+   "fala": "O que fez a pipa-dragão custar sessenta e quatro vezes mais não foi o preço. Foi o tempo. A cada dia de espera, o preço dobrava.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "tempo"
+   ]
+  },
+  {
+   "fala": "Esse é o mesmo motor dos juros compostos. Quando ele trabalha a seu favor, vira patrimônio. Quando trabalha contra, vira o Lucas.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "JUROS COMPOSTOS",
+      "valor": "A FAVOR OU CONTRA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 50
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "juros compostos"
+   ]
+  },
+  {
+   "fala": "Lição um: pague logo. Lição dois: se não conseguir, converse antes que o número cresça. Lição três: olhar pro número dói menos que fugir dele.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pague logo"
+   ]
+  },
+  {
+   "fala": "E lição quatro: antes de pegar qualquer dinheiro emprestado, leia o cartaz. O cartaz sempre está na parede.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cartaz"
+   ]
+  },
+  {
+   "fala": "O Nico guardou a pipa-dragão no armário. Quando olha pra ela, lembra do dia sete, do mutirão e da vó Dora com o bolo de fubá.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pipa"
+   ]
+  },
+  {
+   "fala": "Ele juntou o cofrinho de novo. Quarenta e dois reais. E decidiu: da próxima vez, ele só compra quando tiver tudo na mão.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "COFRINHO",
+      "valor": "R$ 42",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "tudo na mão"
+   ]
+  },
+  {
+   "fala": "Mas e você? Se tivesse pegado cinquenta reais emprestados naquele banco, em que dia você teria pago?",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "em que dia"
+   ]
+  },
+  {
+   "fala": "Comenta aqui embaixo o dia em que você pagaria. E se conhece alguém que deixa dívida pra depois, manda esse vídeo pra essa pessoa.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "comenta"
+   ]
+  },
+  {
+   "fala": "Valores ilustrativos, nenhum banco dobra dívida todo dia. Mas a regra do tempo, essa vale. Até o próximo vídeo do Grana com Nico!",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "tempo"
+   ]
+  }
+ ],
+ "variante": {
+  "gancho": "e-se",
+  "premissa": "dinheiro",
+  "cta": "comenta",
+  "tom": "engracado"
+ },
+ "thumb": {
+  "curta": "R$ 50 = R$ 26 BI",
+  "selo": "GRANA COM NICO",
+  "linhas": [
+   "R$ 50 DOBRANDO",
+   "*30 DIAS*",
+   "= R$ 26 BI"
+  ],
+  "palco": [
+   {
+    "el": "nico",
+    "x": 420,
+    "pose": "surpreso",
+    "luz": true
+   },
+   {
+    "el": "placa",
+    "x": 840,
+    "y": 360,
+    "rotulo": "DIA 30",
+    "valor": "R$ 26 BI",
+    "cor": "verm",
+    "w": 520,
+    "h": 170,
+    "tam": 80
+   }
+  ]
+ },
+ "textos": {
+  "youtube_titulo": "E se uma dívida de R$ 50 DOBRASSE todo dia?",
+  "descricao": "Na cidade do Nico, o banco empresta cinquenta reais pra qualquer criança. Só tem uma regra, escrita num cartaz que ninguém lê: a dívida dobra todo dia. O Nico pagou no dia sete, com mutirão da família. O Lucas deixou pra depois, e no dia trinta o painel do banco quebrou. Dia a dia, os números mostram como os juros compostos podem trabalhar contra você.\n\nValores ilustrativos, não é recomendação financeira. Nenhum banco dobra dívida todo dia: a lição é sobre juros compostos, pagar cedo e não fugir do número.\n\nComenta: em que dia você pagaria a dívida de R$ 50?",
+  "tags": [
+   "e se",
+   "e se você",
+   "dívida",
+   "juros compostos",
+   "educação financeira",
+   "grana com nico",
+   "dobrar dinheiro",
+   "pagar dívida",
+   "dinheiro"
+  ]
+ }
+}
