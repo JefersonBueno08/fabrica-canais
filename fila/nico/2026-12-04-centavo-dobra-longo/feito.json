@@ -1,0 +1,16 @@
+{
+ "quando": "2026-12-04T03:25:19.392Z",
+ "publicado": {
+  "youtube_longo": {
+   "id": "NuggHjDRhCk",
+   "link": "https://youtu.be/NuggHjDRhCk",
+   "status": "uploaded",
+   "privacidade": "private",
+   "agendado": "2026-12-04T23:00:00Z",
+   "quando": "2026-12-04T03:25:23.832Z"
+  }
+ },
+ "saidas": [
+  "youtube_longo: ok https://youtu.be/NuggHjDRhCk (private)"
+ ]
+}
