@@ -1,0 +1,68 @@
+status=0 signal=null error=undefined
+--stdout--
+ ████████████████████░░░░░  80%  Streaming frame 22609/22655
+@hf-progress {"code":"capture","done":22609,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22611/22655
+@hf-progress {"code":"capture","done":22611,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22614/22655
+@hf-progress {"code":"capture","done":22614,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22616/22655
+@hf-progress {"code":"capture","done":22616,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22619/22655
+@hf-progress {"code":"capture","done":22619,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22621/22655
+@hf-progress {"code":"capture","done":22621,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22623/22655
+@hf-progress {"code":"capture","done":22623,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22626/22655
+@hf-progress {"code":"capture","done":22626,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22628/22655
+@hf-progress {"code":"capture","done":22628,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22630/22655
+@hf-progress {"code":"capture","done":22630,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22633/22655
+@hf-progress {"code":"capture","done":22633,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22636/22655
+@hf-progress {"code":"capture","done":22636,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22638/22655
+@hf-progress {"code":"capture","done":22638,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22640/22655
+@hf-progress {"code":"capture","done":22640,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22642/22655
+@hf-progress {"code":"capture","done":22642,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22644/22655
+@hf-progress {"code":"capture","done":22644,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22646/22655
+@hf-progress {"code":"capture","done":22646,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22649/22655
+@hf-progress {"code":"capture","done":22649,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22652/22655
+@hf-progress {"code":"capture","done":22652,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22654/22655
+@hf-progress {"code":"capture","done":22654,"total":22655,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 22655/22655
+@hf-progress {"code":"capture","done":22655,"total":22655,"pct":80}
+  ██████████████████████░░░  90%  Encoding frame 22606/22655
+@hf-progress {"code":"encode","done":22606,"total":22655,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 22630/22655
+@hf-progress {"code":"encode","done":22630,"total":22655,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 22647/22655
+@hf-progress {"code":"encode","done":22647,"total":22655,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 22655/22655
+@hf-progress {"code":"encode","done":22655,"total":22655,"pct":90}
+  ██████████████████████░░░  90%  Assembling final video
+@hf-progress {"code":"assemble","done":0,"total":755.16,"pct":90}
+  ████████████████████████░  99%  Assembling final video
+@hf-progress {"code":"assemble","done":755.16,"total":755.16,"pct":99}
+  █████████████████████████  100%  Render complete
+
+◇  /home/runner/work/fabrica-canais/fabrica-canais/motions/lendas-2026-12-05-palavra-do-dia-longo/16x9/render-bruto.mp4
+   561.3 MB · 12m 35.2s video · rendered in 49m 31.9s
+   beginframe capture · software gpu · compile 8.3s · extract 0.0s · audio 4m 17.1s · probe 0.8s · setup 4.9s · capture 49m 15.7s · encode (during capture) 49m 15.7s · assemble 2.2s
+@hf-result {"version":1,"operation":"render","reference_background":{"kind":"solid","rgb":[0,0,0]}}
+
+--stderr--
+Checking browser...
+Browser: download
+[INFO] streaming-encode gate {"renderJobId":"85bd260c-352a-4394-925e-d5d23b14623d","enabled":true,"reason":"single_worker","configFlag":true,"durationCapEnabled":false,"outputFormat":"mp4","workerCount":1,"durationSeconds":755.16,"maxDurationSeconds":240}
+  [audio_lowered] Audio lowered 1.0 dB across the whole mix, because a peak passed the delivery ceiling. To keep the level, put a truepeak limiter with its ceiling at -3 on the mix; a limiter node can let fast peaks through.
