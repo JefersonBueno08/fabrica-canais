@@ -1,3 +1,5 @@
+# LEIA PRIMEIRO: FORMATO-redirecionamento-03-12.md (novas premissas do Nico e Lendas em formato de novela; vale mais que o resto).
+
 # LEIA TAMBÉM: FORMATO-decisoes-02-12.md (tom divertido, campo "variante", análise semanal). Os vídeos antigos ficam.
 
 # NOVO FORMATO (decisão do dono, 01/12/2026) — vale pra TODOS os roteiros dos dois canais
