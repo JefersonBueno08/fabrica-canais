@@ -1,0 +1,286 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "E se você trocasse R$ 1 milhão por 1 centavo que dobra?",
+ "gancho": "1 CENTAVO DOBRANDO",
+ "velocidade": 1.18,
+ "formatos": [
+  "9x16"
+ ],
+ "trechos": [
+  {
+   "fala": "Eu escolhi um centavo no lugar de um milhão. A cidade inteira riu de mim.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ],
+    "texto": {
+     "pre": "E se…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "centavo"
+   ]
+  },
+  {
+   "fala": "Na minha cidade, aos dez anos, a gente escolhe: um milhão agora, ou um centavo que dobra todo dia por trinta dias.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "1 CENTAVO",
+      "valor": "× 2 POR DIA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 64
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dobra"
+   ]
+  },
+  {
+   "fala": "Dia dez. Cinco reais e doze centavos. Só dava pra comprar um pastel.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 10",
+      "valor": "R$ 5,12",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pastel"
+   ]
+  },
+  {
+   "fala": "Dia vinte. Cinco mil, duzentos e quarenta e dois reais. Quase saquei.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 20",
+      "valor": "R$ 5.242,88",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "quase"
+   ]
+  },
+  {
+   "fala": "Dia vinte e cinco. Cento e sessenta e sete mil reais. Meu pai ficou mudo.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 25",
+      "valor": "R$ 167.772,16",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 52
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mudo"
+   ]
+  },
+  {
+   "fala": "Dia trinta. Mais de cinco milhões. Tudo de um centavo.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 30",
+      "valor": "R$ 5.368.709,12",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 50
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cinco milhões"
+   ]
+  },
+  {
+   "fala": "Mas no dia dezoito, a minha geladeira quebrou, e eu quase estraguei tudo.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "pai",
+      "x": 720,
+      "pose": "triste",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "geladeira"
+   ]
+  },
+  {
+   "fala": "O que a minha vó fez naquele dia eu só conto no vídeo completo, hoje às oito da noite.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "vó"
+   ]
+  },
+  {
+   "fala": "Comenta aí: você pegava o milhão ou o centavo? Valores ilustrativos.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Comenta"
+   ]
+  }
+ ],
+ "variante": {
+  "gancho": "e-se",
+  "premissa": "dinheiro",
+  "cta": "parte-2",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "E se você trocasse R$ 1 milhão por 1 centavo que dobra todo dia? 💸 #shorts",
+  "youtube_titulo": "E se você trocasse R$ 1 milhão por 1 centavo que dobra todo dia?",
+  "tiktok": "E se você trocasse R$ 1 milhão por 1 centavo que dobra todo dia? 💸 #ese #dinheiro #educacaofinanceira #juroscompostos",
+  "descricao": "Dia 10: R$ 5. Dia 20: R$ 5 mil. Dia 30: mais de R$ 5 milhões. Tudo de um centavo.\n\nValores ilustrativos, não é recomendação financeira.\n\nO vídeo completo está no canal: E se você trocasse R$ 1 MILHÃO por 1 CENTAVO que dobra todo dia?",
+  "tags": [
+   "e se",
+   "e se você",
+   "juros compostos",
+   "educação financeira",
+   "grana com nico",
+   "dinheiro",
+   "centavo"
+  ]
+ }
+}

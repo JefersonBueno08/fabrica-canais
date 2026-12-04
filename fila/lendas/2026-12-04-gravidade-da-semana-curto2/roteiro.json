@@ -1,0 +1,159 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Imagina a gravidade dobrando toda terça-feira",
+ "gancho": "TERÇA: GRAVIDADE DOBRA",
+ "serie": "gravidade-da-semana",
+ "episodio": 2,
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Terça-feira, a gravidade dobra. Meu pai caiu da cama e não conseguiu mais levantar.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "dobra"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Ele fez um discurso lindo, deitado no chão, sobre o sentido da vida. Ninguém conseguiu ajudar.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "discurso"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe mexia o feijão com as duas mãos. A colher pesava quarenta quilos.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "colher"
+   ]
+  },
+  {
+   "fala": "O meu cabelo pesava. A roupa pesava. Até a vontade de falar pesava.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "pesava"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O carteiro entregou as cartas rolando, igual tonel. O prefeito deu entrevista deitado.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "carteiro"
+   ]
+  },
+  {
+   "fala": "Só a minha avó andava normal, de chinelo, cantarolando. Eu perguntei como. Ela só deu uma piscadinha.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "piscadinha"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O segredo dela está no vídeo completo, hoje às oito e quarenta da noite. Lá tem terça, quarta, quinta e a sexta que quebrou a cidade.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "segredo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Segue pra não perder a próxima semana. Qual dia você escolhia?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "Segue"
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "variante": {
+  "gancho": "imagina-se",
+  "premissa": "outra",
+  "cta": "parte-2",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "Imagina a gravidade dobrando toda terça-feira 😂 #shorts",
+  "youtube_titulo": "Imagina a gravidade dobrando toda terça-feira",
+  "tiktok": "Imagina a gravidade dobrando toda terça-feira 😂 #naminhacidade #novela #gravidade #lendas",
+  "descricao": "Episódio 2: na terça, tudo pesa o dobro. Só a minha avó anda normal. Por quê?\n\nO vídeo completo está no canal: E se a gravidade mudasse a cada dia da semana?",
+  "tags": [
+   "na minha cidade",
+   "novela",
+   "gravidade",
+   "e se",
+   "lendas do brasil",
+   "humor"
+  ]
+ }
+}

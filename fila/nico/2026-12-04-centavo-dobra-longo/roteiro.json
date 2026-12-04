@@ -1,0 +1,3231 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "E se você trocasse R$ 1 MILHÃO por 1 CENTAVO que dobra todo dia?",
+ "gancho": "1 CENTAVO VIRA MILHÕES",
+ "velocidade": 1,
+ "formatos": [
+  "16x9"
+ ],
+ "sem_elevenlabs": false,
+ "trechos": [
+  {
+   "fala": "No dia vinte e oito, o Nico tinha um milhão trezentos e quarenta e dois mil reais na conta. E tudo começou com um centavo.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 28",
+      "valor": "R$ 1.342.177,28",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "milhão"
+   ]
+  },
+  {
+   "fala": "E se você trocasse um milhão de reais por um único centavo que dobra todo dia?",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "1 CENTAVO",
+      "valor": "DOBRA TODO DIA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 64
+     }
+    ],
+    "texto": {
+     "pre": "E se…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "centavo"
+   ]
+  },
+  {
+   "fala": "Parece golpe. Parece pegadinha. Parece conversa de tio no churrasco.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "golpe"
+   ]
+  },
+  {
+   "fala": "Mas na cidade do Nico, essa escolha existe de verdade. E todo mundo precisa fazer uma vez na vida.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "escolha"
+   ]
+  },
+  {
+   "fala": "No dia em que completa dez anos, a criança vai ao Banco da Praça. Lá, a Dona Cida abre duas portas.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "duas portas"
+   ]
+  },
+  {
+   "fala": "A porta azul tem um milhão de reais. Na hora. Em dinheiro, com cheiro de dinheiro novo.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PORTA AZUL",
+      "valor": "R$ 1.000.000",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "azul"
+   ]
+  },
+  {
+   "fala": "A porta verde tem uma moedinha. Um centavo. Daquelas que ninguém abaixa pra pegar na rua.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PORTA VERDE",
+      "valor": "R$ 0,01",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "verde"
+   ]
+  },
+  {
+   "fala": "Mas a moedinha tem um truque. Todo dia, o valor dela dobra. Por trinta dias seguidos.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "TODO DIA",
+      "valor": "× 2",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dobra"
+   ]
+  },
+  {
+   "fala": "Só tem uma regra. Você pode sacar quando quiser. Só que, no dia que você sacar, a dobradeira acaba pra sempre.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SACOU?",
+      "valor": "ACABOU A DOBRA",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 60
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sacar"
+   ]
+  },
+  {
+   "fala": "Quase todo mundo escolhe a porta azul. Afinal, um milhão é um milhão. Quem é doido de pegar um centavo?",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 260,
+      "s": 0.8
+     },
+     {
+      "el": "pai",
+      "x": 540,
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 820,
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "centavo"
+   ]
+  },
+  {
+   "fala": "O Nico era. Quer dizer, quase. Ele ficou três dias sem dormir direito, pensando.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "dormir"
+   ]
+  },
+  {
+   "fala": "A família dele mora numa casa pequena. O pai dirige entrega, a mãe costura e a vó Dora faz o melhor bolo da rua.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 260,
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 540,
+      "s": 0.8
+     },
+     {
+      "el": "vo",
+      "x": 820,
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "família"
+   ]
+  },
+  {
+   "fala": "Na hora do jantar, o pai bateu a colher na mesa. Filho, pega o milhão! Dinheiro na mão é melhor que promessa.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "aponta",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "triste",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "milhão"
+   ]
+  },
+  {
+   "fala": "A mãe não falou nada. Pegou o caderno de costura e começou a fazer conta. Ela sempre faz conta quando está nervosa.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "conta"
+   ]
+  },
+  {
+   "fala": "E a vó Dora, comendo o bolo dela, soltou só uma frase: o tempo é o tempero do dinheiro.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "tempero"
+   ]
+  },
+  {
+   "fala": "Ninguém entendeu. Nem o Nico. Mas aquela frase ficou girando na cabeça dele a noite inteira.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "frase"
+   ]
+  },
+  {
+   "fala": "Na manhã seguinte, o Nico entrou no banco e apontou pra porta verde. A Dona Cida arregalou os olhos.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "aponta",
+      "s": 0.8
+     },
+     {
+      "el": "tia",
+      "x": 720,
+      "pose": "surpreso",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "verde"
+   ]
+  },
+  {
+   "fala": "Tem certeza, querido? Um centavo? O Nico respirou fundo e disse: tenho. E ela entregou uma moedinha minúscula.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 380,
+      "pose": "surpreso",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "moedinha"
+   ]
+  },
+  {
+   "fala": "Do outro lado da fila, o Lucas saiu pela porta azul com uma mala cheia. Rindo, de cabeça erguida, como um rei.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mala"
+   ]
+  },
+  {
+   "fala": "Nico, você é maluco! Eu já sou milionário! E você, o que tem? Um troquinho que não paga nem uma bala!",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "triste",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "milionário"
+   ]
+  },
+  {
+   "fala": "O Nico engoliu a vontade de responder. Só olhou pra moedinha e prometeu pra ela: eu confio em você.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "confio"
+   ]
+  },
+  {
+   "fala": "Dia um. O banco anotou o valor no painel. Um centavo. Só isso.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 1",
+      "valor": "R$ 0,01",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Mesmo dia, na loja. O Lucas comprou uma pilha de gibis. Cem reais pra começar. Foi só o aperitivo.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS GASTOU",
+      "valor": "R$ 100",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "gastou"
+   ]
+  },
+  {
+   "fala": "Dia dois. Dois centavos. Dois. O Nico olhou pro painel e quase riu da própria coragem.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 2",
+      "valor": "R$ 0,02",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "O Lucas pagou duzentos reais de lanche pra turma inteira. Todo mundo fez festa, e ele adorou.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS GASTOU",
+      "valor": "R$ 200",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "gastou"
+   ]
+  },
+  {
+   "fala": "Dia três. Quatro centavos. A moedinha continuava ali, pequenininha, sem fazer barulho nenhum.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 3",
+      "valor": "R$ 0,04",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "O Lucas gastou quatrocentos reais num tênis que brilha no escuro. Sem nem calçar direito.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS GASTOU",
+      "valor": "R$ 400",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "gastou"
+   ]
+  },
+  {
+   "fala": "Uma coisa curiosa. Quem ganha muito de uma vez costuma gastar como se aquilo nunca acabasse.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "nunca acabasse"
+   ]
+  },
+  {
+   "fala": "E tem mais: o Lucas inventou uma regrinha. Todo dia, gastar o dobro do dia anterior. Pra ficar igual ao Nico, ele dizia.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "regrinha"
+   ]
+  },
+  {
+   "fala": "Só que a conta dele dobrava no sentido contrário. O Nico dobrava pra cima. O Lucas dobrava pra fora do bolso.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "NICO SOBE",
+      "valor": "LUCAS DESCE",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 60
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "contrário"
+   ]
+  },
+  {
+   "fala": "Dia quatro. Oito centavos. Dava pra comprar... nada. Absolutamente nada. Nem um clipe de papel.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 4",
+      "valor": "R$ 0,08",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Oitocentos reais num videogame. O Lucas mostrou pra escola inteira e ninguém mais olhou pro Nico.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS GASTOU",
+      "valor": "R$ 800",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "gastou"
+   ]
+  },
+  {
+   "fala": "Dia cinco. Dezesseis centavos. A turma começou a zoar: olha o milionário dos centavinhos!",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 5",
+      "valor": "R$ 0,16",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "O Nico ouviu tudo calado. Chegou em casa, abriu o caderno e escreveu: dia cinco, ainda estou aqui.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "ainda estou aqui"
+   ]
+  },
+  {
+   "fala": "Sabe quando você planta uma semente e fica cavando pra ver se já nasceu? O Nico tinha exatamente essa vontade.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "semente"
+   ]
+  },
+  {
+   "fala": "Dia seis. Trinta e dois centavos. Dá pra comprar uma bala. Mas só uma. E meio mastigada.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 6",
+      "valor": "R$ 0,32",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Três mil e duzentos reais numa bicicleta de corrida. Ele disse que ia entrar na Olimpíada.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS GASTOU",
+      "valor": "R$ 3.200",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "gastou"
+   ]
+  },
+  {
+   "fala": "Dia sete. Sessenta e quatro centavos. A primeira semana inteira, e o Nico ainda não tinha nem um real.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 7",
+      "valor": "R$ 0,64",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "A Dona Cida deu uma espiadinha por cima do balcão. Aguenta firme, querido. O começo é sempre a parte mais sem graça.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "aguenta"
+   ]
+  },
+  {
+   "fala": "O Nico sorriu sem graça. Era difícil acreditar numa moedinha que ainda cabia dentro do tampo de uma caneta.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "tampo"
+   ]
+  },
+  {
+   "fala": "Dia oito. Um real e vinte e oito centavos. Passou de um real! A primeira vitória de verdade.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 8",
+      "valor": "R$ 1,28",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "O Nico saiu correndo e comprou um chiclete de um real. Mastigou devagarinho, o chiclete mais gostoso da vida.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "chiclete"
+   ]
+  },
+  {
+   "fala": "Mas ele sabia que não devia gastar nada. Sacar significava matar a dobra. Então o chiclete foi só de mesada.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "mesada"
+   ]
+  },
+  {
+   "fala": "Dia nove. Dois reais e cinquenta e seis. A moedinha agora já cabia no cofrinho sem fazer vergonha.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 9",
+      "valor": "R$ 2,56",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Dia dez. Cinco reais e doze centavos. Dá pra comprar um pastel! O Nico olhou pra vitrine e quase sacou.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 10",
+      "valor": "R$ 5,12",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Quase. Ele pensou no pastel por trinta segundos. Depois pensou na frase da vó e deixou o pastel pra lá.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pastel"
+   ]
+  },
+  {
+   "fala": "Do outro lado da cidade, o Lucas gastou cinquenta e um mil e duzentos reais num dia só. Com uma festa de arromba.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS GASTOU",
+      "valor": "R$ 51.200",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "gastou"
+   ]
+  },
+  {
+   "fala": "A festa tinha pula-pula, castelo inflável e até um pônei de verdade. O pônei se chamava Bilhete e comeu a cortina.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pônei"
+   ]
+  },
+  {
+   "fala": "Dia onze. Dez reais e vinte e quatro centavos. O primeiro número de dois dígitos.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 11",
+      "valor": "R$ 10,24",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Dia doze. Vinte reais e quarenta e oito centavos. Dava pra pagar uma pizza pequena. Sem borda recheada.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 12",
+      "valor": "R$ 20,48",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "O Lucas gastou duzentos e quatro mil reais naquele dia. Um mini carro de passeio, só pra andar no quintal.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS GASTOU",
+      "valor": "R$ 204.800",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "gastou"
+   ]
+  },
+  {
+   "fala": "A mala do Lucas já estava leve demais. Mas ele nem pensava nisso. Ele só pensava na próxima compra.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "próxima compra"
+   ]
+  },
+  {
+   "fala": "Dia treze. Quarenta reais e noventa e seis centavos. O Nico já tinha mais do que a mesada do mês inteiro.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 13",
+      "valor": "R$ 40,96",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Quatrocentos e nove mil e seiscentos reais naquele dia. O Lucas comprou um barco. Num lugar sem rio.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS GASTOU",
+      "valor": "R$ 409.600",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "gastou"
+   ]
+  },
+  {
+   "fala": "Dia catorze. Oitenta e um reais e noventa e dois centavos. E naquele mesmo dia, o Lucas bateu no fundo da mala.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 14",
+      "valor": "R$ 81,92",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "A conta dele estava vazia. No dia catorze, ele queria gastar oitocentos e dezenove mil. Só que restavam cento e oitenta mil.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "vazia"
+   ]
+  },
+  {
+   "fala": "Do milhão dele, sobraram cento e oitenta mil. O resto virou pula-pula, barco, pônei e gibi.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SOBROU",
+      "valor": "R$ 180.900",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 64
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sobrou"
+   ]
+  },
+  {
+   "fala": "Ele voltou pra casa de cabeça baixa. O Nico encontrou ele na praça e tomou um susto: o Lucas estava chorando.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "surpreso",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "chorando"
+   ]
+  },
+  {
+   "fala": "Eu achei que ia durar pra sempre, ele disse. Era muito dinheiro. Eu nem sabia que dava pra acabar.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pra sempre"
+   ]
+  },
+  {
+   "fala": "O Nico não riu. Também não falou nada. Só sentou do lado dele, e os dois dividiram o chiclete que sobrou.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 720,
+      "pose": "triste",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dividiram"
+   ]
+  },
+  {
+   "fala": "Dia quinze. Cento e sessenta e três reais e oitenta e quatro centavos. A metade do caminho, e o Nico ainda não tinha nem duzentos reais.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 15",
+      "valor": "R$ 163,84",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Aí começou a parte difícil. Porque agora o valor era grande o bastante pra dar vontade. E pequeno o bastante pra não dar medo.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "vontade"
+   ]
+  },
+  {
+   "fala": "Dia dezesseis. Trezentos e vinte e sete reais e sessenta e oito centavos. Dava pra comprar um tênis legal.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 16",
+      "valor": "R$ 327,68",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Dia dezessete. Seiscentos e cinquenta e cinco reais e trinta e seis centavos. Já cobria um mês inteiro da conta de luz da casa.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 17",
+      "valor": "R$ 655,36",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "E foi justamente nessa semana que a geladeira lá de casa resolveu ter um ataque. Parou de gelar de uma vez.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "pai",
+      "x": 720,
+      "pose": "triste",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "geladeira"
+   ]
+  },
+  {
+   "fala": "O pai tentou consertar. O pai tentou benzer. O pai tentou chutar. Nada. A comida começou a estragar, a casa fedeu a leite azedo.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "chutar"
+   ]
+  },
+  {
+   "fala": "Um técnico olhou, olhou, coçou o queixo e falou o preço do conserto: mil e trezentos e dez reais.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "CONSERTO",
+      "valor": "R$ 1.310",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "técnico"
+   ]
+  },
+  {
+   "fala": "Dia dezoito. Mil, trezentos e dez reais e setenta e dois centavos. O valor exato do conserto, chegando de mansinho no painel.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 18",
+      "valor": "R$ 1.310,72",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 64
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "O pai olhou pro painel do banco e olhou pro Nico. Filho... só dessa vez. Saca. A gente conserta a geladeira.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "pensa",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "saca"
+   ]
+  },
+  {
+   "fala": "O Nico ficou parado. A moedinha dele ia resolver o problema da família. Mas ia parar de dobrar pra sempre.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "parar"
+   ]
+  },
+  {
+   "fala": "A Dona Cida sussurrou: eu não posso aconselhar ninguém. Mas posso te contar que a vó Dora vem aqui toda semana.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "vó Dora"
+   ]
+  },
+  {
+   "fala": "O Nico saiu do banco e foi direto pra casa. Entrou na cozinha e encontrou a vó guardando o bolo dentro do forno. Pra não estragar.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "surpreso",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "forno"
+   ]
+  },
+  {
+   "fala": "Vó, o pai quer que eu saque. Mas se eu sacar agora, a moedinha para de crescer. A vó sorriu e abriu a gaveta da cozinha.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "vo",
+      "x": 720,
+      "pose": "aponta",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "gaveta"
+   ]
+  },
+  {
+   "fala": "Dentro da gaveta, uma caderneta velha, de capa amarela. Todas as páginas escritas à mão, com números pequenininhos.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "CADERNETA",
+      "valor": "DA VÓ DORA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "caderneta"
+   ]
+  },
+  {
+   "fala": "Eu guardei uma moedinha quando tinha a sua idade, ela disse. Todo mês eu colocava um pouquinho. E olha onde chegou.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "moedinha"
+   ]
+  },
+  {
+   "fala": "O Nico leu o último número da caderneta. Cinquenta e dois mil reais. De uma vida inteira de pouquinhos.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SALDO DA VÓ",
+      "valor": "R$ 52.000",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cinquenta e dois mil"
+   ]
+  },
+  {
+   "fala": "A vó deu uma piscadinha e disse: a geladeira eu pago com a minha. A sua moedinha, você deixa crescer.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "geladeira"
+   ]
+  },
+  {
+   "fala": "O Nico abraçou a vó tão forte que o bolo caiu do forno. Ninguém ligou. Foi o melhor bolo de chão da história.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "vo",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "abraçou"
+   ]
+  },
+  {
+   "fala": "Dia dezenove. Dois mil, seiscentos e vinte e um reais e quarenta e quatro centavos. A moedinha agora tinha cara de gente grande.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 19",
+      "valor": "R$ 2.621,44",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 72
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Dia vinte. Cinco mil, duzentos e quarenta e dois reais e oitenta e oito centavos. O dia mais perigoso de todos.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 20",
+      "valor": "R$ 5.242,88",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Porque ali, o Nico entendeu a pegadinha da regra. Cinco mil reais já é um dinheirão. Dá pra comprar muita coisa que ele sempre quis.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pegadinha"
+   ]
+  },
+  {
+   "fala": "A bicicleta nova. O videogame. Um violão de verdade. O Nico chegou a ir até a loja e ficar olhando a vitrine.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "vitrine"
+   ]
+  },
+  {
+   "fala": "O vendedor disse: dá pra levar os três e ainda sobra pra uma pizza. O Nico quase caiu na conversa.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pizza"
+   ]
+  },
+  {
+   "fala": "Mas então ele lembrou do Lucas chorando na praça. E lembrou dos dias zoados no recreio. E segurou firme na própria mão.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "segurou"
+   ]
+  },
+  {
+   "fala": "Hoje não, ele disse pro vendedor. Mas daqui a dez dias, volto e compro a loja inteira. O vendedor riu. O Nico também.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dez dias"
+   ]
+  },
+  {
+   "fala": "Daquele dia em diante, uma coisa curiosa aconteceu. Os números começaram a crescer tão rápido que o painel precisou de mais espaço.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "painel"
+   ]
+  },
+  {
+   "fala": "Dia vinte e um. Dez mil, quatrocentos e oitenta e cinco reais e setenta e seis centavos. Seis dígitos já estavam batendo na porta.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 21",
+      "valor": "R$ 10.485,76",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 56
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Dia vinte e dois. Vinte mil, novecentos e setenta e um reais. A mãe do Nico deu um grito e tropeçou na máquina de costura.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 22",
+      "valor": "R$ 20.971,52",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 56
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Dia vinte e três. Quarenta e um mil, novecentos e quarenta e três reais. O preço de um carro popular usado.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 23",
+      "valor": "R$ 41.943,04",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 56
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "A cidade inteira começou a olhar o Nico diferente. Quem ria dele agora puxava papo na fila do pão.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 720,
+      "pose": "triste",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "fila do pão"
+   ]
+  },
+  {
+   "fala": "Nico, amigão! Me empresta um pouquinho? Ele respondeu com a calma de uma vovó: empresta não, porque o tempo ainda não acabou.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "cruzado",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "empresta"
+   ]
+  },
+  {
+   "fala": "Dia vinte e quatro. Oitenta e três mil, oitocentos e oitenta e seis reais. A mãe já tinha desistido de fazer conta.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 24",
+      "valor": "R$ 83.886,08",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 56
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Dia vinte e cinco. Cento e sessenta e sete mil, setecentos e setenta e dois reais. Mais dinheiro do que o Nico já viu na vida. Somado.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 25",
+      "valor": "R$ 167.772,16",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 52
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Dia vinte e seis. Trezentos e trinta e cinco mil, quinhentos e quarenta e quatro reais. A cada dia, o susto dobrava junto.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 26",
+      "valor": "R$ 335.544,32",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 52
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "E o pai do Nico, que tinha mandado ele sacar tantas vezes, agora ficava em silêncio na janela, só olhando pro céu.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "silêncio"
+   ]
+  },
+  {
+   "fala": "Uma noite, ele chamou o Nico pra sentar no degrau da porta. Desculpa, filho. Eu fiquei com medo. Medo de você perder.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "triste",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "desculpa"
+   ]
+  },
+  {
+   "fala": "O Nico respondeu: eu também tive. Mas a vó disse que o tempo é o tempero. E eu quis esperar o ponto certo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "pensa",
+      "s": 0.8
+     },
+     {
+      "el": "pai",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "tempero"
+   ]
+  },
+  {
+   "fala": "Dia vinte e sete. Seiscentos e setenta e um mil e oitenta e oito reais. O Nico quase caiu da cadeira ao ler o painel.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 27",
+      "valor": "R$ 671.088,64",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 52
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "E então chegou o dia que o Nico esperava desde o começo. O dia em que a moedinha ultrapassa a porta azul.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "ultrapassa"
+   ]
+  },
+  {
+   "fala": "Dia vinte e oito. Um milhão, trezentos e quarenta e dois mil, cento e setenta e sete reais. Mais que a porta azul!",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 28",
+      "valor": "R$ 1.342.177,28",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 52
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Mais que a porta azul"
+   ]
+  },
+  {
+   "fala": "O banco inteiro parou. A Dona Cida deu um pulo e derrubou o café. As pessoas na fila bateram palma, sem saber direito por quê.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "palma"
+   ]
+  },
+  {
+   "fala": "O Lucas olhou da porta, com os olhos cheios d'água. Parabéns, Nico, ele disse. Você tinha razão. E eu fui o maluco.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "razão"
+   ]
+  },
+  {
+   "fala": "Dia vinte e nove. Dois milhões, seiscentos e oitenta e quatro mil, trezentos e cinquenta e quatro reais.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 29",
+      "valor": "R$ 2.684.354,56",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 50
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "E agora uma conta que ninguém queria fazer. Dos vinte primeiros dias, o Nico ganhou cinco mil e duzentos reais. Do vigésimo primeiro ao vigésimo nono, ganhou quase dois milhões e setecentos mil.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dois milhões e setecentos"
+   ]
+  },
+  {
+   "fala": "Ou seja: quem desiste no dia vinte joga fora noventa e nove por cento do prêmio. Em dinheiro nenhum.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DESISTIU NO DIA 20?",
+      "valor": "PERDEU 99,9%",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 56
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "desiste"
+   ]
+  },
+  {
+   "fala": "A última noite foi a mais longa. O Nico não conseguiu dormir. Ficou olhando o teto, ouvindo o relógio.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "teto"
+   ]
+  },
+  {
+   "fala": "Dia trinta. Cinco milhões, trezentos e sessenta e oito mil, setecentos e nove reais e doze centavos.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 30",
+      "valor": "R$ 5.368.709,12",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 50
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia trinta"
+   ]
+  },
+  {
+   "fala": "Foi tudo isso. De um único centavo. Em trinta dias. O Nico encarou o painel por um minuto inteiro, sem piscar.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "um centavo"
+   ]
+  },
+  {
+   "fala": "Ele sacou o dinheiro na frente da família, da Dona Cida e da cidade toda. Cinco milhões, em mala dessa vez. Uma mala de verdade.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "tia",
+      "x": 720,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mala"
+   ]
+  },
+  {
+   "fala": "A primeira coisa que ele fez? Pagou a geladeira nova do pai. A segunda, deu o conserto no telhado da vó. A terceira, uma máquina de costura nova pra mãe.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 260,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "vo",
+      "x": 820,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "geladeira"
+   ]
+  },
+  {
+   "fala": "E a quarta foi a mais bonita. Chamou o Lucas, entregou uma parte e disse: isso aqui não é presente. É uma segunda chance. Dessa vez, você aprende a esperar.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 720,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "segunda chance"
+   ]
+  },
+  {
+   "fala": "O Lucas prometeu que ia guardar tudo numa moedinha e esperar. E dessa vez cumpriu. Ele ainda está esperando. Ainda não bateu o dia trinta.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "esperando"
+   ]
+  },
+  {
+   "fala": "Agora, a parte importante que ninguém conta: na vida real, nenhum banco dobra o seu dinheiro todo dia. Se alguém prometer isso, é golpe.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "golpe"
+   ]
+  },
+  {
+   "fala": "Mas existe um jeito de verdade de fazer o dinheiro crescer sozinho. Chama juros compostos. É devagar, é chato, e funciona.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "juros compostos"
+   ]
+  },
+  {
+   "fala": "Guardar um pouquinho por mês, sem mexer, por muitos anos. Quem começa cedo ganha dos mais espertos que começam tarde.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "COMEÇAR CEDO",
+      "valor": "VALE MAIS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 64
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cedo"
+   ]
+  },
+  {
+   "fala": "Cem reais por mês desde os dezoito dá muito mais que duzentos reais por mês desde os quarenta. É o tempo que trabalha pra você.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "tempo"
+   ]
+  },
+  {
+   "fala": "Tudo isso é ilustrativo. Os valores são só exemplos e não são recomendação de investimento. Cada pessoa é de um jeito.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "ilustrativo"
+   ]
+  },
+  {
+   "fala": "Agora, uma coisa vale pra todo mundo: a parte mais chata do dinheiro é o começo. E quem desiste no começo nunca vê o final.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "começo"
+   ]
+  },
+  {
+   "fala": "Minha vó repete até hoje: o tempo é o tempero do dinheiro. E eu repito junto, porque agora eu sei o gosto que tem.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "tempero"
+   ]
+  },
+  {
+   "fala": "E foi assim que um centavo, uma vó e muita paciência viraram cinco milhões e uma geladeira nova.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 260,
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 540,
+      "s": 0.8
+     },
+     {
+      "el": "vo",
+      "x": 820,
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "paciência"
+   ]
+  },
+  {
+   "fala": "Agora me diz, nos comentários: você escolhia a porta azul, com um milhão na hora? Ou a porta verde, com um centavo e trinta dias de coragem?",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "comentários"
+   ]
+  }
+ ],
+ "variante": {
+  "gancho": "e-se",
+  "premissa": "dinheiro",
+  "cta": "comenta",
+  "tom": "engracado"
+ },
+ "thumb": {
+  "curta": "1 CENTAVO = R$ 5 MI",
+  "selo": "GRANA COM NICO",
+  "linhas": [
+   "1 CENTAVO",
+   "*DOBRANDO*",
+   "30 DIAS"
+  ],
+  "palco": [
+   {
+    "el": "nico",
+    "x": 420,
+    "pose": "surpreso",
+    "luz": true
+   },
+   {
+    "el": "placa",
+    "x": 840,
+    "y": 360,
+    "rotulo": "DIA 30",
+    "valor": "R$ 5,3 MI",
+    "cor": "ouro",
+    "w": 520,
+    "h": 170,
+    "tam": 80
+   }
+  ]
+ },
+ "textos": {
+  "youtube_titulo": "E se você trocasse R$ 1 MILHÃO por 1 CENTAVO que dobra todo dia?",
+  "descricao": "Na cidade do Nico, aos dez anos todo mundo escolhe: um milhão de reais na hora ou um centavo que dobra todo dia por trinta dias. O Nico escolheu o centavo. Dia a dia, os números crescem, o amigo Lucas gasta o dobro todo dia e a geladeira lá de casa quebra bem na hora errada. Quem vai rir por último?\n\nValores ilustrativos, não é recomendação financeira. Nenhum banco dobra dinheiro todo dia: a lição é sobre juros compostos, paciência e começar cedo.\n\nComenta: você escolhia a porta azul (um milhão) ou a porta verde (um centavo)?",
+  "tags": [
+   "e se",
+   "e se você",
+   "juros compostos",
+   "educação financeira",
+   "grana com nico",
+   "um centavo",
+   "dobrar dinheiro",
+   "investimento",
+   "paciência"
+  ]
+ }
+}

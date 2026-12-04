@@ -1,0 +1,160 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Na minha cidade, segunda-feira tem gravidade de balão",
+ "gancho": "SEGUNDA TEM GRAVIDADE LEVE",
+ "serie": "gravidade-da-semana",
+ "episodio": 1,
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, cada dia da semana tem a sua gravidade. E segunda-feira é a mais leve.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "gravidade"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Acordei boiando. Bati a cabeça no teto e voltei girando que nem bolinha de gude.",
+   "cena": {
+    "tipo": "forro",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "boiando"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O café subiu da xícara em bolinhas. Minha mãe tentou pegar tudo de colher.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "café"
+   ]
+  },
+  {
+   "fala": "Meu pai foi ler o jornal. O jornal foi embora, ele foi atrás, e os dois ficaram perto do lustre.",
+   "cena": {
+    "tipo": "forro"
+   },
+   "destaques": [
+    "jornal"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na segunda, todo mundo amarra o gato num barbante. Igual balão de festa.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "sorrindo"
+    }
+   },
+   "destaques": [
+    "gato"
+   ]
+  },
+  {
+   "fala": "O meu irmão Dudu pulou da janela e foi descendo devagarinho, feito folha. Ele acha a melhor coisa do mundo.",
+   "cena": {
+    "tipo": "telhado"
+   },
+   "destaques": [
+    "Dudu"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Minha avó Zefa tomou o café no teto, de cabeça pra baixo, fazendo crochê.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "teto"
+   ]
+  },
+  {
+   "fala": "Foi uma segunda-feira boa. Mas minha avó avisou: amanhã é terça, e terça é o dia em que ninguém consegue levantar.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "terça"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "variante": {
+  "gancho": "na-minha-cidade",
+  "premissa": "outra",
+  "cta": "segue",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, segunda-feira tem gravidade de balão 😂 #shorts",
+  "youtube_titulo": "Na minha cidade, segunda-feira tem gravidade de balão",
+  "tiktok": "Na minha cidade, segunda-feira tem gravidade de balão 😂 #naminhacidade #novela #gravidade #lendas",
+  "descricao": "Episódio 1: segunda é o dia da gravidade leve. Meu pai foi parar no teto atrás do jornal.\n\nO vídeo completo está no canal: E se a gravidade mudasse a cada dia da semana?",
+  "tags": [
+   "na minha cidade",
+   "novela",
+   "gravidade",
+   "e se",
+   "lendas do brasil",
+   "humor"
+  ]
+ }
+}
