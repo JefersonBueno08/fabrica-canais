@@ -1,3 +1,4 @@
 voz: ElevenLabs eleven_v4 · dX7gRq1dIvLTgUaWpEFn · 1 parte(s)
-voz 46.1s, 8 cenas, 126 palavras
-nico-2026-12-05-divida-dobra-curto2 9x16: ERRO no render g/hyperframes/-/hyperframes-0.10.13.tgz' is not in this registry. | npm error 404 | npm error 404 Note that you can also install from a | npm error 404 tarball, folder, http url, or git url. | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-04T06_18_05_029Z-debug-0.log |  | nico-2026-12-05-divida-dobra-curto2 16x9: não montado (rode montar.mjs)
+voz 46.6s, 8 cenas, 126 palavras
+aviso: check 9x16 com 1 erro(s) — renderizando mesmo assim, conferir
+nico-2026-12-05-divida-dobra-curto2 9x16: ok → /home/runner/work/fabrica-canais/fabrica-canais/resultados/nico-2026-12-05-divida-dobra-curto2-9x16.mp4 | nico-2026-12-05-divida-dobra-curto2 16x9: não montado (rode montar.mjs)
