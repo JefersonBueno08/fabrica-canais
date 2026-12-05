@@ -1,0 +1,1434 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "E se seu APELIDO virasse sua profissão?",
+ "gancho": "APELIDO VIROU TRABALHO",
+ "serie": "apelido-profissao",
+ "episodio": 3,
+ "velocidade": 0.9,
+ "formatos": [
+  "16x9"
+ ],
+ "pausa": 0.55,
+ "sem_elevenlabs": false,
+ "coracao": [
+  380,
+  560
+ ],
+ "trechos": [
+  {
+   "fala": "Meu pai virou trovão, meu irmão virou barbeiro, e o nosso cachorro virou delegado. Tudo na mesma semana.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "delegado"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E se o seu apelido virasse a sua profissão?",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "apelido"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Parece invenção. Mas na cidade do Tião, essa é uma segunda-feira qualquer.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "segunda-feira"
+   ]
+  },
+  {
+   "fala": "Na minha cidade, o apelido que a vizinhança te dá na segunda vira o seu trabalho a semana inteira.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "apelido"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Não precisa ser maldade. Pode ser carinho, pode ser brincadeira, pode ser engano. Gritou, grudou. Até domingo à meia-noite.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "gritou, grudou"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Por isso aqui todo mundo toma cuidado com o que fala. Principalmente na segunda, quando a cidade acorda com a língua solta.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "segunda"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quem é de fora costuma errar. Teve um turista que chamou o padeiro de Seu Fornalha. O padeiro virou um forno ambulante.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "forno"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele esquentou a cidade inteira. Seis graus a mais, só na rua da padaria. Foi o inverno mais suado da nossa história.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "suado"
+   ]
+  },
+  {
+   "fala": "A minha família tira de letra. Ou quase. Tem o meu pai, que fala alto até quando sussurra. E a minha mãe, que é calma até no vendaval.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "meu pai"
+   ]
+  },
+  {
+   "fala": "Tem o meu irmão Dudu, que vive de cabelo bagunçado. Tem o cachorro Pipoca, que late pra qualquer coisa que se mexe.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "sorrindo"
+    }
+   },
+   "destaques": [
+    "Pipoca"
+   ]
+  },
+  {
+   "fala": "E tem a vó Zefa. A vó nunca recebeu apelido. Em sessenta anos, nem um. A cidade inteira evita. Ninguém sabe por quê.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "vó Zefa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Pra entender direitinho, vamos começar pela segunda-feira mais barulhenta que eu já vi. Seis da manhã, na porteira de casa.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "seis da manhã"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O primeiro a sair foi o Seu Joaquim, o vizinho de baixo. Ele me viu correr atrás do ônibus e gritou: olha o Tião Pé-de-Vento!",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "Pé-de-Vento"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Pronto. Eu senti um friozinho nos pés. Depois um vento enorme. E, de repente, eu estava com uma bolsa de cartas nas costas.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "cartas"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu era o carteiro da cidade. E o mais rápido do mundo. Entreguei quatrocentas cartas antes do café, e ainda deu tempo de voltar pra pegar o chapéu.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "quatrocentas"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Só que ventania traz problema. Cada vez que eu virava a esquina, voavam três chapéus, uma peruca e a saia da dona Nair.",
+   "cena": {
+    "tipo": "igreja",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "peruca"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Em casa, o meu pai estava no quintal. O padeiro gritou lá de longe: bom dia, Seu Trovão! Porque a voz do meu pai ecoa até no Piauí.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "Seu Trovão"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Meu pai abriu a boca pra responder. E saiu um estrondo, e depois uma chuva fina, e depois uma tempestade completa em cima do galinheiro.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "tempestade"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele virou o trovão oficial da cidade. Quando ele falava, chovia. Quando ele ria, chovia mais forte. A cidade inteira abriu guarda-chuva.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "guarda-chuva"
+   ]
+  },
+  {
+   "fala": "E a minha mãe, coitada, tentou segurar o riso. Mas riu mesmo assim. Ela é calma, sim. Mas calma com pingo de chuva na cabeça, não.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "calma"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi aí que a vizinha de cima soltou: bom dia, Dona Paciência! E o Seu Joaquim entregou pra minha mãe uma balança e uma colher de pau.",
+   "cena": {
+    "tipo": "mae",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Dona Paciência"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Era a juíza da cidade. Uma juíza de avental, com colher de pau na mão. Ela só precisava sentar na varanda e ouvir.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "juíza"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O primeiro caso: dois vizinhos brigando por uma galinha. A galinha botou ovo no quintal de um, e a sombra caiu no quintal do outro.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "galinha"
+   ]
+  },
+  {
+   "fala": "A minha mãe ouviu os dois, tomou um café, e sentenciou: a galinha fica com quem faz o melhor bolo. Os dois fizeram bolo. Ninguém brigou mais.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "bolo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Já o Dudu, o meu irmão, estava dormindo. Acordou com cabelo de pé e uma criança na porta gritando: olha o Dudu Cabeludo!",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "Dudu Cabeludo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele virou barbeiro. Com tesoura, navalha e uma cadeira que saiu do nada. Só que o Dudu não sabe cortar cabelo de gente.",
+   "cena": {
+    "tipo": "tesoura"
+   },
+   "destaques": [
+    "barbeiro"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Ele cortou o cabelo do cavalo do seu Tonico, a lã de duas ovelhas e a barba de um cacto. O cacto saiu até bem arrumado.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "cacto"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E o Pipoca? Ele passou o dia latindo pra todo mundo. Ninguém chamou de nada. Ele ficou na dele, sentado, olhando.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "Pipoca"
+   ]
+  },
+  {
+   "fala": "Pra mim, foi o dia mais corrido da vida. Mas à noite, na cama, eu fiquei pensando: segunda foi só o começo. Ainda tinha terça.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "terça"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Terça-feira. Eu acordei com os pés doendo, mas ainda carteiro. Meu pai ainda trovão. Minha mãe ainda juíza. Dudu ainda barbeiro.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "terça-feira"
+   ]
+  },
+  {
+   "fala": "Foi quando o Seu Joaquim passou na frente de casa. O Pipoca latiu pra ele. E o Seu Joaquim, sem pensar, resmungou: sai, Pipoca Delegado!",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Pipoca Delegado"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Pronto. O Pipoca endireitou as orelhas. Do nada, apareceu um quepe na cabeça dele e um distintivo de lata no pescoço.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "distintivo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele não latia mais. Ele falava. Com a voz de um senhor de bigode: documentos, por favor! O Seu Joaquim quase engoliu o chapéu.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "documentos"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Pipoca prendeu o Seu Joaquim por perturbar o sossego. A cadeia era uma caixa de papelão com um cobertor dentro.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "caixa de papelão"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Depois prendeu o padeiro, por vender pão frio. Depois prendeu o meu pai, por falar alto demais e causar chuva sem autorização.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "chuva"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "A minha mãe, que era juíza, ficou com um dilema: julgar o próprio marido. Ela suspirou e disse: absolvido, mas só se prometer falar baixinho.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "absolvido"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O meu pai prometeu. E cumpriu por dezoito minutos. Choveu de novo na hora do almoço.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "dezoito minutos"
+   ]
+  },
+  {
+   "fala": "Quarta-feira foi o dia da bagunça geral. Porque nesse dia o prefeito acordou de mau humor e o Seu Joaquim, ainda zangado, gritou pra ele.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "quarta-feira"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Ele falou: bom dia, Seu Mandão! E o prefeito, que era um homem pacato, virou o mandão de verdade. Com bigode, cartola e megafone.",
+   "cena": {
+    "tipo": "igreja",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Seu Mandão"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A primeira ordem do prefeito foi: todo mundo de pé! A cidade inteira ficou de pé. Até quem estava no banheiro.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "de pé"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A segunda: todo mundo canta! E a cidade inteira cantou. Parecia um coral desafinado de quatro mil pessoas, às seis da tarde.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "cantou"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "A terceira: todo mundo dá um abraço. E a cidade inteira se abraçou. Até o Seu Joaquim e o padeiro, que estavam brigados desde 1998.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "abraço"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na verdade, o prefeito mandão só mandava coisa boa. Porque o apelido manda na pessoa, mas o coração dela manda no apelido.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "coração"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No meio da cantoria, o Dudu subiu no coreto e gritou: eu corto o cabelo do prefeito! O prefeito mandou: negado! E o Dudu cortou assim mesmo.",
+   "cena": {
+    "tipo": "igreja",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "coreto"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O prefeito ficou com um corte de tigela. Mas, pra ser justo, ficou lindo. A cidade aplaudiu, e ele mandou aplaudir de novo.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "tigela"
+   ]
+  },
+  {
+   "fala": "Nessa hora, o Seu Joaquim, que gritou tudo isso sem querer, ficou pálido. Ele percebeu que a cidade inteira dependia da língua dele.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "língua"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele prometeu: só vou falar coisa boa até domingo. E calou a boca por duas horas. A cidade respirou aliviada.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "calou"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas ele não aguentou. Viu a dona Nair passando e soltou: bom dia, Dona Fofoqueira! E ela virou a rádio oficial da cidade.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "Dona Fofoqueira"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Em meia hora, ela já tinha contado a notícia da galinha, do cacto, do cachorro e da chuva pra quatro mil pessoas. Com voz de locutora.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "locutora"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Mas eu fiquei de olho. Porque a vó Zefa ficou calada a semana inteira, olhando pela janela, com uma xícara de café esfriando.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "vó Zefa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quinta-feira, eu cansei de ser carteiro. Meu pé estava cheio de bolha e a minha bolsa virou um peso. Eu queria um apelido melhor.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "quinta-feira"
+   ]
+  },
+  {
+   "fala": "Então fui ao Seu Joaquim e falei: me chama de Tião Astronauta, por favor. Ele olhou pra mim, coçou a cabeça e disse: Tião Pedinte!",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "Tião Pedinte"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Era a regra. Se você pede o apelido, a cidade te dá o apelido do pedido. E eu virei pedinte oficial. Com a mão estendida e tudo.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "pedinte"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu pedi pão, e todo mundo deu pão. Pedi bolo, ganhei bolo. Pedi desculpa pro Pipoca, e o delegado me deu uma multa de dois ossos.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "multa"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O pior é que eu fiquei com vergonha. Porque pedir dá vergonha, mesmo quando todo mundo é gentil. Aprendi isso na marra.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "vergonha"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Pipoca, o delegado, resolveu me prender por pedir demais. Fiquei três horas na caixa de papelão, lendo uma revista velha.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "revista"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Lá dentro eu pensei: tudo bem trabalhar com apelido, mas o melhor apelido é o que a gente ganha de quem gosta da gente.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "gosta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Meu pai, de trovão, passou lá fora, e a chuva molhou a minha cela. Ele pediu desculpa. Choveu mais um pouco, de nervoso.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "cela"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Sexta-feira, minha mãe resolveu dar apelido na própria família. Ela olhou pra mim e disse: meu pequeno rei, tá na hora do café.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "pequeno rei"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi o carinho mais perigoso da semana. Porque eu virei rei. Com coroa, manto e um trono de madeira que apareceu na cozinha.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "rei"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu só tinha uma ordem: comer o café da manhã. Só que a minha mãe, como juíza, mandou eu repetir o prato. E eu repeti. E repeti.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "repetir"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Rei obedece à mãe, é lei. Eu aprendi mais uma coisa: autoridade de verdade não é a coroa, é a colher de pau.",
+   "cena": {
+    "tipo": "mae",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "colher de pau"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No sábado, a cidade se reuniu na praça. Era a Festa dos Apelidos. Uma vez por ano, todo mundo tira foto de fantasia da sua profissão.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "Festa dos Apelidos"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Tinha carteiro voando, juíza de avental, barbeiro de passarinho e trovão de chapéu. Tinha até um delegado de quatro patas.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "delegado"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O prefeito mandão subiu no palco e mandou: todo mundo dançar! E a cidade dançou até o pé pedir arrego.",
+   "cena": {
+    "tipo": "igreja",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "dançou"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi quando eu vi a vó Zefa, sentada num banquinho, no fundo da praça. Com um cartãozinho na mão, dobrado no meio.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "cartãozinho"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu cheguei devagar e perguntei: vó, que cartão é esse? Ela me olhou com aqueles olhos de quem já viu o mundo duas vezes.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "olhos"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela disse: meu neto, é o meu apelido. Eu mesma escrevi, sessenta anos atrás, e nunca mais abri. Ninguém na cidade ousa me chamar assim.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "apelido"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu engoli seco. Ia ser aquilo? Ia ser agora? Ela sorriu e guardou o cartão no bolso do avental. Hoje não, meu neto. Amanhã.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "amanhã"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No domingo, acordei com o cheiro de café. A cidade inteira estava calma. Os apelidos estavam quase se despedindo, e dava pra sentir.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "domingo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Meu pai ainda era trovão, mas já falava mais baixinho. A minha mãe, ainda juíza, tinha a colher de pau na bancada.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "colher de pau"
+   ]
+  },
+  {
+   "fala": "O Dudu cortou o cabelo do Pipoca, o delegado, que ficou todo estiloso. E o Pipoca, em vez de prender, deu uma lambida.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "lambida"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A vó chamou todo mundo pra mesa. Sentou numa cadeira, abriu o bolso e tirou o cartãozinho. A gente prendeu a respiração.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "cartãozinho"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela abriu devagar. O papel era velho, amarelado, com a letra bonita. E tinha uma única palavra: Vó.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "Vó"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Meu pai começou a chorar, e quando um trovão chora, chove forte. Minha mãe, a juíza, não conseguiu julgar ninguém.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "chorar"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi a vó que explicou, com a calma de quem sabe: quando eu era menina, a minha avó me chamou assim, na segunda de manhã. Vó.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "menina"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu nem tinha filho ainda. Mas o apelido pegou. E até hoje, nunca mais saiu. Por isso ninguém ousa me chamar de outra coisa.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "nunca mais saiu"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi a única profissão que durou a vida inteira. Vó. A mais antiga. A mais difícil. E a que nenhum apelido consegue tirar.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "vó"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quando bateu meia-noite, tudo voltou ao normal. O vento parou. A chuva parou. O quepe sumiu da cabeça do Pipoca.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "meia-noite"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O Pipoca, de volta a cachorro, me olhou e latiu. Eu entendi: ele estava pedindo desculpa pela multa dos dois ossos.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "multa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Fui dormir feliz. Mas antes de apagar a luz, escutei um barulhinho. Era o Seu Joaquim, lá fora, cochichando com a vizinha.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "cochichando"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele falou baixinho: amanhã é segunda. E o prefeito tá pensando em dar um apelido pra cidade inteira. Eu congelei.",
+   "cena": {
+    "tipo": "ouvido"
+   },
+   "destaques": [
+    "cidade inteira"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Se a cidade ganhar um apelido, a cidade vira o quê? O episódio quatro vai responder. Segue o canal pra não perder.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "episódio quatro"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E você, qual apelido você viraria como profissão? Escreve aqui embaixo. O melhor vira o personagem do próximo episódio.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "comenta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "SEU APELIDO?",
+  "sub": "comenta qual você viraria"
+ },
+ "variante": {
+  "gancho": "e-se",
+  "premissa": "outra",
+  "cta": "parte-2",
+  "tom": "engracado"
+ },
+ "thumb": {
+  "cena": "tiaoThumb",
+  "o": {},
+  "curta": "APELIDO = TRABALHO",
+  "linhas": [
+   "SEU APELIDO",
+   "*VIRA*",
+   "SUA PROFISSÃO"
+  ],
+  "selo": "LENDAS DO BRASIL"
+ },
+ "textos": {
+  "youtube_titulo": "E se seu APELIDO virasse sua profissão?",
+  "descricao": "Na cidade do Tião, o apelido que a vizinhança te dá na segunda-feira vira o seu trabalho até domingo à meia-noite. O Tião virou carteiro, o pai virou trovão, a mãe virou juíza, o Dudu virou barbeiro, o cachorro Pipoca virou delegado e até o prefeito virou mandão. E a vó Zefa guarda um cartãozinho que ninguém pode ler. Episódio 3 da novela do apelido-profissão, com os shorts dos episódios 1 e 2.\n\nComenta: qual apelido você viraria como profissão?",
+  "tags": [
+   "e se",
+   "e se você",
+   "apelido",
+   "profissão",
+   "novela",
+   "humor",
+   "lendas do brasil",
+   "na minha cidade",
+   "família"
+  ]
+ }
+}

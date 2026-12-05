@@ -1,0 +1,2470 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "E se seu salário subisse 1% por DIA?",
+ "gancho": "1% POR DIA = R$ 75 MIL",
+ "velocidade": 1,
+ "formatos": [
+  "16x9"
+ ],
+ "sem_elevenlabs": false,
+ "trechos": [
+  {
+   "fala": "Dia trezentos e sessenta e cinco. O salário do meu pai: setenta e cinco mil quinhentos e sessenta e sete reais. O da minha mãe: cinquenta e um reais. Os dois começaram com dois mil.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 365",
+      "valor": "R$ 75.567",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 60
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dois mil"
+   ]
+  },
+  {
+   "fala": "E se o seu salário subisse um por cento por dia?",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SALÁRIO",
+      "valor": "",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     },
+     {
+      "el": "1% POR DIA",
+      "x": 720,
+      "pose": "ouro",
+      "s": 0.8
+     }
+    ],
+    "texto": {
+     "pre": "E se…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "um por cento"
+   ]
+  },
+  {
+   "fala": "Um por cento. Parece nada. É menos que a gorjeta de um lanche. Dá vinte reais num salário de dois mil.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "nada"
+   ]
+  },
+  {
+   "fala": "Mas na cidade do Nico, esse um por cento mexe com tudo. Porque ele vem todo santo dia. Sem folga. Sem feriado.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "todo santo dia"
+   ]
+  },
+  {
+   "fala": "O Nico mora com o pai, a mãe e a vó Dora. O pai dirige entrega. A mãe costura. A vó sabe de tudo.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 260,
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 540,
+      "s": 0.8
+     },
+     {
+      "el": "vo",
+      "x": 820,
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "família"
+   ]
+  },
+  {
+   "fala": "Os dois ganham igualzinho: dois mil reais por mês. Ninguém na casa é rico, ninguém é pobre. É uma casa normal.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SALÁRIO DE CADA UM",
+      "valor": "R$ 2.000",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dois mil"
+   ]
+  },
+  {
+   "fala": "Até que numa segunda-feira apareceu um cartaz novo na porta do banco, assinado pela Dona Cida.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cartaz"
+   ]
+  },
+  {
+   "fala": "O cartaz dizia: quem guardar um pouquinho hoje, ganha um por cento a mais amanhã. Quem gastar tudo, perde um por cento.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "GUARDOU ",
+      "valor": "",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     },
+     {
+      "el": "1%",
+      "x": 720,
+      "pose": "GASTOU TUDO -1%",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "um por cento"
+   ]
+  },
+  {
+   "fala": "Todo dia. Pra sempre. Sem limite de tempo. Quem quiser, pode olhar o painel da praça pra ver como está o seu salário.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "painel"
+   ]
+  },
+  {
+   "fala": "O pai leu o cartaz, coçou o queixo e fez uma conta de cabeça. Guardar cinco reais por dia não faz falta pra ninguém.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cinco reais"
+   ]
+  },
+  {
+   "fala": "Já a mãe leu o cartaz e riu. Um por cento? Isso é migalha! Eu só compro o que me faz feliz. Vida curta, filho.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "migalha"
+   ]
+  },
+  {
+   "fala": "E assim a casa do Nico virou um experimento. De um lado do sofá, o pai. Do outro lado, a mãe. No meio, o Nico, com um caderno.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "pensa",
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 720,
+      "pose": "cruzado",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "experimento"
+   ]
+  },
+  {
+   "fala": "A vó Dora serviu bolo e avisou: eu não me meto. Mas guardem as notinhas. Número a gente não discute, a gente confere.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "notinhas"
+   ]
+  },
+  {
+   "fala": "Dia um. O pai guardou cinco reais no pote. A mãe comprou um sorvete de doze. No painel: pai, dois mil e vinte reais. Mãe, mil novecentos e oitenta reais.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 1",
+      "valor": "R$ 2.020",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Dia"
+   ]
+  },
+  {
+   "fala": "Uma diferença de quarenta reais. Ninguém nem olhou. O Nico anotou no caderno e foi pra escola, bocejando.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "quarenta reais"
+   ]
+  },
+  {
+   "fala": "Dia dois. Pai, dois mil e quarenta reais. Mãe, mil novecentos e sessenta reais. Oitenta reais de diferença. A mãe deu de ombros: depois eu recupero.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 2",
+      "valor": "R$ 2.040",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "oitenta"
+   ]
+  },
+  {
+   "fala": "Dia três. O pai guardou outros cinco. A mãe comprou uma blusa que nem combinava com nada. Pai, dois mil e sessenta e um. Mãe, mil novecentos e quarenta e um.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 3",
+      "valor": "R$ 1.941",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "blusa"
+   ]
+  },
+  {
+   "fala": "Dia cinco. Pai, dois mil cento e dois reais. Mãe, mil novecentos e dois reais. Duzentos reais de diferença. Ainda cabe num cafezinho.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 5",
+      "valor": "R$ 2.102",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "destaques": [
+    "cafezinho"
+   ]
+  },
+  {
+   "fala": "Dia sete. Uma semana. Pai, dois mil cento e quarenta e quatro reais. Mãe, mil oitocentos e sessenta e quatro reais. Duzentos e oitenta reais de diferença. Ainda parece pouco.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 7",
+      "valor": "R$ 2.144",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "semana"
+   ]
+  },
+  {
+   "fala": "E aqui está o primeiro truque. Nas primeiras semanas, ninguém sente nada. É como uma planta que cresce debaixo da terra.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "planta"
+   ]
+  },
+  {
+   "fala": "Você rega, rega, rega e não vê nada. E aí, quando você desiste, ela brotou. Pro lado de quem não desistiu.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "desiste"
+   ]
+  },
+  {
+   "fala": "Dia dez. Pai, dois mil duzentos e nove reais. Mãe, mil oitocentos e nove reais. Quatrocentos reais de diferença. A mãe parou de rir e começou a olhar o painel de lado.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 10",
+      "valor": "R$ 2.209",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "painel"
+   ]
+  },
+  {
+   "fala": "O Lucas, o melhor amigo do Nico, achou o sistema genial. Ele ganhava três reais de mesada e guardava um. Era o mais disciplinado da turma.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Lucas"
+   ]
+  },
+  {
+   "fala": "Dia catorze. Pai, dois mil duzentos e noventa e nove reais. Mãe, mil setecentos e trinta e sete reais. A diferença já era de quinhentos e sessenta e dois reais. Mais que uma geladeira usada.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 14",
+      "valor": "R$ 2.299",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "geladeira"
+   ]
+  },
+  {
+   "fala": "A mãe resolveu reagir. Gastou menos? Não. Gastou mais. Comprou um liquidificador, um tapete e um peixe de aquário.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "peixe"
+   ]
+  },
+  {
+   "fala": "O peixe se chamava Seu Moreira. Morreu em dois dias. Mas o tapete aguentou firme.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "tapete"
+   ]
+  },
+  {
+   "fala": "Dia vinte. Pai, dois mil quatrocentos e quarenta reais. Mãe, mil seiscentos e trinta e seis reais. Oitocentos e quatro reais de diferença. O pai usou o aumento pra consertar o pneu da moto.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 20",
+      "valor": "R$ 2.440",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pneu"
+   ]
+  },
+  {
+   "fala": "A moto do pai, que vivia quebrando, parou de quebrar. Mais entregas por dia. Mais gorjeta. Mais um por cento, ainda por cima.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "moto"
+   ]
+  },
+  {
+   "fala": "Esse é o segredo do dinheiro que nasce do dinheiro. Ele não vem só do juro. Vem das decisões que o juro libera.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "decisões"
+   ]
+  },
+  {
+   "fala": "Dia trinta. Um mês inteiro. Pai, dois mil seiscentos e noventa e seis reais. Mãe, mil quatrocentos e setenta e nove reais. Mil duzentos e dezessete reais de diferença. A conta da mãe fechou no vermelho.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 30",
+      "valor": "R$ 2.696",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mês"
+   ]
+  },
+  {
+   "fala": "O pai guardou cento e cinquenta reais no mês inteiro. E ganhou seiscentos e noventa e seis a mais por causa disso. Isso dá quase cinco pra um.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "GUARDOU R$ 150",
+      "valor": "GANHOU R$ 696",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 50
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cinco pra um"
+   ]
+  },
+  {
+   "fala": "O Nico bateu na mesa. Pai, isso é mágico! O pai sorriu: não é mágica, filho. É paciência com juros. É a mesma coisa.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "pai",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "paciência"
+   ]
+  },
+  {
+   "fala": "A mãe ficou olhando o painel. Estava com mil quatrocentos e setenta e nove reais, e o salário caindo todo dia. Finalmente ela sentou.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sentou"
+   ]
+  },
+  {
+   "fala": "Ela abriu o caderno do Nico, leu cada linha, e disse baixinho: eu estou perdendo dinheiro por causa de gastos que eu nem lembro.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "gastos"
+   ]
+  },
+  {
+   "fala": "Parou de comprar? Quase. Prometeu parar. Mas na hora da liquidação, a promessa escorregou e caiu no carrinho.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "liquidação"
+   ]
+  },
+  {
+   "fala": "Dia quarenta. Pai, dois mil novecentos e setenta e oito reais. Mãe, mil trezentos e trinta e oito reais. Mil seiscentos e quarenta reais de diferença. O pai mandou pintar a casa.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 40",
+      "valor": "R$ 2.978",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pintar"
+   ]
+  },
+  {
+   "fala": "A vó Dora olhou a casa nova, amarela e brilhante, e falou: antes cabiam cinco na foto. Agora cabe uma casa inteira.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "foto"
+   ]
+  },
+  {
+   "fala": "Dia cinquenta. Pai, três mil duzentos e oitenta e nove reais. Mãe, mil duzentos e dez reais. A diferença passou de dois mil reais. Mais que um salário inteiro de um dos dois.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 50",
+      "valor": "R$ 3.289",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "salário inteiro"
+   ]
+  },
+  {
+   "fala": "Foi quando a Dona Cida chamou o pai no banco. Seu Antônio, o senhor está virando referência. Todo mundo quer saber seu segredo.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "pai",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "segredo"
+   ]
+  },
+  {
+   "fala": "O pai respondeu com a maior simplicidade do mundo: eu não tenho segredo. Eu só faço todo dia. Mesmo quando dá preguiça.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "todo dia"
+   ]
+  },
+  {
+   "fala": "Dia sessenta. Pai, três mil seiscentos e trinta e três reais. Mãe, mil e noventa e quatro reais. Dois meses. A mãe quase chorou ao ver que o salário dela já não pagava as contas.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 60",
+      "valor": "R$ 1.094",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "contas"
+   ]
+  },
+  {
+   "fala": "Sabe o que dói mais? Não é o número. É perceber que você escolheu cada centavo desse número. Sem ninguém forçar.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "escolheu"
+   ]
+  },
+  {
+   "fala": "O Nico sentou no colo da mãe e falou: mãe, eu também já gastei tudo uma vez. Dá pra voltar. A mãe sorriu, meio chorando.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "voltar"
+   ]
+  },
+  {
+   "fala": "Dia setenta. Pai, quatro mil e catorze reais. Mãe, novecentos e noventa reais. Marco histórico: o salário do pai dobrou. E o da mãe caiu pra menos da metade.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 70",
+      "valor": "R$ 4.014",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dobrou"
+   ]
+  },
+  {
+   "fala": "Perceba a ironia. O pai guardou cinco reais por dia. A mãe gastou dez a mais por dia. Quase a mesma coisa. E o resultado ficou quatro vezes diferente.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "ironia"
+   ]
+  },
+  {
+   "fala": "Nessa época, o Lucas fez um comentário que mudou o jogo: e se a gente ensinar isso pra turma toda? O Nico arregalou o olho.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "aponta",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "surpreso",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "turma"
+   ]
+  },
+  {
+   "fala": "Eles montaram um clube na escola. O Clube do Um por Cento. Pra entrar, era só guardar um pouquinho por dia. A lista passou de dez nomes.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 720,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "clube"
+   ]
+  },
+  {
+   "fala": "Dia oitenta. Pai, quatro mil quatrocentos e trinta e três reais. Mãe, oitocentos e noventa e cinco reais. O pai comprou uma bicicleta nova pro Nico. Pagou à vista, sem parcela, sem susto.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 80",
+      "valor": "R$ 4.433",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "bicicleta"
+   ]
+  },
+  {
+   "fala": "O Nico aprendeu a conversar com o vendedor. Desconto, moço? O moço riu: com um cliente desses, até pago eu.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "desconto"
+   ]
+  },
+  {
+   "fala": "Dia cem. Cem dias. Pai, cinco mil quatrocentos e dez reais. Mãe, setecentos e trinta e dois reais. A diferença chegou a quatro mil seiscentos e setenta e oito reais.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 100",
+      "valor": "R$ 5.410",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cem dias"
+   ]
+  },
+  {
+   "fala": "A cidade inteira parou pra olhar. Na praça, o painel mostrava duas barras. Uma subindo devagar. Outra caindo devagar. Um X enorme.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PAI × MÃE",
+      "valor": "DIA 100",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 64
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "X"
+   ]
+  },
+  {
+   "fala": "E tem uma coisa curiosa nessa história. A subida de cima parece lenta. A queda de baixo também. Mas o X só aumenta.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "X"
+   ]
+  },
+  {
+   "fala": "Dá pra ver o poder do tempo bem no meio do caminho. No começo, tudo parecia empatado. Agora, são dois mundos diferentes.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dois mundos"
+   ]
+  },
+  {
+   "fala": "Dia cento e vinte. Pai, seis mil seiscentos e um reais. Mãe, quinhentos e noventa e nove reais. O pai matriculou a vó num curso de pintura. Ela sempre quis.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 120",
+      "valor": "R$ 6.601",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pintura"
+   ]
+  },
+  {
+   "fala": "A vó Dora pintou o primeiro quadro: a família inteira, de mãos dadas, na frente da casa amarela. Mas faltava uma pessoa sorrindo de verdade.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "quadro"
+   ]
+  },
+  {
+   "fala": "Era a mãe. A mãe, de cabeça baixa, olhando o chão. A vó pintou assim mesmo. Porque pintura boa não mente.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mente"
+   ]
+  },
+  {
+   "fala": "Dia cento e cinquenta. Pai, oito mil oitocentos e noventa e sete reais. Mãe, quatrocentos e quarenta e três reais. Quatrocentos e quarenta e três reais. A mãe estava mais pobre que no primeiro dia da faculdade.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 150",
+      "valor": "R$ 443",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "faculdade"
+   ]
+  },
+  {
+   "fala": "Naquela noite, a mãe não dormiu. Ficou na sala, olhando o quadro da vó Dora. De madrugada, ela escreveu um bilhete no espelho do banheiro. Tentar, de novo.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "bilhete"
+   ]
+  },
+  {
+   "fala": "O bilhete dizia: hoje, nada de compra por impulso. Hoje, cinco reais no pote. Só cinco. Se der, amanhã mais cinco.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "HOJE",
+      "valor": "R$ 5 NO POTE",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 64
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cinco reais"
+   ]
+  },
+  {
+   "fala": "Foi o dia mais difícil da vida dela. Ela guardou os cinco reais. Aqueles cinco reais pareciam pesar dez quilos.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pesar"
+   ]
+  },
+  {
+   "fala": "Dia cento e oitenta. Pai, onze mil novecentos e noventa e dois reais. Mãe, trezentos e vinte e oito reais. A mãe guardava um dia, escorregava no outro. O painel ainda caía. Faltava firmeza.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 180",
+      "valor": "R$ 11.992",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "chave"
+   ]
+  },
+  {
+   "fala": "Esse é o ponto que quase ninguém conta. Mudar de direção exige repetição. Tentar um dia não basta: tem que ser todo dia.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "parar de cair"
+   ]
+  },
+  {
+   "fala": "Dia duzentos. Pai, catorze mil seiscentos e trinta e dois reais. Mãe, duzentos e sessenta e oito reais. A diferença: quatorze mil trezentos e sessenta e quatro reais.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 200",
+      "valor": "R$ 14.632",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "duzentos"
+   ]
+  },
+  {
+   "fala": "Mas naquele dia, a mãe cravou a decisão de vez. E o painel mostrou algo novo. A barra dela, que só descia, finalmente virou. Pra cima. Devagar. Um por cento.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "MÃE",
+      "valor": "VIROU PRA CIMA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 64
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "virou"
+   ]
+  },
+  {
+   "fala": "O Nico gritou na praça: ela virou, ela virou! O Lucas jogou o boné pro alto. E o boné ficou preso na árvore, mas ninguém ligou.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 720,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "virou"
+   ]
+  },
+  {
+   "fala": "Daí em diante, a mãe virou a pessoa mais disciplinada da casa. Marcava cada centavo, trocava marca de feijão, pesquisava preço de tudo.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "disciplinada"
+   ]
+  },
+  {
+   "fala": "Só que aqui está o duro. Subir um por cento por dia, a partir de duzentos e sessenta e oito reais, leva meses pra mostrar resultado.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "meses"
+   ]
+  },
+  {
+   "fala": "Dia duzentos e cinquenta. Pai, vinte e quatro mil e sessenta e quatro reais. Mãe, quatrocentos e quarenta e um reais. A mãe estava em pé de novo. Mas o pai já estava no décimo andar.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 250",
+      "valor": "R$ 24.064",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "décimo andar"
+   ]
+  },
+  {
+   "fala": "E aqui acontece algo lindo. Em vez de ter inveja, o pai ensinou. Ele sentou com ela e mostrou o caderno dele, página por página.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "ensinou"
+   ]
+  },
+  {
+   "fala": "A lição do pai foi só uma: não precisa ser grande. Precisa ser todo dia. Mesmo cinco reais. Mesmo quando você está cansado.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "todo dia"
+   ]
+  },
+  {
+   "fala": "Dia duzentos e setenta. O salário do pai passou de vinte e nove mil. Ele comprou um forno novo pra mãe fazer pão. E ela chorou de alegria.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "forno"
+   ]
+  },
+  {
+   "fala": "Dia trezentos. Pai, trinta e nove mil quinhentos e setenta e sete reais. Mãe, setecentos e vinte e cinco reais. O pai ficou olhando o painel e falou: eu comecei com cinco reais e uma preguiça enorme.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 300",
+      "valor": "R$ 39.577",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "preguiça"
+   ]
+  },
+  {
+   "fala": "O Clube do Um por Cento chegou a cento e doze alunos. A diretora deu uma sala pra eles. A sala ganhou um cofre de papelão gigante.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cofre"
+   ]
+  },
+  {
+   "fala": "O Lucas virou tesoureiro. E o Nico virou presidente. Na primeira reunião, eles aprovaram uma regra: todo mundo guarda, ninguém julga.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "regra"
+   ]
+  },
+  {
+   "fala": "Os alunos criaram uma tabelinha. Cada um colava uma estrelinha por dia guardado. Quem completava trinta estrelinhas, ganhava um pão de queijo.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "estrelinha"
+   ]
+  },
+  {
+   "fala": "Dia trezentos e trinta. O pai chegou a cinquenta e três mil trezentos e quarenta e quatro reais. A mãe, novecentos e setenta e sete reais. Um salário que pagava a casa inteira, o curso da vó e ainda sobrava.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 330",
+      "valor": "R$ 53.344",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "casa inteira"
+   ]
+  },
+  {
+   "fala": "No ano passado, a casa do Nico vivia apertada. Hoje, sobra. E o que sobra não vira festa: vira ainda mais um por cento no dia seguinte.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sobra"
+   ]
+  },
+  {
+   "fala": "E chegamos ao dia trezentos e sessenta e cinco. Um ano. Pai, setenta e cinco mil quinhentos e sessenta e sete reais. Mãe, mil trezentos e oitenta e quatro reais. Na mesma casa, na mesma mesa, com o mesmo cardápio.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 365",
+      "valor": "R$ 75.567",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 60
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "um ano"
+   ]
+  },
+  {
+   "fala": "Se a mãe tivesse mantido o ritmo de gastar, hoje ela teria cinquenta e um reais. Cinquenta e um. Esse é o número que o painel guardou como alerta.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SE NÃO MUDASSE",
+      "valor": "R$ 51",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cinquenta e um"
+   ]
+  },
+  {
+   "fala": "Mas ela mudou. E isso é o que mais importa nessa história. Você não precisa começar no dia um. Pode começar no dia duzentos.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dia duzentos"
+   ]
+  },
+  {
+   "fala": "O ponto é que cada dia que você espera, o um por cento vira outro número. Um dia a menos de subida. Um dia a mais de queda.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "um dia a menos"
+   ]
+  },
+  {
+   "fala": "Nenhum desses salários foi mágica. Foi uma regra simples, repetida mais de trezentas vezes. Um pouquinho por dia, sem pressa e sem drama.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "regra simples"
+   ]
+  },
+  {
+   "fala": "O que muda uma vida não é a decisão grande, que acontece uma vez. É a decisão pequena, que acontece todo santo dia.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pequena"
+   ]
+  },
+  {
+   "fala": "Essa é a ideia por trás dos juros compostos. Eles funcionam pra cima e pra baixo. E o tempo é o ingrediente que decide o lado.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "JUROS COMPOSTOS",
+      "valor": "PRA CIMA OU PRA BAIXO",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 48
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "juros compostos"
+   ]
+  },
+  {
+   "fala": "Lição um: comece pequeno. Cinco reais já é um começo de verdade. Lição dois: faça todo dia, mesmo sem vontade.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "comece pequeno"
+   ]
+  },
+  {
+   "fala": "Lição três: se escorregou, não se castigue. Vire a chave hoje. Quem vira a chave cedo sofre menos do que quem vira tarde.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "vire a chave"
+   ]
+  },
+  {
+   "fala": "Lição quatro: ensine alguém. O pai ensinou a mãe, o Nico ensinou a turma, e a turma já ensinou os pais. Dinheiro bom se espalha.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "ensine"
+   ]
+  },
+  {
+   "fala": "O Nico guardou o caderno na gaveta, junto com o primeiro cartaz que a Dona Cida deu pra ele. Às vezes ele relê. E sempre aprende algo novo.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "caderno"
+   ]
+  },
+  {
+   "fala": "Agora me conta: se o seu salário subisse um por cento por dia, você guardaria cinco reais por dia ou gastaria tudo igual a mãe do Nico?",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cinco reais"
+   ]
+  },
+  {
+   "fala": "Comenta aqui embaixo a sua resposta. E manda esse vídeo pra quem gasta tudo no mesmo dia que recebe. A gente também já foi essa pessoa.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "comenta"
+   ]
+  },
+  {
+   "fala": "Valores ilustrativos: nenhum salário sobe um por cento por dia, e isso não é recomendação financeira. Mas a lição do hábito pequeno vale ouro. Até o próximo Grana com Nico!",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "hábito"
+   ]
+  }
+ ],
+ "variante": {
+  "gancho": "e-se",
+  "premissa": "dinheiro",
+  "cta": "pergunta",
+  "tom": "engracado"
+ },
+ "thumb": {
+  "curta": "+1% POR DIA?",
+  "selo": "GRANA COM NICO",
+  "linhas": [
+   "R$ 2.000 SOBE",
+   "*1% POR DIA*",
+   "= R$ 75 MIL"
+  ],
+  "palco": [
+   {
+    "el": "nico",
+    "x": 420,
+    "pose": "surpreso",
+    "luz": true
+   },
+   {
+    "el": "placa",
+    "x": 840,
+    "y": 360,
+    "rotulo": "DIA 365",
+    "valor": "R$ 75.567",
+    "cor": "ouro",
+    "w": 520,
+    "h": 170,
+    "tam": 70
+   }
+  ]
+ },
+ "textos": {
+  "youtube_titulo": "E se seu salário subisse 1% por DIA?",
+  "descricao": "Na cidade do Nico, quem guarda um pouquinho hoje ganha um por cento a mais amanhã, e quem gasta tudo perde um por cento. O pai começou com dois mil reais e guardou cinco reais por dia. A mãe gastou tudo. Dia a dia, os números mostram o poder dos juros compostos e dos hábitos pequenos, pra cima e pra baixo, até o dia em que a mãe vira a chave.\n\nValores ilustrativos, não é recomendação financeira. Nenhum salário muda um por cento por dia: a lição é sobre hábito, tempo e juros compostos.\n\nComenta: você guardaria cinco reais por dia?",
+  "tags": [
+   "e se",
+   "e se você",
+   "salário",
+   "juros compostos",
+   "educação financeira",
+   "grana com nico",
+   "hábito financeiro",
+   "guardar dinheiro",
+   "dinheiro"
+  ]
+ }
+}

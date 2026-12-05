@@ -1,0 +1,267 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "R$ 2.000 viraram R$ 75 mil só com 1% por dia",
+ "gancho": "R$ 2 MIL VIRAM R$ 75 MIL",
+ "velocidade": 1.18,
+ "formatos": [
+  "9x16"
+ ],
+ "trechos": [
+  {
+   "fala": "Eu tinha dois mil reais de salário. No dia trezentos e sessenta e cinco, setenta e cinco mil quinhentos e sessenta e sete reais. Só com um por cento por dia.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 365",
+      "valor": "R$ 75.567",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 60
+     }
+    ],
+    "texto": {
+     "pre": "E se…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "um por cento"
+   ]
+  },
+  {
+   "fala": "Na minha cidade, quem guarda um pouco hoje ganha um por cento a mais amanhã. Quem gasta tudo, perde um por cento.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "GUARDOU ",
+      "valor": "",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     },
+     {
+      "el": "1%",
+      "x": 720,
+      "pose": "GASTOU TUDO -1%",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "um por cento"
+   ]
+  },
+  {
+   "fala": "Meu pai guardava cinco reais por dia. Minha mãe dizia: isso é migalha. Vida curta.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "pensa",
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "migalha"
+   ]
+  },
+  {
+   "fala": "Dia dez. Pai, dois mil duzentos e nove. Mãe, mil oitocentos e nove. Ninguém ligou. Quatrocentos reais de diferença.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 10",
+      "valor": "R$ 2.209",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "diferença"
+   ]
+  },
+  {
+   "fala": "Dia cem. Pai, cinco mil quatrocentos e dez. Mãe, setecentos e trinta e dois. A cidade parou pra olhar o painel.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 100",
+      "valor": "R$ 5.410",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 84
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cidade"
+   ]
+  },
+  {
+   "fala": "Dia duzentos. Meu pai, catorze mil seiscentos e trinta e dois. Minha mãe, duzentos e sessenta e oito. Foi aí que ela virou a chave.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 200",
+      "valor": "R$ 14.632",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "chave"
+   ]
+  },
+  {
+   "fala": "Se ela não virasse, no fim do ano teria cinquenta e um reais. Cinquenta e um.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SE NÃO MUDASSE",
+      "valor": "R$ 51",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cinquenta e um"
+   ]
+  },
+  {
+   "fala": "O vídeo completo está no canal. E você, guardaria cinco reais por dia?",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cinco reais"
+   ]
+  }
+ ],
+ "variante": {
+  "gancho": "e-se",
+  "premissa": "dinheiro",
+  "cta": "pergunta",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "R$ 2.000 viraram R$ 75 mil só com 1% por dia 💸 #shorts",
+  "youtube_titulo": "R$ 2.000 viraram R$ 75 mil só com 1% por dia",
+  "tiktok": "R$ 2.000 viraram R$ 75 mil só com 1% por dia 💸 #ese #dinheiro #educacaofinanceira #juroscompostos #salario",
+  "descricao": "Dia 100: R$ 5.410. Dia 365: R$ 75.567. O segredo: guardar R$ 5 por dia.\n\nValores ilustrativos, não é recomendação financeira.\n\nO vídeo completo está no canal: E se seu salário subisse 1% por DIA?",
+  "tags": [
+   "e se",
+   "e se você",
+   "salário",
+   "juros compostos",
+   "educação financeira",
+   "grana com nico",
+   "dinheiro",
+   "hábito"
+  ]
+ }
+}

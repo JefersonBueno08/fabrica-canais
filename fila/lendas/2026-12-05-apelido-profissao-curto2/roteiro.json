@@ -1,0 +1,192 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Meu cachorro virou delegado e prendeu meu pai",
+ "gancho": "CACHORRO DELEGADO",
+ "serie": "apelido-profissao",
+ "episodio": 2,
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, o apelido vira trabalho. E o Seu Joaquim gritou: sai, Pipoca Delegado!",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Pipoca Delegado"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Meu cachorro ganhou um quepe e um distintivo de lata. E começou a falar.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "distintivo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele disse: documentos, por favor! O Seu Joaquim quase engoliu o chapéu.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "documentos"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Prendeu o Seu Joaquim, por perturbar o sossego. A cadeia era uma caixa de papelão.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "caixa de papelão"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Prendeu o padeiro, por vender pão frio. E prendeu o meu pai, por causar chuva sem autorização.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "chuva"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe, a juíza, teve que julgar o próprio marido. Ela falou: absolvido, se falar baixinho.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "absolvido"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele cumpriu por dezoito minutos. Choveu de novo na hora do almoço. E a vó Zefa guardou um cartãozinho.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "cartãozinho"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O vídeo completo está no canal. E você, que profissão o seu cachorro teria?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "cachorro"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "variante": {
+  "gancho": "na-minha-cidade",
+  "premissa": "outra",
+  "cta": "pergunta",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "Meu cachorro virou delegado e prendeu meu pai 😂 #shorts",
+  "youtube_titulo": "Meu cachorro virou delegado e prendeu meu pai",
+  "tiktok": "Meu cachorro virou delegado e prendeu meu pai 😂 #naminhacidade #novela #apelido #lendas",
+  "descricao": "Episódio 2: o Pipoca ganhou quepe e distintivo, prendeu o vizinho, o padeiro e o meu pai. A mãe, a juíza, teve que julgar o marido.\n\nO vídeo completo está no canal: E se seu APELIDO virasse sua profissão?",
+  "tags": [
+   "na minha cidade",
+   "novela",
+   "apelido",
+   "e se",
+   "lendas do brasil",
+   "humor"
+  ]
+ }
+}

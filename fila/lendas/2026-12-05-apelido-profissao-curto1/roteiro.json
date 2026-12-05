@@ -1,0 +1,181 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Na minha cidade, o apelido vira o seu trabalho",
+ "gancho": "APELIDO VIRA TRABALHO",
+ "serie": "apelido-profissao",
+ "episodio": 1,
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, o apelido que a vizinhança te dá na segunda vira o seu trabalho a semana inteira.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "apelido"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Gritaram Tião Pé-de-Vento. Eu virei carteiro. Entreguei quatrocentas cartas antes do café.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "carteiro"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Gritaram pro meu pai: Seu Trovão! Quando ele fala, chove. Quando ele ri, chove mais forte.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "chove"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Gritaram pra minha mãe: Dona Paciência! Ela virou juíza, de avental e colher de pau.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "juíza"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Meu irmão virou barbeiro. Cortou o cabelo do cavalo, de duas ovelhas e de um cacto.",
+   "cena": {
+    "tipo": "tesoura"
+   },
+   "destaques": [
+    "barbeiro"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Só a minha vó Zefa nunca teve apelido. Em sessenta anos, nem um. Ninguém sabe por quê.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "vó Zefa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Amanhã é terça. E o Pipoca latiu pro Seu Joaquim. O que será que vai acontecer?",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "terça"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Segue pra ver o episódio dois. E comenta: que apelido você teria?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "comenta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "EPISÓDIO 2",
+  "sub": "segue o canal"
+ },
+ "variante": {
+  "gancho": "na-minha-cidade",
+  "premissa": "outra",
+  "cta": "parte-2",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, o apelido vira o seu trabalho 😂 #shorts",
+  "youtube_titulo": "Na minha cidade, o apelido vira o seu trabalho",
+  "tiktok": "Na minha cidade, o apelido vira o seu trabalho 😂 #naminhacidade #novela #apelido #lendas",
+  "descricao": "Episódio 1: o Tião virou carteiro, o pai virou trovão, a mãe virou juíza e o Dudu virou barbeiro. A vó Zefa nunca teve apelido.\n\nO vídeo completo está no canal: E se seu APELIDO virasse sua profissão?",
+  "tags": [
+   "na minha cidade",
+   "novela",
+   "apelido",
+   "e se",
+   "lendas do brasil",
+   "humor"
+  ]
+ }
+}
