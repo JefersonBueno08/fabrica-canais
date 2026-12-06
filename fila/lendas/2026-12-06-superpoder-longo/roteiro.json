@@ -1,0 +1,1464 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "E se você acordasse com um SUPER-PODER diferente todo dia?",
+ "gancho": "UM PODER POR DIA",
+ "serie": "superpoder-do-dia",
+ "episodio": 3,
+ "velocidade": 0.9,
+ "formatos": [
+  "16x9"
+ ],
+ "pausa": 0.55,
+ "sem_elevenlabs": false,
+ "coracao": [
+  380,
+  560
+ ],
+ "trechos": [
+  {
+   "fala": "Meu pai acordou, abraçou a minha mãe de bom dia, e a gente precisou chamar o bombeiro pra desgrudar os dois.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "bombeiro"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele tinha acordado com superforça. E ninguém avisou pro abraço.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "superforça"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E se você acordasse todo dia com um super-poder diferente?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "super-poder"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Parece sonho de criança. Mas na cidade do Tião, isso é só uma segunda-feira.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "segunda-feira"
+   ]
+  },
+  {
+   "fala": "Na minha cidade, a cada dia que passa você acorda com um super-poder diferente.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "cada dia"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Ninguém escolhe. Ninguém sabe qual vem. Você abre o olho, e o poder já está lá, quentinho, como pão saindo do forno.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "ninguém escolhe"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O poder dura até a meia-noite. Quando o relógio da igreja bate doze, ele some. E no dia seguinte vem outro, novinho.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "meia-noite"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Por isso todo mundo na cidade dorme com a janela aberta. Dizem que o poder do dia entra pela janela, de madrugada.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "janela"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "A minha família faz o que pode. Tem o meu pai, que acorda sempre mexendo em tudo. Tem a minha mãe, que só quer paz.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "meu pai"
+   ]
+  },
+  {
+   "fala": "Tem o Dudu, meu irmão de seis anos, que acorda com o poder e já sai experimentando em quem estiver na frente.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "sorrindo"
+    }
+   },
+   "destaques": [
+    "Dudu"
+   ]
+  },
+  {
+   "fala": "Tem o cachorro, o Pipoca, que também ganha poder todo dia. Mas ele só usa pra roubar linguiça.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "Pipoca"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E tem a vó Zefa. A única de toda a cidade que nunca ganhou um poder. Nem um dia. Em setenta e dois anos.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "vó Zefa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Pra entender direitinho, vamos voltar pra segunda-feira. Seis da manhã. O dia do abraço apertado.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "segunda-feira"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O meu pai foi o primeiro a descobrir. Levantou da cama, encostou na porta do guarda-roupa, e a porta saiu inteira na mão dele.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "porta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele olhou pra porta, olhou pra mão, e riu como um menino. Eu tenho superforça! E saiu pela casa carregando o que via.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "superforça"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Carregou a geladeira. Carregou o sofá. Carregou o Pipoca, que latiu constrangido, de cabeça pra baixo, no alto do braço dele.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "geladeira"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi aí que ele viu a minha mãe fazendo café e deu aquele abraço de bom dia. Estalou tudo. Inclusive o café.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "abraço"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O bombeiro chegou rindo. Falou: já é a terceira vez este ano. Ele passou meia hora desgrudando os dois, com um pé de cabra e muita paciência.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "bombeiro"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Terça-feira foi a vez do Dudu. Ele acordou flutuando a dois palmos do chão, de pijama, de braços abertos, feliz da vida.",
+   "cena": {
+    "tipo": "forro"
+   },
+   "destaques": [
+    "flutuando"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Só que ele não sabia descer. Passou a manhã inteira boiando pela casa, esbarrando no lustre e pedindo pra alguém trazer o café da manhã no ar.",
+   "cena": {
+    "tipo": "forro",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "boiando"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A minha mãe amarrou uma linha de pipa no pé dele, e levou o Dudu pro mercado como se fosse um balão de festa.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "balão"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele adorou. Ele acenava pra todo mundo e gritava: eu sou o balão do Dudu! E a cidade inteira acenava de volta.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "balão do Dudu"
+   ]
+  },
+  {
+   "fala": "Quarta-feira, quem acordou foi a minha mãe. Ela acordou invisível. E ficou muda de alegria, porque ela sempre quis um minuto de silêncio.",
+   "cena": {
+    "tipo": "mae",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "invisível"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Pra gente não esbarrar nela, ela pendurou um sininho no pescoço. E passou o dia inteiro cozinhando sem ninguém reparar.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "sininho"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O meu pai, que ainda estava se acostumando, pisou numa coisa mole no meio da sala. Era o pé dela. E ela soltou um grito que ninguém viu.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "pé"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quinta-feira, o poder foi pra mim. Eu acordei ouvindo o pensamento de todo mundo. Todo mundo. Ao mesmo tempo. Foi a pior manhã da minha vida.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "pensamento"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O meu pai pensava que a minha mãe roncava. A minha mãe pensava que o meu pai roncava. Os dois estavam certos, e o Dudu roncava mais.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "roncava"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E o Pipoca pensava uma palavra só, a manhã inteira, em letras gigantes: linguiça. Linguiça. Linguiça. Linguiça.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "linguiça"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Fui pra escola. Na sala, a professora pensava na lista de compras. O colega do lado pensava numa menina. E eu fiquei vermelho até a orelha.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "escola"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Mas teve uma coisa que eu ouvi e que nunca esqueci. A minha mãe, no meio da cozinha, pensando bem baixinho: eu estou cansada.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "cansada"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu fiquei calado. Cheguei perto e a abracei por trás, sem falar nada. Ela chorou um pouquinho. Foi o nosso segredo.",
+   "cena": {
+    "tipo": "mae",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "segredo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Sexta-feira, quem acordou foi o Dudu, de novo. Ele acordou com supervelocidade. E correu a cidade inteira antes de eu abrir o olho.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "supervelocidade"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Deu a volta na praça, passou pelo posto, pela padaria, pela igreja, e voltou pra casa. Quando eu levantei, ele já estava com sono.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "voltou"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele correu tão rápido que chegou antes de sair. Eu vi o Dudu sentado na mesa antes de ele levantar da cama. Isso é bagunça de tempo.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "bagunça de tempo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No sábado, o meu pai acordou com um poder estranho: voltar um minuto no tempo. Só um minuto. Mas ele errou no primeiro café.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "um minuto"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Derramou o café. Voltou. Derramou o café de novo. Voltou. A xícara dele já estava nervosa. Ele derramou onze vezes, só porque estava distraído.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "onze vezes"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas aí a minha mãe tropeçou no degrau da porta. E ele voltou o minuto. E ela não caiu. Naquele dia, ele usou o poder sem derramar nada.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "degrau"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No domingo, ninguém acordou com nada. Tinha poder, mas ninguém sabia qual. Os poderes de domingo são de um jeito só: aparecem na hora que você precisa.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "domingo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Foi quando o Pipoca engasgou com um osso. Meu pai ficou nervoso e tentou ajudar. E, de repente, sem querer, ele ficou do tamanho de uma casa.",
+   "cena": {
+    "tipo": "tiaoCampo"
+   },
+   "destaques": [
+    "tamanho de uma casa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Com uma mão só ele tirou o osso. Com a outra, segurou a minha mãe pra ela não cair de susto. E depois voltou ao tamanho dele.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "osso"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A gente achava que era sorte. Naquela semana, quase todo poder tinha chegado na hora certa. Mas ninguém na casa tinha reparado nisso ainda.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "hora certa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Só a vó Zefa reparou. Ela observava tudo de longe, na sua cadeira de balanço, com um caderninho no colo e uma caneta atrás da orelha.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "caderninho"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Toda noite, antes da meia-noite, ela anotava uma linha. Eu perguntei: vó, o que a senhora escreve? Ela respondeu: o que a vida me pede.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "o que a vida me pede"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na segunda semana, os poderes ficaram mais fortes. Parece que eles aprenderam a gente. Ou será que a gente é que tinha aprendido a eles?",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "segunda semana"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Na segunda-feira, meu pai acordou com o poder de fazer todo mundo falar a verdade. Todo mundo que estivesse a dez metros dele.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "verdade"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O padeiro confessou que misturava farinha de ontem. A vizinha confessou que torcia pro time errado. E o prefeito disse: eu nunca li a lei.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "confessou"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O meu pai, coitado, também ficou no raio. E ele confessou, no meio do almoço, que sempre comia o último pão de queijo escondido.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "pão de queijo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe cruzou os braços. Eu sabia! Ela falou. O Dudu levantou a mão: e eu, que escondi um sapo no armário da vovó? Foi o maior alívio da casa.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "sapo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na terça, o poder do Dudu foi cuspir bolhas de sabão do tamanho de uma sala. Ele soprou, soprou, e a gente passou o dia dentro de uma bolha.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "sorrindo"
+    }
+   },
+   "destaques": [
+    "bolhas"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Dentro da bolha, ninguém brigava. Tudo ficava mole, quietinho e brilhante. A minha mãe encostou a cabeça no meu ombro e dormiu em dez segundos.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "bolha"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na quarta, a minha mãe acordou com um poder que ninguém esperava: fazer a comida que a pessoa mais sentia saudade. Só de olhar.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "saudade"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O padeiro chorou ao provar o bolo da mãe dele, que já tinha ido embora faz quinze anos. A cidade fez fila na nossa porta.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "fila"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na quinta, eu acordei com um poder que eu quis esconder. Eu virava invisível pra todo mundo, menos pra uma pessoa. A que eu mais queria ver.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "esconder"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Passei o dia seguindo a minha vó. Ela me via, mas ninguém mais. Eu falei: vó, o que a senhora escreve? Ela me mostrou a página.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "me mostrou a página"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Lá estava a segunda-feira inteira. O poder do meu pai: superforça. E, ao lado, um bilhete dela: a porta emperrada da vó Dica. Ele precisa.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "bilhete"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Terça. O poder do Dudu: flutuar. Ao lado: o gato da vizinha, preso no telhado. Ele precisa subir. Eu fiquei sem ar.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "gato"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O gato! No fim da tarde, o Dudu tinha voado até o telhado da dona Nena e trazido o gatinho no colo. Ninguém ligou os pontos.",
+   "cena": {
+    "tipo": "telhado"
+   },
+   "destaques": [
+    "telhado"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quarta. Minha mãe invisível. Ao lado: o bolo de aniversário do Dudu, que ela precisava esconder. Ela precisava sumir pra fazer surpresa.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "surpresa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quinta. Eu ouvindo o pensamento de todo mundo. Ao lado: minha mãe cansada. Eu precisava saber. E eu abracei, e ela chorou, e a gente se entendeu.",
+   "cena": {
+    "tipo": "mao",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "precisava saber"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi aí que eu entendi. O poder do dia não é sorteado. Ele vem pra quem precisa dele. Todo dia, sempre, no lugar certo.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "não é sorteado"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu quase caí da cadeira. Vó, por que a senhora anota tudo isso? E ela respondeu: pra eu saber quando alguém ainda não se deu conta.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "não se deu conta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas então eu fiz a pergunta mais difícil: vó, e o seu poder? A senhora nunca teve um. Nem um dia. Por quê? Ela fechou o caderno devagar.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "e o seu poder?"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela sorriu um sorriso muito antigo e falou: eu nunca precisei. Tudo o que eu precisava, vocês me davam. O poder vai pra quem tem falta.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "falta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu engoli seco. Setenta e dois anos sem poder nenhum. Ela passou setenta e dois anos sem precisar de nada, porque a família era o poder dela.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "setenta e dois anos"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite, o relógio da igreja bateu doze vezes, e a gente ficou ouvindo, deitado em fila, na sala. Cada badalada tirava um poder.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "doze vezes"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na manhã seguinte, o Pipoca não acordou. Ele estava deitado, de olho aberto, parado, sem se mexer. Um cachorro que nunca ficou quieto.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "Pipoca"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O meu pai tentou acordar. A minha mãe tentou acordar. O Dudu chorou. Eu pensei: tinha que ser o poder do Pipoca. Qual poder pode ser esse?",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "qual poder"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A vó Zefa abriu o caderno. A página de hoje só tinha um nome: Pipoca. E, embaixo, uma palavra grande: dormir. Ele precisava descansar.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "dormir"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O poder dele era dormir. Sem sonho, sem linguiça, sem nada. Ele estava velhinho, o nosso Pipoca. E o poder de hoje era o descanso dele.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "descanso"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A gente sentou em volta dele o dia inteiro. Todo mundo quieto. Sem poder nenhum, só com o olho um no outro. Foi o dia mais bonito do ano.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "mais bonito"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Meu pai fez um café sem derramar. Minha mãe fez um bolo de saudade. O Dudu soprou uma bolha minúscula, só pra gente ver.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "bolha minúscula"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "De noite, o Pipoca abriu um olho. Olhou pra mim. Abanou o rabo duas vezes. E voltou a dormir. Estava tudo bem.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "abanou o rabo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O relógio bateu doze. E eu fiquei acordado esperando o poder da manhã seguinte. Será que o dia ia me conhecer melhor que eu mesmo?",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "poder da manhã"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Hoje a vó Zefa chegou perto da minha cama e sentou na beirada. Ela disse: Tião, agora você sabe. Mas tem uma coisa que eu nunca contei.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "uma coisa que eu nunca contei"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela abriu a última página. Estava em branco, só com um nome no topo, escrito a lápis, bem fraquinho: Tião. E uma data. A data de amanhã.",
+   "cena": {
+    "tipo": "mao",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "data de amanhã"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E se o poder de amanhã for o que eu mais precisar, e não o que eu quero? Eu fiquei o resto da noite pensando no que me falta.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "me falta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Falta a minha mãe descansar. Falta o meu pai acalmar. Falta o Dudu crescer devagar. E falta o Pipoca ficar com a gente mais um tempinho.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "falta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quando eu abri o olho, na manhã seguinte, a casa estava toda quietinha. E eu senti uma coisa diferente dentro do peito, bem quentinha.",
+   "cena": {
+    "tipo": "camaCima",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "quentinha"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Era um poder novo. Ainda não sei qual. Mas a vó Zefa me olhou pela porta, com o caderno no colo, e piscou um olho só.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "piscou"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E é por isso que, na minha cidade, ninguém reclama quando o dia acorda estranho. Todo poder chega na hora que você precisa.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "hora que você precisa"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Se você acordasse com um super-poder diferente todo dia, qual você queria hoje? E qual você realmente precisa?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "qual você precisa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Comenta aqui embaixo. A resposta da vó Zefa é sempre a mesma: precisa quem sente falta. E a sua, qual é?",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "comenta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E amanhã, no próximo episódio, eu conto qual foi o meu poder. Se inscreve no canal pra não perder. Até a próxima, gente.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "próximo episódio"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "SEU PODER?",
+  "sub": "comenta qual você precisa"
+ },
+ "variante": {
+  "gancho": "e-se",
+  "premissa": "outra",
+  "cta": "comenta",
+  "tom": "engracado"
+ },
+ "thumb": {
+  "cena": "tiaoThumb",
+  "o": {},
+  "curta": "UM PODER POR DIA",
+  "linhas": [
+   "ACORDOU COM",
+   "*SUPER-PODER*",
+   "NOVO TODO DIA"
+  ],
+  "selo": "LENDAS DO BRASIL"
+ },
+ "textos": {
+  "youtube_titulo": "E se você acordasse com um SUPER-PODER diferente todo dia?",
+  "descricao": "Na cidade do Tião, a cada dia que passa você acorda com um super-poder diferente. O pai ganha superforça e abraça a mãe com força demais, o Dudu flutua, a mãe fica invisível, o Tião ouve o pensamento de todo mundo e até o cachorro Pipoca ganha o dele. Só a vó Zefa nunca ganhou um poder, e guarda um caderninho com um segredo: o poder do dia não é sorteado, ele chega pra quem precisa. Episódio 3 da novela do super-poder do dia, com os shorts dos episódios 1 e 2.\n\nComenta: qual poder você precisa hoje?",
+  "tags": [
+   "e se",
+   "e se você",
+   "super-poder",
+   "novela",
+   "humor",
+   "lendas do brasil",
+   "na minha cidade",
+   "família",
+   "vó"
+  ]
+ }
+}

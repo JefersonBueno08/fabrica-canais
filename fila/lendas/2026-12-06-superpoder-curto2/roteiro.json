@@ -1,0 +1,185 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Ouvi o pensamento da minha mãe e chorei",
+ "gancho": "OUVI O PENSAMENTO",
+ "serie": "superpoder-do-dia",
+ "episodio": 2,
+ "velocidade": 1.05,
+ "formatos": [
+  "9x16"
+ ],
+ "coracao": [
+  40,
+  62
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, todo dia a gente acorda com um super-poder. Ontem eu li a mente de todo mundo.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "mente"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Descobri que meu pai acha que minha mãe ronca. Minha mãe acha que meu pai ronca. Os dois estão certos.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "ronca"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas ouvi uma coisa que doeu: minha mãe, bem baixinho, pensando: eu estou cansada.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "cansada"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu cheguei por trás e abracei ela sem falar nada. Ela chorou um pouquinho. Foi o nosso segredo.",
+   "cena": {
+    "tipo": "mae",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "abracei"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Aí a vó Zefa me mostrou o caderninho dela. Na quinta, estava escrito: o poder do Tião. E, ao lado, uma palavra.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "caderninho"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A palavra era: precisa. O poder não é sorteado. Ele vem pra quem precisa. Eu precisava ouvir a minha mãe.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "precisa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E então eu perguntei: vó, e o seu poder? Ela sorriu e fechou o caderno. O que ela respondeu, está no vídeo completo.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "e o seu poder"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O vídeo completo está no canal. E você, qual poder precisa hoje?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "canal"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "variante": {
+  "gancho": "na-minha-cidade",
+  "premissa": "outra",
+  "cta": "parte-2",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "Ouvi o pensamento da minha mãe e chorei 😂 #shorts",
+  "youtube_titulo": "Ouvi o pensamento da minha mãe e chorei",
+  "tiktok": "Ouvi o pensamento da minha mãe e chorei 😂 #naminhacidade #novela #superpoder #lendas",
+  "descricao": "Episódio 2: o Tião leu a mente de todo mundo e descobriu o que a mãe escondia. E o caderninho da vó Zefa explica tudo.\n\nO vídeo completo está no canal: E se você acordasse com um SUPER-PODER diferente todo dia?",
+  "tags": [
+   "na minha cidade",
+   "novela",
+   "super-poder",
+   "e se",
+   "lendas do brasil",
+   "humor",
+   "família"
+  ]
+ }
+}

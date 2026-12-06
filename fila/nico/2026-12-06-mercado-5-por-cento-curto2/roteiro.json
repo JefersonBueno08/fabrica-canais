@@ -1,0 +1,265 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "Minha mãe guardou R$ 2.000 no colchão e perdeu tudo",
+ "gancho": "COLCHÃO OU POTE?",
+ "velocidade": 1.18,
+ "formatos": [
+  "9x16"
+ ],
+ "trechos": [
+  {
+   "fala": "Na minha cidade, minha mãe guardou dois mil reais debaixo do colchão. No dia sessenta, eles compravam cento e sete pães.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "COLCHÃO DIA 60",
+      "valor": "107 PÃES",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 60
+     }
+    ],
+    "texto": {
+     "pre": "Na minha cidade…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "colchão"
+   ]
+  },
+  {
+   "fala": "No primeiro dia, eram dois mil pães. Mas o preço de tudo sobe cinco por cento por dia. E o pão foi de um real pra dezoito.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 60",
+      "valor": "PÃO R$ 18,68",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dezoito"
+   ]
+  },
+  {
+   "fala": "Minha mãe não sabia disso. Ela achava que dinheiro guardado era dinheiro seguro. Foi o susto da vida dela.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "susto"
+   ]
+  },
+  {
+   "fala": "Meu pai foi ao banco da Dona Cida. Lá tem um pote que rende cinco por cento por dia. Acompanha o preço.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "pensa",
+      "s": 0.8
+     },
+     {
+      "el": "tia",
+      "x": 720,
+      "pose": "aponta",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pote"
+   ]
+  },
+  {
+   "fala": "Ele pôs os dois mil dele no pote. No dia sessenta, o pote comprava os mesmos dois mil pães do primeiro dia.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POTE DIA 60",
+      "valor": "2.000 PÃES",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mil pães"
+   ]
+  },
+  {
+   "fala": "Minha mãe olhou pro quadro do Nico, aqui, em casa. De um lado, o colchão encolhendo. Do outro, o pote parado em pé.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "aponta",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "quadro"
+   ]
+  },
+  {
+   "fala": "No dia sessenta e um, ela me chamou: Nico, me leva no banco? Foi a melhor coisa que ela já fez com o dinheiro.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "banco"
+   ]
+  },
+  {
+   "fala": "A segunda parte está no vídeo completo, aqui no canal. E você, onde guardaria o seu dinheiro?",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "onde"
+   ]
+  }
+ ],
+ "variante": {
+  "gancho": "na-minha-cidade",
+  "premissa": "dinheiro",
+  "cta": "parte-2",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "Minha mãe guardou R$ 2.000 no colchão e perdeu tudo 💸 #shorts",
+  "youtube_titulo": "Minha mãe guardou R$ 2.000 no colchão e perdeu tudo",
+  "tiktok": "Minha mãe guardou R$ 2.000 no colchão e perdeu tudo 💸 #ese #dinheiro #educacaofinanceira #inflacao #investir",
+  "descricao": "Na minha cidade, o preço sobe 5% por dia. Dinheiro parado compra cada vez menos. O pote rende o mesmo tanto.\n\nValores ilustrativos, não é recomendação financeira.\n\nO vídeo completo está no canal: E se o preço de tudo subisse 5% por DIA?",
+  "tags": [
+   "e se",
+   "e se você",
+   "inflação",
+   "poder de compra",
+   "educação financeira",
+   "grana com nico",
+   "dinheiro",
+   "investir"
+  ]
+ }
+}

@@ -1,0 +1,2511 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "E se o preço de tudo SUBISSE 5% por dia?",
+ "gancho": "UM PÃO A R$ 54 MILHÕES",
+ "velocidade": 1,
+ "formatos": [
+  "16x9"
+ ],
+ "sem_elevenlabs": false,
+ "trechos": [
+  {
+   "fala": "Dia trezentos e sessenta e cinco. Um pãozinho custava cinquenta e quatro milhões de reais. Isso mesmo. Um pão. Na cidade do Nico, em um ano.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PÃO NO DIA 365",
+      "valor": "R$ 54,2 MI",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 56
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pão"
+   ]
+  },
+  {
+   "fala": "E se o preço de tudo subisse cinco por cento por dia?",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PREÇO DE TUDO",
+      "valor": "",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     },
+     {
+      "el": "5% POR DIA",
+      "x": 720,
+      "pose": "ouro",
+      "s": 0.8
+     }
+    ],
+    "texto": {
+     "pre": "E se…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cinco por cento"
+   ]
+  },
+  {
+   "fala": "Cinco por cento. Parece pouco. É menos que uma gorjeta generosa. Num pão de um real, dá cinco centavos.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "pouco"
+   ]
+  },
+  {
+   "fala": "Mas o Nico descobriu do jeito mais caro que existe: cinco centavos hoje, mais cinco por cento em cima disso amanhã, e assim sem parar.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sem parar"
+   ]
+  },
+  {
+   "fala": "O Nico mora com o pai, a mãe e a vó Dora. O pai dirige entrega. A mãe costura. E a vó guarda as receitas e as contas da casa.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 260,
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 540,
+      "s": 0.8
+     },
+     {
+      "el": "vo",
+      "x": 820,
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "família"
+   ]
+  },
+  {
+   "fala": "O pai e a mãe tinham dois mil reais guardados cada um, pra emergência. Não era muito. Mas dava um sossego.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "RESERVA DE CADA UM",
+      "valor": "R$ 2.000",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dois mil"
+   ]
+  },
+  {
+   "fala": "Até que numa segunda-feira, a Dona Cida pregou um cartaz na porta do banco e do mercado ao mesmo tempo.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cartaz"
+   ]
+  },
+  {
+   "fala": "O cartaz dizia: a partir de hoje, o preço de tudo sobe cinco por cento por dia. Pão, arroz, tênis, tudo. Salário e mesada ficam iguais.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "TUDO SOBE",
+      "valor": "5% POR DIA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 64
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "tudo"
+   ]
+  },
+  {
+   "fala": "O Nico leu duas vezes. Depois olhou pra mãe e perguntou: mãe, isso é permitido? A mãe respondeu: filho, a Dona Cida é a lei.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "surpreso",
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 720,
+      "pose": "surpreso",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "lei"
+   ]
+  },
+  {
+   "fala": "A vó Dora serviu café e falou: calma, gente. Cinco por cento é pouquinho. E não sabia ainda do que estava falando.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pouquinho"
+   ]
+  },
+  {
+   "fala": "O pai fez uma pergunta que ninguém tinha feito: e o dinheiro que a gente guardou? Esse também sobe cinco por cento? A Dona Cida sorriu.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dinheiro guardado"
+   ]
+  },
+  {
+   "fala": "Ela disse: o dinheiro parado não sobe nada. Fica do jeitinho que está. Só que o que ele compra, esse sim, muda todo dia.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "parado"
+   ]
+  },
+  {
+   "fala": "O Nico pegou o caderno e anotou uma coisa só: quantos pães cabem em dois mil reais. Hoje, dois mil pães.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dois mil pães"
+   ]
+  },
+  {
+   "fala": "Dia um. O pão custava um real e cinco centavos. Quase nada. A mãe olhou pro pão, olhou pro caderno e falou: ah, é só um pouco. E comprou seis.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 1",
+      "valor": "PÃO R$ 1,05",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dia um"
+   ]
+  },
+  {
+   "fala": "Dia dois. um real e dez centavos. O pai ainda brincou: o pão está ficando chique. E pediu um café com leite, que também subiu.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 2",
+      "valor": "PÃO R$ 1,10",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "chique"
+   ]
+  },
+  {
+   "fala": "Dia três. um real e dezesseis centavos. Nada de mais. Em três dias, o preço subiu só dezesseis por cento. Ninguém falou nada.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 3",
+      "valor": "PÃO R$ 1,16",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dezesseis"
+   ]
+  },
+  {
+   "fala": "Dia sete. Uma semana. O pão custava um real e quarenta e um centavos. A cesta da semana, que era duzentos reais, foi pra duzentos e oitenta e um.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 7",
+      "valor": "PÃO R$ 1,41",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "semana"
+   ]
+  },
+  {
+   "fala": "E aqui está o primeiro truque do aumento de preço. Nas primeiras semanas, parece que nada aconteceu. Parece que é um susto de mentira.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "susto"
+   ]
+  },
+  {
+   "fala": "É como uma bola de neve no alto da montanha. Lá em cima, ela é do tamanho de uma bola de gude. Lá embaixo, ela derruba a casa.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "bola de neve"
+   ]
+  },
+  {
+   "fala": "Dia dez. O pão: um real e sessenta e três centavos. A cesta da semana: trezentos e vinte e seis reais. A mãe começou a reclamar com a sacola na mão.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 10",
+      "valor": "PÃO R$ 1,63",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dez"
+   ]
+  },
+  {
+   "fala": "O Lucas, melhor amigo do Nico, tinha uma barraquinha de limonada. Ele cobrava dois reais o copo. E aproveitou a regra a favor dele.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Lucas"
+   ]
+  },
+  {
+   "fala": "Ele subiu o preço da limonada cinco por cento por dia também. Vendeu bem até o dia vinte. Depois ninguém mais conseguia comprar.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "ninguém"
+   ]
+  },
+  {
+   "fala": "Dia quatorze. O pão passou de um real para um real e noventa e oito centavos. Quase o dobro de duas semanas atrás. A vó Dora derrubou o pano de prato.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 14",
+      "valor": "PÃO R$ 1,98",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "quase o dobro"
+   ]
+  },
+  {
+   "fala": "Repara no que aconteceu. Em catorze dias, o preço quase dobrou. Parece que o número é pequeno, mas o tempo faz ele crescer em cima dele mesmo.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "em cima dele mesmo"
+   ]
+  },
+  {
+   "fala": "Foi aí que a mãe teve uma ideia. Vamos guardar nosso dinheiro bem escondido. Debaixo do colchão. Aí ninguém mexe e ele não some.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "colchão"
+   ]
+  },
+  {
+   "fala": "O pai fez cara de dúvida. Ele lembrou da frase da Dona Cida: o dinheiro parado não sobe. E o preço sobe. Alguma coisa não fechava.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "não fechava"
+   ]
+  },
+  {
+   "fala": "Então ele foi ao banco e perguntou. A Dona Cida abriu uma gaveta e mostrou um pote de vidro, com uma etiqueta: pote que rende cinco por cento por dia.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 380,
+      "pose": "aponta",
+      "s": 0.8
+     },
+     {
+      "el": "pai",
+      "x": 720,
+      "pose": "surpreso",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pote"
+   ]
+  },
+  {
+   "fala": "Era isso. Quem colocasse o dinheiro no pote da Dona Cida, ganhava cinco por cento por dia. O mesmo tanto que os preços subiam.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POTE DA DONA CIDA",
+      "valor": "",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     },
+     {
+      "el": "5% POR DIA",
+      "x": 720,
+      "pose": "ouro",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mesmo tanto"
+   ]
+  },
+  {
+   "fala": "O pai respirou fundo e sorriu: então o dinheiro corre atrás do preço. Dona Cida respondeu: corre, mas só se você deixar ele correr.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "tia",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "corre"
+   ]
+  },
+  {
+   "fala": "A família ficou dividida. O pai colocou os dois mil reais dele no pote da Dona Cida. A mãe preferiu guardar os dela no colchão. Cada um com seu método.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 720,
+      "pose": "cruzado",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dividida"
+   ]
+  },
+  {
+   "fala": "Pra deixar tudo claro, o Nico montou um quadro na parede da sala. De um lado, o colchão da mãe. Do outro, o pote do pai.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "quadro"
+   ]
+  },
+  {
+   "fala": "E o jogo era simples: cada dia, ele ia contar quantos pãezinhos cada lado conseguia comprar. Começaram os dois empatados.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pãezinhos"
+   ]
+  },
+  {
+   "fala": "Dia vinte. O pão: dois reais e sessenta e cinco centavos. O colchão da mãe comprava setecentos e cinquenta e quatro pães. Quase mil e trezentos pães já tinham sumido.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "COLCHÃO DIA 20",
+      "valor": "754 PÃES",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 60
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "vinte"
+   ]
+  },
+  {
+   "fala": "Dois mil reais iguais pros dois. Mesma nota, mesma mesa. Só que a nota já não comprava o mesmo. Esse nome tem: perda de poder de compra.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "poder de compra"
+   ]
+  },
+  {
+   "fala": "Dia vinte e cinco. O pão custava três reais e trinta e nove centavos. A mesada do Nico, vinte reais, já não pagava nem seis pães.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 25",
+      "valor": "PÃO R$ 3,39",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mesada"
+   ]
+  },
+  {
+   "fala": "O Nico olhou pra mesada, olhou pro pão e fez uma cara de quem tinha sido enganado pelo próprio dinheiro. A vó riu e deu um beijo na testa dele.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "vo",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mesada"
+   ]
+  },
+  {
+   "fala": "Dia trinta. Um mês inteiro. O pão: quatro reais e trinta e dois centavos. A cesta da semana, oitocentos e sessenta e quatro reais. O salário do pai mal cobria duas semanas de compras.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 30",
+      "valor": "PÃO R$ 4,32",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mês"
+   ]
+  },
+  {
+   "fala": "No quadro da sala: o colchão da mãe comprava quatrocentos e sessenta e três pães. O pote do pai? Dois mil pães, igualzinho ao primeiro dia.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "COLCHÃO DIA 30",
+      "valor": "463 PÃES",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 60
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dois mil pães"
+   ]
+  },
+  {
+   "fala": "A mãe ficou olhando o quadro. Ela falou baixinho: então eu não perdi dinheiro. Eu perdi pão. O Nico respondeu: é a mesma coisa, mãe.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "perdi pão"
+   ]
+  },
+  {
+   "fala": "O pai não debochou. Ele só levantou o pote da Dona Cida, que tinha acabado de passar de oito mil reais, e falou: o seu dinheiro também pode vir pro pote.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POTE DIA 30",
+      "valor": "2.000 PÃES",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pote"
+   ]
+  },
+  {
+   "fala": "Mas a mãe teimou. Ela falou: eu quero sentir o dinheiro na mão. Aquele papelzinho debaixo do colchão me dá segurança. O pai respeitou.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "cruzado",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "segurança"
+   ]
+  },
+  {
+   "fala": "Esse é o segundo truque. Segurança não é guardar o dinheiro onde ninguém acha. Segurança é guardar de um jeito que ele continue valendo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "continue valendo"
+   ]
+  },
+  {
+   "fala": "A vó Dora, que sabe de tudo, resolveu fazer a parte dela. Ela arrancou o jardim da frente e plantou feijão, couve e tomate.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "horta"
+   ]
+  },
+  {
+   "fala": "Dia quarenta. Pão: sete reais e quatro centavos. A vó colheu a primeira couve. Não pagou um centavo. A couve não sobe, porque ela é da casa.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 40",
+      "valor": "PÃO R$ 7,04",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "couve"
+   ]
+  },
+  {
+   "fala": "Por isso, quando tudo sobe, quem produz o que consome sofre menos. A vó Dora virou a mais rica da casa sem ter mais dinheiro nenhum.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "rica"
+   ]
+  },
+  {
+   "fala": "Dia cinquenta. Pão: onze reais e quarenta e sete centavos. O pai trocou o café por chá de erva da horta. Dizia que era por saúde. Era por preço.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 50",
+      "valor": "PÃO R$ 11,47",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "chá"
+   ]
+  },
+  {
+   "fala": "Nessa altura, a cidade inteira já tinha entendido. As filas no banco da Dona Cida iam até a esquina. Todo mundo queria o pote.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "fila"
+   ]
+  },
+  {
+   "fala": "Dia sessenta. Dois meses. O pão custava dezoito reais e sessenta e oito centavos. A cesta da semana passou de três mil e setecentos reais. O colchão da mãe comprava só cento e sete pães.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "COLCHÃO DIA 60",
+      "valor": "107 PÃES",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 60
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dois meses"
+   ]
+  },
+  {
+   "fala": "A mãe passou três noites sem dormir. Na quarta, levantou, foi até a sala e disse: me leva no banco, amor. O pai pegou a chave sem falar nada.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "pai",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "me leva"
+   ]
+  },
+  {
+   "fala": "Ela entregou o que sobrava do colchão. A Dona Cida contou as notas, olhou pra mãe e falou: não precisa se culpar. Todo mundo começa em algum dia.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "tia",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "culpar"
+   ]
+  },
+  {
+   "fala": "E aqui está a lição que muita gente aprende tarde. Não existe dia perfeito pra começar. Existe o dia de hoje, que é melhor que amanhã.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "hoje"
+   ]
+  },
+  {
+   "fala": "Dia setenta e cinco. Pão: trinta e oito reais e oitenta e três centavos. O Nico fez a conta e achou que tinha errado. Não tinha. Trinta e oito reais por um pão de forma.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 75",
+      "valor": "PÃO R$ 38,83",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "trinta e oito"
+   ]
+  },
+  {
+   "fala": "Um moço da padaria se recusou a vender pão em reais. Ele só aceitava troca por serviço. Nico varreu a calçada por meio pão.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "cruzado",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "troca"
+   ]
+  },
+  {
+   "fala": "Foi a primeira vez que o Nico entendeu o que era inflação sem ninguém explicar. Inflação é quando o dinheiro encolhe e o preço incha.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "inflação"
+   ]
+  },
+  {
+   "fala": "Dia noventa. Pão: oitenta reais e setenta e três centavos. A cesta da semana: dezesseis mil reais. Quem não tinha o pote, quase não comia. Quem tinha, comia igual.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 90",
+      "valor": "PÃO R$ 80,73",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "noventa"
+   ]
+  },
+  {
+   "fala": "O Lucas apareceu na casa do Nico com a cara de choro. A barraquinha tinha fechado. Ninguém mais tinha dinheiro pra limonada.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "fechado"
+   ]
+  },
+  {
+   "fala": "O Nico, sem saber direito o que falar, abriu o caderno e mostrou: olha, a gente pode entrar no pote. Mesmo com pouco. Mesmo com dez reais.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "aponta",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 720,
+      "pose": "surpreso",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dez reais"
+   ]
+  },
+  {
+   "fala": "Lucas colocou os últimos catorze reais no pote da Dona Cida. E aquilo, que parecia nada, começou a crescer sozinho, todo santo dia.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "tia",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "crescer sozinho"
+   ]
+  },
+  {
+   "fala": "Dia cem. O pão custava cento e trinta e um reais e cinquenta centavos. Cento e trinta e um reais e meio. O colchão que sobrou comprava quinze pães. O pote? Dois mil, certinho.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 100",
+      "valor": "PÃO R$ 132",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cem"
+   ]
+  },
+  {
+   "fala": "Cem dias. Foi quando a cidade fez uma festa. Não porque estivesse tudo bem, mas porque todo mundo tinha aprendido a mesma lição junto.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "festa"
+   ]
+  },
+  {
+   "fala": "Na festa, a Dona Cida subiu num caixote e fez um discurso: o preço sobe pra todo mundo. Mas quem coloca o dinheiro pra trabalhar não é pego de surpresa.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "discurso"
+   ]
+  },
+  {
+   "fala": "Ninguém aplaudiu na hora. O pessoal estava com fome. Mas depois que a vó Dora distribuiu pão de milho da horta, aí sim, foi aplauso até a lua.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "aplauso"
+   ]
+  },
+  {
+   "fala": "Dia cento e vinte. O pão: trezentos e quarenta e oito reais e noventa e um centavos. O Nico dividiu o pão em quatro e ainda sobrou migalha pro passarinho. Na cidade, passarinho virou milionário.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 120",
+      "valor": "PÃO R$ 349",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "passarinho"
+   ]
+  },
+  {
+   "fala": "Dia cento e cinquenta. O pão custava mil quinhentos e oito reais. Mil quinhentos e oito reais. O colchão da mãe, se ela tivesse deixado, compraria um pão e uma casquinha.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 150",
+      "valor": "PÃO R$ 1.508",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cento e cinquenta"
+   ]
+  },
+  {
+   "fala": "O pai olhou pra mãe e disse: a gente quase perdeu tudo. A mãe olhou pro pote e disse: a gente quase perdeu por medo. Os dois se abraçaram.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "medo"
+   ]
+  },
+  {
+   "fala": "Medo faz a gente guardar no lugar errado. Pra quem tem pouco, o medo de arriscar é o mesmo que o medo de perder. Só que o pote é mais seguro que o colchão.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "medo"
+   ]
+  },
+  {
+   "fala": "Dia duzentos. O pão: dezessete mil duzentos e noventa e três reais. O quadro da sala, que o Nico mantinha com carinho, tinha uma só linha: pote, dois mil pães. Colchão, zero vírgula um pão.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 200",
+      "valor": "PÃO R$ 17.293",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "duzentos"
+   ]
+  },
+  {
+   "fala": "O Nico olhou pro número e prendeu a respiração. Zero vírgula um. Era menos que uma mordida. A reserva da mãe tinha virado uma lembrança.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mordida"
+   ]
+  },
+  {
+   "fala": "E olha que o dinheiro da mãe estava ali, inteirinho. Dois mil reais. Nenhuma nota tinha sumido. O que sumiu foi o que ela comprava.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "inteirinho"
+   ]
+  },
+  {
+   "fala": "A mãe confessou ao Nico: eu fiquei com vergonha de dizer que tinha errado. O Nico respondeu: mãe, quem aprende, ensina. E o erro vira lição pra cidade.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "vergonha"
+   ]
+  },
+  {
+   "fala": "Foi aí que ela decidiu dar uma aula na praça. Pra quem tinha ficado pra trás. Pra quem tinha medo do pote. Pra quem guardava no colchão.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "aula"
+   ]
+  },
+  {
+   "fala": "Dia duzentos e cinquenta. O pão: cento e noventa e oito mil trezentos e um reais. A aula da mãe lotou a praça. Cento e doze pessoas anotaram a mesma frase: dinheiro parado perde.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 250",
+      "valor": "PÃO R$ 198.301",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 56
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "lotou"
+   ]
+  },
+  {
+   "fala": "Aí começou a segunda parte da história. Os preços ainda subiam. Mas ninguém mais tinha medo. Todo mundo tinha o seu pote.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "ninguém"
+   ]
+  },
+  {
+   "fala": "Dia trezentos. O pão custava dois milhões de reais. Um pãozinho, dois milhões e pouco. O Nico recortou a manchete do jornal e guardou de lembrança.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 300",
+      "valor": "PÃO R$ 2,3 MI",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "trezentos"
+   ]
+  },
+  {
+   "fala": "Os potes da cidade já estavam na casa dos milhões. Mas isso não era riqueza. Era só o mesmo valor, com um número maior. O Nico entendeu.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mesmo valor"
+   ]
+  },
+  {
+   "fala": "Número grande não é dinheiro rico. Dinheiro rico é o que compra a mesma coisa hoje e amanhã. Isso é o poder de compra, o grande segredo.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "poder de compra"
+   ]
+  },
+  {
+   "fala": "E chegamos ao dia trezentos e sessenta e cinco. Um ano. O pão custava cinquenta e quatro milhões de reais. Mas na casa do Nico, ainda eram dois mil pães no pote.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 365",
+      "valor": "PÃO R$ 54,2 MI",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 56
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "um ano"
+   ]
+  },
+  {
+   "fala": "O pote da família tinha mais de cento e oito milhões de reais. Mas o que o Nico escreveu na capa do caderno foi só: dois mil pães. Sempre.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "O POTE COMPRA",
+      "valor": "2.000 PÃES",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dois mil pães"
+   ]
+  },
+  {
+   "fala": "Já o colchão da mãe, se ela tivesse deixado lá, não compraria nem uma migalha. Dinheiro parado só tem um destino: virar saudade.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "COLCHÃO",
+      "valor": "0,00004 PÃO",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 60
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "saudade"
+   ]
+  },
+  {
+   "fala": "A vó Dora fez um bolo de aniversário pra comemorar um ano do cartaz. Custou quatro bananas da horta e uma pitada de orgulho.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "bolo"
+   ]
+  },
+  {
+   "fala": "A Dona Cida tirou o cartaz da porta. Dobrou com cuidado e entregou ao Nico. Ela disse: guarda. Um dia você vai precisar explicar isso pra alguém.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cartaz"
+   ]
+  },
+  {
+   "fala": "Foi o que o Nico fez. Esse é exatamente o vídeo que você está vendo agora. Então vamos às lições, que são quatro.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "lições"
+   ]
+  },
+  {
+   "fala": "Lição um: dinheiro parado perde. A nota continua igual, mas o que ela compra encolhe um pouquinho por dia, sem barulho.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dinheiro parado"
+   ]
+  },
+  {
+   "fala": "Lição dois: guardar não basta. O dinheiro precisa render pelo menos o tanto que os preços sobem. Senão você corre e fica no mesmo lugar.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "render"
+   ]
+  },
+  {
+   "fala": "Lição três: comece pequeno, mas comece hoje. O Lucas entrou com catorze reais. O que importa não é o tamanho, é a data.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "hoje"
+   ]
+  },
+  {
+   "fala": "Lição quatro: o que você produz em casa não sobe de preço. Uma horta, um curso, uma habilidade. Isso é um jeito de se proteger também.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "horta"
+   ]
+  },
+  {
+   "fala": "Aqui no mundo de verdade, os preços não sobem cinco por cento por dia. Sobem alguns por cento por ano. Mas o efeito é o mesmo, só mais devagar.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mais devagar"
+   ]
+  },
+  {
+   "fala": "E é por isso que tanta gente de verdade guarda a vida inteira e sente que não rende. O preço foi crescendo escondido, no pé da escada.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "escondido"
+   ]
+  },
+  {
+   "fala": "O Nico guardou o cartaz da Dona Cida dentro do caderno. Às vezes ele abre e lê de novo, só pra lembrar do dia em que o pão custou milhões.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cartaz"
+   ]
+  },
+  {
+   "fala": "Agora me conta, de coração: se tudo subisse cinco por cento por dia, você guardava o dinheiro debaixo do colchão ou colocava no pote?",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "colchão ou pote"
+   ]
+  },
+  {
+   "fala": "Comenta aqui embaixo a sua resposta. E manda esse vídeo pra quem guarda dinheiro debaixo do colchão. A gente também já foi essa pessoa.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "comenta"
+   ]
+  },
+  {
+   "fala": "Valores ilustrativos: nenhum preço sobe cinco por cento por dia, e isso não é recomendação financeira. Mas a lição do poder de compra vale ouro. Até o próximo Grana com Nico!",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "poder de compra"
+   ]
+  }
+ ],
+ "variante": {
+  "gancho": "e-se",
+  "premissa": "dinheiro",
+  "cta": "comenta",
+  "tom": "engracado"
+ },
+ "thumb": {
+  "curta": "PÃO A R$ 54 MI?",
+  "selo": "GRANA COM NICO",
+  "linhas": [
+   "TUDO SOBE",
+   "*5% POR DIA*",
+   "PÃO = R$ 54 MI"
+  ],
+  "palco": [
+   {
+    "el": "nico",
+    "x": 420,
+    "pose": "surpreso",
+    "luz": true
+   },
+   {
+    "el": "placa",
+    "x": 840,
+    "y": 360,
+    "rotulo": "PÃO DIA 365",
+    "valor": "R$ 54 MI",
+    "cor": "verm",
+    "w": 520,
+    "h": 170,
+    "tam": 70
+   }
+  ]
+ },
+ "textos": {
+  "youtube_titulo": "E se o preço de tudo SUBISSE 5% por dia?",
+  "descricao": "Na cidade do Nico, a Dona Cida avisa: o preço de tudo sobe cinco por cento por dia, mas salário e mesada ficam iguais. Dia a dia, o pão vai de um real pra dezoito, depois pra cento e trinta e um, e no fim do ano custa milhões. A mãe guarda dois mil reais debaixo do colchão. O pai põe o dinheiro no pote da Dona Cida, que rende cinco por cento por dia. O quadro da sala mostra quantos pães cada um consegue comprar. Uma aventura sobre inflação e poder de compra, contada com números que escalam.\n\nValores ilustrativos, não é recomendação financeira. Nenhum preço sobe cinco por cento por dia: a lição é sobre dinheiro parado, inflação e juros.\n\nComenta: colchão ou pote?",
+  "tags": [
+   "e se",
+   "e se você",
+   "inflação",
+   "poder de compra",
+   "educação financeira",
+   "grana com nico",
+   "investir",
+   "guardar dinheiro",
+   "dinheiro"
+  ]
+ }
+}
