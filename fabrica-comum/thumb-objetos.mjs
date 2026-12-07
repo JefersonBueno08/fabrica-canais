@@ -16,7 +16,9 @@ const OBJ = { moedas: moeda, notas: nota, relogio, raio, lupa, bomba, coracao, i
 const SLOTS = [[0.12, 0.56, 1.35, -14], [0.88, 0.5, 1.35, 12], [0.2, 0.2, 1.0, 10], [0.8, 0.82, 1.1, -10], [0.06, 0.86, 0.9, 20], [0.94, 0.18, 0.9, -18]];
 
 export function objetosSvg(lista, w = 1280, h = 720, lado = "ambos") {
-  const slots = lado === "direita" ? SLOTS.filter((s) => s[0] > 0.5) : SLOTS;
+  // posições prontas por layout (só nos espaços livres: nada cobre título nem rosto)
+  const PRONTOS = { nico: [[0.5, 0.2, 0.85, -12], [0.53, 0.8, 0.9, 12], [0.47, 0.5, 0.7, 6]], lendas: [[0.72, 0.14, 0.75, -12], [0.7, 0.88, 0.75, 10]] };
+  const slots = PRONTOS[lado] || (lado === "direita" ? SLOTS.filter((s) => s[0] > 0.5) : SLOTS);
   const nomes = (lista || []).filter((n) => OBJ[n]).slice(0, 6);
   if (!nomes.length) return "";
   const itens = [];
@@ -24,7 +26,7 @@ export function objetosSvg(lista, w = 1280, h = 720, lado = "ambos") {
     const [fx, fy, s, r] = slots[i % slots.length];
     // repete o objeto 2x (grande e pequeno) pra encher o quadro sem cobrir o centro
     itens.push(OBJ[n](Math.round(w * fx), Math.round(h * fy), s * (h / 720), r));
-    if (nomes.length <= 3) itens.push(OBJ[n](Math.round(w * (fx > 0.5 ? fx - 0.1 : fx + 0.1)), Math.round(h * (fy > 0.5 ? fy - 0.3 : fy + 0.3)), s * 0.55 * (h / 720), -r));
+    if (!PRONTOS[lado] && nomes.length <= 3) itens.push(OBJ[n](Math.round(w * (fx > 0.5 ? fx - 0.1 : fx + 0.1)), Math.round(h * (fy > 0.5 ? fy - 0.3 : fy + 0.3)), s * 0.55 * (h / 720), -r));
   });
   return `<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="position:absolute;inset:0;pointer-events:none;filter:drop-shadow(0 8px 0 rgba(0,0,0,.28))">${itens.join("")}</svg>`;
 }
