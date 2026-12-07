@@ -1,0 +1,143 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Se o trovão bater duas vezes, NÃO ande devagar",
+ "gancho": "TROVÃO DUAS VEZES",
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "legenda_estilo": "pop",
+ "trechos": [
+  {
+   "fala": "Se o trovão bater duas vezes, NÃO ande devagar. Corra até o sino.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "NÃO ande"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na minha cidade, quem ouve dois trovões tem sessenta segundos pra tocar o sino. Senão, o terceiro vem na sua cabeça.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "sessenta segundos"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Bateu o segundo trovão, e o Dudu, de seis anos, estava na rua com um sorvete. Joguei ele nas costas e corri duzentos degraus.",
+   "cena": {
+    "tipo": "tiaoCampo"
+   },
+   "destaques": [
+    "duzentos degraus"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Faltavam dez segundos. O Dudu subiu nos meus ombros, puxou a corda, e o sino bateu junto com o terceiro trovão.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "o sino bateu"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas não aconteceu nada. O trovão parou em cima do sino e ficou quietinho, ouvindo. A tempestade só queria uma música.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "ouvindo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você ia correr ou ficar olhando? Comenta aí.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "correr ou olhar"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "variante": {
+  "gancho": "se-x-nao-y",
+  "genero": "acao",
+  "premissa": "outra",
+  "duracao": "30-40s",
+  "legenda": "pop",
+  "cta": "enquete",
+  "tom": "epico"
+ },
+ "textos": {
+  "shorts_titulo": "Se o trovão bater duas vezes, NÃO ande devagar ⚡ #shorts",
+  "youtube_titulo": "Se o trovão bater duas vezes, NÃO ande devagar ⚡",
+  "tiktok": "Se o trovão bater duas vezes, NÃO ande devagar ⚡ #fyp #historia #animacao #acao #naminhacidade",
+  "descricao": "Dois trovões seguidos, sessenta segundos e duzentos degraus até o sino da igreja. O Tião corre com o irmão nas costas.\n\nVocê ia correr ou ficar olhando? Comenta aí!\n\n#shorts #historia #animacao #acao\n\nO vídeo completo está no canal: E se toda promessa que você fizesse se CUMPRISSE em 24 horas?",
+  "tags": [
+   "na minha cidade",
+   "e se",
+   "e se você",
+   "promessa",
+   "fantasia",
+   "lendas do brasil",
+   "ação",
+   "trovão",
+   "sino",
+   "corrida"
+  ]
+ }
+}

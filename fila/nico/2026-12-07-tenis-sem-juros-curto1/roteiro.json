@@ -1,0 +1,234 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "Se a loja disser 'sem juros', NÃO compre assim",
+ "gancho": "SEM JUROS? NÃO!",
+ "velocidade": 1.18,
+ "formatos": [
+  "9x16"
+ ],
+ "legenda_estilo": "caixa",
+ "trechos": [
+  {
+   "fala": "Se a loja disser sem juros, NÃO compre sem perguntar o preço à vista.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ],
+    "texto": {
+     "pre": "Se a loja disser…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "NÃO"
+   ]
+  },
+  {
+   "fala": "Na loja do seu Tonico, o tênis custava trezentos reais. Ou dez vezes de quarenta, sem juros.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "TÊNIS",
+      "valor": "10X R$ 40",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "sem juros"
+   ]
+  },
+  {
+   "fala": "Mas dez vezes quarenta dá quatrocentos reais. Cem reais a mais. Sem juros, hein, Tonico?",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SEM JUROS?",
+      "valor": "R$ 400",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "quatrocentos"
+   ]
+  },
+  {
+   "fala": "O seu Tonico coçou a cabeça e disse: é que o juro tá escondido no preço.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "surpreso",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "aponta",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "escondido"
+   ]
+  },
+  {
+   "fala": "Eu perguntei o preço à vista. Ele suspirou: com vinte por cento de desconto, duzentos e quarenta reais.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "À VISTA",
+      "valor": "R$ 240",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "à vista"
+   ]
+  },
+  {
+   "fala": "Economizei cento e sessenta reais só por perguntar. Deu pra comprar o tênis e as meias.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cento e sessenta"
+   ]
+  },
+  {
+   "fala": "Sem juros quase nunca é de graça. Você prefere à vista ou parcelado? Comenta A ou B.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "A ou B"
+   ]
+  }
+ ],
+ "variante": {
+  "gancho": "se-x-nao-y",
+  "genero": "comedia",
+  "premissa": "dinheiro",
+  "duracao": "30-40s",
+  "legenda": "caixa",
+  "cta": "enquete",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "Se a loja disser 'sem juros', NÃO compre assim 😱 #shorts",
+  "youtube_titulo": "Se a loja disser 'sem juros', NÃO compre assim 😱",
+  "tiktok": "Se a loja disser 'sem juros', NÃO compre assim 😱 #fyp #historia #animacao #shorts #dinheiro #educacaofinanceira #parcelamento #semjuros",
+  "descricao": "Tênis de R$ 300 virou R$ 400 'sem juros'. Perguntar o preço à vista economizou R$ 160.\n\nVocê prefere à vista ou parcelado? Comenta A ou B!\n\nValores ilustrativos, não é recomendação financeira.\n\n#shorts #dinheiro #educacaofinanceira #parcelamento #semjuros",
+  "tags": [
+   "e se",
+   "e se você",
+   "juros compostos",
+   "investir",
+   "educação financeira",
+   "grana com nico",
+   "guardar dinheiro",
+   "investimento",
+   "começar cedo"
+  ]
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "R$ 1 por dia levou minha vó até o MAR",
+ "gancho": "UM REAL POR DIA",
+ "velocidade": 1.18,
+ "formatos": [
+  "9x16"
+ ],
+ "legenda_estilo": "quadrinho",
+ "trechos": [
+  {
+   "fala": "Um real por dia comprou o mar pra minha vó. E ela nunca tinha visto o mar.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ],
+    "texto": {
+     "pre": "Um real por dia…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "um real por dia"
+   ]
+  },
+  {
+   "fala": "A vó Dora tinha uma latinha de biscoito. Todo dia, jogava uma moeda de um real lá dentro.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "pensa",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "latinha"
+   ]
+  },
+  {
+   "fala": "Eu perguntava: vó, é pra quê? Ela só sorria e dizia: é segredo.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 380,
+      "pose": "pensa",
+      "s": 0.8
+     },
+     {
+      "el": "vo",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "segredo"
+   ]
+  },
+  {
+   "fala": "Dez anos depois, abrimos a lata no aniversário dela. Tinha três mil, seiscentos e cinquenta reais.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "A LATINHA",
+      "valor": "R$ 3.650",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "três mil"
+   ]
+  },
+  {
+   "fala": "Foi aí que ela contou: desde menina, sonhava em ver o mar. Nunca teve dinheiro pra ir.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mar"
+   ]
+  },
+  {
+   "fala": "Compramos três passagens de ônibus. A vó pisou na areia, descalça, chorando e rindo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "descalça"
+   ]
+  },
+  {
+   "fala": "Ela disse: um real por dia. E eu achando que era pouco. Qual é o seu sonho de um real por dia?",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "um real por dia"
+   ]
+  }
+ ],
+ "variante": {
+  "gancho": "numero-absurdo",
+  "genero": "emocionante",
+  "premissa": "dinheiro",
+  "duracao": "30-40s",
+  "legenda": "quadrinho",
+  "cta": "pergunta",
+  "tom": "emocionante"
+ },
+ "textos": {
+  "shorts_titulo": "R$ 1 por dia levou minha vó até o MAR 😭 #shorts",
+  "youtube_titulo": "R$ 1 por dia levou minha vó até o MAR 😭",
+  "tiktok": "R$ 1 por dia levou minha vó até o MAR 😭 #fyp #historia #animacao #shorts #dinheiro #educacaofinanceira #familia #sonhos",
+  "descricao": "Uma latinha, uma moeda por dia e um sonho de 10 anos: R$ 3.650 pagaram a viagem da vó Dora até o mar.\n\nQual é o seu sonho de um real por dia? Comenta!\n\nValores ilustrativos, não é recomendação financeira.\n\n#shorts #dinheiro #educacaofinanceira #familia #sonhos",
+  "tags": [
+   "e se",
+   "e se você",
+   "juros compostos",
+   "investir",
+   "educação financeira",
+   "grana com nico",
+   "guardar dinheiro",
+   "investimento",
+   "começar cedo"
+  ]
+ }
+}

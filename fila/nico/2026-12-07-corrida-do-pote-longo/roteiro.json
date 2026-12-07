@@ -1,0 +1,1964 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "E se você guardasse R$ 100 por mês por 40 ANOS?",
+ "gancho": "40 ANOS, UM MILHÃO",
+ "velocidade": 1,
+ "formatos": [
+  "16x9"
+ ],
+ "sem_elevenlabs": false,
+ "legenda_estilo": "pop",
+ "trechos": [
+  {
+   "fala": "Aos cinquenta e oito anos, o Léo abriu o pote da Corrida e achou um milhão cento e setenta e seis mil quatrocentos e setenta e sete reais. E ele só tinha colocado quarenta e oito mil.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POTE AOS 58",
+      "valor": "R$ 1.176.477",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "quarenta e oito mil"
+   ]
+  },
+  {
+   "fala": "E se você guardasse cem reais por mês, durante quarenta anos? Fica comigo até o fim, porque a parte final vai te surpreender.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "R$ 100 POR MÊS",
+      "valor": "40 ANOS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ],
+    "texto": {
+     "pre": "E se…"
+    }
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "quarenta anos"
+   ]
+  },
+  {
+   "fala": "Eu sou o Nico, e hoje eu sou o narrador da maior corrida da nossa cidade. Uma corrida em que ninguém corre, e todo mundo ganha ou perde.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "narrador"
+   ]
+  },
+  {
+   "fala": "Se chama Corrida do Pote. A regra é simples: todo mês, você põe cem reais no pote da Dona Cida. E a Dona Cida faz o pote crescer um por cento ao mês.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 380,
+      "pose": "aponta",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "pensa",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "um por cento ao mês"
+   ]
+  },
+  {
+   "fala": "Um por cento. Parece nada. É menos que a gorjeta do entregador. Mas guarda esse número, porque ele vai virar o herói e o vilão da história.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "O POTE CRESCE",
+      "valor": "1% AO MÊS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "herói"
+   ]
+  },
+  {
+   "fala": "O pote não tem mágica. Só tem tempo. O dinheiro que você coloca hoje trabalha pra você amanhã, e o que ele ganha também começa a trabalhar.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "tempo"
+   ]
+  },
+  {
+   "fala": "Hoje a corrida tem dois corredores. De um lado, o Léo, de dezoito anos, o menino que acabou de se formar e já pegou o primeiro emprego.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Léo"
+   ]
+  },
+  {
+   "fala": "Do outro lado, o Beto, amigo dele, também de dezoito anos. Ele pensou: é cedo demais pra guardar. Eu ainda quero viajar, trocar de carro e viver.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "cruzado",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "pensa",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "Beto"
+   ]
+  },
+  {
+   "fala": "Os dois vão parar de correr aos cinquenta e oito anos. O Léo começa agora. O Beto prometeu começar só aos quarenta. Vamos ver quem chega mais longe.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "pai",
+      "x": 720,
+      "pose": "cruzado",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cinquenta e oito"
+   ]
+  },
+  {
+   "fala": "Dona Cida apitou o apito. Largada! O Léo foi até o banco e pôs os primeiros cem reais. O Beto foi comprar um relógio novo.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "largada"
+   ]
+  },
+  {
+   "fala": "Primeiro mês. O pote do Léo tinha cem reais. Nada de mais. Dava pra comprar uma pizza, e mais nada.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "MÊS 1",
+      "valor": "R$ 100",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pizza"
+   ]
+  },
+  {
+   "fala": "Seis meses. Seiscentos reais colocados, e o pote já tinha seiscentos e quinze reais. Quinze reais de bônus. O Beto riu: quinze reais? Eu perco isso no sofá.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "MÊS 6",
+      "valor": "R$ 615",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "quinze reais"
+   ]
+  },
+  {
+   "fala": "Um ano. Dia trezentos e sessenta e cinco. O Léo tinha colocado mil e duzentos reais, e o pote mostrava mil duzentos e sessenta e oito reais. Sessenta e oito reais de lucro.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POTE ANO 1",
+      "valor": "R$ 1.268",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "um ano"
+   ]
+  },
+  {
+   "fala": "O Léo ficou meio decepcionado. Tanto esforço pra ganhar sessenta e oito reais. Ele pensou em desistir ali mesmo, e comprar um fone.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "desistir"
+   ]
+  },
+  {
+   "fala": "Mas a Dona Cida chamou o Léo e disse uma frase que eu anotei no meu caderno: a corrida do pote não se ganha no começo. Se ganha no fim.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 380,
+      "pose": "aponta",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 720,
+      "pose": "pensa",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "no fim"
+   ]
+  },
+  {
+   "fala": "O Léo respirou fundo. Voltou pro banco. E no segundo ano, ele colocou mais cem. E mais cem. Sem pensar no resultado, só no hábito.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "hábito"
+   ]
+  },
+  {
+   "fala": "Dois anos. O Léo tinha dois mil seiscentos e noventa e sete reais. Três anos: quatro mil trezentos e oito reais. O Beto passava na frente do banco com um carro novo e buzinava.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POTE AOS 21 ANOS",
+      "valor": "R$ 4.308",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "buzinava"
+   ]
+  },
+  {
+   "fala": "Cinco anos. O Léo tinha vinte e três anos e oito mil cento e sessenta e sete reais no pote. Já dava pra comprar uma moto usada, e ele quase comprou.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POTE AOS 23 ANOS",
+      "valor": "R$ 8.167",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "moto"
+   ]
+  },
+  {
+   "fala": "Quase. Naquela semana, o Léo ficou parado na frente da concessionária por uma hora inteira, olhando uma moto vermelha.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "moto vermelha"
+   ]
+  },
+  {
+   "fala": "Ele pensou: eu mereço. Eu trabalho. O pote é meu. E ligou pra mim. Nico, será que eu posso tirar só um pouquinho?",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "pensa",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "surpreso",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "tirar"
+   ]
+  },
+  {
+   "fala": "Eu respondi como todo bom narrador: cada real que você tira hoje, não é um real. É o filho, o neto e o bisneto desse real, que vão embora com ele.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "bisneto"
+   ]
+  },
+  {
+   "fala": "O Léo coçou a cabeça. Olhou a moto. Olhou o celular. E voltou pra casa de ônibus. Ele deixou o pote crescer.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "ônibus"
+   ]
+  },
+  {
+   "fala": "Quase seis anos de corrida. Mês 71. E é aqui que acontece uma coisa linda. O pote do Léo passou de dez mil reais, e passou a render mais de cem reais por mês.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "MÊS 71",
+      "valor": "RENDE MAIS QUE R$ 100",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 60
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mais de cem"
+   ]
+  },
+  {
+   "fala": "Presta atenção. Isso quer dizer que, naquele mês, o pote ganhou mais dinheiro sozinho do que o Léo tinha colocado. O pote virou funcionário.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 720,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "funcionário"
+   ]
+  },
+  {
+   "fala": "E o Léo só estava aprendendo a ver. Daqui pra frente, o pote ia trabalhar mais do que o dono. Cada mês, um pouquinho mais.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pouquinho mais"
+   ]
+  },
+  {
+   "fala": "Dez anos. O Léo, com vinte e oito, tinha colocado doze mil reais. E o pote mostrava vinte e três mil e quatro reais. Quase o dobro do que ele pôs.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POTE AOS 28 ANOS",
+      "valor": "R$ 23.004",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "o dobro"
+   ]
+  },
+  {
+   "fala": "Doze anos. O pote do Léo subia devagar, como quem sobe uma escada de olho fechado. Doze anos de corrida, e trinta e um mil novecentos e seis reais lá dentro.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POTE AOS 30 ANOS",
+      "valor": "R$ 31.906",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "escada"
+   ]
+  },
+  {
+   "fala": "Todo mundo na cidade perguntava como ele aguentava. O segredo era chato: ele esqueceu do pote. Programou o depósito do mês e foi viver a vida dele.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "pensa",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "esqueceu"
+   ]
+  },
+  {
+   "fala": "Dezoito anos de corrida. O Léo estava com trinta e seis e setenta e cinco mil setecentos e oitenta e seis reais no pote. Ele tinha colocado vinte e um mil e seiscentos, exatamente o que o Beto ainda ia colocar no total.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POTE AOS 36 ANOS",
+      "valor": "R$ 75.786",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "vinte e um mil e seiscentos"
+   ]
+  },
+  {
+   "fala": "Nessa altura, o Beto olhou pro Léo e começou a ficar curioso. Ele perguntou: Léo, você só guarda cem reais por mês e já tem tudo isso?",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "surpreso",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "curioso"
+   ]
+  },
+  {
+   "fala": "O Léo respondeu: não sou eu que tenho, Beto. É o tempo que tem. Eu só dei a ele um lugar pra morar. O Beto deu risada. Mas foi pra casa pensando.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "aponta",
+      "s": 0.8
+     },
+     {
+      "el": "pai",
+      "x": 720,
+      "pose": "pensa",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "tempo"
+   ]
+  },
+  {
+   "fala": "Mesmo assim, o Beto não começou. Ele falou pra mulher: eu começo mês que vem. E mês que vem virou ano que vem. Você já falou isso?",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "cruzado",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "ano que vem"
+   ]
+  },
+  {
+   "fala": "Quinze anos. O Léo, trinta e três anos, tinha quarenta e nove mil novecentos e cinquenta e oito reais. Agora o pote rendia quatrocentos e noventa e quatro reais por mês só de rendimento, mais de cinco vezes o que ele colocava.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POTE AOS 33 ANOS",
+      "valor": "R$ 49.958",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "duzentos e cinquenta"
+   ]
+  },
+  {
+   "fala": "Naquele ano, o Léo teve um filho, e precisou parar de trabalhar três meses. Ele pensou em parar de colocar cem reais. Quase parou.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "parar"
+   ]
+  },
+  {
+   "fala": "Foi quando a Dona Cida mostrou um número: no mês 242, o pote rendeu mais de mil reais sozinho. Quase um salário mínimo, sem o Léo mexer um dedo.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "MÊS 242",
+      "valor": "RENDEU MAIS DE R$ 1.000",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 52
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "mil reais"
+   ]
+  },
+  {
+   "fala": "O Léo olhou pro pote. Olhou pra mim. E falou baixinho: então o meu filho vai ter um pote antes de ter um dente? Eu respondi: vai, Léo.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "pote"
+   ]
+  },
+  {
+   "fala": "Vinte anos de corrida. O Léo com trinta e oito. O pote com noventa e oito mil novecentos e vinte e seis reais. Ele tinha colocado vinte e quatro mil, e já tinha quase cem mil.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POTE AOS 38 ANOS",
+      "valor": "R$ 98.926",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cem mil"
+   ]
+  },
+  {
+   "fala": "O tempo é assim. Os primeiros dez anos são o aquecimento. Os próximos dez são o treino. E os últimos dez são a vitória da maratona.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "maratona"
+   ]
+  },
+  {
+   "fala": "Aqui eu paro e te pergunto uma coisa. Quantos meses você já pensou em começar, e não começou? Comenta aí a idade em que você vai começar.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "idade"
+   ]
+  },
+  {
+   "fala": "Voltando pra pista. O Léo continuou. Vinte e cinco anos de corrida. Ele com quarenta e três, e um pote enorme crescendo no escuro.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "enorme"
+   ]
+  },
+  {
+   "fala": "Vinte e cinco anos: cento e oitenta e sete mil oitocentos e oitenta e cinco reais. O Léo deixou de olhar pro pote todo mês. Ele já confiava nele, igual a gente confia numa árvore.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POTE AOS 43 ANOS",
+      "valor": "R$ 187.885",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "árvore"
+   ]
+  },
+  {
+   "fala": "A Dona Cida fez uma pesquisa na cidade: de cem pessoas que largaram na corrida, só quarenta ainda estavam ali. Os outros tiraram o dinheiro no meio, por susto, por festa, por moto, por desânimo.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "só quarenta"
+   ]
+  },
+  {
+   "fala": "Quem sobrou não era mais esperto, nem mais rico. Era só mais teimoso. Ficou na pista quando a corrida ficou chata. E a corrida é quase sempre chata.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "teimoso"
+   ]
+  },
+  {
+   "fala": "Mas o Beto chegou aos quarenta anos, e deu um passo de verdade. Ele sentou na cadeira da Dona Cida e falou: eu quero começar a corrida.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "tia",
+      "x": 720,
+      "pose": "aponta",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "começar"
+   ]
+  },
+  {
+   "fala": "A Dona Cida sorriu e disse: o primeiro dia é hoje, Beto. Ele colocou cem reais. O Léo, que já tinha corrido vinte e dois anos, tinha cento e vinte e oito mil trezentos e sete reais.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "tia",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "primeiro dia"
+   ]
+  },
+  {
+   "fala": "O Beto olhou o placar. De um lado, o pote do Léo. Do outro lado, o dele, com cem reais.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LÉO AOS 40",
+      "valor": "R$ 128.307",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "placar"
+   ]
+  },
+  {
+   "fala": "O Beto engoliu seco. Mas ele não parou. Ele falou: tudo bem, ainda tenho dezoito anos de corrida pela frente. Eu vou até o fim.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dezoito anos"
+   ]
+  },
+  {
+   "fala": "E agora vem o ponto que me fez contar essa história. O Beto também aprendeu. Ele só colocou, e deixou. E o pote dele cresceu.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "aprendeu"
+   ]
+  },
+  {
+   "fala": "Oito anos depois. O Beto, com quarenta e oito, tinha quinze mil novecentos e noventa e três reais no pote. E o Léo, também com quarenta e oito, tinha trezentos e quarenta e nove mil quatrocentos e noventa e seis reais.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POTE AOS 48 ANOS",
+      "valor": "R$ 349.496",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "quarenta e oito"
+   ]
+  },
+  {
+   "fala": "Trinta anos de corrida. Trezentos e sessenta meses de cem reais. O Léo tinha colocado trinta e seis mil, e o pote mostrava mais de trezentos mil.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "30 ANOS",
+      "valor": "R$ 349 MIL",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "trezentos mil"
+   ]
+  },
+  {
+   "fala": "Nessa hora o Léo já tinha cabelo branco. Ele sentou na calçada do banco e disse: Nico, eu quase comprei aquela moto vermelha.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "moto vermelha"
+   ]
+  },
+  {
+   "fala": "E eu respondi: sabe quanto aquela moto custava? Quatorze mil reais. Se esses quatorze mil ficassem no pote até hoje, eles virariam novecentos e catorze mil trezentos e trinta e quatro reais.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cento e cinquenta mil"
+   ]
+  },
+  {
+   "fala": "O Léo riu até chorar. Foi a melhor escolha dele, não ter comprado nada. Mas foi a escolha mais difícil, porque o dinheiro vira vontade, e a vontade grita.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "vontade grita"
+   ]
+  },
+  {
+   "fala": "Trinta e cinco anos. O Léo, com cinquenta e três, tinha seiscentos e quarenta e três mil e noventa e seis reais. O Beto, com cinquenta e três, tinha trinta e sete mil duzentos e vinte e um reais.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POTE AOS 53 ANOS",
+      "valor": "R$ 643.096",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "cinquenta e três"
+   ]
+  },
+  {
+   "fala": "Faltavam cinco anos pro fim. O pote do Léo estava tão grande que a Dona Cida precisou trocar a placa do banco. Não cabiam mais zeros.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "zeros"
+   ]
+  },
+  {
+   "fala": "Quarenta anos. Quatrocentos e oitenta meses. O último mês. A Dona Cida apitou de novo. A corrida acabou. Léo tinha cinquenta e oito anos.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "lucas",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "quarenta anos"
+   ]
+  },
+  {
+   "fala": "E o pote do Léo mostrou um milhão cento e setenta e seis mil quatrocentos e setenta e sete reais. Isso mesmo. Ele colocou quarenta e oito mil e recebeu mais de um milhão e cem mil.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LÉO, 40 ANOS",
+      "valor": "R$ 1.176.477",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "um milhão"
+   ]
+  },
+  {
+   "fala": "E o pote do Beto, que começou aos quarenta e correu dezoito anos? Mostrou setenta e cinco mil setecentos e oitenta e seis reais. Ele tinha colocado vinte e um mil e seiscentos.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "BETO, 18 ANOS",
+      "valor": "R$ 75.786",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "dezoito anos"
+   ]
+  },
+  {
+   "fala": "O Beto olhou pros dois placares. Ele não ficou bravo. Ele ficou quieto, olhando a diferença de um milhão. E aí ele me disse a frase que eu nunca esqueci.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "quieto"
+   ]
+  },
+  {
+   "fala": "Ele disse: Nico, eu não perdi dinheiro. Eu perdi tempo. E o tempo é o único dinheiro que não dá pra pegar emprestado.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "triste",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "triste",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "tempo"
+   ]
+  },
+  {
+   "fala": "Eu fiquei calado. O Léo chegou e colocou a mão no ombro dele. E sabe o que o Léo falou? Beto, olha o que você ganhou: setenta e cinco mil reais que você não teria.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "pai",
+      "x": 720,
+      "pose": "triste",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "setenta e cinco mil"
+   ]
+  },
+  {
+   "fala": "Os dois se abraçaram na frente do banco. O Léo falou: o melhor dia pra plantar uma árvore foi há vinte anos. O segundo melhor é hoje.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "pai",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "plantar uma árvore"
+   ]
+  },
+  {
+   "fala": "E eu aprendi que a corrida do pote não tem quem ganha e quem perde. Tem quem começa, e quem ainda vai começar.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "começa"
+   ]
+  },
+  {
+   "fala": "Agora a conta mais curiosa. Se o Léo tivesse começado aos trinta, em vez de dezoito, ele teria só duzentos e setenta e três mil cento e vinte e sete reais. Doze anos a menos custam mais de oitocentos mil reais.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "COMEÇANDO AOS 30",
+      "valor": "R$ 273.127",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 66
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "doze anos"
+   ]
+  },
+  {
+   "fala": "Por isso a lição de hoje não é sobre cem reais. É sobre a data. Cem reais hoje valem mais que mil reais daqui a vinte anos, se você deixar o tempo trabalhar.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "data"
+   ]
+  },
+  {
+   "fala": "Quem tem dezoito anos, tem tudo. Quem tem quarenta, também. Quem tem sessenta ainda ganha, porque ainda tem tempo. A única derrota é dizer: eu começo ano que vem.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "ano que vem"
+   ]
+  },
+  {
+   "fala": "Esses valores são ilustrativos, tá? Um por cento ao mês é só um número de exemplo. Os investimentos de verdade mudam, e podem render menos ou mais. Não é recomendação.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "ilustrativos"
+   ]
+  },
+  {
+   "fala": "Então vai o meu desafio pra você. Hoje, não amanhã, abre o aplicativo do seu banco e começa com o valor que couber. Um real já conta.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "hoje"
+   ]
+  },
+  {
+   "fala": "Comenta aí quantos anos você tem, e o valor que você vai guardar por mês. Eu vou ler os comentários e torcer por você.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "comenta"
+   ]
+  },
+  {
+   "fala": "Se você gostou da Corrida do Pote, se inscreve no Grana com Nico. Todo dia tem uma história nova com números que escalam. Até a próxima!",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "destaques": [
+    "se inscreve"
+   ]
+  }
+ ],
+ "variante": {
+  "gancho": "e-se",
+  "genero": "esporte",
+  "premissa": "tempo",
+  "duracao": "10-12min",
+  "legenda": "pop",
+  "cta": "desafio",
+  "tom": "epico"
+ },
+ "thumb": {
+  "curta": "R$ 100 VIRA R$ 1 MI",
+  "linhas": [
+   "R$ 100 POR MÊS",
+   "*40 ANOS*",
+   "= R$ 1,1 MILHÃO"
+  ],
+  "selo": "GRANA COM NICO",
+  "ilustracao": "relogio-moedas",
+  "arte": "Colorful cartoon illustration of a big golden race track made of coins with a huge glowing piggy-bank jar at the finish line, two round-headed cartoon runners (a young one far ahead, an older one far behind) racing, a giant clock and flying coins, bright blue sky, no text"
+ },
+ "textos": {
+  "youtube_titulo": "E se você guardasse R$ 100 por mês por 40 ANOS?",
+  "descricao": "E se você guardasse só cem reais por mês, durante quarenta anos? Na cidade do Nico, a Dona Cida organiza a Corrida do Pote: o Léo começa aos 18 anos e o Beto só aos 40. Mês a mês, ano a ano, o pote cresce 1% ao mês, e o Léo vira de R$ 48 mil colocados para mais de R$ 1,1 milhão. O Beto, que esperou, descobre o preço do tempo. Uma história de esporte e juros compostos, com os números calculados dia a dia.\n\nQuantos anos você tem e quanto vai guardar por mês? Comenta aqui embaixo!\n\nValores ilustrativos (1% ao mês), não é recomendação financeira.\n\n#educacaofinanceira #juroscompostos #investimento #dinheiro #ese",
+  "tags": [
+   "e se",
+   "e se você",
+   "juros compostos",
+   "investir",
+   "educação financeira",
+   "grana com nico",
+   "guardar dinheiro",
+   "investimento",
+   "começar cedo"
+  ]
+ }
+}

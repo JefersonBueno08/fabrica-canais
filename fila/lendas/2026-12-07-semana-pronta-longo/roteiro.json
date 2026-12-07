@@ -1,0 +1,1246 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "E se toda promessa que você fizesse se CUMPRISSE em 24 horas?",
+ "gancho": "PROMESSA EM 24 HORAS",
+ "velocidade": 0.9,
+ "formatos": [
+  "16x9"
+ ],
+ "pausa": 0.55,
+ "sem_elevenlabs": false,
+ "legenda_estilo": "padrao",
+ "trechos": [
+  {
+   "fala": "Na sexta, o meu pai prometeu levar o meu irmão na Lua. No sábado de manhã, a nossa casa inteira estava lá, flutuando no escuro, com o café esfriando na mesa.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "na Lua"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E se toda promessa que você fizesse se cumprisse em vinte e quatro horas, durante sete dias? Calma. Não é sonho. Foi a minha semana.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "vinte e quatro horas"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu sou o Tião, e na minha cidade existe uma regra mais antiga que a igreja: promessa dita em voz alta é promessa que o dia cobra.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "o dia cobra"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Ninguém sabe quem inventou. Dizem que foi o sino, que ouviu uma promessa de amor e ficou com ciúme. Mas todo mundo concorda: o dia cobra.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "sino"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Normalmente a cobrança demora. Pode levar uma vida inteira. Mas uma vez por ano, na lua cheia de dezembro, o dia fica com pressa.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "pressa"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Chamam essa semana de Semana Pronta. Sete dias em que toda promessa vence em vinte e quatro horas. Todo mundo fala baixinho, e com muito cuidado.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "Semana Pronta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Menos o meu pai. Ele chegou do trabalho, abriu um sorriso e disse: eu falo o que eu quiser, promessa é só palavra.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "só palavra"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A minha mãe fez o sinal da cruz. O Dudu, meu irmão de seis anos, arregalou o olho. E o Pipoca, nosso cachorro, escondeu o focinho debaixo da pata.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "Pipoca"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Lá em casa é assim: o meu pai promete tudo, a minha mãe cumpre tudo, o Dudu cobra tudo e a vó Zefa anota tudo no caderninho dela.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "vó Zefa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Segunda-feira. O primeiro a prometer foi o Dudu. Estava com um prato de brócolis na frente e jurou: eu como tudo, só não me obriga.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "brócolis"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na mesma hora, o prato ficou limpo. O Dudu nem mexeu a boca. O brócolis sumiu do prato e foi direto pra barriga dele, sem passar pelo gosto.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "limpo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele ficou verde, de enjoo e de susto. Pela primeira vez na vida, o Dudu perdeu a fome. Eu devia ter avisado: promessa tem letra miúda.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "letra miúda"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O meu pai riu. Disse que era coincidência. E prometeu, só pra provar: eu juro que amanhã eu arrumo a goteira da cozinha.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "goteira"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na terça de manhã, a goteira estava consertada. Mas o teto inteiro da cozinha tinha ido embora junto, e a gente tomou café olhando as nuvens.",
+   "cena": {
+    "tipo": "forro"
+   },
+   "destaques": [
+    "teto"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A minha mãe subiu na cadeira de camisola, olhou o céu azul onde antes tinha reboco e disse só uma coisa: ninguém reclama. A gente jantou olhando as estrelas.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "ninguém reclama"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi o jantar mais bonito do mês. Mas o meu pai ficou quieto, olhando o que ele tinha feito. Pela primeira vez, ele começou a ter medo da própria boca.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "medo da própria boca"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na rua, a cidade inteira estava aprendendo do mesmo jeito. O padeiro prometeu que o pão ia sair mais cedo. Saiu na véspera, às três da manhã, ainda quente.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "padeiro"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "A dona Nena prometeu devolver a panela da vizinha hoje. A panela voltou sozinha, voando pela rua, com o feijão dentro, ainda fumegando.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "panela"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A fila do pão virou festa. Todo mundo prometendo coisa pequena, e vendo a cidade cumprir. Era bonito de assistir. E perigoso de ouvir.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "perigoso"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi aí que o prefeito subiu num caixote na praça e fez o discurso mais sincero da vida dele: eu prometo que ninguém, nesta cidade, vai passar fome.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "prefeito"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A praça inteira ficou em silêncio. Em dez segundos, das chaminés de todas as casas saiu cheiro de comida. Mesa posta, panela cheia, pra cidade inteira.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "cheiro de comida"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi o dia em que ninguém dormiu com fome. O prefeito chorou em cima do caixote. A promessa dele valeu mais que uma eleição.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "chorou"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu aprendi a primeira lição da Semana Pronta: promessa boa vira banquete. Mas promessa solta, com raiva, vira confusão. E a confusão chegou na quarta.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "promessa boa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quarta-feira. O meu pai brigou com o vizinho, o seu Tonico, por causa do muro, e soltou a frase mais perigosa da semana: eu nunca mais falo com você.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "nunca mais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Pronto. Meu pai ficou sem voz com o seu Tonico. Só com ele. Com o resto do mundo, tudo normal. Os dois discutiam pela janela, abrindo e fechando a boca, sem som.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "sem voz"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Parecia teatro mudo. E o seu Tonico, de raiva, tinha prometido também: nunca mais olho pra você. Então virou de costas e ficou assim o dia inteiro, até na horta.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "de costas"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu vi os dois brigados pelo muro, os dois morrendo de saudade do outro, e pensei: preciso fazer alguma coisa. E aí cometi o meu erro. Eu também prometi.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "eu também prometi"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu disse, olhando pro muro: amanhã esses dois vão rir juntos. Falei sem pensar. Foi a promessa mais pesada que eu já carreguei.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "rir juntos"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quinta-feira, às oito da manhã, o meu pai e o seu Tonico se encontraram no muro. Olharam um pro outro. E começaram a rir, ao mesmo tempo, sem poder parar.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "rir"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Riram por três horas. Caíram no chão. Choraram. O seu Tonico pediu perdão entre uma risada e outra, e o meu pai pediu perdão de volta, todo torto.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "perdão"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quando conseguiram parar, estavam abraçados no meio da terra, de barriga doendo. A voz do meu pai tinha voltado. A primeira frase foi: bom dia, vizinho.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "bom dia, vizinho"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A promessa tinha cobrado a minha risada. Mas ninguém reclamou. Descobri que o dia cobra do jeito dele, mas nem sempre cobra caro.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "nem sempre cobra caro"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Sexta-feira. A dona Nena, a maior fofoqueira da cidade, estava na fila da padaria e prometeu, de dedo em riste: eu nunca mais falo da vida de ninguém.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "fofoqueira"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ficou muda. Só pra falar mal dos outros, claro. Pra comprar pão, falava normal. Mas na hora da fofoca, saía só ar, e um cuspe pequeno.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "só ar"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A cidade ficou tão silenciosa que dava pra ouvir as galinhas conversando. Eu juro que ouvi uma dizer: finalmente. Foi o dia mais quieto da minha vida.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "galinhas"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "À noite, meu pai olhou pra janela e contou pro Dudu a história da Lua. O Dudu perguntou: pai, você me leva lá um dia? E o meu pai, distraído, respondeu.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "Lua"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele disse: levo, filho. Um dia eu te levo na Lua. Eu estava na porta e vi o rosto do meu pai mudar de cor. Ele percebeu o que tinha falado.",
+   "cena": {
+    "tipo": "tiaoPorta"
+   },
+   "destaques": [
+    "levo na Lua"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na manhã de sábado, a gente acordou sem peso. A casa inteira flutuava no escuro, e pela janela, bem pertinho, tinha um chão cinza, cheio de buracos, e brilhando.",
+   "cena": {
+    "tipo": "forro"
+   },
+   "destaques": [
+    "sem peso"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A Lua tinha cheiro de queijo, igual dizem. O Dudu pulou dos pés ao teto em cinco segundos. O meu pai colocou a mão na cabeça. Eu acho que ele chorou.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "cheiro de queijo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A gente pisou na Lua de pijama e de chinelo. O Dudu fez um boneco de poeira. A minha mãe fez café num fogareiro. E o Pipoca latiu pra Terra.",
+   "cena": {
+    "tipo": "tiaoCampo"
+   },
+   "destaques": [
+    "de pijama"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi quando o meu pai se deu conta, e ficou branco: pessoal, como é que a gente volta? Todo mundo olhou pra todo mundo, e nenhum de nós sabia.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "como a gente volta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A minha mãe, que cumpre tudo, tomou o último gole de café, apertou o cinto da camisola e falou com a voz mais tranquila do mundo: a gente volta pra casa pro almoço.",
+   "cena": {
+    "tipo": "mae",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "pro almoço"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Doze horas em ponto, sem tropeço, a casa desceu do escuro, passou pelas nuvens e pousou em cima do nosso terreno. Com o almoço pronto. Era macarrão.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "doze horas"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A minha mãe nunca prometeu nada pra ninguém a vida inteira, só avisou. E, por isso, a promessa dela era a única que não doía em ninguém.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "só avisou"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Do passeio, o Dudu só trouxe poeira de Lua nos chinelos. Ele quis guardar uma pedrinha, mas o meu pai fez o menino prometer que ia devolver. Ele prometeu, e a pedra voltou sozinha pra Lua.",
+   "cena": {
+    "tipo": "tiaoCampo"
+   },
+   "destaques": [
+    "pedrinha"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No almoço, ninguém falou de outra coisa. Meu pai pediu desculpa pra minha mãe por cada coisa que tinha prometido. Ela só passou o macarrão e disse: promessa boa é a que você cumpre sem avisar.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "sem avisar"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi aí que eu reparei em uma coisa. A vó Zefa não tinha prometido nada em seis dias. Nem uma promessinha. Nem um eu volto já.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "nada em seis dias"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "De noite, sentei do lado dela, na cadeira de balanço, e perguntei: vó, por que a senhora nunca promete nada? Ela parou de tricotar.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "nunca promete"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela falou: Tião, promessa pequena a gente faz toda hora, e esquece. Promessa grande a gente só faz uma vez. E tem que valer a pena.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "promessa grande"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Perguntei: e qual vai ser a sua? Ela sorriu um sorriso muito antigo, de quem esperou setenta e dois anos. E falou: amanhã você vê.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "amanhã você vê"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu passei a noite em claro. Cada vez que o relógio da igreja batia, eu me perguntava: o que uma pessoa que nunca prometeu nada vai prometer?",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "relógio"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Pela fresta da porta, eu vi a vó Zefa levantar de madrugada. Ela foi até a janela, olhou a Lua, pequenininha agora, e disse bem baixinho, só pra nós.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "bem baixinho"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela disse: eu prometo que vou ficar com vocês pra sempre. Pronto. Foi a promessa mais curta da Semana Pronta. E eu ouvi tudo.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "pra sempre"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu fiquei com medo. Pra sempre é muita coisa. Eu pensei: o que o dia vai cobrar de uma promessa dessas, em vinte e quatro horas?",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "pra sempre"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No domingo, acordei com um cheiro conhecido. Era café, com um pouquinho de canela. O cheiro da vó Zefa. Só que ela ainda estava dormindo.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "cheiro de café"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Olhei meu pulso, e tinha uma pulseira de lã, vermelha, bem apertadinha, que eu nunca tinha visto. Era do tamanho exato do meu braço.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "pulseira de lã"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Fui até o quarto do meu pai. Ele também tinha uma, azul. A minha mãe, uma amarela. O Dudu, uma verde, que ele cheirava e dava risada.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "uma pra cada um"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Até o Pipoca tinha uma coleira de lã, cor de laranja, e o rabo dele balançava como se ela tivesse acabado de fazer carinho.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Pipoca"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A vó Zefa apareceu na porta de roupão, bocejando, com a agulha de tricô na mão. Ela olhou pra gente e disse: pronto. Agora eu estou com vocês.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "agora eu estou com vocês"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E a gente entendeu. A promessa dela não era sobre o tempo. Ninguém fica pra sempre. Era sobre deixar um pedaço, um calor, um cheiro de café, em cada um.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "um pedaço"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Cada pulseira esquentava quando a gente pensava nela. A minha esquenta até hoje, na hora do café. É a vó Zefa, dando bom dia, do jeito dela.",
+   "cena": {
+    "tipo": "mao",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "esquenta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A semana acabou na meia-noite do domingo. O sino bateu doze vezes e a regra apagou. Na segunda, a gente podia prometer o que quisesse, sem consequência.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "meia-noite"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas ninguém prometeu nada de exagero. O meu pai nunca mais disse nunca mais. E o seu Tonico, todo domingo, deixa um pedaço de bolo no muro.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "nunca mais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O padeiro agora avisa só o que consegue fazer. A dona Nena fala bem dos outros, e ainda fala bastante. E o prefeito, todo ano, abre a praça e dá almoço pra quem tiver fome.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "dá almoço"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Dudu voltou a comer brócolis, sem prometer nada. Disse que agora o gosto era dele, e não da promessa. Eu fiquei com orgulho do meu irmão.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "gosto era dele"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Descobri uma coisa que eu não sabia. Prometer não é falar bonito. Prometer é deixar o dia inteiro com a conta pra pagar. E tem gente que paga com o sorriso.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "conta pra pagar"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Se você tivesse que cumprir tudo o que prometeu em vinte e quatro horas, quantas promessas você já teria quebrado só esta semana?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "quantas promessas"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu te faço um desafio: faça hoje uma promessa pequena, de verdade, pra alguém que você ama. E cumpra antes de a noite chegar. Depois me conta aqui nos comentários.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "desafio"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "E qual foi a maior promessa que alguém já cumpriu pra você? Comenta aí, que eu leio todas. E se você gostou da Semana Pronta, se inscreve no canal.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "comenta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Amanhã tem outra história do mundo do Tião, de outro gênero e de outra cidade. Até lá, cuidado com o que você fala em voz alta. O dia escuta.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "o dia escuta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "SUA PROMESSA?",
+  "sub": "faz uma hoje e cumpre"
+ },
+ "variante": {
+  "gancho": "e-se",
+  "genero": "fantasia",
+  "premissa": "palavra",
+  "duracao": "10-12min",
+  "legenda": "padrao",
+  "cta": "desafio",
+  "tom": "emocionante"
+ },
+ "thumb": {
+  "cena": "tiaoThumb",
+  "o": {},
+  "ilustracao": "palavra-do-dia",
+  "curta": "PROMESSA = LEI",
+  "linhas": [
+   "TODA PROMESSA",
+   "*SE CUMPRE*",
+   "EM 24 HORAS"
+  ],
+  "selo": "LENDAS DO BRASIL",
+  "arte": "Colorful cartoon illustration of a small round-headed boy standing on the moon in pajamas next to his family's wooden house floating in space, glowing red ribbons coming out of his mouth as promises, a giant clock with 24 marks behind him, warm purple and gold sky, expressive big eyes, no text"
+ },
+ "textos": {
+  "youtube_titulo": "E se toda promessa que você fizesse se CUMPRISSE em 24 horas?",
+  "descricao": "E se toda promessa que você fizesse se cumprisse em 24 horas, durante 7 dias? Na cidade do Tião existe a Semana Pronta: uma vez por ano, o dia cobra rápido tudo o que a gente fala em voz alta. O Dudu promete comer brócolis e o prato limpa sozinho, o pai promete consertar a goteira e leva o teto junto, o prefeito promete que ninguém passa fome e a cidade inteira cheira a comida. Até que uma promessa leva a casa pra Lua, e só a vó Zefa, que nunca prometeu nada, guarda a promessa mais bonita da semana. Uma história de fantasia, humor e emoção.\n\nDesafio: faça hoje uma promessa pequena pra alguém que você ama e cumpra. Conta nos comentários!\n\n#historia #animacao #fantasia #promessa #ese",
+  "tags": [
+   "na minha cidade",
+   "e se",
+   "e se você",
+   "promessa",
+   "fantasia",
+   "lendas do brasil",
+   "história animada",
+   "família",
+   "humor",
+   "emocionante"
+  ]
+ }
+}

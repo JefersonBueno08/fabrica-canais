@@ -1,0 +1,153 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Na minha cidade, todo mundo nasce com uma estrela na mão",
+ "gancho": "ESTRELA NA MÃO",
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "legenda_estilo": "caixa",
+ "trechos": [
+  {
+   "fala": "Na minha cidade, todo mundo nasce com uma estrela na mão. Ela só apaga quando você faz o primeiro amigo de verdade.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "estrela"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "A do meu irmão Dudu apagou aos quatro anos, quando ele achou o Pipoca debaixo da mesa. A minha, aos doze, continuava acesa.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "continuava acesa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na escola diziam que eu era estranho demais pra ter amigo. Eu escondia a mão no bolso.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "estranho demais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Uma noite, o Dudu entrou no quarto de pijama, pegou a minha mão acesa e perguntou: Tião, a gente é amigo, ou só irmão?",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "amigo ou irmão"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu respondi sem pensar: os dois, ué. A luz diminuiu devagar, até virar um pontinho e apagar. Ficou quentinha.",
+   "cena": {
+    "tipo": "mao",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "apagar"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Meu primeiro amigo de verdade dormia no quarto do lado. Quem foi o seu? Comenta aqui.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "primeiro amigo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "variante": {
+  "gancho": "na-minha-cidade",
+  "genero": "fofura",
+  "premissa": "outra",
+  "duracao": "30-40s",
+  "legenda": "caixa",
+  "cta": "segue",
+  "tom": "emocionante"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, todo mundo nasce com uma ESTRELA na mão 🥹 #shorts",
+  "youtube_titulo": "Na minha cidade, todo mundo nasce com uma ESTRELA na mão 🥹",
+  "tiktok": "Na minha cidade, todo mundo nasce com uma estrela na mão 🥹 #fyp #historia #animacao #fofura #naminhacidade",
+  "descricao": "Na cidade do Tião, a estrela da palma da mão só apaga quando você faz o primeiro amigo de verdade. A do Tião ficou acesa até os 12 anos.\n\nQuem foi o seu primeiro amigo de verdade? Comenta aqui!\n\n#shorts #historia #animacao #fofura\n\nO vídeo completo está no canal: E se toda promessa que você fizesse se CUMPRISSE em 24 horas?",
+  "tags": [
+   "na minha cidade",
+   "e se",
+   "e se você",
+   "promessa",
+   "fantasia",
+   "lendas do brasil",
+   "fofura",
+   "amizade",
+   "irmãos",
+   "estrela"
+  ]
+ }
+}
