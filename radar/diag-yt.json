@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-07T02:17:32.591Z",
+ "quando": "2026-12-07T02:24:29.665Z",
  "canais": {
   "lendas": {
    "ok": false,
@@ -8,10 +8,7 @@
    "descricao": "Token has been expired or revoked."
   },
   "nico": {
-   "ok": false,
-   "http": 400,
-   "erro": "invalid_grant",
-   "descricao": "Token has been expired or revoked."
+   "ok": true
   }
  }
 }
