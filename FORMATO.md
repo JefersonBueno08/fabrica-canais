@@ -1,3 +1,5 @@
+# LEIA PRIMEIRO: FORMATO-ajuste-06-12.md (histórias completas, gêneros variados, título/descrição/hashtags; vale mais que o resto).
+
 # LEIA PRIMEIRO: FORMATO-redirecionamento-03-12.md (novas premissas do Nico e Lendas em formato de novela; vale mais que o resto).
 
 # LEIA TAMBÉM: FORMATO-decisoes-02-12.md (tom divertido, campo "variante", análise semanal). Os vídeos antigos ficam.
