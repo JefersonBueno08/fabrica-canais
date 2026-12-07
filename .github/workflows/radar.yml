@@ -26,6 +26,9 @@ jobs:
         run: |
           echo "$ENV_NICO" > fabrica-nico/.env.local
           echo "$ENV_LENDAS" > fabrica-terror/.env.local
+      - name: Diagnóstico das autorizações do YouTube
+        continue-on-error: true
+        run: node fabrica-comum/diag-yt.mjs
       - name: Ler o canal E Se?
         run: node fabrica-comum/radar-eses.mjs ESeocifial
       - name: Ler os canais de referência
@@ -34,6 +37,7 @@ jobs:
       - name: Listar o que já está no nosso YouTube
         run: node fabrica-comum/listar-yt.mjs
       - name: Guardar
+        if: always()
         run: |
           git config user.name "fabrica-bot"
           git config user.email "fabrica-bot@users.noreply.github.com"
