@@ -1,0 +1,16 @@
+{
+ "quando": "2026-12-07T07:16:45.296Z",
+ "publicado": {
+  "youtube_longo": {
+   "id": "XPSD-xYaG_4",
+   "link": "https://youtu.be/XPSD-xYaG_4",
+   "status": "uploaded",
+   "privacidade": "private",
+   "agendado": "2026-12-07T23:00:00Z",
+   "quando": "2026-12-07T07:16:51.867Z"
+  }
+ },
+ "saidas": [
+  "youtube_longo: ok https://youtu.be/XPSD-xYaG_4 (private)"
+ ]
+}
