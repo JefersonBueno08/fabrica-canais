@@ -70,7 +70,7 @@ const browser = await puppeteer.launch({ executablePath: CHROME, headless: true,
 for (const [nome, fw, fh, vert] of [["thumb-youtube.png", 1280, 720, false], ["capa-vertical.png", 1080, 1920, true]]) {
   const p = await browser.newPage();
   await p.setViewport({ width: fw, height: fh });
-  await p.setContent(pagina(fw, fh, vert).replace("</body>", (vert ? "" : objetosSvg(_t.objetos, fw, fh, "lendas")) + "</body>"), { waitUntil: "load" });
+  await p.setContent(pagina(fw, fh, vert).replace("</body>", ((vert || _t.ilustracao) ? "" : objetosSvg(_t.objetos, fw, fh, "lendas")) + "</body>"), { waitUntil: "load" });
   await p.evaluate(() => document.fonts.ready);
   await p.screenshot({ path: path.join(pasta, nome) });
   console.log("ok", nome);

@@ -28,3 +28,9 @@ Fonte: `radar/refs.md` e `radar/refs.json` (canais Miko, The If Lab, One Small I
 
 ## CAPAS 100% AUTOMÁTICAS (07/12/2026, sem IA de imagem, sem custo)
 O robô desenha a capa em código: personagem grande, texto gigante com contorno (`thumb.curta` / `thumb.linhas`) e **objetos desenhados** escolhidos pelo roteiro em `thumb.objetos` (lista de 1 a 3 nomes). Nomes válidos: moedas, notas, relogio, raio, lupa, bomba, coracao, interrogacao, seta, cadeado. Escolha os que contam a ideia do vídeo (dinheiro: notas, moedas; tempo: relogio; poder: raio; mistério: lupa, interrogacao; perigo: bomba; segredo: cadeado). Ex.: `"thumb": {"curta":"R$ 1 DOBRA", "linhas":["R$ 1","DOBRANDO","TODA HORA"], "selo":"GRANA COM NICO", "objetos":["notas","relogio"]}`.
+
+## CAPA ILUSTRADA (07/12/2026): AUTOMÁTICA, usa a biblioteca de cenas em capas-banco/
+Em todo longo: `"thumb": {"ilustracao": "<cena>", "curta": "TEXTO GIGANTE (até 22 caracteres)"}`. A cena vira o fundo (ilustração de IA já pronta) e o robô põe a frase gigante com contorno por cima. Escolha a cena que combina com o tema:
+- **Nico** (capas-banco/nico): dinheiro-chuva, tornado-dinheiro, divida-montanha, relogio-moedas, mercado-caro, cofre-aberto, cartao-monstro, arvore-moedas, salario-cai.
+- **Lendas** (capas-banco/lendas): superpoder, sombra-lua, palavra-do-dia, casa-misteriosa, cao-falante, voo-cidade, espelho-coroa, loop-tempo.
+Varie a cena de um vídeo pro outro. Se nenhuma servir, deixe sem `ilustracao` (cai na capa desenhada em código).
