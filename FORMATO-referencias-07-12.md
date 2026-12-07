@@ -25,3 +25,6 @@ Fonte: `radar/refs.md` e `radar/refs.json` (canais Miko, The If Lab, One Small I
 - **Um único assunto por Short**, entendível por quem nunca viu o canal. Sem "Parte N".
 - **Título:** gancho nas primeiras palavras, número ou detalhe concreto, 1 emoji, `#shorts`. Descrição com pergunta pro comentário e 3 a 5 hashtags.
 - Cada Short puxa pro longo do mesmo tema só no comentário fixado/descrição, não com "continua".
+
+## CAPAS 100% AUTOMÁTICAS (07/12/2026, sem IA de imagem, sem custo)
+O robô desenha a capa em código: personagem grande, texto gigante com contorno (`thumb.curta` / `thumb.linhas`) e **objetos desenhados** escolhidos pelo roteiro em `thumb.objetos` (lista de 1 a 3 nomes). Nomes válidos: moedas, notas, relogio, raio, lupa, bomba, coracao, interrogacao, seta, cadeado. Escolha os que contam a ideia do vídeo (dinheiro: notas, moedas; tempo: relogio; poder: raio; mistério: lupa, interrogacao; perigo: bomba; segredo: cadeado). Ex.: `"thumb": {"curta":"R$ 1 DOBRA", "linhas":["R$ 1","DOBRANDO","TODA HORA"], "selo":"GRANA COM NICO", "objetos":["notas","relogio"]}`.
