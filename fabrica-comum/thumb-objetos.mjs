@@ -28,6 +28,6 @@ export function objetosSvg(lista, w = 1280, h = 720, lado = "ambos") {
     itens.push(OBJ[n](Math.round(w * fx), Math.round(h * fy), s * (h / 720), r));
     if (!PRONTOS[lado] && nomes.length <= 3) itens.push(OBJ[n](Math.round(w * (fx > 0.5 ? fx - 0.1 : fx + 0.1)), Math.round(h * (fy > 0.5 ? fy - 0.3 : fy + 0.3)), s * 0.55 * (h / 720), -r));
   });
-  return `<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="position:absolute;inset:0;pointer-events:none;filter:drop-shadow(0 8px 0 rgba(0,0,0,.28))">${itens.join("")}</svg>`;
+  return `<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="position:absolute;left:0;top:0;right:auto;bottom:auto;width:${w}px;height:${h}px;pointer-events:none;filter:drop-shadow(0 8px 0 rgba(0,0,0,.28))">${itens.join("")}</svg>`;
 }
 export const NOMES_OBJETOS = Object.keys(OBJ);
