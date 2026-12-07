@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07T11:59:52.150Z",
+ "gerado": "2026-12-07T15:02:35.654Z",
  "status": "atencao",
  "itens": [
   {
@@ -23,7 +23,7 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "2 agendado(s)",
+   "detalhe": "1 agendado(s)",
    "grave": false
   },
   {
@@ -41,7 +41,7 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Grana com Nico)",
    "ok": true,
-   "detalhe": "2 agendado(s)",
+   "detalhe": "1 agendado(s)",
    "grave": false
   },
   {
@@ -59,7 +59,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 3 h",
+   "detalhe": "atualizado há 6 h",
    "grave": false
   }
  ]
