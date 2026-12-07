@@ -7,6 +7,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+// qualquer erro vira um relatório legível (nunca derruba o resto do radar)
+process.on("uncaughtException", (e) => { fs.mkdirSync(path.join(RAIZ, "radar"), { recursive: true }); fs.writeFileSync(path.join(RAIZ, "radar/refs.md"), "# ERRO ao ler as referências\n" + String(e && e.stack || e).slice(0, 1500)); console.log("erro:", e && e.message); process.exit(0); });
 const lista = JSON.parse(fs.readFileSync(path.join(RAIZ, "radar/refs-lista.json"), "utf8"));
 const env = Object.fromEntries(fs.readFileSync(path.join(RAIZ, "fabrica-nico/.env.local"), "utf8").split(/\r?\n/).map((l) => l.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/)).filter(Boolean).map((m) => [m[1], m[2].replace(/^["']|["']$/g, "")]));
 const tk = (await (await fetch("https://oauth2.googleapis.com/token", { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" }, body: new URLSearchParams({ client_id: env.YT_CLIENT_ID, client_secret: env.YT_CLIENT_SECRET, refresh_token: env.YT_REFRESH_TOKEN, grant_type: "refresh_token" }) })).json()).access_token;

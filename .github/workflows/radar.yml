@@ -29,6 +29,7 @@ jobs:
       - name: Ler o canal E Se?
         run: node fabrica-comum/radar-eses.mjs ESeocifial
       - name: Ler os canais de referência
+        continue-on-error: true
         run: node fabrica-comum/radar-refs.mjs
       - name: Listar o que já está no nosso YouTube
         run: node fabrica-comum/listar-yt.mjs
