@@ -4,6 +4,7 @@
 // episodio.json → "thumb": { "linhas": ["R$ 300 POR MÊS", "*VIRA R$ 60 MIL*"], "selo": "10 ANOS DEPOIS", "palco": [ {el:"nico",pose:"comemora",luz:true}, ... ] }
 // (*texto* = amarelo; palco é opcional: sem ele, só o Nico apontando)
 import fs from "node:fs";
+import { objetosSvg } from "../fabrica-comum/thumb-objetos.mjs";
 import path from "node:path";
 import puppeteer from "puppeteer-core";
 import { defs, palco, PW, PH } from "./nico.mjs";
@@ -43,6 +44,7 @@ if (_t.estilo === "ese") {
   .tit { position:absolute; left:0; right:0; top:14px; text-align:center; font-weight:900; font-size:176px; line-height:1; color:#fff; letter-spacing:-.02em; -webkit-text-stroke:14px #111; paint-order:stroke fill; text-shadow:0 10px 0 #111; }
   </style></head><body><div class="raios"></div><svg viewBox="0 0 ${PW} ${PH}">${defs}${p0.svg}</svg><div class="tit">${esc(CURTA)}</div></body></html>`;
 }
+html = html.replace("</body>", objetosSvg(_t.objetos, 1280, 720, _t.estilo === "ese" ? "ambos" : "direita") + "</body>");
 const browser = await puppeteer.launch({ executablePath: CHROME, headless: true, args: CHROME_ARGS });
 const p = await browser.newPage();
 await p.setViewport({ width: 1280, height: 720 });

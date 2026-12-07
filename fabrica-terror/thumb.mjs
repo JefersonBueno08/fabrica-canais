@@ -3,6 +3,7 @@
 // Uso: node thumb.mjs <pasta-do-episodio>   (lê "thumb" do episodio.json)
 // episodio.json → "thumb": { "cena": "rostoDela", "linhas": ["NUNCA DURMA", "*DE BARRIGA*", "PRA CIMA"], "selo": "LENDA DE MINAS · PARTE 1" }
 import fs from "node:fs";
+import { objetosSvg } from "../fabrica-comum/thumb-objetos.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import puppeteer from "puppeteer-core";
@@ -67,7 +68,7 @@ const browser = await puppeteer.launch({ executablePath: CHROME, headless: true,
 for (const [nome, fw, fh, vert] of [["thumb-youtube.png", 1280, 720, false], ["capa-vertical.png", 1080, 1920, true]]) {
   const p = await browser.newPage();
   await p.setViewport({ width: fw, height: fh });
-  await p.setContent(pagina(fw, fh, vert), { waitUntil: "load" });
+  await p.setContent(pagina(fw, fh, vert).replace("</body>", (vert ? "" : objetosSvg(_t.objetos, fw, fh, "direita")) + "</body>"), { waitUntil: "load" });
   await p.evaluate(() => document.fonts.ready);
   await p.screenshot({ path: path.join(pasta, nome) });
   console.log("ok", nome);
