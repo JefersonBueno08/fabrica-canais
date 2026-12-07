@@ -65,7 +65,14 @@ for (const canal of ["lendas", "nico"]) {
   dias.sort((a, b) => (a.data + a.hora).localeCompare(b.data + b.hora));
   canais[canal] = { dias, relatorio: lerJ(path.join(RAIZ, canal === "nico" ? "fabrica-nico" : "fabrica-terror", "relatorio-semanal.json")) };
 }
-const estado = { atualizado: new Date().toISOString(), dias: canais.lendas.dias, relatorio: canais.lendas.relatorio, radar: lerJ(path.join(RAIZ, "radar/eseo.json")), nico: { dias: canais.nico.dias, relatorio: canais.nico.relatorio } };
+// Aba "Radar viral": vídeos mais rápidos do E Se? e dos canais de referência + a engenharia reversa escrita (radar/analise-referencias.json)
+const eseo = lerJ(path.join(RAIZ, "radar/eseo.json"), {}), refs = lerJ(path.join(RAIZ, "radar/refs.json"), {});
+const itens = [];
+for (const v of eseo.por_vph || []) itens.push({ titulo: v.titulo, por_hora: v.vph, views: v.views, formato: `longo ${Math.round(v.duracao_s / 60)} min`, canal: "E Se?", thumb: `https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`, link: `https://youtu.be/${v.id}` });
+for (const c of refs.canais || []) for (const v of c.top_vph || []) itens.push({ titulo: v.titulo, por_hora: v.vph, views: v.views, formato: `${v.tipo} ${Math.round(v.duracao_s / 60)} min`, canal: c.titulo, thumb: `https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`, link: `https://youtu.be/${v.id}` });
+itens.sort((a, b) => b.por_hora - a.por_hora);
+const radarPainel = { atualizado: eseo.atualizado || refs.gerado || new Date().toISOString(), janela_horas: 0, analise: lerJ(path.join(RAIZ, "radar/analise-referencias.json")), top: itens.slice(0, 20) };
+const estado = { atualizado: new Date().toISOString(), dias: canais.lendas.dias, relatorio: canais.lendas.relatorio, radar: radarPainel, nico: { dias: canais.nico.dias, relatorio: canais.nico.relatorio, radar: radarPainel } };
 if (SECO) { console.log(JSON.stringify(estado, null, 1).slice(0, 2500)); process.exit(0); }
 if (!env.LENDAS_API_TOKEN) { console.log("sem LENDAS_API_TOKEN: nada enviado"); process.exit(1); }
 const r = await F(`${SITE}?acao=estado`, { method: "POST", headers: { ...H, "content-type": "application/json" }, body: JSON.stringify(estado) });

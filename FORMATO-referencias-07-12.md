@@ -17,3 +17,11 @@ Fonte: `radar/refs.md` e `radar/refs.json` (canais Miko, The If Lab, One Small I
 - **Escalada exponencial e poderes** são prioridade de premissa; sempre com números concretos no título e na capa.
 - **Capa:** `roteiro.json` ganha `thumb.arte` = descrição em inglês da ilustração (cenário, ação, personagem, objeto-chave, sem texto) e `thumb.curta` (0 a 3 palavras). A ilustração é gerada à parte e a frase entra por cima.
 - Cada vídeo tem ritmo de 1 consequência nova por minuto e fecha com uma pergunta pro comentário.
+
+## SHORTS QUE ATRAEM (decisão do dono, 07/12/2026): Shorts também precisam ser MUITO bons
+- **1º segundo:** o absurdo ou o número mais forte já aparece, com texto gigante (campo `gancho`) e a cena em ação. Nada de apresentação.
+- **Ritmo:** cena nova a cada ~3 s, legenda grande de 2 a 3 palavras com destaque, efeito sonoro na virada.
+- **História completa de 30 a 45 s** (começo, meio, fim) com UMA virada surpreendente no final e uma pergunta pro comentário. Termina de um jeito que dá vontade de rever (final que conecta com o começo).
+- **Um único assunto por Short**, entendível por quem nunca viu o canal. Sem "Parte N".
+- **Título:** gancho nas primeiras palavras, número ou detalhe concreto, 1 emoji, `#shorts`. Descrição com pergunta pro comentário e 3 a 5 hashtags.
+- Cada Short puxa pro longo do mesmo tema só no comentário fixado/descrição, não com "continua".
