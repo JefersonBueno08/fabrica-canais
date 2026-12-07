@@ -4,6 +4,7 @@
 // A pasta precisa de: episodio.json, palavras.json (tempo de cada palavra) e assets/audio/narracao.mp3.
 // Sai em <pasta>/9x16/ e <pasta>/16x9/ (cada um é um projeto: preview, check, render).
 import fs from "node:fs";
+import { cssLegenda } from "../fabrica-comum/legenda-estilos.mjs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { defs, cena, W, H } from "./cenas.mjs";
@@ -110,6 +111,7 @@ ${ep.gancho ? `  #gancho { position:absolute; left:40px; right:40px; top:${vert 
   #faixa-leg { position:absolute; left:0; right:0; top:${vert ? 1000 : 700}px; height:${vert ? 520 : 380}px; z-index:15; pointer-events:none;
     background:linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.62) 35%, rgba(0,0,0,.62) 65%, rgba(0,0,0,0)); }
   .leg span { display:inline-block; }
+  ${cssLegenda(ep.legenda_estilo, vert)}
   .leg .dest { color:var(--brasa); text-shadow:0 0 28px rgba(224,57,43,.55), 0 6px 24px rgba(0,0,0,.95); }
   .cartao { position:absolute; left:0; right:0; top:${vert ? 1180 : 740}px; z-index:25; text-align:center; }
   #cartao-t { font-weight:700; font-size:${vert ? 230 : 160}px; line-height:1; color:var(--creme); text-shadow:0 10px 40px #000; }

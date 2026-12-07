@@ -6,6 +6,7 @@
 //   cenas:[{ ini, texto:{pre,grande,it,cor,conta:{de,ate,prefixo,sufixo,dur},t:{pre,grande,it}}, palco:[{el,x,...}] }],
 //   sons:[{arq,t,vol}], thumb, textos }
 import fs from "node:fs";
+import { cssLegenda } from "../fabrica-comum/legenda-estilos.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { defs, palco, PW, PH, COR } from "./nico.mjs";
@@ -103,6 +104,7 @@ function construir(formato) {
   .leg { position:absolute; left:${vert ? 90 : 300}px; right:${vert ? 90 : 300}px; top:${vert ? 1495 : 935}px; text-align:center; font-weight:900; font-size:${vert ? 54 : 44}px; line-height:1.1; color:#f4f4f2; text-transform:uppercase; z-index:20;
     text-shadow:0 4px 18px rgba(0,0,0,.95), 0 0 3px #000; }
   .leg span { display:inline-block; }
+  ${cssLegenda(ep.legenda_estilo, vert)}
   .leg .dest { color:${COR.ouro}; }
   #marca { position:absolute; left:0; right:0; top:${vert ? 1400 : 1000}px; text-align:center; font-weight:800; font-size:${vert ? 30 : 26}px; letter-spacing:.3em; color:#8f929a; z-index:5; }
 ${ep.gancho ? `  #gancho { position:absolute; left:40px; right:40px; top:${vert ? 150 : 60}px; z-index:40; text-align:center; font-family:Inter, sans-serif; font-weight:900; font-size:${vert ? 150 : 120}px; line-height:1.02; color:#fff; text-transform:uppercase; -webkit-text-stroke:12px #111; paint-order:stroke fill; text-shadow:0 8px 0 #111; }` : ""}

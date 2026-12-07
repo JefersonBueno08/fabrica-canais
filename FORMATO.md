@@ -1,3 +1,5 @@
+# LEIA PRIMEIRO: FORMATO-testes-07-12.md (sistema de testes diários: variantes, 80/20, seções novas quando algo estourar).
+
 # LEIA PRIMEIRO: FORMATO-referencias-07-12.md (padrão dos canais que crescem rápido: longos 10-12 min, título E se você + número, capas ilustradas).
 
 # LEIA PRIMEIRO: FORMATO-ajuste-06-12.md (histórias completas, gêneros variados, título/descrição/hashtags; vale mais que o resto).
