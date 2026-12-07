@@ -7,7 +7,7 @@ on:
     - cron: "5 * * * *"
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: painel
   cancel-in-progress: true
@@ -36,3 +36,11 @@ jobs:
         run: node fabrica-comum/saude.mjs
       - name: Enviar o estado ao painel
         run: node fabrica-comum/painel-estado.mjs
+      - name: Guardar o resultado da saúde (sem disparar outras rodadas)
+        if: always()
+        run: |
+          git config user.name "fabrica-bot"
+          git config user.email "fabrica-bot@users.noreply.github.com"
+          git add -f radar/saude.json
+          git diff --cached --quiet || git commit -m "saúde do sistema [skip ci]" -q
+          for t in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
