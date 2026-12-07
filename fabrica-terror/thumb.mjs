@@ -3,6 +3,7 @@
 // Uso: node thumb.mjs <pasta-do-episodio>   (lê "thumb" do episodio.json)
 // episodio.json → "thumb": { "cena": "rostoDela", "linhas": ["NUNCA DURMA", "*DE BARRIGA*", "PRA CIMA"], "selo": "LENDA DE MINAS · PARTE 1" }
 import fs from "node:fs";
+import { paginaIlustrada } from "../fabrica-comum/thumb-ilustrada.mjs";
 import { objetosSvg } from "../fabrica-comum/thumb-objetos.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -26,6 +27,7 @@ const _titulo = String((typeof ep !== "undefined" && ep.textos && ep.textos.yout
 const _caps = (_titulo.match(/[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}/g) || []).filter((w) => w !== "SE").slice(0, 2).join(" ");
 const CURTA = String(_t.curta || _t.valor || (_caps ? _caps + "?" : "E SE...?")).toUpperCase().slice(0, 22);
 function pagina(fw, fh, vert) {
+  if (!vert && _t.ilustracao) { const hi = paginaIlustrada({ canal: "lendas", cena: _t.ilustracao, texto: _t.curta || CURTA, fw, fh }); if (hi) return hi; }
   if (!vert && _t.estilo !== "antigo") {
     // ESE_V2: texto gigante com contorno à esquerda (linhas do roteiro; a última em amarelo), cena inteira à direita
     const vw = 2133, vh = 1200, x0 = CX - vw * 0.72, y0 = 800 - vh * 0.52;

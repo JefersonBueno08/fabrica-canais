@@ -4,6 +4,7 @@
 // episodio.json → "thumb": { "linhas": ["R$ 300 POR MÊS", "*VIRA R$ 60 MIL*"], "selo": "10 ANOS DEPOIS", "palco": [ {el:"nico",pose:"comemora",luz:true}, ... ] }
 // (*texto* = amarelo; palco é opcional: sem ele, só o Nico apontando)
 import fs from "node:fs";
+import { paginaIlustrada } from "../fabrica-comum/thumb-ilustrada.mjs";
 import { objetosSvg } from "../fabrica-comum/thumb-objetos.mjs";
 import path from "node:path";
 import puppeteer from "puppeteer-core";
@@ -45,6 +46,7 @@ if (_t.estilo === "ese") {
   </style></head><body><div class="raios"></div><svg viewBox="0 0 ${PW} ${PH}">${defs}${p0.svg}</svg><div class="tit">${esc(CURTA)}</div></body></html>`;
 }
 html = html.replace("</body>", objetosSvg(_t.objetos, 1280, 720, _t.estilo === "ese" ? "ambos" : "nico") + "</body>");
+if (_t.ilustracao) { const hi = paginaIlustrada({ canal: "nico", cena: _t.ilustracao, texto: _t.curta || CURTA, fw: 1280, fh: 720 }); if (hi) html = hi; }
 const browser = await puppeteer.launch({ executablePath: CHROME, headless: true, args: CHROME_ARGS });
 const p = await browser.newPage();
 await p.setViewport({ width: 1280, height: 720 });
