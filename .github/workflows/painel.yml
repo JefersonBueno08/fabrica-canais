@@ -22,9 +22,17 @@ jobs:
           node-version: 22
       - name: ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-      - name: Chave temporária
+      - name: Chaves temporárias
         env:
           ENV_LENDAS: ${{ secrets.ENV_LENDAS }}
-        run: echo "$ENV_LENDAS" > fabrica-terror/.env.local
+          ENV_NICO: ${{ secrets.ENV_NICO }}
+        run: |
+          echo "$ENV_LENDAS" > fabrica-terror/.env.local
+          echo "$ENV_NICO" > fabrica-nico/.env.local
+      - name: Conferir a saúde do sistema
+        continue-on-error: true
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: node fabrica-comum/saude.mjs
       - name: Enviar o estado ao painel
         run: node fabrica-comum/painel-estado.mjs
