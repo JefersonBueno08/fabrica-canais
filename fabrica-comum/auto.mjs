@@ -51,6 +51,7 @@ if (EL_KEY && EL_VOZ && !process.env.SEM_ELEVENLABS && !R.sem_elevenlabs) {
     if (sub?.character_limit) {
       const resta = sub.character_limit - sub.character_count, uso = sub.character_count / sub.character_limit;
       if (resta < totalChars) throw new Error(`sem créditos (restam ${resta})`);
+      if (totalChars > 1500 && !R.voz_paga) throw new Error("vídeo longo na voz grátis (os créditos ficam pros Shorts)");
       if (uso >= 0.8) fs.writeFileSync(path.join(BASE, "fila", "aviso-creditos.json"), JSON.stringify({ uso_pct: Math.round(uso * 100), usados: sub.character_count, limite: sub.character_limit, quando: new Date().toISOString() }, null, 1));
     }
     // grupos de trechos de até 4500 caracteres (vídeo longo = vários pedidos, com o texto anterior como contexto pra manter o tom)
