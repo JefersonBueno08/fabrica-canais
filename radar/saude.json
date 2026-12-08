@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T06:06:13.161Z",
+ "gerado": "2026-12-08T16:34:02.070Z",
  "status": "atencao",
  "itens": [
   {
@@ -17,19 +17,19 @@
   {
    "nome": "Créditos da ElevenLabs (voz)",
    "ok": false,
-   "detalhe": "93% usados, restam 8.886 de 121.086. Perto do fim: os vídeos passam pra voz grátis quando acabar",
+   "detalhe": "93% usados, restam 7.925 de 121.086. Perto do fim: os vídeos passam pra voz grátis quando acabar",
    "grave": false
   },
   {
    "nome": "Vídeos agendados nas próximas 24 h (Lendas do Brasil)",
-   "ok": false,
-   "detalhe": "nenhum vídeo agendado pras próximas 24 h: o canal pode ficar sem postar",
+   "ok": true,
+   "detalhe": "2 agendado(s)",
    "grave": false
   },
   {
    "nome": "Produção (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "3 na fila de produção, nenhum travado",
+   "detalhe": "0 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -40,14 +40,14 @@
   },
   {
    "nome": "Vídeos agendados nas próximas 24 h (Grana com Nico)",
-   "ok": false,
-   "detalhe": "nenhum vídeo agendado pras próximas 24 h: o canal pode ficar sem postar",
+   "ok": true,
+   "detalhe": "2 agendado(s)",
    "grave": false
   },
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "3 na fila de produção, nenhum travado",
+   "detalhe": "0 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -59,7 +59,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 4 h",
+   "detalhe": "atualizado há 1 h",
    "grave": false
   }
  ]
