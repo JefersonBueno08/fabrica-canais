@@ -1,0 +1,200 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "Na minha cidade, o preço de tudo vem em horas de trabalho",
+ "gancho": "PREÇO EM HORAS",
+ "velocidade": 1.15,
+ "formatos": [
+  "9x16"
+ ],
+ "legenda_estilo": "pop",
+ "variante": {
+  "gancho": "na-minha-cidade",
+  "genero": "ficcao-cientifica",
+  "premissa": "tempo",
+  "duracao": "25-30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, o preço de tudo vem em HORAS 😱 #shorts",
+  "youtube_titulo": "Na minha cidade, o preço de tudo vem em HORAS 😱",
+  "tiktok": "Na minha cidade, o preço de tudo vem em horas de trabalho 😱 #fyp #historia #animacao #dinheiro #educacaofinanceira #tempo",
+  "descricao": "Um tênis de R$ 600 custa 30 horas de trabalho. Um buquê de flores custou 2 horas, e valeu cada minuto.\n\nO que vale mais horas da sua vida? Comenta aqui!\n\nValores ilustrativos, não é recomendação financeira.\n\n#shorts #dinheiro #educacaofinanceira #tempo\n\nO vídeo completo está no canal: E se o seu saldo aparecesse na testa por 30 DIAS?",
+  "tags": [
+   "grana com nico",
+   "educação financeira",
+   "dinheiro",
+   "investir",
+   "guardar dinheiro",
+   "finanças para iniciantes",
+   "valores ilustrativos"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Na minha cidade, o preço de tudo aparece em horas de trabalho, não em reais.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "TÊNIS",
+      "valor": "30 HORAS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "em horas"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu quis um tênis de seiscentos reais. A etiqueta: trinta horas. Uma semana do meu pai na fábrica.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "trinta horas"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Peguei um de cento e vinte reais. Seis horas. Esse eu levei ao caixa sem culpa.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "OUTRO TÊNIS",
+      "valor": "6 HORAS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "seis horas"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "De noite, o meu pai chegou com flores pra minha mãe. Na etiqueta: duas horas de trabalho.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "duas horas"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ele falou: duas horas pra ver esse sorriso. É o preço mais barato que eu já vi.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "pai",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "mais barato"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "E você, o que vale mais horas da sua vida? Comenta aqui. Valores ilustrativos.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "horas da sua vida"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  }
+ ]
+}

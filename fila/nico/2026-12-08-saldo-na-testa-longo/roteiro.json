@@ -1,0 +1,1684 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "E se o seu saldo aparecesse na testa por 30 DIAS?",
+ "gancho": "SALDO NA TESTA",
+ "velocidade": 1,
+ "formatos": [
+  "16x9"
+ ],
+ "legenda_estilo": "padrao",
+ "variante": {
+  "gancho": "e-se",
+  "genero": "comedia",
+  "premissa": "dinheiro",
+  "duracao": "10-12min",
+  "legenda": "padrao",
+  "cta": "enquete",
+  "tom": "engracado"
+ },
+ "sem_elevenlabs": false,
+ "thumb": {
+  "ilustracao": "cofre-aberto",
+  "curta": "SALDO NA TESTA",
+  "linhas": [
+   "SALDO NA TESTA",
+   "*30 DIAS*",
+   "TODO MUNDO VÊ"
+  ],
+  "selo": "GRANA COM NICO",
+  "arte": "Colorful cartoon illustration of a crowd of round-headed cartoon people in a town square with glowing money numbers floating on their foreheads, a shocked boy in front with a small number, a rich man with a giant golden number, coins and bills in the air, bright sunny sky, no text"
+ },
+ "textos": {
+  "youtube_titulo": "E se o seu saldo aparecesse na testa por 30 DIAS?",
+  "descricao": "E se o saldo da sua conta aparecesse na testa durante 30 dias? Na cidade do Nico existe o Mês da Transparência: todo mundo vê o número de todo mundo. O Nico começa com R$ 38,40, o Lucas se endivida pra brilhar, o Seu Fausto muda o preço conforme a testa e o avô esconde três cofres de lata debaixo da cama. No dia 30, a conta do Nico mostra que guardar R$ 4 por dia muda o filme. Uma história de humor com números calculados dia a dia.\n\nSe o seu saldo aparecesse na testa agora, você esconderia ou mostraria? Comenta aqui!\n\nValores ilustrativos, não é recomendação financeira.\n\n#educacaofinanceira #investimento #dinheiro #reservadeemergencia #ese",
+  "tags": [
+   "e se",
+   "e se você",
+   "saldo",
+   "educação financeira",
+   "reserva de emergência",
+   "dívida",
+   "guardar dinheiro",
+   "grana com nico",
+   "investimento",
+   "finanças para iniciantes"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "No primeiro dia, eu entrei na padaria e a moça do caixa olhou pra minha testa. Estava escrito, em letras brilhantes: trinta e oito reais e quarenta centavos. Ela me deu o pão com cara de pena.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SALDO NA TESTA",
+      "valor": "R$ 38,40",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "trinta e oito reais"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "E se o saldo da sua conta aparecesse na testa durante trinta dias? Todo mundo veria, o tempo todo, em tempo real. Fica comigo até o fim, porque o dia trinta mudou o jeito que eu olho pro dinheiro.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "trinta dias"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu sou o Nico, e na minha cidade existe o Mês da Transparência. Uma vez por ano, durante trinta dias, o saldo da conta bancária de cada pessoa acende na testa.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "Mês da Transparência"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Quem inventou foi a Dona Cida, gerente do banco, depois de ouvir a cidade inteira dizer que dinheiro era assunto proibido. Ela falou: então vamos ver quem tem razão.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "Dona Cida"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "As regras são três. Um: o número é o saldo de verdade, atualizado a cada compra. Dois: não dá pra esconder com boné, nem com franja. Três: ele apaga no dia trinta, à meia-noite.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "três regras"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Lá em casa, a primeira reunião foi na cozinha. O meu pai, a minha mãe e eu, de pijama, olhando um pra testa do outro. O pai tinha quatrocentos e doze reais. A mãe, mil duzentos e cinquenta.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "cruzado",
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 720,
+      "pose": "pensa",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "quatrocentos e doze"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O meu pai pediu pra gente não comentar. A minha mãe falou que ia ficar tudo bem. E eu, que sou o menor número da casa, resolvi nem falar nada. Só pensei: gente, a gente é pobre?",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PAI",
+      "valor": "R$ 412",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "o menor número"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia um terminou assim: eu com trinta e oito reais na testa, indo pra escola de boné, e o boné não adiantando nada. O pessoal da rua olhava e sorria com pena.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "Dia um"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia três. Na escola, o Lucas chegou com a testa brilhando: mil e quinhentos reais, que ele ganhou do avô no aniversário. Todo mundo quis sentar do lado dele no recreio.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "triste",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "mil e quinhentos"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Foi a primeira vez que eu entendi que a testa mudava as pessoas. Quem tinha o número maior ganhava convite, sorriso e o último pedaço de pizza. Quem tinha o menor, ficava com a borda.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS",
+      "valor": "R$ 1.500",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "a borda"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia quatro. As lojas começaram a mudar de comportamento. O dono do mercado, Seu Fausto, olhava pra testa de cada cliente e ajustava o preço na hora. Rico pagava mais, pobre pagava menos.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "Seu Fausto"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O pão, que custava um real e cinquenta, saiu por um real pra mim, porque eu tinha trinta e oito reais na testa. Pra Dona Cida, o mesmo pão custou nove reais. Ela pagou e agradeceu.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PÃO NA PADARIA",
+      "valor": "R$ 1 PARA MIM",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "destaques": [
+    "nove reais"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Fiquei achando que a testa pequena era uma vantagem. Dois dias depois, descobri o preço disso. Ninguém queria vender nada caro pra mim, porque ninguém confiava que eu pagaria.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "ninguém confiava"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia cinco. A fila no banco dobrou a esquina. Todo mundo queria falar com a Dona Cida. O motivo: todo mundo tinha um amigo, um primo ou um tio querendo pedir dinheiro emprestado.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "dobrou a esquina"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu vi o número dela pela primeira vez. Oitenta e sete mil reais. Mas aqui vai um detalhe que ninguém percebeu: ela não sorria. Estava cercada de gente, e completamente sozinha.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DONA CIDA",
+      "valor": "R$ 87.000",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "destaques": [
+    "oitenta e sete mil"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia sete. O meu pai chegou em casa irritado. Ninguém tinha pedido dinheiro pra ele, e ele falou, meio brincando, que a testa pequena também tem sua solidão.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "a testa pequena"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A minha mãe riu e respondeu que era a primeira vez que ela via o marido com inveja de gente que tem problema de rico. E ela disse uma coisa que eu anotei no caderno.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "inveja"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ela disse: saldo é uma foto. O que importa é o filme. Uma pessoa com mil reais que guarda cem por mês é mais rica do que uma pessoa com dez mil que gasta tudo todo mês.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "foto e filme"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu fiquei com aquilo na cabeça. Foto e filme. A minha testa dizia trinta e oito reais, mas eu podia mudar o filme. Decidi fazer um teste, só por curiosidade.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "um teste"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A regra do meu teste era simples: guardar quatro reais por dia da mesada e dos trocados. Não gastar em bala, nem em figurinha. Quatro reais. Trinta dias. Ver o que a testa fazia.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "quatro reais por dia"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No dia oito, a minha testa mostrava setenta reais e quarenta centavos. Alguns amigos riram: tá guardando pra quê, pra comprar uma bicicleta de ferro-velho? Eu respondi que ainda não sabia.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 8",
+      "valor": "R$ 70,40",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "setenta reais"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia nove. O Lucas apareceu na escola com a testa piscando em vermelho. Ele tinha pegado um empréstimo de cinco mil reais com o tio, só pra mostrar um número bonito no Mês da Transparência.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "cinco mil reais"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O número dele estava lindo, dourado, gigante. Mas embaixo, em letrinha miúda e vermelha, aparecia o que ele devia: menos cinco mil. A dívida, que o saldo gordo escondia, aparecia pra todo mundo.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUCAS",
+      "valor": "R$ 5.000",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "menos cinco mil"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Quando alguém apontava, ele respondia: é só pra mostrar. Só que o tio dele cobrava juros de dez por cento ao mês. Em um mês, os cinco mil seriam cinco mil e quinhentos. Só pra brilhar na testa.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "dez por cento ao mês"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu aprendi ali que testa bonita não paga conta. E que muita gente em volta tava fazendo a mesma coisa: se endividando pra parecer rico. O número alto na testa era um enfeite, e custava caro.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "enfeite"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia onze. O Seu Fausto, que tinha quatro milhões e trezentos mil reais na testa, resolveu fazer promoção: desconto de noventa por cento pra quem tivesse menos de cem reais.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "quatro milhões"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A loja lotou. Gente que nunca entrava lá saiu cheia de sacola. O Seu Fausto parecia feliz, mas eu fiquei desconfiado. Depois da promoção, dezenas de testas pequenas ficaram com número ainda menor.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SEU FAUSTO",
+      "valor": "R$ 4,3 MILHÕES",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 58
+     }
+    ]
+   },
+   "destaques": [
+    "ainda menor"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Meu pai também caiu. Comprou uma televisão em doze parcelas e a testa dele foi de quatrocentos e doze pra duzentos e doze, no mesmo minuto. Ele olhou pro espelho de boca aberta.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "duzentos e doze"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A minha mãe falou: a promoção era um ímã de testa pequena. Quem entra na loja só pra aproveitar acaba comprando o que não precisa. Foi o dia da minha vida em que mais vi alguém ter razão.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "cruzado",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "o que não precisa"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia doze. O dinheiro de ninguém parava quieto. A testa de uns subia, a de outros caía, e a cidade parecia uma bolsa de valores a céu aberto, só que sem gravata e com muita fofoca.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "bolsa de valores"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia catorze. Eu fui ver o meu avô, que mora sozinho no sítio. Quando ele abriu a porta, a testa dele tinha um número minúsculo: quarenta e cinco reais. Ele sempre foi o homem mais feliz que eu conheço.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "quarenta e cinco"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu perguntei se ele não tinha vergonha do número. Ele deu risada e falou: filho, eu tenho quarenta e cinco reais na conta e três cofres de lata cheios de moeda debaixo da cama. A testa só mostra a conta.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "VÔ",
+      "valor": "R$ 45",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "três cofres de lata"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ele me levou até o quarto e mostrou. Cofres de lata com tampa de cera, uma fileira deles. Falou que vinha juntando desde que tinha minha idade. Cada lata tinha uma etiqueta: remédio, conserto, passeio.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "uma etiqueta"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu abri uma. Tinha mil e duzentos reais em moedas e notas de cinco. Só aquela lata. O meu avô falou: o dinheiro de quem tem pressa vai pro banco. O de quem tem paciência fica onde ele quiser.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "mil e duzentos"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia quinze. A cidade inteira descobriu que existia uma coisa chamada reserva. Todo mundo falava dela como se fosse uma fada. É o dinheiro que a gente guarda pra um dia ruim, sem tocar em nada.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "reserva"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A Dona Cida fez uma palestra na praça. Falou que o ideal é guardar o equivalente a três a seis meses dos seus gastos. E que o primeiro passo não é juntar muito, é juntar todo dia, mesmo pouco.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "três a seis meses"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ela mostrou uma tabela com a conta que eu estava fazendo no caderno: quatro reais por dia são cento e vinte por mês, mil quatrocentos e quarenta em um ano. Todo mundo aplaudiu, e eu fiquei vermelho.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "RESERVA",
+      "valor": "3 A 6 MESES",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "destaques": [
+    "cento e vinte por mês"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No dia dezesseis, a minha testa tinha cento e dois reais e quarenta centavos. A palavra tinha mudado de cor: de cinza pra um verdinho de quem tá crescendo. Só eu notei, mas me deu um orgulho enorme.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "um verdinho"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia dezoito. O Lucas apareceu na minha porta, de testa apagada. Quer dizer, não apagada: tinha um menos dois mil, e brilhava vermelho. Ele tinha usado o dinheiro do empréstimo pra comprar jogos e estava sem nada.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "menos dois mil"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ele falou baixinho: Nico, eu sou um burro. Eu falei que não era. Era só um menino com pressa. E perguntei se ele queria aprender o jeito dos quatro reais. Ele topou, meio sem graça.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "quatro reais"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Combinamos de nos encontrar toda manhã pra fazer a conta. A primeira meta era pagar o tio sem passar de dez por cento de juros. Era um problema grande, mas a gente foi pra cima, uma moedinha por vez.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "uma moedinha por vez"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O meu pai viu a gente trabalhando e se juntou. Disse que tinha vergonha de ter caído na televisão em doze parcelas, mas que agora ia pagar adiantado pra reduzir os juros. A testa dele já tinha voltado pra trezentos.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "trezentos"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No dia vinte, a casa tinha virado um clube de economia. A minha mãe fez uma planilha, o meu pai fez a feira da semana na calculadora, e eu cuidava do caixa da casa, orgulhoso como nunca.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "comemora",
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "clube de economia"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e dois. A cidade estava diferente. As testas continuavam brilhando, mas as pessoas pararam de olhar tanto. Em vez de comparar o número, começaram a perguntar: e o seu plano?",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "e o seu plano"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Mesmo o Seu Fausto mudou. Descobriram que ele tinha oitenta mil reais de dívida escondida, por causa de uma obra que deu errado. A testa de milionário mostrava quatro milhões, mas o saldo de verdade era outro.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "oitenta mil"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ele pediu desculpa pra cidade inteira e baixou os preços de volta. O aplauso foi menor que o da Dona Cida, e eu entendi por quê: quem só tem número bonito não ganha o respeito de quem tem história.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SEU FAUSTO",
+      "valor": "R$ 4,3 MI",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "destaques": [
+    "história"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e cinco. Surgiram os golpistas. Uns caras de camiseta preta seguiam quem tinha testa alta, oferecendo investimento milagroso. Prometiam dobrar o dinheiro em uma semana.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "investimento milagroso"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A Dona Cida avisou no alto-falante da praça: se alguém prometer ganho garantido e muito alto, desconfie. Dinheiro de verdade cresce devagar, igual criança. Quem tem pressa de crescer acaba virando golpe.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "cruzado",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "desconfie"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Quando um deles chegou pra mim e disse: garoto, dobro o seu dinheiro em uma semana, eu respondi com orgulho: já tenho o meu plano, moço, e ele é de quatro reais por dia. O cara foi embora sem graça.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "quatro reais por dia"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No dia vinte e oito, a minha testa mostrava cento e cinquenta reais e quarenta centavos. Quatro vezes mais do que no primeiro dia. Em menos de um mês. E sem nunca ter ficado sem lanche.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 28",
+      "valor": "R$ 150,40",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "destaques": [
+    "quatro vezes mais"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Meu avô apareceu de surpresa, de chapéu, com uma lata na mão. Falou que a lata era pra mim, não por causa da testa, mas por causa do filme. Dentro tinha cinquenta reais em moedinhas e um bilhete.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "um bilhete"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O bilhete dizia: o primeiro cofre a gente enche pra não passar aperto. O segundo a gente enche pra ficar tranquilo. O terceiro, pra gente ajudar quem precisa. Aprenda a ordem, meu neto.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "a ordem"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite, a minha mãe me abraçou apertado. Falou que, no primeiro dia, tinha ficado com vergonha do número da família, e que agora tinha orgulho do nosso hábito. Disse que hábito vale mais do que saldo.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "hábito"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e nove. A cidade fez uma coisa que eu nunca imaginei. Fez uma festa em que cada pessoa dizia em voz alta quanto tinha e qual era o próximo passo. Sem vergonha, sem competição.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "sem vergonha"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O Lucas contou que tinha quitado metade da dívida com o tio, usando o método dos quatro reais e vendendo alguns jogos. Falou que a testa dele agora era menos mil e quinhentos, e que ia zerar em dois meses.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "metade da dívida"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A Dona Cida contou que tinha começado com doze reais, aos catorze anos, no cofrinho de porquinho que ganhou da avó. Disse que o primeiro cofre dela chamava Pipoca. E a praça inteira riu e chorou junto.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "feliz",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "doze reais"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia trinta. À meia-noite em ponto, todos os números começaram a apagar, um por um. As testas voltaram ao normal. A cidade ficou em silêncio por alguns segundos, como se tivesse perdido alguma coisa.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "à meia-noite"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "E eu senti falta. Falta de ver o dinheiro dos outros? Não. Falta do jeito que a gente se ajudava quando tudo era visível. Sem número na testa, voltamos ao segredo, mas o aprendizado ficou.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "o aprendizado"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No fim, na minha conta, tinha cento e cinquenta e oito reais e quarenta centavos. Eram os trinta e oito iniciais mais cento e vinte que eu guardei. Valores ilustrativos, mas a conta é exatamente essa.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "RESULTADO",
+      "valor": "R$ 158,40",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "destaques": [
+    "cento e cinquenta e oito"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O meu pai, que tinha começado com quatrocentos e doze, terminou o mês com quinhentos e noventa. A minha mãe passou de mil duzentos e cinquenta pra mil quinhentos e dez. Todo mundo cresceu um pouquinho.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "mae",
+      "x": 720,
+      "pose": "feliz",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "quinhentos e noventa"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A lição é simples. O número na testa é uma foto de um instante. Ele não diz se você é pobre ou rico, diz só onde você está agora. O que decide é a direção: guardar um pouco, todo dia, sem pressa.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "uma foto de um instante"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "E uma regra de ouro: nunca se endivide só pra parecer rico. A mentira da testa cobra juros. E o preço de parecer bem sempre é maior do que o preço de ser bem.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "parecer bem"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Valores ilustrativos, nada disso é recomendação financeira, é só uma história pra pensar. Se você gostou, deixa o like e se inscreve no Grana com Nico. Todo dia tem uma história nova com números que escalam.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "se inscreve"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Agora responde aqui embaixo: se o seu saldo aparecesse na testa agora, você ia esconder ou ia mostrar com orgulho? E qual seria o seu primeiro passo? Eu leio todos os comentários. Até a próxima!",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "esconder ou mostrar"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  }
+ ]
+}

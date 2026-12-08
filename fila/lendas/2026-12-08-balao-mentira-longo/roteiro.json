@@ -1,0 +1,963 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "E se toda mentira que você contasse virasse um BALÃO por 7 dias?",
+ "gancho": "MENTIRA VIRA BALÃO",
+ "velocidade": 0.9,
+ "formatos": [
+  "16x9"
+ ],
+ "legenda_estilo": "quadrinho",
+ "fim": {
+  "titulo": "SUA MENTIRA?",
+  "sub": "conta a verdade aí"
+ },
+ "variante": {
+  "gancho": "e-se",
+  "genero": "comedia",
+  "premissa": "palavra",
+  "duracao": "10-12min",
+  "legenda": "quadrinho",
+  "cta": "pergunta",
+  "tom": "engracado"
+ },
+ "pausa": 0.55,
+ "sem_elevenlabs": false,
+ "thumb": {
+  "cena": "tiaoThumb",
+  "o": {},
+  "ilustracao": "voo-cidade",
+  "curta": "MENTIRA = BALÃO",
+  "linhas": [
+   "TODA MENTIRA",
+   "*VIRA BALÃO*",
+   "POR 7 DIAS"
+  ],
+  "selo": "LENDAS DO BRASIL",
+  "arte": "Colorful cartoon illustration of a small round-headed boy floating above a small town holding a rope tied to dozens of giant colorful balloons coming out of people's mouths, a wooden house lifted into the sky by one huge golden balloon, funny shocked faces, bright blue sky with clouds, expressive big eyes, no text"
+ },
+ "textos": {
+  "youtube_titulo": "E se toda mentira que você contasse virasse um BALÃO por 7 dias?",
+  "descricao": "E se toda mentira que você contasse virasse um balão durante 7 dias? Na cidade do Tião existe a Semana do Balão: o tamanho do balão é o tamanho da mentira, e ele só estoura quando você conta a verdade. O Dudu mente por esporte, o Seu Bento pesca um peixe de dois metros e meio que tem quarenta centímetros, o prefeito cobre o sol com uma nuvem de balões... até que o maior balão de todos levanta a casa do Tião no ar. Uma história de humor, fantasia e emoção.\n\nQual foi a última mentira que você contou? Comenta aqui, com a verdade!\n\n#historia #animacao #comedia #mentira #ese",
+  "tags": [
+   "e se",
+   "e se você",
+   "mentira",
+   "balão",
+   "comédia",
+   "fantasia",
+   "na minha cidade",
+   "lendas do brasil",
+   "história animada",
+   "família",
+   "verdade"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Na segunda-feira, eu falei que já tinha feito o dever. Às oito da noite, um balão amarelo, do tamanho de uma melancia, saiu da minha boca e foi bater no teto.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "do tamanho de uma melancia"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E se toda mentira que você contasse virasse um balão durante sete dias? Calma, não é sonho. Foi a minha semana, e eu vou contar dia por dia.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "um balão"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu sou o Tião, e na minha cidade existe a Semana do Balão. Uma vez por ano, durante sete dias, toda mentira que sai da boca vira um balão colorido.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "Semana do Balão"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Ninguém sabe a origem. O padre diz que foi um sino que cansou de ouvir lorota. A minha vó diz que foi um menino que mentiu tanto que o céu ficou com pena.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "um menino"
+   ]
+  },
+  {
+   "fala": "A regra é simples. O tamanho do balão é o tamanho da mentira. Uma mentirinha dá um balão pequeno. Uma mentirona enche a rua. E o balão fica amarrado no seu pé.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "o tamanho da mentira"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "E tem uma coisa pior: ele só estoura quando você conta a verdade. Enquanto isso, ele sobe, e leva você junto, bem devagarinho.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "conta a verdade"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quem nunca se preocupa com a semana é a minha vó Zefa. Ela diz que em oitenta anos nunca contou uma mentira. Nem as bobinhas. Nem as de educação.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "vó Zefa"
+   ]
+  },
+  {
+   "fala": "Lá em casa somos cinco. Eu, o meu irmão Dudu, que tem oito anos e mente por esporte, a minha mãe, o meu pai e a vó. Todo mundo falou que ia ter cuidado.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "Dudu"
+   ]
+  },
+  {
+   "fala": "Dia um. Eu acordei achando que a semana ia ser fácil. Era só não mentir. Mas o primeiro balão não veio da minha boca. Veio da boca do Dudu, às sete da manhã.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "Dia um"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "A minha mãe perguntou se ele tinha escovado os dentes. O Dudu falou: escovei, sim. E um balão azul do tamanho de uma laranja saiu e ficou grudado no pé dele.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "escovei, sim"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu ri tanto que também menti. Falei que não tava rindo. Pronto, o segundo balão da casa, vermelho, pequenininho, amarrado no meu tornozelo.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "vermelho"
+   ]
+  },
+  {
+   "fala": "O almoço foi uma festa de balõezinhos. O meu pai provou a sopa da minha mãe e disse que tava ótima. Um balão verde apareceu. Ela olhou pra ele em silêncio.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "a sopa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A minha mãe respondeu: a sopa tá horrível, eu sei. Eu fiz de cabeça quente. E o balão do pai estourou. Pof. Foi a primeira vez que vi uma verdade salvar um jantar.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "Pof"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No fim do dia um, a gente tinha aprendido o segredo da semana: mentira pequena, estouro rápido. A casa ficou cheia de papel picado e de risada.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "sorrindo"
+    }
+   },
+   "destaques": [
+    "estouro rápido"
+   ]
+  },
+  {
+   "fala": "Dia dois. O Dudu acordou com um plano: falar só bobagem durante o dia inteiro pra ver até onde o balão ia. Ele jurou que tinha um dragão de estimação no quintal.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "um dragão"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Seu Bento, o pescador, que passava na porteira, ouviu e deu risada. Disse que dragão era pouco: ontem ele tinha pescado um peixe de dois metros e meio.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "dois metros e meio"
+   ]
+  },
+  {
+   "fala": "Na hora, saiu da boca do Seu Bento um balão tão grande que levantou o chapéu dele, a vara de pescar e depois ele inteiro, dois palmos do chão.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "dois palmos do chão"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele se agarrou na cerca, vermelho de vergonha. Na verdade, o peixe tinha quarenta centímetros. Contou a verdade, o balão estourou, e ele caiu sentado na lama.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "quarenta centímetros"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quando a gente passou pela igreja, a coisa já tava diferente. Uma fila de balões subia pelo sino, de todas as cores, cada um com uma lorotinha da vizinhança.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "a fila de balões"
+   ]
+  },
+  {
+   "fala": "Nesse dia a conta de balões foi: dezessete em casa, onze na rua, e um que o padre jura que não era dele. Todo mundo andava olhando pros pés.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "dezessete"
+   ]
+  },
+  {
+   "fala": "Dia três. A escola. Eu pensei que ia ser o dia mais calmo, e foi o mais bonito de ver. A sala inteira cheia de balão, a gente mal enxergava a lousa.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "a escola"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "A professora Dona Lúcia perguntou quem tinha colado na prova. A turma toda respondeu junta: eu não. Trinta balões subiram ao mesmo tempo e levantaram as carteiras.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "Trinta balões"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A sala flutuava. As mochilas batiam no teto. O Dudu, que é do primeiro ano, gritou: professora, a gente tá voando! E ela respondeu: nem uma palavra, que eu mesma tô no ar.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "tô no ar"
+   ]
+  },
+  {
+   "fala": "Foi aí que a Dona Lúcia perdeu a pose e confessou que ela mesma tinha esquecido de corrigir as provas. O balão dela era o maior de todos, e estourou primeiro.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "esquecido de corrigir"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A sala desceu devagar, e a gente voltou a respirar. Até o aluno que mentiu sobre a prova contou a verdade, e ganhou um abraço em vez de bronca.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "um abraço"
+   ]
+  },
+  {
+   "fala": "Dia quatro. O dia mais barulhento. O prefeito, Seu Anselmo, fez um discurso na praça dizendo que a cidade nunca tinha estado tão bem, que não faltava nada pra ninguém.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "o prefeito"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Eu nunca vi tanto balão numa frase só. Subiu uma nuvem de balões coloridos, tão grande que tapou o sol da praça inteira, e a cidade ficou na sombra por duas horas.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "tapou o sol"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Embaixo da nuvem, o povo olhou pra cima, e sabe o que aconteceu? Ninguém riu. Cada um enxergou o balão do prefeito e percebeu que a mentira era de todos nós.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "ninguém riu"
+   ]
+  },
+  {
+   "fala": "A minha mãe falou baixinho: a gente também finge que tá tudo bem. Eu olhei pro meu pai. Ele desviou o olhar. Ali eu soube que a semana ia guardar algo maior.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "algo maior"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O prefeito desceu da tribuna e disse: tá faltando água no bairro do morro, e eu sabia. O balão dele estourou, e a cidade toda aplaudiu. Foi o primeiro aplauso por uma verdade.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "tá faltando água"
+   ]
+  },
+  {
+   "fala": "Dia cinco. O Dudu inventou um jogo: contar a mentira mais engraçada do dia. A vó Zefa não podia jogar, claro, porque ela nunca mentia.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "um jogo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Mas a vó contou uma história de quando era menina. Disse que uma vez prometeu pra própria mãe que ia voltar antes do escuro, e não voltou. Contou que ainda se arrepende.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "antes do escuro"
+   ]
+  },
+  {
+   "fala": "Nenhum balão apareceu. Era tudo verdade. A vó falou: a verdade não faz barulho nenhum. Quem faz barulho é a mentira, que precisa de muito ar pra se sustentar.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "muito ar"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu fiquei pensando nisso a noite inteira. A mentira precisa de ar. Por isso ela incha, por isso ela sobe, por isso ela leva a gente pra longe do chão.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "longe do chão"
+   ]
+  },
+  {
+   "fala": "Naquela noite, o meu pai chegou tarde. Falou que o dia no trabalho tinha sido cansativo, e o balão dele subiu fininho, quase transparente, e ele puxou pra baixo rápido.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "quase transparente"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Eu vi. Vi o balão. E vi que o meu pai tava escondendo a corda com o pé. Mas eu fingi que não vi, e acho que isso também era uma mentira pequena, da minha parte.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "a corda"
+   ]
+  },
+  {
+   "fala": "Dia seis. O meu pai saiu cedo, de camisa passada, com a marmita na mão, como em todos os dias. Mas eu tinha visto o balão. E um menino sabe quando o pai tá mentindo.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "dia seis"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu decidi seguir ele. De longe, com o Dudu, escondido atrás das árvores. O meu pai não foi pra fábrica. Foi sentar num banco da praça, com a marmita no colo.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "o banco da praça"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Ele ficou lá horas, olhando os pombos. Quando deu meio-dia, abriu a marmita e comeu sozinho. Eu entendi tudo de uma vez. Fazia dois meses que ele tinha perdido o emprego.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "dois meses"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dois meses fingindo que ia trabalhar. Dois meses de mentira na boca, e aquela corda toda enrolada no pé dele sem a gente enxergar, porque a Semana do Balão só começou agora.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "dois meses"
+   ]
+  },
+  {
+   "fala": "Quando ele chegou em casa de tarde, a minha mãe perguntou como foi o trabalho. O meu pai respirou fundo e falou: foi ótimo, tudo certo. E aí aconteceu.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "foi ótimo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Um balão dourado, gigante, saiu da boca dele. Estufou a sala, empurrou os móveis, rachou o forro, e levou o teto da casa pra cima, devagar, como quem levanta a tampa de uma panela.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "um balão dourado"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A gente foi subindo junto, com a casa inteira. A mesa, o sofá, o fogão ligado. A minha vó segurava o terço e o Dudu gritava de felicidade como se fosse um parque.",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "a casa inteira"
+   ]
+  },
+  {
+   "fala": "Da janela, eu vi a cidade ficando pequena. A igreja, a praça, o rio. O vento batendo na gente. E o meu pai, parado no meio da sala, de olhos fechados, sem coragem de falar.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "sem coragem"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia sete. Nós amanhecemos acima das nuvens. A casa balançava devagar, e o café esfriou na mesa. Embaixo, o povo da cidade olhava pra cima, apontando.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "Dia sete"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "A vó Zefa colocou a mão no ombro do meu pai e falou o que eu nunca esqueci: filho, eu sei desde o primeiro mês. Só estava esperando você me contar.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "desde o primeiro mês"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A minha mãe também sabia. Disse que viu a marmita voltando vazia e a camisa sem suor. E falou: a gente não precisava que você fosse perfeito, só precisava que você fosse verdadeiro.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "verdadeiro"
+   ]
+  },
+  {
+   "fala": "O meu pai começou a chorar. Disse que tinha vergonha. Que achou que a família ia passar necessidade por culpa dele. Que mentiu pra proteger a gente e protegeu mal.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "triste"
+    }
+   },
+   "destaques": [
+    "proteger a gente"
+   ]
+  },
+  {
+   "fala": "Foi nessa hora que ele falou a verdade inteira, de uma vez só. Perdi o emprego. Tenho medo. Não sei o que fazer. E o balão dourado começou a estalar, fiozinho por fiozinho.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "a verdade inteira"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A casa não caiu de uma vez. Ela desceu como uma folha, balançando de um lado pro outro, com a gente abraçado no meio da sala, rindo e chorando junto.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "como uma folha"
+   ]
+  },
+  {
+   "fala": "Na hora de pousar, a cidade inteira estava embaixo, de braços abertos, segurando um cobertor gigante. Seu Bento, a Dona Lúcia, o prefeito, o padre. Todo mundo de baixo, segurando.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "um cobertor gigante"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quando a casa tocou o chão, ninguém falou nada. Aí o Seu Bento chegou perto do meu pai e disse: tem vaga lá no barco, pra quem não tem medo de molhar a camisa.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "tem vaga"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O prefeito acrescentou que a prefeitura precisava de gente pra cavar o poço do morro. A Dona Lúcia falou que a escola tava sem porteiro. Em dez minutos, o meu pai tinha três propostas.",
+   "cena": {
+    "tipo": "igreja"
+   },
+   "destaques": [
+    "três propostas"
+   ]
+  },
+  {
+   "fala": "Foi aí que eu percebi o que a Semana do Balão nunca tinha sido. Não era um castigo pra quem mente. Era uma semana pra gente aprender a segurar uns aos outros.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "segurar uns aos outros"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite todo mundo comeu junto na praça. Dona Lúcia levou bolo, a minha mãe levou a sopa, e o Dudu falou que a sopa tava horrível, e ninguém ficou bravo.",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "a sopa"
+   ]
+  },
+  {
+   "fala": "Ao longo da semana, a cidade inteira também tinha mudado. O povo falava mais devagar, escolhia as palavras, e dizia coisas como: hoje eu não tô bem. Coisa que nunca se dizia.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "escolhia as palavras"
+   ]
+  },
+  {
+   "fala": "O meu pai começou no barco do Seu Bento na segunda-feira seguinte. Voltou cheirando a peixe, as mãos machucadas e um sorriso que eu não via fazia meses.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "sorrindo"
+    }
+   },
+   "destaques": [
+    "um sorriso"
+   ]
+  },
+  {
+   "fala": "Dois meses depois, ele já tinha emprego fixo na prefeitura, cuidando do poço do morro. E o primeiro balde de água que saiu de lá foi levado pra gente beber, em casa.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "o primeiro balde"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "O Dudu, que é o rei da lorota, ficou diferente. Passou a contar as mentiras antes que elas saíssem. Eu não sei se ele aprendeu a lição ou só ficou com medo de voar.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "o rei da lorota"
+   ]
+  },
+  {
+   "fala": "Na noite em que a semana acabou, ele chegou no meu quarto de pijama e falou: Tião, eu não tô com medo. E um balão do tamanho de uma ervilha apareceu no pé dele.",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "do tamanho de uma ervilha"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi a primeira vez que a gente riu da semana inteira só de nervoso. Eu falei: tá, esse a gente deixa. Esse é um balão que a gente guarda pra ele, por carinho.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "sorrindo"
+    }
+   },
+   "destaques": [
+    "a gente deixa"
+   ]
+  },
+  {
+   "fala": "Hoje eu penso que tem mentira que pesa e tem mentira que flutua. As que pesam a gente guarda no peito, e é por isso que a gente caminha torto. As outras a gente solta.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "que pesam"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A vó Zefa, que nunca mentiu, fechou a semana com uma frase que a gente colou na parede da cozinha: quem fala a verdade tem os pés no chão e o coração no céu.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "os pés no chão"
+   ]
+  },
+  {
+   "fala": "Então eu te pergunto: qual foi a última mentira que você contou? Se ela virasse um balão agora, seria pequena, ou levantaria a casa inteira? Me conta aqui embaixo, com a verdade.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "a última mentira"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Amanhã tem outra história do mundo do Tião, de outro gênero e de outra cidade. Até lá, cuidado com o que você fala. Quem sabe tem um balão te esperando atrás da porta.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "um balão"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}

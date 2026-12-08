@@ -1,0 +1,152 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Na minha cidade, todo mundo tem uma bateria nas costas",
+ "gancho": "VÓ COM 3%",
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "legenda_estilo": "caixa",
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "variante": {
+  "gancho": "na-minha-cidade",
+  "genero": "ficcao-cientifica",
+  "premissa": "tempo",
+  "duracao": "25-30s",
+  "legenda": "caixa",
+  "cta": "pergunta",
+  "tom": "emocionante"
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, todo mundo tem uma BATERIA nas costas 🔋 #shorts",
+  "youtube_titulo": "Na minha cidade, todo mundo tem uma BATERIA nas costas 🔋",
+  "tiktok": "Na minha cidade, todo mundo tem uma bateria nas costas, e a da minha vó estava em 3% 🥹 #fyp #historia #animacao #ficcaocientifica #familia",
+  "descricao": "Na cidade do Tião, todo mundo carrega uma bateria nas costas. A da vó Zefa estava em 3%, e o Tião tinha 80%.\n\nQuem te emprestou a sua bateria? Comenta aqui!\n\n#shorts #historia #animacao #ficcaocientifica #familia\n\nO vídeo completo está no canal: E se toda mentira que você contasse virasse um BALÃO por 7 dias?",
+  "tags": [
+   "ficção científica",
+   "bateria",
+   "vó",
+   "emocionante",
+   "história animada",
+   "na minha cidade",
+   "lendas do brasil",
+   "família",
+   "animação",
+   "shorts"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Na minha cidade, todo mundo tem uma bateria nas costas. E a da minha vó estava em três por cento.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "três por cento"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quando zera, a pessoa dorme de vez. A luzinha da vó piscava vermelha.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "luzinha vermelha"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite, o número caiu. Dois. Um. Eu peguei o cabo de recarga.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "Um"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Liguei na minha bateria e na dela. Eu tinha oitenta por cento. Dei quarenta pra ela, calado.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "quarenta"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Ela abriu os olhos: Tião, por que você tá pálido? Eu falei: só tô com sono.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "tá pálido"
+   ]
+  },
+  {
+   "fala": "Ela segurou a minha mão: toda bateria é emprestada, meu neto. A minha foi o seu avô que me deu.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "emprestada"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quem te emprestou a sua? Comenta aqui!",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "sorrindo"
+    }
+   },
+   "destaques": [
+    "Quem te emprestou"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  }
+ ]
+}

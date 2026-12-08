@@ -1,0 +1,200 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "Se aparecer R$ 5 na sua carteira, NÃO gaste",
+ "gancho": "R$ 5 MISTERIOSOS",
+ "velocidade": 1.15,
+ "formatos": [
+  "9x16"
+ ],
+ "legenda_estilo": "quadrinho",
+ "variante": {
+  "gancho": "se-x-nao-y",
+  "genero": "misterio",
+  "premissa": "dinheiro",
+  "duracao": "25-30s",
+  "legenda": "quadrinho",
+  "cta": "enquete",
+  "tom": "misterio"
+ },
+ "textos": {
+  "shorts_titulo": "Se aparecer R$ 5 na sua carteira, NÃO gaste 🤨 #shorts",
+  "youtube_titulo": "Se aparecer R$ 5 na sua carteira, NÃO gaste 🤨",
+  "tiktok": "Se aparecer R$ 5 na sua carteira, NÃO gaste 🤨 #fyp #historia #animacao #dinheiro #misterio #educacaofinanceira",
+  "descricao": "Toda manhã aparecia uma nota de R$ 5 na carteira do Nico. Quem estava colocando? A resposta vale R$ 365 por ano.\n\nVocê guardaria 1 de cada 5? Comenta sim ou não!\n\nValores ilustrativos, não é recomendação financeira.\n\n#shorts #dinheiro #educacaofinanceira #misterio\n\nO vídeo completo está no canal: E se o seu saldo aparecesse na testa por 30 DIAS?",
+  "tags": [
+   "grana com nico",
+   "educação financeira",
+   "dinheiro",
+   "investir",
+   "guardar dinheiro",
+   "finanças para iniciantes",
+   "valores ilustrativos"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Se aparecer cinco reais a mais na sua carteira, NÃO gaste. Eu gastei. Foi um erro.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "CARTEIRA",
+      "valor": "MAIS R$ 5",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     }
+    ]
+   },
+   "destaques": [
+    "NÃO gaste"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Na minha cidade, toda manhã aparecia uma nota de cinco reais na minha carteira. Eu gastava em bala.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "toda manhã"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Até que achei um bilhete: guarda um e gasta quatro. Quem escreveu? Fiquei com curiosidade.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "guarda um e gasta quatro"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Guardei um real por dia. Em um mês, trinta reais. Em um ano, trezentos e sessenta e cinco.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LATA EM 1 ANO",
+      "valor": "R$ 365",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "trezentos e sessenta e cinco"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Fiquei de olho a noite toda. Às três, a porta abriu: era o meu avô, de pijama, com a nota na mão.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 380,
+      "pose": "feliz",
+      "s": 0.8
+     },
+     {
+      "el": "nico",
+      "x": 720,
+      "pose": "comemora",
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "o meu avô"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ele só queria me ensinar a guardar. Você guardaria um de cada cinco? Comenta sim ou não! Valores ilustrativos.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "sim ou não"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    }
+   ]
+  }
+ ]
+}

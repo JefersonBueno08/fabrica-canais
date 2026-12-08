@@ -1,0 +1,157 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Se o seu cachorro começar a falar, NÃO peça nada pra ele",
+ "gancho": "CACHORRO FALOU!",
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "legenda_estilo": "padrao",
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "variante": {
+  "gancho": "se-x-nao-y",
+  "genero": "comedia",
+  "premissa": "outra",
+  "duracao": "25-30s",
+  "legenda": "padrao",
+  "cta": "pergunta",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "Se o seu cachorro falar, NÃO peça nada 🐶 #shorts",
+  "youtube_titulo": "Se o seu cachorro falar, NÃO peça nada 🐶",
+  "tiktok": "Se o seu cachorro começar a falar, NÃO peça nada pra ele 🐶 #fyp #historia #animacao #comedia #cachorro",
+  "descricao": "Na cidade do Tião, todo cachorro fala por um minuto na vida. O Pipoca só queria uma coisa, e não era osso.\n\nO que o seu cachorro pediria pra você? Comenta aqui!\n\n#shorts #historia #animacao #comedia #cachorro\n\nO vídeo completo está no canal: E se toda mentira que você contasse virasse um BALÃO por 7 dias?",
+  "tags": [
+   "cachorro falando",
+   "comédia",
+   "história animada",
+   "na minha cidade",
+   "lendas do brasil",
+   "pet",
+   "fofura",
+   "animação",
+   "shorts",
+   "tião"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Se o seu cachorro começar a falar, NÃO peça nada pra ele. Eu pedi.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "NÃO peça nada"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na minha cidade, todo cachorro fala por um minuto na vida. O Pipoca acordou e disse: bom dia, Tião.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "um minuto"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "fala": "Eu pedi nota dez em matemática. Ele falou: não posso. Mas posso comer a prova.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "comer a prova"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Pedi uma bicicleta. Ele disse: eu tenho um osso. Pedi um superpoder. Ele disse: eu tenho um osso.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "eu tenho um osso"
+   ]
+  },
+  {
+   "fala": "Faltavam dez segundos. Perguntei: então o que você quer? Ele me olhou e falou: passear com você.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "passear com você"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O minuto acabou. Ele abanou o rabo e foi buscar a guia. Eu fui atrás, rindo.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "a guia"
+   ]
+  },
+  {
+   "fala": "E o seu cachorro, o que ele pediria? Comenta aqui!",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "sorrindo"
+    }
+   },
+   "destaques": [
+    "o que ele pediria"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.28
+    }
+   ]
+  }
+ ]
+}
