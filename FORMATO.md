@@ -1,4 +1,5 @@
 # LEIA PRIMEIRO: FORMATO-testes-07-12.md (sistema de testes diários: variantes, 80/20, seções novas quando algo estourar).
+> **Molde dos vídeos que explodiram (Miko/Zyzoq): `FORMATO-molde-miko-zyzoq-09-12.md`. Leia junto com `FORMATO-foco-nico-08-12.md`.**
 > **PRIORIDADE (08/12): leia `FORMATO-foco-nico-08-12.md` primeiro.**
 
 # LEIA PRIMEIRO: FORMATO-referencias-07-12.md (padrão dos canais que crescem rápido: longos 10-12 min, título E se você + número, capas ilustradas).
