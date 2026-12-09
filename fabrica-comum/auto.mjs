@@ -151,6 +151,8 @@ fs.writeFileSync(path.join(pasta, "palavras.json"), JSON.stringify(palavras));
 
 // 3) música de fundo
 const DUR = +(TOTAL + (canal === "lendas" && R.fim ? 2.6 : 1.4)).toFixed(2);
+// cenas com imagem ilustrada estão DESLIGADAS (dono não gostou do personagem preto, 09/12): roteiro que usa só imagem não vira vídeo
+if (process.env.USAR_CENAS !== "1" && R.trechos.some((t) => t.cena?.imagem && !(t.cena.palco?.length) && !t.cena.tipo)) throw new Error("roteiro usa cena com imagem (desligado). Refaça com o visual original: palco (Nico) ou tipo/o (Lendas), copiando fabrica-*/series/historia-01-*.mjs");
 const TRIL = path.join(BASE, "sons/trilhas"), trilhas = fs.existsSync(TRIL) ? fs.readdirSync(TRIL).filter((x) => /\.mp3$/i.test(x)) : [];
 if (canal === "nico" && trilhas.length) { // música de verdade (própria, Eleven Music): sorteia, repete até cobrir o vídeo, entra com fade
   // clima da música combina com a história: tenso/suspense/mistério → pulsos de tensão (bem baixos); alegre/comédia → videogame-alegre; emocionante → bossa-lofi; "nenhuma" → só voz e efeitos

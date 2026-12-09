@@ -39,7 +39,7 @@ function construir(formato) {
     const tx = c.texto || {}, cor = tx.cor === "ouro" ? COR.ouro : tx.cor === "verm" ? COR.verm : tx.cor === "verde" ? COR.verde : COR.branco;
     // cena ilustrada: c.imagem = "nico/arquivo" (jpg em cenas/ do repositório) ocupa a tela toda, com movimento de câmera
     let fotoNome = null;
-    if (c.imagem) {
+    if (c.imagem && process.env.USAR_CENAS === "1") { // DESLIGADO por pedido do dono (09/12): visual original com os personagens desenhados
       const src = path.resolve(AQUI, "../cenas", c.imagem.endsWith(".jpg") ? c.imagem : c.imagem + ".jpg");
       if (fs.existsSync(src)) { fotoNome = "foto-" + path.basename(src); fs.mkdirSync(path.join(out, "assets/img"), { recursive: true }); fs.copyFileSync(src, path.join(out, "assets/img", fotoNome)); }
       else console.log("imagem da cena não encontrada, usando o palco:", c.imagem);

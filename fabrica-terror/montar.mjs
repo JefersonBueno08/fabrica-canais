@@ -46,7 +46,7 @@ function construir(formato) {
     const id = "s" + (k + 1);
     // cena ilustrada: c.imagem = "lendas/arquivo" (jpg em cenas/ do repositório), tela cheia com câmera lenta
     let foto = null;
-    if (c.imagem) {
+    if (c.imagem && process.env.USAR_CENAS === "1") { // DESLIGADO por pedido do dono (09/12): visual original com os personagens desenhados
       const src = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../cenas", c.imagem.endsWith(".jpg") ? c.imagem : c.imagem + ".jpg");
       if (fs.existsSync(src)) { foto = "foto-" + path.basename(src); fs.mkdirSync(path.join(out, "assets/img"), { recursive: true }); fs.copyFileSync(src, path.join(out, "assets/img", foto)); }
     }

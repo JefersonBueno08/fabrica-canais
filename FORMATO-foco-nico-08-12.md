@@ -1,3 +1,5 @@
+> **ATENÇÃO (09/12, ordem do dono): NÃO use cenas com imagem (`cena.imagem`) nem o personagem preto de cabeça redonda. Está DESLIGADO e o vídeo nem é produzido. Use o VISUAL ORIGINAL dos canais: Nico (palco com os personagens desenhados: nico, vo, mae, pai, tia, lucas, placas, pote...) e Lendas (Tião, vô e cenas `tipo/o`), copiando `fabrica-nico/series/historia-01-braco.mjs` e `fabrica-terror/series/historia-01-prato.mjs`. Todo o resto deste manual (história com diálogo, gancho nos 3 s, música por clima, efeitos de som, molde Miko) continua valendo. As seções CENAS ILUSTRADAS e ANIMAÇÃO POR CÓDIGO abaixo NÃO se aplicam.**
+
 # FORMATO — foco no Grana com Nico, Shorts que atraem gente (08/12/2026) — PRIORIDADE MÁXIMA
 
 Decisão do dono: os longos não estão trazendo inscritos. Por uma semana o foco é **Shorts do Nico** (YouTube + TikTok) pra atrair público. Lendas segue em ritmo menor. Depois da semana a análise compara.
