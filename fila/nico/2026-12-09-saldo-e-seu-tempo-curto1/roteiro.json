@@ -1,0 +1,232 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.85,
+ "velocidade": 1.12,
+ "formatos": [
+  "9x16"
+ ],
+ "titulo": "Se o seu saldo for o seu tempo de vida, NÃO gaste",
+ "gancho": "SALDO = VIDA",
+ "legenda_estilo": "pop",
+ "variante": {
+  "gancho": "relogio-de-vida",
+  "genero": "suspense",
+  "premissa": "dinheiro",
+  "duracao": "30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "textos": {
+  "shorts_titulo": "Seu saldo é o seu TEMPO de vida: zerou, acabou ⏳ #shorts",
+  "youtube_titulo": "Seu saldo é o seu TEMPO de vida: zerou, acabou ⏳",
+  "tiktok": "Seu saldo é seu tempo de vida e zerou ⏳ #fyp #dinheiro #educacaofinanceira #historia",
+  "descricao": "E se cada real no seu saldo fosse um dia de vida? O Nico tinha R$ 3 e nenhum plano.\n\nVocê gastaria o último real? Comenta aqui!\n\nValores ilustrativos, não é recomendação financeira.\n\n#shorts #dinheiro #educacaofinanceira #suspense",
+  "tags": [
+   "grana com nico",
+   "educação financeira",
+   "dinheiro",
+   "reserva de emergência",
+   "finanças para iniciantes"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Seu saldo é quanto tempo você ainda tem. Hoje o meu está em três reais.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 330,
+      "rotulo": "SALDO = DIAS DE VIDA",
+      "valor": "R$ 3",
+      "cor": "ouro",
+      "w": 640,
+      "h": 190,
+      "tam": 90
+     }
+    ]
+   },
+   "destaques": [
+    "três reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Três dias. Aí eu paguei um lanche de doze reais. Zerou. O relógio começou a correr.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 330,
+      "rotulo": "SALDO",
+      "valor": "R$ 0",
+      "cor": "ouro",
+      "w": 640,
+      "h": 190,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "zerou"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.1,
+     "vol": 0.35
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.9,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 1.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Corri atrás de dinheiro. Cada real que eu ganhava, virava um dia a mais.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "um dia a mais"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No sétimo dia eu tinha quarenta reais guardados. Quarenta dias de folga. Respirei.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 330,
+      "rotulo": "RESERVA",
+      "valor": "40 DIAS",
+      "cor": "ouro",
+      "w": 640,
+      "h": 190,
+      "tam": 90
+     }
+    ]
+   },
+   "destaques": [
+    "quarenta dias"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.1,
+     "vol": 0.35
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Reserva de emergência é isso: dinheiro guardado que compra o seu tempo quando o imprevisto chega.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "reserva de emergência"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Se o seu saldo fosse o seu tempo de vida, quantos dias você teria hoje? Comenta aí! Valores ilustrativos.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "quantos dias"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}

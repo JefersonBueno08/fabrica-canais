@@ -1,0 +1,233 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.85,
+ "velocidade": 1.12,
+ "formatos": [
+  "9x16"
+ ],
+ "titulo": "Você acorda com R$ 1 milhão, mas perde 10% por dia. Quanto sobra?",
+ "gancho": "R$ 1 MILHÃO",
+ "legenda_estilo": "caixa",
+ "variante": {
+  "gancho": "premissa-de-filme",
+  "genero": "suspense",
+  "premissa": "dinheiro",
+  "duracao": "30s",
+  "legenda": "caixa",
+  "cta": "enquete",
+  "tom": "tenso"
+ },
+ "textos": {
+  "shorts_titulo": "Você acorda com R$ 1 MILHÃO, mas perde 10% por dia 😱 #shorts",
+  "youtube_titulo": "Você acorda com R$ 1 MILHÃO, mas perde 10% por dia 😱",
+  "tiktok": "R$ 1 milhão que perde 10% por dia 😱 #fyp #dinheiro #educacaofinanceira #historia",
+  "descricao": "E se você acordasse com R$ 1 milhão, mas perdesse 10% todo dia? Em 30 dias, quanto sobra? A resposta assusta.\n\nChuta o valor nos comentários!\n\nValores ilustrativos, não é recomendação financeira.\n\n#shorts #dinheiro #educacaofinanceira #juros",
+  "tags": [
+   "grana com nico",
+   "educação financeira",
+   "dinheiro",
+   "juros compostos",
+   "inflação"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Você acorda com um milhão de reais. Mas todo dia, dez por cento some.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 330,
+      "rotulo": "DIA 1",
+      "valor": "R$ 1.000.000",
+      "cor": "ouro",
+      "w": 640,
+      "h": 190,
+      "tam": 64
+     }
+    ]
+   },
+   "destaques": [
+    "um milhão",
+    "dez por cento"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.8,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Depois de um dia: novecentos mil. Depois de cinco: quinhentos e noventa mil. Você ri. Ainda é muito dinheiro.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 330,
+      "rotulo": "APÓS 5 DIAS",
+      "valor": "R$ 590 MIL",
+      "cor": "ouro",
+      "w": 640,
+      "h": 190,
+      "tam": 72
+     }
+    ]
+   },
+   "destaques": [
+    "quinhentos e noventa mil"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Depois de dez dias: trezentos e quarenta e nove mil. Depois de vinte: cento e vinte e dois mil. A conta não perdoa.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 330,
+      "rotulo": "APÓS 20 DIAS",
+      "valor": "R$ 122 MIL",
+      "cor": "ouro",
+      "w": 640,
+      "h": 190,
+      "tam": 72
+     }
+    ]
+   },
+   "destaques": [
+    "cento e vinte e dois mil"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 2.5,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Depois de trinta dias: quarenta e dois mil. Noventa e cinco por cento do milhão sumiu.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 330,
+      "rotulo": "APÓS 30 DIAS",
+      "valor": "R$ 42 MIL",
+      "cor": "ouro",
+      "w": 640,
+      "h": 190,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "noventa e cinco por cento"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 1.5,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "É o que a inflação e as taxas fazem devagarinho, todo ano, com o dinheiro parado. Dinheiro parado perde valor.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "dinheiro parado perde valor"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quanto você acha que sobraria? Chuta nos comentários! Valores ilustrativos.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "chuta"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1.8,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}
