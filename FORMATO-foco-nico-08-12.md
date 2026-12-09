@@ -1,0 +1,38 @@
+# FORMATO — foco no Grana com Nico, Shorts que atraem gente (08/12/2026) — PRIORIDADE MÁXIMA
+
+Decisão do dono: os longos não estão trazendo inscritos. Por uma semana o foco é **Shorts do Nico** (YouTube + TikTok) pra atrair público. Lendas segue em ritmo menor. Depois da semana a análise compara.
+
+## Volume por dia
+- **Nico: 4 Shorts + 1 longo.** Lendas: 2 Shorts + 1 longo. Só 1 Short por canal por dia leva `voz_paga: true` (o melhor gancho); o resto, voz grátis.
+- Shorts de **25 a 35 s** (fala de 350 a 450 caracteres). Nada de enrolação.
+
+## Os 3 primeiros segundos decidem tudo
+1. **Primeira frase = a pergunta/ameaça já no ar**, sem "olá", sem apresentação. Ex.: "Você acorda e tem 5 centavos. Amanhã, o dobro."
+2. **Visual no 1º quadro**: o `gancho` (2 a 4 palavras gigantes) + um elemento que se mexe (contador, relógio, pilha de dinheiro, saldo caindo). Nada de tela parada.
+3. **Som no 1º segundo**: efeito de impacto da biblioteca (Hits - impacts / Risers) em `sons` com `em: 0`.
+4. Cortar cena a cada 2 a 3 s; sempre algo novo na tela (número mudando, contador, palavra destacada).
+5. O final fecha o ciclo e faz querer rever (volta à frase do início) ou promete o próximo ("amanhã o dobro de novo").
+
+## Premissas estilo filme (a pessoa fica pra ver o que acontece)
+Usar o molde de filmes de premissa forte, sempre ORIGINAL (nunca citar o filme nem copiar nome/cena): **um relógio/contador que manda na vida da pessoa**, e a regra escala por dias.
+Bancos de ideias (misture, nunca repita as de fila/):
+- Seu saldo vira o tempo que você tem de vida: sem dinheiro, o relógio zera.
+- Todo dia você acorda com o dobro/metade do dinheiro de ontem (R$ 0,05 que dobra; R$ 1 milhão que perde 10% por dia).
+- Todo gasto aparece como um contador na testa pra todo mundo ver.
+- Você só pode gastar o que ganhou nas últimas 24 h.
+- Cada R$ 1 que você guarda vira 1 dia a mais de vida.
+- O preço de tudo muda a cada hora; o salário cai a cada gasto desnecessário.
+- Um desconhecido paga suas contas, mas cobra um favor cada vez maior.
+Estrutura: regra (3 s) → dia 1 (ok) → dia 3 (complica) → dia 7 (vira) → virada/lição curta de dinheiro de verdade → loop.
+Lição financeira real em UMA frase no fim (juros compostos, reserva, dívida), sem sermão.
+
+## Som (a pessoa ouve música, efeito e voz)
+- Trilha de música de verdade (as 3 músicas próprias em `sons/trilhas/`, sorteadas e em loop) já está ligada no Nico, num volume que dá pra ouvir a melodia, sem cobrir a voz.
+- Efeitos de som em TODA virada: contador subindo, moeda, "cash", whoosh na troca de cena, impacto no dia que complica. Mínimo 6 efeitos por Short, vários `sons` por trecho.
+- Voz sempre mais alta que a música.
+
+## Legenda
+Palavra por palavra, grande, a palavra falada acende (já existe). Variar `legenda_estilo` (pop, caixa, quadrinho) pra testar; no Nico prefira `pop` e `caixa` (leitura rápida).
+
+## Pendências do dono (precisa dele)
+- As animações de referência que ele mandou antes: reenviar (print/vídeo) — a produção só tem texto + contador + efeitos por enquanto.
