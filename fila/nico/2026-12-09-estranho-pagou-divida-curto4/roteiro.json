@@ -1,0 +1,191 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.85,
+ "velocidade": 1.12,
+ "formatos": [
+  "9x16"
+ ],
+ "titulo": "Um estranho pagou minha dívida, mas cobrou um favor",
+ "gancho": "DÍVIDA PAGA",
+ "legenda_estilo": "caixa",
+ "variante": {
+  "gancho": "premissa-de-filme",
+  "genero": "emocional",
+  "premissa": "dinheiro",
+  "duracao": "30s",
+  "legenda": "caixa",
+  "cta": "enquete",
+  "tom": "emocionante"
+ },
+ "textos": {
+  "shorts_titulo": "Um estranho pagou minha DÍVIDA, mas cobrou um favor 😭 #shorts",
+  "youtube_titulo": "Um estranho pagou minha DÍVIDA, mas cobrou um favor 😭",
+  "tiktok": "Um estranho pagou minha dívida e cobrou um favor 😭 #fyp #dinheiro #educacaofinanceira #historia",
+  "descricao": "Um estranho pagou a dívida de R$ 3 mil do Nico e pediu só um favor. O favor mudou a vida dele.\n\nVocê guardaria 10% de tudo? Comenta sim ou não!\n\nValores ilustrativos, não é recomendação financeira.\n\n#shorts #dinheiro #educacaofinanceira #emocionante",
+  "tags": [
+   "grana com nico",
+   "educação financeira",
+   "dinheiro",
+   "dívidas",
+   "guardar dinheiro"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Um estranho pagou a minha dívida de três mil reais. Mas pediu um favor que eu nunca esperava.",
+   "cena": {
+    "imagem": "nico/divida-monstro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "três mil reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No banco, a atendente disse: sua dívida zerou. Eu quase chorei de alívio.",
+   "cena": {
+    "imagem": "nico/banco-zero",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "zerou"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.8,
+     "vol": 0.35
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O estranho era um senhor de óculos. Ele só pediu: guarda dez por cento de tudo que ganhar.",
+   "cena": {
+    "imagem": "nico/mentor-cofrinho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dez por cento"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Em um ano, dez por cento do meu salário virou um cofre cheio. Foi o melhor favor da minha vida.",
+   "cena": {
+    "imagem": "nico/cofre-ouro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "cofre cheio"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.5,
+     "vol": 0.4
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 2.5,
+     "vol": 0.45
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 4.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Hoje eu ensino a minha mãe a fazer o mesmo, com um pote de moedas na cozinha.",
+   "cena": {
+    "imagem": "nico/mae-pote",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "minha mãe"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você guardaria dez por cento de tudo que ganha? Comenta sim ou não! Valores ilustrativos.",
+   "cena": {
+    "imagem": "nico/arvore-celular",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "sim ou não"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.8,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}

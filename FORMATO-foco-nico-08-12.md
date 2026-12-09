@@ -36,3 +36,11 @@ Palavra por palavra, grande, a palavra falada acende (já existe). Variar `legen
 
 ## Pendências do dono (precisa dele)
 - As animações de referência que ele mandou antes: reenviar (print/vídeo) — a produção só tem texto + contador + efeitos por enquanto.
+
+## CENAS ILUSTRADAS (09/12) — USE SEMPRE no lugar de placa/palco
+O visual dos virais (Miko/Zyzoq) é personagem ilustrado em cena rica. Agora há imagens prontas em `cenas/<canal>/<nome>.jpg`. Em cada trecho do roteiro.json use:
+`"cena": { "imagem": "nico/rua-dinheiro", "fundo": "rua", "palco": [] }`
+O montador põe a imagem em tela cheia com câmera (zoom, deslize e flash de entrada). Varie as imagens (não repita a mesma em dois trechos seguidos); 1 imagem por trecho, trechos de 3 a 6 s.
+**Nico** (personagem de cabeça preta redonda, moletom verde): `quarto-saldo` (choque com saldo), `banco-zero` (banco, saldo R$ 0, relógio), `rua-dinheiro` (correndo com dinheiro voando), `cofre-ouro` (cofre aberto cheio), `relogio-vermelho` (relógio gigante, tensão), `mercado-precos` (preços subindo), `divida-monstro` (cartão monstro e contas), `grafico-festa` (comemorando gráfico verde), `mentor-cofrinho` (mentor de óculos com cofrinho), `carteira-vazia` (carteira vazia, alarme), `arvore-celular` (árvore de moedas e gráfico), `mae-pote` (mãe e pote de moedas).
+**Lendas** (Tião, cabeça preta, poncho marrom e chapéu): `lendas/floresta-lua`, `lendas/superpoder-mao`, `lendas/cao-falante`, `lendas/voo-cidade`, `lendas/espirito-abraco`.
+Se faltar uma imagem que a história pede, use a mais próxima e o texto da legenda conta o resto.

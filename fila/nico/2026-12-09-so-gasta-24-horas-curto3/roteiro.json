@@ -1,0 +1,196 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.85,
+ "velocidade": 1.12,
+ "formatos": [
+  "9x16"
+ ],
+ "titulo": "Você só pode gastar o que ganhou nas últimas 24 horas",
+ "gancho": "24 HORAS",
+ "legenda_estilo": "pop",
+ "variante": {
+  "gancho": "relogio-de-vida",
+  "genero": "suspense",
+  "premissa": "dinheiro",
+  "duracao": "30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "textos": {
+  "shorts_titulo": "Você só pode gastar o que ganhou nas últimas 24 HORAS ⏰ #shorts",
+  "youtube_titulo": "Você só pode gastar o que ganhou nas últimas 24 HORAS ⏰",
+  "tiktok": "Só pode gastar o que ganhou em 24 horas ⏰ #fyp #dinheiro #educacaofinanceira #historia",
+  "descricao": "E se o seu dinheiro virasse pó depois de 24 horas? O Nico descobriu do jeito difícil.\n\nQual seria o destino do seu próximo real? Comenta aqui!\n\nValores ilustrativos, não é recomendação financeira.\n\n#shorts #dinheiro #educacaofinanceira #suspense",
+  "tags": [
+   "grana com nico",
+   "educação financeira",
+   "dinheiro",
+   "orçamento",
+   "finanças para iniciantes"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Você só pode gastar o dinheiro que ganhou nas últimas vinte e quatro horas. O resto vira pó.",
+   "cena": {
+    "imagem": "nico/rua-dinheiro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "vira pó"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ontem eu ganhei cem reais. Hoje, quarenta e sete viraram pó, porque eu não gastei a tempo.",
+   "cena": {
+    "imagem": "nico/quarto-saldo",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "viraram pó"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Corri pro mercado antes da meia-noite. A cada minuto, o carrinho ficava mais caro.",
+   "cena": {
+    "imagem": "nico/mercado-precos",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "meia-noite"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Faltavam dez segundos. Paguei o aluguel com o que restava e salvei a minha casa.",
+   "cena": {
+    "imagem": "nico/relogio-vermelho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dez segundos"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0,
+     "vol": 0.4
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 2.5,
+     "vol": 0.45
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Aprendi: dinheiro sem destino perde valor sozinho. Dê um destino pra cada real: contas, reserva e sonho.",
+   "cena": {
+    "imagem": "nico/mentor-cofrinho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "sem destino"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Qual seria o destino do seu próximo real? Comenta aqui! Valores ilustrativos.",
+   "cena": {
+    "imagem": "nico/grafico-festa",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "próximo real"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}
