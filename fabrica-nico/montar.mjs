@@ -36,16 +36,29 @@ function construir(formato) {
     const fim = k + 1 < ep.cenas.length ? ep.cenas[k + 1].ini + AT : DUR;
     const D = fim - T;
     const tx = c.texto || {}, cor = tx.cor === "ouro" ? COR.ouro : tx.cor === "verm" ? COR.verm : tx.cor === "verde" ? COR.verde : COR.branco;
-    const p = palco(id, c.palco || [], c.fundo || null);
+    // cena ilustrada: c.imagem = "nico/arquivo" (jpg em cenas/ do repositório) ocupa a tela toda, com movimento de câmera
+    let fotoNome = null;
+    if (c.imagem) {
+      const src = path.resolve(AQUI, "../cenas", c.imagem.endsWith(".jpg") ? c.imagem : c.imagem + ".jpg");
+      if (fs.existsSync(src)) { fotoNome = "foto-" + path.basename(src); fs.mkdirSync(path.join(out, "assets/img"), { recursive: true }); fs.copyFileSync(src, path.join(out, "assets/img", fotoNome)); }
+      else console.log("imagem da cena não encontrada, usando o palco:", c.imagem);
+    }
+    const p = fotoNome ? { svg: "", anims: [] } : palco(id, c.palco || [], c.fundo || null);
     const grande = tx.conta ? brl(tx.conta.de ?? 0, tx.conta) : tx.grande;
     html += `<div id="${id}" class="clip cena" data-start="${f(T)}" data-duration="${f(D)}" data-track-index="1">
+  ${fotoNome ? `<img id="${id}-foto" class="foto" src="assets/img/${fotoNome}"><div class="vinheta"></div>` : ""}
   <div class="txt">${tx.pre ? `<div id="${id}-pre" class="pre">${esc(tx.pre)}</div>` : ""}${grande ? `<div id="${id}-g" class="grande" style="color:${cor};text-shadow:0 0 38px ${cor}55">${esc(grande)}</div>` : ""}${tx.it ? `<div id="${id}-it" class="it">${esc(tx.it)}</div>` : ""}</div>
-  <svg class="palco" viewBox="0 0 ${PW} ${PH}" style="left:${f(stX)}px;top:${stY}px;width:${f(stW)}px;height:${stH}px"><g id="${id}-cam">${p.svg}</g></svg>
+  ${fotoNome ? "" : `<svg class="palco" viewBox="0 0 ${PW} ${PH}" style="left:${f(stX)}px;top:${stY}px;width:${f(stW)}px;height:${stH}px"><g id="${id}-cam">${p.svg}</g></svg>`}
 </div>\n`;
+    if (fotoNome) { // câmera: zoom lento + leve deslize, alternando o lado a cada cena; "tremida" na entrada
+      const dir = k % 2 ? 1 : -1;
+      js += `tl.fromTo("#${id}-foto",{scale:1.04,xPercent:${2 * dir},yPercent:${-1 * dir}},{scale:${c.zoom ?? 1.2},xPercent:${-2 * dir},yPercent:${1 * dir},duration:${f(D)},ease:"none",transformOrigin:"50% 45%"},${f(T)});\n`;
+      js += `tl.fromTo("#${id}-foto",{filter:"brightness(1.6) saturate(1.3)"},{filter:"brightness(1) saturate(1)",duration:.35,ease:"power2.out",immediateRender:false},${f(T)});\n`;
+    }
     const tt = tx.t || {};
     const quando = (k2, pad) => f(tt[k2] != null ? tt[k2] + AT : T + pad);
     js += `tl.fromTo("#${id}",{opacity:0},{opacity:1,duration:.18,ease:"none"},${f(T)});\n`;
-    js += `tl.fromTo("#${id}-cam",{scale:1},{scale:1.045,svgOrigin:"540 700",duration:${f(D)},ease:"none"},${f(T)});\n`;
+    if (!fotoNome) js += `tl.fromTo("#${id}-cam",{scale:1},{scale:1.045,svgOrigin:"540 700",duration:${f(D)},ease:"none"},${f(T)});\n`;
     if (tx.pre) js += `tl.fromTo("#${id}-pre",{opacity:0,y:24},{opacity:1,y:0,duration:.3,ease:"power3.out",immediateRender:false},${quando("pre", 0.05)});\n`;
     if (grande) js += `tl.fromTo("#${id}-g",{opacity:0,scale:.82,filter:"blur(10px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.38,ease:"expo.out",immediateRender:false},${quando("grande", 0.2)});\n`;
     if (tx.conta) js += `{ const o={v:${tx.conta.de ?? 0}}, el=document.getElementById("${id}-g"); tl.to(o,{v:${tx.conta.ate},duration:${f(tx.conta.dur ?? Math.min(1.8, D * .6))},ease:"power2.out",onUpdate:()=>{el.textContent=${JSON.stringify(tx.conta.prefixo ?? "")}+Math.round(o.v).toLocaleString("pt-BR")+${JSON.stringify(tx.conta.sufixo ?? "")};}},${quando("grande", 0.25)}); }\n`;
@@ -95,7 +108,9 @@ function construir(formato) {
   html, body { width:${FW}px; height:${FH}px; overflow:hidden; background:${COR.fundo}; }
   #root { position:relative; width:${FW}px; height:${FH}px; overflow:hidden; font-family:"Inter", sans-serif;
     background: radial-gradient(ellipse at 50% 55%, #1a1b1f 0%, ${COR.fundo} 62%); }
-  .cena { position:absolute; inset:0; }
+  .cena { position:absolute; inset:0; overflow:hidden; }
+  .foto { position:absolute; left:0; top:0; width:100%; height:100%; object-fit:cover; will-change:transform; }
+  .vinheta { position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 55%, rgba(0,0,0,.72) 100%); }
   .txt { position:absolute; left:${vert ? 150 : 160}px; right:${vert ? 150 : 160}px; top:${vert ? 250 : 50}px; text-align:center; }
   .pre { font-weight:800; font-size:${tP}px; color:${COR.branco}; letter-spacing:.01em; }
   .grande { font-weight:900; font-size:${tG}px; line-height:1.02; letter-spacing:-.02em; margin-top:6px; }
