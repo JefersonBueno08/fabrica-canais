@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T03:01:25.492Z",
+ "gerado": "2026-12-09T03:10:22.569Z",
  "status": "atencao",
  "itens": [
   {
@@ -17,7 +17,7 @@
   {
    "nome": "Créditos da ElevenLabs (voz)",
    "ok": false,
-   "detalhe": "93% usados, restam 7.925 de 121.086. Perto do fim: os vídeos passam pra voz grátis quando acabar",
+   "detalhe": "97% usados, restam 4.028 de 121.086. Perto do fim: os vídeos passam pra voz grátis quando acabar",
    "grave": false
   },
   {
@@ -40,8 +40,8 @@
   },
   {
    "nome": "Vídeos agendados nas próximas 24 h (Grana com Nico)",
-   "ok": false,
-   "detalhe": "nenhum vídeo agendado pras próximas 24 h: o canal pode ficar sem postar",
+   "ok": true,
+   "detalhe": "2 agendado(s)",
    "grave": false
   },
   {
