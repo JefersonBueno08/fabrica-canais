@@ -1,0 +1,278 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "tensa",
+ "titulo": "9 MINUTOS pra salvar a máquina de costura da minha vó",
+ "gancho": "9 MINUTOS",
+ "legenda_estilo": "pop",
+ "variante": {
+  "gancho": "contagem-regressiva",
+  "genero": "corrida-contra-o-relogio",
+  "premissa": "leilao",
+  "duracao": "30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "textos": {
+  "shorts_titulo": "9 MINUTOS pra salvar a máquina de costura da minha vó ⏱️ #shorts",
+  "youtube_titulo": "9 MINUTOS pra salvar a máquina de costura da minha vó ⏱️",
+  "tiktok": "9 minutos pra salvar a máquina da vó ⏱️ #fyp #dinheiro #educacaofinanceira #historia",
+  "descricao": "Faltam nove minutos pro leilão e o Nico tem só R$ 140. A máquina da vó vale R$ 400 e o rival Beto está na primeira fila. Dá tempo?\n\nO que você venderia pra salvar algo da sua família? Comenta aqui!\n\n#shorts #dinheiro #educacaofinanceira #reservadeemergencia\n\nValores ilustrativos, não é recomendação financeira.",
+  "tags": [
+   "grana com nico",
+   "educação financeira",
+   "reserva de emergência",
+   "história animada",
+   "leilão"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Faltam nove minutos! A máquina da vó sai por quatrocentos reais e eu tenho cento e quarenta.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FALTAM",
+      "valor": "09:00",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 90
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "vo",
+      "x": 800,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "nove minutos"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No ginásio, o Beto sorriu: “Desiste, Nico.”",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "Desiste"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 1.8,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Corri pela feira vendendo a bola e as moedas do pote. Deu duzentos e setenta.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 330,
+      "pose": "comemora"
+     },
+     {
+      "el": "pote",
+      "x": 780,
+      "rotulo": "MOEDAS",
+      "de": 0.1,
+      "ate": 0.8,
+      "s": 0.8
+     }
+    ]
+   },
+   "destaques": [
+    "duzentos e setenta"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 1.2,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 3.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O leiloeiro gritou: “Quatrocentos!” O Beto levantou a mão. Eu levantei a minha: “Quatrocentos e dez!”",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LANCE",
+      "valor": "R$ 410",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 90
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "lucas",
+      "x": 780,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "Quatrocentos e dez"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 2.6,
+     "vol": 0.4
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Martelo batido. A máquina voltou pra vó. Ela me abraçou e chorou.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 420,
+      "pose": "feliz",
+      "luz": true
+     },
+     {
+      "el": "nico",
+      "x": 700,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "voltou pra vó"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 02.mp3",
+     "em": 0,
+     "vol": 0.4
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0.6,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Reserva evita vender o que você ama na pressa. E você, venderia o quê?",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "venderia o quê"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.35
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}

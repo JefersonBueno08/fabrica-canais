@@ -1,0 +1,1340 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "musica": "tensa",
+ "titulo": "Você tem UMA VELA e até o amanhecer pra achar 40 bois perdidos",
+ "gancho": "UMA VELA, 40 BOIS",
+ "velocidade": 0.9,
+ "formatos": [
+  "16x9"
+ ],
+ "pausa": 0.55,
+ "sem_elevenlabs": true,
+ "legenda_estilo": "quadrinho",
+ "fim": {
+  "titulo": "SUA VELA?",
+  "sub": "o que você pediria?"
+ },
+ "variante": {
+  "gancho": "cena-de-acao",
+  "genero": "lenda-folclore",
+  "premissa": "negrinho-do-pastoreio",
+  "duracao": "10-11min",
+  "legenda": "quadrinho",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "thumb": {
+  "cena": "tiaoThumb",
+  "o": {},
+  "ilustracao": "sombra-lua",
+  "curta": "UMA VELA",
+  "linhas": [
+   "40 BOIS PERDIDOS",
+   "*UMA VELA*",
+   "ATÉ O AMANHECER"
+  ],
+  "selo": "LENDAS DO BRASIL",
+  "arte": "Colorful cartoon illustration of a small round-headed boy with a big hat holding a single glowing candle in a stormy dark pasture, forty silhouettes of cattle in the distance, a tiny barefoot child silhouette holding a light on a hill, giant old jatoba tree with melted wax, deep blue night sky, warm candle glow, no text"
+ },
+ "textos": {
+  "youtube_titulo": "Você tem UMA VELA e até o amanhecer pra achar 40 bois perdidos",
+  "descricao": "Uma noite sem lua, uma vela e quarenta bois perdidos. O Tião, de 12 anos, precisa achar a tropa do avô antes do sol nascer, ou o rival Coronel Medeiros fica com a terra do rio. A rezadeira ensina: acenda a vela, fale a verdade e peça com respeito ao Negrinho do Pastoreio. Uma lenda do folclore brasileiro contada como filme.\n\nCapítulos:\n0:00 Clímax: uma vela, 40 bois\n0:18 Doze horas antes\n0:41 O Coronel Medeiros\n1:20 A rezadeira\n1:46 As regras do Negrinho\n2:29 Oito da noite: a vela acesa\n3:19 Dez da noite: as pegadas\n3:45 A figura no morro\n4:10 Meia-noite: o rastro dos cascos\n4:33 Uma da manhã: a cerca cortada\n5:26 Quarenta e um bois\n6:30 Três da manhã: a boiada sai\n6:56 A tentação do Imperador\n7:20 Quatro e meia\n7:58 Cinco e quinze: a porteira\n8:54 O coronel perde a pose\n9:34 O abraço do avô\n10:16 O jatobá velho\n11:25 O que a gente ensina hoje\n11:40 A lição do Tião\n11:55 Final e pergunta\n\nVocê teria deixado o Imperador no curral ou levado o touro a mais? Comenta aqui!\n\n#lendasbrasileiras #negrinhodopastoreio #folclore #historia #ese",
+  "tags": [
+   "negrinho do pastoreio",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "lendas do brasil",
+   "vela",
+   "bois",
+   "história animada",
+   "terror",
+   "fazenda",
+   "tião"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Quatro da manhã. Uma vela quase no fim, uma noite sem lua e quarenta bois que ninguém achava. Faltava uma hora pro sol nascer, e o meu avô ia perder tudo.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "determinado",
+     "lanterna": true
+    }
+   },
+   "destaques": [
+    "quarenta bois"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu sou o Tião. E vou te contar como acendi uma vela pro Negrinho do Pastoreio, e o que ele cobrou de mim.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "Negrinho do Pastoreio"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Doze horas antes. A tempestade chegou de tarde, e um raio acertou a porteira do pasto. Quando o meu avô Joaquim contou os bois, faltavam quarenta. A tropa inteira.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "vazia": true
+    }
+   },
+   "destaques": [
+    "A tropa inteira"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.4
+    },
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0.6,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Aquela tropa era a venda do ano. Ia pagar a escola do meu irmão e o conserto do telhado, tudo de uma vez. Sem os bois, a gente não tinha nada pra pôr na mesa.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "venda do ano"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O Coronel Medeiros, nosso vizinho, chegou a cavalo, olhou o pasto vazio com cara de quem já sabia e disse: “Joaquim, se você não achar até o sol nascer, a gente conversa sobre a terra do rio.”",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "terra do rio"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O meu avô ficou quieto, segurando o chapéu. Quando o coronel foi embora, ele disse baixinho: “Tem coisa errada nisso, Tião. A cerca que o raio quebrou não parece obra de raio.”",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "obra de raio"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 2,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Eu quis sair pra procurar. O avô segurou o meu braço: “De noite, sozinho, ninguém acha boi. Mas tem uma pessoa que sabe quem ajuda.” Foi quando a gente foi bater na porta da Dona Cota.",
+   "cena": {
+    "tipo": "casa"
+   },
+   "destaques": [
+    "Dona Cota"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A Dona Cota, a rezadeira mais velha da região, escutou tudo com os olhos fechados. Depois acendeu uma vela de cera amarela e disse: “Tem um menino que acha o que se perdeu. O Negrinho do Pastoreio.”",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "Negrinho do Pastoreio"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“Ele foi um menino muito sofrido, que perdeu uns cavalos e pagou caro por isso. Quem sofreu tanto não quer ver ninguém perdido. Por isso, até hoje, ele ajuda quem pede com respeito.”",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "pede com respeito"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ela me entregou a vela e contou as regras. Primeira: acende e fala em voz alta o que perdeu, sem mentir uma palavra. Segunda: a vela precisa ficar acesa até achar. Se apagar, ele vai embora.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "sem mentir"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Terceira regra: quando achar, agradece e deixa o toco da vela no pé do jatobá velho, pra ele descansar. E nunca pede mais do que perdeu. Quem tenta enganar, a vela apaga sozinha.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "nunca pede mais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Antes de eu sair, o meu avô me parou na porteira, tirou o próprio chapéu e colocou na minha cabeça. “Se a coragem faltar, Tião, lembra que eu tô aqui esperando. Pode demorar, eu não saio daqui.” Eu fingi que era o vento nos meus olhos.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "não saio daqui"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eram oito da noite. Eu saí com a vela na mão, a lanterna do avô e o coração na boca. O vento já estava forte. O pasto, escuro e molhado, parecia não ter fim.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "determinado",
+     "lanterna": true
+    }
+   },
+   "destaques": [
+    "oito da noite"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Parei no meio do pasto. Acendi a vela e falei, com a voz tremendo: “Negrinho do Pastoreio, eu perdi quarenta bois do meu avô Joaquim. Se o senhor puder me ajudar, eu prometo agradecer.”",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "quarenta bois"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.35
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Nada aconteceu. Só o vento, o barulho do rio e os grilos. Esperei dez minutos, depois vinte. Pensei que era tudo história de gente antiga. E nesse momento a chama dobrou pro lado.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "determinado",
+     "lanterna": true
+    }
+   },
+   "destaques": [
+    "a chama dobrou"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A chama não apagou. Ela se esticou pra frente, firme, como se alguém soprasse de longe. Dali pra frente, onde ela apontava, a grama tinha uma marca: pegadinhas pequenas, descalças, na lama.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "pegadinhas pequenas"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Segui as pegadas, e a chama foi na frente. Dez da noite. Faltavam sete horas pro sol, e eu andava sem saber pra onde, atrás de um menino que eu não via.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "Dez da noite"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 1.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No caminho, o riacho tinha enchido com a chuva. A água batia na cintura e carregava galho. Eu atravessei com a vela erguida acima da cabeça, escorreguei, quase afundei, mas a chama ficou de pé, como se alguém a segurasse.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "a chama ficou de pé"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/bonk.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No meio do caminho, um relâmpago iluminou o morro. Lá em cima, uma figura pequena, descalça, parada, com uma luz na mão. Ela olhou pra mim e depois virou de costas, como quem diz: vem.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "uma luz na mão"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.45
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Subi o morro correndo. O vento tentou apagar a vela duas vezes. Eu tirei o chapéu e abriguei a chama com as mãos, e a cera quente escorreu pelos meus dedos. Eu não larguei.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "não larguei"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Meia-noite. A vela já tinha diminuído pela metade. Eu cheguei no alto do morro e a figura tinha sumido. No chão, só um pedaço de corda velha e o rastro de muitos cascos.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "vazia": true
+    }
+   },
+   "destaques": [
+    "Meia-noite"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Os cascos eram de boi. Dezenas. Mas não iam pro rio, nem pro mato. Iam pra baixo, em linha reta, rumo à cerca do Coronel Medeiros. Eu senti um frio no estômago.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "cerca do Coronel Medeiros"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 2.5,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Uma da manhã. Cheguei na cerca. Em um ponto, o arame tinha sido cortado, bem limpo, com alicate. Não foi raio. Alguém tinha aberto a nossa cerca pelo lado de dentro e levado os bois embora.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "alicate"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Impact 02.mp3",
+     "em": 2.5,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "fala": "Fiquei de joelhos, com raiva. Meu avô tinha razão. Era o Coronel Medeiros que queria a terra do rio, e só precisava de uma noite pra ficar com ela.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "queria a terra do rio"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Deu vontade de desistir, de voltar e contar tudo pro delegado. Mas o delegado era compadre do coronel, e a palavra de um menino de doze anos vale pouco quando o dono da terra manda. Eu não precisava de razão. Eu precisava dos bois.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "Eu precisava dos bois"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Entrei no pasto dele, escondido. A vela já estava um toquinho. Lá na frente, um curral enorme e, dentro dele, uma massa de sombras se mexendo. Os bois do meu avô. Todos. Eu contei.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "determinado",
+     "lanterna": true
+    }
+   },
+   "destaques": [
+    "Os bois do meu avô"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Quarenta. Quarenta e um. No meio da boiada, tinha um touro enorme, preto, com uma marca diferente. Era o Imperador, o touro de exposição do coronel. Aquele não era meu.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "quarenta e um"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dois capatazes dormiam sentados perto do portão, com um lampião aceso. Um deles abriu um olho e me viu. “Ei! Quem tá aí?” Eu me agachei atrás de uma estaca, com a vela encostada no peito, e a luz não apagou.",
+   "cena": {
+    "tipo": "tiaoPorta"
+   },
+   "destaques": [
+    "Quem tá aí"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O capataz levantou, pegou o lampião e veio na minha direção. “É o menino do Joaquim! Tá roubando boi do coronel!” Eu levantei a vela e gritei: “Eu só tô levando o que é nosso!”",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "é nosso"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.4
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na hora em que o capataz ia me agarrar, o lampião dele apagou. Depois o do outro. O curral inteiro ficou no escuro, só a minha vela acesa, pequenininha, firme como uma estrela.",
+   "cena": {
+    "tipo": "telhado"
+   },
+   "destaques": [
+    "só a minha vela"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Um cavalo relinchou. O capataz gritou, o outro correu, e eu vi, na ponta do curral, de novo, a figura pequena e descalça. Ela encostou a mão no portão, e o portão se abriu sem ranger.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "vulto": true
+    }
+   },
+   "destaques": [
+    "o portão se abriu"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.45
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 1.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Três da manhã. Eu gritei: “Hê, boi! Hê!” e a boiada começou a sair, devagar, em fila, obediente como se conhecesse a minha voz. Contei um por um, bem alto, pra ninguém dizer que eu levei a mais.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "Hê, boi"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Trinta e oito. Trinta e nove. Quarenta. E o Imperador parado no portão, me olhando. Ele queria vir. Era o melhor touro que eu já vi, e valia mais que a tropa inteira do meu avô.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "Imperador"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu pensei: ninguém ia saber. Seria só um touro a mais, e a gente pagava a escola, o telhado, tudo. Mas lembrei da segunda regra: nunca pedir mais do que perdeu. A chama na minha mão balançou.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "nunca pedir mais"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu olhei pro touro e falei: “Fica aqui. Você não é meu.” A chama voltou a ficar firme na hora. E o Imperador deu meia-volta, calmo, e entrou de novo no curral.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "determinado",
+     "lanterna": true
+    }
+   },
+   "destaques": [
+    "Você não é meu"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quatro e meia da manhã. Eu e quarenta bois, de volta pelo pasto, sem lua, sem estrela. A vela já era um toquinho do tamanho de um dedo. Cada passo parecia durar uma hora.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "determinado",
+     "lanterna": true
+    }
+   },
+   "destaques": [
+    "um toquinho"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 1.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Foi aí que o vento mais forte da noite veio do rio. A chama encolheu. Eu fechei a mão em volta dela, mas ela baixou, baixou, até quase virar um ponto azul. Faltava meia hora pro sol.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "um ponto azul"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu sussurrei: “Negrinho, me ajuda só mais um pouco. Eu já tô chegando.” E senti um calor pequeno nas costas da mão. Era como se outra mão tivesse se encostado na minha, protegendo a chama.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "outra mão"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.35
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Cinco e quinze. A porteira do meu avô apareceu entre a neblina. E lá estava ele, de pé, de chapéu na mão, esperando desde a madrugada. Ao lado dele, a Dona Cota. E atrás, o Coronel Medeiros a cavalo.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "a porteira do meu avô"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 2.5,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "O coronel me viu com a boiada e fez uma cara de pedra. “Onde você achou esses bois, moleque?” Eu respirei fundo e falei: “No seu curral, coronel. A cerca da gente foi cortada com alicate.”",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "cortada com alicate"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“Mentira!” gritou ele. “Você invadiu a minha propriedade!” O meu avô deu um passo à frente, devagar. “Então conta, coronel: quantos bois o menino trouxe?” O coronel abriu a boca e fechou.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "quantos bois"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 2,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Eu contei em voz alta, na frente de todo mundo: “Quarenta. Nem um a mais. E o Imperador, que também tava lá, eu deixei no curral, porque ele é do senhor. O senhor sabe disso. Quem tinha o touro lá dentro era o senhor.”",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "Nem um a mais"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ninguém falou nada. O coronel ficou vermelho. O vento da manhã soprou o chapéu dele no chão, e os capatazes, que tinham chegado atrás, olharam pro lado. Eles tinham visto a luz da minha vela.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "vulto": true
+    }
+   },
+   "destaques": [
+    "a luz da minha vela"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dona Cota falou, com a voz mansa e firme: “Eu vi essa vela acesa a noite inteira, coronel. Vela que não apaga com vento não apaga por mentira. Se o menino mentisse, o Negrinho tinha ido embora.”",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "vela que não apaga"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O Coronel Medeiros pegou o chapéu do chão, não disse nada e virou o cavalo. Antes de ir, olhou pro meu avô e murmurou: “Não se fala mais da terra do rio, Joaquim.” E foi embora, de cabeça baixa.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "Não se fala mais"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Meu avô abriu a porteira. Os quarenta bois entraram, um por um, e ele passou a mão em cada um, como quem confere um tesouro. Depois me abraçou apertado, e a barba dele estava molhada.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "quarenta bois entraram"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 2,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 4,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Quando o sol nasceu, eu ainda tinha a vela na mão. Um toquinho do tamanho de um dedo, ainda aceso. Ele me disse, baixinho: “Quando eu era menino, eu acendi uma vela igual. Pra achar o cavalo do meu pai.”",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "Quando eu era menino"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Ele me ajudou, Tião. E eu nunca contei pra ninguém, porque achei que ia ser bobagem. Mas a gente aprende uma coisa nessa vida: o que a gente perde com honestidade, volta. O que a gente ganha com mentira, escapa.”",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "volta"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 0,
+     "vol": 0.2
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A gente foi até o jatobá velho, no fim do pasto. A árvore estava enorme, com a casca cheia de cera derretida, de tanta vela deixada por tanta gente, por tantos anos. Cada gota era um agradecimento.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "jatobá velho"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Shining.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu me ajoelhei e deixei o toco da vela no pé da árvore. Falei: “Obrigado, Negrinho. Eu achei o que perdi, e só o que perdi.” A chama soltou uma última fumacinha e se apagou, tranquila, como quem dorme.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "só o que perdi"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi aí que eu vi: do outro lado do tronco, já tinha um toquinho de vela aceso. Pequenininho, limpo, com a cera ainda quente. Não era meu e não era do meu avô. Alguém tinha chegado antes de nós.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "toquinho de vela aceso"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "E na lama, junto das raízes, uma pegada pequena, descalça, ainda úmida. Meu avô tirou o chapéu. Eu tirei o meu. E a gente ficou ali um tempo, sem dizer nada, só ouvindo o vento nas folhas.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "sem dizer nada"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "O Coronel Medeiros nunca mais mexeu com a gente. Meses depois, ele apareceu na porteira, sem chapéu, e pediu desculpa pro meu avô na frente de todo mundo. Contam que ele mesmo acendeu uma vela no jatobá.",
+   "cena": {
+    "tipo": "porteira"
+   },
+   "destaques": [
+    "pediu desculpa"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Hoje, quando alguém perde algo na região, a gente ensina do mesmo jeito. Acende a vela, conta a verdade e pede com respeito. E quando acha, agradece e deixa o toco no jatobá. É assim que o Negrinho descansa.",
+   "cena": {
+    "tipo": "avo"
+   },
+   "destaques": [
+    "pede com respeito"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Shining.mp3",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu aprendi que a vela só fica acesa pra quem fala a verdade, e que o que a gente devolve vale mais do que o que a gente guarda. O Imperador, aliás, ficou no curral do coronel. E eu dormi a melhor noite da minha vida.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "a verdade"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Agora conta nos comentários: você teria deixado o Imperador no curral, ou teria levado o touro a mais? E se tivesse que acender uma vela hoje, o que você pediria pra encontrar? Comenta aqui, e segue o canal pra mais lendas do Brasil.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "o Imperador"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.3,
+     "vol": 0.35
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}

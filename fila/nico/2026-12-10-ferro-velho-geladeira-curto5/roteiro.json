@@ -1,0 +1,263 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "calma",
+ "titulo": "Achei R$ 4.000 dentro de uma geladeira velha",
+ "gancho": "R$ 4 MIL ACHADOS",
+ "legenda_estilo": "caixa",
+ "variante": {
+  "gancho": "objeto-misterioso",
+  "genero": "misterio",
+  "premissa": "dinheiro-escondido",
+  "duracao": "30s",
+  "legenda": "caixa",
+  "cta": "pergunta",
+  "tom": "emocionante"
+ },
+ "textos": {
+  "shorts_titulo": "Achei R$ 4.000 dentro de uma geladeira velha 🧊 #shorts",
+  "youtube_titulo": "Achei R$ 4.000 dentro de uma geladeira velha 🧊",
+  "tiktok": "Achei 4 mil reais numa geladeira velha 🧊 #fyp #dinheiro #educacaofinanceira #historia",
+  "descricao": "No ferro-velho do Seu Osvaldo, o Nico abriu uma geladeira e achou quatro mil reais embrulhados em jornal. De quem era o dinheiro? E o que ele fez?\n\nVocê devolveria? Comenta aqui!\n\n#shorts #dinheiro #educacaofinanceira #historia\n\nValores ilustrativos, não é recomendação financeira.",
+  "tags": [
+   "grana com nico",
+   "educação financeira",
+   "poupança",
+   "história animada",
+   "mistério"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Dentro da geladeira velha tinha quatro mil reais embrulhados em jornal.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "ACHADO",
+      "valor": "R$ 4.000",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 90
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "quatro mil reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Uma hora antes, o Seu Osvaldo mandou: “Limpa essa geladeira, Nico.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "aponta"
+     },
+     {
+      "el": "nico",
+      "x": 320,
+      "pose": "normal"
+     }
+    ]
+   },
+   "destaques": [
+    "Limpa essa geladeira"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 2.2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Meu coração disparou. Ninguém tinha visto. Quatro mil mudavam a minha vida.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "Ninguém tinha visto"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Seu Osvaldo olhou e disse: “Dinheiro achado tem dono, garoto.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "cruzado"
+     },
+     {
+      "el": "nico",
+      "x": 320,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "tem dono"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2.8,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Era da Dona Iracema, oitenta e um anos. Corri até lá e devolvi tudo.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 700,
+      "pose": "surpreso"
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "devolvi tudo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 2.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3.6,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela chorou e abriu uma poupança. Dinheiro escondido em casa se perde. Você devolveria?",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 420,
+      "pose": "feliz",
+      "luz": true
+     },
+     {
+      "el": "icone",
+      "x": 540,
+      "y": 540,
+      "forma": "carteira",
+      "cor": "ouro",
+      "rotulo": "",
+      "s": 1.4
+     }
+    ]
+   },
+   "destaques": [
+    "Você devolveria"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Confirmation Tone.mp3",
+     "em": 1.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}

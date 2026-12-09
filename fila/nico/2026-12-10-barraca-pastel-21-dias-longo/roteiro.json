@@ -1,0 +1,2593 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "musica": "tensa",
+ "titulo": "E se você herdasse uma barraca de pastel com R$ 3.000 de dívida e 21 DIAS?",
+ "gancho": "21 DIAS, R$ 3 MIL",
+ "velocidade": 0.95,
+ "formatos": [
+  "16x9"
+ ],
+ "sem_elevenlabs": true,
+ "legenda_estilo": "caixa",
+ "variante": {
+  "gancho": "e-se",
+  "genero": "negocio",
+  "premissa": "barraca-de-pastel",
+  "duracao": "11-12min",
+  "legenda": "caixa",
+  "cta": "pergunta",
+  "tom": "emocionante"
+ },
+ "thumb": {
+  "ilustracao": "mercado-caro",
+  "curta": "R$ 3 MIL EM 21 DIAS",
+  "linhas": [
+   "BARRACA DA VÓ",
+   "*21 DIAS*",
+   "DÍVIDA DE R$ 3 MIL"
+  ],
+  "selo": "GRANA COM NICO",
+  "arte": "Colorful cartoon illustration of a small street-fair pastry stall with a red awning, a round-headed boy in a green hoodie frying pastries, a giant red countdown clock showing 21 days, a rusty cookie tin full of coins and a blue notebook, rival stall in the background, rain clouds, dramatic warm light, no text"
+ },
+ "textos": {
+  "youtube_titulo": "E se você herdasse uma barraca de pastel com R$ 3.000 de dívida e 21 DIAS?",
+  "descricao": "Você herda uma barraca de pastel, R$ 50 no bolso e uma dívida de R$ 3.000 que vence em 21 dias. O Nico, a Vó Nena, a Dona Lurdes, o rival Rogério e um caderninho de capa azul numa história sobre lucro, fiado, juros e coragem.\n\nCapítulos:\n0:00 Clímax: faltam R$ 260\n0:21 Vinte e um dias antes\n1:11 As três regras\n1:33 O rival, Rogério\n1:54 Dia 1: a Dona Lurdes\n2:15 A conta do pastel\n2:48 Dia 1: a primeira venda\n3:29 Dia 5: a lata da dívida\n3:51 Dia 6: chuva\n4:12 Dia 8: a promoção\n4:34 Dia 10: o preço do rival\n5:01 Dia 11: o conselho\n5:28 Dia 12: o Combo Nena\n5:50 Dia 14: metade do prazo\n6:00 Dia 15: o remédio da vó\n6:22 Dia 16: a oferta de R$ 4.000\n7:02 Dia 17: o fiado\n7:33 Dia 18: o gás acabou\n7:53 Dia 19: a encomenda da igreja\n8:27 Dia 20: a conta que não fechava\n9:04 Dia 21: o último dia\n9:27 A tempestade\n9:49 Dezessete e quarenta e cinco\n10:13 Dezessete e cinquenta e cinco\n10:38 O pagamento\n11:15 Dia 22: a vó volta\n11:53 A lição de verdade\n12:06 Final e pergunta\n\nVocê teria vendido o ponto por R$ 4.000 no dia 16? Comenta aqui!\n\nValores ilustrativos, não é recomendação financeira.\n\n#educacaofinanceira #empreendedorismo #dinheiro #fiado #ese",
+  "tags": [
+   "e se",
+   "e se você",
+   "empreendedorismo",
+   "educação financeira",
+   "fiado",
+   "lucro",
+   "grana com nico",
+   "barraca de pastel",
+   "finanças para iniciantes",
+   "negócio"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Dia vinte e um, dezessete e cinquenta. Faltam duzentos e sessenta reais pra dívida de três mil. Em dez minutos, o Seu Dorival chega pra levar a barraca da minha avó, e lá fora a chuva não para.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FALTAM",
+      "valor": "R$ 260",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "duzentos e sessenta reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O caderninho de capa azul está na minha mão. Foi ele que me trouxe até aqui. Mas pra você entender, precisa voltar vinte e um dias.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "CADERNINHO",
+      "valor": "CAPA AZUL",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "caderninho"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Vinte e um dias antes. Eu sou o Nico, e naquela manhã a minha avó Nena caiu na feira e foi parar no hospital. A barraca de pastel dela ficou de portas abertas, sem ninguém.",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 620,
+      "pose": "triste"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "hospital"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/sirene.mp3",
+     "em": 0.6,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "No hospital, ela segurou a minha mão e disse: “Nico, a barraca tem uma dívida de três mil reais com o Seu Dorival. Vence daqui a vinte e um dias, às seis da tarde.”",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 620,
+      "pose": "triste"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 120,
+      "rotulo": "DÍVIDA",
+      "valor": "R$ 3.000",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "três mil reais"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 3.5,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "“Se você não pagar, ele fica com o ponto da feira. Trinta anos de pastel, Nico. Trinta anos.” Ela tentou rir, mas os olhos se encheram de água.",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "Trinta anos"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Eu respondi: “Vó, eu cuido de tudo.” Mentira. Eu nunca tinha frito um pastel na vida. Mas ela precisava ouvir isso, e eu precisava acreditar.",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 400,
+      "pose": "triste"
+     },
+     {
+      "el": "vo",
+      "x": 700,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "eu cuido de tudo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Antes de sair, ela me entregou um caderninho de capa azul e cinquenta reais amarrados com elástico. “Isso é tudo que eu tenho agora, meu filho.”",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 620,
+      "pose": "normal"
+     },
+     {
+      "el": "cartao",
+      "x": 540,
+      "y": 300,
+      "rotulo": "CAIXA INICIAL",
+      "valor": "R$ 50",
+      "cor": "ouro"
+     }
+    ]
+   },
+   "destaques": [
+    "cinquenta reais"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Três regras. Primeira: três mil reais até o dia vinte e um, às seis da tarde. Segunda: se faltar um real, o ponto vai pro Seu Dorival. Terceira: eu começo com cinquenta reais.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PRAZO",
+      "valor": "21 DIAS",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 90
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "Três regras"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 02.mp3",
+     "em": 0,
+     "vol": 0.4
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Fui até a feira. A barraca estava lá, com o toldo vermelho e o nome pintado à mão: Pastel da Nena. O cheiro de óleo velho dava saudade, e dava medo também.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "Pastel da Nena"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 1.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Na barraca do lado ficava o Rogério, dono do Pastelão Express. Jaqueta brilhante, sorriso largo, dois ajudantes. Ele me viu e falou alto: “Compro o ponto da sua avó por quinhentos reais, garoto.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "quinhentos reais"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu respondi que não estava à venda. Ele deu de ombros: “Daqui a vinte e um dias vai estar. Eu já sei da dívida. A feira inteira sabe.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "cruzado"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "A feira inteira sabe"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia um. Foi a Dona Lurdes, do caldo de cana, que me ensinou a abrir a massa. Mulher de sessenta anos, mão rápida, língua mais rápida ainda: “Pastel não perdoa pressa, menino.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 720,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "normal"
+     }
+    ]
+   },
+   "destaques": [
+    "Dona Lurdes"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E ela me deu a primeira lição de negócio: “Anota tudo no caderninho. O que entra, o que sai. Quem não anota trabalha de graça sem saber.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 700,
+      "pose": "aponta",
+      "luz": true
+     },
+     {
+      "el": "placa",
+      "x": 300,
+      "y": 300,
+      "rotulo": "REGRA 1",
+      "valor": "ANOTA TUDO",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 60
+     }
+    ]
+   },
+   "destaques": [
+    "Anota tudo"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Fizemos a conta juntos. Massa, recheio, óleo e gás custavam dois reais e sessenta por pastel. A vó vendia por sete. Sobravam quatro reais e quarenta de lucro em cada um.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 300,
+      "y": 200,
+      "rotulo": "CUSTO",
+      "valor": "R$ 2,60",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     },
+     {
+      "el": "placa",
+      "x": 780,
+      "y": 200,
+      "rotulo": "PREÇO",
+      "valor": "R$ 7,00",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 470,
+      "rotulo": "LUCRO",
+      "valor": "R$ 4,40",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 90
+     }
+    ]
+   },
+   "destaques": [
+    "quatro reais e quarenta"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Pra pagar três mil em vinte e um dias, eu precisava de cento e quarenta e três reais de lucro por dia. Uns trinta e três pastéis, todo santo dia, sem faltar nenhum.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "META POR DIA",
+      "valor": "R$ 143",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 90
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "cento e quarenta e três"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Fritei o meu primeiro pastel e ele saiu preto de um lado e cru do outro. A Dona Lurdes riu tanto que quase derrubou o caldo de cana. Eu quis largar tudo. Mas respirei e fritei outro.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 400,
+      "pose": "triste"
+     },
+     {
+      "el": "tia",
+      "x": 740,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "preto de um lado"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/bonk.mp3",
+     "em": 0.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Às onze da manhã, a fila já tinha seis pessoas. No fim do dia vendi quarenta pastéis: duzentos e oitenta reais de venda, cento e setenta e seis de lucro. Fui dormir feliz.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "grafico",
+      "x": 540,
+      "valores": [
+       2.0,
+       4.0,
+       6.0,
+       8.0,
+       10.0
+      ]
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "cento e setenta e seis"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas aí fiz a primeira bobagem. Comprei um lanche de doze reais e paguei a passagem com o dinheiro do caixa. Pensei: é só hoje. E não anotei no caderno.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     },
+     {
+      "el": "icone",
+      "x": 540,
+      "y": 540,
+      "forma": "carteira",
+      "cor": "verm",
+      "rotulo": "SEM ANOTAR",
+      "s": 1.4
+     }
+    ]
+   },
+   "destaques": [
+    "não anotei"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia três. Eu já abria a massa de olho fechado. O Seu Cláudio, da oficina, pediu uma dúzia: “Anota no fiado, Nico. Eu pago no dia vinte e um, quando cai meu salário.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "aponta"
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "normal"
+     }
+    ]
+   },
+   "destaques": [
+    "Anota no fiado"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu anotei no caderninho: Seu Cláudio, doze pastéis, oitenta e quatro reais. Era o primeiro fiado. Pareceu inofensivo. Não era.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FIADO",
+      "valor": "R$ 84",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 90
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "primeiro fiado"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.8,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Dia cinco. O cofrinho da dívida, uma lata de bolacha que a vó guardava embaixo do balcão, já tinha seiscentos e quarenta reais. Faltavam dois mil trezentos e sessenta.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "pote",
+      "x": 540,
+      "rotulo": "LATA DA DÍVIDA",
+      "de": 0.1,
+      "ate": 0.45,
+      "s": 0.8,
+      "ouro": true
+     },
+     {
+      "el": "nico",
+      "x": 260,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "seiscentos e quarenta"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.3,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Toda noite eu contava a lata com a minha mãe, na mesa da cozinha. Ela dobrava as notas e dizia: “Seu pai ia gostar de ver isso.” Eu fingia que não ouvia, pra não chorar.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 700,
+      "pose": "feliz",
+      "luz": true
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "Seu pai ia gostar"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia seis. Choveu desde cedo. O toldo vazou, os clientes sumiram e eu vendi doze pastéis. Doze. Cem reais de lucro num dia em que eu precisava de cento e quarenta e três.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "HOJE",
+      "valor": "12 PASTÉIS",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     },
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "doze pastéis"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Fiquei sentado olhando a chuva e fiz a conta de novo. A dívida não espera o tempo melhorar. E o Rogério, do lado, vendia tranquilo debaixo do toldo novo dele.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "pensa"
+     },
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "toldo novo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 1.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia oito. Tive uma ideia: três pastéis por catorze reais. A Dona Lurdes arqueou a sobrancelha: “Faz a conta antes, menino.” Eu fiz. O lucro caía pra dois e sete por pastel, mas a fila ia crescer.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "3 POR R$ 14",
+      "valor": "LUCRO R$ 2,07 CADA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 50
+     },
+     {
+      "el": "tia",
+      "x": 760,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "três pastéis por catorze reais"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Deu certo. Vendi cinquenta e dois pastéis num dia só. O cofrinho passou de mil reais. Eu me senti o rei da feira por uns dois dias.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 130,
+      "valor": "R$ 1.000",
+      "cor": "ouro",
+      "w": 560,
+      "h": 140,
+      "tam": 90
+     }
+    ]
+   },
+   "destaques": [
+    "passou de mil"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0.8,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia dez. O Rogério pendurou uma faixa enorme: Pastel a cinco reais. Cinco! Ele comprava em volume, tinha custo menor e aguentava. Eu não.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 700,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 300,
+      "y": 220,
+      "rotulo": "PASTELÃO",
+      "valor": "R$ 5",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "cinco reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.4
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A minha fila sumiu. Vendi dezoito pastéis. O Rogério olhou pra mim, ergueu um copo de refrigerante e brindou, sorrindo de longe.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "triste"
+     },
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "brindou"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Cheguei em casa e joguei o caderninho na mesa. A mãe perguntou: “Vai desistir?” Eu disse: “Se eu baixar pra cinco, quebro. Se não baixar, ninguém vem.”",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 700,
+      "pose": "surpreso"
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "Vai desistir"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No dia onze, a Dona Lurdes me chamou atrás do balcão: “Nico, quem briga só por preço perde pra quem tem mais caixa. Briga por motivo.” “Que motivo?” “Dá um motivo pra eles voltarem.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 700,
+      "pose": "aponta",
+      "luz": true
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "Briga por motivo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela propôs uma parceria: pastel mais caldo de cana gelado por dez reais, o Combo Nena. Eu comprava o caldo dela a dois e cinquenta e ganhava quatro e noventa por combo, só cinquenta centavos a mais. O cliente achava que estava ganhando.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "COMBO NENA",
+      "valor": "R$ 10",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 90
+     },
+     {
+      "el": "tia",
+      "x": 760,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 320,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "Combo Nena"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia doze. Pendurei uma lousa: Combo Nena, dez reais. O primeiro cliente foi o Seu Cláudio. Provou, sorriu e contou pra metade da feira. Às duas da tarde acabou a massa.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 400,
+      "pose": "comemora"
+     },
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "acabou a massa"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 4,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Vendi setenta e quatro combos naquele dia. O Rogério parou de brindar. E eu, pela primeira vez, ouvi gente da feira falando meu nome em vez de falar da dívida.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "grafico",
+      "x": 540,
+      "valores": [
+       18.0,
+       30.0,
+       52.0,
+       74.0
+      ]
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "setenta e quatro combos"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia catorze, metade do prazo. O cofrinho estava com dois mil e vinte reais. Faltavam novecentos e oitenta, e ainda sobravam sete dias. Pela primeira vez, eu respirei.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "pote",
+      "x": 540,
+      "rotulo": "LATA DA DÍVIDA",
+      "de": 0.1,
+      "ate": 0.67,
+      "s": 0.8,
+      "ouro": true
+     },
+     {
+      "el": "placa",
+      "x": 300,
+      "y": 200,
+      "rotulo": "FALTAM",
+      "valor": "7 DIAS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "metade do prazo"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.2,
+     "vol": 0.35
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas no dia quinze, a enfermeira ligou: o remédio da minha avó não era coberto. Trezentos e oitenta reais. A minha mãe me olhou sem falar nada. Ela nunca pediria.",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 700,
+      "pose": "triste"
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "Trezentos e oitenta"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Iphone.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 1.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Eu abri a lata. Tirei trezentos e oitenta reais do dinheiro da dívida e paguei o remédio. Não me arrependi um segundo. Mas agora faltavam mil trezentos e sessenta.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 130,
+      "rotulo": "FALTAM",
+      "valor": "R$ 1.360",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "mil trezentos e sessenta"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 3.5,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Dia dezesseis. O Rogério chegou de camisa social, com um envelope: “Quatro mil reais pelo ponto. À vista. Você paga o Dorival e ainda sobra mil.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 700,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 300,
+      "y": 220,
+      "rotulo": "OFERTA",
+      "valor": "R$ 4.000",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 90
+     }
+    ]
+   },
+   "destaques": [
+    "Quatro mil reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.4
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quatro mil. Fiquei com o envelope na mão. Dava pra pagar a dívida, repor o remédio e a minha mãe ainda ia respirar tranquila no mês seguinte.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "envelope"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Fui ao hospital contar pra vó. Ela ouviu tudo em silêncio. Depois disse: “O ponto vale o que você fizer dele, Nico. Não é a barraca que vale. É quem está atrás do balcão.”",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 620,
+      "pose": "feliz",
+      "luz": true
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "quem está atrás do balcão"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Devolvi o envelope. Falei: “Obrigado, Rogério. Mas não vendo.” Ele guardou o dinheiro e disse, sem sorrir: “Vamos ver quem chega no dia vinte e um.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "aponta"
+     },
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "cruzado"
+     }
+    ]
+   },
+   "destaques": [
+    "não vendo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia dezessete. Abri o caderninho e vi um problema. O fiado do Seu Cláudio, da Dona Marlene e do Zé do mercadinho somava duzentos e sessenta reais, e ninguém tinha pago nada.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FIADO TOTAL",
+      "valor": "R$ 260",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 90
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "duzentos e sessenta"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 1.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Impact 02.mp3",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu estava vendendo muito e recebendo pouco. Lucro no papel não é dinheiro na lata. A Dona Lurdes avisou: “Fiado vira presente se você não cobra.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 720,
+      "pose": "aponta"
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "Fiado vira presente"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Cobrei os três, com educação. Todos disseram a mesma coisa: pago no dia vinte e um, quando cai o salário, juro. Eu escrevi a data em vermelho no caderninho e confiei.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "normal"
+     },
+     {
+      "el": "pai",
+      "x": 800,
+      "pose": "normal"
+     },
+     {
+      "el": "placa",
+      "x": 300,
+      "y": 200,
+      "valor": "DIA 21",
+      "cor": "verm",
+      "w": 560,
+      "h": 140,
+      "tam": 70
+     }
+    ]
+   },
+   "destaques": [
+    "dia vinte e um"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia dezoito. Ao meio-dia, com a fila gigante, o gás acabou. Passei vinte minutos sem fritar um pastel. Perdi uns duzentos reais e a paciência da freguesia.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 200,
+      "valor": "SEM GÁS",
+      "cor": "verm",
+      "w": 560,
+      "h": 140,
+      "tam": 90
+     }
+    ]
+   },
+   "destaques": [
+    "o gás acabou"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/bonk.mp3",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/sirene.mp3",
+     "em": 2.5,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Eu tinha esquecido de anotar o gás na lista de compras. Quem não anota, não prevê. Corri até a loja e voltei de bicicleta, com o botijão no ombro.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "não prevê"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia dezenove. Uma senhora de vestido florido apareceu: “Sou da igreja. Preciso de cento e cinquenta pastéis pra festa de sábado. Quanto fica?” Eu quase pulei o balcão.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 720,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "cento e cinquenta pastéis"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Cento e cinquenta a seis reais, novecentos reais. O custo era trezentos e noventa. Mas pra fazer eu precisava comprar tudo antes, e a lata não podia ficar vazia.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "ENCOMENDA",
+      "valor": "R$ 900",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 90
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "novecentos reais"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Lembrei da Dona Lurdes: “Sempre peça sinal.” Falei: “Metade agora, metade na entrega.” A senhora sorriu: “Pagamento adiantado? Gostei de você.” Quatrocentos e cinquenta reais entraram na lata.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 740,
+      "pose": "aponta"
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "Metade agora"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.2,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte, de noite. Mesa da cozinha, lata aberta, caderninho aberto. Contei duas vezes: dois mil duzentos e noventa reais. Faltavam setecentos e dez. A igreja ainda pagaria quatrocentos e cinquenta. Mesmo assim, faltariam duzentos e sessenta.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "pote",
+      "x": 540,
+      "rotulo": "LATA DA DÍVIDA",
+      "de": 0.1,
+      "ate": 0.76,
+      "s": 0.8,
+      "ouro": true
+     },
+     {
+      "el": "placa",
+      "x": 300,
+      "y": 140,
+      "rotulo": "FALTARIAM",
+      "valor": "R$ 260",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "duzentos e sessenta"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 4,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Abri o caderninho no fiado. Duzentos e sessenta reais. Exatamente o que faltava. Se os três pagassem, eu fechava. Se algum falhasse, eu perdia a barraca por um real.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FIADO",
+      "valor": "R$ 260",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 90
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "Exatamente o que faltava"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 1.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A minha mãe encostou no meu ombro: “Faz o que você sabe fazer.” Eu fui dormir às três da manhã, com a massa já aberta e o coração batendo mais rápido que o relógio.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 700,
+      "pose": "feliz",
+      "luz": true
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "Faz o que você sabe fazer"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e um. Abri a barraca às cinco da manhã. O dia mais longo da minha vida. A cada pastel que eu virava, repetia baixinho: é mais um real, é mais um real.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     },
+     {
+      "el": "placa",
+      "x": 300,
+      "y": 200,
+      "rotulo": "DIA",
+      "valor": "21",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 110
+     }
+    ]
+   },
+   "destaques": [
+    "é mais um real"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Às onze, entreguei os cento e cinquenta pastéis da igreja. A senhora pagou o resto, com um abraço. O cofrinho chegou a dois mil setecentos e quarenta reais. Faltavam duzentos e sessenta.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 720,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "dois mil setecentos e quarenta"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ao meio-dia, o céu escureceu. Caiu um temporal como eu nunca tinha visto. A feira esvaziou em cinco minutos. O Rogério desmontou a barraca e foi embora, sorrindo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FEIRA",
+      "valor": "VAZIA",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 90
+     },
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "temporal"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.4
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0.8,
+     "vol": 0.35
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quatorze horas. Zero clientes. Quinze horas. Zero. Dezesseis horas, dezesseis e meia. Eu olhava o relógio e o caderninho, o relógio e o caderninho. A fila que eu precisava não vinha.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     },
+     {
+      "el": "icone",
+      "x": 540,
+      "y": 540,
+      "forma": "relogio",
+      "cor": "verm",
+      "rotulo": "16:30",
+      "s": 1.4
+     }
+    ]
+   },
+   "destaques": [
+    "Zero clientes"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Às dezessete e quarenta e cinco, o Seu Dorival apareceu na esquina, de guarda-chuva preto e uma pasta embaixo do braço. Ele me viu, balançou a cabeça devagar e ficou esperando.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "cruzado"
+     },
+     {
+      "el": "nico",
+      "x": 320,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "Seu Dorival"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 2.5,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "fala": "Dezessete e cinquenta. Faltavam duzentos e sessenta reais, e eu estava sozinho debaixo do toldo com uma lata e um caderninho. Pensei na vó, no hospital. Pensei que eu tinha tentado de tudo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FALTAM",
+      "valor": "R$ 260",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "tentado de tudo"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Impact 02.mp3",
+     "em": 3,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Foi quando eu ouvi passos correndo na água. Dezessete e cinquenta e cinco. O Seu Cláudio, com a roupa encharcada, gritou da calçada: “Nico! Eu disse dia vinte e um! Trouxe tudo!”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "comemora"
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "Trouxe tudo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Atrás dele vinham a Dona Marlene e o Zé do mercadinho, os três debaixo da mesma sombrinha quebrada. Oitenta e quatro, noventa e seis e oitenta. Eu contei na mão, tremendo: duzentos e sessenta reais certinhos.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 700,
+      "pose": "feliz"
+     },
+     {
+      "el": "tia",
+      "x": 860,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "duzentos e sessenta reais certinhos"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0,
+     "vol": 0.4
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Despejei tudo na lata e contei: três mil reais. Exatos. Às dezoito em ponto, o Seu Dorival chegou na barraca, e eu entreguei a lata com as duas mãos.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pote",
+      "x": 540,
+      "rotulo": "LATA DA DÍVIDA",
+      "de": 0.1,
+      "ate": 1.0,
+      "s": 0.8,
+      "ouro": true
+     },
+     {
+      "el": "placa",
+      "x": 300,
+      "y": 130,
+      "valor": "R$ 3.000",
+      "cor": "ouro",
+      "w": 560,
+      "h": 140,
+      "tam": 90
+     }
+    ]
+   },
+   "destaques": [
+    "Às dezoito em ponto"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.4
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.8,
+     "vol": 0.35
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele contou nota por nota, conferiu no caderno dele e assinou o papel: pago. Depois olhou pra mim por um bom tempo. “Sua avó me pagou todo mês, durante trinta anos. Nunca atrasou. Agora eu sei de onde vem.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 700,
+      "pose": "normal",
+      "luz": true
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "normal"
+     }
+    ]
+   },
+   "destaques": [
+    "Nunca atrasou"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Confirmation Tone.mp3",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E completou: “Daqui pra frente, farinha e óleo no prazo de trinta dias, sem juros, pra você.” Eu quase caí sentado. O Rogério, do outro lado da rua, viu tudo debaixo da marquise. Ele só levantou o chapéu.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 700,
+      "pose": "feliz"
+     },
+     {
+      "el": "lucas",
+      "x": 880,
+      "pose": "normal"
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "sem juros"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Success Notification .wav",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na semana seguinte, a vó voltou pra casa. Ela entrou na cozinha, abriu o caderninho de capa azul e leu página por página, devagar, com o dedo. Em cada linha tinha o meu nome. E o dela.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 620,
+      "pose": "feliz",
+      "luz": true
+     },
+     {
+      "el": "mae",
+      "x": 860,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "caderninho"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela fechou o caderno e disse: “Nico, eu abri essa barraca com um caderno igualzinho. Foi ele que me ensinou que dinheiro não some. Ele só vai pra onde ninguém anotou.” A minha mãe chorou. Eu também.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 620,
+      "pose": "aponta",
+      "luz": true
+     },
+     {
+      "el": "nico",
+      "x": 340,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "ninguém anotou"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A barraca voltou a se chamar Pastel da Nena. Mas, embaixo, eu pintei um nome novo: e Neto. E hoje a Dona Lurdes vende o caldo ao lado, o Seu Cláudio come de graça às sextas, e o Rogério até compra massa da gente.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora",
+      "luz": true
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 130,
+      "valor": "PASTEL DA NENA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 140,
+      "tam": 60
+     }
+    ]
+   },
+   "destaques": [
+    "e Neto"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 4,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A lição de verdade: faturamento não é lucro, e dinheiro de negócio não se mistura com o seu. Anote tudo, cobre o fiado, peça sinal e guarde uma reserva. Quem anota, sabe onde está o dinheiro.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "A LIÇÃO",
+      "valor": "ANOTA TUDO",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "Anote tudo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Agora me diz: se você estivesse no meu lugar, teria vendido o ponto por quatro mil reais no dia dezesseis? Ou teria segurado até a chuva do dia vinte e um? Comenta aqui, e segue o canal pra mais histórias de dinheiro.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "quatro mil reais"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.3,
+     "vol": 0.35
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "alegre",
+ "titulo": "Me empresta R$ 30 e devolve R$ 50 sábado? ARMADILHA",
+ "gancho": "EMPRÉSTIMO ARMADILHA",
+ "legenda_estilo": "caixa",
+ "variante": {
+  "gancho": "dialogo",
+  "genero": "esporte-rivalidade",
+  "premissa": "juros-abusivos",
+  "duracao": "30s",
+  "legenda": "caixa",
+  "cta": "pergunta",
+  "tom": "alegre"
+ },
+ "textos": {
+  "shorts_titulo": "Me empresta R$ 30 e devolve R$ 50 sábado? ARMADILHA ⚽ #shorts",
+  "youtube_titulo": "Me empresta R$ 30 e devolve R$ 50 sábado? ARMADILHA ⚽",
+  "tiktok": "Empresta 30, devolve 50? Armadilha ⚽ #fyp #dinheiro #educacaofinanceira #futebol",
+  "descricao": "O Beto ofereceu R$ 30 emprestados pra cobrar R$ 50 em uma semana. Meia-noite, a inscrição da final e o time inteiro olhando.\n\nVocê teria aceitado a oferta dele? Comenta aqui!\n\n#shorts #dinheiro #educacaofinanceira #juros\n\nValores ilustrativos, não é recomendação financeira.",
+  "tags": [
+   "grana com nico",
+   "educação financeira",
+   "juros",
+   "empréstimo",
+   "futebol"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "“Te empresto trinta reais. Sábado você me devolve cinquenta.” O Beto sorria, com a bola no braço.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 380,
+      "valor": "JUROS?",
+      "cor": "verm",
+      "w": 560,
+      "h": 140,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "devolve cinquenta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Faltavam dez minutos pra meia-noite e trinta reais pra inscrição do time.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "INSCRIÇÃO",
+      "valor": "FALTAM R$ 30",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 70
+     },
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "trinta reais"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 2.4,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Vinte de juros em uma semana. São sessenta e seis por cento!",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "JUROS EM 7 DIAS",
+      "valor": "66%",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 110
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "sessenta e seis por cento"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 1.2,
+     "vol": 0.4
+    },
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu disse não e gritei pro time: “Dois e cinquenta de cada um!”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta",
+      "luz": true
+     },
+     {
+      "el": "lucas",
+      "x": 600,
+      "pose": "comemora"
+     },
+     {
+      "el": "pai",
+      "x": 850,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "Dois e cinquenta"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 2.6,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Pagamos a tempo e ganhamos a final por dois a um. O Beto ficou mudo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 400,
+      "pose": "comemora",
+      "luz": true
+     },
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "ganhamos a final"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Juro assim é armadilha. Você teria aceitado a oferta do Beto?",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa",
+      "luz": true
+     }
+    ]
+   },
+   "destaques": [
+    "armadilha"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.35
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}
