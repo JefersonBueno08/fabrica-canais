@@ -10,6 +10,7 @@ import { cssLegenda } from "../fabrica-comum/legenda-estilos.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { defs, palco, PW, PH, COR } from "./nico.mjs";
+import { efeitosCena, cssEfeitos } from "../fabrica-comum/efeitos-cena.mjs";
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const SFX = path.resolve(AQUI, "../sons/efeitos/biblioteca-sfx");
@@ -45,11 +46,14 @@ function construir(formato) {
     }
     const p = fotoNome ? { svg: "", anims: [] } : palco(id, c.palco || [], c.fundo || null);
     const grande = tx.conta ? brl(tx.conta.de ?? 0, tx.conta) : tx.grande;
+    const ef = fotoNome ? efeitosCena({ id, c, T, D, vert, FW, FH, k }) : { html: "", js: "" };
     html += `<div id="${id}" class="clip cena" data-start="${f(T)}" data-duration="${f(D)}" data-track-index="1">
   ${fotoNome ? `<img id="${id}-foto" class="foto" src="assets/img/${fotoNome}"><div class="vinheta"></div>` : ""}
   <div class="txt">${tx.pre ? `<div id="${id}-pre" class="pre">${esc(tx.pre)}</div>` : ""}${grande ? `<div id="${id}-g" class="grande" style="color:${cor};text-shadow:0 0 38px ${cor}55">${esc(grande)}</div>` : ""}${tx.it ? `<div id="${id}-it" class="it">${esc(tx.it)}</div>` : ""}</div>
+  ${ef.html}
   ${fotoNome ? "" : `<svg class="palco" viewBox="0 0 ${PW} ${PH}" style="left:${f(stX)}px;top:${stY}px;width:${f(stW)}px;height:${stH}px"><g id="${id}-cam">${p.svg}</g></svg>`}
 </div>\n`;
+    js += ef.js;
     if (fotoNome) { // câmera: zoom lento + leve deslize, alternando o lado a cada cena; "tremida" na entrada
       const dir = k % 2 ? 1 : -1;
       js += `tl.fromTo("#${id}-foto",{scale:1.04,xPercent:${2 * dir},yPercent:${-1 * dir}},{scale:${c.zoom ?? 1.2},xPercent:${-2 * dir},yPercent:${1 * dir},duration:${f(D)},ease:"none",transformOrigin:"50% 45%"},${f(T)});\n`;
@@ -110,6 +114,7 @@ function construir(formato) {
     background: radial-gradient(ellipse at 50% 55%, #1a1b1f 0%, ${COR.fundo} 62%); }
   .cena { position:absolute; inset:0; overflow:hidden; }
   .foto { position:absolute; left:0; top:0; width:100%; height:100%; object-fit:cover; will-change:transform; }
+  ${cssEfeitos(vert)}
   .vinheta { position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 55%, rgba(0,0,0,.72) 100%); }
   .txt { position:absolute; left:${vert ? 150 : 160}px; right:${vert ? 150 : 160}px; top:${vert ? 250 : 50}px; text-align:center; }
   .pre { font-weight:800; font-size:${tP}px; color:${COR.branco}; letter-spacing:.01em; }

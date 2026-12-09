@@ -10,6 +10,7 @@ import { execFileSync } from "node:child_process";
 import { defs, cena, W, H } from "./cenas.mjs";
 import "./personagem.mjs";
 import "./cenas-mula.mjs";
+import { efeitosCena, cssEfeitos } from "../fabrica-comum/efeitos-cena.mjs";
 
 const pasta = path.resolve(process.argv[2] || ".");
 const ep = JSON.parse(fs.readFileSync(path.join(pasta, "episodio.json"), "utf8"));
@@ -50,12 +51,13 @@ function construir(formato) {
       if (fs.existsSync(src)) { foto = "foto-" + path.basename(src); fs.mkdirSync(path.join(out, "assets/img"), { recursive: true }); fs.copyFileSync(src, path.join(out, "assets/img", foto)); }
     }
     const r = foto ? { svg: "", anim: [] } : cena(c.tipo, id, c.o || {});
-    return { id, ini, dur: fim - ini, foto, k, ...r };
+    return { id, ini, dur: fim - ini, foto, k, cfg: c, ...r };
   });
   let html = "";
   cs.forEach((c, k) => {
+    c.ef = c.foto ? efeitosCena({ id: c.id, c: c.cfg, T: c.ini, D: c.dur, vert, FW, FH, k }) : { html: "", js: "" };
     html += `<div id="${c.id}" class="clip cena" data-start="${fmt(c.ini)}" data-duration="${fmt(c.dur)}" data-track-index="1" style="z-index:1">
-${c.foto ? `<img id="${c.id}-foto" class="foto" src="assets/img/${c.foto}"><div class="vinheta"></div>` : `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice"><g id="${c.id}-cam">${c.svg}</g></svg>`}</div>\n`;
+${c.foto ? `<img id="${c.id}-foto" class="foto" src="assets/img/${c.foto}"><div class="vinheta"></div>` : `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice"><g id="${c.id}-cam">${c.svg}</g></svg>`}${c.ef.html}</div>\n`;
   });
 
   // legendas
@@ -90,6 +92,7 @@ ${c.foto ? `<img id="${c.id}-foto" class="foto" src="assets/img/${c.foto}"><div 
   const pivo = (l) => l.replace(/fromTo\(("[^"]+"),\{([^}]*)\},\{([^}]*?svgOrigin:("[^"]+")[^}]*)\}/, (x, a, b, c, o) => `fromTo(${a},{${b},svgOrigin:${o}},{${c}}`);
   cs.filter((c) => c.foto).forEach((c) => {
     const d = c.k % 2 ? 1 : -1;
+    js += c.ef.js;
     js += `tl.fromTo("#${c.id}-foto",{scale:1.04,xPercent:${2 * d},yPercent:${-1 * d}},{scale:1.2,xPercent:${-2 * d},yPercent:${d},duration:${fmt(c.dur)},ease:"none",transformOrigin:"50% 45%"},${fmt(c.ini)});\n`;
     js += `tl.fromTo("#${c.id}-foto",{filter:"brightness(1.6) saturate(1.3)"},{filter:"brightness(1) saturate(1)",duration:.35,ease:"power2.out",immediateRender:false},${fmt(c.ini)});\n`;
   });
@@ -114,6 +117,7 @@ ${c.foto ? `<img id="${c.id}-foto" class="foto" src="assets/img/${c.foto}"><div 
   #root { position:relative; width:${FW}px; height:${FH}px; overflow:hidden; background:#000; font-family:"Oswald", sans-serif; }
   .cena { position:absolute; inset:0; overflow:hidden; }
   .foto { position:absolute; left:0; top:0; width:100%; height:100%; object-fit:cover; will-change:transform; }
+  ${cssEfeitos(vert)}
   .vinheta { position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 55%, rgba(0,0,0,.72) 100%); }
   .cena svg { position:absolute; inset:0; width:100%; height:100%; display:block; }
   .legendas { position:absolute; left:0; right:0; top:0; bottom:0; z-index:20; pointer-events:none; }

@@ -54,3 +54,11 @@ O que o dono viu de errado: música alta e sem sentido (lofi num vídeo de tens�
 5. **Efeitos de som marcam ação** (impacto na revelação, relógio na contagem, whoosh na corrida), não decoração.
 6. **Abertura no clímax** nos 3 primeiros segundos, depois volta no tempo ("Três dias antes").
 7. **Final com recompensa e pergunta** pro comentário.
+
+## ANIMAÇÃO POR CÓDIGO (09/12) — já ligada, use
+Toda cena ilustrada agora tem: "soco" de zoom na entrada, câmera em movimento, e efeitos automáticos conforme a imagem (moedas e notas caindo, brilhos, pulso vermelho de tensão, tremida nas cenas de impacto). Para controlar, dentro de `cena`:
+- `"efeito": "moedas" | "notas" | "brilho" | "tensao" | "nenhum"` (ou lista). Ex.: `["moedas","brilho"]`.
+- `"tremer": true` (tremida de impacto) ou `false`.
+- `"balao": { "texto": "Para de correr!", "lado": "dir" }`: balão de fala branco que aparece com pop, de 3 a 6 palavras, no momento da fala de um personagem. **Use balão em toda fala entre aspas da narração** (diálogo estilo Miko).
+Exemplo de cena: `{ "imagem": "nico/mentor-cofrinho", "efeito": ["brilho"], "balao": { "texto": "Guarda um pouco por dia", "lado": "dir" } }`
+Vídeo gerado por IA (movimento de verdade) custa de 1.400 a 9.000 créditos por clipe de 5 s: não usar enquanto os créditos estiverem baixos.
