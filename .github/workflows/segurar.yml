@@ -1,0 +1,25 @@
+name: Segurar vídeos agendados
+on:
+  push:
+    branches: [main]
+    paths: ["fila/segurar.json"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  segurar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Chave temporária
+        env:
+          ENV_NICO: ${{ secrets.ENV_NICO }}
+          ENV_LENDAS: ${{ secrets.ENV_LENDAS }}
+        run: |
+          echo "$ENV_NICO" > fabrica-nico/.env.local
+          echo "$ENV_LENDAS" > fabrica-terror/.env.local
+      - name: Segurar
+        run: node fabrica-comum/segurar-yt.mjs
