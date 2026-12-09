@@ -153,8 +153,13 @@ fs.writeFileSync(path.join(pasta, "palavras.json"), JSON.stringify(palavras));
 const DUR = +(TOTAL + (canal === "lendas" && R.fim ? 2.6 : 1.4)).toFixed(2);
 const TRIL = path.join(BASE, "sons/trilhas"), trilhas = fs.existsSync(TRIL) ? fs.readdirSync(TRIL).filter((x) => /\.mp3$/i.test(x)) : [];
 if (canal === "nico" && trilhas.length) { // música de verdade (própria, Eleven Music): sorteia, repete até cobrir o vídeo, entra com fade
-  const m = path.join(TRIL, trilhas[Math.floor(Math.random() * trilhas.length)]), seg = Math.ceil(DUR + 1);
-  run("ffmpeg", ["-v", "error", "-y", "-stream_loop", "-1", "-i", m, "-t", String(seg), "-af", "afade=t=in:d=1,afade=t=out:st=" + Math.max(0, seg - 2) + ":d=2,loudnorm=I=-24:TP=-3", "-ac", "2", path.join(AUD, "trilha.wav")]);
+  // clima da música combina com a história: tenso/suspense/mistério → pulsos de tensão (bem baixos); alegre/comédia → videogame-alegre; emocionante → bossa-lofi; "nenhuma" → só voz e efeitos
+  const tomR = String(R.musica || R.variante?.tom || R.variante?.genero || ""), seg = Math.ceil(DUR + 1);
+  const humor = /nenhuma/i.test(tomR) ? "nenhuma" : /tens|suspens|mister|terror|urg/i.test(tomR) ? "tensa" : /aleg|comed|engra|fofo/i.test(tomR) ? "alegre" : /emoc|nostal|calm/i.test(tomR) ? "calma" : "tensa";
+  const m = humor === "tensa" ? path.join(BASE, "sons/efeitos/biblioteca-sfx/Cinematics/Tense Pulses.wav") : path.join(TRIL, humor === "alegre" ? "videogame-alegre.mp3" : "bossa-lofi.mp3");
+  R.__humor = humor;
+  if (humor === "nenhuma") run("ffmpeg", ["-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-t", String(seg), path.join(AUD, "trilha.wav")]);
+  else run("ffmpeg", ["-v", "error", "-y", "-stream_loop", "-1", "-i", m, "-t", String(seg), "-af", "afade=t=in:d=1,afade=t=out:st=" + Math.max(0, seg - 2) + ":d=2,loudnorm=I=-24:TP=-3", "-ac", "2", path.join(AUD, "trilha.wav")]);
 } else if (canal === "nico") run(process.execPath, [path.join(FAB, "trilha.mjs"), path.join(AUD, "trilha.wav"), String(Math.ceil(DUR + 1))]);
 else run(process.execPath, [path.join(FAB, "ambiente.mjs"), path.join(AUD, "ambiente.wav"), String(Math.ceil(DUR + 1)), ...(R.coracao ? R.coracao.map(String) : [])]);
 
@@ -165,7 +170,7 @@ const sfxOk = (a) => fs.existsSync(path.join(SFXDIR, a)) && spawnSync("ffprobe",
 R.trechos.forEach((t, i) => (t.sons || []).forEach((s) => { if (sfxOk(s.arq)) sons.push({ arq: s.arq, t: +(segs[i].ini + (s.em || 0)).toFixed(2), vol: s.vol }); else console.log("efeito pulado (com defeito):", s.arq); }));
 const ep = {
   titulo: R.titulo, gancho: R.gancho, legenda_estilo: R.legenda_estilo, modo: R.modo, duracao: DUR, atrasoVoz: 0.15, formatos: R.formatos || ["9x16"], palavras: "palavras.json",
-  ambiente: canal === "nico" ? "trilha.wav" : "ambiente.wav", ambienteVol: R.musicaVol ?? (canal === "nico" ? (trilhas.length ? 0.85 : 0.16) : 0.55),
+  ambiente: canal === "nico" ? "trilha.wav" : "ambiente.wav", ambienteVol: R.musicaVol ?? (canal === "nico" ? (trilhas.length ? 0.28 : 0.16) : 0.55),
   aviso: canal === "nico" ? R.aviso !== false : undefined, destaques,
   cenas: R.trechos.map((t, i) => ({ ini: +segs[i].ini.toFixed(2), ...t.cena })),
   sons, fim: R.fim ? { t: +(TOTAL + 0.3).toFixed(2), ...R.fim } : undefined, thumb: R.thumb, textos: R.textos,

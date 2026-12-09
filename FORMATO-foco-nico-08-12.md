@@ -44,3 +44,13 @@ O montador põe a imagem em tela cheia com câmera (zoom, deslize e flash de ent
 **Nico** (personagem de cabeça preta redonda, moletom verde): `quarto-saldo` (choque com saldo), `banco-zero` (banco, saldo R$ 0, relógio), `rua-dinheiro` (correndo com dinheiro voando), `cofre-ouro` (cofre aberto cheio), `relogio-vermelho` (relógio gigante, tensão), `mercado-precos` (preços subindo), `divida-monstro` (cartão monstro e contas), `grafico-festa` (comemorando gráfico verde), `mentor-cofrinho` (mentor de óculos com cofrinho), `carteira-vazia` (carteira vazia, alarme), `arvore-celular` (árvore de moedas e gráfico), `mae-pote` (mãe e pote de moedas).
 **Lendas** (Tião, cabeça preta, poncho marrom e chapéu): `lendas/floresta-lua`, `lendas/superpoder-mao`, `lendas/cao-falante`, `lendas/voo-cidade`, `lendas/espirito-abraco`, `lendas/sombra-lua` (a sombra do Tião se levanta sozinha).
 Se faltar uma imagem que a história pede, use a mais próxima e o texto da legenda conta o resto.
+
+## REMODELAR IGUAL AO MIKO (09/12, correção do dono: o último Short ficou ruim) — LEIA
+O que o dono viu de errado: música alta e sem sentido (lofi num vídeo de tensão), e o vídeo parecia aula de dinheiro, não a história do Miko. O Miko é uma HISTÓRIA com personagem, rival e diálogo, não uma explicação.
+1. **Conte uma história, não dê aula.** Protagonista com nome e um segredo, um rival/antagonista, uma pessoa que importa, um prazo. A lição de dinheiro entra no fim em UMA frase, como consequência da história.
+2. **Diálogo.** Pelo menos 2 falas de personagens entre aspas dentro da narração ("Ele me olhou e disse: ..."). O Miko alterna narração e conversa.
+3. **Cada cena tem uma ação diferente** (descobrir, correr, encarar, errar, vencer). Nada de 2 cenas seguidas só com o personagem parado olhando.
+4. **Música no clima da cena**: `variante.tom` ou o campo `"musica"` decide: tenso/suspense → pulsos de tensão bem baixos; alegre/comédia → videogame-alegre; emocionante → bossa-lofi suave; `"musica":"nenhuma"` → só voz e efeitos. NUNCA lofi em história de tensão. A música fica sempre abaixo da voz.
+5. **Efeitos de som marcam ação** (impacto na revelação, relógio na contagem, whoosh na corrida), não decoração.
+6. **Abertura no clímax** nos 3 primeiros segundos, depois volta no tempo ("Três dias antes").
+7. **Final com recompensa e pergunta** pro comentário.
