@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T12:58:27.868Z",
+ "gerado": "2026-12-09T13:05:24.659Z",
  "status": "atencao",
  "itens": [
   {
@@ -17,13 +17,13 @@
   {
    "nome": "Créditos da ElevenLabs (voz)",
    "ok": false,
-   "detalhe": "98% usados, restam 2.422 de 121.086. Perto do fim: os vídeos passam pra voz grátis quando acabar",
+   "detalhe": "98% usados, restam 2.165 de 121.086. Perto do fim: os vídeos passam pra voz grátis quando acabar",
    "grave": false
   },
   {
    "nome": "Vídeos agendados nas próximas 24 h (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "3 agendado(s)",
+   "detalhe": "2 agendado(s)",
    "grave": false
   },
   {
@@ -41,7 +41,7 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Grana com Nico)",
    "ok": true,
-   "detalhe": "7 agendado(s)",
+   "detalhe": "8 agendado(s)",
    "grave": false
   },
   {
