@@ -1,0 +1,186 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "tensa",
+ "titulo": "E se você carregasse uma dívida secreta por 10 anos?",
+ "gancho": "DÍVIDA SECRETA",
+ "legenda_estilo": "caixa",
+ "variante": {
+  "gancho": "premissa-de-filme",
+  "genero": "suspense",
+  "premissa": "dinheiro",
+  "duracao": "30s",
+  "legenda": "caixa",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "textos": {
+  "shorts_titulo": "E se você carregasse uma DÍVIDA SECRETA por 10 anos? 😨 #shorts",
+  "youtube_titulo": "E se você carregasse uma DÍVIDA SECRETA por 10 anos? 😨",
+  "tiktok": "Dívida secreta por 10 anos 😨 #fyp #dinheiro #educacaofinanceira #historia",
+  "descricao": "Dez anos carregando uma dívida que ninguém sabe. No último dia, o gerente liga. O que o Nico fez?\n\nVocê teria seguido o conselho do velho? Comenta aqui!\n\nValores ilustrativos, não é recomendação financeira.\n\n#shorts #dinheiro #educacaofinanceira #suspense",
+  "tags": [
+   "grana com nico",
+   "educação financeira",
+   "dinheiro",
+   "dívidas",
+   "história animada"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Dez anos carregando uma dívida de cem mil reais. Ninguém sabia. E hoje o banco vai ligar pra todo mundo.",
+   "cena": {
+    "imagem": "nico/relogio-vermelho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "cem mil reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Três dias antes, o gerente disse: sua dívida dobra todo mês. Eu só tinha trinta reais no bolso.",
+   "cena": {
+    "imagem": "nico/banco-zero",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dobra todo mês"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 2.5,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Corri a cidade inteira atrás de dinheiro, mas a conta crescia mais rápido que eu.",
+   "cena": {
+    "imagem": "nico/divida-monstro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "crescia mais rápido"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 2.8,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "fala": "Um senhor de óculos me parou e disse: para de correr. Guarda um pouco por dia e deixa o tempo trabalhar.",
+   "cena": {
+    "imagem": "nico/mentor-cofrinho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "para de correr"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 3.8,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Segui o conselho. O cofrinho encheu, e a dívida, que parecia gigante, começou a encolher.",
+   "cena": {
+    "imagem": "nico/cofre-ouro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "começou a encolher"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.4,
+     "vol": 0.4
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 2.8,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No último dia, o gerente ligou: dívida paga. Você teria seguido o velho? Comenta aí! Valores ilustrativos.",
+   "cena": {
+    "imagem": "nico/grafico-festa",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dívida paga"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}
