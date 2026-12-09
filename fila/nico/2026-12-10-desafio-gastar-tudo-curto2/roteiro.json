@@ -1,0 +1,199 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "alegre",
+ "titulo": "Meu rival me desafiou a gastar o salário em 1 dia",
+ "gancho": "GASTA TUDO!",
+ "legenda_estilo": "pop",
+ "variante": {
+  "gancho": "desafio",
+  "genero": "comedia",
+  "premissa": "dinheiro",
+  "duracao": "30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "engracado"
+ },
+ "textos": {
+  "shorts_titulo": "Meu rival me desafiou a GASTAR o salário em 1 dia 😅 #shorts",
+  "youtube_titulo": "Meu rival me desafiou a GASTAR o salário em 1 dia 😅",
+  "tiktok": "Desafio: gastar o salário em 1 dia 😅 #fyp #dinheiro #educacaofinanceira #historia",
+  "descricao": "O Beto desafiou o Nico: quem gastar o salário inteiro em um dia ganha. Quem riu por último?\n\nVocê já foi o Beto? Comenta aqui!\n\nValores ilustrativos, não é recomendação financeira.\n\n#shorts #dinheiro #educacaofinanceira #comedia",
+  "tags": [
+   "grana com nico",
+   "educação financeira",
+   "dinheiro",
+   "gastos",
+   "história animada"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Meu rival Beto me desafiou: quem gastar o salário inteiro em um dia ganha. Ele gritou: gasta tudo, ou é medroso!",
+   "cena": {
+    "imagem": "nico/rua-dinheiro",
+    "fundo": "rua",
+    "palco": [],
+    "balao": {
+     "texto": "Gasta tudo, ou é medroso!",
+     "lado": "dir"
+    }
+   },
+   "destaques": [
+    "gasta tudo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Beto gastou tudo antes do almoço. Eu só fiquei olhando o carrinho dele, cheio de coisa inútil.",
+   "cena": {
+    "imagem": "nico/mercado-precos",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "antes do almoço"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.3,
+     "vol": 0.35
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 2.8,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No dia vinte, a carteira dele estava vazia. Ele me olhou assustado e perguntou: cadê meu dinheiro?",
+   "cena": {
+    "imagem": "nico/carteira-vazia",
+    "fundo": "rua",
+    "palco": [],
+    "balao": {
+     "texto": "Cadê meu dinheiro?!",
+     "lado": "esq"
+    },
+    "tremer": true
+   },
+   "destaques": [
+    "carteira vazia"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.35
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 2.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu guardei metade e deixei o resto rendendo. No fim do ano, o meu cofre estava cheio.",
+   "cena": {
+    "imagem": "nico/cofre-ouro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "cofre estava cheio"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.4,
+     "vol": 0.4
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 2.4,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "fala": "O Beto veio pedir emprestado. Eu emprestei e disse: aprende a guardar primeiro, amigo.",
+   "cena": {
+    "imagem": "nico/grafico-festa",
+    "fundo": "rua",
+    "palco": [],
+    "balao": {
+     "texto": "Aprende a guardar!",
+     "lado": "dir"
+    }
+   },
+   "destaques": [
+    "aprende a guardar"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você já foi o Beto? Comenta aí! Valores ilustrativos.",
+   "cena": {
+    "imagem": "nico/arvore-celular",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "Beto"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}
