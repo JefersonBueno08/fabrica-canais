@@ -1,0 +1,206 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.85,
+ "velocidade": 1.12,
+ "formatos": [
+  "9x16"
+ ],
+ "titulo": "Daqui a 30 dias chega uma conta de R$ 800. Você tem R$ 0",
+ "gancho": "CONTA DE R$ 800",
+ "legenda_estilo": "caixa",
+ "variante": {
+  "gancho": "ameaca",
+  "genero": "suspense",
+  "premissa": "imprevisto",
+  "duracao": "30s",
+  "legenda": "caixa",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "voz_paga": true,
+ "trechos": [
+  {
+   "fala": "Daqui a trinta dias chega uma conta surpresa de oitocentos reais. Você tem zero.",
+   "cena": {
+    "imagem": "nico/relogio-vermelho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "oitocentos reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 1.6,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia um: o Nico riu e gastou tudo.",
+   "cena": {
+    "imagem": "nico/rua-dinheiro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "gastou tudo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia quinze: o relógio ficou vermelho. Faltavam quinze dias e nada no cofre.",
+   "cena": {
+    "imagem": "nico/banco-zero",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "nada no cofre"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Epic Woosh 1.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Medium riser.wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e nove: correu com vinte reais. Faltavam setecentos e oitenta.",
+   "cena": {
+    "imagem": "nico/carteira-vazia",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "setecentos e oitenta"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (1).wav",
+     "em": 1.4,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Dia trinta: a conta chegou, e foi no cartão, com juros.",
+   "cena": {
+    "imagem": "nico/divida-monstro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "com juros"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Trailer Boom.mp3",
+     "em": 1.4,
+     "vol": 0.45
+    }
+   ]
+  },
+  {
+   "fala": "Imprevisto sempre chega. Guarde um pouco por dia pra ele não virar dívida.",
+   "cena": {
+    "imagem": "nico/mentor-cofrinho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "não virar dívida"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Success Notification .wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Qual foi o seu último imprevisto?",
+   "cena": {
+    "imagem": "nico/cofre-ouro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "último imprevisto"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Epic Woosh 1.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Little Shine 04.wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "shorts_titulo": "Daqui a 30 dias chega uma conta de R$ 800. Você tem R$ 0 😱 #shorts",
+  "youtube_titulo": "Daqui a 30 dias chega uma conta de R$ 800. Você tem R$ 0 😱",
+  "tiktok": "Daqui a 30 dias chega uma conta de R$ 800 e você tem zero 😱 #fyp #dinheiro #educacaofinanceira #reservadeemergencia",
+  "descricao": "E se você soubesse que daqui a 30 dias chega uma conta de R$ 800? O Nico riu, gastou tudo, e o relógio ficou vermelho.\n\nQual foi o seu último imprevisto? Comenta aqui!\n\nValores ilustrativos, não é recomendação financeira.\n\n#shorts #dinheiro #educacaofinanceira #reservadeemergencia",
+  "tags": [
+   "grana com nico",
+   "reserva de emergência",
+   "imprevisto",
+   "educação financeira",
+   "dinheiro",
+   "shorts"
+  ]
+ }
+}

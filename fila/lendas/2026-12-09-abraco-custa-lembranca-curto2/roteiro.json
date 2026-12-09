@@ -1,0 +1,186 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Todo abraço de espírito custa uma LEMBRANÇA 👻",
+ "gancho": "ABRAÇO CUSTA",
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "legenda_estilo": "padrao",
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "variante": {
+  "gancho": "regra-absurda",
+  "genero": "fantasia",
+  "premissa": "lembranca",
+  "duracao": "30s",
+  "legenda": "padrao",
+  "cta": "pergunta",
+  "tom": "emocionante"
+ },
+ "voz_paga": true,
+ "trechos": [
+  {
+   "fala": "Todo abraço de espírito custa uma lembrança. O meu avô já abraçou três.",
+   "cena": {
+    "imagem": "lendas/espirito-abraco",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "custa uma lembrança"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.45
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop up.wav",
+     "em": 1.6,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O primeiro levou o nome do cavalo dele. O vô riu: nem era bom mesmo.",
+   "cena": {
+    "imagem": "lendas/floresta-lua",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "nome do cavalo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Epic Woosh 1.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Pop.wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O segundo levou o dia do casamento. Aí o vô parou de rir.",
+   "cena": {
+    "imagem": "lendas/superpoder-mao",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "parou de rir"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 1.4,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "O terceiro espírito tinha o rosto da vó, que já tinha partido. Ela abriu os braços.",
+   "cena": {
+    "imagem": "lendas/cao-falante",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "rosto da vó"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Transition Riser Sweep.wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O vô abraçou sem pensar e pagou: esqueceu a dor de perdê-la. Ficou só o amor, inteiro.",
+   "cena": {
+    "imagem": "lendas/espirito-abraco",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "esqueceu a dor"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Qual lembrança você entregaria num abraço?",
+   "cena": {
+    "imagem": "lendas/voo-cidade",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "num abraço"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Epic Woosh 1.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Correct  (2).wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "shorts_titulo": "Todo abraço de espírito custa uma LEMBRANÇA 👻 #shorts",
+  "youtube_titulo": "Todo abraço de espírito custa uma LEMBRANÇA 👻",
+  "tiktok": "Todo abraço de espírito custa uma lembrança 👻 #fyp #historia #animacao #fantasia #espirito",
+  "descricao": "Todo abraço de espírito custa uma lembrança. O avô já abraçou três, e o último tinha o rosto da vó.\n\nQual lembrança você entregaria num abraço? Comenta aqui!\n\n#shorts #historia #animacao #fantasia #espirito\n\nO vídeo completo está no canal: E se você nascesse sem SOMBRA?",
+  "tags": [
+   "espírito",
+   "abraço",
+   "fantasia",
+   "história animada",
+   "lendas do brasil",
+   "emocionante",
+   "animação",
+   "shorts"
+  ]
+ }
+}

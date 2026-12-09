@@ -1,0 +1,205 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.85,
+ "velocidade": 1.12,
+ "formatos": [
+  "9x16"
+ ],
+ "titulo": "Cada gasto bobo derruba seu salário em R$ 10. Pra sempre.",
+ "gancho": "SALÁRIO CAINDO",
+ "legenda_estilo": "pop",
+ "variante": {
+  "gancho": "ameaca",
+  "genero": "drama",
+  "premissa": "gasto-pequeno",
+  "duracao": "30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "trechos": [
+  {
+   "fala": "Cada gasto bobo derruba o seu salário em dez reais. Pra sempre.",
+   "cena": {
+    "imagem": "nico/carteira-vazia",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dez reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Cinematic Boom.mp3",
+     "em": 0,
+     "vol": 0.45
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (3).wav",
+     "em": 1.6,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Dia um: um lanche por impulso. O salário do Nico caiu dez.",
+   "cena": {
+    "imagem": "nico/quarto-saldo",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "O salário do Nico caiu"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Epic Woosh 1.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Pop.wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia três: um jogo, um aplicativo, um lanche. Menos trinta no salário.",
+   "cena": {
+    "imagem": "nico/mercado-precos",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "Menos trinta"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia sete: o salário já tinha caído setenta reais. E o mês nem acabou.",
+   "cena": {
+    "imagem": "nico/banco-zero",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "setenta reais"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 1.4,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "O Nico fez a conta: dez reais por dia viram mais de três mil e seiscentos por ano.",
+   "cena": {
+    "imagem": "nico/arvore-celular",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "três mil e seiscentos"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Gasto pequeno repetido é o ladrão mais silencioso do seu bolso.",
+   "cena": {
+    "imagem": "nico/divida-monstro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "ladrão mais silencioso"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Epic Woosh 1.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 1.4,
+     "vol": 0.45
+    }
+   ]
+  },
+  {
+   "fala": "Qual foi o seu gasto bobo de hoje?",
+   "cena": {
+    "imagem": "nico/carteira-vazia",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "gasto bobo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 1.4,
+     "vol": 0.35
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "shorts_titulo": "Cada gasto bobo derruba seu salário em R$ 10 💸 #shorts",
+  "youtube_titulo": "Cada gasto bobo derruba seu salário em R$ 10 💸",
+  "tiktok": "Cada gasto bobo derruba o salário em R$ 10 💸 #fyp #dinheiro #educacaofinanceira #gastos",
+  "descricao": "E se cada gasto desnecessário derrubasse o seu salário em R$ 10, pra sempre? O Nico fez a conta no fim do ano.\n\nQual foi o seu gasto bobo de hoje? Comenta aqui!\n\nValores ilustrativos, não é recomendação financeira.\n\n#shorts #dinheiro #educacaofinanceira #gastos",
+  "tags": [
+   "grana com nico",
+   "gastos pequenos",
+   "educação financeira",
+   "dinheiro",
+   "orçamento",
+   "shorts"
+  ]
+ }
+}

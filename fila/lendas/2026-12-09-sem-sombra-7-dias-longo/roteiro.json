@@ -1,0 +1,1048 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "E se você nascesse sem SOMBRA?",
+ "gancho": "SEM SOMBRA",
+ "velocidade": 0.9,
+ "formatos": [
+  "16x9"
+ ],
+ "legenda_estilo": "quadrinho",
+ "fim": {
+  "titulo": "SUA SOMBRA?",
+  "sub": "conta aí nos comentários"
+ },
+ "variante": {
+  "gancho": "e-se",
+  "genero": "fantasia",
+  "premissa": "sombra",
+  "duracao": "10-12min",
+  "legenda": "quadrinho",
+  "cta": "pergunta",
+  "tom": "emocionante"
+ },
+ "pausa": 0.55,
+ "sem_elevenlabs": true,
+ "thumb": {
+  "cena": "tiaoThumb",
+  "o": {},
+  "ilustracao": "voo-cidade",
+  "curta": "SEM SOMBRA",
+  "linhas": [
+   "NASCER",
+   "*SEM SOMBRA*",
+   "7 DIAS"
+  ],
+  "selo": "LENDAS DO BRASIL",
+  "arte": "Colorful cartoon illustration of a small round-headed boy with a big hat holding a bronze lantern in a night village square, every villager has a long shadow on the ground but the boy has none, a worried grandmother and a talking dog beside him, full moon, warm lantern light, no text"
+ },
+ "trechos": [
+  {
+   "fala": "Meia-noite da Noite da Sombra Longa. A praça inteira está de lanterna na mão, e todas as sombras da vila esticadas pelo chão. Menos a sua. Você não tem sombra. E o sino bate a primeira badalada.",
+   "cena": {
+    "imagem": "lendas/floresta-lua",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "Você não tem sombra"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Cinematic Boom.mp3",
+     "em": 0,
+     "vol": 0.45
+    }
+   ]
+  },
+  {
+   "fala": "Todo mundo se vira devagar. Os olhos do povo passam pela sua cabeça, pelo seu chapéu, pelos seus pés, e param no chão vazio atrás de você. Como você chegou até aqui? Vamos voltar sete dias.",
+   "cena": {
+    "imagem": "lendas/voo-cidade",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "sete dias"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Medium riser.wav",
+     "em": 0.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Sete dias antes. Você é o Tião, e nasceu sem sombra. Nunca teve. Quando o sol bate, o chão ao seu redor continua limpo, como se você fosse feito de vidro e de vento.",
+   "cena": {
+    "imagem": "lendas/espirito-abraco",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "nasceu sem sombra"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A Vila do Candeeiro fica no fundo de um vale, onde a luz do fim de tarde é tão dourada que as sombras parecem de ouro. Ali, sombra é coisa séria: tem nome, tem dono e tem lugar na mesa de jantar.",
+   "cena": {
+    "imagem": "lendas/voo-cidade",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "sombra é coisa séria"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop up.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Sempre deu um jeito. Chapéu grande, passos rápidos, sempre de costas pra luz. O seu cachorro, o Pipoca, ainda late pra qualquer sombra de poste, achando que é o seu fantasma.",
+   "cena": {
+    "imagem": "lendas/cao-falante",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "de costas pra luz"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Pop.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas a Vila do Candeeiro tem uma lei antiga: quem chega à Noite da Sombra Longa sem sombra é esquecido por todo mundo. O nome some da boca do povo, o rosto some da memória.",
+   "cena": {
+    "imagem": "lendas/floresta-lua",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "é esquecido por todo mundo"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "A noite é daqui a sete dias. Sete. E o único que sabe do seu segredo é a vó Nena, que te deu um lampião de bronze e uma regra: 'Nunca deixe a chama apagar.'",
+   "cena": {
+    "imagem": "lendas/superpoder-mao",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "lampião de bronze"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Epic Woosh 1.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia sete. Você acende o lampião, pendura nas costas e a luz desenha no chão uma sombra falsa, tremida e torta. Ela engana de longe. Você sai pra rua com o coração na boca.",
+   "cena": {
+    "imagem": "lendas/voo-cidade",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "sombra falsa"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Pipoca vai atrás, cheirando a sua sombra de mentira. Ninguém repara. A padeira acena, o padre cumprimenta. Você respira aliviado. Sete dias não parecem tanto assim.",
+   "cena": {
+    "imagem": "lendas/cao-falante",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "sombra de mentira"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Correct  (1).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia sete, à tarde. O prefeito, Seu Jurandir, passa de casa em casa com uma fita métrica, medindo sombras pra festa. 'Preciso de todas, até a do cachorro!', ele grita. Você sua frio debaixo do chapéu.",
+   "cena": {
+    "imagem": "lendas/superpoder-mao",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "medindo sombras"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Até a luz do meio-dia chegar. O sol a pino fica em cima da cabeça de todo mundo e as sombras encolhem até virar poça. Sua sombra falsa fica grande demais, e o povo começa a olhar torto.",
+   "cena": {
+    "imagem": "lendas/espirito-abraco",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "sol a pino"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (3).wav",
+     "em": 0.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Dia seis. Na escola, a Bia, a menina mais esperta da vila, repara que a sua sombra não acompanha a sua mão quando você levanta o braço. Ela te puxa pro canto do pátio.",
+   "cena": {
+    "imagem": "lendas/floresta-lua",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "não acompanha a sua mão"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "'Tem alguma coisa errada com você', ela diz. Você tenta rir, mas a voz não sai. Ela olha pro lampião, pro chão, pra você. E faz uma pergunta que ninguém nunca fez: 'Dói?'",
+   "cena": {
+    "imagem": "lendas/superpoder-mao",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "Dói?"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você nunca tinha pensado nisso. Dói? Dói ser o único sem sombra numa vila onde ninguém anda sozinho. A Bia não conta pra ninguém. Ela só diz: 'Eu guardo o seu segredo. Mas você tem que descobrir por quê.'",
+   "cena": {
+    "imagem": "lendas/voo-cidade",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "descobrir por quê"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Correct  (2).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela te acompanha até em casa e pede pra ver o lampião de perto. A chama balança, e ela repara num nome gravado no bronze: Nena. 'É da sua vó?' 'É.' 'Então ela sabe de tudo.'",
+   "cena": {
+    "imagem": "lendas/espirito-abraco",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "Nena"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop up.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia cinco. Você acorda e o Pipoca está fuçando embaixo da cama da vó Nena. Ele puxa um baú velho de cedro, cheio de pó. A vó sempre disse: 'Esse baú ninguém abre.'",
+   "cena": {
+    "imagem": "lendas/cao-falante",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "baú velho"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Pop.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você abre. Dentro, dobradas como roupas, estão sombras. Sombras de gente que já se foi: do vô Zeca, da tia Maria, de um bebê que não chegou a crescer. Todas guardadas com cuidado.",
+   "cena": {
+    "imagem": "lendas/espirito-abraco",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "sombras de gente que já se foi"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você lê os nomes: Zeca, Maria, Beatriz, até um tal de Seu Quincas que ninguém lembra mais. A vó guardava as sombras de quem partiu pra que ninguém fosse esquecido de verdade. Uma biblioteca de sombras.",
+   "cena": {
+    "imagem": "lendas/superpoder-mao",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "biblioteca de sombras"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na tampa, um bilhete na letra da vó: 'A sombra de quem a gente ama não pode se perder.' E logo embaixo, uma gaveta vazia, com um nome escrito: Tião. A sua gaveta. E a sua sombra não está nela.",
+   "cena": {
+    "imagem": "lendas/floresta-lua",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "A sua gaveta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0.2,
+     "vol": 0.45
+    }
+   ]
+  },
+  {
+   "fala": "Dia quatro. Você pega o lampião, chama o Pipoca e entra na floresta, onde mora o Seu Eusébio, o último Sombreiro da vila, que conserta sombras rasgadas desde antes do seu bisavô nascer.",
+   "cena": {
+    "imagem": "lendas/superpoder-mao",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "Sombreiro"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele vive numa cabana feita de lampiões velhos. Escuta a sua história sem piscar e depois diz: 'Sombra não nasce, menino. Sombra se empresta. Alguém está com a sua.'",
+   "cena": {
+    "imagem": "lendas/floresta-lua",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "Sombra se empresta"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Sombreiro explica: sombra é o que sobra quando a luz encontra alguém. Sem luz, ninguém tem sombra. Sem ninguém, a luz não tem onde pousar. As duas precisam uma da outra, e você também precisa de gente.",
+   "cena": {
+    "imagem": "lendas/voo-cidade",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "a luz encontra alguém"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Little Shine 04.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "'E tem mais', diz ele, ajeitando os óculos. 'Duas vezes por ano, em lugares perto da linha do equador, o sol fica bem em cima da cabeça e todas as sombras somem por um minuto. Existe um dia em que todo mundo é igual a você.'",
+   "cena": {
+    "imagem": "lendas/cao-falante",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "todo mundo é igual a você"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Success Notification .wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você sente um calor estranho no peito. Pela primeira vez, você não é o defeito do mundo. Você é só alguém que está esperando a sombra voltar. 'Quem está com ela?', você pergunta. O Sombreiro desvia o olhar.",
+   "cena": {
+    "imagem": "lendas/espirito-abraco",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "Quem está com ela?"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia três. Uma sombra solta passa voando sobre os telhados. Pequena, do seu tamanho, com o chapéu igualzinho ao seu. Você sobe a escada da igreja correndo atrás dela.",
+   "cena": {
+    "imagem": "lendas/voo-cidade",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "uma sombra solta"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Transition Riser Sweep.wav",
+     "em": 0.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela pula de beiral em beiral, atravessa a praça, escorrega pela corda do varal. O povo olha pro alto sem entender. Você corre, tropeça, levanta, e o lampião quase apaga no vento.",
+   "cena": {
+    "imagem": "lendas/superpoder-mao",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "o lampião quase apaga"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você cruza a feira derrubando laranja, passa por baixo do cavalo do carteiro, pula a cerca do cemitério. Toda vez que chega perto, a sombra dá uma gargalhada que parece um sininho.",
+   "cena": {
+    "imagem": "lendas/espirito-abraco",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "gargalhada"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Epic Woosh 1.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na torre do sino, a sombra para, olha pra você e se esconde numa janela do sótão da casa mais velha da vila. A casa da vó Nena. Você fica parado. Dói, mas você começa a entender.",
+   "cena": {
+    "imagem": "lendas/cao-falante",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "a casa da vó Nena"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "O sol cai. Faltam três noites, e você ainda não tem coragem de subir a escada do sótão. Alguns segredos pesam mais do que sete dias. E o lampião de bronze, nas suas costas, está esfriando.",
+   "cena": {
+    "imagem": "lendas/floresta-lua",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "três noites"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia dois. Você sobe a escada do sótão devagar, degrau por degrau. Na penumbra, sentada numa cadeira de balanço, está a vó Nena. E bem aos pés dela, deitada, está a sua sombra.",
+   "cena": {
+    "imagem": "lendas/espirito-abraco",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "a sua sombra"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop up.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A vó não se assusta. Só sorri, com os olhos molhados. 'Eu sabia que você vinha.' A sombra levanta, vem até você e encosta no seu pé, mansa, como um cachorro que reconhece o dono.",
+   "cena": {
+    "imagem": "lendas/voo-cidade",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "mansa"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Correct  (1).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Pipoca late de alegria, e a sombra fica feliz de verdade: você nunca tinha visto sua própria sombra se mexer. Ela é pequena, curiosa, desajeitada. Igualzinha a você.",
+   "cena": {
+    "imagem": "lendas/cao-falante",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "igualzinha a você"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Pop.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você senta no chão do sótão, de frente pra ela. Pela primeira vez na vida, vê a sua silhueta de fora: o chapéu torto, o nariz de batata, as orelhas grandes. Você ri, e a sombra ri junto.",
+   "cena": {
+    "imagem": "lendas/superpoder-mao",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "a sua silhueta"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Correct  (2).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "'Foi no dia em que você nasceu', diz a vó. 'Na mesma noite em que o vô Zeca partiu. Eu fiquei sem sombra de tanta tristeza, e peguei a sua emprestada pra não me apagar. Você nasceu sem ela por minha causa.'",
+   "cena": {
+    "imagem": "lendas/floresta-lua",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "por minha causa"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.2,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "fala": "Dia um. Você passa o dia inteiro sem falar com ninguém. Se pegar a sombra de volta, a vó fica sem. E sem sombra, ela vai ser esquecida pela vila inteira, e logo vai esquecer de si mesma.",
+   "cena": {
+    "imagem": "lendas/superpoder-mao",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "esquecida pela vila inteira"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Riser 2.mp3",
+     "em": 0.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Se não pegar, você será o esquecido. Seu nome some da boca do povo, a Bia não lembra mais de você, o Pipoca nem late. A vó te ama. Mas ninguém merece escolher entre ser amado e ser lembrado.",
+   "cena": {
+    "imagem": "lendas/espirito-abraco",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "ser amado e ser lembrado"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (1).wav",
+     "em": 0.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "À tarde, a vó te chama pra tomar café. Diz que fez bolo de fubá, o seu preferido. Não toca no assunto, e você também não. Vocês comem em silêncio, olhando o lampião, que ainda não se apagou.",
+   "cena": {
+    "imagem": "lendas/cao-falante",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "bolo de fubá"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Success Notification .wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na véspera, a Bia aparece na porta com um saquinho de pão doce. 'Seja o que for, eu vou lembrar de você', ela jura. 'Nem que eu tenha que escrever o seu nome na mão todo dia.'",
+   "cena": {
+    "imagem": "lendas/voo-cidade",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "escrever o seu nome"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na pia, lavando as xícaras, a vó diz baixinho: 'Fica com ela, meu filho. Eu já vivi muito.' Você pensa que a vó está sendo corajosa. Mas as mãos dela tremem de medo, e você vê.",
+   "cena": {
+    "imagem": "lendas/floresta-lua",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "Fica com ela"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "À noite, você sobe no telhado com o Pipoca. Lá embaixo, a vila acende as primeiras luzes. De cima, as sombras parecem fios se cruzando numa teia gigante. Será que alguém é mesmo sozinho?",
+   "cena": {
+    "imagem": "lendas/espirito-abraco",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "uma teia gigante"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Little Shine 04.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Volta a meia-noite. O povo reunido na praça, as lanternas acesas, as sombras esticadas. O padre começa a contar: cada família, cada nome, cada sombra. O sino bate a primeira badalada.",
+   "cena": {
+    "imagem": "lendas/voo-cidade",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "a primeira badalada"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "O padre lê os nomes um por um: dona Zulmira, seu Bento, o Zé da farmácia. A cada nome, uma sombra se estica e o povo bate palma. É a única noite do ano em que ninguém tem pressa.",
+   "cena": {
+    "imagem": "lendas/floresta-lua",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "ninguém tem pressa"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você segura o lampião com uma mão e a mão da vó com a outra. A sua sombra e a dela estão atrás de vocês, e a Bia, na primeira fila, aperta os punhos, rezando por você.",
+   "cena": {
+    "imagem": "lendas/superpoder-mao",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "a Bia"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Medium riser.wav",
+     "em": 0.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O padre chama: 'Dona Nena!' A vó dá um passo e o chão atrás dela está vazio. O povo cochicha. O padre chama: 'Tião!' Você dá um passo, e o chão atrás de você também está vazio.",
+   "cena": {
+    "imagem": "lendas/cao-falante",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "Tião!"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop up.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você olha pra sombra. Ela olha pra você. E então, com cuidado, você faz o que ninguém jamais tentou: puxa a sombra pelas pontas e a divide ao meio. A sombra não dói. Só ri.",
+   "cena": {
+    "imagem": "lendas/espirito-abraco",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "divide ao meio"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Metade fica nos seus pés. Metade se estica até a vó. Duas sombras pequenas, tortas, curtas, mas de verdade. O povo suspira. O padre abaixa a lanterna. A Bia grita: 'Eu falei!'",
+   "cena": {
+    "imagem": "lendas/floresta-lua",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "Duas sombras pequenas"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Trailer Boom.mp3",
+     "em": 0.2,
+     "vol": 0.45
+    }
+   ]
+  },
+  {
+   "fala": "Dá pra ouvir a vila inteira respirar. Lá no fundo, alguém começa a bater palma. Depois outro. Depois todo mundo, de pé, aplaudindo uma sombra cortada ao meio. A Bia chora e ri ao mesmo tempo.",
+   "cena": {
+    "imagem": "lendas/cao-falante",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "de pé, aplaudindo"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Correct  (1).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Seu Eusébio, no fundo da praça, tira o chapéu. Ele sabia o tempo todo: sombra, quando é dividida, nunca fica menor. Fica do tamanho exato de quem você quer proteger. E o sino toca doze vezes.",
+   "cena": {
+    "imagem": "lendas/voo-cidade",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "nunca fica menor"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Correct  (2).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Nessa mesma noite, a vó Nena dorme sem medo pela primeira vez em anos. O Pipoca late pra duas sombras de uma vez e fica confuso. A Bia vira a sua melhor amiga, e você aprende a rir do chão.",
+   "cena": {
+    "imagem": "lendas/cao-falante",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "sem medo"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Pop.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na semana seguinte, a lei antiga é revista. O prefeito escreve com letra grande no cartaz da praça: 'Quem tem sombra, divide. Quem não tem, ganha.' E o Seu Eusébio vira Sombreiro-Chefe.",
+   "cena": {
+    "imagem": "lendas/floresta-lua",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "Quem tem sombra, divide"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Passa um tempo. Um dia, no meio da tarde, a vó te abraça e você sente dois abraços: o dela e o da sombra que ela guarda. Ela sussurra: 'O vô Zeca também sabia dividir.'",
+   "cena": {
+    "imagem": "lendas/espirito-abraco",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dois abraços"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Hoje, o lampião de bronze fica pendurado na parede, sem precisar acender. Você aprendeu que uma sombra de verdade não é a que acompanha o corpo, é a que a gente aceita dividir com quem a gente ama.",
+   "cena": {
+    "imagem": "lendas/superpoder-mao",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dividir com quem a gente ama"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Até hoje, no último dia do ano, a vila inteira sai com lanterna e dá as mãos em volta da praça, pra juntar todas as sombras num círculo só. E o Pipoca, claro, sempre late pra todas elas.",
+   "cena": {
+    "imagem": "lendas/cao-falante",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "num círculo só"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop up.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E você? Se a sua sombra fosse a única coisa que te impedisse de ser esquecido, você dividiria com alguém que ama? Ou a guardaria só pra você? Conta aqui nos comentários.",
+   "cena": {
+    "imagem": "lendas/floresta-lua",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dividiria"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Cinematic Boom.mp3",
+     "em": 0.2,
+     "vol": 0.45
+    }
+   ]
+  },
+  {
+   "fala": "Se gostou da história, segue o canal pro próximo E se. E da próxima vez que você ver a sua sombra no chão, lembra: ela só existe porque tem luz por perto.",
+   "cena": {
+    "imagem": "lendas/voo-cidade",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "luz por perto"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Pop.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "youtube_titulo": "E se você nascesse sem SOMBRA?",
+  "descricao": "E se você nascesse sem sombra e só tivesse 7 dias até a Noite da Sombra Longa, quando quem não tem sombra é esquecido por todo mundo? O Tião esconde o segredo com um lampião de bronze, a Bia desconfia, o cachorro Pipoca fareja pistas e a vó Nena guarda um baú que ninguém abre. No fim, o Tião descobre quem está com a sombra dele e faz uma escolha que dói.\n\nCapítulos:\n0:00 A Noite da Sombra Longa (clímax)\n0:24 Sete dias antes\n1:20 Dia 7: o disfarce\n2:07 Dia 6: a Bia descobre\n2:53 Dia 5: o baú da vó\n3:41 Dia 4: o Sombreiro da floresta\n4:45 Dia 3: a perseguição\n5:42 Dia 2: o sótão\n6:42 Dia 1: a escolha\n7:53 A Noite da Sombra Longa\n9:26 Depois da noite\n10:26 Pergunta final\n\nSe a sua sombra fosse a única coisa que te impedisse de ser esquecido, você dividiria com alguém que ama? Comenta aqui!\n\n#historia #animacao #fantasia #ese #sombra",
+  "tags": [
+   "e se",
+   "e se você",
+   "sombra",
+   "fantasia",
+   "história animada",
+   "emocionante",
+   "na minha cidade",
+   "lendas do brasil",
+   "avó",
+   "família",
+   "tião"
+  ]
+ }
+}

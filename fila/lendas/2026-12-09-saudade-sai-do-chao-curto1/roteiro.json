@@ -1,0 +1,185 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "titulo": "Na cidade do Tião, quem sente SAUDADE sai do chão 🎈",
+ "gancho": "SAUDADE VOA",
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "legenda_estilo": "padrao",
+ "fim": {
+  "titulo": "VÍDEO COMPLETO",
+  "sub": "está no canal"
+ },
+ "variante": {
+  "gancho": "regra-absurda",
+  "genero": "fantasia",
+  "premissa": "saudade",
+  "duracao": "30s",
+  "legenda": "padrao",
+  "cta": "pergunta",
+  "tom": "emocionante"
+ },
+ "trechos": [
+  {
+   "fala": "Na cidade do Tião, quem sente saudade sai do chão. E o Tião já está no telhado.",
+   "cena": {
+    "imagem": "lendas/voo-cidade",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "sai do chão"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Cinematic Boom.mp3",
+     "em": 0,
+     "vol": 0.45
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1.6,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Segunda ele lembrou da vó e subiu um palmo. Terça, dois. Quarta, bateu no teto.",
+   "cena": {
+    "imagem": "lendas/cao-falante",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "subiu um palmo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Sábado já passava das nuvens. O Pipoca latia lá embaixo, segurando a corda.",
+   "cena": {
+    "imagem": "lendas/floresta-lua",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "passava das nuvens"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ninguém sabia o que fazer. Todos tentaram puxar.",
+   "cena": {
+    "imagem": "lendas/superpoder-mao",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "todos tentaram puxar"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Epic Woosh 1.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (3).wav",
+     "em": 1.4,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Até a vó chegar de chinelo e abrir os braços. Saudade só desce quando vira abraço.",
+   "cena": {
+    "imagem": "lendas/espirito-abraco",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "vira abraço"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Tião caiu no colo dela. De quem você sente saudade?",
+   "cena": {
+    "imagem": "lendas/voo-cidade",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "De quem você sente saudade"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Correct  (1).wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "shorts_titulo": "Na cidade do Tião, quem sente SAUDADE sai do chão 🎈 #shorts",
+  "youtube_titulo": "Na cidade do Tião, quem sente SAUDADE sai do chão 🎈",
+  "tiktok": "Quem sente saudade sai do chão 🎈 #fyp #historia #animacao #fantasia #saudade",
+  "descricao": "Na cidade do Tião, quem sente saudade sai do chão. E o Tião já está no telhado.\n\nDe quem você sente saudade hoje? Comenta aqui!\n\n#shorts #historia #animacao #fantasia #saudade\n\nO vídeo completo está no canal: E se você nascesse sem SOMBRA?",
+  "tags": [
+   "saudade",
+   "fantasia",
+   "história animada",
+   "na minha cidade",
+   "lendas do brasil",
+   "tião",
+   "animação",
+   "shorts"
+  ]
+ }
+}

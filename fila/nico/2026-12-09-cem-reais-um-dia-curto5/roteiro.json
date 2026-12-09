@@ -1,0 +1,205 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.85,
+ "velocidade": 1.12,
+ "formatos": [
+  "9x16"
+ ],
+ "titulo": "Cada R$ 100 que você guarda compra 1 DIA sem trabalhar",
+ "gancho": "UM DIA SEM TRABALHAR",
+ "legenda_estilo": "pop",
+ "variante": {
+  "gancho": "regra-absurda",
+  "genero": "drama",
+  "premissa": "reserva",
+  "duracao": "30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "leve"
+ },
+ "trechos": [
+  {
+   "fala": "Cada cem reais que você guarda compram um dia sem trabalhar.",
+   "cena": {
+    "imagem": "nico/cofre-ouro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "um dia sem trabalhar"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Coins/Coins_1.mp3",
+     "em": 1.6,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia um: o Nico guardou trezentos. Três dias de sossego.",
+   "cena": {
+    "imagem": "nico/mentor-cofrinho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "Três dias de sossego"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia três: um tênis de quatrocentos. Quatro dias de sossego pra enfeitar os pés.",
+   "cena": {
+    "imagem": "nico/mercado-precos",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "Quatro dias de sossego"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 1.4,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Ele largou o tênis. A mão tremia.",
+   "cena": {
+    "imagem": "nico/rua-dinheiro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "A mão tremia"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Epic Woosh 1.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia sete: o chefe demitiu o Nico. Pânico geral, menos nele: sessenta dias de sossego.",
+   "cena": {
+    "imagem": "nico/carteira-vazia",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "sessenta dias de sossego"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Riser 2.mp3",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Isso é reserva de emergência: sossego comprado antes da crise. Mire em seis meses de gastos.",
+   "cena": {
+    "imagem": "nico/grafico-festa",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "reserva de emergência"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Correct  (1).wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quantos dias de sossego você tem hoje?",
+   "cena": {
+    "imagem": "nico/cofre-ouro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dias de sossego"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "shorts_titulo": "Cada R$ 100 que você guarda compra 1 DIA sem trabalhar 😮 #shorts",
+  "youtube_titulo": "Cada R$ 100 que você guarda compra 1 DIA sem trabalhar 😮",
+  "tiktok": "Cada R$ 100 guardados compram 1 dia sem trabalhar 😮 #fyp #dinheiro #educacaofinanceira #reservadeemergencia",
+  "descricao": "E se cada R$ 100 guardados comprassem um dia em que você não precisa trabalhar? O Nico testou, e o chefe testou o Nico.\n\nQuantos dias de sossego você tem hoje? Comenta aqui!\n\nValores ilustrativos, não é recomendação financeira.\n\n#shorts #dinheiro #educacaofinanceira #reservadeemergencia",
+  "tags": [
+   "grana com nico",
+   "reserva de emergência",
+   "educação financeira",
+   "dinheiro",
+   "guardar dinheiro",
+   "shorts"
+  ]
+ }
+}

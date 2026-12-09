@@ -1,0 +1,205 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.85,
+ "velocidade": 1.12,
+ "formatos": [
+  "9x16"
+ ],
+ "titulo": "Daqui a 1 hora, tudo vai custar o DOBRO",
+ "gancho": "PREÇO DOBRA",
+ "legenda_estilo": "caixa",
+ "variante": {
+  "gancho": "ameaca",
+  "genero": "suspense",
+  "premissa": "preco",
+  "duracao": "30s",
+  "legenda": "caixa",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "trechos": [
+  {
+   "fala": "Daqui a uma hora, tudo que você quer vai custar o dobro.",
+   "cena": {
+    "imagem": "nico/relogio-vermelho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "o dobro"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Trailer Boom.mp3",
+     "em": 0,
+     "vol": 0.45
+    },
+    {
+     "arq": "Wooshes/Epic Woosh 1.wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 1.6,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Nove da manhã: o fone custava cem reais. Dez horas: cento e trinta.",
+   "cena": {
+    "imagem": "nico/mercado-precos",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "cento e trinta"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (1).wav",
+     "em": 1.4,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Ele entrou em pânico e comprou. Meio-dia: o preço caiu pra sessenta.",
+   "cena": {
+    "imagem": "nico/carteira-vazia",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "caiu pra sessenta"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia três: o Nico aprendeu. O preço sobe com a pressa e cai com a espera.",
+   "cena": {
+    "imagem": "nico/mentor-cofrinho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "sobe com a pressa"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop up.wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia sete: esperou um dia. O fone custava cinquenta e ele nem queria mais.",
+   "cena": {
+    "imagem": "nico/banco-zero",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "nem queria mais"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Epic Woosh 1.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Correct  (2).wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Compra por impulso é a mais cara. Espere vinte e quatro horas.",
+   "cena": {
+    "imagem": "nico/grafico-festa",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "vinte e quatro horas"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Qual foi sua última compra feita com pressa?",
+   "cena": {
+    "imagem": "nico/relogio-vermelho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "com pressa"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 1.4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "shorts_titulo": "Daqui a 1 hora, tudo vai custar o DOBRO ⏰ #shorts",
+  "youtube_titulo": "Daqui a 1 hora, tudo vai custar o DOBRO ⏰",
+  "tiktok": "O preço de tudo muda a cada hora ⏰ #fyp #dinheiro #educacaofinanceira #compraporimpulso",
+  "descricao": "E se o preço de tudo mudasse a cada hora? O Nico comprou com pressa e pagou caro. Depois aprendeu o truque.\n\nQual foi a última coisa que você comprou com pressa? Comenta aqui!\n\nValores ilustrativos, não é recomendação financeira.\n\n#shorts #dinheiro #educacaofinanceira #compraporimpulso",
+  "tags": [
+   "grana com nico",
+   "compra por impulso",
+   "educação financeira",
+   "dinheiro",
+   "consumo consciente",
+   "shorts"
+  ]
+ }
+}

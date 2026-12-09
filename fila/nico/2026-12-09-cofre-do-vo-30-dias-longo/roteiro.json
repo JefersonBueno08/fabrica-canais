@@ -1,0 +1,1205 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "titulo": "E se você tivesse 30 DIAS para juntar R$ 10.000 começando com R$ 0,05?",
+ "gancho": "R$ 0,05 → R$ 10 MIL",
+ "velocidade": 0.95,
+ "formatos": [
+  "16x9"
+ ],
+ "legenda_estilo": "caixa",
+ "variante": {
+  "gancho": "e-se",
+  "genero": "drama",
+  "premissa": "juros-compostos",
+  "duracao": "11-13min",
+  "legenda": "caixa",
+  "cta": "pergunta",
+  "tom": "emocionante"
+ },
+ "sem_elevenlabs": true,
+ "thumb": {
+  "ilustracao": "cofre-aberto",
+  "curta": "R$ 10 MIL?",
+  "linhas": [
+   "COFRE DO VÔ",
+   "*30 DIAS*",
+   "R$ 0,05 → R$ 10 MIL"
+  ],
+  "selo": "GRANA COM NICO",
+  "arte": "Colorful cartoon illustration of a round-headed boy in a green hoodie hugging an old golden tin safe glowing with coins, a worried mother with a glass jar of coins behind him, a giant red sunset clock counting down, bills flying, dramatic warm light, no text"
+ },
+ "trechos": [
+  {
+   "fala": "Faltam três minutos para o pôr do sol do dia trinta. O cofre de lata mostra nove mil, setecentos e trinta reais. Faltam duzentos e setenta. E a campainha da sua casa acaba de tocar.",
+   "cena": {
+    "imagem": "nico/relogio-vermelho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "duzentos e setenta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "fala": "Do outro lado da porta, o Seu Brito, dono da casa, sorri com os papéis na mão. Se o cofre não chegar a dez mil reais, a sua mãe perde tudo hoje. Como você chegou até aqui? Vamos voltar trinta dias.",
+   "cena": {
+    "imagem": "nico/divida-monstro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dez mil reais"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Riser 2.mp3",
+     "em": 0.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Trinta dias antes. Você acorda com cinco centavos no bolso. Só cinco centavos. Em cima da mesa, um papel do Seu Brito: dez mil reais de aluguel atrasado, ou a casa vai embora.",
+   "cena": {
+    "imagem": "nico/quarto-saldo",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "cinco centavos"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (1).wav",
+     "em": 0.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "A sua mãe, a Dona Lúcia, faz de conta que não é nada. Mexe o café, sorri. Mas a mão dela treme, e você vê. Ela trabalha o dia todo e o dinheiro nunca alcança o fim do mês.",
+   "cena": {
+    "imagem": "nico/mae-pote",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "a mão dela treme"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você tem trinta dias, nenhuma reserva, e um trabalho de lavar carro e entregar marmita que paga sessenta e dois reais por dia. Trinta dias vezes sessenta e dois dá mil, oitocentos e sessenta. Nem perto de dez mil.",
+   "cena": {
+    "imagem": "nico/carteira-vazia",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "sessenta e dois reais"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (3).wav",
+     "em": 0.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "De manhã você ajuda o Seu Zé na feira. À tarde, lava carro na rua. À noite, entrega marmita de bicicleta. Você não reclama. Reclamar não paga aluguel, e a sua mãe já tem preocupação demais.",
+   "cena": {
+    "imagem": "nico/rua-dinheiro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "não paga aluguel"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Aí aparece o seu avô, o Vô Tonico, de óculos, com uma lata velha debaixo do braço. 'Guarda isso', ele diz. 'Tem três regras. Decora, porque eu só falo uma vez.'",
+   "cena": {
+    "imagem": "nico/mentor-cofrinho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "três regras"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Regra um: tudo que fica dentro do cofre rende dez por cento ao dia. Todo dia. Dez por cento sobre o que já está lá dentro, juros em cima de juros.",
+   "cena": {
+    "imagem": "nico/cofre-ouro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dez por cento ao dia"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_4.mp3",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Regra dois: se você tirar uma única moeda, o rendimento daquele dia vira zero. Regra três: no pôr do sol do dia trinta, o cofre trava e conta. O que estiver lá dentro é o que vale.",
+   "cena": {
+    "imagem": "nico/relogio-vermelho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "vira zero"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Você olha pra lata. Parece só uma lata. O vô pisca e some pela porta dos fundos. Você tem cinco centavos, um cofre e trinta dias. Joga a moeda lá dentro. Clique.",
+   "cena": {
+    "imagem": "nico/arvore-celular",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "trinta dias"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Little Shine 04.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia um. Você lava quatro carros e entrega onze marmitas. No fim do dia, tem sessenta e dois reais. Põe tudo no cofre e dorme com a lata no travesseiro.",
+   "cena": {
+    "imagem": "nico/rua-dinheiro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "sessenta e dois reais"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia dois. A lata brilha. O número lá dentro: cento e trinta reais. Você pôs só sessenta e dois, o resto foi rendimento. Pela primeira vez, a conta da vida está do seu lado.",
+   "cena": {
+    "imagem": "nico/quarto-saldo",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "cento e trinta reais"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Success Notification .wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia três. Seu amigo Lucas te chama pro mercado: tênis em promoção, só hoje, duzentos reais. Você tem duzentos e cinco no cofre. É a primeira tentação. O tênis é lindo.",
+   "cena": {
+    "imagem": "nico/mercado-precos",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "só hoje"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Dia quatro. Você leva marmita de casa, vai a pé, conserta o próprio chinelo. Cada economia vira um empurrãozinho no cofre. O Lucas te chama de pão-duro. Você deixa.",
+   "cena": {
+    "imagem": "nico/carteira-vazia",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "pão-duro"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop up.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você pensa: se eu tirar duzentos, perco o rendimento e perco o futuro. Aperta a lata no peito, vira as costas pro tênis e vai embora. O Lucas ri. Você não liga.",
+   "cena": {
+    "imagem": "nico/divida-monstro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "perco o futuro"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Trailer Boom.mp3",
+     "em": 0.2,
+     "vol": 0.45
+    }
+   ]
+  },
+  {
+   "fala": "Dia cinco. O cofre mostra trezentos e setenta e oito reais. Só hoje, ele rendeu vinte e oito reais sozinho, sem você levantar um dedo. Você sorri pela primeira vez em semanas.",
+   "cena": {
+    "imagem": "nico/grafico-festa",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "vinte e oito reais"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Vô Tonico aparece com um pão. 'Viu? Dinheiro parado trabalha pra quem tem paciência. Na vida real, ninguém rende dez por cento ao dia. Mas a lógica é a mesma: tempo e constância.'",
+   "cena": {
+    "imagem": "nico/mentor-cofrinho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "tempo e constância"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Pop.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia sete. Quinhentos e oitenta e oito reais. O vô desenha na parede a regra do setenta e dois: divide setenta e dois pela taxa e descobre em quanto tempo o dinheiro dobra.",
+   "cena": {
+    "imagem": "nico/relogio-vermelho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "regra do setenta e dois"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A dez por cento ao dia, dobra em sete dias. Na vida real, a um por cento ao mês, o dinheiro leva setenta e dois meses pra dobrar. Seis anos. É por isso que quem começa cedo ganha.",
+   "cena": {
+    "imagem": "nico/arvore-celular",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "seis anos"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você olha o calendário: ainda faltam vinte e três dias. Nove mil e quatrocentos reais separam você da casa da sua mãe. E o relógio não para pra ninguém.",
+   "cena": {
+    "imagem": "nico/cofre-ouro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "vinte e três dias"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia oito. O cofre mostra setecentos e nove reais. Você já faz planos: pagar o Seu Brito, comprar um colchão novo pra mãe, quem sabe uma bicicleta. Mas o vô avisa: 'Não gaste o dinheiro antes dele existir.'",
+   "cena": {
+    "imagem": "nico/mentor-cofrinho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "antes dele existir"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia nove. Meia-noite. A sua mãe passa mal: dor forte, febre. A farmácia vinte e quatro horas cobra cento e vinte reais pelo remédio. O seu cofre tem setecentos e nove reais.",
+   "cena": {
+    "imagem": "nico/quarto-saldo",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "cento e vinte reais"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Medium riser.wav",
+     "em": 0.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você olha a lata. Regra dois: se tirar uma moeda, o dia zera. Mas a dor da sua mãe não espera juros. Sem pensar duas vezes, você abre o cofre e tira cento e vinte reais.",
+   "cena": {
+    "imagem": "nico/carteira-vazia",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "não espera juros"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Cinematic Boom.mp3",
+     "em": 0.2,
+     "vol": 0.45
+    }
+   ]
+  },
+  {
+   "fala": "A mãe melhora. Você sente alívio e um buraco no estômago: o rendimento daquele dia, zero. O cofre agora mostra seiscentos e cinquenta e um reais. Cada real tirado vale muito mais lá na frente.",
+   "cena": {
+    "imagem": "nico/mae-pote",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "seiscentos e cinquenta e um reais"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (1).wav",
+     "em": 0.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Dia doze. Você decide recuperar o tempo. Acorda às cinco, lava oito carros, entrega vinte marmitas, ajuda o Seu Zé na feira. Dobra o turno por três dias seguidos.",
+   "cena": {
+    "imagem": "nico/rua-dinheiro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dobra o turno"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Epic Woosh 1.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia treze. Seu Zé vê você cochilando em cima de um caixote de tomate e te dá um pão com mortadela e um abraço de pai. 'Pelo esforço', ele diz. Você nunca pediu nada, e a vida às vezes devolve assim mesmo.",
+   "cena": {
+    "imagem": "nico/mae-pote",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "Pelo esforço"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia quatorze. As mãos estão rachadas, as pernas pesam. Mas o cofre mostra mil, seiscentos e trinta e dois reais. Quem trabalha dobrado quando precisa colhe lá na frente.",
+   "cena": {
+    "imagem": "nico/banco-zero",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "mil, seiscentos e trinta e dois reais"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Correct  (1).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia quinze. Metade do prazo, e o cofre só tem mil, oitocentos e cinquenta e sete reais. Faltam oito mil e cem. Você sente que não vai dar.",
+   "cena": {
+    "imagem": "nico/relogio-vermelho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "não vai dar"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Dia dezesseis. Chove, o telhado goteja, você quase desiste. A sua mãe senta do seu lado e diz: 'Filho, eu não preciso da casa. Preciso de você inteiro.' Você chora, mas não solta a lata.",
+   "cena": {
+    "imagem": "nico/divida-monstro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "você inteiro"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (3).wav",
+     "em": 0.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "O Vô Tonico ri baixinho: 'A curva do dinheiro é torta. Nos primeiros dias parece que nada acontece. A parte boa vem no fim.' É a coisa mais difícil de acreditar quando a gente está no começo.",
+   "cena": {
+    "imagem": "nico/mentor-cofrinho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "a parte boa vem no fim"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop up.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia dezoito. Seu Brito aparece na porta, de terno e sorriso. 'Menino, esquece essa lata. Me paga três mil agora e eu parcelo o resto, com juros de quinze por cento ao mês.'",
+   "cena": {
+    "imagem": "nico/banco-zero",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "quinze por cento ao mês"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você tem dois mil, seiscentos e setenta e sete reais no cofre. Três mil parece tão perto. Mas o vô ensinou a fazer conta: quinze por cento ao mês dobra a dívida em menos de cinco meses.",
+   "cena": {
+    "imagem": "nico/divida-monstro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "menos de cinco meses"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0.2,
+     "vol": 0.45
+    }
+   ]
+  },
+  {
+   "fala": "Você fecha a porta na cara do Seu Brito. Juros compostos funcionam nos dois lados: a seu favor, fazem fortuna; contra você, fazem dívida. E você escolheu o lado certo.",
+   "cena": {
+    "imagem": "nico/cofre-ouro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "nos dois lados"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Correct  (2).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia dezenove. O vô te ensina a regra de ouro: pague-se primeiro. Antes de pagar qualquer conta, separe uma parte pra você. 'Quem espera sobrar, nunca vê sobrar.' Você anota na palma da mão.",
+   "cena": {
+    "imagem": "nico/arvore-celular",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "pague-se primeiro"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Pop.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e um. Três mil, setecentos e sessenta e nove reais. À noite, o Vô Tonico senta ao seu lado e conta um segredo que nunca contou nem pra sua mãe.",
+   "cena": {
+    "imagem": "nico/mentor-cofrinho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "um segredo"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quarenta anos atrás, ele também ganhou a lata. No dia vinte e nove, com quase tudo pronto, abriu o cofre pra comprar um rádio. O dia zerou, e ele perdeu a própria casa pra sempre.",
+   "cena": {
+    "imagem": "nico/relogio-vermelho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dia vinte e nove"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Por isso ele te deu a lata. Não é pelo dinheiro. É pra que o neto não repita o erro que ele carrega até hoje. Você segura a mão dele. Ela também treme.",
+   "cena": {
+    "imagem": "nico/quarto-saldo",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "o erro"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e quatro. O cofre mostra cinco mil, duzentos e vinte e dois reais. E hoje ele rendeu mais de quinhentos reais sozinho. Mais do que você ganha numa semana inteira de trabalho.",
+   "cena": {
+    "imagem": "nico/arvore-celular",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "quinhentos reais"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dá vontade de gritar. A curva, que parecia parada, agora sobe como foguete. Você entende o que o vô quis dizer: o segredo não era correr. Era não parar e não tirar a mão.",
+   "cena": {
+    "imagem": "nico/grafico-festa",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "não tirar a mão"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Success Notification .wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "À noite, você desenha no caderno uma linha reta que sobe devagar e uma curva que explode. A linha é o seu trabalho. A curva é o tempo. Sozinha, nenhuma das duas chega lá. As duas juntas, chegam.",
+   "cena": {
+    "imagem": "nico/mentor-cofrinho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "A curva é o tempo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e cinco. A notícia do cofre se espalha pelo bairro. Chega gente querendo ajudar, vender, sociar. O seu primo aparece: 'Me empresta dois mil, eu devolvo em dobro semana que vem.'",
+   "cena": {
+    "imagem": "nico/rua-dinheiro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "devolvo em dobro"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você diz não. Dinheiro que promete dobrar rápido demais costuma ser golpe. O seu cofre dobra em sete dias porque o mundo do vô é mágico. No mundo real, promessa de dobrar rápido é sinal de alerta.",
+   "cena": {
+    "imagem": "nico/carteira-vazia",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "sinal de alerta"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e seis. Seis mil, quatrocentos e quarenta e oito reais. Você abre o caderno e escreve o que aprendeu: não tirar a mão, desconfiar de promessa fácil, pagar-se primeiro e fugir de juros. Quatro regras numa folha.",
+   "cena": {
+    "imagem": "nico/quarto-saldo",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "Quatro regras"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e sete. Sete mil, cento e cinquenta e cinco reais. O Lucas aparece com uma festa-surpresa de aniversário pra você. Bolo, música, os amigos todos. E uma conta de cento e oitenta reais.",
+   "cena": {
+    "imagem": "nico/mercado-precos",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "festa-surpresa"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Todo mundo olha pra você. Ninguém quer ser chato. Você sente a lata pesar. Cento e oitenta reais zeram o dia e podem custar a casa da sua mãe. O coração aperta.",
+   "cena": {
+    "imagem": "nico/carteira-vazia",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "zeram o dia"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Transition Riser Sweep.wav",
+     "em": 0.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você sorri, agradece, divide o bolo e diz: hoje eu pago com tempo, e não com dinheiro. Os amigos entendem. Ficam e cantam parabéns de graça. A melhor festa da sua vida saiu de graça.",
+   "cena": {
+    "imagem": "nico/banco-zero",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "de graça"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Correct  (1).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e nove. Oito mil, setecentos e oitenta e oito reais. Falta pouco. Mas o Seu Brito muda o jogo: 'O pôr do sol de amanhã é o limite. Nem um minuto a mais.'",
+   "cena": {
+    "imagem": "nico/divida-monstro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "nem um minuto a mais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.2,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "fala": "Você não dorme. Fica olhando a lata. Faz a conta mil vezes. Se o último dia render dez por cento, e se você fizer o turno inteiro, dá. Dá raspando. Ou não dá.",
+   "cena": {
+    "imagem": "nico/quarto-saldo",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dá raspando"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Na véspera, o vô te entrega o relógio velho dele. 'Eu falhei no vinte e nove. Você não vai falhar no trinta.' Você veste o relógio. Ele pesa mais do que parece.",
+   "cena": {
+    "imagem": "nico/mentor-cofrinho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "no trinta"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Little Shine 04.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia trinta. Você trabalha como nunca. Oito carros, vinte e duas marmitas, e ainda ajuda um senhor com a mudança. O sol vai descendo e o relógio da praça marca cinco e meia.",
+   "cena": {
+    "imagem": "nico/rua-dinheiro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "cinco e meia"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Você corre pra casa com o dinheiro do dia na mão. Põe tudo no cofre. O número sobe e para: nove mil, setecentos e trinta reais. Faltam duzentos e setenta. A campainha toca.",
+   "cena": {
+    "imagem": "nico/relogio-vermelho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "duzentos e setenta"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Seu Brito entra com os papéis. 'Dois minutos, menino.' Você revira os bolsos: oitenta centavos. Corre pro quarto, vira o colchão: nada. O cofre brilha, mas falta o que você não tem.",
+   "cena": {
+    "imagem": "nico/divida-monstro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dois minutos"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Riser 2.mp3",
+     "em": 0.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "É aí que a sua mãe entra na sala, segurando um pote de vidro cheio de moedas. Aquele pote que você via no armário e nunca perguntou. 'Eu guardo desde o dia em que você nasceu.'",
+   "cena": {
+    "imagem": "nico/mae-pote",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "um pote de vidro"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop up.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ela despeja o pote na mesa. Moeda de dez, de vinte e cinco, de um real. Você conta com as mãos tremendo: trezentos e doze reais. Trezentos e doze.",
+   "cena": {
+    "imagem": "nico/carteira-vazia",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "trezentos e doze reais"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Vocês jogam as moedas na lata, uma a uma. Clinc, clinc, clinc. O número sobe: dez mil e quarenta e um reais. O sol toca o morro. O cofre faz um som de sino e se abre sozinho.",
+   "cena": {
+    "imagem": "nico/cofre-ouro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dez mil e quarenta e um reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Trailer Boom.mp3",
+     "em": 0.2,
+     "vol": 0.45
+    }
+   ]
+  },
+  {
+   "fala": "Dentro dele, o dinheiro todo e um bilhete do vô: 'Eu perdi aos vinte e nove. Você ganhou aos trinta.' Seu Brito engole seco, pega o dinheiro e assina o papel. A casa é de vocês.",
+   "cena": {
+    "imagem": "nico/grafico-festa",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "A casa é de vocês"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Correct  (2).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A sua mãe te abraça e chora de um jeito que você nunca viu. Não é só alívio. É o orgulho de ver que o filho aprendeu a esperar. O vô olha de longe, com os olhos molhados e os óculos tortos.",
+   "cena": {
+    "imagem": "nico/mae-pote",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "aprendeu a esperar"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite, o Vô Tonico te diz a frase que você nunca mais esquece: 'O dinheiro cresce no silêncio. Quem faz barulho gastando não escuta ele crescer.'",
+   "cena": {
+    "imagem": "nico/mentor-cofrinho",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "cresce no silêncio"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Pop.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Um mês depois, o vô te dá uma lata nova, vazia. 'Pra quem vier depois de você.' Você sorri e põe dentro a primeira moeda. A lata brilha de leve, como se já soubesse.",
+   "cena": {
+    "imagem": "nico/cofre-ouro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "a primeira moeda"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_1.mp3",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No mundo real, nenhum cofre rende dez por cento ao dia. Mas o princípio é verdadeiro: juros compostos, tempo e constância. Quem guarda um pouco todo mês e não mexe vê o dinheiro trabalhar.",
+   "cena": {
+    "imagem": "nico/arvore-celular",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "juros compostos"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Um exemplo de verdade: duzentos reais por mês, durante vinte anos, a um por cento ao mês, viram perto de cento e noventa e oito mil reais. Você colocou só quarenta e oito mil. O resto foi o tempo.",
+   "cena": {
+    "imagem": "nico/grafico-festa",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "quarenta e oito mil"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E o contrário também vale: dívida no cartão ou no cheque especial cresce do mesmo jeito, só que contra você. Guardar cedo e fugir de juros altos é o começo de qualquer plano de dinheiro.",
+   "cena": {
+    "imagem": "nico/divida-monstro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "fugir de juros altos"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (1).wav",
+     "em": 0.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Valores ilustrativos, nada aqui é recomendação financeira. Agora a pergunta: se você tivesse o cofre do Vô Tonico, aguentava até o dia trinta ou abria no dia vinte e nove? Comenta aqui.",
+   "cena": {
+    "imagem": "nico/grafico-festa",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "dia trinta"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Success Notification .wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Se gostou da história, segue o canal pro próximo E se. E guarda aí: o seu dinheiro cresce no silêncio.",
+   "cena": {
+    "imagem": "nico/cofre-ouro",
+    "fundo": "rua",
+    "palco": []
+   },
+   "destaques": [
+    "no silêncio"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.2,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "youtube_titulo": "E se você tivesse 30 DIAS para juntar R$ 10.000 começando com R$ 0,05?",
+  "descricao": "Você tem cinco centavos no bolso. Em 30 dias, precisa de dez mil reais ou a sua mãe perde a casa. Um cofre mágico rende 10% ao dia, mas cada moeda tirada zera o dia. Entre o remédio da mãe, uma festa-surpresa e a oferta do Seu Brito, o Nico aprende o que os juros compostos fazem a favor e contra você.\n\nCapítulos:\n0:00 O cofre de lata (clímax)\n0:23 Trinta dias antes\n1:10 As três regras do vô\n1:51 Dia 1 ao dia 3\n2:42 Dia 5: o cofre trabalha sozinho\n3:04 Dia 7: a regra do setenta e dois\n3:48 Dia 9: o remédio da mãe\n4:22 Dia 12 ao dia 14: dobrando o turno\n4:55 Dia 15: metade do prazo\n5:27 Dia 18: a oferta do Seu Brito\n6:12 Dia 21: o segredo do vô\n6:42 Dia 24: a curva explode\n7:17 Dia 25: o primo e a promessa\n7:41 Dia 26: o caderno\n7:54 Dia 27: a festa-surpresa\n8:28 Dia 29: o prazo encurta\n8:58 Dia 30: o sol está descendo\n9:31 O pote da mãe\n10:13 Final: o dinheiro cresce no silêncio\n10:45 A lição de verdade e a pergunta\n\nSe você tivesse o cofre do Vô Tonico, aguentava até o dia 30 ou abria no dia 29? Comenta aqui!\n\nValores ilustrativos, não é recomendação financeira.\n\n#educacaofinanceira #jurosCompostos #dinheiro #reservadeemergencia #ese",
+  "tags": [
+   "e se",
+   "e se você",
+   "juros compostos",
+   "educação financeira",
+   "reserva de emergência",
+   "dívida",
+   "guardar dinheiro",
+   "grana com nico",
+   "investimento",
+   "finanças para iniciantes"
+  ]
+ }
+}
