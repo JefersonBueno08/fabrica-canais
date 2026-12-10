@@ -1,0 +1,188 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "tensa",
+ "titulo": "A voz no rio chamou o Juca pelo nome e ele entrou na água 😨🌊",
+ "gancho": "O CANTO DO RIO",
+ "legenda_estilo": "padrao",
+ "fim": {
+  "titulo": "COMENTA AÍ",
+  "sub": "você teria coragem?"
+ },
+ "variante": {
+  "gancho": "dialogo",
+  "genero": "pescaria",
+  "premissa": "iara",
+  "duracao": "30s",
+  "legenda": "padrao",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "textos": {
+  "shorts_titulo": "A voz no rio chamou o Juca pelo nome e ele entrou na água 😨🌊 #shorts",
+  "youtube_titulo": "A voz no rio chamou o Juca pelo nome e ele entrou na água 😨🌊",
+  "tiktok": "A Iara chamou o Juca pelo nome 🌊 #fyp #iara #lendasbrasileiras #folclore",
+  "descricao": "Numa pesca de madrugada, uma voz doce chamou o Juca pelo nome. O Tião e o tio Nazaré precisaram tirar o menino do rio antes que a Iara o levasse. Uma lenda do folclore brasileiro contada como filme.\n\nVocê teria resistido ao canto? Comenta aqui!\n\n#shorts #iara #lendasbrasileiras #folclore",
+  "tags": [
+   "iara",
+   "rio",
+   "pescaria",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "lendas do brasil"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "“Não responde esse canto, Juca!” Mas o menino já estava com os pés dentro do rio.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "pés no rio"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 2.5,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Era madrugada, a gente pescava de canoa. Do meio da água subiu uma voz doce, chamando o nome dele.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "voz doce"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 2.5,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "O tio Nazaré tapou os ouvidos com cera e gritou: “A Iara leva quem responde! Segura ele!”",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.12
+    }
+   },
+   "destaques": [
+    "Iara"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 2.5,
+     "vol": 0.4
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Agarrei a camisa do Juca e bati o remo na água. O canto quebrou, e ela afundou me olhando.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "bati o remo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "De manhã, veio um peixe dourado na rede. O tio devolveu: “Respeito é a moeda dela.” Você teria resistido?",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "peixe dourado"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "voz_paga": true
+}

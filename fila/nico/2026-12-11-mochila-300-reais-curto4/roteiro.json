@@ -1,0 +1,263 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "tensa",
+ "titulo": "Apareceram R$ 300 na minha mochila e ninguém assumiu 😨",
+ "gancho": "MOCHILA DE R$ 300",
+ "legenda_estilo": "pop",
+ "variante": {
+  "gancho": "numero",
+  "genero": "misterio",
+  "premissa": "reserva-da-mae",
+  "duracao": "30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "emocionante"
+ },
+ "textos": {
+  "shorts_titulo": "Apareceram R$ 300 na minha mochila e ninguém assumiu 😨 #shorts",
+  "youtube_titulo": "Apareceram R$ 300 na minha mochila e ninguém assumiu 😨",
+  "tiktok": "Apareceram R$ 300 na minha mochila 😨 #fyp #misterio #reserva #educacaofinanceira",
+  "descricao": "Trezentos reais apareceram na mochila do Nico, na escola. O Lucas, o Beto e a professora Marta viraram suspeitos, até um bilhete da mãe explicar tudo: era a reserva de emergência.\n\nQuem guardou por você? Conta aqui!\n\n#shorts #misterio #reserva #educacaofinanceira\n\nValores ilustrativos, não é recomendação financeira.",
+  "tags": [
+   "mistério",
+   "reserva de emergência",
+   "escola",
+   "grana com nico",
+   "educação financeira",
+   "história animada"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Trezentos reais apareceram na minha mochila, e ninguém sabia de quem eram.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "NA MOCHILA",
+      "valor": "R$ 300",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "trezentos reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 2,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 4,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "O Lucas jurou que não foi. O Beto sorriu demais. A professora Marta perguntou: “De onde veio isso?”",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "cruzado"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "de onde veio"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/What.mp3",
+     "em": 1.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quase gastei tudo num videogame. Aí achei um bilhete dobrado no bolso.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "VIDEOGAME",
+      "valor": "R$ 300",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "videogame usado"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Era a letra da minha mãe: “Sua reserva de emergência. Dez reais por semana, desde janeiro.”",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 740,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "reserva de emergência"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 4.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Faltou o turno do meu pai, e aquele dinheiro pagou a luz. Reserva a gente torce pra não usar. Quem guardou por você?",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUZ PAGA",
+      "valor": "R$ 300",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "reserva"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Confirmation Tone.mp3",
+     "em": 6,
+     "vol": 0.3
+    }
+   ]
+  }
+ ],
+ "voz_paga": true
+}

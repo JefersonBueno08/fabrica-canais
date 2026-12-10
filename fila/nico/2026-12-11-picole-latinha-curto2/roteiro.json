@@ -1,0 +1,255 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "calma",
+ "titulo": "O vendedor de picolé da praia tinha 3 quiosques e um segredo 🍦",
+ "gancho": "PAGUE-SE PRIMEIRO",
+ "legenda_estilo": "pop",
+ "variante": {
+  "gancho": "dialogo",
+  "genero": "mentor-misterioso",
+  "premissa": "pague-se-primeiro",
+  "duracao": "30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "calmo"
+ },
+ "textos": {
+  "shorts_titulo": "O vendedor de picolé da praia tinha 3 quiosques e um segredo 🍦 #shorts",
+  "youtube_titulo": "O vendedor de picolé da praia tinha 3 quiosques e um segredo 🍦",
+  "tiktok": "O vendedor de picolé tinha 3 quiosques 🍦 #fyp #praia #dinheiro #educacaofinanceira",
+  "descricao": "O Nico ganhou R$ 20 e queria um boné. Na praia, o Seu Raimundo mostrou uma latinha e uma chave que mudaram a conta. Mentor, praia e uma regra simples de dinheiro.\n\nVocê se paga primeiro? Comenta aqui!\n\n#shorts #praia #dinheiro #educacaofinanceira\n\nValores ilustrativos, não é recomendação financeira.",
+  "tags": [
+   "praia",
+   "mentor",
+   "picolé",
+   "grana com nico",
+   "educação financeira",
+   "história animada"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "“Moleque, o que você faz com o troco?” O vendedor de picolé me encarou.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "o troco"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu tinha vinte reais do meu tio e queria um boné de cinquenta.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "BONÉ",
+      "valor": "R$ 50",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "boné"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O Seu Raimundo abriu o isopor: “Todo picolé que eu vendo, um real vai pra esta latinha primeiro.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pote",
+      "x": 540,
+      "de": 0.1,
+      "ate": 0.5,
+      "rotulo": "LATINHA"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "esta latinha"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele mostrou uma chave: dono de três quiosques! “Por que ainda vende picolé?” “Porque foi assim que comecei.”",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "QUIOSQUES",
+      "valor": "3",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "três quiosques"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Guardei dois reais. Quem se paga primeiro nunca fica sem nada. Você se paga primeiro?",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pote",
+      "x": 540,
+      "de": 0.1,
+      "ate": 0.4,
+      "rotulo": "COFRINHO"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "se paga primeiro"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2713 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "musica": "tensa",
+ "titulo": "E se o Pix e o cartão saíssem do ar por 7 DIAS e você só tivesse R$ 200 em dinheiro?",
+ "gancho": "7 DIAS SEM PIX",
+ "velocidade": 0.95,
+ "formatos": [
+  "16x9"
+ ],
+ "sem_elevenlabs": true,
+ "legenda_estilo": "caixa",
+ "variante": {
+  "gancho": "e-se",
+  "genero": "sobrevivencia",
+  "premissa": "apagao-do-pix",
+  "duracao": "10-11min",
+  "legenda": "caixa",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "thumb": {
+  "ilustracao": "banco-zero",
+  "curta": "7 DIAS SEM PIX",
+  "linhas": [
+   "PIX FORA DO AR",
+   "*R$ 200*",
+   "NA LATA AZUL"
+  ],
+  "selo": "GRANA COM NICO",
+  "arte": "Colorful cartoon illustration of a worried round-headed boy in a green hoodie holding a blue cookie tin with a few banknotes, a dark city street with a broken payment terminal showing no connection, a giant red countdown showing 7 days, neighbors lining up in the background, dramatic blue night and warm window light, no text"
+ },
+ "textos": {
+  "youtube_titulo": "E se o Pix e o cartão saíssem do ar por 7 DIAS e você só tivesse R$ 200 em dinheiro?",
+  "descricao": "Pix e cartão fora do ar por 7 dias, uma lata azul com R$ 200 e um bairro com medo. O Nico, a Dona Márcia, a vó Dalva, o Seu Tadeu, o caminhoneiro Seu Osmar e o rival Valdo numa história sobre reserva de emergência, compra coletiva e preço justo.\n\nCapítulos:\n0:00 Clímax: R$ 3,40 e a lata azul\n0:10 Sete dias antes\n0:36 As três regras\n0:47 A lata azul\n1:09 Dia 1: o pânico\n1:38 O rival, Valdo\n1:59 Dia 1: o primeiro registro\n2:18 Dia 2: o preço sobe\n2:49 A ideia da compra coletiva\n3:12 Dia 2: doze portas\n3:33 Dia 3: a estrada\n3:54 O preço de atacado\n4:17 Dia 3: a divisão\n4:42 Dia 4: o troco do Valdo\n5:36 Dia 5: o remédio da vó\n6:09 A virada do caderno\n6:21 Dia 5: um real de cada um\n6:57 O abraço da vó\n7:09 Dia 6: o estoque escondido\n7:44 A reunião na calçada\n8:17 O pai do Valdo\n8:39 Dia 6: preço justo\n9:03 Dia 7: o último dia\n9:21 Dia 7: festa de rua\n9:34 Às seis em ponto\n9:46 O troco do bairro\n10:10 O abraço do pai\n10:34 O primeiro depósito\n10:45 A lição de verdade\n10:59 Final e pergunta\n\nSe o Pix sumisse por 7 dias, quanto dinheiro vivo você teria em casa? Comenta aqui!\n\nValores ilustrativos, não é recomendação financeira.\n\n#educacaofinanceira #reservadeemergencia #dinheiro #historia #ese",
+  "tags": [
+   "e se",
+   "e se você",
+   "reserva de emergência",
+   "educação financeira",
+   "dinheiro em espécie",
+   "compra coletiva",
+   "grana com nico",
+   "pix",
+   "finanças para iniciantes",
+   "sobrevivência"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Dia sete, seis da tarde. Tenho três reais e quarenta no bolso, uma lata azul vazia, e o bairro inteiro batendo na minha porta. Se eu errar agora, a comida acaba.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "NO BOLSO",
+      "valor": "R$ 3,40",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "três reais e quarenta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.6,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 2.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas pra entender, preciso voltar sete dias. Eu sou o Nico. E esta é a semana em que o Pix e o cartão saíram do ar.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SEM PIX",
+      "valor": "7 DIAS",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "sete dias"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Segunda de manhã, a padaria do Seu Tadeu estava lotada. Ninguém conseguia pagar nada. A maquininha só piscava: sem conexão.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "aponta"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "sem conexão"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.2,
+     "vol": 0.4
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No rádio, o locutor leu o aviso: “Pane nacional nos sistemas de pagamento. Pix, cartão e transferência fora do ar por sete dias.” Sete dias. A cidade parou pra ouvir.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PIX E CARTÃO",
+      "valor": "FORA DO AR",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     },
+     {
+      "el": "mae",
+      "x": 760,
+      "pose": "surpreso"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "sete dias"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Hits - impacts/Impact 02.mp3",
+     "em": 0.1,
+     "vol": 0.4
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 1,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Regra um: nada de Pix nem cartão. Regra dois: só vale dinheiro vivo, e quase ninguém tinha. Regra três: o que a gente tinha em casa precisava durar a semana inteira.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "REGRAS",
+      "valor": "3",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "dinheiro vivo"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe, a Dona Márcia, foi até o armário e puxou uma lata azul de bolacha. “Isso aqui é a nossa reserva, Nico. Duzentos reais, guardados desde o ano passado.”",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "pote",
+      "x": 540,
+      "de": 0.8,
+      "ate": 0.9,
+      "rotulo": "LATA AZUL"
+     },
+     {
+      "el": "mae",
+      "x": 760,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "lata azul"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu olhei a lata e fiz a conta: duzentos reais, sete dias, cinco pessoas na casa. Eu, minha mãe, a vó Dalva, a tia Lúcia e o meu primo Thiago. Dava menos de seis reais por pessoa por dia.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "POR PESSOA",
+      "valor": "R$ 5,70",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "seis reais por pessoa"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na hora, o pânico bateu em todo mundo. Na rua, o povo corria pro mercado com o dinheiro que tinha. Em uma hora, o arroz sumiu da prateleira.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "ARROZ",
+      "valor": "ACABOU",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "tia",
+      "x": 760,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "arroz sumiu"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.2,
+     "vol": 0.4
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Seu Tadeu me puxou pro canto da padaria. “Nico, escuta o velho aqui: quem compra com medo, paga o dobro. Compra o que falta, não o que dá vontade. E anota tudo.”",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "aponta"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "paga o dobro"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.6,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ele me deu um caderninho de capa preta. Na primeira página, escrevi: “Dia um. Lata azul, duzentos reais.” Esse caderno passou a mandar na minha vida.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "CADERNO",
+      "valor": "DIA 1",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "caderno"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.9,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "À tarde, apareceu o Valdo, um garoto de dezesseis anos, sobrinho do dono do atacado. Ele montou uma banquinha na calçada: “Arroz, feijão e óleo! Só dinheiro, e só hoje!”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "aponta"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "cruzado"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "ARROZ 5 KG",
+      "valor": "R$ 60",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "só hoje"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Sessenta reais num pacote de arroz que custava vinte e cinco. Eu falei: “Isso é abuso!” Ele só deu risada: “Sem Pix, quem manda sou eu. Compra ou passa fome.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "cruzado"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "sem Pix"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.2,
+     "vol": 0.4
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Voltei pra casa sem comprar nada dele. Anotei no caderno: “Dia um: gastei doze reais com pão e ovo. Sobram cento e oitenta e oito.”",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SOBRAM",
+      "valor": "R$ 188",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "mae",
+      "x": 760,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "cento e oitenta e oito"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "À noite, a vó Dalva sussurrou na minha cama: “Nico, o remédio de pressão acaba na quinta.” Eu olhei o caderno de novo. Era a primeira conta que eu não sabia resolver.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 760,
+      "pose": "triste"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "remédio de pressão"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.22
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia dois. O preço do gás subiu pra cento e vinte reais, quase o dobro. A fila na padaria dava a volta no quarteirão, e a gente só tinha o que estava na lata.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "GÁS",
+      "valor": "R$ 120",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "cento e vinte reais"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.2,
+     "vol": 0.4
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Valdo passou de bicicleta, assobiando. “E aí, Nico? Fome é um ótimo vendedor.” Eu fechei o punho, mas lembrei do Seu Tadeu: quem compra com raiva também paga caro.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "cruzado"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "cruzado"
+     }
+    ]
+   },
+   "destaques": [
+    "fome é um ótimo vendedor"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.6,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Foi quando eu vi a Dona Cleide, nossa vizinha, tentando trocar uma aliança de ouro por dois pacotes de macarrão. Ela chorava. Ninguém ia ajudar ela sozinho.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 760,
+      "pose": "triste"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "aliança de ouro"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.22
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Aí veio a ideia. Se uma pessoa sozinha paga o preço da banquinha, mas um bairro inteiro compra junto, o preço muda. Eu precisava de um caminhão de verdade, longe do Valdo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa!"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "COMPRA",
+      "valor": "JUNTOS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "um bairro inteiro"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Corri pro Seu Tadeu. “Tem um caminhoneiro, o Seu Osmar, parado na rodovia com arroz e feijão. Ele não consegue vender, o posto não aceita Pix. Vai lá, mas leva dinheiro vivo de muita gente.”",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "aponta"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "Seu Osmar"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.6,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu bati em doze portas naquela noite. Pedi dez reais de cada família e anotei o nome de cada um no caderno. Um por um, o povo foi abrindo a carteira.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "12 FAMÍLIAS",
+      "valor": "R$ 120",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "tia",
+      "x": 760,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "doze portas"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe foi comigo até a porta da Dona Cleide. A aliança ficou com ela. “Fica com a aliança, dona. A senhora entra na compra com o que tiver depois.” E ela me abraçou.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 760,
+      "pose": "feliz"
+     },
+     {
+      "el": "tia",
+      "x": 540,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "fica com a aliança"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia três. Cinco da manhã. Eu, o Thiago e o Seu Tadeu pegamos a estrada de bicicleta, com cento e vinte reais enrolados numa meia. O sol nem tinha nascido.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 3",
+      "valor": "5H DA MANHÃ",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "cento e vinte reais"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Seu Osmar estava sentado na boleia, com a cara de quem não vendia nada há dois dias. “Quanto vocês têm?” “Cento e vinte reais.” Ele pensou, coçou a barba e sorriu.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "pensa"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "cento e vinte reais"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.6,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Arroz a quinze o pacote, feijão a nove, óleo a oito. Compra em volume, eu faço preço de atacado.” Em vez de pagar sessenta num pacote de arroz, a gente pagou quinze. Quatro vezes menos.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "ARROZ 5 KG",
+      "valor": "R$ 15",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "quinze o pacote"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Voltamos pedalando com sacos pendurados no guidão. Quando o bairro viu a gente chegando, ouvi um grito: “O Nico trouxe comida!” Foi a primeira vez que eu ouvi o meu nome daquele jeito.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora!"
+     },
+     {
+      "el": "tia",
+      "x": 760,
+      "pose": "comemora"
+     },
+     {
+      "el": "lucas",
+      "x": 340,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "O Nico trouxe comida"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dividimos tudo na calçada, com o caderno aberto. Cada família levou o que tinha pago, nada mais, nada menos. No fim, sobraram doze reais, que ficaram guardados no caderno pro próximo pedido.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SOBRARAM",
+      "valor": "R$ 12",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "mae",
+      "x": 760,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "doze reais"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Anotei no caderno: “Dia três. O bairro comprou junto. Lata azul, cento e oitenta e oito.” Eu não tinha gastado quase nada da reserva da minha mãe, e a casa tinha comida pra uma semana.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LATA AZUL",
+      "valor": "R$ 188",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "lata azul"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas o Valdo não gostou nada disso. Ele ficou dois dias com a banquinha vazia e o bairro inteiro olhando torto pra ele. Eu devia ter percebido que ele não ia aceitar perder.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "cruzado"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "não ia aceitar perder"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.22
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia quatro começou com conta: minha mãe pagou cento e vinte reais de gás e mais trinta e nove na feira. Na lata azul sobraram vinte e nove reais. E aí bateram na porta, e era ele.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LATA AZUL",
+      "valor": "R$ 29",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "vinte e nove reais"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Hits - impacts/Impact 02.mp3",
+     "em": 0.1,
+     "vol": 0.4
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 1,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Nico, a gente se acertou mal. Vende o caderno pra mim. Pago cento e cinquenta reais agora.” Eu entendi na hora: ele não queria o caderno, queria a lista do bairro. Quem controla a lista controla o preço.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa!"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "CADERNO",
+      "valor": "R$ 150",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "a lista do bairro"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.22
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe apareceu atrás de mim e disse baixinho: “Filho, o caderno não está à venda.” Eu repeti pro Valdo, com a voz firme: “Não vendo. O caderno é do bairro.”",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 760,
+      "pose": "cruzado"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "Não vendo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.45
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ele saiu batendo o pé e jurou: “Daqui a dois dias o bairro vai implorar pelo meu estoque.” Eu achei que fosse bravata. Não era.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "cruzado"
+     }
+    ]
+   },
+   "destaques": [
+    "implorar pelo meu estoque"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.22
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quinta de manhã, a vó Dalva acordou tonta, pálida, segurando a cabeça. O remédio de pressão tinha acabado de verdade. A farmácia só aceitava dinheiro vivo, e custava quarenta e dois reais.",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 760,
+      "pose": "triste"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "REMÉDIO",
+      "valor": "R$ 42",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "quarenta e dois reais"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.2,
+     "vol": 0.4
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu abri o caderno com as mãos tremendo. Na lata, só vinte e nove reais. O remédio custava quarenta e dois, e ainda faltavam três dias de comida. Faltavam treze reais.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FALTAM",
+      "valor": "R$ 13",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "faltavam treze"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na farmácia, o dono, o Seu Honório, balançou a cabeça. “Sem dinheiro, sem remédio, rapaz. Eu não posso fazer caridade, a distribuidora também não me vende fiado.”",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "cruzado"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "sem remédio"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.2,
+     "vol": 0.4
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi aí que eu vi o caderno de capa preta de outro jeito. Eu tinha nome, valor e data de doze famílias. Se eu tinha confiança deles pra pedir dez reais, tinha pra pedir um favor.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "pensa!"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "CADERNO",
+      "valor": "12 NOMES",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "nome, valor e data"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Corri casa por casa de novo. Dessa vez eu não pedi dez reais. Pedi um real de cada um. “É pro remédio da vó Dalva.” Em vinte minutos, tinha quinze reais em moedas amassadas.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "MOEDAS",
+      "valor": "R$ 15",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "tia",
+      "x": 760,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "um real de cada um"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A Dona Cleide, a da aliança, foi a última. Ela me entregou uma nota de cinco, dobrada em quatro. “Eu não sei se sirvo pra alguma coisa, Nico.” “Serve, dona. Hoje a senhora comprou o remédio da minha vó.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 760,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "comprou o remédio da minha vó"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Na farmácia, coloquei sobre o balcão: vinte e nove reais da lata mais quinze em moedas. O Seu Honório contou as moedas devagar, uma por uma, e sorriu. “Aqui tem mais que dinheiro, garoto.”",
+   "cena": {
+    "fundo": "hospital",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "REMÉDIO",
+      "valor": "COMPRADO",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "mais que dinheiro"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A vó Dalva tomou o comprimido sentada na cama, com a cor voltando devagar no rosto. “Quem faz um bairro, Nico, não fica sozinho nunca.” Eu escondi o rosto pra ela não me ver chorar.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "vo",
+      "x": 760,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "um bairro"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia seis. Quando eu abri a janela, vi um caminhão estranho parando atrás do galpão do Valdo. Homens descarregando sacos e mais sacos, numa hora em que ninguém devia estar na rua.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "GALPÃO",
+      "valor": "NO ESCURO",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "caminhão estranho"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.22
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu e o Lucas nos arrastamos até a janelinha do galpão e espiamos. Duzentos sacos de arroz, cem caixas de óleo e um monte de gás, tudo trancado. O Valdo estava segurando o estoque pra vender mais caro.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "surpreso"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "ESTOQUE",
+      "valor": "200 SACOS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "duzentos sacos"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.45
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Ele está esperando o desespero subir”, o Seu Tadeu disse quando eu contei. “Isso tem nome, Nico: acumular pra especular. Quem faz isso no escuro, perde no claro.”",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "aponta"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "acumular pra especular"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.6,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu não queria brigar com o Valdo. Queria resolver. Chamei o bairro inteiro pra uma reunião na calçada do galpão, à tarde, com o caderno aberto na mão e doze famílias atrás de mim.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "aponta!"
+     },
+     {
+      "el": "tia",
+      "x": 760,
+      "pose": "aponta"
+     },
+     {
+      "el": "lucas",
+      "x": 340,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "reunião"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Valdo apareceu na porta do galpão, vermelho. “Isso aqui é propriedade privada!” Eu respondi, firme: “E o preço é do bairro que vai comprar, ou não compra. A gente tem o Seu Osmar.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "cruzado"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "propriedade privada"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.45
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Foi quando o pai dele, o Seu Hélio, dono do atacado, chegou em um carro velho. Olhou o estoque, olhou o filho, olhou o bairro inteiro. O silêncio foi enorme.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "surpreso"
+     },
+     {
+      "el": "lucas",
+      "x": 340,
+      "pose": "triste"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "Seu Hélio"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.22
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“Valdo, eu te mandei guardar mercadoria, não esconder comida de vizinho”, ele disse devagar. “Abre esse portão. Preço de custo, só dinheiro, até o último saco.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "cruzado"
+     },
+     {
+      "el": "lucas",
+      "x": 340,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "preço de custo"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.3,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O Valdo olhou pro chão. Não falou nada. Só abriu o portão. Eu esperei ele brigar, gritar, qualquer coisa. Mas o que eu vi foi um menino que tinha errado e estava com vergonha.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 540,
+      "pose": "triste"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "um menino que tinha errado"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A fila andou a tarde inteira. Arroz a dezoito, feijão a dez, gás a setenta. Ninguém foi enganado. Eu fiquei com o caderno, anotando cada venda, sem ganhar um centavo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "ARROZ 5 KG",
+      "valor": "R$ 18",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "tia",
+      "x": 760,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "arroz a dezoito"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Perto da noite, o Valdo veio sentar do meu lado. “Eu achei que dinheiro mandava em tudo.” “Manda”, eu falei. “Mas só em quem está sozinho.” Ele pegou um saco e carregou pra casa da Dona Cleide, sem dizer nada.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "lucas",
+      "x": 760,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "só em quem está sozinho"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Último dia, dia sete. De manhã, abri a lata azul: vazia, só uma moeda rolando no fundo. Fiquei olhando pra minha mãe. “A gente falhou?”",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "pote",
+      "x": 540,
+      "de": 0.05,
+      "ate": 0.0,
+      "rotulo": "LATA AZUL"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "mae",
+      "x": 760,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "vazia"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“Não, filho”, ela respondeu, passando a mão na tampa. “Reserva existe pra isso: ela esvaziou, e a nossa casa não passou fome. Agora a gente repõe.”",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 760,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "repõe"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "À tarde, a vizinhança fez uma festa de rua, com panela, bandeirinha e música no rádio. Teve até o Valdo carregando mesa. Dona Cleide ainda ofereceu a aliança de volta pro bairro como homenagem. Eu neguei.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "tia",
+      "x": 760,
+      "pose": "comemora"
+     },
+     {
+      "el": "lucas",
+      "x": 340,
+      "pose": "comemora"
+     },
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "festa de rua"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Foi quando, às seis em ponto, a luz da maquininha do Seu Tadeu voltou a piscar. “Conectado”, apareceu na tela. Meu celular vibrou de uma vez só: sete dias de notificações do banco.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PIX",
+      "valor": "VOLTOU",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "comemora"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "Conectado"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu fui até a porta de casa, e o bairro inteiro estava me esperando. Só que, ao contrário do começo, ninguém estava com medo. Estavam todos com uma moeda na mão, formando fila: “Pra reserva nova do bairro.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "RESERVA NOVA",
+      "valor": "12 MOEDAS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "tia",
+      "x": 760,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "uma moeda na mão"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A lata tinha dado tudo o que tinha. No meu bolso, só ficaram os três reais e quarenta que sobraram do troco da compra coletiva, os mesmos que eu mostrei no começo.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "NO BOLSO",
+      "valor": "R$ 3,40",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "três reais e quarenta"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Meu pai chegou de viagem na mesma hora, com a mochila nas costas. Parou na porta, me viu com o caderno na mão e a lata azul na mesa. Não precisou de explicação nenhuma.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "mae",
+      "x": 540,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "meu pai chegou"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“A minha reserva de verdade foi você”, ele falou me abraçando. Eu só consegui rir. Eu tinha treze anos e tinha acabado de descobrir que dinheiro bom não é o que você gasta rápido, é o que você segura no tempo certo.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "reserva de verdade"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Pra fechar a semana, coloquei os três reais e quarenta dentro da lata azul, junto das doze moedas do bairro. Quinze reais e quarenta: o primeiro depósito da reserva nova.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "pote",
+      "x": 540,
+      "de": 0.05,
+      "ate": 0.2,
+      "rotulo": "LATA AZUL"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "primeiro depósito"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A lição de verdade é uma só: reserva de emergência é ter dinheiro fácil de usar quando o sistema falha e a vida não espera. Muitos especialistas sugerem de três a seis meses de gastos. Comece pequeno, mas comece.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "RESERVA",
+      "valor": "3 A 6 MESES",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "reserva de emergência"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "E o caderno de capa preta virou o Caderno do Bairro, que o Seu Tadeu guarda até hoje. Quando alguém precisa comprar junto, ele abre na primeira página e lê em voz alta: “Dia um. Lata azul, duzentos reais.”",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "pai",
+      "x": 760,
+      "pose": "feliz"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "CADERNO",
+      "valor": "DIA 1",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "Caderno do Bairro"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.9,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 2.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E você? Se o Pix e o cartão sumissem por sete dias, quanto você tem em dinheiro vivo agora? E quem do seu bairro você chamaria pra comprar junto? Comenta aqui, eu leio todos. Valeu por ficar até o fim!",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "comemora!"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "E VOCÊ?",
+      "valor": "SETE DIAS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 80
+     }
+    ]
+   },
+   "destaques": [
+    "quanto você tem"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  }
+ ]
+}

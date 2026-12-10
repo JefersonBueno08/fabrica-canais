@@ -1,0 +1,1484 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "musica": "tensa",
+ "titulo": "Meu tio incendiou o pasto na noite em que o Boitatá acordou 🔥🐍",
+ "gancho": "BOITATÁ ACORDOU",
+ "velocidade": 0.9,
+ "formatos": [
+  "16x9"
+ ],
+ "pausa": 0.55,
+ "sem_elevenlabs": true,
+ "legenda_estilo": "quadrinho",
+ "fim": {
+  "titulo": "SEU FÓSFORO?",
+  "sub": "você acenderia?"
+ },
+ "variante": {
+  "gancho": "cena-de-acao",
+  "genero": "lenda-folclore",
+  "premissa": "boitata-fazenda-seca",
+  "duracao": "10-11min",
+  "legenda": "quadrinho",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "thumb": {
+  "cena": "tiaoThumb",
+  "o": {},
+  "ilustracao": "floresta-lua",
+  "curta": "BOITATÁ ACORDOU",
+  "linhas": [
+   "UMA CAIXINHA DE FÓSFORO",
+   "*BOITATÁ ACORDOU*",
+   "ATÉ O AMANHECER"
+  ],
+  "selo": "LENDAS DO BRASIL",
+  "arte": "Colorful cartoon illustration of a small round-headed boy with a big hat holding a lantern in a burning dry pasture at night, a giant serpent made of fire with huge glowing eyes rising behind a wire fence, a tiny yellow matchbox with a horse drawing in the foreground, a small cow and a little girl in the distance, deep orange and dark blue, no text"
+ },
+ "textos": {
+  "youtube_titulo": "Meu tio incendiou o pasto na noite em que o Boitatá acordou 🔥🐍",
+  "descricao": "Quatro meses de seca, um fósforo e uma cobra de fogo que não esquece. O Tião, o tio Gaspar, o vô e a pequena Cida numa noite até o amanhecer para pagar a dívida com a terra. Uma lenda do folclore brasileiro contada como filme.\n\nCapítulos:\n0:00 Clímax: dois olhos no fogo\n0:11 A noite do fósforo\n0:18 Doze horas antes\n0:30 O tio Gaspar\n0:58 O aviso do vô\n1:11 A lenda do Boitatá\n1:24 As regras do Boitatá\n1:53 A prima Cida\n2:21 Seis da tarde: o primeiro fósforo\n3:00 Oito da noite: algo no fogo\n3:55 Dez da noite: ele quer o tio\n4:50 A cobrança\n5:30 O trato até o amanhecer\n5:58 Faltam sete horas\n6:13 Meia-noite: a fila de baldes\n6:46 Uma da manhã: a represa seca\n7:14 Duas da manhã: o resgate da Mimosa\n8:00 A cortina de fogo\n8:43 Três da manhã: a ideia da raiz\n9:13 Quatro e meia: a cantiga\n9:45 A promessa do tio\n9:58 Cinco e quinze: a caixinha derrete\n10:27 Cinco e quarenta: a chuva\n10:58 As primeiras mudas\n11:13 Meses depois\n11:46 O aviso que ninguém escutou\n12:16 Final e pergunta\n\nSe você fosse o Gaspar, teria acendido o fósforo ou ouvido o vô? Comenta aqui!\n\n#lendasbrasileiras #boitata #folclore #historia #ese",
+  "tags": [
+   "boitatá",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "lendas do brasil",
+   "cobra de fogo",
+   "queimada",
+   "história",
+   "terror",
+   "fazenda"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Fogo até onde a vista alcança. A cerca de arame derretendo, o gado correndo e, no meio da fumaça, dois olhos enormes, vermelhos como lampiões, vindo na minha direção.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "dois olhos enormes"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu sou o Tião. E vou te contar a noite em que o meu tio acendeu um fósforo e acordou o Boitatá.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "o Boitatá"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.22
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Doze horas antes, a fazenda do meu tio Gaspar parecia um deserto amarelo. Quatro meses sem chuva. O capim seco estalava debaixo do pé e a represa tinha virado uma poça de barro.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "Quatro meses sem chuva"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Meu tio era um homem de cara fechada e mãos grandes. “Capim seco pega fogo rápido”, ele disse no almoço, batendo uma caixinha de fósforo na mesa. “Eu queimo o pasto hoje e na primeira chuva nasce capim novo.”",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "caixinha de fósforo"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.22
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A caixinha de fósforo era amarela, gasta, com um desenho de cavalo na tampa. Ele a carregava no bolso da camisa desde que meu primo nasceu. Eu ainda ia ver aquela caixinha muitas vezes naquele dia.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "caixinha"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.6,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O meu avô largou a colher. “Gaspar, fogo em campo seco acorda o Boitatá. Quem acende sem pedir licença da terra, ele persegue até o fim.” Meu tio riu: “Lenda de gente velha, pai.”",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Boitatá"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.45
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu tinha doze anos, e já tinha ouvido a história cem vezes. O Boitatá é a cobra de fogo, com olhos grandes como tochas. Ela guarda os campos e as matas, e castiga quem queima sem respeito.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "cobra de fogo"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.22
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O vô me chamou no terreiro e contou as regras. Primeira: não olhe nos olhos dele, porque quem olha fica cego de medo. Segunda: ele só procura quem acendeu o fogo. Terceira: só para quando o fogo morre e a terra é paga de volta.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "as regras"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.8,
+     "vol": 0.2
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“E como a terra é paga, vô?” “Plantando, Tião. Uma árvore pra cada pedaço que queimou. E ninguém planta com raiva, tem que ser com respeito.” Eu guardei aquilo como quem guarda um segredo.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Plantando"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Na minha casa dessa fazenda, eu dividia o quarto com a minha prima Cida, de sete anos, que tinha medo de escuro e dormia agarrada num cobertor de retalhos. Ela era a pessoa mais importante pra mim.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "Cida"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "“Tião, o tio vai queimar o pasto?” “Vai, mas não precisa ter medo.” “Eu tenho. A vaquinha Mimosa tá lá no fundo, perto do capim alto. Ela não sabe correr.” Eu prometi que a gente ia tirar ela de lá.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "Mimosa"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.6,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Seis da tarde. O sol caiu vermelho atrás do morro, e o vento virou pro lado da mata. O meu avô olhou pro céu e falou baixinho: “Esse vento não presta.” Mas o meu tio já tinha decidido.",
+   "cena": {
+    "tipo": "telhado"
+   },
+   "destaques": [
+    "o vento virou"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele riscou o fósforo. A chama pequena tremeu na mão dele, ele encostou no capim seco e foi como se a terra tivesse prendido a respiração. Por um segundo, nada. Depois, o fogo correu.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "Ele riscou o fósforo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.6,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 2.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi bonito e foi horrível ao mesmo tempo. Uma linha laranja se abriu no pasto, subiu a cerca, lambeu o curral. Meu tio cruzou os braços, orgulhoso. “Viu, pai? Controlado.” Meu avô só apertou o chapéu.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Controlado"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Oito da noite. O fogo já tinha comido metade do pasto, e o vento começou a jogar fagulha na direção da mata. Quando eu olhei a fumaça, vi uma coisa se mexendo. Comprida, brilhante, serpenteando por dentro do fogo.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "serpenteando"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.22
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Não era fogo. Tinha olhos. Dois olhos redondos, enormes, que brilhavam sem piscar. Meu estômago gelou. Lembrei da primeira regra e abaixei a cabeça na hora, sem olhar de frente.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "Tinha olhos"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0,
+     "vol": 0.45
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Vô!”, eu gritei. “Tá aqui!” Meu avô veio correndo, com o terço na mão. Quando viu a cobra de fogo cruzando o pasto, ficou pálido. “Ele acordou. Gaspar, apaga isso, pelo amor de Deus.”",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Ele acordou"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Hits - impacts/Impact 02.mp3",
+     "em": 0.1,
+     "vol": 0.4
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 1,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O Gaspar tentou rir de novo, mas a voz falhou. Ele pegou um balde, um pano molhado, qualquer coisa. Só que o vento mudou, e o fogo pulou a cerca. Meu tio olhou a caixinha de fósforo na mão e ficou sem cor.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "a caixinha"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.3,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dez da noite. A cobra de fogo contornou a casa, devagar, como quem procura. Eu espiava pela fresta da janela. Meu tio estava sentado no chão da sala, de cabeça baixa. “Ele quer a mim, Tião. Eu sinto.”",
+   "cena": {
+    "tipo": "camaCima"
+   },
+   "destaques": [
+    "Ele quer a mim"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Boitatá parou diante da porta. O ar ficou quente demais. Dava pra ouvir a respiração dele, um assobio fundo, igual vento passando num buraco de pedra. A Cida acordou e me abraçou com força. “Tião, o que é isso?”",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "um assobio fundo"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 1.5,
+     "vol": 0.45
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“Fica quieta e fecha o olho”, eu sussurrei. “Não olha pra ele, tá bom?” “Tá.” A mão dela tremia na minha. Foi a primeira vez que eu tive medo de verdade por outra pessoa, e não por mim.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "Fica quieta"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0.8,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Lá fora, uma voz rouca, que não era de gente, sacudiu a casa inteira. Não era palavra, era som. Mas eu entendi: ele pedia o dono do fósforo. E o meu tio se levantou, o rosto banhado de suor.",
+   "cena": {
+    "tipo": "ouvido"
+   },
+   "destaques": [
+    "o dono do fósforo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Eu vou lá”, ele disse. “Se eu for, ele me leva e deixa vocês em paz.” Meu avô segurou o braço dele. “Ele não leva pra morrer, Gaspar. Ele leva pra cobrar. A pergunta é se você sabe pagar.”",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "sabe pagar"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.8,
+     "vol": 0.2
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Meu tio saiu na varanda com as mãos erguidas. O Boitatá enrolou o corpo de fogo em volta da casa e ergueu a cabeça. A varanda inteira ficou da cor do sol. Eu vi tudo da fresta, sem olhar nos olhos.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Meu tio saiu"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.6,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 2.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“Eu não queria fazer mal”, o Gaspar disse, com a voz quebrada. A cobra se aproximou. O calor era tão forte que as telhas de barro estalaram. Ele caiu de joelhos. “Eu só queria capim novo.”",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "capim novo"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.22
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O vô foi até o lado dele e falou mais alto que o fogo: “Grande guardião, esse homem errou, mas o filho dele aprendeu. Dá o tempo até o amanhecer e a terra é paga. Eu garanto com a minha palavra.”",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Dá o tempo até o amanhecer"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O silêncio foi enorme. O Boitatá baixou a cabeça uma vez. Um estalo de brasa, e a cobra recuou. Dava pra ouvir os grilos de volta. Meu avô virou pra mim, com os olhos cheios d’água. “Pronto. O trato tá feito.”",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "sorrindo"
+    }
+   },
+   "destaques": [
+    "O trato tá feito"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.5,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Até o amanhecer, Gaspar”, ele disse. “Duas coisas: apagar todo o fogo que sobrou e plantar uma muda no lugar do que queimou. Mas fogo apagado com ódio volta. Tem que ser com respeito.” Faltavam sete horas.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "Duas coisas"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Meia-noite. A gente carregou baldes da única poça que sobrou na represa. Tio Gaspar, vô e eu em fila. Cada balde era um passo, cada passo uma queimadura nas mãos. E o fogo parecia crescer mais rápido do que a gente apagava.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "Meia-noite"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A Cida apareceu com uma panela velha. “Eu também ajudo!”, ela disse, enchendo e derramando metade pelo caminho. Meu tio quase brigou, mas parou. Olhou pra ela, olhou pro balde, e pela primeira vez na vida, abaixou a cabeça e disse: “Obrigado, pequena.”",
+   "cena": {
+    "tipo": "mae"
+   },
+   "destaques": [
+    "Obrigado, pequena"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Uma da manhã. A represa secou. A gente tinha apagado só um terço. O vô tossia com a fumaça. Meu tio olhou a terra preta e falou a coisa mais honesta que ele já tinha dito: “Eu não sei se dá tempo.”",
+   "cena": {
+    "tipo": "forro"
+   },
+   "destaques": [
+    "Eu não sei se dá tempo"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.3,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Foi quando eu lembrei da Mimosa. A vaquinha. Eu tinha prometido tirar ela do fundo do pasto, e o fogo caminhava exatamente pra lá. “Cida, fica com o vô!” Eu peguei uma lanterna e corri sozinho pro escuro.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "determinado",
+     "lanterna": true
+    }
+   },
+   "destaques": [
+    "a Mimosa"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0.6,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Duas da manhã. O fogo fazia um corredor laranja dos dois lados. Eu corria com o pano molhado no rosto, os olhos ardendo. De longe, eu ouvi o mugido fraquinho da Mimosa, presa numa cerca de arame. Faltava pouco.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "mugido"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quando cheguei perto, o fogo fechou a passagem. Uma parede de chamas, alta como duas casas. Eu fiquei parado, sem ter pra onde ir. E de dentro da parede, bem devagar, os dois olhos grandes se abriram. Eu esqueci a regra e olhei.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "os dois olhos"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 1.5,
+     "vol": 0.45
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi estranho. Não senti medo, senti um peso enorme, como se a terra inteira estivesse me olhando. Nos olhos dele eu vi o pasto, a mata antiga, os bichos pequenos que morreram naquela noite. Era tristeza, não raiva.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "tristeza"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Eu só quero a Mimosa”, eu falei com a voz fina. “E quero consertar o que o meu tio fez. Me ensina como.” A cobra de fogo fechou os olhos devagar, e a parede de chamas se abriu como uma cortina, só um pouco, só o suficiente.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "Me ensina como"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Atravessei correndo, cortei o arame com a tesoura que levava no bolso e puxei a Mimosa pela corda. Ela era maior do que eu e pesava uma tonelada, mas veio. A cada passo, o fogo se abria e fechava atrás da gente.",
+   "cena": {
+    "tipo": "tesoura"
+   },
+   "destaques": [
+    "a Mimosa"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.5,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Voltei pro terreiro com os pés queimados, a camisa preta de fuligem e a vaca me seguindo feito cachorro. A Cida pulou no meu pescoço. Meu tio ficou olhando, com a boca aberta, sem uma palavra.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "os pés queimados"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Três da manhã. Faltavam três horas pro amanhecer. O fogo tinha diminuído, mas ainda lambia o capim alto do lado da mata. O vô disse: “Não dá pra apagar com balde. Só tem uma coisa que segura fogo: terra molhada e raiz.”",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "Três da manhã"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Clock.mp3",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A gente abriu valetas. Fizemos aceiro, uma faixa limpa de terra, ao redor da mata. Meu tio cavava com raiva, depois sem raiva, depois com uma calma estranha. Quando amanheceu o céu, ele nem sentia mais as mãos.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "aceiro"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0.8,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Quatro e meia. A Cida, de olhos fechados, cantarolava uma cantiga de ninar pra Mimosa. E quando ela cantou, uma coisa estranha aconteceu: o vento parou. Um silêncio total. Os dois olhos grandes apareceram de novo, mas dessa vez, parados, só olhando.",
+   "cena": {
+    "tipo": "sentada"
+   },
+   "destaques": [
+    "cantiga de ninar"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu entendi: o Boitatá não queria destruir, queria ver. Ver se alguém ia pagar a terra de volta, ou se ia correr. Meu tio ficou de pé, com a caixinha de fósforo na mão, e a atirou no fogo que sobrava.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "ver"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Hits - impacts/Impact 02.mp3",
+     "em": 0.1,
+     "vol": 0.4
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 1,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Eu acendi esse fogo sem pedir licença da terra”, ele disse, em voz alta. “Hoje eu peço. Não vou queimar mais um palmo de pasto enquanto eu viver. E planto duas mudas pra cada uma que perdi.”",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Hoje eu peço"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A caixinha de fósforo derreteu nas brasas, o cavalinho da tampa sumindo devagar. A cobra de fogo ergueu a cabeça, soltou um assobio comprido, e o céu inteiro ficou alaranjado. Eu fechei os olhos, como a regra mandava.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "A caixinha de fósforo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Quando abri de novo, o Boitatá estava indo embora. Cada passo dele deixava um rastro de brasa que se apagava devagar. No lugar onde ele passou, a terra ficou escura e úmida, cheirando a mato molhado.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "indo embora"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Cinco e quarenta. O sol começou a pintar a borda do morro. E com ele, um barulho que eu não ouvia há quatro meses. Um trovão distante. A primeira gota caiu no meu nariz. Depois, no chapéu do vô. Depois, no rosto do meu tio.",
+   "cena": {
+    "tipo": "telhado"
+   },
+   "destaques": [
+    "A primeira gota"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Choveu a manhã inteira. Choveu como se o céu tivesse guardado quatro meses de água só pra aquele momento. O fogo apagou inteiro, sem deixar uma brasa. O meu avô sentou no degrau da varanda e chorou baixinho, de alívio.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Choveu"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A gente plantou as primeiras mudas ainda com a terra mole. Meu tio, de joelhos na lama, fez questão de enterrar a primeira ele mesmo. A Cida regou, a Mimosa pastou do lado, e o vô benzeu cada uma com a mão enrugada.",
+   "cena": {
+    "tipo": "arvore"
+   },
+   "destaques": [
+    "as primeiras mudas"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0.5,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Passaram os meses. O pasto queimado virou um mosaico de verde. Meu tio plantou cento e vinte mudas, ipê, jatobá, aroeira. Ele nunca mais acendeu um fósforo no campo. Aprendeu a fazer aceiro, a esperar a chuva, a perguntar pra terra antes.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "cento e vinte mudas"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Paper Page Flip.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Numa tarde, a Cida apareceu com uma caixinha de fósforo nova, pintada à mão. Era um cofre improvisado, onde ela guardava sementes. “Pro tio plantar”, ela explicou. Ele pegou a caixa, sentou na varanda e abraçou ela por um bom tempo.",
+   "cena": {
+    "tipo": "mesa"
+   },
+   "destaques": [
+    "sementes"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "E eu aprendi que lenda não é mentira de gente velha. Lenda é um jeito de a terra falar quando os homens esquecem de ouvir. O Boitatá nunca foi o vilão da história. Ele foi o aviso que ninguém quis escutar a tempo.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "a terra falar"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Hoje, quando eu passo pelo pasto e vejo um ipê florindo amarelo, eu penso que cada árvore é uma parte do trato. E quando o vento muda de noite, eu sempre olho pro lado do mato, só pra ter certeza de que ele está dormindo.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "sorrindo"
+    }
+   },
+   "destaques": [
+    "um ipê"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Se tiver um velho na sua família que fale de uma regra do campo, escuta. Quase sempre tem uma chuva guardada atrás do aviso. E agora me diz aqui nos comentários: se você fosse o Gaspar, teria acendido o fósforo, ou teria ouvido o vô?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "teria acendido o fósforo"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.5,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  }
+ ]
+}

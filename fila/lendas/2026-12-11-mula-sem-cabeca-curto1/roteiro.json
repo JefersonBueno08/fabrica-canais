@@ -1,0 +1,187 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "tensa",
+ "titulo": "O galope sem cabeça passou e o Dida ficou de pé na estrada 🐴🔥",
+ "gancho": "GALOPE SEM CABEÇA",
+ "legenda_estilo": "padrao",
+ "fim": {
+  "titulo": "COMENTA AÍ",
+  "sub": "você teria coragem?"
+ },
+ "variante": {
+  "gancho": "cena-de-acao",
+  "genero": "encontro-na-estrada",
+  "premissa": "mula-sem-cabeca",
+  "duracao": "30s",
+  "legenda": "padrao",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "textos": {
+  "shorts_titulo": "O galope sem cabeça passou e o Dida ficou de pé na estrada 🐴🔥 #shorts",
+  "youtube_titulo": "O galope sem cabeça passou e o Dida ficou de pé na estrada 🐴🔥",
+  "tiktok": "Mula sem cabeça na estrada 🐴🔥 #fyp #mulasemcabeca #lendasbrasileiras #folclore",
+  "descricao": "O Dida zombou do aviso do vô e saiu na noite de quinta pra sexta. O Tião fez o que o vô ensinou e escapou da Mula sem cabeça. Uma lenda do folclore brasileiro contada como filme.\n\nVocê teria olhado? Comenta aqui!\n\n#shorts #mulasemcabeca #lendasbrasileiras #folclore",
+  "tags": [
+   "mula sem cabeça",
+   "estrada",
+   "terror",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "lendas do brasil"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "O galope sem cabeça passou por cima da cerca, e o Dida ainda estava de pé no meio da estrada.",
+   "cena": {
+    "tipo": "estrada"
+   },
+   "destaques": [
+    "galope"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0.4,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 2,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Era quinta pra sexta. O vô avisou: “Mula sem cabeça não perdoa quem encara.” O Dida riu e saiu.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Mula sem cabeça"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.22
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ouvi a ferradura batendo. Me joguei de bruços, mãos escondidas, olho fechado, como o vô ensinou.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "de bruços"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O Dida levantou a cabeça pra ver. A mula relinchou, e o chapéu dele voou.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "relinchou"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/bonk.mp3",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "De manhã, achei o Dida na porteira, vivo, sem voz e sem uma unha. Quem obedece volta pra casa. Você teria olhado?",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "sem uma unha"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.22
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 4,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}

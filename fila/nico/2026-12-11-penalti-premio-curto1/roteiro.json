@@ -1,0 +1,252 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "tensa",
+ "titulo": "Eu perdi o pênalti e fiquei devendo R$ 500 pro time ⚽",
+ "gancho": "PÊNALTI DE R$ 500",
+ "legenda_estilo": "pop",
+ "variante": {
+  "gancho": "contagem-regressiva",
+  "genero": "esporte-competicao",
+  "premissa": "penalti-premio",
+  "duracao": "30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "textos": {
+  "shorts_titulo": "Eu perdi o pênalti e fiquei devendo R$ 500 pro time ⚽ #shorts",
+  "youtube_titulo": "Eu perdi o pênalti e fiquei devendo R$ 500 pro time ⚽",
+  "tiktok": "Perdi o pênalti e devia R$ 500 pro time ⚽ #fyp #futebol #dinheiro #educacaofinanceira",
+  "descricao": "O Nico era o tesoureiro da vaquinha do time. Gastou o caixa antes do prêmio e o pênalti decidiu tudo. Uma história de campeonato de bairro sobre não contar com dinheiro que ainda não chegou.\n\nVocê gastaria o prêmio antes do jogo? Conta aqui!\n\n#shorts #futebol #dinheiro #educacaofinanceira\n\nValores ilustrativos, não é recomendação financeira.",
+  "tags": [
+   "futebol",
+   "campeonato de bairro",
+   "pênalti",
+   "grana com nico",
+   "educação financeira",
+   "história animada"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Três, dois, um... Eu estava na marca do pênalti, com quinhentos reais do time no meu pé.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PRÊMIO",
+      "valor": "R$ 500",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "quinhentos reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0.3,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 4.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Antes, o Beto riu: “Seu time nem paga o uniforme!” Eu era o tesoureiro da vaquinha.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "cruzado"
+     }
+    ]
+   },
+   "destaques": [
+    "tesoureiro"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Gastei o caixa numa chuteira. O técnico Zé Pelado gritou: “Prêmio é só se ganhar, Nico!”",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "CAIXA",
+      "valor": "R$ 0",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "só se ganhar"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0.6,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 3.5,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "fala": "Chutei... e a bola bateu na trave. Perdemos, e fiquei devendo quinhentos reais.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 540,
+      "pose": "surpreso!"
+     }
+    ]
+   },
+   "destaques": [
+    "na trave"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/bonk.mp3",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 2.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Rifei bolo o mês todo e paguei. Dinheiro que não chegou não é seu. Você gastaria o prêmio antes?",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PAGO",
+      "valor": "R$ 500",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "não é seu"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3.5,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}

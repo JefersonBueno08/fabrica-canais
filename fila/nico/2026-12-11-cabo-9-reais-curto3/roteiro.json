@@ -1,0 +1,253 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "alegre",
+ "titulo": "Comprei um cabo de R$ 9 e saí devendo R$ 1.309 😂",
+ "gancho": "CABO DE R$ 9",
+ "legenda_estilo": "pop",
+ "variante": {
+  "gancho": "numero",
+  "genero": "comedia-de-erro",
+  "premissa": "compra-em-cadeia",
+  "duracao": "30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "alegre"
+ },
+ "textos": {
+  "shorts_titulo": "Comprei um cabo de R$ 9 e saí devendo R$ 1.309 😂 #shorts",
+  "youtube_titulo": "Comprei um cabo de R$ 9 e saí devendo R$ 1.309 😂",
+  "tiktok": "Cabo de R$ 9 virou R$ 1.309 😂 #fyp #compras #dinheiro #educacaofinanceira",
+  "descricao": "Um cabo de R$ 9 pedia um fone, que pedia um celular, que pedia um cartão. A comédia de erro do Nico no shopping mostra como a compra pequena arrasta a grande.\n\nQual foi a sua compra em cadeia? Conta aqui!\n\n#shorts #compras #dinheiro #educacaofinanceira\n\nValores ilustrativos, não é recomendação financeira.",
+  "tags": [
+   "compra por impulso",
+   "shopping",
+   "comédia",
+   "grana com nico",
+   "educação financeira",
+   "história animada"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Comprei um cabo de nove reais e saí devendo mil trezentos e nove. Calma que eu explico.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "CABO",
+      "valor": "R$ 9",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "nove reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O vendedor Marcelo sorriu: “Esse cabo só funciona com o fone novo.” Duzentos e noventa.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FONE",
+      "valor": "R$ 290",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "fone novo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.7,
+     "vol": 0.3
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“O fone só liga no celular novo.” Saí com um celular de mil reais, no cartão da minha mãe.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "CELULAR",
+      "valor": "R$ 1.000",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "celular de mil reais"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 3.8,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe viu a fatura: “Nico, você foi comprar um cabo?” Eu só queria um cabo!",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "mae",
+      "x": 740,
+      "pose": "cruzado"
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "um cabo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 1.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 3.8,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Devolvi tudo, menos o cabo. Compra pequena arrasta compra grande. Qual foi a sua em cadeia?",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DEVOLVIDO",
+      "valor": "R$ 1.300",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     },
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "compra pequena"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  }
+ ]
+}
