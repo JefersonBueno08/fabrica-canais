@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T13:31:13.019Z",
+ "gerado": "2026-12-10T06:08:30.977Z",
  "status": "atencao",
  "itens": [
   {
@@ -17,13 +17,13 @@
   {
    "nome": "Créditos da ElevenLabs (voz)",
    "ok": false,
-   "detalhe": "98% usados, restam 1.930 de 121.086. Perto do fim: os vídeos passam pra voz grátis quando acabar",
+   "detalhe": "99% usados, restam 785 de 121.086. Perto do fim: os vídeos passam pra voz grátis quando acabar",
    "grave": false
   },
   {
    "nome": "Vídeos agendados nas próximas 24 h (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "2 agendado(s)",
+   "detalhe": "3 agendado(s)",
    "grave": false
   },
   {
@@ -35,31 +35,31 @@
   {
    "nome": "Rotina diária de roteiros (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "último roteiro de 2026-12-10",
+   "detalhe": "último roteiro de 2026-12-11",
    "grave": false
   },
   {
    "nome": "Vídeos agendados nas próximas 24 h (Grana com Nico)",
    "ok": true,
-   "detalhe": "8 agendado(s)",
+   "detalhe": "6 agendado(s)",
    "grave": false
   },
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "5 na fila de produção, nenhum travado",
+   "detalhe": "6 na fila de produção, nenhum travado",
    "grave": false
   },
   {
    "nome": "Rotina diária de roteiros (Grana com Nico)",
    "ok": true,
-   "detalhe": "último roteiro de 2026-12-10",
+   "detalhe": "último roteiro de 2026-12-11",
    "grave": false
   },
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 0 h",
+   "detalhe": "atualizado há 12 h",
    "grave": false
   }
  ]
