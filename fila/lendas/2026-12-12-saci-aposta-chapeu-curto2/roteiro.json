@@ -1,0 +1,190 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "tensa",
+ "titulo": "Apostei com o Saci que ele não roubava meu chapéu. Perdi 🌀🎩",
+ "gancho": "APOSTA COM O SACI",
+ "legenda_estilo": "quadrinho",
+ "fim": {
+  "titulo": "COMENTA AÍ",
+  "sub": "você teria coragem?"
+ },
+ "variante": {
+  "gancho": "confissao",
+  "genero": "aposta-com-a-lenda",
+  "premissa": "saci-redemoinho-chapeu",
+  "duracao": "30s",
+  "legenda": "quadrinho",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "textos": {
+  "shorts_titulo": "Apostei com o Saci que ele não roubava meu chapéu. Perdi 🌀🎩 #shorts",
+  "youtube_titulo": "Apostei com o Saci que ele não roubava meu chapéu. Perdi 🌀🎩",
+  "tiktok": "Apostei com o Saci e perdi 🌀 #fyp #saci #lendasbrasileiras #folclore",
+  "descricao": "O Tião duvidou do Saci e fez uma aposta numa tarde de vento: ele não roubaria o chapéu do menino. A lenda do redemoinho tem uma regra, e quebrar custa caro.\n\nVocê apostaria com o Saci? Comenta aqui!\n\n#shorts #saci #lendasbrasileiras #folclore",
+  "tags": [
+   "saci",
+   "redemoinho",
+   "aposta",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "lendas do brasil"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Apostei com o Saci que ele não roubava o meu chapéu. Falei olhando pra um redemoinho no terreiro.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "apostei com o Saci"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“Não provoca o Saci, menino!” gritou a vó. Do meio da poeira saiu uma risada fina.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "risada fina"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Segurei o chapéu com as duas mãos. O redemoinho passou raspando e a galinha voou longe.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "as duas mãos"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 3.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "A vó jogou uma peneira no vento, que é o jeito de prender o Saci. A risada parou.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "peneira"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "O chapéu estava na minha cabeça, mas com um nó dentro. Se o Saci te desafiasse, você apostava?",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "um nó"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  }
+ ],
+ "voz_paga": true
+}

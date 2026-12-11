@@ -1,0 +1,268 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "calma",
+ "titulo": "O taxista me pediu o troco e me mostrou o pote de R$ 7.300 🚕",
+ "gancho": "TROCO DO TAXISTA",
+ "legenda_estilo": "pop",
+ "variante": {
+  "gancho": "dialogo",
+  "genero": "mentor-misterioso",
+  "premissa": "taxista-pote-do-troco",
+  "duracao": "30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "textos": {
+  "shorts_titulo": "O taxista me pediu o troco e me mostrou o pote de R$ 7.300 🚕 #shorts",
+  "youtube_titulo": "O taxista me pediu o troco e me mostrou o pote de R$ 7.300 🚕",
+  "tiktok": "O taxista me pediu o troco 🚕 #fyp #dinheiro #educacaofinanceira #economizar",
+  "descricao": "Um taxista pediu o troco de um garoto e abriu um pote de vidro que mudou o jeito dele de olhar para duas moedas. Uma história sobre o hábito de guardar o troco todo dia.\n\nVocê guardaria o troco ou deixaria passar? Conta aqui!\n\n#shorts #educacaofinanceira #dinheiro #economizar\n\nValores ilustrativos, não é recomendação financeira.",
+  "tags": [
+   "taxista",
+   "troco",
+   "pote",
+   "economizar",
+   "grana com nico",
+   "educação financeira"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "“Moleque, me dá o troco. Todo.” O taxista esticou a mão.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "TROCO",
+      "valor": "R$ 2",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "troco"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A corrida deu dezoito, eu paguei vinte. Ele jogou as duas moedas num pote de vidro.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PAGUEI",
+      "valor": "R$ 20",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "pote de vidro"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Todo dia guardo o troco. Parece pouco, né?” Eu ri: “É quase nada.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "cruzado"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "dois reais"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ele abriu o pote: “Dez anos disso, sete mil e trezentos. Foi a formatura da minha filha.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "10 ANOS",
+      "valor": "R$ 7.300",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "sete mil e trezentos"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Comecei o meu pote no dia seguinte. Troco pequeno, todo dia, vira dinheiro grande. E você guardaria o troco?",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "MEU POTE",
+      "valor": "R$ 2",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "todo dia"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  }
+ ]
+}

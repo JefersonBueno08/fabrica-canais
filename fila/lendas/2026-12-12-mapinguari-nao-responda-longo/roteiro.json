@@ -1,0 +1,1993 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "musica": "tensa",
+ "titulo": "A voz da minha prima chamou de dentro da mata, mas ela estava do meu lado 🌳👁️",
+ "gancho": "VOZ NA MATA",
+ "velocidade": 0.9,
+ "formatos": [
+  "16x9"
+ ],
+ "pausa": 0.55,
+ "sem_elevenlabs": true,
+ "legenda_estilo": "padrao",
+ "fim": {
+  "titulo": "VOCÊ RESPONDERIA?",
+  "sub": "comenta a sua lenda"
+ },
+ "variante": {
+  "gancho": "cena-de-acao",
+  "genero": "lenda-folclore",
+  "premissa": "mapinguari-voz-imitada",
+  "duracao": "10-11min",
+  "legenda": "padrao",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "thumb": {
+  "cena": "tiaoThumb",
+  "o": {},
+  "ilustracao": "floresta-lua",
+  "curta": "VOZ NA MATA",
+  "linhas": [
+   "A VOZ DA PRIMA",
+   "*VINHA DA MATA*",
+   "MAPINGUARI"
+  ],
+  "selo": "LENDAS DO BRASIL",
+  "arte": "Colorful cartoon illustration of a small round-headed boy with a big hat holding a little girl by the hand and a green parrot, in a dark Amazon forest at dusk, a huge hairy one-eyed giant with a glowing eye in its forehead and a mouth on its belly looming behind giant trees, an old kerosene lamp glowing in the foreground, deep green and orange, no text"
+ },
+ "textos": {
+  "youtube_titulo": "A voz da minha prima chamou de dentro da mata, mas ela estava do meu lado 🌳👁️",
+  "descricao": "Uma voz doce chamando de dentro da floresta, um fedor de bicho morto e uma regra que ninguém pode quebrar: não responda. O Tião, a prima Maria, o papagaio Zé Bento e o tio seringueiro Raimundo numa noite antes de a lua nascer. Uma lenda do folclore brasileiro contada como filme.\n\nCapítulos:\n0:00 Clímax: a voz de dentro da mata\n0:30 Três dias antes: o seringal\n0:48 O tio Raimundo e a lamparina\n1:11 A prima Maria e o Zé Bento\n1:32 O aviso da primeira noite\n1:51 A lenda do Mapinguari\n2:32 Segundo dia: o rio começa a subir\n3:21 A Maria some na mata\n3:50 A voz que chama\n4:20 Cara a cara com o Mapinguari\n5:01 Não responde nada\n5:41 A voz falsa do tio\n6:31 O papagaio quase fala\n7:10 O igarapé sobe\n7:30 O erro do Zé Bento\n7:51 A travessia da ponte\n8:31 A lamparina e o grito do papagaio\n9:00 A ponte some\n9:54 Fome de voz\n10:13 O apito de osso\n10:30 O aviso do vô\n10:58 Final e pergunta\n\nSe a voz de alguém que você ama chamasse de dentro da mata, você responderia? Comenta aqui!\n\n#lendasbrasileiras #mapinguari #folclore #historia #amazonia",
+  "tags": [
+   "mapinguari",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "lendas do brasil",
+   "amazônia",
+   "floresta",
+   "seringueiro",
+   "terror",
+   "história"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "A voz da Maria chamou de dentro da mata: “Tião, aqui!” Mas a Maria estava do meu lado, de mão dada comigo, calada, e um cheiro de bicho morto subia do chão.",
+   "cena": {
+    "tipo": "arvore",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Tião, aqui"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Se eu respondesse, a coisa saberia onde a gente estava. Apertei a mão da minha prima e tapei a minha própria boca com a outra, tremendo inteiro.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "tapei a minha própria boca"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Eu sou o Tião. E vou te contar como eu, uma menina de oito anos e um papagaio fomos parar no meio da floresta, com o Mapinguari atrás da gente.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "o Mapinguari"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Braam Metal.wav",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Tense Pulses.wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Três dias antes. O vô me mandou passar as férias no seringal do tio Raimundo, bem no meio da mata, onde só chegava barco duas vezes por mês.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "três dias antes"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu nunca tinha visto tanta árvore junta. O rio era marrom, o ar era quente e abafado, e o silêncio da floresta parecia ter ouvidos.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "o silêncio parecia ter ouvidos"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O tio Raimundo era alto, de mãos grossas, e cortava seringa desde os dez anos. Ele nos recebeu com um sorriso largo e uma lamparina de querosene na mão.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "lamparina de querosene"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Na casa, as paredes eram de madeira, com cheiro de leite de seringueira. O tio mostrou as árvores, cada uma com um corte em V e uma tigelinha pingando látex, gota a gota, devagar.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "um corte em V"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A prima Maria tinha oito anos e um papagaio chamado Zé Bento, que repetia qualquer som que escutasse. Guarda isso: vai ser importante lá na frente.",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "Zé Bento"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O Zé Bento imitava o sino do barco, o latido do cachorro e até a tosse do tio. Só não sabia imitar o silêncio, e isso o deixava nervoso quando a casa ficava quieta demais.",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "a tosse do tio"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Na primeira noite, o tio sentou na varanda e falou sério: “Se sentir cheiro de bicho morto e não tiver nada morto, cala a boca e fica parado.”",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "cala a boca e fica parado"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Eu ri: “Cheiro de quê, tio?” Ele não riu. Olhou pra mata escura e puxou a lamparina pra mais perto da porta, sem dizer mais nada.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "Cheiro de quê"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ele contou a lenda do Mapinguari: um bicho-preguiça gigante, com pelo duro como capim, um olho só no meio da testa e uma boca enorme na barriga.",
+   "cena": {
+    "tipo": "arvore",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "um olho só"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Braam Metal.wav",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Tense Pulses.wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O couro dele é grosso feito pedra, e dizem que nem bala entra. Só o umbigo é mole, e ninguém é doido de chegar perto o bastante pra descobrir.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "nem bala entra"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "A regra mais antiga é essa: ele imita a voz de quem você ama. Quem responde dá o endereço, e o bicho chega antes do amanhecer.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "imita a voz de quem você ama"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 3.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "O tio contou que um vizinho, seu Epifânio, respondeu à voz da esposa numa noite dessas. Acharam o homem três dias depois, sentado numa pedra, sem lembrar do próprio nome. Eu fiquei com um nó na garganta.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "sem lembrar do próprio nome"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "No segundo dia, a gente foi pro rio pescar. A Maria brincava de chamar o Zé Bento, e ele respondia igualzinho à voz dela, tão perfeito que arrepiava.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "igualzinho à voz dela"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O Zé Bento dizia: “Maria, vem!” E a Maria, rindo, respondia: “Já vou!” Eu achei que era só brincadeira de criança, e esqueci do aviso.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Já vou"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "De tarde, o rio começou a subir. O tio olhou pro céu escuro e falou: “Chuva forte na cabeceira. Estejam em casa antes de a lua nascer.”",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "antes de a lua nascer"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Olhei o relógio velho da parede: quatro da tarde. A noite na floresta cai de uma vez, como se alguém apagasse a luz. Prometi pro tio que voltaria antes disso.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "quatro da tarde"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A Maria pediu pra pegar fruta de cupuaçu. Eu fui junto, cortando o mato com um facão pequeno, e a floresta ia se fechando atrás de nós.",
+   "cena": {
+    "tipo": "arvore",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "cupuaçu"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "De repente, o Zé Bento bateu asa e entrou mata adentro. A Maria saiu correndo atrás: “Volta, Zé Bento!” E eu corri atrás dela.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "Volta, Zé Bento"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O chão ficou mole, as árvores pareciam todas iguais, e quando percebi, a Maria tinha sumido. Gritei o nome dela até a garganta arder.",
+   "cena": {
+    "tipo": "arvore",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "a Maria tinha sumido"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Respirei fundo e lembrei do que o tio ensinou: o musgo cresce do lado da sombra, e o rio sempre fica pro lado onde o chão amolece. Eu só precisava escutar o corpo da mata.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "o rio fica onde o chão amolece"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Silêncio. E, de muito longe, uma voz fininha: “Tião, aqui!” Fui na direção dela, quase chorando de alívio, pisando em tudo que era folha.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "Tião, aqui"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 3.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Quanto mais eu andava, mais a voz se afastava. De repente o ar mudou. Um fedor de bicho morto subiu do chão, e eu parei como se tivesse virado pedra.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "fedor de bicho morto"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Eu lembrei do tio. Cala a boca e fica parado. Escondi atrás de uma sumaúma, uma árvore enorme com raiz que parece muro, e encostei a testa na casca fria.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "Cala a boca e fica parado"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Lá no fundo, uma sombra. Dois metros, três metros, andando devagar como um velho. Tinha um olho só, brilhando no meio da testa feito um farol.",
+   "cena": {
+    "tipo": "arvore",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "um olho só"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Braam Metal.wav",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Tense Pulses.wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu nem respirava. A coisa passou a dez passos de mim, farejando o ar, e a boca na barriga abriu e fechou, abriu e fechou, como quem tem muita fome.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "a boca na barriga"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 3.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Quando ele foi embora, corri pro lado oposto. Achei a Maria embaixo de uma raiz grande, com o Zé Bento no colo, tremendo da cabeça aos pés.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "embaixo de uma raiz"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ela chorava sem fazer barulho, do jeito que criança chora quando entende que o perigo é de verdade. Limpei o rosto dela com a barra da camisa e prometi que a gente voltava.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "triste"
+    }
+   },
+   "destaques": [
+    "prometi que a gente voltava"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Tapei a boca dela com a mão e sussurrei: “Não responde nada, nem se for o seu pai chamando.” Ela balançou a cabeça bem devagar, de olhos arregalados.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "Não responde nada"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O sol já estava vermelho. Faltavam duas horas pra lua nascer, e a casa do tio ficava a uma hora de caminhada. O rio subia sem pressa nenhuma.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "duas horas"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No caminho, a gente dividiu um cupuaçu azedo, e ninguém reclamou. Era a única coisa quente naquela hora, e dividir a fruta fez a gente se sentir menos sozinho.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "dividiu um cupuaçu"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A gente foi margeando o rio de mãos dadas. Algo se mexia na água, e a cada barulho eu apertava mais o cabo do facão, sem coragem de olhar.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "margeando o rio"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "De repente, a voz do tio Raimundo veio de trás de uma árvore: “Tião, Maria, aqui, filhos!” Era igualzinha. Até a tosse seca dele.",
+   "cena": {
+    "tipo": "arvore",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "aqui, filhos"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu quase corri até lá. Mas o fedor veio junto, forte, e eu lembrei de uma coisa: o tio nunca nos chamou de filhos. Era a voz certa, com a palavra errada.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "a palavra errada"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 3.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "A gente ficou tão quieto que dava pra ouvir o coração um do outro. Cada segundo parecia uma hora, e o coro de sapos escondia e mostrava o som dos passos, num jogo cruel.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "tão quieto"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Puxei a Maria pra trás de um tronco caído. Do outro lado, passos pesados, e uma respiração enorme, de fole, balançando as folhas ao redor da gente.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "passos pesados"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "A voz continuou: “Respondam, filhos, eu me machuquei!” A Maria tremia tanto que o papagaio quase caiu do colo dela, e eu prendi a respiração.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "eu me machuquei"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O Zé Bento abriu o bico. Eu vi o instante exato em que ele ia falar, e agarrei o bico dele com a mão, o coração batendo na garganta.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "agarrei o bico"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A coisa farejou, e chegou tão perto que o fedor me deu tontura. O olho dela passou por cima do tronco, procurando, procurando, quase me encontrando.",
+   "cena": {
+    "tipo": "olhoFechado"
+   },
+   "destaques": [
+    "procurando"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Braam Metal.wav",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Tense Pulses.wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Pensei no vô, que sempre dizia: o medo chama o bicho, mas a calma esconde a gente. Fechei os olhos e contei até dez, bem baixinho, só na cabeça.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "a calma esconde a gente"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ele ficou parado um tempão. Depois soltou um grunhido, igual a um velho cansado, e foi embora devagar, arrastando folhas e galhos pela mata escura.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "um grunhido"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "A gente esperou até o último barulho sumir. Quando levantei, o céu estava roxo, o ar pesado e o igarapé tinha subido, cobrindo quase toda a ponte de tronco.",
+   "cena": {
+    "tipo": "arvore",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "o igarapé tinha subido"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Do outro lado, uma luzinha amarela: a lamparina do tio! Ele gritava os nossos nomes, e dessa vez era a voz verdadeira, rouca, de pai desesperado.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "a lamparina do tio"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu hesitei. E se fosse o bicho de novo? A voz gritou: “Tião, filho do Zé, responde!” E, sem eu perceber, o Zé Bento respondeu na voz da Maria: “Já vou, tio!”",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "Já vou, tio"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A mata inteira ficou em silêncio. O fedor voltou, vindo do lado esquerdo, e um galho enorme balançou como se um braço empurrasse a floresta.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "silêncio"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 3.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Joguei o facão fora, pus a Maria nas costas e pulei no tronco da ponte. Estava molhado, escorregadio, e o rio rugia logo embaixo dos meus pés.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "pulei no tronco"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No meio da travessia, o Mapinguari saiu da mata. Era maior do que eu imaginava, com o couro cheio de limo e o olho brilhando como uma lanterna.",
+   "cena": {
+    "tipo": "arvore",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "o Mapinguari saiu da mata"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Braam Metal.wav",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Tense Pulses.wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ele deu um grito que fez o rio tremer, um grito de dor, daqueles que ninguém esquece. A Maria enterrou o rosto no meu pescoço, e eu travei no tronco.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "um grito"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 3.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "O tempo pareceu parar. Eu senti o tronco balançar, a água lambendo os meus pés, e pensei que a gente não ia conseguir. Mesmo assim, não soltei a mão da Maria.",
+   "cena": {
+    "tipo": "pes"
+   },
+   "destaques": [
+    "não soltei a mão da Maria"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O tio entrou no tronco do outro lado, com a lamparina bem alta, e gritou: “Olha pra luz, bicho, olha pra luz!” O olho único ficou cego de claridade.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Olha pra luz"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "E aí o Zé Bento fez a coisa mais corajosa da história dos papagaios: repetiu o grito do Mapinguari, igualzinho, bem na cara dele.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "repetiu o grito"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O Mapinguari parou, confuso. Escutou o próprio grito vindo da gente, e achou que era outro bicho da mesma espécie. Deu meia-volta e sumiu na floresta.",
+   "cena": {
+    "tipo": "arvore",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "achou que era outro bicho"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Atravessamos correndo. Assim que pisei na terra firme, o igarapé engoliu a ponte inteira, com um barulho de tronco quebrando. Faltaram dois segundos.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "faltaram dois segundos"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Olhei pra trás. A ponte tinha sumido, o rio virou um monstro marrom, e entre as árvores só se via uma sombra enorme voltando devagar pra dentro da mata.",
+   "cena": {
+    "tipo": "arvore",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "uma sombra enorme"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "O tio me abraçou tão forte que eu senti o coração dele batendo na minha orelha. Ele tirou o chapéu e disse: “Cortei seringa quarenta anos e nunca vi esse bicho de perto.”",
+   "cena": {
+    "tipo": "tiaoPorta",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "nunca vi esse bicho"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Obrigado, Tião, por não responder.” Ele repetiu isso três vezes, com os olhos molhados. Eu só consegui dizer que o Zé Bento é que tinha salvado a gente.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "por não responder"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A Maria, de olho inchado, abraçou o Zé Bento e prometeu biscoito todo dia pra ele. O papagaio respondeu com a voz dela: já vou! E a casa inteira riu pela primeira vez.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "já vou"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite, ninguém dormiu. A lamparina ficou acesa até de manhã, e o Zé Bento repetia o grito do bicho, e a gente ria e chorava ao mesmo tempo.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "a lamparina ficou acesa"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O tio explicou o que o Mapinguari quer: não é maldade, é fome de voz. Quem responde dá o endereço, quem fica quieto continua invisível.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "fome de voz"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Antes de eu ir embora, ele me deu um apito de osso: “Quando a mata chamar, apita. A gente se acha pelo som, nunca pela voz.”",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "um apito de osso"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No barco de volta, a Maria dormiu no meu ombro. E o Zé Bento, baixinho, soltou o gemido do bicho, e todo mundo no barco se arrepiou.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "o gemido do bicho"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "O vô me esperava no cais. Eu contei tudo, ele ouviu calado e só disse: “Quem escuta a mata aprende a calar. Quem fala, aprende a correr.”",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Quem escuta a mata"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Pendurei o apito no pescoço e ele nunca mais saiu de lá. Quando sinto medo, eu apito baixinho e lembro que sempre tem alguém me procurando.",
+   "cena": {
+    "tipo": "mao"
+   },
+   "destaques": [
+    "Pendurei o apito"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Hoje, quando a casa fica em silêncio e alguém me chama sem eu ver quem é, eu seguro o apito, conto até dez e espero a voz de verdade.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "conto até dez"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "E você? Se a voz de alguém que você ama te chamasse de dentro da mata escura, você responderia? Comenta aqui, e fala também o nome da lenda que você quer ver.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "Comenta aqui"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  }
+ ]
+}

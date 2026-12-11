@@ -1,0 +1,3438 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "musicaVol": 0.14,
+ "musica": "tensa",
+ "titulo": "Todo dia às 18h alguém me mandava R$ 50 no Pix: \"guarda\" 💸",
+ "gancho": "GUARDA ESSE PIX",
+ "velocidade": 0.95,
+ "formatos": [
+  "16x9"
+ ],
+ "sem_elevenlabs": true,
+ "legenda_estilo": "caixa",
+ "variante": {
+  "gancho": "cena-de-acao",
+  "genero": "misterio",
+  "premissa": "pix-guarda-30-dias",
+  "duracao": "10-11min",
+  "legenda": "caixa",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "thumb": {
+  "ilustracao": "relogio-moedas",
+  "curta": "PIX: GUARDA",
+  "linhas": [
+   "TODO DIA 18H",
+   "*R$ 50 NO PIX*",
+   "\"GUARDA\""
+  ],
+  "selo": "GRANA COM NICO",
+  "arte": "Colorful cartoon illustration of a worried round-headed boy in a green hoodie looking at a phone showing a bank notification with the word GUARDA, a green notebook on the table, a calendar with 30 days crossed out, his mother in the doorway with an apron, warm night light and a huge golden clock, no text"
+ },
+ "textos": {
+  "youtube_titulo": "Todo dia às 18h alguém me mandava R$ 50 no Pix: \"guarda\" 💸",
+  "descricao": "Trinta dias, R$ 50 por dia e uma palavra: guarda. O Nico, a mãe Dona Rita, o rival Beto, o seu Jorge do sebo e o aluguel de R$ 1.400 que vence no dia trinta. Uma história de mistério sobre Pix agendado, o mecanismo de devolução, juros compostos e a ordem certa de pagar dívidas e guardar.\n\nCapítulos:\n0:00 Clímax: R$ 1.500 e a mensagem do banco\n0:32 Trinta dias antes: o primeiro Pix\n1:05 O caderno verde e as três regras\n1:40 O rival Beto e o MED\n2:06 Dia 3: a geladeira quebrada\n2:46 O sebo do seu Jorge\n4:05 Dia 10: o Pix agendado\n4:55 Dia 12: o prazo do aluguel\n5:20 Dia 15: o Jorge sabe\n6:01 Dia 18: a denúncia do Beto\n6:48 Dia 21: nove dias\n7:06 Dia 24: a caixa de ferramentas\n7:33 José Luiz Santos\n8:07 Dia 27: o dominó do vô\n8:23 Dia 29: o perdão do Beto\n8:42 Dia 30: a carta do vô\n9:15 A corrida até o seu Osvaldo\n9:50 A reserva de emergência\n10:23 O lembrete do vô\n10:48 Final e pergunta\n\nSe alguém te mandasse dinheiro dizendo só guarda, você aguentaria trinta dias sem encostar? Comenta aqui!\n\nValores ilustrativos, não é recomendação financeira.\n\n#educacaofinanceira #dinheiro #reservadeemergencia #historia #pix",
+  "tags": [
+   "pix",
+   "pix agendado",
+   "reserva de emergência",
+   "juros compostos",
+   "educação financeira",
+   "grana com nico",
+   "mistério",
+   "finanças para iniciantes",
+   "dívida",
+   "aluguel"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Dia trinta, cinco e meia da tarde. Mil e quinhentos reais na minha conta e uma mensagem do banco: esse dinheiro pode ser devolvido.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "NA CONTA",
+      "valor": "R$ 1.500",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "mil e quinhentos reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Se eu errasse naquela hora, perdia o dinheiro, a casa e uma coisa que eu ainda nem sabia que era tão importante, tudo no mesmo dia.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "ERRAR",
+      "valor": "NÃO PODE",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "tão importante"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe precisava de mil e quatrocentos reais até as sete da noite. Se não pagasse o aluguel atrasado, o dono ia trocar a fechadura da nossa casa.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PRAZO",
+      "valor": "ATÉ 19H",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "trocar a fechadura"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu sou o Nico. E essa história começou trinta dias antes, com uma notificação que eu achei que era engano.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "30 DIAS",
+      "valor": "ANTES",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "trinta dias antes"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia um. O celular vibrou: você recebeu cinquenta reais de J. L. Santos. E, na mensagem, uma palavra só: guarda.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PIX",
+      "valor": "R$ 50",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "guarda"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Iphone.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu não conhecia nenhum J. L. Santos. Mostrei pra minha mãe, e ela ficou pálida, mexendo no avental sem parar.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "J. L. Santos"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe trabalhava desde as cinco da manhã. E eu, com quinze anos, só ajudava na banca do seu Tadeu aos sábados, por trinta reais. Ninguém lá em casa tinha dinheiro de sobra.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "cruzado"
+     }
+    ]
+   },
+   "destaques": [
+    "trinta reais"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Nico, isso pode ser golpe. Não mexe nesse dinheiro, nem um centavo.” Ela precisava dele mais do que ninguém, mas tinha mais medo ainda.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "cruzado"
+     }
+    ]
+   },
+   "destaques": [
+    "nem um centavo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite, abri um caderno verde e escrevi três regras. Um: não gastar. Dois: anotar toda notificação. Três: descobrir quem era J. L. Santos.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "REGRAS",
+      "valor": "3",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "caderno verde"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A situação lá em casa era feia: três meses de aluguel atrasados, mil e quatrocentos reais, e o dono, seu Osvaldo, tinha dado até o dia trinta.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "ALUGUEL",
+      "valor": "R$ 1.400",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "dia trinta"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.6,
+     "vol": 0.35
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Escrevi na capa do caderno uma frase pequena: se eu gastar, eu perco tudo. Parecia exagero, mas aquilo me segurou muitas vezes naquele mês.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "perco tudo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia dois. Seis da tarde em ponto, outro Pix de cinquenta, outra mensagem: guarda. Era sempre no mesmo horário, e isso me deixou intrigado.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "18:00",
+      "valor": "R$ 50",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "mesmo horário"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Iphone.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Na escola, o Beto, meu rival, que vendia bala pra juntar dinheiro, ouviu tudo e riu: “Dinheiro de graça é armadilha, Nico. Eu conheço esse golpe.”",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "cruzado"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "armadilha"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ele explicou que existe o MED, um mecanismo do Banco Central. Se alguém denuncia um Pix, o banco pode puxar o dinheiro de volta, em até oitenta dias.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "MED",
+      "valor": "80 DIAS",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "oitenta dias"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu respondi: “Então eu vou guardar sem tocar. Se voltar, volta inteiro.” O Beto cruzou os braços: “Quero ver você aguentar trinta dias.”",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "cruzado"
+     }
+    ]
+   },
+   "destaques": [
+    "guardar sem tocar"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia três. A geladeira de casa quebrou, e minha mãe olhou pro meu celular. O conserto custava cento e cinquenta reais.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "GELADEIRA",
+      "valor": "R$ 150",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "geladeira"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.6,
+     "vol": 0.35
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu quase abri o aplicativo. Mas a palavra guarda piscava na tela como um aviso, e a minha mão ficou parada no ar.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "guarda"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Falei: “Mãe, esse dinheiro tem dono. A gente pede emprestado pra dona Vera e paga no sábado.” Ela ficou brava, e eu dormi com o estômago apertado.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "cruzado"
+     }
+    ]
+   },
+   "destaques": [
+    "tem dono"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/bonk.mp3",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Naquela semana, o leite azedou e a gente comeu pão seco. Quem tem dinheiro parado na conta e não pode usar sente uma fome diferente.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "fome diferente"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.6,
+     "vol": 0.35
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia cinco. Duzentos e cinquenta reais no saldo, e o caderno verde ganhou uma tabela: dia, hora, valor e a minha desconfiança do dia.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SALDO",
+      "valor": "R$ 250",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "tabela"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No dia seis, entrei num sebo procurando um livro barato sobre dinheiro. O dono, seu Jorge, era magro, de óculos redondos, e falava devagar.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "seu Jorge"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Cinquenta reais por dia, em trinta dias, formam uma montanha. A dificuldade é não derrubar a montanha.” Ele me olhou por cima dos óculos.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "50 POR DIA",
+      "valor": "30 DIAS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "montanha"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ele me emprestou um livro e explicou os juros compostos: dinheiro guardado no lugar certo rende, e depois o rendimento também começa a render.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "JUROS",
+      "valor": "COMPOSTOS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "juros compostos"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Perguntei se ele conhecia um J. L. Santos. Seu Jorge parou de arrumar a prateleira por um segundo e respondeu: “É nome comum, menino.”",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "cruzado"
+     }
+    ]
+   },
+   "destaques": [
+    "nome comum"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ele também mostrou a regra do setenta e dois: divida setenta e dois pela taxa, e descubra em quantos anos o dinheiro dobra. Seis por cento ao ano? Doze anos.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "72 ÷ TAXA",
+      "valor": "ANOS PRA DOBRAR",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "regra do setenta e dois"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia sete. Trezentos e cinquenta reais. Eu olhava o saldo todo dia como quem olha uma planta crescer, com medo de pisar nela.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 7",
+      "valor": "R$ 350",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "planta crescer"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe, escondida, chorava na cozinha. Ela fazia faxina em três casas e ainda faltava. Eu fingia que não via, e me doía por dentro.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "chorava"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu fazia conta o dia inteiro: se continuasse, no dia trinta seriam mil e quinhentos reais. Mil e quatrocentos pro aluguel. A conta fechava tão certinha que me arrepiava.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "30 X 50",
+      "valor": "R$ 1.500",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "mil e quinhentos reais"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite, ela pôs na mesa arroz e ovo e disse: “Nico, se esse dinheiro caiu do céu, a gente usa.” Eu a abracei e não respondi.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "JANTAR",
+      "valor": "ARROZ E OVO",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "caiu do céu"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia dez. Quinhentos reais. O Beto me parou no portão: “E se esse dinheiro for de um criminoso? Você pode ser preso, Nico!”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 10",
+      "valor": "R$ 500",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "criminoso"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Fui ao banco com a minha mãe perguntar quem era J. L. Santos. A gerente, dona Cláudia, explicou que, por sigilo, não podia dizer o nome.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "cruzado"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "cruzado"
+     }
+    ]
+   },
+   "destaques": [
+    "sigilo"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Nessa noite, minha mãe lembrou que meu avô guardava moedas num pote de café e dizia que a pressa é inimiga do bolso. Eu ri, sem saber por que aquilo importava.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "pote de café"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Mas ela deu uma dica: “Se chega todo dia no mesmo horário, é Pix agendado. Alguém deixou tudo programado antes.”",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PIX",
+      "valor": "AGENDADO",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "Pix agendado"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dona Cláudia ainda disse uma coisa que eu anotei: quem recebe dinheiro que não entende deve deixar parado e perguntar, nunca gastar e depois descobrir.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "deixar parado e perguntar"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Programado. Quem programa trinta dias de Pix sabe que talvez não esteja aqui pra mandar. Aquilo ficou na minha cabeça a noite inteira.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PROGRAMADO",
+      "valor": "30 DIAS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "não esteja aqui"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia doze. Seiscentos reais. O seu Osvaldo bateu na porta: “Dona Rita, faltam dezoito dias. Ou o dinheiro, ou a mudança.”",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FALTAM",
+      "valor": "18 DIAS",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "dezoito dias"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe prometeu de cabeça baixa. Quando ele saiu, ela olhou pro meu celular, depois pra mim, e eu fechei o caderno verde bem devagar.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "cruzado"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "caderno verde"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.6,
+     "vol": 0.35
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu nunca discuti tanto com ela. Falei: “Quem mandou pediu uma coisa só, mãe: guarda. Se a gente pegar, a gente quebra a confiança dele.”",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "cruzado"
+     }
+    ]
+   },
+   "destaques": [
+    "quebra a confiança"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/bonk.mp3",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia quinze, metade do caminho. Setecentos e cinquenta reais. E o Pix de hoje veio com uma mensagem nova, diferente de todas.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 15",
+      "valor": "R$ 750",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "mensagem nova"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Iphone.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Guarda e confia. O Jorge sabe.” Eu li três vezes, com o coração no pé. O Jorge? O dono do sebo? Saí correndo pela rua.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "O JORGE",
+      "valor": "SABE",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "O Jorge sabe"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia dezesseis, eu quase desisti de esperar. Abri o aplicativo e fiquei dois minutos com o dedo em cima do botão de transferir. Fechei o celular tremendo.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "TENTAÇÃO",
+      "valor": "DIA 16",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "dedo em cima do botão"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Cheguei sem fôlego e perguntei: “O senhor conhece J. L. Santos?” Ele não se virou. Continuou ajeitando os livros, quieto, por muito tempo.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "quieto"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Conheço. Mas prometi não contar até o dia trinta. Você só precisa fazer a parte difícil: não gastar.” Ele me entregou um chá.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "dia trinta"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia dezoito. Novecentos reais. O Beto contou pro diretor, o diretor chamou minha mãe, e eu fui parar na secretaria da escola.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "cruzado"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 18",
+      "valor": "R$ 900",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "secretaria"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.6,
+     "vol": 0.35
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte. Mil reais redondos, dez notas de cem. Eu nunca tinha visto tanto dinheiro com o meu nome. Parecia um sonho que podia acordar.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 20",
+      "valor": "R$ 1.000",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "mil reais redondos"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O Beto me mostrou o celular: “Eu denunciei o Pix no banco, Nico. Se for golpe, eu salvei você.” Eu fiquei vermelho de raiva.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DENÚNCIA",
+      "valor": "ABERTA",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "denunciei"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O diretor, seu Amaro, perguntou se eu precisava de ajuda. Eu respondi que só precisava de mais doze dias e de paciência.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "cruzado"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "doze dias"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Mas o Beto tremia. O pai dele tinha perdido dois mil reais num golpe de verdade. Ele não queria me prejudicar, só tinha medo de me ver chorar.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "medo de me ver chorar"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Falei: “Obrigado por se preocupar. Agora eu preciso descobrir quem é, antes que o banco puxe o dinheiro de volta.”",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "antes que o banco puxe"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e um. Mil e cinquenta reais. O banco avisou: contestação aberta, análise em nove dias. Nove dias, o mesmo prazo do aluguel da minha mãe.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "ANÁLISE",
+      "valor": "9 DIAS",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "nove dias"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O Beto ainda emprestou vinte reais pra minha mãe comprar o remédio da tosse da dona Vera. Foi a primeira vez que eu vi o Beto ajudar sem cobrar nada.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "vinte reais"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e quatro. Mil e duzentos reais. Eu estava com medo, e a minha mãe, em silêncio, foi até o armário e pegou a caixa de ferramentas do meu vô.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 24",
+      "valor": "R$ 1.200",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "caixa de ferramentas"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Meu vô Zé tinha morrido em outubro. Ninguém tinha coragem de abrir aquela caixa. Dentro, só parafusos, uma trena e um caderno de capa verde.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "caderno de capa verde"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Era igual ao meu. Na primeira página, na letra torta dele: “Pra quando o Nico crescer: guardar cinquenta por dia é o primeiro degrau.”",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "A LETRA",
+      "valor": "DO VÔ",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "primeiro degrau"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu comecei a chorar. J. L. Santos. José Luiz Santos. Era o meu vô, mandando dinheiro de um lugar de onde não se manda Pix.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "José Luiz Santos"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e cinco. Mil duzentos e cinquenta reais. A gente sentou na mesa e fez o plano: se o dinheiro chegasse inteiro, paga o aluguel primeiro, e depois pensa no resto.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PLANO",
+      "valor": "ALUGUEL 1º",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "paga o aluguel primeiro"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe sentou no chão comigo e disse: “Eu não sabia de nada, filho. Ele programou tudo sozinho, antes de ir pro hospital.”",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "programou tudo sozinho"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Mas a conta do meu vô estava encerrada. Se o banco achasse que era fraude, o dinheiro voltava, e a gente perdia o último presente dele.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "cruzado"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "RISCO",
+      "valor": "DEVOLUÇÃO",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "último presente"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.6,
+     "vol": 0.35
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e sete. Mil trezentos e cinquenta reais. Fui ao sebo com o caderno do vô. Seu Jorge leu a primeira página e fechou os olhos.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 27",
+      "valor": "R$ 1.350",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "fechou os olhos"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Eu e o seu avô jogávamos dominó há quarenta anos. Ele me pediu: no dia trinta, leva o garoto ao banco, com o caderno e a carta.”",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "dominó"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e nove. Mil quatrocentos e cinquenta reais. O Beto apareceu na minha casa com o pai dele e disse: “Eu vou retirar a denúncia. Me perdoa?”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 29",
+      "valor": "R$ 1.450",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "Me perdoa"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Fomos juntos ao banco. O Beto mostrou o protocolo e cancelou o que tinha aberto. Rival que ajuda na hora certa vale mais que amigo que só concorda.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "comemora"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "cancelou"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia trinta, cinco e meia da tarde. Entrei no banco com o seu Jorge, a minha mãe, o Beto e o caderno verde. A gerente leu a carta do vô em silêncio.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 30",
+      "valor": "17:30",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "a carta do vô"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Na carta, o vô escreveu: “Se você chegou aqui sem gastar, o dinheiro é seu. Pague primeiro o que cresce, e depois guarde sempre um pouco.”",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "A CARTA",
+      "valor": "DO VÔ",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "Pague primeiro o que cresce"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A gerente carimbou: valor liberado, sem devolução. Mil e quinhentos reais. E faltava só uma hora e meia pro prazo do dono da casa.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LIBERADO",
+      "valor": "R$ 1.500",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "sem devolução"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No relógio da praça, dezessete e quarenta. Se o banco demorasse mais vinte minutos, eu não chegava ao seu Osvaldo a tempo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "RELÓGIO",
+      "valor": "17:40",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "dezessete e quarenta"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A gente correu até a casa do seu Osvaldo. Seis e quarenta, seis e cinquenta. A minha mãe entregou o envelope com as mãos tremendo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "18:50",
+      "valor": "ALUGUEL",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "as mãos tremendo"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Counting.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite, a gente jantou arroz, feijão e bife. Minha mãe riu pela primeira vez em semanas, e o caderno verde ficou aberto na mesa, como um convidado.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "riu pela primeira vez"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Seu Osvaldo contou as notas, olhou pra ela e sorriu: “Bem na hora, Dona Rita.” A fechadura continuou no lugar, e a casa respirou.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PAGO",
+      "valor": "R$ 1.400",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "Bem na hora"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Seu Jorge me deu o livro de presente e uma frase: dinheiro não é sobre ter muito, é sobre saber esperar. Eu guardei isso numa gaveta do coração.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "saber esperar"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Sobraram cem reais. No dia seguinte, abri uma conta só pra isso e depositei tudo: o primeiro dinheiro da minha reserva de emergência.",
+   "cena": {
+    "fundo": "banco",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "RESERVA",
+      "valor": "R$ 100",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "reserva de emergência"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Aprendi duas coisas com o vô. Dívida com multa se paga primeiro, porque ela só cresce. Depois você guarda um pouco, todo dia, mesmo pouco.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "1º DÍVIDA",
+      "valor": "2º RESERVA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "Dívida com multa"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A lição de verdade: dinheiro que aparece sem explicação merece espera e pergunta, e dívida que cresce se paga primeiro, antes de qualquer sonho.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LIÇÃO",
+      "valor": "ESPERA E PAGA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "pague primeiro"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe passou a mão no caderno do vô e disse: “Seu avô sempre falou que dinheiro bom é o que a gente espera pra receber.”",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "espera pra receber"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No dia trinta e um, o celular vibrou outra vez. Era um lembrete que ele deixou programado: “Agora é você, Nico. Cinquenta por dia?”",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "AGORA",
+      "valor": "É VOCÊ",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "Agora é você"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Iphone.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0.8,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O Beto virou meu parceiro: hoje a gente guarda junto, e quem fura a meta paga o picolé. Rival que vira amigo é o melhor juro que existe.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "melhor juro"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Hoje eu mesmo me mando cinquenta reais, sempre às seis da tarde, e escrevo no caderno verde a palavra que mudou a minha vida: guarda.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "GUARDA",
+      "valor": "R$ 50",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "guarda"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Se alguém te mandasse dinheiro dizendo só guarda, você aguentaria trinta dias sem encostar? Comenta aqui o que você faria no dia da geladeira quebrada.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     }
+    ]
+   },
+   "destaques": [
+    "Comenta aqui"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  }
+ ]
+}

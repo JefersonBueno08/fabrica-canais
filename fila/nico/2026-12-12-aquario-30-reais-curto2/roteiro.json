@@ -1,0 +1,263 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "alegre",
+ "titulo": "Comprei um aquário de R$ 30 e gastei R$ 412 😂🐠",
+ "gancho": "AQUÁRIO DE R$ 30",
+ "legenda_estilo": "caixa",
+ "variante": {
+  "gancho": "confissao",
+  "genero": "comedia-de-erro",
+  "premissa": "aquario-barato-sai-caro",
+  "duracao": "30s",
+  "legenda": "caixa",
+  "cta": "pergunta",
+  "tom": "alegre"
+ },
+ "textos": {
+  "shorts_titulo": "Comprei um aquário de R$ 30 e gastei R$ 412 😂🐠 #shorts",
+  "youtube_titulo": "Comprei um aquário de R$ 30 e gastei R$ 412 😂🐠",
+  "tiktok": "Aquário de R$ 30 que custou R$ 412 😂 #fyp #comedia #dinheiro #educacaofinanceira",
+  "descricao": "O Nico viu um aquário de trinta reais na feira e achou que era o negócio do ano. Filtro, peixe, luz e uma conta que não parou de subir.\n\nQual foi a sua compra barata que saiu cara? Conta aqui!\n\n#shorts #comedia #dinheiro #educacaofinanceira\n\nValores ilustrativos, não é recomendação financeira.",
+  "tags": [
+   "aquário",
+   "compra por impulso",
+   "feira",
+   "comédia",
+   "grana com nico",
+   "educação financeira"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Gastei quatrocentos e doze reais num aquário de trinta. Foi na feira.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "AQUÁRIO",
+      "valor": "R$ 30",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "quatrocentos e doze"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“Leva, garoto, é só o aquário!” Era mesmo. Mas faltava o filtro, oitenta reais, e o peixe, quarenta.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "vo",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FILTRO",
+      "valor": "R$ 80",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "filtro"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/bonk.mp3",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A luz deu mais cento e vinte. A mãe olhou: “Nico, que bicho é esse na sala?”",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "cruzado"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LUZ",
+      "valor": "R$ 120",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "Nico, que bicho é esse"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 0.6,
+     "vol": 0.35
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O peixe Pitoco morreu no terceiro dia. Comprei outro, mais um castelinho, e fechei em quatrocentos e doze.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "TOTAL",
+      "valor": "R$ 412",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "Pitoco"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/bonk.mp3",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 2.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Preço de entrada não é preço total: some os extras. E você, qual compra barata saiu cara?",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "Preço de entrada"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  }
+ ]
+}

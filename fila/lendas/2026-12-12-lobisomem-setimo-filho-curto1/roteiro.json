@@ -1,0 +1,186 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "tensa",
+ "titulo": "Sete filhos homens. O sétimo nunca dorme na lua cheia 🐺🌕",
+ "gancho": "O SÉTIMO FILHO",
+ "legenda_estilo": "padrao",
+ "fim": {
+  "titulo": "COMENTA AÍ",
+  "sub": "você teria coragem?"
+ },
+ "variante": {
+  "gancho": "numero",
+  "genero": "lenda-folclore",
+  "premissa": "lobisomem-setimo-filho",
+  "duracao": "30s",
+  "legenda": "padrao",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "textos": {
+  "shorts_titulo": "Sete filhos homens. O sétimo nunca dorme na lua cheia 🐺🌕 #shorts",
+  "youtube_titulo": "Sete filhos homens. O sétimo nunca dorme na lua cheia 🐺🌕",
+  "tiktok": "O sétimo filho e a lua cheia 🐺 #fyp #lobisomem #lendasbrasileiras #folclore",
+  "descricao": "Na casa do compadre Tonico nasceram sete filhos homens, e o sétimo, o Bento, nunca dormia na lua cheia. O Tião viu o que acontece quando a lenda do lobisomem bate na porta.\n\nVocê teria aberto a porta? Comenta aqui!\n\n#shorts #lobisomem #lendasbrasileiras #folclore",
+  "tags": [
+   "lobisomem",
+   "sétimo filho",
+   "lua cheia",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "lendas do brasil"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Sete filhos homens. E o sétimo, o Bento, nunca dormia na lua cheia.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "sétimo"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Eu dormia lá, de visita. À meia-noite, o Bento abriu a janela e ficou olhando a lua.",
+   "cena": {
+    "tipo": "camaLado"
+   },
+   "destaques": [
+    "olhando a lua"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Os dedos viraram garra. Atrás da porta, o pai gritou: “Não olha pra ele, Tião!”",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "garra"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 1.2,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 3.2,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Fechei os olhos e rezei baixinho, como o vô ensinou. O uivo foi sumindo pela mata.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "rezei o terço"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "De manhã, o Bento tomava café, calado, com a calça rasgada. Se o sétimo filho te chamasse, você abria a porta?",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "sétimo filho"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  }
+ ]
+}

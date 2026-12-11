@@ -1,0 +1,258 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "calma",
+ "titulo": "Guardei R$ 5 por semana durante um ano pro presente da minha mãe 🎁",
+ "gancho": "R$ 5 POR SEMANA",
+ "legenda_estilo": "pop",
+ "variante": {
+  "gancho": "contagem-regressiva",
+  "genero": "emocao",
+  "premissa": "presente-um-ano-de-economia",
+  "duracao": "30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "emocionante"
+ },
+ "textos": {
+  "shorts_titulo": "Guardei R$ 5 por semana durante um ano pro presente da minha mãe 🎁 #shorts",
+  "youtube_titulo": "Guardei R$ 5 por semana durante um ano pro presente da minha mãe 🎁",
+  "tiktok": "Guardei R$ 5 por semana pro presente da mãe 🎁 #fyp #emocao #dinheiro #educacaofinanceira",
+  "descricao": "Cinco reais por semana durante um ano, escondidos numa caixa de sapato. O Nico queria dar à mãe um presente que ela nunca pediu, mas ela tinha um segredo também.\n\nQue presente você guardou o ano todo pra dar? Conta aqui!\n\n#shorts #emocao #dinheiro #educacaofinanceira\n\nValores ilustrativos, não é recomendação financeira.",
+  "tags": [
+   "presente",
+   "mãe",
+   "economia",
+   "emoção",
+   "grana com nico",
+   "educação financeira"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Três, dois, um... “Abre, mãe!” Era um ano de cinco reais por semana.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "1 ANO",
+      "valor": "R$ 260",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "Abre, mãe"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Beto zombava: “Com cinco reais não compra nada!” Mas toda sexta eu guardava a nota.",
+   "cena": {
+    "fundo": "escola",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "cruzado"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "aponta"
+     }
+    ]
+   },
+   "destaques": [
+    "cinco reais"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Minha mãe usava o mesmo chinelo furado fazia dois anos. Eu queria um tênis de duzentos e quarenta e nove.",
+   "cena": {
+    "fundo": "quarto",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "TÊNIS",
+      "valor": "R$ 249",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "chinelo furado"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.2,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ela chorou e tirou um violão do armário: “Eu também guardei cinco reais por semana pra você.”",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "VIOLÃO",
+      "valor": "R$ 260",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "Eu também guardei"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Cinco reais por semana viram duzentos e sessenta no ano. Que presente você guardou o ano todo?",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "comemora"
+     }
+    ]
+   },
+   "destaques": [
+    "duzentos e sessenta"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  }
+ ],
+ "voz_paga": true
+}

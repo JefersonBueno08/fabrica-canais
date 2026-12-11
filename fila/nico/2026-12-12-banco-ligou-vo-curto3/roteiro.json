@@ -1,0 +1,251 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "voz": "pm_santa",
+ "aviso": false,
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "tensa",
+ "titulo": "O \"banco\" ligou pra minha vó: \"transfira tudo AGORA\" 📞🚨",
+ "gancho": "BANCO LIGANDO",
+ "legenda_estilo": "pop",
+ "variante": {
+  "gancho": "cena-de-acao",
+  "genero": "golpe-frustrado",
+  "premissa": "ligacao-falso-banco",
+  "duracao": "30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "textos": {
+  "shorts_titulo": "O \"banco\" ligou pra minha vó: \"transfira tudo AGORA\" 📞🚨 #shorts",
+  "youtube_titulo": "O \"banco\" ligou pra minha vó: \"transfira tudo AGORA\" 📞🚨",
+  "tiktok": "O banco ligou pra minha vó 📞🚨 #fyp #golpe #dinheiro #educacaofinanceira",
+  "descricao": "Uma voz dizendo ser do banco ligou para a avó do Nico e mandou transferir tudo em dez minutos. O Nico percebeu o golpe a tempo.\n\nA sua família sabe como se proteger desse golpe? Conta aqui!\n\n#shorts #golpe #dinheiro #educacaofinanceira\n\nValores ilustrativos, não é recomendação financeira.",
+  "tags": [
+   "golpe",
+   "ligação falsa",
+   "banco",
+   "proteção",
+   "grana com nico",
+   "educação financeira"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "“Dona Lourdes, sua conta foi invadida. Transfira tudo em dez minutos!” O telefone tremia na mão da minha vó.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "vo",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PRAZO",
+      "valor": "10 MIN",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "dez minutos"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“Vó, desliga!” Mas a voz gritou: “Se desligar, a senhora perde tudo!”",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "vo",
+      "x": 770,
+      "pose": "triste"
+     }
+    ]
+   },
+   "destaques": [
+    "Se desligar"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0.5,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Peguei o telefone: “Qual o nome do gerente da agência?” Silêncio. A ligação caiu.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "vo",
+      "x": 770,
+      "pose": "surpreso"
+     }
+    ]
+   },
+   "destaques": [
+    "gerente"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.5,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 2,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Liguei no número atrás do cartão, e o banco confirmou: era golpe. Minha vó quase chorou.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "vo",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SALVOS",
+      "valor": "R$ 3.200",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "número atrás do cartão"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Banco nunca manda você transferir dinheiro. Desligue e ligue você mesmo. Sua família sabe disso?",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "vo",
+      "x": 770,
+      "pose": "feliz"
+     }
+    ]
+   },
+   "destaques": [
+    "Banco nunca pede"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3.5,
+     "vol": 0.25
+    }
+   ]
+  }
+ ]
+}
