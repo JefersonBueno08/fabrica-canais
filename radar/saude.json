@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T06:09:59.540Z",
+ "gerado": "2026-12-11T14:57:06.681Z",
  "status": "atencao",
  "itens": [
   {
@@ -23,13 +23,13 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "1 agendado(s)",
+   "detalhe": "3 agendado(s)",
    "grave": false
   },
   {
    "nome": "Produção (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "5 na fila de produção, nenhum travado",
+   "detalhe": "2 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -41,13 +41,13 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Grana com Nico)",
    "ok": true,
-   "detalhe": "2 agendado(s)",
+   "detalhe": "5 agendado(s)",
    "grave": false
   },
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "8 na fila de produção, nenhum travado",
+   "detalhe": "3 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -59,7 +59,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 0 h",
+   "detalhe": "atualizado há 9 h",
    "grave": false
   }
  ]
