@@ -23,6 +23,16 @@ for (const c of ["lendas", "nico"]) {
   } catch (e) { add(`Autorização do YouTube (${rotulo[c]})`, false, "não deu pra conferir: " + String(e.message).slice(0, 80)); }
 }
 
+// 1b) Instagram (um só, o do Nico) e TikTok de cada canal. O TikTok não é renovado aqui: a chave pode trocar a cada uso
+const envIG = lerEnv(path.join(RAIZ, FAB.nico, ".env.local"));
+if (!envIG.IG_TOKEN) add("Autorização do Instagram", false, "sem chave", true);
+else try {
+  const j = await (await T(`https://graph.facebook.com/v27.0/debug_token?input_token=${envIG.IG_TOKEN}`, { headers: { authorization: `Bearer ${envIG.IG_TOKEN}` } })).json(), v = j.data || {}, dias = v.expires_at ? Math.floor((v.expires_at * 1000 - Date.now()) / 864e5) : 9999;
+  add("Autorização do Instagram", !!v.is_valid && dias >= 14, !v.is_valid ? "VENCEU ou foi revogada: peça pro Claude renovar" : dias > 999 ? "funcionando" : `funcionando, vence em ${dias} dias${dias < 14 ? ": peça pro Claude renovar agora" : ""}`, !v.is_valid);
+} catch (e) { add("Autorização do Instagram", false, "não deu pra conferir: " + String(e.name)); }
+for (const c of ["lendas", "nico"]) { const ok = !!lerEnv(path.join(RAIZ, FAB[c], ".env.local")).TT_REFRESH_TOKEN; add(`Autorização do TikTok (${rotulo[c]})`, ok, ok ? "conta ligada" : "falta autorizar a conta"); }
+if (fs.existsSync(path.join(RAIZ, "PAUSADO.md"))) add("Séries novas", false, "pausadas por ordem do dono até a estrutura ficar pronta");
+
 // 2) créditos da ElevenLabs
 if (process.env.ELEVENLABS_API_KEY) {
   try {

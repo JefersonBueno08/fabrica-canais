@@ -25,8 +25,8 @@ if (args[0] === "--marcar") {
 }
 
 if (args[0] === "--deploy") {
-  // sobe a página do estúdio (site-hostinger/index.php) e confere se abriu sem erro
-  const r = await fetch(`${SITE}?acao=deploy&arquivo=index.php`, { method: "POST", headers: H, body: fs.readFileSync(path.join(AQUI, "site-hostinger/index.php")) });
+  // sobe a página do estúdio (fabrica-comum/painel/index.php) e confere se abriu sem erro
+  const r = await fetch(`${SITE}?acao=deploy&arquivo=index.php`, { method: "POST", headers: H, body: fs.readFileSync(path.join(AQUI, "../fabrica-comum/painel/index.php")) });
   const t = await (await fetch("https://lendas.admei.cloud/")).text();
   console.log(r.ok && t.includes("LENDAS") ? "página publicada" : `erro: ${r.status} ${t.slice(0, 200)}`); process.exit(0);
 }
