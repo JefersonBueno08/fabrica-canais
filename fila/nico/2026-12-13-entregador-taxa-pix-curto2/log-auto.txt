@@ -1,4 +1,5 @@
 ElevenLabs falhou, usando Kokoro: sem créditos (restam 8)
 efeito pulado (com defeito): Risers/Dark Riser 1.mp3
 voz 26.1s, 5 cenas, 84 palavras
-nico-2026-12-13-entregador-taxa-pix-curto2 9x16: ERRO no render matching version found for hyperframes@0.10.39. | npm error notarget In most cases you or one of your dependencies are requesting | npm error notarget a package version that doesn't exist. | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-12T14_50_43_166Z-debug-0.log |  | nico-2026-12-13-entregador-taxa-pix-curto2 16x9: não montado (rode montar.mjs)
+aviso: check 9x16 com 2 erro(s) — renderizando mesmo assim, conferir
+nico-2026-12-13-entregador-taxa-pix-curto2 9x16: ok → /home/runner/work/fabrica-canais/fabrica-canais/resultados/nico-2026-12-13-entregador-taxa-pix-curto2-9x16.mp4 | nico-2026-12-13-entregador-taxa-pix-curto2 16x9: não montado (rode montar.mjs)
