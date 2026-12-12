@@ -1,0 +1,268 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "instagram": true,
+ "titulo": "O Saci entregou a pizza no teto",
+ "musica": "animada",
+ "textos": {
+  "shorts_titulo": "O Saci entregou a pizza... no teto 🍕",
+  "descricao": "O Saci prometeu a pizza em trinta segundos. A pizza chegou, mas não onde devia.\nVocê perdoava ou pedia outra? Conta nos comentários!\n#desenhoanimado #saci #folclorebrasileiro",
+  "tags": [
+   "desenho animado",
+   "saci",
+   "folclore brasileiro",
+   "pizza",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "O Saci entregou a pizza... no teto 🍕 Você perdoava? #desenhoanimado #saci #folclorebrasileiro"
+ },
+ "cenas": [
+  {
+   "fala": "O Saci prometeu entregar a pizza em um minuto!",
+   "fundo": "pensao",
+   "destaque": [
+    "pizza",
+    "minuto"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "texto": "01:00",
+     "quando": "minuto"
+    }
+   ]
+  },
+  {
+   "fala": "Um minuto? Eu faço em trinta segundos!",
+   "fundo": "rua",
+   "destaque": [
+    "trinta"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "segura",
+     "segura": "pizza"
+    }
+   ],
+   "quem": "saci"
+  },
+  {
+   "fala": "Ele montou no redemoinho, e sumiu!",
+   "fundo": "raios:azul",
+   "destaque": [
+    "redemoinho",
+    "sumiu"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "sumiu",
+     "fundo": "rua",
+     "personagens": [
+      {
+       "quem": "menina",
+       "pose": "susto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "alerta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Moço... cadê a pizza?",
+   "fundo": "sala",
+   "destaque": [
+    "pizza"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "pensa",
+     "lugar": "direita"
+    },
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ],
+   "quem": "freguesa"
+  },
+  {
+   "fala": "Tá entregue! É só a senhora olhar pro teto.",
+   "fundo": "sala",
+   "destaque": [
+    "teto"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "aponta"
+    }
+   ],
+   "quem": "saci"
+  },
+  {
+   "fala": "O queijo tava no lustre, e a calabresa na cortina!",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "queijo",
+    "calabresa"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "olha": "cima"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pizza"
+    }
+   ]
+  },
+  {
+   "fala": "E a minha azeitona?",
+   "fundo": "sala",
+   "destaque": [
+    "azeitona"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "bravo"
+    }
+   ],
+   "quem": "freguesa",
+   "pausa": 0.35
+  },
+  {
+   "fala": "A senhora tá usando de brinco.",
+   "fundo": "sala",
+   "destaque": [
+    "brinco"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha"
+    }
+   ],
+   "quem": "saci",
+   "pausa": 0.45
+  },
+  {
+   "fala": "Ela caiu na risada, e deu cinco estrelas!",
+   "fundo": "raios:rosa",
+   "destaque": [
+    "cinco",
+    "estrelas"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "quando": "estrelas"
+    }
+   ]
+  },
+  {
+   "fala": "Só que a pizza saiu do salário dele.",
+   "fundo": "pensao",
+   "destaque": [
+    "salário"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "nota",
+     "texto": "- 40",
+     "quando": "salário"
+    }
+   ]
+  },
+  {
+   "fala": "Meu filho, devagar também chega.",
+   "fundo": "sala",
+   "destaque": [
+    "devagar"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "explica",
+     "lugar": "direita"
+    },
+    {
+     "quem": "saci",
+     "pose": "triste",
+     "lugar": "esquerda"
+    }
+   ],
+   "quem": "lurdes"
+  },
+  {
+   "fala": "Devagar eu não sei ir, dona!",
+   "fundo": "raios:laranja",
+   "destaque": [
+    "devagar"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora"
+    }
+   ],
+   "quem": "saci"
+  },
+  {
+   "fala": "E você: perdoava o Saci, ou pedia outra pizza?",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "perdoava",
+    "outra"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ],
+   "pausa": 0.4
+  }
+ ]
+}

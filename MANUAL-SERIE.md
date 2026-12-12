@@ -2,7 +2,7 @@
 
 **Antes de tudo: se existir o arquivo `PAUSADO.md` na raiz, NÃO escreva nenhum roteiro (nem novo, nem antigo) e não faça commit. Termine dizendo "pausado pelo dono".**
 
-**Este manual substitui todos os outros.** Os formatos antigos (Nico, Tião, "Na minha cidade", "E se...?", longos 16:9) acabaram. Não escreva mais nenhum roteiro deles.
+**Este manual substitui todos os outros.** Os formatos antigos (Nico, Tião, "Na minha cidade", "E se...?") acabaram. Não escreva mais nenhum roteiro deles.
 Os dois canais agora são novelas em desenho animado, com personagens fixos, em que o público decide o próximo episódio.
 
 | Canal | Pasta da fila | Série | `serie` |
@@ -11,10 +11,31 @@ Os dois canais agora são novelas em desenho animado, com personagens fixos, em 
 | Grana com Nico | `fila/nico/` | Padaria da Cida | `padaria` |
 
 ## 1. O que fazer todo dia
-**1 episódio por canal por dia, publicado no mesmo dia às 18:00 de Brasília.** Nada além disso.
+**4 vídeos por canal por dia (ordem do dono, 12/12/2026).** Horários de Brasília:
 
+| Hora | O que é | Vai pro Instagram? |
+|---|---|---|
+| 08:00 | história solta em pé | não |
+| 12:00 | história solta em pé | sim (`"instagram": true`) |
+| 18:00 | episódio da novela, com votação | sim (sozinho) |
+| 20:00 | história solta em pé (nas segundas, quartas e sextas este horário é do vídeo longo) | não |
+
+O vídeo longo deitado ainda não existe no sistema: **enquanto o dono não liberar, escreva uma história solta às 20:00 também nas segundas, quartas e sextas.** Todos os em pé vão pro TikTok do canal.
+
+O episódio da novela é escrito no próprio dia, depois de ler os votos. **As 3 histórias soltas são escritas um dia antes** (hoje você escreve as de amanhã); se as de hoje não existirem, escreva também as que ainda têm mais de 3 horas pela frente.
+
+### Histórias soltas
+- Pasta: `fila/<canal>/<AAAA-MM-DD>-<serie>-solta-<HH>h-<assunto>/` com `roteiro.json` e `agendar.json` (`{ "shorts": "AAAA-MM-DDT08:00:00-03:00" }`, trocando a hora).
+- Mesmos personagens e mesmas regras, mas com começo, meio e fim no próprio vídeo: quem nunca viu o canal entende tudo. Nunca muda o dia, o caixa ou quem paga na novela.
+- `"avulso": true`, sem `episodio`, sem `votacao` e sem `placar`. A última cena é uma pergunta simples para o público comentar.
+- Copie a estrutura de `fabrica-serie/exemplos/pensao-solta-pizza-no-teto.json` e `padaria-solta-leve-dois.json`.
+- **Cada uma precisa ser diferente de verdade.** Leia os títulos das últimas 30 histórias soltas do canal e não repita assunto, piada, conta nem formato do gancho. No mesmo dia, varie o personagem principal, os fundos e a música. Vídeos parecidos em massa podem fazer o YouTube limitar o canal.
+- Na padaria, cada uma ensina **uma** ideia de dinheiro, com a conta fechando. Na pensão, uma confusão engraçada que termina bem.
+
+### Episódio da novela
 1. Leia `fila/<canal>/*/roteiro.json` dos últimos episódios que têm `"serie": "pensao"` ou `"padaria"` (os outros são do formato antigo): a história continua deles. Nunca contradiga o que já aconteceu (quem já paga, quanto tem no caixa, em que dia estamos).
 2. Leia `radar/votos.json`: `vencedor` diz se ganhou A ou B, e `opcaoA`/`opcaoB` dizem o que é cada uma. Se `episodio` não for o último, se houver `erro` ou se `vencedor` for `null` (empate ou ninguém votou), escolha a opção mais divertida e **não diga que o público votou nela**.
+   **Episódio já pronto:** se existir `fabrica-serie/prontos/<serie>-ep<N>-<A ou B>.json` para o episódio de hoje e a opção escolhida, copie esse arquivo como `roteiro.json` em vez de escrever outro. Se não houve vencedor, troque a fala "Vocês votaram: ..." por uma que não fale em voto e tire o carimbo "VOCÊS DECIDIRAM".
 3. Escreva `fila/<canal>/<AAAA-MM-DD>-<serie>-ep<N>/roteiro.json` e, ao lado, `agendar.json`: `{ "shorts": "AAAA-MM-DDT18:00:00-03:00" }`. Se hoje já passou das 15:00 de Brasília, use o dia seguinte.
 4. Confira (seção 5), depois `git add fila && git commit && git push`. O GitHub faz voz, desenho, mixagem e agendamento.
 5. Se algum episódio da série tiver `erro.json`, leia o erro, conserte o roteiro e apague o `erro.json`. Ele não pode furar a ordem dos episódios.

@@ -12,6 +12,7 @@ import { contasBuffer, acharConta, contaOk, agendarBuffer, situacaoBuffer } from
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), ".."), TESTE = process.argv.includes("--teste");
 const GRAPH = "https://graph.facebook.com/v27.0", REPO = process.env.GITHUB_REPOSITORY || "JefersonBueno08/fabrica-canais";
 const lerJ = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return d; } };
+const vaiProInstagram = (rot) => !rot.avulso || rot.instagram === true;   // ordem do dono: 4 por dia no Instagram = novela + 1 história solta de cada canal
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));
 async function api(url, o) { const r = await fetch(url, o), j = await r.json().catch(() => ({})); if (!r.ok || j.error) throw new Error(`HTTP ${r.status} ${String(j.error?.message || j.debug_info?.message || "").slice(0, 200)}`); return j; }
 
@@ -56,7 +57,7 @@ for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico
       else if (p.status === "error") { falhas++; marcar(rede, { status: "ERRO", tentativas: (v.tentativas || 0) + 1, erro: String(p.error?.message || "o Buffer não publicou").slice(0, 300), quando: new Date().toISOString() }); }
     } catch (e) { falhas++; console.log(`  ${id}: ${rede} não deu pra conferir no Buffer`, e.message); }
     if (!TESTE && idade > 48 * 3600e3) continue;
-    const falta = ["instagram", "tiktok"].filter((r) => (buf[r] || ((r === "instagram" ? temIG : temTT) && (TESTE || idade >= 0))) && !["PUBLICADO", "PUBLICANDO", "RASCUNHO", "AGENDADO"].includes(reg[r]?.status) && (reg[r]?.tentativas || 0) < 3);
+    const falta = ["instagram", "tiktok"].filter((r) => (r === "tiktok" || vaiProInstagram(rot)) && (buf[r] || ((r === "instagram" ? temIG : temTT) && (TESTE || idade >= 0))) && !["PUBLICADO", "PUBLICANDO", "RASCUNHO", "AGENDADO"].includes(reg[r]?.status) && (reg[r]?.tentativas || 0) < 3);
     if (TESTE) { console.log(`  ${id}: faltaria ${falta.join(" e ") || "nada"}`); continue; }
     if (!falta.length) continue;
     const nome = `${canal}-${id}`, arquivo = path.join(RAIZ, "resultados", `${nome}-9x16.mp4`), legenda = rot.textos.tiktok || rot.textos.descricao;

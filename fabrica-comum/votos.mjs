@@ -21,7 +21,7 @@ const lerJ = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, "utf8
 const PLAYLIST = { lendas: "PLbOiLujPITRI", nico: "PLLd_Foum46WE" };
 const saida = { quando: new Date().toISOString() };
 for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico"]]) {
-  const eps = fs.readdirSync(path.join(RAIZ, "fila", canal)).map((id) => { const d = path.join(RAIZ, "fila", canal, id), r = lerJ(path.join(d, "roteiro.json")), y = lerJ(path.join(d, "feito.json"))?.publicado?.youtube_shorts; return ["pensao", "padaria"].includes(r?.serie) && y?.id ? { r, y } : null; })
+  const eps = fs.readdirSync(path.join(RAIZ, "fila", canal)).map((id) => { const d = path.join(RAIZ, "fila", canal, id), r = lerJ(path.join(d, "roteiro.json")), y = lerJ(path.join(d, "feito.json"))?.publicado?.youtube_shorts; return ["pensao", "padaria"].includes(r?.serie) && !r.avulso && y?.id ? { r, y } : null; })
     .filter((e) => e && new Date(e.y.agendado || e.y.quando) < new Date()).sort((a, b) => new Date(a.y.agendado || a.y.quando) - new Date(b.y.agendado || b.y.quando));
   const u = eps.at(-1); if (!u) { saida[canal] = { erro: "nenhum episódio da série publicado ainda" }; continue; }
   const base = saida[canal] = { episodio: u.r.episodio, A: 0, B: 0, opcaoA: u.r.votacao.A.fala, opcaoB: u.r.votacao.B.fala };

@@ -60,7 +60,7 @@ for (const canal of ["lendas", "nico"]) {
       if (situacao === "publicado" && video?.id && !yt.erro && privado[video.id] !== "public") situacao = SEGURADOS.has(video.id) ? "segurado de propósito" : privado[video.id] ? "não saiu (continua privado)" : "apagado do YouTube";
       if (ag.revisao && feito) situacao = "em revisão (privado)";
       if (PAUSA && novela && privado[video?.id] !== "public") situacao = "pausado (esperando a estrutura)";
-      const redes = lerJ(path.join(dir, "redes.json"), {});
+      const redes = lerJ(path.join(dir, "redes.json"), {}); if (rot.avulso && !rot.instagram) redes.instagram = { status: "NAO_VAI" };
       const slug = id.toLowerCase().replace(/[^a-z0-9-]+/g, "-");
       const thumb = await thumbPara(slug, canal, dir);
       dias.push({

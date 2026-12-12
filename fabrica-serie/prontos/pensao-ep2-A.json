@@ -1,0 +1,329 @@
+{
+ "serie": "pensao",
+ "episodio": 2,
+ "titulo": "O Lobisomem contou a verdade na entrevista",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "2/7"
+  ],
+  [
+   "HÓSPEDES",
+   "3"
+  ],
+  [
+   "PAGANDO",
+   "0",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "O Lobisomem contou a verdade na entrevista 🐺",
+  "descricao": "A Pensão da Dona Lurdes, dia 2 de 7. Ele contou tudo pro chefe, e olha no que deu.\nComenta A ou B: o mais votado decide o próximo episódio!\n#desenhoanimado #folclorebrasileiro #lobisomem",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "lobisomem",
+   "iara",
+   "saci",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "O Lobisomem contou a verdade na entrevista 🐺 Comenta A ou B! #desenhoanimado #folclorebrasileiro #lobisomem"
+ },
+ "cenas": [
+  {
+   "fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
+   "fundo": "rua_noite",
+   "destaque": [
+    "emprego",
+    "lua",
+    "cheia"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "lua",
+     "fundo": "noite",
+     "personagens": [
+      {
+       "quem": "lobisomem",
+       "pose": "susto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "lua"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Vocês votaram: ele vai contar a verdade.",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "verdade"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "confiante"
+    }
+   ],
+   "carimbo": {
+    "texto": "VOCÊS DECIDIRAM"
+   }
+  },
+  {
+   "fala": "Moço, na lua cheia eu uivo.",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "uivo"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "chefe",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "lobisomem"
+  },
+  {
+   "fala": "Uiva? Mas uiva alto?",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "alto"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "bravo"
+    }
+   ],
+   "quem": "chefe",
+   "pausa": 0.4
+  },
+  {
+   "fala": "O bairro inteiro acorda.",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "inteiro"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste"
+    }
+   ],
+   "quem": "lobisomem"
+  },
+  {
+   "fala": "O chefe ficou sério. E aí, abriu um sorriso!",
+   "fundo": "raios:azul",
+   "destaque": [
+    "sorriso"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "bravo"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "abriu",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "chefe",
+       "pose": "comemora"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Contratado! Você é o meu novo vigia da noite!",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "contratado",
+    "vigia"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "aponta",
+     "lugar": "direita"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    }
+   ],
+   "quem": "chefe",
+   "carimbo": {
+    "texto": "CONTRATADO",
+    "cor": "verde"
+   }
+  },
+  {
+   "fala": "Com o adiantamento, ele pagou o aluguel da pensão!",
+   "fundo": "sala",
+   "destaque": [
+    "pagou",
+    "aluguel"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "placar": {
+    "PAGANDO": {
+     "texto": "1",
+     "cor": "verde",
+     "quando": "pagou"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "nota",
+     "texto": "100",
+     "quando": "pagou"
+    }
+   ]
+  },
+  {
+   "fala": "Meu primeiro aluguel em três meses!",
+   "fundo": "raios:rosa",
+   "destaque": [
+    "primeiro"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "quem": "lurdes",
+   "objetos": [
+    {
+     "tipo": "coracao"
+    }
+   ]
+  },
+  {
+   "fala": "Só que a Iara chegou com uma carta na mão.",
+   "fundo": "pensao",
+   "destaque": [
+    "iara",
+    "carta"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "segura",
+     "segura": "carta",
+     "entra": true
+    }
+   ],
+   "pausa": 0.45
+  },
+  {
+   "fala": "Me chamaram pra cantar na rádio. Ao vivo!",
+   "fundo": "sala",
+   "destaque": [
+    "rádio",
+    "vivo"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "iara"
+  },
+  {
+   "fala": "E ela só canta no chuveiro! O que a Iara faz?",
+   "fundo": "banheiro",
+   "destaque": [
+    "chuveiro"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "que",
+     "fundo": "raios:verde",
+     "personagens": [
+      {
+       "quem": "iara",
+       "pose": "pensa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pergunta"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "iara",
+  "A": {
+   "fala": "leva o chuveiro pra rádio.",
+   "carta": [
+    "Levar",
+    "o chuveiro"
+   ],
+   "icone": "musica"
+  },
+  "B": {
+   "fala": "canta de olhos fechados.",
+   "carta": [
+    "Cantar de",
+    "olho fechado"
+   ],
+   "icone": "estrela"
+  }
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "serie": "padaria",
+ "episodio": 2,
+ "titulo": "A vó gravou a receita com o dedo na câmera",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "2/7"
+  ],
+  [
+   "NO CAIXA",
+   "R$ 15",
+   "vermelho"
+  ],
+  [
+   "DÍVIDA",
+   "R$ 2.000",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "A vó gravou a receita com o dedo na câmera 🥖",
+  "descricao": "Padaria da Cida, dia 2 de 7. Chegaram cem pedidos, mas pedido não é dinheiro.\nComenta A ou B: o mais votado decide o próximo episódio! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "lucro",
+   "educação financeira",
+   "empreendedorismo",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "A vó gravou a receita com o dedo na câmera 🥖 Comenta A ou B! Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "O Téo tem quinze reais pra salvar a padaria da vó!",
+   "fundo": "padaria",
+   "destaque": [
+    "quinze",
+    "reais"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 15",
+    "quando": "quinze"
+   }
+  },
+  {
+   "fala": "Vocês votaram: a receita da vó vai pra internet!",
+   "fundo": "raios:laranja",
+   "destaque": [
+    "receita",
+    "internet"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "susto"
+    }
+   ],
+   "carimbo": {
+    "texto": "VOCÊS DECIDIRAM"
+   }
+  },
+  {
+   "fala": "É só falar aqui nesse botãozinho?",
+   "fundo": "cozinha",
+   "destaque": [
+    "botãozinho"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "segura",
+     "segura": {
+      "tipo": "celular",
+      "texto": "● REC"
+     }
+    }
+   ],
+   "quem": "cida"
+  },
+  {
+   "fala": "Vó... só apareceu o seu dedo!",
+   "fundo": "cozinha",
+   "destaque": [
+    "dedo"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "teo",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Só que todo mundo riu, e chegaram cem pedidos!",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "cem",
+    "pedidos"
+   ],
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "chegaram",
+     "fundo": "raios:rosa",
+     "grande": {
+      "texto": "100 PEDIDOS",
+      "quando": "cem"
+     },
+     "personagens": [
+      {
+       "quem": "teo",
+       "pose": "susto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Vó! A gente tá rico!",
+   "fundo": "padaria",
+   "destaque": [
+    "rico"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "teo"
+  },
+  {
+   "fala": "Pedido não é dinheiro, meu filho. Cadê a farinha?",
+   "fundo": "padaria",
+   "destaque": [
+    "dinheiro",
+    "farinha"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "aponta"
+    }
+   ],
+   "quem": "cida",
+   "objetos": [
+    {
+     "tipo": "saco",
+     "quando": "farinha"
+    }
+   ]
+  },
+  {
+   "fala": "Com quinze reais, só deu pra fazer vinte lanches.",
+   "fundo": "cozinha",
+   "destaque": [
+    "quinze",
+    "vinte"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ],
+   "balcao": true,
+   "objetos": [
+    {
+     "tipo": "pao"
+    }
+   ]
+  },
+  {
+   "fala": "Vendeu tudo a três. Sessenta reais!",
+   "fundo": "feira",
+   "destaque": [
+    "sessenta",
+    "reais"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "balcao": true,
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 60",
+     "cor": "verde",
+     "quando": "sessenta"
+    }
+   },
+   "grande": {
+    "texto": "R$ 60",
+    "cor": "verde",
+    "quando": "sessenta"
+   }
+  },
+  {
+   "fala": "Tirando os quinze, o lucro foi de quarenta e cinco!",
+   "fundo": "raios:azul",
+   "destaque": [
+    "lucro"
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Vendeu",
+      "+ 60"
+     ],
+     [
+      "Farinha",
+      "- 5"
+     ],
+     [
+      "Queijo",
+      "- 6"
+     ],
+     [
+      "Manteiga",
+      "- 4"
+     ]
+    ],
+    "total": "LUCRO R$ 45"
+   }
+  },
+  {
+   "fala": "O triplo de ontem! Mas aí apareceu o gerente do mercadão.",
+   "fundo": "raios:verde",
+   "destaque": [
+    "triplo",
+    "mercadão"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "apareceu",
+     "fundo": "predio:MERCADÃO",
+     "personagens": [
+      {
+       "quem": "gerente",
+       "pose": "bravo",
+       "entra": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Te pago cem reais por dia pra parar.",
+   "fundo": "rua",
+   "destaque": [
+    "cem",
+    "reais"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "aponta",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "quem": "gerente",
+   "objetos": [
+    {
+     "tipo": "nota",
+     "texto": "100",
+     "quando": "cem"
+    }
+   ]
+  },
+  {
+   "fala": "E agora, o que o Téo faz?",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "téo"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "teo",
+  "cor": "verde",
+  "A": {
+   "fala": "aceita os cem reais.",
+   "carta": [
+    "Aceitar",
+    "R$ 100"
+   ],
+   "icone": {
+    "tipo": "nota",
+    "texto": "100"
+   }
+  },
+  "B": {
+   "fala": "recusa, e vende mais.",
+   "carta": [
+    "Recusar",
+    "e vender"
+   ],
+   "icone": "pao"
+  }
+ }
+}

@@ -27,7 +27,7 @@ if (!(rot.cenas?.length >= 8 && rot.cenas.length <= 22)) faltam.push(`entre 8 e 
 const letras = (rot.cenas || []).reduce((s, c) => s + (c.fala || "").replace(/\[[^\]]*\]\s*/g, "").length, 0);
 if (letras < 380 || letras > 800) faltam.push(`falas somando de 380 a 800 letras (tem ${letras})`);
 (rot.cenas || []).forEach((c, i) => { if (!c.fala) faltam.push(`cena ${i + 1} sem fala`); if (!c.fundo) faltam.push(`cena ${i + 1} sem fundo`); if (!c.personagens?.length && !c.objetos?.length && !c.grande && !c.conta && !c.carimbo) faltam.push(`cena ${i + 1} vazia`); });
-if (!rot.votacao?.A?.fala || !rot.votacao?.B?.fala || !rot.votacao?.quem) faltam.push("votacao com quem, A e B");
+if (rot.avulso ? rot.votacao : !rot.votacao?.A?.fala || !rot.votacao?.B?.fala || !rot.votacao?.quem) faltam.push(rot.avulso ? "história solta não tem votacao" : "votacao com quem, A e B");
 for (const k of ["shorts_titulo", "descricao", "tags"]) if (!rot.textos?.[k]?.length) faltam.push("textos." + k);
 if (rot.serie === "padaria" && !/não é recomendação|nao e recomendacao/i.test(rot.textos?.descricao || "")) faltam.push('a descrição da padaria precisa dizer "valores ilustrativos, não é recomendação de investimento"');
 if (faltam.length) { console.error("ROTEIRO REPROVADO:\n- " + faltam.join("\n- ")); process.exit(1); }

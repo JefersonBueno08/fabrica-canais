@@ -1,0 +1,371 @@
+{
+ "serie": "pensao",
+ "episodio": 2,
+ "titulo": "O Lobisomem escondeu o rabo na entrevista",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "2/7"
+  ],
+  [
+   "HÓSPEDES",
+   "3"
+  ],
+  [
+   "PAGANDO",
+   "0",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "O Lobisomem escondeu o rabo na entrevista 🐺",
+  "descricao": "A Pensão da Dona Lurdes, dia 2 de 7. Ele escondeu o rabo, mas esqueceu que o rabo balança.\nComenta A ou B: o mais votado decide o próximo episódio!\n#desenhoanimado #folclorebrasileiro #lobisomem",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "lobisomem",
+   "iara",
+   "saci",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "O Lobisomem escondeu o rabo na entrevista 🐺 Comenta A ou B! #desenhoanimado #folclorebrasileiro #lobisomem"
+ },
+ "cenas": [
+  {
+   "fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
+   "fundo": "rua_noite",
+   "destaque": [
+    "emprego",
+    "lua",
+    "cheia"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "lua",
+     "fundo": "noite",
+     "personagens": [
+      {
+       "quem": "lobisomem",
+       "pose": "susto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "lua"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Vocês votaram: esconder o rabo, e ir!",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "rabo"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste"
+    }
+   ],
+   "carimbo": {
+    "texto": "VOCÊS DECIDIRAM"
+   }
+  },
+  {
+   "fala": "Ele enfiou o rabo na calça, e entrou bem quietinho.",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "rabo",
+    "quietinho"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "chefe",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Adorei o seu currículo, rapaz!",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "adorei"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "feliz"
+    }
+   ],
+   "quem": "chefe"
+  },
+  {
+   "fala": "Só que, quando ele fica feliz, o rabo balança!",
+   "fundo": "raios:azul",
+   "destaque": [
+    "rabo",
+    "balança"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "feliz",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "lobisomem",
+       "pose": "comemora"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Ué, que ventinho é esse?",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "ventinho"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "pensa"
+    }
+   ],
+   "quem": "chefe",
+   "pausa": 0.4
+  },
+  {
+   "fala": "É o ventilador, moço!",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "ventilador"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha"
+    }
+   ],
+   "quem": "lobisomem"
+  },
+  {
+   "fala": "E o rabo varreu a mesa, a estante e o chão!",
+   "fundo": "raios:verde",
+   "destaque": [
+    "varreu"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "tamanho": "pequeno"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": "alto_esquerda",
+     "quando": "mesa"
+    },
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "estante"
+    }
+   ]
+  },
+  {
+   "fala": "Minha sala nunca ficou tão limpa. Contratado!",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "limpa",
+    "contratado"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "aponta",
+     "lugar": "direita"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    }
+   ],
+   "quem": "chefe",
+   "carimbo": {
+    "texto": "CONTRATADO",
+    "cor": "verde",
+    "quando": "contratado"
+   }
+  },
+  {
+   "fala": "Com o adiantamento, ele pagou o aluguel da pensão!",
+   "fundo": "sala",
+   "destaque": [
+    "pagou",
+    "aluguel"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "placar": {
+    "PAGANDO": {
+     "texto": "1",
+     "cor": "verde",
+     "quando": "pagou"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "nota",
+     "texto": "100",
+     "quando": "pagou"
+    }
+   ]
+  },
+  {
+   "fala": "Meu primeiro aluguel em três meses!",
+   "fundo": "raios:rosa",
+   "destaque": [
+    "primeiro"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "quem": "lurdes",
+   "objetos": [
+    {
+     "tipo": "coracao"
+    }
+   ]
+  },
+  {
+   "fala": "Só que a Iara chegou com uma carta na mão.",
+   "fundo": "pensao",
+   "destaque": [
+    "iara",
+    "carta"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "segura",
+     "segura": "carta",
+     "entra": true
+    }
+   ],
+   "pausa": 0.45
+  },
+  {
+   "fala": "Me chamaram pra cantar na rádio. Ao vivo!",
+   "fundo": "sala",
+   "destaque": [
+    "rádio",
+    "vivo"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "iara"
+  },
+  {
+   "fala": "E ela só canta no chuveiro! O que a Iara faz?",
+   "fundo": "banheiro",
+   "destaque": [
+    "chuveiro"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "que",
+     "fundo": "raios:verde",
+     "personagens": [
+      {
+       "quem": "iara",
+       "pose": "pensa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pergunta"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "iara",
+  "A": {
+   "fala": "leva o chuveiro pra rádio.",
+   "carta": [
+    "Levar",
+    "o chuveiro"
+   ],
+   "icone": "musica"
+  },
+  "B": {
+   "fala": "canta de olhos fechados.",
+   "carta": [
+    "Cantar de",
+    "olho fechado"
+   ],
+   "icone": "estrela"
+  }
+ }
+}

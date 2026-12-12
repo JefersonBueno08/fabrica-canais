@@ -1,0 +1,356 @@
+{
+ "serie": "padaria",
+ "episodio": 2,
+ "titulo": "Ele vendeu pão na porta da escola",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "2/7"
+  ],
+  [
+   "NO CAIXA",
+   "R$ 15",
+   "vermelho"
+  ],
+  [
+   "DÍVIDA",
+   "R$ 2.000",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Ele vendeu pão na porta da escola 🥖",
+  "descricao": "Padaria da Cida, dia 2 de 7. O pão de um real virou lanche de três, mas quanto sobrou?\nComenta A ou B: o mais votado decide o próximo episódio! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "lucro",
+   "educação financeira",
+   "empreendedorismo",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "Ele vendeu pão na porta da escola 🥖 Comenta A ou B! Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "O Téo tem quinze reais pra salvar a padaria da vó!",
+   "fundo": "padaria",
+   "destaque": [
+    "quinze",
+    "reais"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 15",
+    "quando": "quinze"
+   }
+  },
+  {
+   "fala": "Vocês votaram: vender pão na porta da escola!",
+   "fundo": "raios:laranja",
+   "destaque": [
+    "escola"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "carimbo": {
+    "texto": "VOCÊS DECIDIRAM"
+   },
+   "cortes": [
+    {
+     "quando": "porta",
+     "fundo": "predio:ESCOLA",
+     "personagens": [
+      {
+       "quem": "teo",
+       "pose": "segura",
+       "segura": "pao",
+       "entra": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Com manteiga e queijo, o pão de um real virou um lanche de três.",
+   "fundo": "cozinha",
+   "destaque": [
+    "um",
+    "três"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "balcao": true,
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "virou",
+     "grande": {
+      "texto": "R$ 3",
+      "cor": "verde",
+      "quando": "três"
+     },
+     "personagens": [
+      {
+       "quem": "teo",
+       "pose": "comemora"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Tem lanche quentinho!",
+   "fundo": "predio:ESCOLA",
+   "destaque": [
+    "quentinho"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "menino",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "teo"
+  },
+  {
+   "fala": "Aceita figurinha?",
+   "fundo": "rua",
+   "destaque": [
+    "figurinha"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "explica"
+    }
+   ],
+   "quem": "menino",
+   "pausa": 0.35,
+   "objetos": [
+    {
+     "tipo": "estrela"
+    }
+   ]
+  },
+  {
+   "fala": "Vendeu vinte em dez minutos. Sessenta reais!",
+   "fundo": "feira",
+   "destaque": [
+    "vinte",
+    "sessenta",
+    "reais"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "balcao": true,
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 60",
+     "cor": "verde",
+     "quando": "sessenta"
+    }
+   },
+   "grande": {
+    "texto": "R$ 60",
+    "cor": "verde",
+    "quando": "sessenta"
+   }
+  },
+  {
+   "fala": "Vó! Agora a gente tá rico mesmo!",
+   "fundo": "padaria",
+   "destaque": [
+    "rico"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "teo"
+  },
+  {
+   "fala": "Faz a conta primeiro, meu filho.",
+   "fundo": "padaria",
+   "destaque": [
+    "conta"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "aponta"
+    }
+   ],
+   "quem": "cida"
+  },
+  {
+   "fala": "Ele gastou quinze. Então, o lucro foi de quarenta e cinco!",
+   "fundo": "raios:azul",
+   "destaque": [
+    "lucro"
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Vendeu",
+      "+ 60"
+     ],
+     [
+      "Farinha",
+      "- 5"
+     ],
+     [
+      "Queijo",
+      "- 6"
+     ],
+     [
+      "Manteiga",
+      "- 4"
+     ]
+    ],
+    "total": "LUCRO R$ 45"
+   }
+  },
+  {
+   "fala": "O triplo de ontem! Mas aí apareceu o gerente do mercadão.",
+   "fundo": "raios:verde",
+   "destaque": [
+    "triplo",
+    "mercadão"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "apareceu",
+     "fundo": "predio:MERCADÃO",
+     "personagens": [
+      {
+       "quem": "gerente",
+       "pose": "bravo",
+       "entra": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Te pago cem reais por dia pra parar.",
+   "fundo": "rua",
+   "destaque": [
+    "cem",
+    "reais"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "aponta",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "quem": "gerente",
+   "objetos": [
+    {
+     "tipo": "nota",
+     "texto": "100",
+     "quando": "cem"
+    }
+   ]
+  },
+  {
+   "fala": "E agora, o que o Téo faz?",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "téo"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "teo",
+  "cor": "verde",
+  "A": {
+   "fala": "aceita os cem reais.",
+   "carta": [
+    "Aceitar",
+    "R$ 100"
+   ],
+   "icone": {
+    "tipo": "nota",
+    "texto": "100"
+   }
+  },
+  "B": {
+   "fala": "recusa, e vende mais.",
+   "carta": [
+    "Recusar",
+    "e vender"
+   ],
+   "icone": "pao"
+  }
+ }
+}

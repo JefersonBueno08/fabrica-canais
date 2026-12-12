@@ -1,0 +1,301 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "instagram": true,
+ "titulo": "Vendeu tudo e perdeu dinheiro",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Ele vendeu 20 bolos e PERDEU dinheiro 😳",
+  "descricao": "Leve dois, pague um: a fila deu a volta no quarteirão e o Téo ficou no prejuízo. Entenda a conta.\nValores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "prejuízo",
+   "promoção",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "Ele vendeu 20 bolos e PERDEU dinheiro 😳 Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "O Téo vendeu vinte bolos em uma hora, e perdeu dinheiro!",
+   "fundo": "padaria",
+   "destaque": [
+    "vinte",
+    "perdeu"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "perdeu",
+     "fundo": "raios:vermelho",
+     "personagens": [
+      {
+       "quem": "teo",
+       "pose": "susto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "alerta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Cada bolo custa oito reais pra fazer, e ele vende por dez.",
+   "fundo": "cozinha",
+   "destaque": [
+    "oito",
+    "dez"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "explica"
+    }
+   ],
+   "balcao": true,
+   "objetos": [
+    {
+     "tipo": "doce"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "vende",
+     "grande": {
+      "texto": "R$ 10",
+      "cor": "verde",
+      "quando": "dez"
+     }
+    }
+   ]
+  },
+  {
+   "fala": "Vó, tive uma ideia: leve dois, pague um!",
+   "fundo": "padaria",
+   "destaque": [
+    "dois",
+    "um"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "teo"
+  },
+  {
+   "fala": "A fila deu a volta no quarteirão!",
+   "fundo": "fachada_padaria",
+   "destaque": [
+    "fila",
+    "quarteirão"
+   ],
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": "centro"
+    },
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Me vê dois! Não, me vê oito!",
+   "fundo": "feira",
+   "destaque": [
+    "oito"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "comemora"
+    }
+   ],
+   "quem": "cliente"
+  },
+  {
+   "fala": "Vendi tudo, vó! Eu sou um gênio!",
+   "fundo": "padaria",
+   "destaque": [
+    "gênio"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "teo"
+  },
+  {
+   "fala": "Então pega o lápis, gênio.",
+   "fundo": "padaria",
+   "destaque": [
+    "lápis"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "quem": "cida",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Entraram cem reais. Só que os vinte bolos custaram cento e sessenta!",
+   "fundo": "raios:azul",
+   "destaque": [
+    "cem",
+    "cento",
+    "sessenta"
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Entrou",
+      "+ 100"
+     ],
+     [
+      "20 bolos",
+      "- 160"
+     ]
+    ],
+    "total": "PREJUÍZO R$ 60"
+   }
+  },
+  {
+   "fala": "Quanto mais eu vendia, mais eu perdia?",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "perdia"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "quem": "teo"
+  },
+  {
+   "fala": "Fila grande também dá prejuízo, meu filho.",
+   "fundo": "padaria",
+   "destaque": [
+    "prejuízo"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "aponta"
+    }
+   ],
+   "quem": "cida"
+  },
+  {
+   "fala": "No outro dia, ele fez bolo com café por doze.",
+   "fundo": "cozinha",
+   "destaque": [
+    "café",
+    "doze"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "tamanho": "pequeno"
+    }
+   ],
+   "balcao": true,
+   "objetos": [
+    {
+     "tipo": "doce",
+     "lugar": "alto_esquerda"
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M100 -30Q190 -30 180 40Q170 100 90 90\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"30\"/><path d=\"M-120 -70H110L90 120Q-5 160 -100 120Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"-5\" cy=\"-70\" rx=\"115\" ry=\"28\" fill=\"#6d4229\" stroke=\"#22141f\" stroke-width=\"10\"/><path d=\"M-40 -120Q-60 -150 -40 -180M30 -120Q10 -150 30 -180\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\"/>",
+     "lugar": "alto_direita",
+     "quando": "café"
+    }
+   ]
+  },
+  {
+   "fala": "O café custa um real. Agora, sobram três em cada venda!",
+   "fundo": "raios:verde",
+   "destaque": [
+    "sobram",
+    "três"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "grande": {
+    "texto": "+ R$ 3",
+    "cor": "verde",
+    "quando": "três"
+   }
+  },
+  {
+   "fala": "E você, já caiu numa promoção assim?",
+   "fundo": "raios:laranja",
+   "destaque": [
+    "promoção"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}
