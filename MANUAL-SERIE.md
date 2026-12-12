@@ -11,7 +11,7 @@ Os dois canais agora são novelas em desenho animado, com personagens fixos, em 
 ## 1. O que fazer todo dia
 **1 episódio por canal por dia, publicado no mesmo dia às 18:00 de Brasília.** Nada além disso.
 
-1. Leia `fila/<canal>/*/roteiro.json` dos últimos episódios que têm `"serie"`: a história continua deles. Nunca contradiga o que já aconteceu (quem já paga, quanto tem no caixa, em que dia estamos).
+1. Leia `fila/<canal>/*/roteiro.json` dos últimos episódios que têm `"serie": "pensao"` ou `"padaria"` (os outros são do formato antigo): a história continua deles. Nunca contradiga o que já aconteceu (quem já paga, quanto tem no caixa, em que dia estamos).
 2. Leia `radar/votos.json`: `vencedor` diz se ganhou A ou B, e `opcaoA`/`opcaoB` dizem o que é cada uma. Se `episodio` não for o último, se houver `erro` ou se `vencedor` for `null` (empate ou ninguém votou), escolha a opção mais divertida e **não diga que o público votou nela**.
 3. Escreva `fila/<canal>/<AAAA-MM-DD>-<serie>-ep<N>/roteiro.json` e, ao lado, `agendar.json`: `{ "shorts": "AAAA-MM-DDT18:00:00-03:00" }`. Se hoje já passou das 15:00 de Brasília, use o dia seguinte.
 4. Confira (seção 5), depois `git add fila && git commit && git push`. O GitHub faz voz, desenho, mixagem e agendamento.
