@@ -1,0 +1,16 @@
+{
+ "quando": "2026-12-12T23:24:24.639Z",
+ "publicado": {
+  "youtube_longo": {
+   "id": "hslBaowDIdo",
+   "link": "https://youtu.be/hslBaowDIdo",
+   "status": "uploaded",
+   "privacidade": "private",
+   "agendado": "2026-12-13T23:00:00Z",
+   "quando": "2026-12-12T23:24:31.548Z"
+  }
+ },
+ "saidas": [
+  "youtube_longo: ok https://youtu.be/hslBaowDIdo (private)"
+ ]
+}
