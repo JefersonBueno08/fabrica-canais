@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T23:18:03.395Z",
+ "gerado": "2026-12-12T23:34:28.720Z",
  "status": "atencao",
  "itens": [
   {
@@ -47,13 +47,13 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "2 agendado(s)",
+   "detalhe": "3 agendado(s)",
    "grave": false
   },
   {
    "nome": "Produção (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "1 na fila de produção, nenhum travado",
+   "detalhe": "0 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -83,7 +83,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 3 h",
+   "detalhe": "atualizado há 4 h",
    "grave": false
   }
  ]
