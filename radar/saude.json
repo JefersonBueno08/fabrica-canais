@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T22:36:21.424Z",
+ "gerado": "2026-12-12T23:16:57.996Z",
  "status": "atencao",
  "itens": [
   {
@@ -21,15 +21,15 @@
    "grave": false
   },
   {
-   "nome": "Autorização do TikTok (Lendas do Brasil)",
+   "nome": "TikTok pelo Buffer (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "conta ligada, chega como rascunho",
+   "detalhe": "conta ligada, publica sozinho",
    "grave": false
   },
   {
-   "nome": "Autorização do TikTok (Grana com Nico)",
+   "nome": "TikTok pelo Buffer (Grana com Nico)",
    "ok": true,
-   "detalhe": "conta ligada, chega como rascunho",
+   "detalhe": "conta ligada, publica sozinho",
    "grave": false
   },
   {
@@ -47,7 +47,7 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "3 agendado(s)",
+   "detalhe": "2 agendado(s)",
    "grave": false
   },
   {
@@ -65,7 +65,7 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Grana com Nico)",
    "ok": true,
-   "detalhe": "5 agendado(s)",
+   "detalhe": "4 agendado(s)",
    "grave": false
   },
   {
