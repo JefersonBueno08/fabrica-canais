@@ -1,0 +1,54 @@
+name: Levar episódios pro TikTok e Instagram
+
+on:
+  schedule:
+    - cron: "12 21-23 * * *"   # 18:12, 19:12 e 20:12 de Brasília (as repetições só pegam o que falhou)
+  push:
+    branches: [main]
+    paths: ["radar/gatilho-redes"]   # mudar este arquivo só confere as contas, não publica
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redes
+  cancel-in-progress: false
+
+jobs:
+  redes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Escrever as chaves (só na máquina temporária, nunca no repositório)
+        env:
+          ENV_LENDAS: ${{ secrets.ENV_LENDAS }}
+          ENV_NICO: ${{ secrets.ENV_NICO }}
+        run: |
+          echo "$ENV_LENDAS" > fabrica-terror/.env.local
+          echo "$ENV_NICO" > fabrica-nico/.env.local
+          # rascunho: até o TikTok aprovar o app, o vídeo chega na caixa de entrada e o dono toca em Postar
+          for f in fabrica-terror/.env.local fabrica-nico/.env.local; do echo "" >> $f; echo "TT_MODO=${{ vars.TT_MODO || 'rascunho' }}" >> $f; done
+      - name: Conferir as contas
+        if: github.event_name == 'push'
+        run: |
+          node fabrica-comum/redes.mjs --teste > radar/redes.txt 2>&1 || true
+          cat radar/redes.txt
+      - name: Publicar
+        if: github.event_name != 'push'
+        run: node fabrica-comum/redes.mjs
+      - name: Guardar o registro
+        if: always()
+        run: |
+          git config user.name "fabrica-bot"
+          git config user.email "fabrica-bot@users.noreply.github.com"
+          git add fila/*/*/redes.json 2>/dev/null || true
+          git add radar/redes.txt 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "redes: resultado [skip ci]" -q
+          for t in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
