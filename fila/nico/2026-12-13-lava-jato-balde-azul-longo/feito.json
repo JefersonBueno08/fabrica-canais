@@ -1,0 +1,16 @@
+{
+ "quando": "2026-12-12T23:56:21.118Z",
+ "publicado": {
+  "youtube_longo": {
+   "id": "Uc-L_Sza0r4",
+   "link": "https://youtu.be/Uc-L_Sza0r4",
+   "status": "uploaded",
+   "privacidade": "private",
+   "agendado": "2026-12-13T23:00:00Z",
+   "quando": "2026-12-12T23:56:26.370Z"
+  }
+ },
+ "saidas": [
+  "youtube_longo: ok https://youtu.be/Uc-L_Sza0r4 (private)"
+ ]
+}
