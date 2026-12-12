@@ -1,5 +1,7 @@
 # MANUAL DAS SÉRIES (ordem do dono, 12/12/2026)
 
+**Antes de tudo: se existir o arquivo `PAUSADO.md` na raiz, NÃO escreva nenhum roteiro (nem novo, nem antigo) e não faça commit. Termine dizendo "pausado pelo dono".**
+
 **Este manual substitui todos os outros.** Os formatos antigos (Nico, Tião, "Na minha cidade", "E se...?", longos 16:9) acabaram. Não escreva mais nenhum roteiro deles.
 Os dois canais agora são novelas em desenho animado, com personagens fixos, em que o público decide o próximo episódio.
 

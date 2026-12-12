@@ -17,6 +17,7 @@ const SO = args.includes("--so") ? args[args.indexOf("--so") + 1] : null;
 const TIKTOK = process.env.TIKTOK_ATIVO === "1";
 const lerJ = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return d; } };
 
+const PAUSA = fs.existsSync(path.join(RAIZ, "PAUSADO.md")); // segura só as séries novas
 const itens = [];
 for (const canal of ["lendas", "nico"]) {
   const d = path.join(FILA, canal);
@@ -25,6 +26,7 @@ for (const canal of ["lendas", "nico"]) {
     const p = path.join(d, id);
     if (!fs.existsSync(path.join(p, "roteiro.json")) || fs.existsSync(path.join(p, "feito.json"))) continue;
     if (SO && SO !== `${canal}/${id}`) continue;
+    if (PAUSA && ["pensao", "padaria"].includes(lerJ(path.join(p, "roteiro.json"))?.serie)) { console.log(`pausado pelo dono: ${canal}/${id}`); continue; }
     const err = lerJ(path.join(p, "erro.json"), { tentativas: 0 });
     if (err.tentativas >= 3) continue;
     const ag0 = lerJ(path.join(p, "agendar.json"), {}); const t0 = Math.min(...[ag0.shorts, ag0.longo].filter(Boolean).map((x) => +new Date(x)), Infinity);

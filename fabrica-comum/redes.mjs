@@ -33,6 +33,7 @@ async function instagram(env, arquivo, legenda, marcar) {
 const lerEnv = (fab) => { const f = path.join(RAIZ, fab, ".env.local"); return Object.fromEntries((fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "").split(/\r?\n/).map((l) => l.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*?)\s*$/)).filter(Boolean).map((m) => [m[1], m[2].replace(/^["']|["']$/g, "")])); };
 // ordem do dono (12/12/2026): as duas séries vão pro mesmo Instagram, o do Nico
 const { IG_USER_ID, IG_TOKEN } = lerEnv("fabrica-nico");
+if (!TESTE && fs.existsSync(path.join(RAIZ, "PAUSADO.md"))) { console.log("pausado pelo dono (PAUSADO.md): nada publicado"); process.exit(0); }
 let falhas = 0;
 for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico"]]) {
   const env = { ...lerEnv(fab), IG_USER_ID, IG_TOKEN };
