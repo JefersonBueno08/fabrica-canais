@@ -2,7 +2,7 @@ name: Atualizar o painel (lendas.admei.cloud)
 on:
   push:
     branches: [main]
-    paths: ["fila/**", "radar/**", "fabrica-terror/relatorio-semanal.json", "fabrica-nico/relatorio-semanal.json"]
+    paths: ["fila/**", "radar/**", "fabrica-comum/painel-estado.mjs", "fabrica-comum/metricas.mjs", "fabrica-comum/saude.mjs", "fabrica-terror/relatorio-semanal.json", "fabrica-nico/relatorio-semanal.json"]
   schedule:
     - cron: "5 * * * *"
   workflow_dispatch:
