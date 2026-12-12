@@ -30,10 +30,12 @@ async function instagram(env, arquivo, legenda, marcar) {
   return { id: m.id, link: link.permalink, status: "PUBLICADO", quando: new Date().toISOString() };
 }
 
+const lerEnv = (fab) => { const f = path.join(RAIZ, fab, ".env.local"); return Object.fromEntries((fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "").split(/\r?\n/).map((l) => l.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*?)\s*$/)).filter(Boolean).map((m) => [m[1], m[2].replace(/^["']|["']$/g, "")])); };
+// ordem do dono (12/12/2026): as duas séries vão pro mesmo Instagram, o do Nico
+const { IG_USER_ID, IG_TOKEN } = lerEnv("fabrica-nico");
 let falhas = 0;
 for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico"]]) {
-  const envF = path.join(RAIZ, fab, ".env.local");
-  const env = Object.fromEntries((fs.existsSync(envF) ? fs.readFileSync(envF, "utf8") : "").split(/\r?\n/).map((l) => l.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*?)\s*$/)).filter(Boolean).map((m) => [m[1], m[2].replace(/^["']|["']$/g, "")]));
+  const env = { ...lerEnv(fab), IG_USER_ID, IG_TOKEN };
   const temIG = !!(env.IG_USER_ID && env.IG_TOKEN), temTT = !!(env.TT_CLIENT_KEY && env.TT_CLIENT_SECRET && env.TT_REFRESH_TOKEN);
   console.log(`== ${canal}: Instagram ${temIG ? "ligado" : "sem chave"}, TikTok ${temTT ? "ligado" : "sem chave"}`);
   if (temIG && TESTE) await api(`${GRAPH}/${env.IG_USER_ID}?fields=username`, { headers: { authorization: `Bearer ${env.IG_TOKEN}` } }).then((j) => console.log("  Instagram ok:", j.username), (e) => { falhas++; console.log("  Instagram ERRO", e.message); });
