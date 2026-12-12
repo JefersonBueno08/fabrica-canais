@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T16:50:44.528Z",
+ "gerado": "2026-12-12T17:09:06.205Z",
  "status": "atencao",
  "itens": [
   {
@@ -13,6 +13,30 @@
    "ok": true,
    "detalhe": "funcionando",
    "grave": true
+  },
+  {
+   "nome": "Autorização do Instagram",
+   "ok": true,
+   "detalhe": "funcionando, vence em 59 dias",
+   "grave": false
+  },
+  {
+   "nome": "Autorização do TikTok (Lendas do Brasil)",
+   "ok": true,
+   "detalhe": "conta ligada",
+   "grave": false
+  },
+  {
+   "nome": "Autorização do TikTok (Grana com Nico)",
+   "ok": false,
+   "detalhe": "falta autorizar a conta",
+   "grave": false
+  },
+  {
+   "nome": "Séries novas",
+   "ok": false,
+   "detalhe": "pausadas por ordem do dono até a estrutura ficar pronta",
+   "grave": false
   },
   {
    "nome": "Créditos da ElevenLabs (voz)",
