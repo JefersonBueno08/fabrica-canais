@@ -11,6 +11,8 @@ Os dois canais agora são novelas em desenho animado, com personagens fixos, em 
 | Grana com Nico | `fila/nico/` | Padaria da Cida | `padaria` |
 
 ## 1. O que fazer todo dia
+**Começo em 14/12/2026 (segunda).** No dia 13/12 não existe episódio de novela nem história solta: escreva só as soltas do dia 14. O episódio 1 de cada novela já está pronto e agendado para 14/12 às 18:00 (pastas `2026-12-12-*-ep1`, data no `agendar.json`); o episódio 2 sai em 15/12.
+
 **4 vídeos por canal por dia (ordem do dono, 12/12/2026).** Horários de Brasília:
 
 | Hora | O que é | Vai pro Instagram? |
