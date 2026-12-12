@@ -6,6 +6,9 @@ on:
   push:
     branches: [main]
     paths: ["radar/gatilho-redes"]   # mudar este arquivo só confere as contas, não publica
+  workflow_run:
+    workflows: ["Produzir e agendar vídeos"]   # vídeo pronto: já agenda no Buffer, sem depender do relógio do GitHub
+    types: [completed]
   workflow_dispatch:
 
 permissions:

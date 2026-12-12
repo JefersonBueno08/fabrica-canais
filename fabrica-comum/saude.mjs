@@ -4,6 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { contasBuffer, acharConta, contaOk } from "./buffer.mjs";
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const lerJ = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return d; } };
 const lerEnv = (f) => (fs.existsSync(f) ? Object.fromEntries(fs.readFileSync(f, "utf8").split(/\r?\n/).map((l) => l.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/)).filter(Boolean).map((m) => [m[1], m[2].replace(/^["']|["']$/g, "")])) : {});
@@ -30,7 +31,12 @@ else try {
   const j = await (await T(`https://graph.facebook.com/v27.0/debug_token?input_token=${envIG.IG_TOKEN}`, { headers: { authorization: `Bearer ${envIG.IG_TOKEN}` } })).json(), v = j.data || {}, dias = v.expires_at ? Math.floor((v.expires_at * 1000 - Date.now()) / 864e5) : 9999;
   add("Autorização do Instagram", !!v.is_valid && dias >= 14, !v.is_valid ? "VENCEU ou foi revogada: peça pro Claude renovar" : dias > 999 ? "funcionando" : `funcionando, vence em ${dias} dias${dias < 14 ? ": peça pro Claude renovar agora" : ""}`, !v.is_valid);
 } catch (e) { add("Autorização do Instagram", false, "não deu pra conferir: " + String(e.name)); }
-for (const c of ["lendas", "nico"]) { const ok = !!lerEnv(path.join(RAIZ, FAB[c], ".env.local")).TT_REFRESH_TOKEN; add(`Autorização do TikTok (${rotulo[c]})`, ok, ok ? "conta ligada" : "falta autorizar a conta"); }
+let buf = null;
+if (envIG.BUFFER_API_KEY) try { buf = await contasBuffer(envIG.BUFFER_API_KEY); } catch (e) { add("Buffer (publica no TikTok e no Instagram)", false, "não deu pra conferir: " + String(e.message).slice(0, 120)); }
+for (const c of ["lendas", "nico"]) {
+  if (buf) { const ok = contaOk(acharConta(buf, c, "tiktok")); add(`TikTok pelo Buffer (${rotulo[c]})`, ok, ok ? "conta ligada, publica sozinho" : "falta ligar a conta no Buffer"); }
+  else { const ok = !!lerEnv(path.join(RAIZ, FAB[c], ".env.local")).TT_REFRESH_TOKEN; add(`Autorização do TikTok (${rotulo[c]})`, ok, ok ? "conta ligada, chega como rascunho" : "falta autorizar a conta"); }
+}
 if (fs.existsSync(path.join(RAIZ, "PAUSADO.md"))) add("Séries novas", false, "pausadas por ordem do dono até a estrutura ficar pronta");
 
 // 2) créditos da ElevenLabs

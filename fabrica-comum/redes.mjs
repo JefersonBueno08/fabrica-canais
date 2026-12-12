@@ -1,12 +1,14 @@
 #!/usr/bin/env node
-// Leva os episódios das séries que já saíram no YouTube pro TikTok e pro Instagram (Reels), de graça, pelas APIs oficiais.
-// O Instagram não agenda pela API: por isso isto roda depois das 18h (.github/workflows/redes.yml) e repete se algo falhar.
+// Leva os episódios das séries pro TikTok e pro Instagram (Reels), de graça.
+// Com BUFFER_API_KEY: agenda no Buffer na mesma hora do YouTube assim que o vídeo fica pronto (buffer.mjs).
+// Sem ela (ou conta desligada no Buffer): APIs oficiais, depois que o vídeo sai no YouTube (TikTok chega como rascunho).
 // Rede sem chave em <fabrica>/.env.local é pulada. Registro em fila/<canal>/<id>/redes.json: nunca publica duas vezes.
 // Uso: node redes.mjs [--teste]   (--teste: confere as contas e mostra o que faria, sem enviar nada)
 import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { contasBuffer, acharConta, contaOk, agendarBuffer, situacaoBuffer } from "./buffer.mjs";
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), ".."), TESTE = process.argv.includes("--teste");
 const GRAPH = "https://graph.facebook.com/v27.0", REPO = process.env.GITHUB_REPOSITORY || "JefersonBueno08/fabrica-canais";
 const lerJ = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return d; } };
@@ -32,27 +34,38 @@ async function instagram(env, arquivo, legenda, marcar) {
 
 const lerEnv = (fab) => { const f = path.join(RAIZ, fab, ".env.local"); return Object.fromEntries((fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "").split(/\r?\n/).map((l) => l.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*?)\s*$/)).filter(Boolean).map((m) => [m[1], m[2].replace(/^["']|["']$/g, "")])); };
 // ordem do dono (12/12/2026): as duas séries vão pro mesmo Instagram, o do Nico
-const { IG_USER_ID, IG_TOKEN } = lerEnv("fabrica-nico");
+const { IG_USER_ID, IG_TOKEN, BUFFER_API_KEY } = lerEnv("fabrica-nico");
 if (!TESTE && fs.existsSync(path.join(RAIZ, "PAUSADO.md"))) { console.log("pausado pelo dono (PAUSADO.md): nada publicado"); process.exit(0); }
-let falhas = 0;
+let falhas = 0, noBuffer = [];
+if (BUFFER_API_KEY) try { noBuffer = await contasBuffer(BUFFER_API_KEY); } catch (e) { falhas++; console.log("Buffer ERRO", e.message); if (!TESTE) process.exit(1); }   // sem isto trocaria de caminho por uma queda momentânea
 for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico"]]) {
   const env = { ...lerEnv(fab), IG_USER_ID, IG_TOKEN };
   const temIG = !!(env.IG_USER_ID && env.IG_TOKEN), temTT = !!(env.TT_CLIENT_KEY && env.TT_CLIENT_SECRET && env.TT_REFRESH_TOKEN);
-  console.log(`== ${canal}: Instagram ${temIG ? "ligado" : "sem chave"}, TikTok ${temTT ? "ligado" : "sem chave"}`);
+  const buf = Object.fromEntries(["tiktok", "instagram"].map((r) => [r, acharConta(noBuffer, canal, r)]).filter(([, c]) => contaOk(c)));
+  console.log(`== ${canal}: Instagram ${buf.instagram ? "pelo Buffer" : temIG ? "ligado" : "sem chave"}, TikTok ${buf.tiktok ? "pelo Buffer" : temTT ? "ligado (rascunho)" : "sem chave"}`);
   if (temIG && TESTE) await api(`${GRAPH}/${env.IG_USER_ID}?fields=username`, { headers: { authorization: `Bearer ${env.IG_TOKEN}` } }).then((j) => console.log("  Instagram ok:", j.username), (e) => { falhas++; console.log("  Instagram ERRO", e.message); });
   for (const id of fs.readdirSync(path.join(RAIZ, "fila", canal))) {
     const d = path.join(RAIZ, "fila", canal, id), rot = lerJ(path.join(d, "roteiro.json")), yt = lerJ(path.join(d, "feito.json"))?.publicado?.youtube_shorts;
     if (!["pensao", "padaria"].includes(rot?.serie) || !yt?.id) continue;
-    const idade = Date.now() - new Date(yt.agendado || yt.quando); if (!TESTE && (idade < 0 || idade > 48 * 3600e3)) continue;
+    if (lerJ(path.join(d, "agendar.json"))?.revisao) continue;   // esperando a aprovação do dono
+    const quando = new Date(yt.agendado || yt.quando), idade = Date.now() - quando;
     const regF = path.join(d, "redes.json"), reg = lerJ(regF, {}), marcar = (rede, v) => { reg[rede] = v; fs.writeFileSync(regF, JSON.stringify(reg, null, 1)); };
-    const falta = [temIG && "instagram", temTT && "tiktok"].filter((r) => r && !["PUBLICADO", "PUBLICANDO", "RASCUNHO"].includes(reg[r]?.status) && (reg[r]?.tentativas || 0) < 3);
+    if (!TESTE && BUFFER_API_KEY) for (const [rede, v] of Object.entries(reg)) if (v.status === "AGENDADO") try {
+      const p = await situacaoBuffer(BUFFER_API_KEY, v.post_id);
+      if (p.status === "sent") marcar(rede, { ...v, status: "PUBLICADO", link: p.externalLink, quando: p.sentAt || v.quando });
+      else if (p.status === "error") { falhas++; marcar(rede, { status: "ERRO", tentativas: (v.tentativas || 0) + 1, erro: String(p.error?.message || "o Buffer não publicou").slice(0, 300), quando: new Date().toISOString() }); }
+    } catch (e) { falhas++; console.log(`  ${id}: ${rede} não deu pra conferir no Buffer`, e.message); }
+    if (!TESTE && idade > 48 * 3600e3) continue;
+    const falta = ["instagram", "tiktok"].filter((r) => (buf[r] || ((r === "instagram" ? temIG : temTT) && (TESTE || idade >= 0))) && !["PUBLICADO", "PUBLICANDO", "RASCUNHO", "AGENDADO"].includes(reg[r]?.status) && (reg[r]?.tentativas || 0) < 3);
     if (TESTE) { console.log(`  ${id}: faltaria ${falta.join(" e ") || "nada"}`); continue; }
     if (!falta.length) continue;
     const nome = `${canal}-${id}`, arquivo = path.join(RAIZ, "resultados", `${nome}-9x16.mp4`), legenda = rot.textos.tiktok || rot.textos.descricao;
     for (const rede of falta) {
       try {
         if (!fs.existsSync(arquivo)) { const r = await fetch(`https://github.com/${REPO}/releases/download/videos/${nome}-9x16.mp4`); if (!r.ok) throw new Error("vídeo não está no link público: HTTP " + r.status); fs.mkdirSync(path.dirname(arquivo), { recursive: true }); fs.writeFileSync(arquivo, Buffer.from(await r.arrayBuffer())); }
-        if (rede === "instagram") marcar(rede, await instagram(env, arquivo, legenda, (v) => marcar(rede, v)));
+        const antes = reg[rede] || {};
+        if (buf[rede]) marcar(rede, { ...(await agendarBuffer(BUFFER_API_KEY, buf[rede], rede, arquivo, legenda, quando, (indo = true) => marcar(rede, indo ? { status: "PUBLICANDO", quando: new Date().toISOString() } : antes))), tentativas: antes.tentativas });
+        else if (rede === "instagram") marcar(rede, await instagram(env, arquivo, legenda, (v) => marcar(rede, v)));
         else {
           const pasta = path.join(RAIZ, "motions", nome); fs.mkdirSync(pasta, { recursive: true });
           fs.writeFileSync(path.join(pasta, "episodio.json"), JSON.stringify({ titulo: rot.titulo, textos: { ...rot.textos, tiktok: legenda } }));

@@ -81,7 +81,7 @@ $selo = function ($d, $rede) use ($h) {
   if ($rede === 'youtube') { $s = $d['situacao'] ?? '?'; $c = ['publicado' => 'var(--ok)', 'agendado' => '#b48cff'][$s] ?? (preg_match('/erro|não saiu/', $s) ? 'var(--brasa)' : 'var(--prod)'); $l = $d['links']['youtube'] ?? null; }
   elseif (empty($d['novela'])) return '<span class="ap">só YouTube</span>';
   elseif (($d['tipo'] ?? '') === 'longo') return '<span class="ap">só o Short vai</span>';
-  else { $r = $d['redes'][$rede] ?? null; $s = ['PUBLICADO' => 'publicado', 'RASCUNHO' => 'rascunho: toque em Postar', 'PUBLICANDO' => 'conferir no app', 'ERRO' => 'erro'][$r['status'] ?? ''] ?? 'ainda não enviado'; $c = ['publicado' => 'var(--ok)', 'erro' => 'var(--brasa)', 'ainda não enviado' => 'var(--apagado)'][$s] ?? 'var(--prod)'; if ($s === 'erro') $s .= ': ' . mb_strimwidth($r['erro'] ?? '', 0, 60, '…'); $l = $r['link'] ?? null; }
+  else { $r = $d['redes'][$rede] ?? null; $s = ['PUBLICADO' => 'publicado', 'AGENDADO' => 'agendado', 'RASCUNHO' => 'rascunho: toque em Postar', 'PUBLICANDO' => 'conferir no app', 'ERRO' => 'erro'][$r['status'] ?? ''] ?? 'ainda não enviado'; $c = ['publicado' => 'var(--ok)', 'erro' => 'var(--brasa)', 'ainda não enviado' => 'var(--apagado)'][$s] ?? 'var(--prod)'; if ($s === 'erro') $s .= ': ' . mb_strimwidth($r['erro'] ?? '', 0, 60, '…'); $l = $r['link'] ?? null; }
   $x = '<span class="pilula" style="color:' . $c . '">' . $h($s) . '</span>';
   return $l && str_starts_with($l, 'https://') ? '<a href="' . $h($l) . '" target="_blank" rel="noopener" style="text-decoration:none">' . $x . '</a>' : $x;
 };
