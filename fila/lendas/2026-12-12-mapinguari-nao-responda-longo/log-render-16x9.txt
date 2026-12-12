@@ -1,0 +1,67 @@
+status=0 signal=null error=undefined
+--stdout--
+█████████████░░░░░  80%  Streaming frame 18925/18963
+@hf-progress {"code":"capture","done":18925,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18927/18963
+@hf-progress {"code":"capture","done":18927,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18929/18963
+@hf-progress {"code":"capture","done":18929,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18931/18963
+@hf-progress {"code":"capture","done":18931,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18933/18963
+@hf-progress {"code":"capture","done":18933,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18935/18963
+@hf-progress {"code":"capture","done":18935,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18937/18963
+@hf-progress {"code":"capture","done":18937,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18939/18963
+@hf-progress {"code":"capture","done":18939,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18941/18963
+@hf-progress {"code":"capture","done":18941,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18943/18963
+@hf-progress {"code":"capture","done":18943,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18945/18963
+@hf-progress {"code":"capture","done":18945,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18947/18963
+@hf-progress {"code":"capture","done":18947,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18949/18963
+@hf-progress {"code":"capture","done":18949,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18951/18963
+@hf-progress {"code":"capture","done":18951,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18953/18963
+@hf-progress {"code":"capture","done":18953,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18955/18963
+@hf-progress {"code":"capture","done":18955,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18957/18963
+@hf-progress {"code":"capture","done":18957,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18959/18963
+@hf-progress {"code":"capture","done":18959,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18961/18963
+@hf-progress {"code":"capture","done":18961,"total":18963,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 18963/18963
+@hf-progress {"code":"capture","done":18963,"total":18963,"pct":80}
+  ██████████████████████░░░  90%  Encoding frame 18916/18963
+@hf-progress {"code":"encode","done":18916,"total":18963,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 18924/18963
+@hf-progress {"code":"encode","done":18924,"total":18963,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 18937/18963
+@hf-progress {"code":"encode","done":18937,"total":18963,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 18953/18963
+@hf-progress {"code":"encode","done":18953,"total":18963,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 18963/18963
+@hf-progress {"code":"encode","done":18963,"total":18963,"pct":90}
+  ██████████████████████░░░  90%  Assembling final video
+@hf-progress {"code":"assemble","done":0,"total":632.07,"pct":90}
+  ████████████████████████░  99%  Assembling final video
+@hf-progress {"code":"assemble","done":632.07,"total":632.07,"pct":99}
+  █████████████████████████  100%  Render complete
+
+◇  /home/runner/work/fabrica-canais/fabrica-canais/motions/lendas-2026-12-12-mapinguari-nao-responda-longo/16x9/render-bruto.mp4
+   467.4 MB · 10m 32.1s video · rendered in 52m 18.5s
+   beginframe capture · software gpu · compile 17.8s · extract 0.0s · audio 2m 18.2s · probe 0.7s · setup 8.3s · capture 51m 49.6s · encode (during capture) 51m 49.6s · assemble 0.8s
+@hf-result {"version":1,"operation":"render","reference_background":{"kind":"solid","rgb":[0,0,0]}}
+
+--stderr--
+Checking browser...
+Browser: download
+[INFO] streaming-encode gate {"renderJobId":"75cb70d7-201b-4d65-b5ff-4debbbaa1acc","enabled":true,"reason":"single_worker","configFlag":true,"durationCapEnabled":false,"outputFormat":"mp4","workerCount":1,"durationSeconds":632.07,"maxDurationSeconds":240}
