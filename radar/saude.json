@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T23:34:28.720Z",
+ "gerado": "2026-12-12T23:36:57.464Z",
  "status": "atencao",
  "itens": [
   {
@@ -33,12 +33,6 @@
    "grave": false
   },
   {
-   "nome": "Séries novas",
-   "ok": false,
-   "detalhe": "pausadas por ordem do dono até a estrutura ficar pronta",
-   "grave": false
-  },
-  {
    "nome": "Créditos da ElevenLabs (voz)",
    "ok": false,
    "detalhe": "100% usados, restam 8 de 121.086. Perto do fim: os vídeos passam pra voz grátis quando acabar",
@@ -53,13 +47,13 @@
   {
    "nome": "Produção (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "0 na fila de produção, nenhum travado",
+   "detalhe": "1 na fila de produção, nenhum travado",
    "grave": false
   },
   {
    "nome": "Rotina diária de roteiros (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "último roteiro de 2026-12-13",
+   "detalhe": "último roteiro de 2026-12-14",
    "grave": false
   },
   {
@@ -71,13 +65,13 @@
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "1 na fila de produção, nenhum travado",
+   "detalhe": "2 na fila de produção, nenhum travado",
    "grave": false
   },
   {
    "nome": "Rotina diária de roteiros (Grana com Nico)",
    "ok": true,
-   "detalhe": "último roteiro de 2026-12-13",
+   "detalhe": "último roteiro de 2026-12-14",
    "grave": false
   },
   {
