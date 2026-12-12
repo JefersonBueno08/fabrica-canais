@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T22:34:39.096Z",
+ "gerado": "2026-12-12T22:36:21.424Z",
  "status": "atencao",
  "itens": [
   {
@@ -23,13 +23,13 @@
   {
    "nome": "Autorização do TikTok (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "conta ligada",
+   "detalhe": "conta ligada, chega como rascunho",
    "grave": false
   },
   {
    "nome": "Autorização do TikTok (Grana com Nico)",
    "ok": true,
-   "detalhe": "conta ligada",
+   "detalhe": "conta ligada, chega como rascunho",
    "grave": false
   },
   {
