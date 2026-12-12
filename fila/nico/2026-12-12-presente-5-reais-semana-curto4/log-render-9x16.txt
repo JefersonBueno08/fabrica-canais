@@ -1,0 +1,71 @@
+status=0 signal=null error=undefined
+--stdout--
+treaming frame 681/800
+@hf-progress {"code":"capture","done":681,"total":800,"pct":72}
+  ██████████████████░░░░░░░  72%  Streaming frame 686/800
+@hf-progress {"code":"capture","done":686,"total":800,"pct":72}
+  ██████████████████░░░░░░░  73%  Streaming frame 691/800
+@hf-progress {"code":"capture","done":691,"total":800,"pct":73}
+  ██████████████████░░░░░░░  73%  Streaming frame 696/800
+@hf-progress {"code":"capture","done":696,"total":800,"pct":73}
+  ██████████████████░░░░░░░  73%  Streaming frame 701/800
+@hf-progress {"code":"capture","done":701,"total":800,"pct":73}
+  ██████████████████░░░░░░░  74%  Streaming frame 706/800
+@hf-progress {"code":"capture","done":706,"total":800,"pct":74}
+  ██████████████████░░░░░░░  74%  Streaming frame 711/800
+@hf-progress {"code":"capture","done":711,"total":800,"pct":74}
+  ██████████████████░░░░░░░  74%  Streaming frame 716/800
+@hf-progress {"code":"capture","done":716,"total":800,"pct":74}
+  ██████████████████░░░░░░░  75%  Streaming frame 721/800
+@hf-progress {"code":"capture","done":721,"total":800,"pct":75}
+  ██████████████████░░░░░░░  75%  Streaming frame 726/800
+@hf-progress {"code":"capture","done":726,"total":800,"pct":75}
+  ██████████████████░░░░░░░  75%  Streaming frame 731/800
+@hf-progress {"code":"capture","done":731,"total":800,"pct":75}
+  ███████████████████░░░░░░  76%  Streaming frame 736/800
+@hf-progress {"code":"capture","done":736,"total":800,"pct":76}
+  ███████████████████░░░░░░  76%  Streaming frame 741/800
+@hf-progress {"code":"capture","done":741,"total":800,"pct":76}
+  ███████████████████░░░░░░  76%  Streaming frame 746/800
+@hf-progress {"code":"capture","done":746,"total":800,"pct":76}
+  ███████████████████░░░░░░  77%  Streaming frame 751/800
+@hf-progress {"code":"capture","done":751,"total":800,"pct":77}
+  ███████████████████░░░░░░  77%  Streaming frame 756/800
+@hf-progress {"code":"capture","done":756,"total":800,"pct":77}
+  ███████████████████░░░░░░  77%  Streaming frame 761/800
+@hf-progress {"code":"capture","done":761,"total":800,"pct":77}
+  ███████████████████░░░░░░  78%  Streaming frame 766/800
+@hf-progress {"code":"capture","done":766,"total":800,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 771/800
+@hf-progress {"code":"capture","done":771,"total":800,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 776/800
+@hf-progress {"code":"capture","done":776,"total":800,"pct":78}
+  ███████████████████░░░░░░  79%  Streaming frame 781/800
+@hf-progress {"code":"capture","done":781,"total":800,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 786/800
+@hf-progress {"code":"capture","done":786,"total":800,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 791/800
+@hf-progress {"code":"capture","done":791,"total":800,"pct":79}
+  ████████████████████░░░░░  80%  Streaming frame 796/800
+@hf-progress {"code":"capture","done":796,"total":800,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 800/800
+@hf-progress {"code":"capture","done":800,"total":800,"pct":80}
+  ██████████████████████░░░  89%  Encoding frame 746/800
+@hf-progress {"code":"encode","done":746,"total":800,"pct":89}
+  ██████████████████████░░░  90%  Encoding frame 800/800
+@hf-progress {"code":"encode","done":800,"total":800,"pct":90}
+  ██████████████████████░░░  90%  Assembling final video
+@hf-progress {"code":"assemble","done":0,"total":26.64,"pct":90}
+  ████████████████████████░  99%  Assembling final video
+@hf-progress {"code":"assemble","done":26.64,"total":26.64,"pct":99}
+  █████████████████████████  100%  Render complete
+
+◇  /home/runner/work/fabrica-canais/fabrica-canais/motions/nico-2026-12-12-presente-5-reais-semana-curto4/9x16/render-bruto.mp4
+   7.5 MB · 26.7s video · rendered in 53.9s
+   beginframe capture · software gpu · compile 2.0s · extract 0.0s · audio 10.4s · probe 0.1s · setup 1.9s · capture 49.7s · encode (during capture) 49.7s · assemble 0.2s
+@hf-result {"version":1,"operation":"render","reference_background":{"kind":"unsupported_non_solid"}}
+
+--stderr--
+Checking browser...
+Browser: cache
+[INFO] streaming-encode gate {"renderJobId":"d301d2b0-3d9c-4982-bc43-bf3de30fcab1","enabled":true,"reason":"single_worker","configFlag":true,"durationCapEnabled":false,"outputFormat":"mp4","workerCount":1,"durationSeconds":26.64,"maxDurationSeconds":240}
