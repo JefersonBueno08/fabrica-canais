@@ -18,6 +18,7 @@ if (process.argv.includes("--teste")) {
   console.log("contagem de votos ok"); process.exit(0);
 }
 const lerJ = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return d; } };
+const PLAYLIST = { lendas: "PLbOiLujPITRI", nico: "PLLd_Foum46WE" };
 const saida = { quando: new Date().toISOString() };
 for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico"]]) {
   const eps = fs.readdirSync(path.join(RAIZ, "fila", canal)).map((id) => { const d = path.join(RAIZ, "fila", canal, id), r = lerJ(path.join(d, "roteiro.json")), y = lerJ(path.join(d, "feito.json"))?.publicado?.youtube_shorts; return ["pensao", "padaria"].includes(r?.serie) && y?.id ? { r, y } : null; })
@@ -27,6 +28,12 @@ for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico
   try {
     const env = Object.fromEntries(fs.readFileSync(path.join(RAIZ, fab, ".env.local"), "utf8").split(/\r?\n/).map((l) => l.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/)).filter(Boolean).map((m) => [m[1], m[2].replace(/^["']|["']$/g, "")]));
     const tk = (await (await fetch("https://oauth2.googleapis.com/token", { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" }, body: new URLSearchParams({ client_id: env.YT_CLIENT_ID, client_secret: env.YT_CLIENT_SECRET, refresh_token: env.YT_REFRESH_TOKEN, grant_type: "refresh_token" }) })).json()).access_token;
+    // cada episódio publicado entra na playlist da série; falhar aqui não pode estragar a contagem
+    try {
+      const H = { authorization: `Bearer ${tk}`, "content-type": "application/json" }, P = "https://www.googleapis.com/youtube/v3/playlistItems?part=", tem = new Set(); let pg = "";
+      do { const r = await fetch(`${P}contentDetails&maxResults=50&playlistId=${PLAYLIST[canal]}${pg}`, { headers: H }), j = await r.json(); if (!r.ok) throw new Error("HTTP " + r.status); for (const i of j.items) tem.add(i.contentDetails.videoId); pg = j.nextPageToken ? "&pageToken=" + j.nextPageToken : ""; } while (pg);
+      for (const e of eps) if (!tem.has(e.y.id)) { const r = await fetch(P + "snippet", { method: "POST", headers: H, body: JSON.stringify({ snippet: { playlistId: PLAYLIST[canal], resourceId: { kind: "youtube#video", videoId: e.y.id } } }) }); if (!r.ok) throw new Error("HTTP " + r.status); }
+    } catch (e) { console.log(`playlist ${canal}:`, e.message); }
     const por = new Map(); let pag = "";   // um voto por pessoa; vale o mais recente (a lista vem do mais novo pro mais antigo)
     for (let i = 0; i < 10; i++) {
       const r = await fetch(`https://www.googleapis.com/youtube/v3/commentThreads?part=snippet&textFormat=plainText&order=time&maxResults=100&videoId=${u.y.id}${pag}`, { headers: { authorization: `Bearer ${tk}` } }), j = await r.json();
