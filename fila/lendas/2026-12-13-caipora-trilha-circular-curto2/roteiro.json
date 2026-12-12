@@ -1,0 +1,191 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "tensa",
+ "titulo": "A trilha voltou ao mesmo lugar três vezes: a Caipora sabia da mentira 🔥",
+ "gancho": "A TRILHA VOLTA",
+ "legenda_estilo": "pop",
+ "fim": {
+  "titulo": "CONFESSARIA?",
+  "sub": "comenta aí"
+ },
+ "variante": {
+  "gancho": "dialogo",
+  "genero": "lenda-folclore",
+  "premissa": "caipora-mentira-do-cacador",
+  "duracao": "30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "textos": {
+  "shorts_titulo": "A trilha voltou ao mesmo lugar três vezes: a Caipora sabia da mentira 🔥 #shorts",
+  "youtube_titulo": "A trilha voltou ao mesmo lugar três vezes: a Caipora sabia da mentira 🔥",
+  "tiktok": "A Caipora prendeu o caçador na mata 🔥 #fyp #caipora #lendasbrasileiras #folclore",
+  "descricao": "O caçador seu Nonato mentiu sobre o filhote de paca e a trilha começa a voltar ao mesmo lugar. A Caipora protege a mata e a regra é nunca mentir pra ela. Uma lenda do folclore brasileiro contada como filme.\n\nVocê teria confessado? Comenta aqui!\n\n#shorts #caipora #lendasbrasileiras #folclore",
+  "tags": [
+   "caipora",
+   "caçador",
+   "mata",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "lendas do brasil"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "“Tião, essa trilha já passou aqui três vezes!” O seu Nonato suava, rodando na mata.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "três vezes"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Ele caçou um filhote escondido e jurou que não. A Caipora, dona da mata, ria nas árvores.",
+   "cena": {
+    "tipo": "arvore",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "dona da mata"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Um assobio cortou o ar e uma cabeleira vermelha passou num porco-do-mato. Regra: nunca mentir pra ela.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "assustado",
+     "lanterna": true
+    }
+   },
+   "destaques": [
+    "nunca mentir"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 3.0,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Acendi um fumo no toco. O seu Nonato caiu de joelhos: “Eu matei o filhote!” A trilha apareceu.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "fumo de rolo"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.0,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Na saída, o porco-do-mato nos olhou de longe. Você teria confessado?",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "teria confessado"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  }
+ ],
+ "voz_paga": true
+}

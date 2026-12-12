@@ -1,0 +1,188 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "tensa",
+ "titulo": "A Cuca cantou a cantiga de ninar errada e o Léo quase terminou 🐊",
+ "gancho": "NÃO TERMINE O VERSO",
+ "legenda_estilo": "quadrinho",
+ "fim": {
+  "titulo": "TERMINARIA?",
+  "sub": "comenta aí"
+ },
+ "variante": {
+  "gancho": "cena-de-acao",
+  "genero": "lenda-folclore",
+  "premissa": "cuca-cantiga-de-ninar",
+  "duracao": "30s",
+  "legenda": "quadrinho",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "textos": {
+  "shorts_titulo": "A Cuca cantou a cantiga de ninar errada e o Léo quase terminou 🐊 #shorts",
+  "youtube_titulo": "A Cuca cantou a cantiga de ninar errada e o Léo quase terminou 🐊",
+  "tiktok": "A Cuca cantou lá fora 🐊 #fyp #cuca #lendasbrasileiras #folclore",
+  "descricao": "Onze da noite, a Cuca canta a cantiga de ninar errada na janela do quarto. A regra da vó: quem termina o verso dela vira dela. Uma lenda do folclore brasileiro contada como filme.\n\nVocê terminaria o verso dela? Comenta aqui!\n\n#shorts #cuca #lendasbrasileiras #folclore",
+  "tags": [
+   "cuca",
+   "cantiga de ninar",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "lendas do brasil"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Onze da noite e o Léo ainda acordado. Lá fora, alguém cantava a cantiga de ninar, errada.",
+   "cena": {
+    "tipo": "camaCima",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "cantiga de ninar"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Era a Cuca, a velha de cara de jacaré. Minha avó avisou: “Quem termina o verso vira dela.”",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "quem termina o verso"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Léo, sonolento, abriu a boca: “Dorme, neném, que a Cuca vai...” Eu tapei a boca dele com a mão.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "tapei a boca"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 3.0,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Cantei baixinho o final trocado: “...que a Cuca vai embora.” A janela bateu e o cheiro de lama sumiu.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "determinado"
+    }
+   },
+   "destaques": [
+    "vai embora"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.0,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "De manhã, só uma pegada de jacaré no peitoril. Você terminaria o verso?",
+   "cena": {
+    "tipo": "telhado",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "pegada de jacaré"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}

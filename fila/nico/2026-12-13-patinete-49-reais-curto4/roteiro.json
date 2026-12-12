@@ -1,0 +1,284 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "aviso": false,
+ "voz": "pm_santa",
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "alegre",
+ "titulo": "O patinete custava R$ 49,90. O Lucas gastou quase R$ 400 🛴",
+ "gancho": "SÓ HOJE: R$ 400",
+ "legenda_estilo": "pop",
+ "variante": {
+  "gancho": "pergunta",
+  "genero": "comedia-de-erro",
+  "premissa": "patinete-promocao-extras",
+  "duracao": "30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "alegre"
+ },
+ "textos": {
+  "shorts_titulo": "O patinete custava R$ 49,90. O Lucas gastou quase R$ 400 🛴 #shorts",
+  "youtube_titulo": "O patinete custava R$ 49,90. O Lucas gastou quase R$ 400 🛴",
+  "tiktok": "Patinete de R$ 49,90 que custou quase R$ 400 🛴 #fyp #dinheiro #educacaofinanceira #promocao",
+  "descricao": "O Lucas viu um patinete de R$ 49,90 com a placa de só hoje e foi comprando capacete, conserto, seguro e carregador. Uma comédia de erro sobre promoção que sai cara.\n\nQuanto você já gastou por causa de um só hoje? Conta aqui!\n\n#shorts #promocao #educacaofinanceira #dinheiro\n\nValores ilustrativos, não é recomendação financeira.",
+  "tags": [
+   "patinete",
+   "promoção",
+   "compra por impulso",
+   "grana com nico",
+   "educação financeira"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Quanto custa um patinete de quarenta e nove e noventa? Pro Lucas, quase quatrocentos.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PROMO",
+      "valor": "R$ 49,90",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "quase quatrocentos"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“Só hoje!”, gritou o vendedor. Aí: “Sem capacete não sai.” Capacete: oitenta e nove reais.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "cruzado"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "CAPACETE",
+      "valor": "R$ 89",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "capacete"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 3.0,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "A roda travou: cinquenta. O cadeado anti-roubo: cento e vinte. O carregador: noventa.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "JÁ VAI",
+      "valor": "R$ 259",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "carregador"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O pai olhou a nota e disse: “Filho, o carregador já vinha na caixa em outra loja.” Total: trezentos e noventa e nove.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "TOTAL",
+      "valor": "R$ 399",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "trezentos e noventa e nove"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Some os extras antes de comprar. Quanto você já gastou por causa de um só hoje?",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SOMA",
+      "valor": "OS EXTRAS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "soma os extras"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  }
+ ],
+ "voz_paga": true
+}

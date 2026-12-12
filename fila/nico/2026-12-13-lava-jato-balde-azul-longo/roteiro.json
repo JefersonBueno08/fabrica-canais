@@ -1,0 +1,3065 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "aviso": false,
+ "voz": "pm_santa",
+ "velocidade": 0.95,
+ "formatos": [
+  "16x9"
+ ],
+ "musica": "tensa",
+ "musicaVol": 0.14,
+ "sem_elevenlabs": true,
+ "titulo": "Tinha 30 dias e R$ 200 pra juntar R$ 3.000 contra o Beto: o balde azul 🚗💧",
+ "gancho": "BALDE AZUL: R$ 3.000",
+ "legenda_estilo": "caixa",
+ "variante": {
+  "gancho": "cena-de-acao",
+  "genero": "negocio-rivalidade",
+  "premissa": "lava-jato-balde-azul",
+  "duracao": "10-11min",
+  "legenda": "caixa",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "thumb": {
+  "ilustracao": "cofre-aberto",
+  "curta": "LAVA-JATO: R$ 3.000",
+  "linhas": [
+   "30 DIAS",
+   "*R$ 3.000*",
+   "CONTRA O BETO"
+  ],
+  "selo": "GRANA COM NICO",
+  "arte": "Colorful cartoon illustration of a determined round-headed boy in a green hoodie washing a car with foam, a battered blue bucket full of coins and bills in the foreground, a rival boy with crossed arms in front of a tire shop across the street, a big golden clock on the wall, bright sunny street, no text"
+ },
+ "textos": {
+  "youtube_titulo": "Tinha 30 dias e R$ 200 pra juntar R$ 3.000 contra o Beto: o balde azul 🚗💧",
+  "descricao": "Trinta dias, duzentos reais e um balde azul. O Nico monta um lava-jato contra o rival Beto, com a ajuda do primo Lucas, da tia Neide e do vô Chico, para juntar R$ 3.000 de aluguel antes que o seu Armando tome o ponto. Uma história sobre margem de lucro, guerra de preço, pagamento adiantado, reserva e dívida com juro alto.\n\nCapítulos:\n0:00 Clímax: R$ 3.000 e o balde azul\n0:10 Trinta dias antes: os R$ 200\n0:48 O balde azul do vô Chico\n1:28 O rival Beto\n1:37 A tia Neide e o custo por carro\n2:09 Dia 3: a chuva\n2:30 Dia 4: o preço de R$ 10\n3:48 O pacote adiantado\n4:22 O conselho do vô\n5:05 Dia 12: o fone e o salário do Lucas\n5:50 Dia 16: a geladeira e a reserva\n6:34 Seu Tonho e os juros de 20%\n7:39 O Beto perde tudo\n8:11 A transportadora das seis vans\n8:57 Dia 30: faltam R$ 40\n9:44 O teste do seu Armando\n10:28 A lição e a pergunta final\n\nSe o seu rival baixasse o preço para te derrubar, você baixaria também ou seguraria o seu? Comenta aqui!\n\nValores ilustrativos, não é recomendação financeira.\n\n#educacaofinanceira #dinheiro #empreender #historia #lavajato",
+  "tags": [
+   "lava-jato",
+   "negócio",
+   "rivalidade",
+   "margem de lucro",
+   "pagamento adiantado",
+   "reserva de emergência",
+   "juros",
+   "grana com nico",
+   "educação financeira",
+   "empreender"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Dia trinta, seis da tarde. O seu Armando, dono do ponto, estendeu a mão e disse: “Três mil de aluguel ou você sai hoje.” No balde azul, eu tinha mil novecentos e quarenta.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FALTA",
+      "valor": "R$ 1.060",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "seis da"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas pra entender como eu cheguei a esse aperto, preciso voltar trinta dias. Eu me chamo Nico, tenho quinze anos, e tudo começou com uma frase do meu pai.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "30 DIAS",
+      "valor": "ANTES",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "entender como"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“Nico, aqui estão duzentos reais. Em trinta dias, você me mostra um negócio de pé, ou devolve tudo.” Eu olhei a nota e senti um frio na barriga.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "normal"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SEU VALDIR",
+      "valor": "R$ 200",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "duzentos reais"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Minha ideia veio na hora. Em frente à loja de pneus tinha um terreno com uma torneira e nenhuma lavagem de carro num raio de cinco quarteirões.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "IDEIA",
+      "valor": "LAVA-JATO",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "veio na"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O terreno era do seu Armando, um senhor sério de chapéu. Ele olhou pra mim e falou: “Aluguel é três mil por mês. Mas a gente acerta só no fim.” Esse prazo virou meu relógio.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "vo",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PONTO",
+      "valor": "R$ 3.000",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "três mil por mês"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 0,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Meu avô Chico trouxe um balde azul todo amassado. “Esse balde foi o cofre do meu primeiro negócio. Tudo que entrar, entra nele.” O balde azul virou meu símbolo.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "vo",
+      "x": 770,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "BALDE",
+      "valor": "AZUL",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "balde azul"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Gastei cento e oitenta em shampoo, flanelas, esponjas e uma mangueira de segunda mão. Sobraram vinte reais. Anotei tudo no caderno que a tia Neide me deu.",
+   "cena": {
+    "fundo": "loja",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "normal"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "COMPREI",
+      "valor": "R$ 180",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "cento e oitenta"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia um, sábado de sol. O primeiro cliente foi o seu Zé do pão. Lavei o carro dele com o maior capricho do mundo e cobrei quinze reais. Entrou o primeiro dinheiro no balde.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "1º CLIENTE",
+      "valor": "R$ 15",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "quinze reais"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Meu primo Lucas chegou correndo e virou meu ajudante. No fim do dia, cinco carros. Setenta e cinco reais no balde azul. Eu dancei de alegria na frente da loja de pneus.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 1",
+      "valor": "R$ 75",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "setenta e cinco"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Só que a alegria durou pouco. Do outro lado da rua, o Beto me olhava de braços cruzados. O Beto é o filho do dono da loja de pneus e meu rival desde a escola.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "cruzado"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "BETO",
+      "valor": "APARECEU",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "o Beto"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Isso aqui é meu ponto, Nico”, ele falou, rindo. “Vou abrir um lava-jato melhor que o seu, com mangueira de verdade.” Eu respondi: “A rua é de todo mundo.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "cruzado"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "cruzado"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "BETO",
+      "valor": "“É MEU”",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "é meu"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 0,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite, a tia Neide, que trabalha com contas, abriu o meu caderno e fez duas colunas. “Nico, antes de tudo, quanto custa lavar um carro? Não é o preço, é o custo.”",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "TIA NEIDE",
+      "valor": "CADERNO",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "a tia Neide"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Nós medimos: shampoo, água, flanela e o desgaste da esponja deram três reais e vinte por carro. Cobrando quinze, o lucro era onze e oitenta. Pela primeira vez, eu entendi o que é margem.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "CUSTO",
+      "valor": "R$ 3,20",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "shampoo água"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“Pra juntar três mil em trinta dias”, a tia falou, “você precisa de cem reais de lucro por dia, sem faltar nenhum.” Cem por dia. Escrevi isso na capa do caderno em letras grandes.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "normal"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "META",
+      "valor": "R$ 100/DIA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "cem por dia"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 3.0,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Dia três, choveu o dia inteiro. Nenhum carro. Fiquei olhando o balde vazio debaixo do toldo e senti o primeiro medo de verdade. A meta já estava dois dias atrasada.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "normal"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 3",
+      "valor": "CHUVA",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "dia três"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3.0,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Meu primo Lucas perguntou: “Vai desistir?” Eu respondi: “Dia ruim também faz parte do negócio.” Lembrei do vô: o balde só enche se a gente aparecer, chova ou faça sol.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 3",
+      "valor": "R$ 0",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "Lucas perguntou"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No dia quatro, o Beto abriu o lava-jato dele ao lado do meu, com uma placa enorme e um som alto. E um cartaz que me fez gelar: “Lavagem R$ 10”. Cinco reais mais barato que o meu.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "BETO",
+      "valor": "ABRIU",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "abriu"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Os clientes foram pra lá, em fila. Eu fiquei com dois carros no dia. Doze reais de lucro líquido. A conta da meta estourou na minha cabeça: faltavam muitos dias pra recuperar.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "cruzado"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PREÇO",
+      "valor": "R$ 10",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "foram pra"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "À noite, perguntei à tia Neide: “Será que eu baixo pra dez também?” Ela fez as contas no caderno e mostrou: com dez reais, meu lucro caía pra seis e oitenta. Eu precisaria lavar o dobro de carros.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "BAIXAR?",
+      "valor": "R$ 10",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "perguntei à"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.0,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Agora pensa no Beto”, ela disse. “O pai dele paga o terreno, as luzes e a mangueira. Se ele cobra dez, ele tem custo. Será que ele ganha alguma coisa?” Aquela dúvida mudou meu jogo.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PERGUNTA",
+      "valor": "DELE",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "o Beto"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia seis, eu fiquei observando o Beto a manhã inteira. Contei os carros dele: onze. Com dez reais de preço e um funcionário pago, ele tinha pouco lucro. Ele estava pagando pra ganhar fama.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 6",
+      "valor": "CALCULADORA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "dia seis"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Foi aí que eu tive a ideia. Em vez de brigar no preço, criei um pacote: quatro lavagens por cinquenta reais, pago adiantado. Eu ganhava dinheiro antes e o cliente ganhava desconto de dez reais.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PACOTE",
+      "valor": "4 POR R$ 50",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "pacote"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A primeira a comprar foi a mãe do Lucas, dona Marta. Cinquenta reais entraram no balde de uma vez. Fiquei com o dinheiro na mão e a certeza de que clientes fiéis valem mais do que clientes de uma vez só.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "1º PACOTE",
+      "valor": "R$ 50",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "a comprar"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 3.0,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Dia oito, vendi cinco pacotes só no bairro. Duzentos e cinquenta reais entraram antes de eu lavar um carro. Nesse ritmo, a meta ficava possível. O balde azul estava pesado de novo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 8",
+      "valor": "5 PACOTES",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "cinco pacotes"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Mas o Beto não ficou parado. No dia nove, a placa dele mudou: “Lavagem R$ 8”. Ele estava perdendo dinheiro de propósito pra me tirar do ponto. Meu estômago embrulhou.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "cruzado"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "BETO",
+      "valor": "R$ 8",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "Beto não"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Conversei com o vô Chico. Ele coçou o queixo: “Nico, quem vende abaixo do custo não vence, só adia o fim. Você aguenta mais do que ele. Mantém o preço e dá motivo pra voltar.”",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "vo",
+      "x": 770,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "VÔ CHICO",
+      "valor": "CONSELHO",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "o vô"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Fiz como o vô falou. Mantive o preço de quinze e passei a encerar o painel de graça e deixar um cheirinho no carro. Quem lavava uma vez voltava, e eu anotava o nome de cada um no caderno.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "normal"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SEM BRIGA",
+      "valor": "DE PREÇO",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "o vô"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia doze, o balde tinha seiscentos e quarenta reais. A fila no meu lado crescia, e o Beto, do outro lado, só tinha curiosos. A meta de cem por dia estava de volta ao jogo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 12",
+      "valor": "R$ 640",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "seiscentos e quarenta"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Mas na noite do dia doze, contei o balde e deu noventa reais a menos. Olhei pro Lucas. Ele baixou a cabeça: “Eu peguei emprestado pra comprar um fone. Eu ia repor.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "CADÊ",
+      "valor": "R$ 90?",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "noventa reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Fiquei com raiva. Mas lembrei de quando eu mesmo gastei a mesada antes do dia vinte. “Lucas, o balde não é nosso bolso. Dinheiro do negócio e dinheiro de gente são separados.”",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FONE",
+      "valor": "R$ 90",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "raiva Mas"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3.0,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "A tia Neide sugeriu uma regra: o Lucas passaria a receber um salário fixo de dez reais por dia, por escrito. Assim ele não pegaria dinheiro do balde, e eu saberia o custo de cada dia.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SALÁRIO",
+      "valor": "DO LUCAS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "um salário"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O Lucas repôs os noventa em dois dias, trabalhando em dobro. A confiança voltou, e com o salário combinado ele passou a cuidar do balde como se fosse dele. Dia quatorze, novecentos reais.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 14",
+      "valor": "R$ 900",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "novecentos reais"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 3.0,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "No dia quinze, o seu Armando apareceu de chapéu, sem avisar. Ficou parado, olhando tudo: a fila, o Beto, o balde azul. Eu senti o suor escorrer pelas costas. Ele só anotou algo e foi embora.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SEU ARMANDO",
+      "valor": "CHEGOU",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "seu Armando"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3.0,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "No dia dezesseis, uma notícia ruim. A geladeira da minha mãe queimou, e ela precisava de quatrocentos reais pro conserto. Eu abri o balde e pensei: “Se eu pegar, a meta cai.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "normal"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 16",
+      "valor": "GELADEIRA",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "a geladeira"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A mãe nem pediu. Só olhou pro chão. Eu fiquei dividido entre o negócio e a minha família. Pensei no que a tia disse sobre reserva de emergência e entendi que eu não tinha nenhuma.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "MÃE",
+      "valor": "PRECISA",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "a mãe"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“Se você tivesse separado dez por cento de cada dia”, a tia explicou, “hoje o conserto sairia da reserva, e não do negócio.” Aprendi aquilo do jeito mais caro.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "RESERVA",
+      "valor": "10%",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "reserva"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Decidi emprestar quatrocentos reais pra minha mãe, no caderno, com data pra devolver, sem juros. Ela me abraçou e prometeu pagar em duas semanas. Ficou registrado, porque família também merece contrato.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "normal"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "EMPRÉSTIMO",
+      "valor": "SEM JUROS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "sem juros"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia dezoito, o balde estava com setecentos reais. Faltavam doze dias e dois mil e trezentos. A meta agora pedia cento e noventa por dia, quase o dobro. Meu coração disparou.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 18",
+      "valor": "R$ 700",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "setecentos reais"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 0,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Foi quando apareceu o seu Tonho, o homem do dinheiro rápido. “Te empresto dois mil agora. Você me devolve dois mil e quatrocentos em trinta dias.” Era uma oferta que parecia a salvação.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "cruzado"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SEU TONHO",
+      "valor": "JUROS 20%",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "seu Tonho"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 3.0,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Mostrei pra tia Neide. Ela pegou a calculadora: “Vinte por cento ao mês são quatrocentos reais de juro em dois mil, e ele quer tudo no dia trinta. Isso é uma corda no pescoço.”",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "20%",
+      "valor": "AO MÊS",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "vinte por cento"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O vô Chico concordou: “Quem entra em dívida pra salvar o negócio, no fim trabalha só pra pagar o juro.” Naquela noite, rasguei o papel do seu Tonho e fui dormir mais leve.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "cruzado"
+     },
+     {
+      "el": "vo",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "EMPRÉSTIMO",
+      "valor": "NÃO",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "Chico concordou"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e um, o balde azul tinha mil e trezentos. Mantive o pacote e o cuidado com cada cliente. O Lucas já sabia o nome de todo mundo e os clientes perguntavam por ele.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 21",
+      "valor": "R$ 1.300",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "mil e trezentos"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Do outro lado, o Beto já não fazia barulho. Os dois funcionários dele saíram, a mangueira estava quebrada e a fila sumiu. Ele me olhou de longe e eu não senti vontade nenhuma de comemorar.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "BETO",
+      "valor": "SEM CLIENTE",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "o Beto"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e três, o Beto veio me procurar, sem sorriso. “Meu pai cortou o dinheiro do negócio, Nico. Eu perdi tudo, e ainda devo pro meu pai. Você tava certo.” Eu fiquei calado um tempo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "BETO",
+      "valor": "SOZINHO",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "e três"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Respirei fundo e falei: “A rua é grande. Vem trabalhar comigo. Salário de dez reais por dia, e se a meta for batida, você ganha uma parte do lucro.” Ele me olhou sem acreditar.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "normal"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PROPOSTA",
+      "valor": "SÓCIO",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "e falei"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Fechado”, ele disse, e apertou minha mão. Naquela tarde, o Beto lavou o primeiro carro do meu lado, e o Lucas ensinou o jeito certo de passar a flanela. A fila dobrou.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "BETO",
+      "valor": "TOPOU",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "ele disse"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e cinco, apareceu uma transportadora com seis vans. O gerente falou: “Lavo as seis toda semana, pago em trinta dias.” Seis vans por semana era dinheiro grande, mas só chegaria depois do prazo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 25",
+      "valor": "VANS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "seis vans"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Conversei com a tia: “Se eu aceitar, trabalho de graça por um mês e só recebo depois do aluguel.” Ela disse: “Negócio quebra não por falta de venda, mas por falta de dinheiro no caixa na hora certa.”",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "VANS",
+      "valor": "PAGA EM 30",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "a tia"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3.0,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Voltei ao gerente e disse: “Metade adiantada, metade em quinze dias, e eu lavo as seis vans.” Ele pensou, coçou o queixo e topou. Entraram quinhentos e quarenta reais ali, na hora.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "ADIANTADO",
+      "valor": "50%",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "metade adiantada"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e sete, o balde tinha dois mil e duzentos. Faltavam oitocentos. O Beto e o Lucas lavavam em dupla, e eu cuidava do caderno. A equipe virou um time de verdade.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 27",
+      "valor": "R$ 2.200",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "dois mil e duzentos"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No dia vinte e oito, a mangueira arrebentou e a água jorrou pra todo lado. Conserto: cento e vinte reais. Uma semana antes eu entraria em pânico. Dessa vez eu tirei da reserva de dez por cento e segui.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 28",
+      "valor": "RACHADO",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "a mangueira"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 3.0,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Dia vinte e nove, contei o balde pela terceira vez: dois mil setecentos e oitenta e três reais. Faltavam duzentos e dezessete. Passei a noite sem dormir fazendo conta no caderno.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "normal"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 29",
+      "valor": "R$ 2.780",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "dois mil setecentos e oitenta"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.0,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Chegou o dia trinta, e a gente lavou carro a manhã inteira sem parar. Às quatro da tarde, o balde estava com dois mil novecentos e sessenta. Faltavam quarenta reais. E o seu Armando já tinha chegado.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "cruzado"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 30",
+      "valor": "ATRASO",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "dia trinta"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 02.mp3",
+     "em": 0,
+     "vol": 0.4
+    },
+    {
+     "arq": "Hits - impacts/Boom 3.mp3",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 3.0,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Ele se sentou numa cadeira de plástico, de chapéu, sem falar nada. Cada carro que eu lavava eu sentia o olhar dele nas minhas costas. O relógio da loja de pneus marcava cinco e meia.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SEU ARMANDO",
+      "valor": "CHEGOU",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "sentou numa"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 3.0,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "fala": "Às cinco e quarenta, entrou um carro velho que eu conhecia: o do meu pai. Ele desceu e falou: “Lava com capricho, que o filho é caprichoso.” Pagou os quinze reais e deixou vinte de gorjeta.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "ÚLTIMO",
+      "valor": "CARRO",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "e quarenta"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Contei de novo: três mil menos cinco. Faltavam cinco reais. O Beto olhou pra mim, tirou uma nota de cinco do bolso e colocou no balde sem falar nada. O balde azul fechou em três mil, certinho.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "FALTAM",
+      "valor": "R$ 5",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "novo três"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 0,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Estendi o balde pro seu Armando: “Aqui, seu Armando. Três mil reais, contados.” Ele pegou, olhou nos meus olhos e não contou. Só deu um sorriso devagar.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "ALUGUEL",
+      "valor": "R$ 3.000",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "três mil"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“Eu nunca quis o dinheiro”, ele falou. “Eu queria saber quem sabia contar. Seu avô Chico trabalhou comigo quarenta anos, e me falou que o neto dele ia aparecer.” Ele devolveu o balde cheio.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "vo",
+      "x": 770,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SEU ARMANDO",
+      "valor": "“DEVOLVE”",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "devolve"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Meu avô chorou de alegria. O balde azul era dele, e ele tinha cedido pro seu Armando testar o garoto. Fiquei sem palavras. Todo aquele medo tinha sido um teste de caderno e paciência.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "vo",
+      "x": 770,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "VÔ CHICO",
+      "valor": "ORGULHO",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "meu avô"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Em casa, meu pai olhou o caderno de cima a baixo e disse: “Duzentos reais viraram um negócio de pé. Pode ficar com tudo, filho.” Os três mil continuavam no balde, e agora eram meus.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "PAI",
+      "valor": "“ORGULHO”",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "meu pai"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas a tia Neide deu o último conselho: “Separa vinte por cento pra reserva, paga o Lucas e o Beto o que combinou e reinveste o resto.” Foi o que eu fiz, e guardei seiscentos reais.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "20%",
+      "valor": "RESERVA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "vinte por cento"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No dia seguinte, penduramos uma placa nova, feita pelo Beto: “Lava-Jato Balde Azul, três sócios”. O Lucas, o Beto e eu. A fila dava a volta na esquina e o vô sentado na calçada.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "lucas",
+      "x": 770,
+      "pose": "comemora"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "DIA 31",
+      "valor": "NOVA PLACA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "seguinte penduramos"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A lição que eu guardo: quem conhece o próprio custo, separa o dinheiro do negócio do bolso e não se endivida com juro alto consegue vencer sem baixar o preço pra ninguém.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "vo",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "LIÇÃO",
+      "valor": "1 FRASE",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "lição"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E aí, se o seu rival baixasse o preço pra te derrubar, você baixaria também ou seguraria o seu? Comenta aqui. E se gostou da história, o balde azul continua cheio no próximo vídeo.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "E VOCÊ?",
+      "valor": "COMENTA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "se o"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}

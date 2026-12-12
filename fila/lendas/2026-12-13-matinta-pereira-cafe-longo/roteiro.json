@@ -1,0 +1,1697 @@
+{
+ "canal": "lendas",
+ "voz": "pm_alex",
+ "velocidade": 0.9,
+ "formatos": [
+  "16x9"
+ ],
+ "musica": "tensa",
+ "musicaVol": 0.5,
+ "sem_elevenlabs": true,
+ "pausa": 0.55,
+ "titulo": "O assobio na janela pediu café e eu prometi: se esquecesse, ele voltaria 🐦☕",
+ "gancho": "ME DÁ CAFÉ",
+ "legenda_estilo": "padrao",
+ "fim": {
+  "titulo": "VOCÊ LEVARIA?",
+  "sub": "comenta a sua lenda"
+ },
+ "variante": {
+  "gancho": "cena-de-acao",
+  "genero": "lenda-folclore",
+  "premissa": "matinta-pereira-promessa-de-cafe",
+  "duracao": "10-11min",
+  "legenda": "padrao",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "thumb": {
+  "cena": "tiaoThumb",
+  "o": {},
+  "ilustracao": "casa-misteriosa",
+  "curta": "ME DÁ CAFÉ",
+  "linhas": [
+   "O ASSOBIO PEDIU",
+   "*CAFÉ*",
+   "MATINTA PEREIRA"
+  ],
+  "selo": "LENDAS DO BRASIL",
+  "arte": "Colorful cartoon illustration of a small round-headed boy with a big hat holding a white enamel cup of steaming coffee on a wooden stilt house porch by an Amazon river at night, a huge black bird with glowing red eyes perched on the roof above, full moon, lantern light, deep blue and orange, no text"
+ },
+ "textos": {
+  "youtube_titulo": "O assobio na janela pediu café e eu prometi: se esquecesse, ele voltaria 🐦☕",
+  "descricao": "Um assobio fino na janela, uma voz de mulher pedindo café e uma regra que ninguém pode quebrar: promessa feita é promessa cumprida. O Tião, o vô Dico, a tia Nazaré, o pescador seu Raul e a misteriosa dona Tereza numa vila de palafitas à beira do rio. Uma lenda do folclore brasileiro, a Matinta Pereira, contada como filme.\n\nCapítulos:\n0:00 Clímax: o assobio pede café\n0:13 Sete noites antes: Boca do Igarapé\n0:25 O vô Dico e a xícara esmaltada\n1:49 A lenda da Matinta Pereira\n2:25 A promessa de café\n2:50 O seu Raul e a coruja\n3:41 Dona Tereza, a última palafita\n4:19 Seu Raul diz não\n4:32 O barco afundado\n5:35 A quinta noite\n6:11 A última palafita\n7:00 A febre da dona Tereza\n8:02 A ponte e o seu Raul\n9:18 A vila na casa dela\n10:05 O bom dia do pássaro\n10:30 O recado da xícara\n11:07 Final e pergunta\n\nSe um assobio estranho pedisse café na sua janela, você prometia e cumpria? Comenta aqui!\n\n#lendasbrasileiras #matintapereira #folclore #historia #amazonia",
+  "tags": [
+   "matinta pereira",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "lendas do brasil",
+   "amazônia",
+   "ribeirinho",
+   "terror",
+   "história"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Três da manhã. Um assobio fino entrou pela janela do meu quarto, e uma voz de mulher disse bem baixinho: “Tião... me dá café amanhã cedo?” Eu estava com a boca seca e o vô, de olho arregalado, no escuro.",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "me dá café"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas pra você entender o que eu vou contar, preciso voltar sete noites. Eu sou o Tião e passei aquelas férias na beira do rio, numa vila de palafitas chamada Boca do Igarapé.",
+   "cena": {
+    "tipo": "telhado",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "você entender"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Meu vô Dico é pescador desde menino. A casa dele fica em cima de estacas, com a cozinha de fogão a lenha, uma rede na varanda e uma xícara esmaltada branca que ninguém pode quebrar.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "vô Dico"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O rio passava embaixo do assoalho, e dava pra ouvir a água batendo nas estacas a noite toda. O vô dizia que aquele som era o relógio da vila, e que a gente dorme melhor quando respeita o relógio.",
+   "cena": {
+    "tipo": "mae",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "o rio"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "De manhãzinha, a gente saiu de canoa pra pescar. Ele me ensinou a jogar a tarrafa, a ler o vento e a esperar o peixe. “Pescar é aprender a ficar quieto”, ele falou, e eu tive dificuldade.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "a gente"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Na primeira noite, ele colocou a xícara na mesa, passou o café no coador de pano e falou: “Tião, em casa de beira de rio, café é visita. Quem ganha café nunca esquece quem deu.”",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "xícara"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "De manhã, ele me levou ao armazém da tia Nazaré. Ela atendia todo mundo com um sorriso e fiado no caderno. “O menino tá crescendo”, falou, e me deu um pedaço de rapadura.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "armazém"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "No caminho, a gente cruzou com o seu Raul, o pescador mais metido da vila. Ele sempre andava de barco novo e de nariz empinado. “Esse menino é do vô Dico?”, riu. “Cuidado, que aqui tem bicho.”",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "seu Raul"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 0,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite eu ouvi o primeiro assobio. Era agudo, comprido, vindo do telhado. Pareciam duas notas, como se alguém dissesse o nome do pássaro: ma-tin-ta, pe-re-i-ra.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "assustado",
+     "lanterna": true
+    }
+   },
+   "destaques": [
+    "noite"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3.0,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "“É a Matinta”, o vô sussurrou do outro lado da rede, sem se mexer. “Uma mulher que vira pássaro de noite. Ela pede café, fumo ou peixe. E tem uma regra: promessa feita é promessa cumprida.”",
+   "cena": {
+    "tipo": "camaLado",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Matinta"
+   ],
+   "sons": [
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ele me explicou devagar: “Se você disser que dá, tem que levar de manhã. Se disser que não, ou prometer e esquecer, ela volta cada noite mais perto e mais brava, até você pagar.”",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "explicou devagar"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O assobio chegou mais perto, quase na janela. O vô levantou a voz, calmo: “Amanhã cedo eu levo seu café, pode ir.” O assobio ficou parado um tempo e foi embora, subindo pro céu.",
+   "cena": {
+    "tipo": "camaCima",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "assobio"
+   ],
+   "sons": [
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ao amanhecer, o vô colou um fio de fumaça no fogo e passou o café mais forte da semana. Pôs a xícara cheia no degrau da porta da frente, em silêncio, e a gente ficou observando de longe.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "xícara"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quando voltamos, a xícara estava vazia, sem derrubar uma gota. Do lado, uma pena preta com brilho azulado. O vô guardou a pena no bolso e falou: “Cumprido. Hoje a gente dorme.”",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "vazia"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas o seu Raul tinha visto tudo do barco, e riu da gente: “Dando café pra pássaro, vô Dico? Coruja não bebe café.” O vô respondeu: “Respeita, Raul. Tem coisa que a gente não entende.”",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "seu Raul"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3.0,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "À noite, o vô examinou a pena sob a lamparina. Era preta, mas com um brilho azul esquisito, e cheirava a terra molhada e a café velho. “Pena de gente-passarinho”, ele sussurrou, e guardou numa latinha.",
+   "cena": {
+    "tipo": "pes",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "a pena"
+   ],
+   "sons": [
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Ele me contou, baixinho: “Quando eu era menino, minha mãe também prometeu café à Matinta e esqueceu. Eu fiquei três noites sem dormir, ouvindo o assobio no telhado. Só parou quando ela cumpriu.”",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "contou baixinho"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 0,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Na segunda noite o assobio veio de novo, mas dessa vez fraco. O vô repetiu a promessa: “Amanhã cedo, café.” E de manhã, de novo, a xícara estava vazia no degrau, e a pena apareceu com outra, pequena.",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "segunda noite"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na vila ninguém falava de uma pessoa: a dona Tereza, uma senhora de lenço preto, sozinha na última palafita. Ela não ia à missa e ninguém ia na casa dela. As crianças diziam que ela era brava.",
+   "cena": {
+    "tipo": "igreja",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "dona Tereza"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.0,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Perguntei pra tia Nazaré, que respondeu baixo: “A Tereza compra um quilo de farinha por mês, e há três semanas ela não aparece. Eu falei pro Raul levar, mas ele disse que não era da conta dele.”",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "normal"
+    }
+   },
+   "destaques": [
+    "farinha"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Na terceira noite o assobio parou bem em cima da casa do seu Raul. A gente ouviu o pássaro chamar: “Raul... me dá fumo amanhã cedo?” Ele abriu a janela do barraco e gritou na escuridão.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "assustado",
+     "lanterna": true
+    }
+   },
+   "destaques": [
+    "terceira noite"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3.0,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "“Eu não dou nada pra bicho! Vai embora, pássaro feio!” O silêncio que veio depois foi pior que o assobio. Ouvi o vô respirar fundo e sussurrar: “Ele disse não. Agora vai ser longo.”",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "vai embora"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Quarto dia, o seu Raul acordou e o barco novo estava afundado, preso na lama. As redes todas rasgadas. Nem um peixe no cesto. Ele passou a manhã inteira xingando o rio e a sorte.",
+   "cena": {
+    "tipo": "camaLado",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "quarto dia"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O povo da vila começou a cochichar. Uma mulher fechou as janelas, um menino chorou e o padre prometeu uma missa. Eu me escondi atrás do vô, pensando se o pássaro também sabia o meu nome.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "da vila"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3.0,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Na tarde seguinte, a vila toda se reuniu no armazém. A tia Nazaré contou o caso, o povo falou baixinho, e o seu Raul, pálido, pediu pro vô: “Dico, me ensina o que fazer.” O vô só respondeu: “Ela precisa de uma coisa.”",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "seguinte a"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Matinta não é só assombração”, o vô falou. “Em toda história dessas tem uma pessoa de verdade por trás, e quase sempre uma pessoa sozinha. Ela pede café porque ninguém conversa com ela.”",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "é só"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Mas por que ela nunca vem na missa?”, eu perguntei. O vô respondeu: “Porque ninguém convida, Tião. Tem gente que vira pássaro de tanto ficar calada, esperando que alguém escute.”",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "que ela"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Quinta noite, o assobio entrou na minha janela. Eu fiquei mudo, sem conseguir responder. A voz de mulher falou perto do meu ouvido: “Tião, você escutou... eu pedi baixinho, ninguém escuta.”",
+   "cena": {
+    "tipo": "tiaoQuarto",
+    "o": {
+     "pose": "assustado"
+    }
+   },
+   "destaques": [
+    "quinta noite"
+   ],
+   "sons": [
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Fiquei todo arrepiado. A voz soava cansada, não brava. Ela pediu de novo: “Me dá café.” Eu juntei toda a coragem e respondi: “Amanhã cedo eu levo. Eu mesmo, com minhas mãos.”",
+   "cena": {
+    "tipo": "ouvido",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "arrepiado A"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Na manhã seguinte, eu passei o café no coador de pano com o vô. Peguei a xícara esmaltada, enrolei num pano pra manter quente e fui ver a casa de onde achava que o assobio saía.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "determinado",
+     "lanterna": true
+    }
+   },
+   "destaques": [
+    "seguinte eu"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A última palafita da vila ficava depois da ponte de madeira. A porta estava fechada e o quintal cheio de folhas secas. Pelas frestas eu vi uma lamparina apagada e um lenço preto no chão.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "última palafita"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 1.0,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Bati duas vezes na porta. Nada. Na terceira, ouvi uma tosse fraca lá dentro. “Dona Tereza, é o Tião, neto do Dico. Trouxe café.” A tosse parou, e a porta rangeu sozinha.",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "vezes na"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Lá dentro, uma rede velha, o chão limpo e uma mulher magrinha, febril, enrolada em cobertor. Na parede, penas pretas de todo tamanho coladas com cuidado, como se fossem lembrança de um passarinho.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "rede"
+   ],
+   "sons": [
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Num canto, havia uma foto antiga do marido, que morreu no rio, e duas canecas lavadas, sempre viradas pra cima, esperando visita. A casa inteira estava arrumada pra alguém que nunca vinha.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "havia uma"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "“Eu não consegui levantar”, ela murmurou. “Estou doente há semanas, ninguém aparece. De noite, a febre me leva e eu fico gritando por café, por gente. Acho que me ouvem como pássaro.”",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "triste"
+    }
+   },
+   "destaques": [
+    "consegui levantar"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Eu servi o café quentinho na xícara e ela tomou devagar, com as duas mãos. Quando acabou, chorou baixinho. “Faz anos que ninguém me traz café”, falou. “Obrigada, menino.”",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "café"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Depois do café, ela pediu pra eu ficar mais um pouco. Contou do marido, dos filhos que se mudaram pra cidade e das noites longas. Eu escutei tudo, sem pressa, de mãos no colo. E isso valeu mais que qualquer lenda.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "café ela"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O vô Dico chegou logo atrás, com o remédio da tia Nazaré e um pedaço de rapadura. Ele não falou nada de lenda. Só ajeitou o cobertor e disse: “Tereza, a vila te esqueceu. Isso acaba hoje.”",
+   "cena": {
+    "tipo": "avo",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Dico chegou"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Mas o seu Raul ainda não tinha aprendido. Naquela tarde ele pegou uma espingarda e foi dizer que ia matar o pássaro. “Eu mesmo acabo com isso!”, gritou, saindo pela ponte de madeira.",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "seu Raul"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3.0,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "Eu corri atrás dele com o vô. Na ponte, o assobio cortou o ar. Raul levantou a arma e atirou pro alto, errou, e o pássaro passou rasgando o céu, uma sombra negra, bem grande, de olhos vermelhos.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "assustado",
+     "lanterna": true
+    }
+   },
+   "destaques": [
+    "ponte"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O seu Raul caiu pra trás, na água do igarapé, e a correnteza começou a puxar. Ele gritava, com a espingarda sumindo no fundo. Eu e o vô jogamos a corda, mas ele estava longe demais.",
+   "cena": {
+    "tipo": "igreja",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "Raul caiu"
+   ],
+   "sons": [
+    {
+     "arq": "Risers/Horror riser.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/Deep Growl.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Cinematics/02527 spooky appear.wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Então eu gritei pro céu, sem pensar: “Dona Tereza, ele errou! Mas ele aprende! Ajuda!” O assobio parou. O pássaro voou baixo, pegou o fim da corda no bico e puxou, com toda a força.",
+   "cena": {
+    "tipo": "mao",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "a corda"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 3.0,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "fala": "A gente puxou junto. Em um minuto, o seu Raul estava deitado na margem, tossindo água, encharcado, sem arma, sem barco e sem soberba. O pássaro pousou num galho e ficou nos olhando.",
+   "cena": {
+    "tipo": "tiaoCampo",
+    "o": {
+     "pose": "assustado",
+     "lanterna": true
+    }
+   },
+   "destaques": [
+    "puxou junto"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O seu Raul, tremendo, olhou pro pássaro e falou: “Me perdoa. Eu fui grosso com todo mundo e nunca olhei pra dona Tereza.” O pássaro inclinou a cabeça, soltou um assobio curto, e foi embora.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "triste"
+    }
+   },
+   "destaques": [
+    "me perdoa"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "A gente levou o seu Raul pra casa, enrolado numa manta. No caminho, ele falou baixinho: “Dico, eu achava que não dar nada pra ninguém era ser esperto.” O vô só respondeu: “Esperto é quem tem a mesa cheia de gente.”",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "levou o"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Na sétima noite, a vila inteira se juntou na casa da dona Tereza. Cada um levou uma coisa: farinha, remédio, sopa quente. A tia Nazaré arrumou a casa e as crianças limparam o quintal.",
+   "cena": {
+    "tipo": "casa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "sétima noite"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O seu Raul levou o café mais forte que a vila já viu, numa garrafa nova, e uma caixa de fumo que ele tinha prometido. Dona Tereza riu pela primeira vez, mostrando os poucos dentes.",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "a vila"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "“Obrigada, gente”, ela disse. “Eu sempre soube da lenda que falavam de mim. Nunca quis assustar ninguém. Só queria ser chamada pelo nome.” Todo mundo ficou calado e cabisbaixo.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    " ela"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite eu deitei na rede e esperei o assobio. A janela estava aberta. Esperei, esperei, e nada. A lua subiu, o rio fez barulho de rio, e só ouvi o ronco do vô.",
+   "cena": {
+    "tipo": "camaCima",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "eu deitei"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Lá pelas cinco, antes do sol, um assobio suave veio do telhado. Não era mais agudo nem triste. Eram duas notinhas leves, como um bom dia. Eu sorri e respondi baixinho: “Bom dia, dona Tereza.”",
+   "cena": {
+    "tipo": "telhado",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "cinco antes"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O vô passou o café, encheu a xícara esmaltada e colocou no degrau, como sempre. Dessa vez ele deixou um bilhete com letra tremida: “Venha tomar com a gente, a mesa é grande.”",
+   "cena": {
+    "tipo": "mesa",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "xícara"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Quando a gente voltou da pesca, a xícara estava limpa, secando no varal. Do lado, uma pena preta com brilho azulado e uma folha de papel dobrada: “Obrigada. Eu vou, sim.”",
+   "cena": {
+    "tipo": "porteira",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "gente voltou"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dali em diante, dona Tereza ia tomar café na casa do vô toda quinta, de lenço colorido. Contava histórias do rio, ensinava as crianças a fazer coador de pano e rapadura. A vila inteira aprendeu a escutar.",
+   "cena": {
+    "tipo": "sentada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "toda quinta"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Na véspera de eu voltar pra cidade, o vô me levou até a beira do rio e me disse uma coisa que nunca esqueci: “Tião, tem muito assobio por aí. Quase sempre é gente pedindo um café.”",
+   "cena": {
+    "tipo": "estrada",
+    "o": {
+     "de": 1,
+     "ate": 1.15
+    }
+   },
+   "destaques": [
+    "de eu"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "E aí? Se um assobio estranho pedisse café na sua janela, você prometia e cumpria, ou tinha medo de abrir a porta? Comenta aqui qual lenda você quer na próxima.",
+   "cena": {
+    "tipo": "tiaoRosto",
+    "o": {
+     "pose": "feliz"
+    }
+   },
+   "destaques": [
+    "Se um"
+   ],
+   "sons": [
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  }
+ ]
+}

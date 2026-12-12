@@ -1,0 +1,284 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "aviso": false,
+ "voz": "pm_santa",
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "tensa",
+ "titulo": "O entregador cobrou R$ 80 no Pix na porta da minha tia. Era golpe 📦",
+ "gancho": "TAXA NA PORTA",
+ "legenda_estilo": "caixa",
+ "variante": {
+  "gancho": "dialogo",
+  "genero": "golpe-frustrado",
+  "premissa": "entregador-falso-taxa-pix",
+  "duracao": "30s",
+  "legenda": "caixa",
+  "cta": "pergunta",
+  "tom": "tenso"
+ },
+ "textos": {
+  "shorts_titulo": "O entregador cobrou R$ 80 no Pix na porta da minha tia. Era golpe 📦 #shorts",
+  "youtube_titulo": "O entregador cobrou R$ 80 no Pix na porta da minha tia. Era golpe 📦",
+  "tiktok": "Entregador cobrou Pix na porta 📦 #fyp #golpe #dinheiro #educacaofinanceira",
+  "descricao": "Um entregador de boné pede R$ 80 no Pix para liberar uma caixa na casa da tia do Nico. Uma etiqueta com o nome errado entrega o golpe. Dica real: confirme sempre na loja antes de pagar qualquer taxa.\n\nVocê já quase caiu em golpe? Conta aqui!\n\n#shorts #golpe #educacaofinanceira #pix\n\nValores ilustrativos, não é recomendação financeira.",
+  "tags": [
+   "golpe",
+   "entregador",
+   "pix",
+   "segurança",
+   "grana com nico",
+   "educação financeira"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "“Entrega pra Dona Cida! Oitenta reais de taxa no Pix pra liberar.” O homem de boné esperava na porta da tia.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "surpreso"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "TAXA",
+      "valor": "R$ 80",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "oitenta reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "A tia pegou o celular, nervosa. Eu olhei a caixa: leve demais e sem nota fiscal.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "pensa"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "CAIXA",
+      "valor": "LEVE",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "leve demais"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/violino suspense.mp3",
+     "em": 0,
+     "vol": 0.2
+    },
+    {
+     "arq": "Diversos/LG_Sound - Clock Ticking (Wav).wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Risers/Dark Riser 1.mp3",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "O nome na etiqueta era Cidinha Souza. O da tia é Aparecida Santos. “Moço, eu ligo na loja”, falei.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "aponta"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "NOME",
+      "valor": "ERRADO",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "ligo na loja"
+   ],
+   "sons": [
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "O homem sumiu escada abaixo e deixou a caixa. Dentro, só jornal amassado.",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SÓ JORNAL",
+      "valor": "R$ 0",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "jornal amassado"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/Surprise.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Hits - impacts/Boom 2.mp3",
+     "em": 1.0,
+     "vol": 0.35
+    },
+    {
+     "arq": "SFX Memes/UH.mp3",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Na dúvida, liga na loja antes de pagar taxa. Você já quase caiu em golpe?",
+   "cena": {
+    "fundo": "sala",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "tia",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "NA DÚVIDA",
+      "valor": "LIGA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "liga na loja"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  }
+ ]
+}

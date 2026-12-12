@@ -1,0 +1,274 @@
+{
+ "canal": "nico",
+ "modo": "historia",
+ "aviso": false,
+ "voz": "pm_santa",
+ "velocidade": 1.1,
+ "formatos": [
+  "9x16"
+ ],
+ "musica": "calma",
+ "titulo": "Meu tio me deixou no sítio com R$ 50 pra 7 dias. Quase não deu 🌾",
+ "gancho": "7 DIAS, R$ 50",
+ "legenda_estilo": "pop",
+ "variante": {
+  "gancho": "confissao",
+  "genero": "sobrevivencia",
+  "premissa": "sitio-50-reais-semana",
+  "duracao": "30s",
+  "legenda": "pop",
+  "cta": "pergunta",
+  "tom": "calma"
+ },
+ "textos": {
+  "shorts_titulo": "Meu tio me deixou no sítio com R$ 50 pra 7 dias. Quase não deu 🌾 #shorts",
+  "youtube_titulo": "Meu tio me deixou no sítio com R$ 50 pra 7 dias. Quase não deu 🌾",
+  "tiktok": "7 dias no sítio com R$ 50 🌾 #fyp #dinheiro #educacaofinanceira #desafio",
+  "descricao": "O Nico fica uma semana no sítio do tio com apenas R$ 50. Frango, chuva, cachorra esfomeada e uma troca de ovos por serviço mostram como dividir o dinheiro por dia muda tudo.\n\nVocê sobreviveria uma semana com R$ 50? Conta aqui!\n\n#shorts #desafio #educacaofinanceira #dinheiro\n\nValores ilustrativos, não é recomendação financeira.",
+  "tags": [
+   "sítio",
+   "desafio",
+   "50 reais",
+   "sobrevivência",
+   "grana com nico",
+   "educação financeira"
+  ]
+ },
+ "trechos": [
+  {
+   "fala": "Meu tio me largou no sítio com cinquenta reais pra uma semana: “Se acabar, volta a pé.”",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "surpreso"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "cruzado"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SEMANA",
+      "valor": "R$ 50",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "cinquenta reais"
+   ],
+   "sons": [
+    {
+     "arq": "Hits - impacts/Impact 01.mp3",
+     "em": 0,
+     "vol": 0.5
+    },
+    {
+     "arq": "Risers/Breath Riser 1.mp3",
+     "em": 0.5,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Best Whoosh.wav",
+     "em": 3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia um, gastei vinte e dois num frango. Dia dois, a cachorra comeu o pão. Sobraram vinte e oito.",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "triste"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SOBROU",
+      "valor": "R$ 28",
+      "cor": "verm",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "vinte e oito"
+   ],
+   "sons": [
+    {
+     "arq": "SFX Memes/errado.mp3",
+     "em": 0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 7.wav",
+     "em": 1.0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Ui/Negative (2).wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "Dia quatro, choveu e eu passei fome. Dona Zefa ofereceu: “Capina meu quintal por quatro ovos?” Aceitei.",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "pensa"
+     },
+     {
+      "el": "mae",
+      "x": 770,
+      "pose": "aponta"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "TROCA",
+      "valor": "4 OVOS",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "quatro ovos"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Pop-up (1).wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "Wooshes/Fast Swoosh 3.wav",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Wooshes/Deep Sub Whoosh.wav",
+     "em": 3.0,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "fala": "No dia sete, sobraram seis reais. O tio riu: “Quem divide por dia não passa fome.”",
+   "cena": {
+    "fundo": "cozinha",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "comemora"
+     },
+     {
+      "el": "pai",
+      "x": 770,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "SOBRARAM",
+      "valor": "R$ 6",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "sete reais por dia"
+   ],
+   "sons": [
+    {
+     "arq": "Diversos/Cash.wav",
+     "em": 0,
+     "vol": 0.35
+    },
+    {
+     "arq": "Diversos/Coins/Coins_3.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Ui/Pop-up (3).wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  },
+  {
+   "fala": "Dividir pelos dias evita o desespero. Você aguentaria uma semana com cinquenta reais?",
+   "cena": {
+    "fundo": "rua",
+    "palco": [
+     {
+      "el": "nico",
+      "x": 300,
+      "pose": "feliz"
+     },
+     {
+      "el": "placa",
+      "x": 540,
+      "y": 300,
+      "rotulo": "50 ÷ 7",
+      "valor": "R$ 7/DIA",
+      "cor": "ouro",
+      "w": 560,
+      "h": 170,
+      "tam": 100
+     }
+    ]
+   },
+   "destaques": [
+    "dividir"
+   ],
+   "sons": [
+    {
+     "arq": "Ui/Magic Shine.wav",
+     "em": 0,
+     "vol": 0.25
+    },
+    {
+     "arq": "SFX Memes/correto.mp3",
+     "em": 1.0,
+     "vol": 0.3
+    },
+    {
+     "arq": "Bells/Sparkle Shine.wav",
+     "em": 3.0,
+     "vol": 0.25
+    }
+   ]
+  }
+ ]
+}
