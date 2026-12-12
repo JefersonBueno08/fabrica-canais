@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T17:09:06.205Z",
+ "gerado": "2026-12-12T17:33:36.291Z",
  "status": "atencao",
  "itens": [
   {
@@ -28,8 +28,8 @@
   },
   {
    "nome": "Autorização do TikTok (Grana com Nico)",
-   "ok": false,
-   "detalhe": "falta autorizar a conta",
+   "ok": true,
+   "detalhe": "conta ligada",
    "grave": false
   },
   {
@@ -83,7 +83,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": false,
-   "detalhe": "desatualizado há 15 h",
+   "detalhe": "desatualizado há 16 h",
    "grave": false
   }
  ]
