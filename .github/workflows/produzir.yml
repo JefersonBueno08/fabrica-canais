@@ -46,7 +46,7 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-pip fonts-liberation > /dev/null
           npm install --no-audit --no-fund
-          pip install --quiet kokoro-onnx soundfile numpy 2>/dev/null || true
+          pip install --quiet kokoro-onnx soundfile numpy edge-tts 2>/dev/null || pip install --quiet --break-system-packages kokoro-onnx soundfile numpy edge-tts || true
 
       - name: Escrever as chaves (só na máquina temporária, nunca no repositório)
         if: steps.pend.outputs.n != '0'
@@ -65,6 +65,7 @@ jobs:
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           TIKTOK_ATIVO: ${{ vars.TIKTOK_ATIVO }}
+          GH_TOKEN: ${{ github.token }}
           CHROME_PATH: /usr/bin/google-chrome
           HYPERFRAMES_PYTHON: python3
         run: |
@@ -75,6 +76,12 @@ jobs:
           # um vídeo por vez: depois de cada um grava o resultado no repositório (com tentativas), pra nunca perder o registro
           for i in $(seq 1 ${{ github.event.inputs.max || 14 }}); do
             node fabrica-comum/processar-fila.mjs --max 1 $ARGS | tee /tmp/saida.txt || true
+            # link público dos episódios das séries (TikTok e Instagram puxam o vídeo daqui)
+            for f in resultados/*-ep*-9x16.mp4; do
+              [ -e "$f" ] || continue
+              gh release view videos >/dev/null 2>&1 || gh release create videos --title "Vídeos das séries" --notes "Arquivos usados para publicar" || true
+              gh release upload videos "$f" --clobber && rm -f "$f" || true
+            done
             git add fila
             git diff --cached --quiet || git commit -m "fila: resultado" -q
             for t in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done

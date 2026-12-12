@@ -1,0 +1,192 @@
+// Motor da serie: le window.EP (roteiro + tempos da voz) e desenha qualquer instante t do episodio.
+// Formato do roteiro: MANUAL-SERIE.md. Nome desconhecido (personagem, pose, fundo, objeto) = erro claro, nunca um quadro vazio.
+const { R: ROT, T: TEMPO, D } = window.EP, stage = document.getElementById('stage');
+const pega = (tab, k, o) => { if(!(k in tab)) throw new Error(`${o} desconhecido: "${k}". Use: ${Object.keys(tab).join(', ')}`); return tab[k]; };
+const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
+const esc = s => String(s).replace(/[&<>]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;' })[c]);
+const CORES = { laranja:['#ff8a2b', '#ffa04f'], amarelo:['#ffb52e', '#ffc95c'], rosa:['#ff8fb1', '#ffa6c1'], verde:['#2aa36b', '#36b87b'], azul:['#3a7f9c', '#4790ad'], vermelho:['#b93518', '#c8452a'], roxo:['#4b3a8f', '#5947a3'] };
+
+// ---------- figurantes: mesma anatomia do elenco ----------
+const gente = (c, cab) => p => { const cfg = { som:'#8a5030', iris:'#4a2d18', vel:3, fase:1, ...c };
+  return CORPO(p, { ...cfg, manga:cfg.roupa }, cab(cfg) + ROSTO2(p, cfg, cfg.cab, .88), `<path d="M-44 -166Q0 -108 44 -166" fill="${cfg.som}" stroke="${INK}" stroke-width="9"/>` + (cfg.gravata ? P('M-18 -120H18L10 -86L30 90L0 130L-30 90L-10 -86Z', cfg.gravata, 8) : '')); };
+const curto = c => orelhas(c) + chapado(ROSTO, c.pele, c.som, -22, -6) + P('M-126 -20C-140 -150 -70 -186 10 -180C100 -180 142 -130 126 -20Q110 -92 60 -104Q-30 -84 -92 -100Q-114 -70 -126 -20Z', c.cab, 9);
+const comprido = c => P('M0 -186C-170 -190 -160 -20 -158 150H158C160 -20 170 -190 0 -186Z', c.cab, 9) + chapado(ROSTO, c.pele, c.som, -22, -6) + P('M-124 0C-140 -110 -80 -170 0 -168C80 -170 140 -110 124 0Q104 -84 20 -116Q-70 -90 -124 0Z', c.cab, 9);
+const careca = c => orelhas(c) + chapado('M-120 -30C-126 -176 126 -176 120 -30C120 62 66 130 0 130C-66 130 -120 62 -120 -30Z', c.pele, c.som, -22, -6) + P('M-124 10Q-140 -50 -118 -80Q-104 -40 -108 10ZM124 10Q140 -50 118 -80Q104 -40 108 10Z', c.cab, 7);
+const ELENCO = { lurdes:LURDES, saci:SACI, iara:IARA, lobisomem:LOBO, teo:TEO, cida:VO,
+  chefe:gente({ pele:'#e0a27c', som:'#bf7c55', cab:'#5a4a44', roupa:'#3b4a7a', roupaS:'#2b365c', gravata:'#e3262e', longa:true }, careca),
+  cliente:gente({ pele:'#8d5a3b', som:'#6d4229', cab:'#22141f', roupa:'#3d7bff', roupaS:'#2c5cc4' }, curto),
+  freguesa:gente({ pele:'#c98a5c', som:'#a56a40', cab:'#3d1a0b', roupa:'#b0568a', roupaS:'#8b3f6b' }, comprido),
+  menino:gente({ pele:'#e9a877', som:'#cf8656', cab:'#a5572f', roupa:'#ffc21a', roupaS:'#d89a10' }, curto),
+  menina:gente({ pele:'#7b4a2e', som:'#5f3621', cab:'#2f2430', roupa:'#ff5f9a', roupaS:'#d43f78' }, comprido),
+  gerente:gente({ pele:'#e9b48c', som:'#cc8d62', cab:'#22141f', roupa:'#e3262e', roupaS:'#b0141c', gravata:'#ffc21a', longa:true }, curto) };
+
+// ---------- poses: cada uma devolve olhos, boca e bracos no instante t ----------
+const ab = (ex, ey, hx, hy, mao = 'aberta') => ({ bE:{ e:[-ex, ey], h:[-hx, hy], mao, ang:-105 }, bD:{ e:[ex, ey], h:[hx, hy], mao, ang:-75 } });
+const POSES = {
+  normal:t => ({ sobr:[8, 4], boca:'M', bE:{ e:[-190, 40], h:[-150, 150] }, bD:{ e:[190, 40], h:[150, 150] } }),
+  feliz:t => ({ sobr:[18, 4], boca:'sorri', cora:.7, cr:Math.sin(t * 3) * 3, ...ab(230, 40, 205, -30 + Math.sin(t * 5) * 14) }),
+  comemora:t => ({ sobr:[26, 0], boca:'A', abre:1.2, r:Math.sin(t * 7) * 3, cr:-Math.sin(t * 7) * 5, dy:-Math.abs(Math.sin(t * 7)) * 50, ...ab(240, -60, 215, -320) }),
+  triste:t => ({ sobr:[8, 17], boca:'triste', abre:.85, olhar:[0, .7], orelha:1, cr:-4 + Math.sin(t * 1.7) * 2, semRabo:1, bE:{ e:[-200, 90], h:[-40, 130] }, bD:{ e:[200, 90], h:[44, 138] } }),
+  susto:t => ({ sobr:[28, 14], boca:'susto', abre:1.28, pupila:.7, orelha:.4, ...ab(240, -10, 212, -180) }),
+  bravo:t => ({ sobr:[8, -11], boca:'torta', cr:Math.sin(t * 2) * 2, bE:{ e:[-250, 60], h:[-128, 110] }, bD:{ e:[250, 60], h:[128, 110] } }),
+  nervoso:t => ({ sobr:[22, 14], boca:'amarelo', pupila:.8, suor:(t * .9) % 1, orelha:.35, cr:Math.sin(t * 5) * 5, olhar:[Math.sin(t * 5) > 0 ? .8 : -.8, 0], ...ab(230, 60, 170, -70) }),
+  vergonha:t => ({ sobr:[22, 17], boca:'torta', cora:1.7, olhar:[.5, .7], cr:7, orelha:.8, ...ab(235, 30, 168, -200) }),
+  pensa:t => ({ sobr:[18, -4], boca:'torta', olhar:[Math.sin(t * 1.5) > 0 ? .7 : -.7, -.7], cr:Math.sin(t * 2) * 4, bE:{ e:[-210, 70], h:[-60, 125] }, bD:{ e:[230, 110], h:[92, -112] } }),
+  aponta:t => ({ sobr:[18, -2], boca:'sorri', cr:3, bE:{ e:[-210, 60], h:[-150, 130] }, bD:{ e:[230, 20], h:[232, -150 + Math.sin(t * 8) * 10], mao:'aponta', ang:-80 } }),
+  confiante:t => ({ sobr:[10, -8], boca:'sorri', abre:1.05, cr:-3, bE:{ e:[-250, 60], h:[-130, 130] }, bD:{ e:[230, 20], h:[180, -120] } }),
+  explica:t => ({ sobr:[16, 4], boca:'sorri', cr:Math.sin(t * 2.6) * 3, ...ab(235, 60, 215 + Math.sin(t * 4) * 12, -20 + Math.cos(t * 4) * 22) }),
+  canta:t => ({ sobr:[26, 8], boca:Math.abs(Math.sin(t * 7)) > .45 ? 'A' : 'O', abre:.12, cr:Math.sin(t * 3.4) * 6, r:Math.sin(t * 3.4) * 3, ...ab(240, 10, 215, -130 + Math.sin(t * 3.4) * 20) }),
+  uiva:t => ({ sobr:[26, 12], boca:'O', bocaS:1.1, abre:.12, cr:-16, cy:-28, ...ab(250, 0, 215, -130) }),
+  segura:t => ({ sobr:[16, 4], boca:'sorri', olhar:[0, .5], bE:{ e:[-250, 60], h:[-185, 40] }, bD:{ e:[250, 60], h:[185, 40] } }),
+};
+const OLHA = { frente:[0, 0], esquerda:[-.9, 0], direita:[.9, 0], cima:[0, -1], baixo:[0, .8] };
+
+// ---------- fundos ----------
+const nuvens = (t, c = '#fff') => [[170, 330, 1], [760, 290, .75]].map(([x, y, s]) => `<path transform="translate(${x + t * 9} ${y}) scale(${s})" d="M-120 30q-10-50 46-50q20-54 76-34q50-14 60 34q60 0 50 50z" fill="${c}" opacity=".85"/>`).join('');
+const CHAO = `<rect x="-100" y="1500" width="1280" height="120" fill="#d8cbd6" stroke="${INK}" stroke-width="11"/><rect x="-100" y="1620" width="1280" height="500" fill="#57506b" stroke="${INK}" stroke-width="11"/><path d="M60 1800h220M430 1800h220M800 1800h220" stroke="#ffc21a" stroke-width="20"/>`;
+function PREDIO(t, txt = 'LOJA', noite){   // qualquer lugar com letreiro: ESCOLA, BANCO, MERCADAO, PREFEITURA...
+  const s = Math.min(130, 860 / Math.max(4, txt.length) * 1.55);
+  return `<rect x="-100" y="-100" width="1280" height="2120" fill="${noite ? '#1d2450' : '#8fd6ee'}"/>` + (noite ? ESTRELAS(t) : nuvens(t)) + R(60, 560, 960, 950, noite ? '#6d5b9a' : '#ffcf86', 0, 12) + P('M20 560L120 450H960L1060 560Z', '#d9643a', 12) + R(120, 610, 840, 190, '#8a3f24', 22, 12) + texto(540, 705 + s * .36, s, esc(txt), '#fff6c9', contorno(12))
+    + [130, 700].map(x => R(x, 880, 250, 290, noite ? '#ffe08a' : '#7fc7d9', 10, 11) + `<path d="M${x + 125} 884v282" stroke="${INK}" stroke-width="9"/>`).join('') + R(420, 900, 240, 606, '#2f9e77', 12, 12) + CHAO;
+}
+function CASAS(t, noite){
+  return `<rect x="-100" y="-100" width="1280" height="2120" fill="${noite ? '#1d2450' : '#8fd6ee'}"/>` + (noite ? ESTRELAS(t) + LUA(820, 480, 100) : nuvens(t)) + [0, 1, 2].map(i => { const X = i * 400 - 60; return R(X, 760, 380, 750, (noite ? ['#8a5f7c', '#8d7a6a', '#6d5b9a'] : ['#ffb394', '#ffe08a', '#b9a3dd'])[i], 0, 11) + P(`M${X - 24} 760L${X + 60} 650H${X + 320}L${X + 404} 760Z`, '#d9643a', 10) + R(X + 50, 850, 110, 150, noite ? '#ffe08a' : '#7fc7d9', 8, 9) + R(X + 220, 850, 110, 150, noite ? '#ffe08a' : '#7fc7d9', 8, 9) + R(X + 130, 1160, 130, 350, '#8a3f24', 8, 9); }).join('') + CHAO;
+}
+const FEIRA = t => CASAS(t, false) + P('M60 700H1020L1060 860H20Z', '#f0512d', 12) + [0, 1, 2, 3].map(i => `<path d="M${180 + i * 220} 704L${160 + i * 235} 856h95L${285 + i * 220} 704Z" fill="#fff3dc"/>`).join('') + `<path d="M90 860V1500M990 860V1500" stroke="${INK}" stroke-width="30"/><path d="M90 860V1500M990 860V1500" stroke="#fff3dc" stroke-width="14"/>`;
+const PALCO = t => `<rect width="1080" height="1920" fill="#2b1f52"/><path d="M540 -100L60 1900H1020Z" fill="#ffe9a8" opacity=".25"/>${P('M-100 -100H230Q250 900 60 1960H-100Z', '#c2345c', 12)}${P('M1180 -100H850Q830 900 1020 1960H1180Z', '#c2345c', 12)}`;
+const AZULEJO = t => { let a = '<rect x="-100" y="-100" width="1280" height="2120" fill="#9fd3da"/>'; for(let i = 0; i < 9; i++) for(let j = 0; j < 15; j++) a += `<rect x="${i * 130 - 30}" y="${j * 130 - 20}" width="122" height="122" rx="10" fill="${(i + j) % 2 ? '#bfe9ee' : '#d9f4f5'}"/>`; return a; };
+const FUNDOS = { pensao:t => PENSAO(t), pensao_aberta:t => PENSAO(t, [1, 1, 1]), sala:t => SALA(t, false), sala_noite:t => SALA(t, true), escritorio:t => ESCRITORIO(t, false), escritorio_noite:t => ESCRITORIO(t, true),
+  padaria:t => INTERIOR(t), fachada_padaria:t => FACHADA(t, '7', 1e9, 1e9), cozinha:t => COZINHA(t, false), cozinha_noite:t => COZINHA(t, true), rua:t => CASAS(t, false), rua_noite:t => CASAS(t, true), feira:FEIRA, palco:PALCO, banheiro:AZULEJO,
+  noite:t => `<defs><linearGradient id="noite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141a4a"/><stop offset="1" stop-color="#5a3f94"/></linearGradient></defs><rect x="-100" y="-100" width="1280" height="2120" fill="url(#noite)"/>${ESTRELAS(t)}<path d="M-100 1560V1330h150v-80h120v130h170v-190h130v210h190v-130h150v90h170v-170h200v860H-100z" fill="#1c1538"/>` };
+const fundo = (nome, t) => { const [a, b] = String(nome).split(':');
+  if(a === 'raios') return raios(...pega(CORES, b || 'laranja', 'cor de raios'), t);
+  if(a === 'predio' || a === 'predio_noite') return PREDIO(t, b, a === 'predio_noite');
+  return pega(FUNDOS, a, 'fundo')(t); };
+
+// ---------- objetos: desenhados num quadrado de uns 440 de lado ----------
+const ESTRELA = `<path d="M0 -150L44 -50L150 -40L70 34L94 140L0 84L-94 140L-70 34L-150 -40L-44 -50Z" fill="#ffc21a" stroke="${INK}" stroke-width="12" stroke-linejoin="round"/>`;
+const OBJETOS = {
+  pizza:() => PIZZA(0, 0, .8, 0), pao:() => PAO(0, 10, 2.3), doce:() => G(0, 90, .9, 0, CUPCAKE()), coracao:() => CORACAO(0, 10, 5), estrela:() => ESTRELA, lua:() => LUA(0, 0, 170),
+  nota:o => G(0, 0, 1.5, 0, NOTA(esc(o.texto || '10'), '#f29b8b', '#8d2c22')), moeda:o => MOEDA(0, 0, 3.4, esc(o.texto || '1')),
+  relogio:o => R(-230, -100, 460, 200, '#2b2440', 30, 12) + texto(0, 46, 140, esc(o.texto || '07:00'), '#ff6b5e'),
+  calendario:o => R(-180, -200, 360, 420, '#fffaf0', 22, 12) + R(-180, -200, 360, 110, '#e3262e', 22, 12) + texto(0, -122, 66, esc(o.titulo || 'FALTAM'), '#fff') + texto(0, 110, 220, esc(o.texto || '6'), INK) + texto(0, 190, 62, 'DIAS', INK),
+  celular:o => R(-120, -210, 240, 420, '#2b2440', 38, 12) + R(-96, -170, 192, 330, '#d9f4ff', 12, 7) + quebra(o.texto || '', 46, 180, 0, -10, INK),
+  cartaz:o => R(-270, -150, 540, 300, '#fffaf0', 14, 12) + (o.titulo ? R(-270, -150, 540, 96, '#3d7bff', 14, 10) + texto(0, -82, 60, esc(o.titulo), '#fff') : '') + quebra(o.texto || '', 76, 500, 0, o.titulo ? 50 : 0, INK),
+  carta:o => R(-220, -150, 440, 300, '#fff6dc', 10, 12) + `<path d="M-216 -144L0 30L216 -144" fill="none" stroke="${INK}" stroke-width="11"/><circle cy="20" r="42" fill="#e3262e" stroke="${INK}" stroke-width="9"/>`,
+  caixa:() => R(-190, -90, 380, 250, '#d6a968', 8, 12) + `<path d="M-186 -40H186" stroke="#b5843f" stroke-width="12"/>`, saco:o => P('M-120 170L-134 -150Q-60 -190 0 -150T134 -150L120 170Z', '#f6e3bd', 11) + R(-104, -30, 208, 86, '#fff', 8, 7) + texto(0, 30, 48, esc(o.texto || 'FARINHA'), INK),
+  presente:() => R(-150, -90, 300, 250, '#3d7bff', 10, 12) + R(-30, -90, 60, 250, '#ffc21a', 0, 8) + P('M0 -90Q-120 -210 -130 -110Q-100 -80 0 -90Q120 -210 130 -110Q100 -80 0 -90Z', '#ffc21a', 10),
+  mala:() => R(-190, -110, 380, 260, '#8a3f24', 24, 12) + P('M-70 -110V-160H70V-110', 'none', 22) + R(-30, -20, 60, 50, '#ffc21a', 8, 8), chave:() => `<g fill="none" stroke="${INK}" stroke-width="52"><circle cx="-90" r="66"/><path d="M-24 0H170M110 0V70M170 0V60"/></g><g fill="none" stroke="#ffc21a" stroke-width="28"><circle cx="-90" r="66"/><path d="M-30 0H168M110 0V64M168 0V54"/></g>`,
+  trofeu:() => P('M-110 -170H110Q110 20 0 50Q-110 20 -110 -170Z', '#ffc21a', 12) + P('M-30 50H30V110H90V160H-90V110H-30Z', '#dd9a10', 12), ideia:() => P('M-100 -60C-100 -200 100 -200 100 -60C100 10 50 20 46 80H-46C-50 20 -100 10 -100 -60Z', '#ffe07a', 12) + R(-46, 84, 92, 66, '#8593b3', 12, 10),
+  musica:(o, t) => MUSICA(-90, Math.sin(t * 5) * 22, 1.9, '#ffd02e') + MUSICA(110, -60 + Math.cos(t * 5) * 22, 1.5, '#ff8fb1'), pergunta:() => texto(0, 130, 400, '?', '#ffd02e', contorno(36)), alerta:() => texto(0, 130, 400, '!', '#ff4d4f', contorno(36)),
+  balao:o => P('M-240 -130Q-240 -170 -200 -170H200Q240 -170 240 -130V60Q240 100 200 100H20L-50 170L-40 100H-200Q-240 100 -240 60Z', '#fff', 11) + quebra(o.texto || '...', 80, 430, 0, -35, INK),
+  desenho:o => { if(!o.svg || /<\s*(script|image|foreignObject|use|iframe)|href|on\w+\s*=|url\(\s*["']?http/i.test(o.svg)) throw new Error('objeto "desenho" precisa de "svg" só com formas (path, circle, rect, g...)'); return o.svg; },
+};
+const medir = document.createElement('canvas').getContext('2d');
+const largura = (s, txt) => { medir.font = `${s}px 'Lilita One'`; return medir.measureText(txt).width; };
+function quebra(txt, s, larg, x, y, cor){   // ate 3 linhas, diminui a letra se nao couber
+  const ws = String(txt).split(' '); let ls;
+  for(;; s -= 4){ ls = ['']; for(const w of ws){ const j = (ls.at(-1) + ' ' + w).trim(); if(largura(s, j) <= larg || !ls.at(-1)) ls[ls.length - 1] = j; else ls.push(w); } if(s <= 24 || (ls.length <= 3 && ls.every(l => largura(s, l) <= larg))) break; }
+  return ls.map((l, i) => texto(x, y + (i - (ls.length - 1) / 2) * s * 1.08 + s * .34, s, esc(l), cor)).join('');
+}
+
+// ---------- tempo: cada cena dura da sua fala ate a proxima; "cortes" trocam o quadro no meio ----------
+const PLANOS = [], CUES = [];
+const falasDe = i => TEMPO[i].w;
+const quando = (o, i, ini) => { if(o?.quando == null) return ini; const alvo = norm(o.quando), w = falasDe(i).find(w => norm(w.w) === alvo && w.start >= ini - .3); if(!w) throw new Error(`cena ${i + 1}: a palavra "${o.quando}" não está na fala "${ROT.cenas[i].fala}"`); return w.start - .05; };
+ROT.cenas.forEach((c, i) => {
+  const ini = i ? TEMPO[i].ini - .12 : 0; PLANOS.push({ t:ini, c, i, desde:ini });
+  let antes = c; for(const k of c.cortes || []){ const t = quando(k, i, ini); antes = { ...antes, objetos:undefined, grande:undefined, carimbo:undefined, conta:undefined, ...k }; PLANOS.push({ t, c:antes, i, desde:t }); }
+});
+PLANOS.sort((a, b) => a.t - b.t); PLANOS.forEach((p, n) => p.fim = PLANOS[n + 1]?.t ?? D);
+const VOT = ROT.votacao, nVot = VOT ? ROT.cenas.length - 3 : Infinity;   // as 3 ultimas cenas (A, B, comenta) o voz.py cria sozinho
+
+const LUGAR = { 1:{ centro:540, esquerda:330, direita:750 }, 2:{ esquerda:292, direita:792, centro:540 }, 3:{ esquerda:215, centro:540, direita:870 }, 4:{ esquerda:170, centro:420, direita:910, meio_direita:665 } };
+const alto = c => (c.objetos || []).some(o => !o.lugar || o.lugar === 'alto') || c.grande || c.carimbo;
+function elenco(p, t){
+  const { c, i } = p, ps = c.personagens || [], n = Math.min(4, Math.max(1, ps.length));
+  const base = { 1:alto(c) ? (c.balcao ? 1.12 : 1.42) : 1.72, 2:1.34, 3:1.06, 4:.92 }[n];
+  return ps.map((q, j) => {
+    const s = base * ({ grande:1.18, normal:1, pequeno:.74 }[q.tamanho || 'normal'] ?? 1), x = pega(LUGAR[n], q.lugar || (n === 1 ? 'centro' : Object.keys(LUGAR[n])[j]), 'lugar');
+    return { q, s, x, y:1935 - 262 * s - (c.balcao ? 250 : 0), j };
+  }).sort((a, b) => a.s - b.s);
+}
+function pessoas(p, t){
+  return elenco(p, t).map(({ q, s, x, y, j }) => {
+    const { c, i } = p, pose = pega(POSES, q.pose || 'normal', 'pose')(t + j * .7), fala = norm(ROT.cenas[i].quem || 'narrador') === q.quem, v = fala ? visema(falasDe(i), t) : null;
+    const k = q.entra ? eBack(prog(t, p.desde + .05, .4)) : 1, de = x < 540 ? -700 : 700, olhar = q.olha ? pega(OLHA, q.olha, 'olhar') : pose.olhar || [x < 400 ? .5 : x > 680 ? -.5 : 0, 0];
+    const { dy = 0, ...resto } = pose, vira = b => ({ ...b, e:[-b.e[0], b.e[1]], h:[-b.h[0], b.h[1]], ang:-180 - (b.ang ?? -90) });
+    if(x > 680 && q.pose === 'aponta') [resto.bE, resto.bD] = [vira(resto.bD), vira(resto.bE)];   // quem esta na direita aponta pra dentro
+    const fig = pega(ELENCO, q.quem, 'personagem')({ t:t + j, pisca:pisca(t, j * .8 + .3), frente:true, ...resto, olhar, boca:v || (fala && pose.boca === 'A' ? 'sorri' : pose.boca) });
+    const seg = q.segura ? G(0, 20, .8, 0, objeto(typeof q.segura === 'string' ? { tipo:q.segura } : q.segura, t)) : '';
+    return G(lerp(x + de, x, k), y + dy * s, s, 0, fig + seg);
+  }).join('');
+}
+const objeto = (o, t) => pega(OBJETOS, o.tipo, 'objeto')(o, t);
+const ONDE = { alto:[540, 600, 1], alto_esquerda:[260, 560, .8], alto_direita:[820, 560, .8], centro:[540, 880, 1.7], esquerda:[230, 1000, .85], direita:[850, 1000, .85] };
+function coisas(p, t){
+  return (p.c.objetos || []).map((o, j) => { const a = quando(o, p.i, p.desde + .12 + j * .18), k = eBack(prog(t, a, .32)); if(k <= 0) return ''; const [x, y, s] = pega(ONDE, o.lugar || 'alto', 'lugar do objeto'); return G(x, y, k * s, (j % 2 ? 4 : -4) + Math.sin(t * 2.4 + j) * 2, objeto(o, t)); }).join('');
+}
+function extras(p, t){
+  const { c, i, desde } = p; let s = '';
+  if(c.grande){ const g = typeof c.grande === 'string' ? { texto:c.grande } : c.grande, k = eBack(prog(t, quando(g, i, desde + .1), .28)), tam = Math.min(230, 900 / largura(100, g.texto) * 100); if(k > 0) s += G(540, 560, k, -4, texto(0, 0, tam, esc(g.texto), g.cor === 'verde' ? '#8dffa0' : g.cor === 'vermelho' ? '#ff6b5e' : '#fff', contorno(32))); }
+  if(c.carimbo){ const g = typeof c.carimbo === 'string' ? { texto:c.carimbo } : c.carimbo, tam = Math.min(150, 1250 / g.texto.length); s += CARIMBO(t, quando(g, i, desde + .3), 540, 520, esc(g.texto), g.cor === 'verde' ? '#1f8f55' : '#d3261d', -7, tam); }
+  if(c.conta){ const L = c.conta.linhas, k = eBack(prog(t, desde, .35)), h = 300 + L.length * 100 + 190, passo = Math.min(.45, (p.fim - desde - 1) / (L.length + 1));
+    s += G(540, lerp(2100, 820, k), 1, -2, R(-400, -h / 2, 800, h, '#fffaf0', 10, 12) + texto(0, -h / 2 + 110, 92, esc(c.conta.titulo || 'A CONTA'), INK) + `<path d="M-320 ${-h / 2 + 150}H320" stroke="#d8c3a5" stroke-width="8" stroke-dasharray="16 14"/>`
+      + L.map(([n, v], j) => t < desde + .35 + j * passo ? '' : `<text x="-330" y="${-h / 2 + 250 + j * 100}" font-size="${Math.min(74, 410 / largura(74, n) * 74)}" fill="${INK}">${esc(n)}</text><text x="330" y="${-h / 2 + 250 + j * 100}" font-size="74" fill="${/^\s*[-−]/.test(v) ? '#d3261d' : '#1f8f55'}" text-anchor="end">${esc(v)}</text>`).join('')
+      + (t > desde + .35 + L.length * passo ? G(0, h / 2 - 110, eBack(prog(t, desde + .35 + L.length * passo, .3)), 0, R(-350, -80, 700, 150, '#ffc21a', 22, 10) + texto(0, 28, Math.min(92, 640 / largura(92, c.conta.total) * 92), esc(c.conta.total), INK)) : '')); }
+  return s;
+}
+function votacao(t){
+  const A = TEMPO[nVot].ini - .05, B = TEMPO[nVot + 1].ini - .05, C = TEMPO[nVot + 2].ini - .05, alvo = t < B ? -1 : t < C ? 1 : 0, tab = x => { const o = VOT[x].icone; return G(0, -8, .44, 0, objeto(typeof o === 'string' ? { tipo:o } : o, t)); };
+  const l = x => { const [a, b = ''] = VOT[x].carta; if(largura(62, a) > 400 || largura(62, b) > 400) throw new Error(`votacao ${x}: cada linha da carta precisa ser mais curta: "${a}" / "${b}"`); return [esc(a), esc(b)]; };
+  return raios(...CORES[VOT.cor || 'roxo'], t, 540, 1000) + pega(ELENCO, VOT.quem, 'personagem')({ t, abana:6, x:540, y:1730, s:1.45, cr:alvo * 8, olhar:[alvo, alvo ? -.8 : 0], abre:1.15, sobr:[22, alvo ? 12 : 4], boca:alvo ? 'torta' : 'sorri', pisca:pisca(t, 1.4), frente:true, ...ab(250, -20, 222, -150 + Math.sin(t * 5) * 8) })
+    + CARTA(t, 290, A, 'A', '#f0512d', ...l('A'), tab('A'), -4) + CARTA(t, 790, B, 'B', '#3d7bff', ...l('B'), tab('B'), 4) + CTA(t, C, 1700);
+}
+function cena(p, t){
+  if(p.i >= nVot) return votacao(t);
+  const { c, desde } = p, u = t - desde, treme = c.carimbo ? tremor(t, quando(typeof c.carimbo === 'string' ? {} : c.carimbo, p.i, desde + .3) + .14, 20) : [0, 0];
+  return cam(1.02 + Math.min(u, 6) * .012, 540, 960, ...treme, fundo(c.fundo, t) + pessoas(p, t) + (c.balcao ? BALCAO(1440) : '') + coisas(p, t)) + extras(p, t);
+}
+
+// ---------- placar do topo ----------
+const PL = (ROT.placar || []).map(([rot, v, cor]) => ({ rot, v:[[0, v, cor]] }));
+ROT.cenas.forEach((c, i) => { for(const [rot, val] of Object.entries(c.placar || {})){ const x = PL.find(q => q.rot === rot); if(!x) throw new Error(`placar: "${rot}" não existe. Campos: ${PL.map(q => q.rot).join(', ')}`); const o = Array.isArray(val) ? { texto:val[0], cor:val[1] } : typeof val === 'object' ? val : { texto:val }; x.v.push([quando(o, i, TEMPO[i].ini), o.texto, o.cor]); } });
+function PLACAR(t){
+  if(!PL.length) return ''; const k = eBack(prog(t, .05, .4)), n = PL.length, L = 880 / n;
+  return G(540, lerp(-160, 190, k), 1, 0, `<path d="M-300 -190V-60M300 -190V-60" stroke="${INK}" stroke-width="12"/><rect x="-434" y="-56" width="880" height="128" rx="26" fill="${INK}" opacity=".3"/>` + R(-440, -64, 880, 128, '#ffe9c4', 26, 10)
+    + PL.map((x, j) => { const [a, v, cor] = x.v.filter(q => q[0] <= t).at(-1), cx = -440 + L * (j + .5), pulo = a > 0 ? 1 + Math.max(0, 1 - (t - a) / .3) * .25 : 1; return (j ? `<path d="M${cx - L / 2} -40V44" stroke="#d8b98c" stroke-width="6" stroke-dasharray="10 12"/>` : '') + texto(cx, -20, 30, esc(x.rot), '#8a5a3a') + G(cx, 42, pulo, 0, texto(0, 0, Math.min(62, (L - 30) / largura(62, String(v)) * 62), esc(v), cor === 'vermelho' ? '#d3261d' : cor === 'verde' ? '#1f8f55' : INK)); }).join(''));
+}
+
+// ---------- legenda ----------
+const COR_QUEM = { teo:'#6ff2b4', cida:'#ffb0c4', lurdes:'#ffb0c4', saci:'#ff8f7a', iara:'#7ff0dc', lobisomem:'#b9c8ff' };
+const LEG = []; ROT.cenas.forEach((c, i) => { const forte = new Set((c.destaque || []).map(norm)); for(const d of forte) if(!falasDe(i).some(w => norm(w.w) === d)) throw new Error(`cena ${i + 1}: destaque "${d}" não está na fala`);
+  let b = []; const solta = () => { if(b.length) LEG.push([b, COR_QUEM[c.quem] || '#ffd02e', i]); b = []; };
+  for(const w of falasDe(i)){ b.push({ ...w, forte:forte.has(norm(w.w)) }); if(b.length === 3 || /[.,!?:…]$/.test(w.w) || b.map(x => x.w).join(' ').length > 13) solta(); } solta(); });
+function alturaLegenda(p, t){   // sempre abaixo do queixo de quem esta em cena
+  if(p.i >= nVot) return 1500; if(p.c.conta || !(p.c.personagens || []).length) return 1392;
+  if(p.c.personagens.some(x => x.segura)) return 440;   // objeto na mao: legenda sobe pra nao tampar
+  return clamp(Math.max(...elenco(p, t).map(e => e.y - 165 * e.s)) + 120, 1392, 1660);
+}
+function LEGENDA(t, p){
+  const i = LEG.findIndex(([ws], n) => t >= ws[0].start - .04 && t < Math.min(ws.at(-1).end + .22, LEG[n + 1] ? LEG[n + 1][0][0].start - .04 : D)); if(i < 0) return '';
+  const [ws, cor] = LEG[i], s = 112, esp = 28, larg = ws.map(w => largura(s, w.w)), tot = larg.reduce((a, b) => a + b, 0) + esp * (ws.length - 1), f = Math.min(1, 940 / tot), k = eBack(prog(t, ws[0].start - .04, .2));
+  let x = -tot / 2, out = ''; ws.forEach((w, n) => { const on = t >= w.start - .03 && t < w.end + .05; out += G(x + larg[n] / 2, 0, on ? 1.07 : 1, 0, texto(0, 0, s, esc(w.w), w.forte ? cor : '#fff', contorno(26))); x += larg[n] + esp; });
+  return G(540, alturaLegenda(p, t), lerp(.7, 1, k) * f, 0, out);
+}
+
+// ---------- sons: saem sozinhos do que aparece na tela ----------
+PLANOS.forEach((p, n) => { const { c, i, desde } = p; if(i >= nVot) return CUES.push({ k:'pop', t:TEMPO[i].ini });
+  const q = (k, o, padrao) => CUES.push({ k, t:quando(typeof o === 'object' && !Array.isArray(o) ? o : {}, i, padrao) });
+  if(n && PLANOS[n - 1].c.fundo !== c.fundo) CUES.push({ k:'whoosh', t:desde });
+  if(c.som) CUES.push({ k:c.som.tipo || c.som, t:quando(typeof c.som === 'object' ? c.som : {}, i, desde + .1) });
+  if(c.carimbo) q('impacto', c.carimbo, desde + .42); if(c.grande) q(/R\$/.test(c.grande.texto || c.grande) ? 'caixa' : 'brilho', c.grande, desde + .1); if(c.conta) CUES.push({ k:'papel', t:desde });
+  (c.objetos || []).forEach((o, j) => CUES.push({ k:['moeda', 'nota'].includes(o.tipo) ? 'moeda' : ['carta', 'cartaz', 'calendario'].includes(o.tipo) ? 'papel' : 'pop', t:quando(o, i, desde + .12 + j * .18) })); });
+window.CUES = CUES.sort((a, b) => a.t - b.t).filter((c, n, l) => !n || c.t - l[n - 1].t > .25);
+
+function desenha(t){
+  UID = 0; const p = PLANOS.findLast(x => t >= x.t - 1e-6), flash = p.t > 0 ? (1 - prog(t, p.t, .1)) * .35 : 0;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">${cena(p, t)}<rect width="1080" height="1920" fill="#fff" opacity="${flash}"/>${PLACAR(t)}${LEGENDA(t, p)}</svg>`;
+}
+window.confere = () => { for(let t = 0; t < D; t += .1){ const s = desenha(t), m = s.match(/NaN|undefined|Infinity/); if(m) throw new Error(`desenho quebrado em ${t.toFixed(1)}s: ${m[0]} ${s.slice(Math.max(0, m.index - 80), m.index + 30)}`); } return { planos:PLANOS.length, cues:window.CUES, maior:Math.max(...PLANOS.map(p => p.fim - p.t)) }; };
+window.mostra = t => { stage.innerHTML = desenha(t); };
+document.fonts.load("80px 'Lilita One'").then(f => { if(!f.length) throw new Error('fonte Lilita One não carregou'); mostra(0); window.ready = true; }).catch(e => { window.falha = e.message; });

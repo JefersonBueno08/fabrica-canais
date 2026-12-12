@@ -1,0 +1,101 @@
+{
+ "serie": "pensao",
+ "episodio": 1,
+ "titulo": "A Pensão da Dona Lurdes",
+ "formatos": [
+  "9x16"
+ ],
+ "video_pronto": "pensao-dona-lurdes-ep1.mp4",
+ "placar": [
+  [
+   "DIA",
+   "1/7"
+  ],
+  [
+   "HÓSPEDES",
+   "3"
+  ],
+  [
+   "PAGANDO",
+   "0",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Ela tem 7 dias pra salvar a pensão... e olha quem mora lá 😅",
+  "descricao": "A Pensão da Dona Lurdes, dia 1 de 7. O Lobisomem tem uma entrevista na lua cheia. O que ele faz?\nComenta A ou B: o mais votado decide o próximo episódio!\n#desenhoanimado #folclorebrasileiro #lobisomem",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "saci",
+   "iara",
+   "lobisomem",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "Ela tem 7 dias pra salvar a pensão, e olha quem mora lá 😅 Comenta A ou B! #desenhoanimado #folclorebrasileiro #lobisomem"
+ },
+ "cenas": [
+  {
+   "quem": "narrador",
+   "fala": "A Dona Lurdes tem sete dias pra salvar a pensão dela!"
+  },
+  {
+   "quem": "narrador",
+   "fala": "O problema? Olha só quem mora lá!"
+  },
+  {
+   "quem": "narrador",
+   "fala": "O Saci virou entregador. Só que a pizza sempre chega assim."
+  },
+  {
+   "quem": "saci",
+   "fala": "Foi o vento, dona!"
+  },
+  {
+   "quem": "narrador",
+   "fala": "A Iara canta lindo! Mas, de vergonha, só canta no chuveiro."
+  },
+  {
+   "quem": "narrador",
+   "fala": "E o Lobisomem? É um doce! Só que, toda lua cheia, ele perde o emprego."
+  },
+  {
+   "quem": "lobisomem",
+   "fala": "Eu só uivei na reunião."
+  },
+  {
+   "quem": "lurdes",
+   "fala": "Eu não vou mandar ninguém embora, não. Vocês são a minha família!"
+  },
+  {
+   "quem": "narrador",
+   "fala": "Amanhã, o Lobisomem tem uma entrevista de emprego."
+  },
+  {
+   "quem": "narrador",
+   "fala": "Só que amanhã é lua cheia!"
+  },
+  {
+   "quem": "narrador",
+   "fala": "E agora, o que ele faz?"
+  }
+ ],
+ "votacao": {
+  "quem": "lobisomem",
+  "A": {
+   "fala": "conta a verdade pro chefe.",
+   "carta": [
+    "Contar",
+    "a verdade"
+   ]
+  },
+  "B": {
+   "fala": "esconde o rabo, e vai!",
+   "carta": [
+    "Esconder",
+    "o rabo"
+   ]
+  }
+ }
+}

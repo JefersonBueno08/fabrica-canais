@@ -1,0 +1,105 @@
+{
+ "serie": "padaria",
+ "episodio": 1,
+ "titulo": "Padaria da Cida",
+ "formatos": [
+  "9x16"
+ ],
+ "video_pronto": "padaria-da-cida-ep1.mp4",
+ "placar": [
+  [
+   "DIA",
+   "1/7"
+  ],
+  [
+   "NO CAIXA",
+   "R$ 15"
+  ],
+  [
+   "DÍVIDA",
+   "R$ 2.000",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Ele tem R$ 12 e 7 dias pra salvar a padaria da vó 🥖",
+  "descricao": "Padaria da Cida, dia 1 de 7. Doze reais viraram quarenta, mas quanto sobrou de verdade?\nComenta A ou B: o mais votado decide o próximo episódio! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "lucro",
+   "educação financeira",
+   "empreendedorismo",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "Ele tem R$ 12 e 7 dias pra salvar a padaria da vó 🥖 Comenta A ou B! #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "quem": "narrador",
+   "fala": "O Téo tem doze reais no caixa, e sete dias pra salvar a padaria da vó!"
+  },
+  {
+   "quem": "narrador",
+   "fala": "Faz trinta anos que a vó Cida acorda às quatro da manhã pra fazer pão."
+  },
+  {
+   "quem": "narrador",
+   "fala": "Só que abriu um mercadão bem na frente, e os clientes sumiram."
+  },
+  {
+   "quem": "cida",
+   "fala": "Meu filho... acho que chegou a hora de fechar."
+  },
+  {
+   "quem": "teo",
+   "fala": "Fechar nada, vó! Me dá esses doze reais!"
+  },
+  {
+   "quem": "narrador",
+   "fala": "Ele comprou farinha e fermento, e fez quarenta pães!"
+  },
+  {
+   "quem": "narrador",
+   "fala": "Vendeu cada um por um real. Doze viraram quarenta!"
+  },
+  {
+   "quem": "teo",
+   "fala": "Vó! A gente tá rico!"
+  },
+  {
+   "quem": "cida",
+   "fala": "Rico? E a farinha? E o gás? E a luz?"
+  },
+  {
+   "quem": "narrador",
+   "fala": "Tirando tudo, sobraram só quinze reais."
+  },
+  {
+   "quem": "narrador",
+   "fala": "E a dívida é de dois mil!"
+  },
+  {
+   "quem": "narrador",
+   "fala": "Faltam seis dias. E agora, o que o Téo faz?"
+  }
+ ],
+ "votacao": {
+  "quem": "teo",
+  "A": {
+   "fala": "vende pão na porta da escola.",
+   "carta": [
+    "Vender pão",
+    "na escola"
+   ]
+  },
+  "B": {
+   "fala": "posta a receita da vó na internet.",
+   "carta": [
+    "Receita da vó",
+    "na internet"
+   ]
+  }
+ }
+}

@@ -1,3 +1,9 @@
+# PARE: o formato mudou em 12/12/2026 (ordem do dono)
+
+**Siga SÓ o `MANUAL-SERIE.md`.** São 2 episódios por dia no total (1 por canal, às 18:00), das séries "A Pensão da Dona Lurdes" (Lendas) e "Padaria da Cida" (Nico). Isto vale mais que qualquer quantidade, formato ou horário pedido em outro lugar, inclusive no texto da própria rotina. Não escreva mais Shorts do Nico/Tião nem vídeos longos. O texto abaixo é só histórico.
+
+---
+
 # LEIA PRIMEIRO: FORMATO-testes-07-12.md (sistema de testes diários: variantes, 80/20, seções novas quando algo estourar).
 > **Molde dos vídeos que explodiram (Miko/Zyzoq): `FORMATO-molde-miko-zyzoq-09-12.md`. Leia junto com `FORMATO-foco-nico-08-12.md`.**
 > **PRIORIDADE (08/12): leia `FORMATO-foco-nico-08-12.md` primeiro.**

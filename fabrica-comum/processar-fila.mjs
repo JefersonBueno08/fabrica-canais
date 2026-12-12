@@ -45,7 +45,7 @@ for (const it of itens.slice(0, MAX)) {
     const rot = lerJ(path.join(pasta, "roteiro.json"));
     rot.canal = it.canal;
     fs.writeFileSync(path.join(pasta, "roteiro.json"), JSON.stringify(rot));
-    const a = spawnSync(process.execPath, [path.join(AQUI, "auto.mjs"), pasta], { encoding: "utf8", maxBuffer: 1e9, cwd: RAIZ, env: process.env });
+    const a = spawnSync(process.execPath, [rot.serie ? path.join(RAIZ, "fabrica-serie/produzir.mjs") : path.join(AQUI, "auto.mjs"), pasta], { encoding: "utf8", maxBuffer: 1e9, cwd: RAIZ, env: { ...process.env, ITEM_FILA: it.p } });
     const saidaAuto = (a.stdout || "") + (a.stderr || "");
     fs.writeFileSync(path.join(it.p, "log-auto.txt"), saidaAuto.slice(-8000));
     for (const fl of fs.existsSync(pasta) ? fs.readdirSync(pasta).filter((n) => n.startsWith("log-render-")) : []) fs.copyFileSync(path.join(pasta, fl), path.join(it.p, fl)); console.log(saidaAuto.slice(-6000));

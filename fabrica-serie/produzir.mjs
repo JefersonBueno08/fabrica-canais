@@ -1,0 +1,69 @@
+#!/usr/bin/env node
+// Roteiro da serie -> video pronto em resultados/<pasta>-9x16.mp4 (nao publica nada).
+// Uso: node fabrica-serie/produzir.mjs <pasta com roteiro.json> [--so-fotos]   (--so-fotos: confere tudo e gera fotos.jpg, sem renderizar)
+import fs from "node:fs";
+import path from "node:path";
+import { spawn, spawnSync } from "node:child_process";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import puppeteer from "puppeteer-core";
+import { CHROME, CHROME_ARGS, RAIZ } from "../ambiente.mjs";
+
+const AQUI = path.dirname(fileURLToPath(import.meta.url)), pasta = path.resolve(process.argv[2]), SO_FOTOS = process.argv.includes("--so-fotos");
+const PY = process.env.HYPERFRAMES_PYTHON || (process.platform === "win32" ? "python" : "python3"), FPS = 30;
+const roda = (cmd, a) => { const r = spawnSync(cmd, a, { encoding: "utf8", maxBuffer: 1e8, env: { ...process.env, PYTHONIOENCODING: "utf-8" } }); if (r.status !== 0) throw new Error(`${path.basename(cmd)} ${a.slice(0, 2).map((x) => path.basename(x)).join(" ")}: ${(r.stderr || r.error?.message || r.stdout || "").trim().slice(-900)}`); if (r.stdout.trim() && cmd === PY) console.log(r.stdout.trim()); return r; };
+const rot = JSON.parse(fs.readFileSync(path.join(pasta, "roteiro.json"), "utf8"));
+
+// episodio de estreia, ja finalizado a mao: so entrega o arquivo que veio junto do roteiro
+if (rot.video_pronto) {
+  const origem = process.env.ITEM_FILA ? path.join(process.env.ITEM_FILA, path.basename(rot.video_pronto)) : path.join(pasta, path.basename(rot.video_pronto));
+  fs.mkdirSync(path.join(RAIZ, "resultados"), { recursive: true }); fs.copyFileSync(origem, path.join(RAIZ, "resultados", path.basename(pasta) + "-9x16.mp4"));
+  fs.writeFileSync(path.join(pasta, "episodio.json"), JSON.stringify({ titulo: rot.titulo, textos: rot.textos }, null, 1)); console.log("video pronto entregue"); process.exit(0);
+}
+
+// ---------- regras que barram um episodio ruim antes de gastar voz ----------
+const faltam = [];
+if (!["pensao", "padaria"].includes(rot.serie)) faltam.push('"serie" precisa ser "pensao" ou "padaria"');
+if (!(rot.cenas?.length >= 8 && rot.cenas.length <= 22)) faltam.push(`entre 8 e 22 cenas (tem ${rot.cenas?.length})`);
+const letras = (rot.cenas || []).reduce((s, c) => s + (c.fala || "").replace(/\[[^\]]*\]\s*/g, "").length, 0);
+if (letras < 380 || letras > 800) faltam.push(`falas somando de 380 a 800 letras (tem ${letras})`);
+(rot.cenas || []).forEach((c, i) => { if (!c.fala) faltam.push(`cena ${i + 1} sem fala`); if (!c.fundo) faltam.push(`cena ${i + 1} sem fundo`); if (!c.personagens?.length && !c.objetos?.length && !c.grande && !c.conta && !c.carimbo) faltam.push(`cena ${i + 1} vazia`); });
+if (!rot.votacao?.A?.fala || !rot.votacao?.B?.fala || !rot.votacao?.quem) faltam.push("votacao com quem, A e B");
+for (const k of ["shorts_titulo", "descricao", "tags"]) if (!rot.textos?.[k]?.length) faltam.push("textos." + k);
+if (rot.serie === "padaria" && !/não é recomendação|nao e recomendacao/i.test(rot.textos?.descricao || "")) faltam.push('a descrição da padaria precisa dizer "valores ilustrativos, não é recomendação de investimento"');
+if (faltam.length) { console.error("ROTEIRO REPROVADO:\n- " + faltam.join("\n- ")); process.exit(1); }
+
+let nav;
+try {
+  roda(PY, [path.join(AQUI, "som.py"), "voz", pasta]);
+  const { D, T } = JSON.parse(fs.readFileSync(path.join(pasta, "tempos.json"), "utf8")), R = JSON.parse(fs.readFileSync(path.join(pasta, "roteiro-pronto.json"), "utf8"));
+  if (D < 25 || D > 59) throw new Error(`duração ${D.toFixed(1)}s fora de 25 a 59 s`);
+  const pag = path.join(pasta, "pagina"); fs.cpSync(path.join(AQUI, "motor"), pag, { recursive: true });
+  fs.writeFileSync(path.join(pag, "episodio.js"), "window.EP = " + JSON.stringify({ D, T, R }).replace(/</g, "\\u003c") + ";");
+
+  nav = await puppeteer.launch({ executablePath: CHROME, headless: true, args: CHROME_ARGS });
+  const p = await nav.newPage(); let erro = null; p.on("pageerror", (e) => { erro ||= e.message; });
+  await p.setViewport({ width: 1080, height: 1920 }); await p.goto(pathToFileURL(path.join(pag, "pagina.html")).href, { waitUntil: "networkidle0" });
+  for (let i = 0; i < 60 && !erro && !(await p.evaluate(() => window.ready || window.falha)); i++) await new Promise((r) => setTimeout(r, 250));
+  erro ||= await p.evaluate(() => window.falha || (window.ready ? null : "a página não ficou pronta")); if (erro) throw new Error(erro);
+  const c = await p.evaluate(() => confere()); console.log(`desenho ok: ${c.planos} quadros, o mais longo com ${c.maior.toFixed(1)}s, ${c.cues.length} sons`);
+  if (c.maior > 7) throw new Error(`um quadro fica parado ${c.maior.toFixed(1)}s: divida com "cortes" (máximo 7 s)`);
+  fs.writeFileSync(path.join(pasta, "cues.json"), JSON.stringify(c.cues));
+  const foto = async (t) => { await p.evaluate((x) => mostra(x), t); return p.screenshot({ type: "jpeg", quality: 93 }); };
+
+  // folha de conferencia: um instante por fala
+  const fotos = []; for (const x of T) fotos.push(await foto((x.ini + x.fim) / 2));
+  const lin = Math.ceil(fotos.length / 6), ff = spawnSync("ffmpeg", ["-y", "-v", "error", "-f", "image2pipe", "-c:v", "mjpeg", "-i", "-", "-vf", `scale=300:-2,tile=6x${lin}`, "-frames:v", "1", "-q:v", "3", path.join(pasta, "fotos.jpg")], { input: Buffer.concat(fotos) });
+  if (ff.status !== 0) throw new Error("fotos: " + ff.stderr);
+  roda(PY, [path.join(AQUI, "som.py"), "mix", pasta]);
+  if (!SO_FOTOS) {
+    const mudo = path.join(pasta, "mudo.mp4"), v = spawn("ffmpeg", ["-y", "-v", "error", "-f", "image2pipe", "-framerate", String(FPS), "-c:v", "mjpeg", "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", mudo], { stdio: ["pipe", "ignore", "inherit"] });
+    const fim = new Promise((ok, ruim) => v.on("close", (k) => (k === 0 ? ok() : ruim(new Error("ffmpeg do vídeo: código " + k)))));
+    const t0 = Date.now(); for (let i = 0; i < Math.round(D * FPS); i++) if (!v.stdin.write(await foto(i / FPS))) await new Promise((r) => v.stdin.once("drain", r));
+    v.stdin.end(); await fim; console.log(`vídeo em ${((Date.now() - t0) / 1000).toFixed(0)}s`);
+    const saida = path.join(RAIZ, "resultados", path.basename(pasta) + "-9x16.mp4"), parcial = path.join(pasta, "final.mp4"); fs.mkdirSync(path.dirname(saida), { recursive: true });
+    const L = "loudnorm=I=-14:TP=-2:LRA=11", med = spawnSync("ffmpeg", ["-hide_banner", "-i", path.join(pasta, "audio.wav"), "-af", L + ":print_format=json", "-f", "null", "-"], { encoding: "utf8" }).stderr, j = JSON.parse(med.slice(med.lastIndexOf("{"), med.lastIndexOf("}") + 1));
+    roda("ffmpeg", ["-y", "-v", "error", "-i", mudo, "-i", path.join(pasta, "audio.wav"), "-af", `${L}:measured_I=${j.input_i}:measured_TP=${j.input_tp}:measured_LRA=${j.input_lra}:measured_thresh=${j.input_thresh}:offset=${j.target_offset}:linear=true,aresample=44100`, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-movflags", "+faststart", parcial]);
+    const d = +roda("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", parcial]).stdout; if (Math.abs(d - D) > .3) throw new Error(`vídeo com ${d}s, esperado ${D}s`);
+    fs.copyFileSync(parcial, saida); fs.writeFileSync(path.join(pasta, "episodio.json"), JSON.stringify({ titulo: rot.titulo || rot.textos.shorts_titulo, textos: rot.textos }, null, 1)); console.log("pronto:", saida);
+  }
+} catch (e) { console.error("ERRO:", e.message); process.exitCode = 1; } finally { await nav?.close(); }
