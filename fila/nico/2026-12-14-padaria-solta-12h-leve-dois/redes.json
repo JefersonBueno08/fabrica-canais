@@ -1,14 +1,16 @@
 {
  "instagram": {
-  "status": "ERRO",
-  "tentativas": 1,
-  "erro": "vídeo não está no link público: HTTP 404",
-  "quando": "2026-12-13T00:00:45.059Z"
+  "status": "AGENDADO",
+  "via": "buffer",
+  "post_id": "6b1de0a5bee0e9daaeaca61d",
+  "quando": "2026-12-14T15:00:00.000Z",
+  "tentativas": 1
  },
  "tiktok": {
-  "status": "ERRO",
-  "tentativas": 1,
-  "erro": "vídeo não está no link público: HTTP 404",
-  "quando": "2026-12-13T00:00:45.075Z"
+  "status": "AGENDADO",
+  "via": "buffer",
+  "post_id": "6b1de0a7cc218f1d9773e51f",
+  "quando": "2026-12-14T15:00:00.000Z",
+  "tentativas": 1
  }
 }
