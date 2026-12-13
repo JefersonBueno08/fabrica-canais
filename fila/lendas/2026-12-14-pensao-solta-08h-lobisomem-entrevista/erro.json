@@ -1,0 +1,5 @@
+{
+ "tentativas": 1,
+ "erro": "nada foi publicado/agendado: [\"--shorts\"] ::                                                                              ^\n\nRangeError: Invalid time value\n    at Date.toISOString (<anonymou >)\n    at file:///home/runner/work/fabrica-canai /fabrica-canai /fabrica-terror/publicar.mj :47:88\n    at ModuleJob.run (node:internal/module /e m/module_job:343:25)\n    at a ync onImport.tracePromi e.__proto__ (node:internal/module /e m/loader:681:26)\n    at a ync a yncRunEntryPointWithESMLoader (node:internal/module /run_main:117:5)\n\nNode.j  v22.23.5",
+ "quando": "2026-12-13T06:06:04.786Z"
+}
