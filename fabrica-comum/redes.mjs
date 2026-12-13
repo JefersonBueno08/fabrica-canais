@@ -63,6 +63,8 @@ for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico
     const nome = `${canal}-${id}`, arquivo = path.join(RAIZ, "resultados", `${nome}-9x16.mp4`), legenda = rot.textos.tiktok || rot.textos.descricao;
     for (const rede of falta) {
       try {
+        const junto = fs.readdirSync(d).find((f) => f.endsWith(".mp4"));   // vídeo já pronto guardado na própria fila
+        if (junto && !fs.existsSync(arquivo)) { fs.mkdirSync(path.dirname(arquivo), { recursive: true }); fs.copyFileSync(path.join(d, junto), arquivo); }
         if (!fs.existsSync(arquivo)) { const r = await fetch(`https://github.com/${REPO}/releases/download/videos/${nome}-9x16.mp4`); if (!r.ok) throw new Error("vídeo não está no link público: HTTP " + r.status); fs.mkdirSync(path.dirname(arquivo), { recursive: true }); fs.writeFileSync(arquivo, Buffer.from(await r.arrayBuffer())); }
         const antes = reg[rede] || {};
         if (buf[rede]) marcar(rede, { ...(await agendarBuffer(BUFFER_API_KEY, buf[rede], rede, arquivo, legenda, quando, (indo = true) => marcar(rede, indo ? { status: "PUBLICANDO", quando: new Date().toISOString() } : antes))), tentativas: antes.tentativas });
