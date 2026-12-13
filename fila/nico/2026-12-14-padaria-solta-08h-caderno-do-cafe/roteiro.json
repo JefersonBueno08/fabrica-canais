@@ -1,0 +1,307 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "titulo": "O dinheiro que sumia do caixa",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Todo dia ele vendia bem, e o dinheiro SUMIA 😳",
+  "descricao": "O Téo jurava que lucrava trinta reais por dia. O caderno da vó mostrou onde o dinheiro ia.\nValores ilustrativos, não é recomendação de investimento.\nVocê anota seus gastos? Conta nos comentários!\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "anotar gastos",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "Todo dia ele vendia bem, e o dinheiro SUMIA 😳 Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "A padaria vendeu bem a semana toda, mas o dinheiro sumiu!",
+   "fundo": "padaria",
+   "destaque": [
+    "semana",
+    "sumiu"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "quando": "sumiu"
+    }
+   ]
+  },
+  {
+   "fala": "Vó, eu lucrava trinta reais por dia! Cadê?",
+   "fundo": "padaria",
+   "destaque": [
+    "trinta",
+    "Cadê"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "teo",
+   "grande": {
+    "texto": "R$ 30",
+    "cor": "verde",
+    "quando": "trinta"
+   }
+  },
+  {
+   "fala": "Meu filho, o que não se anota, escorre pelo ralo.",
+   "fundo": "cozinha",
+   "destaque": [
+    "anota",
+    "ralo"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "quem": "cida"
+  },
+  {
+   "fala": "Ela abriu um caderno velho, e mandou ele escrever tudo.",
+   "fundo": "cozinha",
+   "destaque": [
+    "caderno",
+    "escrever"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "aponta",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ],
+   "balcao": true,
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": "alto_esquerda",
+     "quando": "caderno"
+    }
+   ]
+  },
+  {
+   "fala": "Farinha, ovo, luz, e até o cafezinho da casa.",
+   "fundo": "cozinha",
+   "destaque": [
+    "luz",
+    "cafezinho"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "explica"
+    }
+   ],
+   "balcao": true,
+   "objetos": [
+    {
+     "tipo": "doce",
+     "lugar": "alto_esquerda"
+    },
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "quando": "luz"
+    }
+   ]
+  },
+  {
+   "fala": "Dez cafés de graça por dia, a um real cada.",
+   "fundo": "padaria",
+   "destaque": [
+    "Dez",
+    "real"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "nota",
+     "texto": "- 10",
+     "quando": "real"
+    }
+   ]
+  },
+  {
+   "fala": "Então, o lucro de trinta, na verdade, é vinte!",
+   "fundo": "raios:azul",
+   "destaque": [
+    "trinta",
+    "vinte"
+   ],
+   "personagens": [],
+   "conta": {
+    "linhas": [
+     [
+      "Lucro que eu achava",
+      "+ 30"
+     ],
+     [
+      "Cafés de graça",
+      "- 10"
+     ]
+    ],
+    "total": "LUCRO REAL R$ 20"
+   }
+  },
+  {
+   "fala": "Eu estava doando dez reais por dia, vó!",
+   "fundo": "padaria",
+   "destaque": [
+    "doando",
+    "dez"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha"
+    }
+   ],
+   "quem": "teo",
+   "pausa": 0.35
+  },
+  {
+   "fala": "Em um mês, são trezentos reais!",
+   "fundo": "raios:vermelho",
+   "destaque": [
+    "mês",
+    "trezentos"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "aponta"
+    }
+   ],
+   "quem": "cida",
+   "grande": {
+    "texto": "R$ 300",
+    "cor": "vermelho",
+    "quando": "trezentos"
+   }
+  },
+  {
+   "fala": "Agora o café é cortesia só pra quem leva pão.",
+   "fundo": "padaria",
+   "destaque": [
+    "cortesia",
+    "pão"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "quando": "pão"
+    }
+   ]
+  },
+  {
+   "fala": "Na outra semana, o caixa subiu de verdade.",
+   "fundo": "raios:verde",
+   "destaque": [
+    "caixa",
+    "subiu"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "quando": "subiu"
+    }
+   ]
+  },
+  {
+   "fala": "Quem não anota, não sabe onde o dinheiro está.",
+   "fundo": "padaria",
+   "destaque": [
+    "anota",
+    "dinheiro"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "quem": "cida"
+  },
+  {
+   "fala": "E você: já anotou tudo o que gastou esta semana?",
+   "fundo": "raios:laranja",
+   "destaque": [
+    "anotou",
+    "semana"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

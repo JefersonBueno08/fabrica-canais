@@ -1,0 +1,270 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "titulo": "O Lobisomem na entrevista de emprego",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "A entrevista de emprego do Lobisomem 🐺 deu MUITO errado",
+  "descricao": "Ele ensaiou a semana toda. Só esqueceu que a entrevista era em noite de lua cheia.\nVocê contratava o Lobisomem? Conta nos comentários!\n#desenhoanimado #lobisomem #folclorebrasileiro",
+  "tags": [
+   "desenho animado",
+   "lobisomem",
+   "folclore brasileiro",
+   "entrevista de emprego",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "A entrevista de emprego do Lobisomem 🐺 Você contratava? #desenhoanimado #lobisomem #folclorebrasileiro"
+ },
+ "cenas": [
+  {
+   "fala": "O Lobisomem ensaiou uma semana pra entrevista de emprego!",
+   "fundo": "pensao",
+   "destaque": [
+    "ensaiou",
+    "semana"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "quando": "semana"
+    }
+   ]
+  },
+  {
+   "fala": "Dona Lurdes, como estou? Educado e pontual?",
+   "fundo": "sala",
+   "destaque": [
+    "Educado",
+    "pontual"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "explica",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "lobisomem"
+  },
+  {
+   "fala": "Está lindo, meu filho. Só olha o relógio.",
+   "fundo": "sala",
+   "destaque": [
+    "relógio"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "aponta"
+    }
+   ],
+   "quem": "lurdes",
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "texto": "20:00",
+     "quando": "relógio"
+    }
+   ]
+  },
+  {
+   "fala": "Era noite de lua cheia, e ele esqueceu!",
+   "fundo": "rua_noite",
+   "destaque": [
+    "lua",
+    "cheia"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "lua",
+     "quando": "lua"
+    }
+   ]
+  },
+  {
+   "fala": "Bem-vindo! Pode se sentar, senhor...?",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "sentar"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "normal",
+     "lugar": "direita"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ],
+   "quem": "chefe"
+  },
+  {
+   "fala": "Auuuuuuu!",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "Auuuuuuu"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "uiva"
+    }
+   ],
+   "quem": "lobisomem"
+  },
+  {
+   "fala": "O chefe gritou e subiu na cadeira!",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "gritou",
+    "cadeira"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "quando": "gritou"
+    }
+   ]
+  },
+  {
+   "fala": "Me desculpa! Eu só uivo quando me emociono!",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "desculpa",
+    "emociono"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha"
+    }
+   ],
+   "quem": "lobisomem",
+   "pausa": 0.35
+  },
+  {
+   "fala": "Mas ele uivou tão bonito que a firma inteira parou pra ouvir.",
+   "fundo": "escritorio",
+   "destaque": [
+    "uivou",
+    "firma"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "canta",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "quando": "bonito"
+    }
+   ]
+  },
+  {
+   "fala": "Precisamos de alguém assim pra abrir a loja de manhã!",
+   "fundo": "escritorio",
+   "destaque": [
+    "abrir",
+    "loja"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "comemora"
+    }
+   ],
+   "quem": "chefe"
+  },
+  {
+   "fala": "De manhã? Mas de manhã eu sou um fofo!",
+   "fundo": "escritorio",
+   "destaque": [
+    "manhã",
+    "fofo"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz"
+    }
+   ],
+   "quem": "lobisomem"
+  },
+  {
+   "fala": "Ele ganhou o emprego, e o apelido de despertador.",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "emprego",
+    "despertador"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "comemora"
+    }
+   ],
+   "carimbo": "CONTRATADO"
+  },
+  {
+   "fala": "E você: contratava o Lobisomem, ou chamava outro candidato?",
+   "fundo": "raios:laranja",
+   "destaque": [
+    "contratava",
+    "outro"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "chefe",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

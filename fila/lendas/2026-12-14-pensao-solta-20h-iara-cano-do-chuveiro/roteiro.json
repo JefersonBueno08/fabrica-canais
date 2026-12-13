@@ -1,0 +1,293 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "titulo": "A Iara cantou no chuveiro e a rua ouviu",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "A Iara só canta no chuveiro... e a rua inteira ouviu 🚿",
+  "descricao": "Ela morre de vergonha de cantar em público. Aí o cano fez o que não devia.\nVocê tinha vergonha de cantar? Conta nos comentários!\n#desenhoanimado #iara #folclorebrasileiro",
+  "tags": [
+   "desenho animado",
+   "iara",
+   "folclore brasileiro",
+   "canto",
+   "animação",
+   "humor",
+   "vergonha"
+  ],
+  "tiktok": "A Iara só canta no chuveiro... e a rua inteira ouviu 🚿 #desenhoanimado #iara #folclorebrasileiro"
+ },
+ "cenas": [
+  {
+   "fala": "A Iara canta lindo, mas só debaixo do chuveiro!",
+   "fundo": "banheiro",
+   "destaque": [
+    "canta",
+    "chuveiro"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "quando": "canta"
+    }
+   ]
+  },
+  {
+   "fala": "Ninguém pode saber! Eu morro de vergonha!",
+   "fundo": "pensao",
+   "destaque": [
+    "vergonha"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "iara"
+  },
+  {
+   "fala": "Filha, a sua voz é um presente.",
+   "fundo": "sala",
+   "destaque": [
+    "voz",
+    "presente"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "explica"
+    }
+   ],
+   "quem": "lurdes",
+   "objetos": [
+    {
+     "tipo": "presente",
+     "quando": "presente"
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite, o bairro fez um sarau na praça.",
+   "fundo": "rua_noite",
+   "destaque": [
+    "sarau",
+    "praça"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita"
+    }
+   ]
+  },
+  {
+   "fala": "Faltava uma cantora, e o microfone estava mudo.",
+   "fundo": "palco",
+   "destaque": [
+    "cantora",
+    "microfone"
+   ],
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "texto": "...",
+     "quando": "mudo"
+    }
+   ]
+  },
+  {
+   "fala": "Só que o cano da pensão passa debaixo do palco!",
+   "fundo": "raios:azul",
+   "destaque": [
+    "cano",
+    "palco"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "aponta"
+    }
+   ],
+   "quem": "saci",
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "quando": "cano"
+    }
+   ]
+  },
+  {
+   "fala": "A Iara abriu o chuveiro, e começou a cantar.",
+   "fundo": "banheiro",
+   "destaque": [
+    "abriu",
+    "cantar"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta",
+     "olha": "cima"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita"
+    }
+   ]
+  },
+  {
+   "fala": "A voz subiu pelo cano e saiu nos alto-falantes!",
+   "fundo": "raios:rosa",
+   "destaque": [
+    "voz",
+    "alto-falantes"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "quando": "saiu"
+    }
+   ]
+  },
+  {
+   "fala": "A praça inteira ficou quieta, de boca aberta.",
+   "fundo": "palco",
+   "destaque": [
+    "praça",
+    "quieta"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "fala": "Quem é essa cantora? Eu quero um autógrafo!",
+   "fundo": "palco",
+   "destaque": [
+    "cantora",
+    "autógrafo"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "comemora"
+    }
+   ],
+   "quem": "menino"
+  },
+  {
+   "fala": "Lá em cima, a Iara escutou os aplausos, e chorou.",
+   "fundo": "banheiro",
+   "destaque": [
+    "aplausos",
+    "chorou"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "quando": "chorou"
+    }
+   ]
+  },
+  {
+   "fala": "Dessa vez, ela saiu do banheiro e subiu no palco.",
+   "fundo": "palco",
+   "destaque": [
+    "saiu",
+    "palco"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "quando": "palco"
+    }
+   ]
+  },
+  {
+   "fala": "E você: cantava em público, ou só no chuveiro?",
+   "fundo": "raios:laranja",
+   "destaque": [
+    "público",
+    "chuveiro"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

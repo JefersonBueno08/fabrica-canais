@@ -1,0 +1,296 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "titulo": "O pão que sobra é dinheiro jogado fora",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Fazer MENOS pão deu mais lucro pra padaria 🥖",
+  "descricao": "Sobravam quarenta pães todo dia, e ninguém percebia o prejuízo. Veja a conta.\nValores ilustrativos, não é recomendação de investimento.\nSeu comércio já perdeu com sobra? Conta nos comentários!\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "estoque",
+   "lucro",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "Fazer MENOS pão deu mais lucro pra padaria 🥖 Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Todo fim de dia, sobravam quarenta pães na padaria!",
+   "fundo": "padaria",
+   "destaque": [
+    "fim",
+    "quarenta"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ],
+   "balcao": true,
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto_esquerda"
+    },
+    {
+     "tipo": "pao",
+     "lugar": "alto_direita",
+     "quando": "quarenta"
+    }
+   ]
+  },
+  {
+   "fala": "Vó, é só amanhecer e fazer mais pão!",
+   "fundo": "cozinha",
+   "destaque": [
+    "amanhecer",
+    "mais"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "teo"
+  },
+  {
+   "fala": "O Téo fazia cento e vinte pães, e vendia oitenta.",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "cento",
+    "oitenta"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "explica"
+    }
+   ],
+   "balcao": true,
+   "objetos": [
+    {
+     "tipo": "saco",
+     "quando": "vendia"
+    }
+   ]
+  },
+  {
+   "fala": "Cada pão custa cinquenta centavos pra fazer.",
+   "fundo": "cozinha",
+   "destaque": [
+    "cinquenta",
+    "centavos"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "quem": "cida",
+   "grande": {
+    "texto": "R$ 0,50",
+    "cor": "azul",
+    "quando": "cinquenta"
+   }
+  },
+  {
+   "fala": "E é vendido por um real. Qual é o lucro, Téo?",
+   "fundo": "padaria",
+   "destaque": [
+    "real",
+    "lucro"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "aponta",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ],
+   "quem": "cida"
+  },
+  {
+   "fala": "Oitenta reais, menos sessenta de farinha, sobram vinte!",
+   "fundo": "raios:azul",
+   "destaque": [
+    "oitenta",
+    "vinte"
+   ],
+   "personagens": [],
+   "conta": {
+    "linhas": [
+     [
+      "Vendeu 80 pães",
+      "+ 80"
+     ],
+     [
+      "Fez 120 pães",
+      "- 60"
+     ]
+    ],
+    "total": "SOBROU R$ 20"
+   }
+  },
+  {
+   "fala": "Só vinte? Mas eu vendo tanto pão!",
+   "fundo": "padaria",
+   "destaque": [
+    "vinte",
+    "tanto"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "quem": "teo",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Os quarenta que sobram são vinte reais jogados fora.",
+   "fundo": "raios:vermelho",
+   "destaque": [
+    "quarenta",
+    "jogados"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "bravo"
+    }
+   ],
+   "quem": "cida",
+   "carimbo": "SOBRA"
+  },
+  {
+   "fala": "No dia seguinte, ele fez só oitenta pães.",
+   "fundo": "cozinha",
+   "destaque": [
+    "seguinte",
+    "oitenta"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "tamanho": "pequeno"
+    }
+   ],
+   "balcao": true,
+   "objetos": [
+    {
+     "tipo": "pao",
+     "quando": "oitenta"
+    }
+   ]
+  },
+  {
+   "fala": "Vendeu tudo! Entraram oitenta, e saíram só quarenta!",
+   "fundo": "fachada_padaria",
+   "destaque": [
+    "oitenta",
+    "quarenta"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "quando": "tudo"
+    }
+   ]
+  },
+  {
+   "fala": "O lucro dobrou: de vinte, foi pra quarenta reais!",
+   "fundo": "raios:verde",
+   "destaque": [
+    "dobrou",
+    "quarenta"
+   ],
+   "personagens": [],
+   "conta": {
+    "linhas": [
+     [
+      "Vendeu 80 pães",
+      "+ 80"
+     ],
+     [
+      "Fez 80 pães",
+      "- 40"
+     ]
+    ],
+    "total": "SOBROU R$ 40"
+   }
+  },
+  {
+   "fala": "Fazer menos, e vender tudo, também é crescer.",
+   "fundo": "padaria",
+   "destaque": [
+    "menos",
+    "crescer"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    }
+   ],
+   "quem": "cida"
+  },
+  {
+   "fala": "E você: já perdeu dinheiro com algo que sobrou?",
+   "fundo": "raios:laranja",
+   "destaque": [
+    "perdeu",
+    "sobrou"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}
