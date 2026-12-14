@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-13T13:12:15.301Z",
+ "gerado": "2026-12-14T04:58:46.554Z",
  "status": "atencao",
  "itens": [
   {
@@ -17,7 +17,7 @@
   {
    "nome": "Autorização do Instagram",
    "ok": true,
-   "detalhe": "funcionando, vence em 59 dias",
+   "detalhe": "funcionando, vence em 58 dias",
    "grave": false
   },
   {
@@ -41,7 +41,7 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "4 agendado(s)",
+   "detalhe": "3 agendado(s)",
    "grave": false
   },
   {
@@ -59,7 +59,7 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Grana com Nico)",
    "ok": true,
-   "detalhe": "6 agendado(s)",
+   "detalhe": "3 agendado(s)",
    "grave": false
   },
   {
@@ -77,7 +77,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 4 h",
+   "detalhe": "atualizado há 1 h",
    "grave": false
   }
  ]
