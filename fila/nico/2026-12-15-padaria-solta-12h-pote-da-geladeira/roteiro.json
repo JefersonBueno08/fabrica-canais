@@ -1,0 +1,252 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "instagram": true,
+ "titulo": "O pote do dia do susto",
+ "musica": "animada",
+ "textos": {
+  "shorts_titulo": "A geladeira quebrou e um pote salvou a padaria 🧊",
+  "descricao": "A geladeira pifou, o conserto custava R$ 80 e o caixa tinha só R$ 20. Quem salvou o dia?\nE você, tem um pote pro dia do susto? Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "reserva",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "A geladeira quebrou e um pote salvou a padaria 🧊 Valores ilustrativos, não é recomendação de investimento. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "A geladeira da padaria pifou, e o Téo quase chorou!",
+   "fundo": "cozinha",
+   "destaque": [
+    "geladeira",
+    "pifou"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta"
+    }
+   ]
+  },
+  {
+   "fala": "Vó, o leite vai estragar! O conserto custa oitenta reais!",
+   "fundo": "cozinha",
+   "destaque": [
+    "oitenta",
+    "estragar"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "teo"
+  },
+  {
+   "fala": "E o caixa do dia tinha só vinte reais.",
+   "fundo": "padaria",
+   "destaque": [
+    "vinte"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 20",
+    "cor": "vermelho",
+    "quando": "vinte"
+   }
+  },
+  {
+   "fala": "Calma, filho. Eu guardei um pote pra dia de aperto.",
+   "fundo": "cozinha",
+   "destaque": [
+    "pote",
+    "aperto"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ],
+   "quem": "cida",
+   "objetos": [
+    {
+     "tipo": "caixa",
+     "lugar": "centro"
+    }
+   ]
+  },
+  {
+   "fala": "Cinco reais por semana, durante vinte semanas, fazem cem.",
+   "fundo": "cozinha",
+   "destaque": [
+    "vinte",
+    "cem"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "5 por semana",
+      "x 20"
+     ]
+    ],
+    "total": "POTE R$ 100"
+   }
+  },
+  {
+   "fala": "O técnico chegou e consertou a geladeira na hora.",
+   "fundo": "cozinha",
+   "destaque": [
+    "técnico",
+    "consertou"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "explica",
+     "lugar": "direita",
+     "entra": true
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Cem menos oitenta, e ainda sobraram vinte no pote.",
+   "fundo": "padaria",
+   "destaque": [
+    "oitenta",
+    "sobraram"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Pote",
+      "100"
+     ],
+     [
+      "Conserto",
+      "- 80"
+     ]
+    ],
+    "total": "SOBRARAM R$ 20"
+   }
+  },
+  {
+   "fala": "E se a gente não tivesse o pote, vó?",
+   "fundo": "padaria",
+   "destaque": [
+    "pote"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "teo"
+  },
+  {
+   "fala": "Reserva é dinheiro guardado pro susto, meu bem.",
+   "fundo": "cozinha",
+   "destaque": [
+    "reserva",
+    "susto"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "quem": "cida"
+  },
+  {
+   "fala": "Naquela noite, o Téo abriu o próprio pote e pôs cinco reais.",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "pote",
+    "cinco"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "quando": "cinco"
+    }
+   ]
+  },
+  {
+   "fala": "E você, tem um pote pro dia do susto?",
+   "fundo": "raios:laranja",
+   "destaque": [
+    "susto"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

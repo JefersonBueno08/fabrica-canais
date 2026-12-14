@@ -1,0 +1,249 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "titulo": "A chave que sumiu da pensão",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "A chave da pensão sumiu, e o Saci jura que foi o vento 🔑",
+  "descricao": "A Dona Lurdes perdeu a chave com todo mundo trancado dentro. Quem achou?\nVocê já procurou algo que estava na sua mão? Conta aqui!\n#desenhoanimado #folclorebrasileiro #saci",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "saci",
+   "lobisomem",
+   "humor",
+   "animação"
+  ],
+  "tiktok": "A chave da pensão sumiu, e o Saci jura que foi o vento 🔑 #desenhoanimado #folclorebrasileiro #saci"
+ },
+ "cenas": [
+  {
+   "fala": "A chave da pensão sumiu, e a Dona Lurdes já ia chamar o chaveiro!",
+   "fundo": "pensao",
+   "destaque": [
+    "chave",
+    "chaveiro"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "chave",
+     "quando": "chave"
+    }
+   ]
+  },
+  {
+   "fala": "Gente, quem pegou minha chave? Todo mundo está preso aqui!",
+   "fundo": "sala",
+   "destaque": [
+    "chave",
+    "preso"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "bravo"
+    }
+   ],
+   "quem": "lurdes"
+  },
+  {
+   "fala": "Não fui eu! Foi o vento, Dona Lurdes, eu juro!",
+   "fundo": "sala",
+   "destaque": [
+    "vento",
+    "juro"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "bravo",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "saci"
+  },
+  {
+   "fala": "A Iara olhou no ralo, e o Saci olhou em cima do armário.",
+   "fundo": "banheiro",
+   "destaque": [
+    "ralo",
+    "armário"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "armário",
+     "fundo": "sala",
+     "personagens": [
+      {
+       "quem": "saci",
+       "pose": "aponta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Nada de chave. A Dona Lurdes sentou, quase chorando.",
+   "fundo": "cozinha",
+   "destaque": [
+    "sentou",
+    "chorando"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ]
+  },
+  {
+   "fala": "Dona Lurdes, deixa eu farejar. Meu nariz nunca erra.",
+   "fundo": "cozinha",
+   "destaque": [
+    "farejar",
+    "nariz"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "lobisomem"
+  },
+  {
+   "fala": "Ele cheirou o sofá, a mesa e a panela de feijão.",
+   "fundo": "cozinha",
+   "destaque": [
+    "sofá",
+    "feijão"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "panela",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "lobisomem",
+       "pose": "aponta"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pergunta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Achei! Está dentro da panela de feijão!",
+   "fundo": "cozinha",
+   "destaque": [
+    "achei",
+    "feijão"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "comemora"
+    }
+   ],
+   "quem": "lobisomem",
+   "objetos": [
+    {
+     "tipo": "chave",
+     "quando": "achei"
+    }
+   ]
+  },
+  {
+   "fala": "Eu mexi o feijão com a chave na mão! Que cabeça a minha!",
+   "fundo": "cozinha",
+   "destaque": [
+    "feijão",
+    "cabeça"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "susto"
+    }
+   ],
+   "quem": "lurdes"
+  },
+  {
+   "fala": "E o Saci, bem na hora, perdeu o gorro. Agora foi o vento mesmo!",
+   "fundo": "rua",
+   "destaque": [
+    "gorro",
+    "vento"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta"
+    }
+   ]
+  },
+  {
+   "fala": "Você já procurou algo que estava na sua mão?",
+   "fundo": "raios:laranja",
+   "destaque": [
+    "mão"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

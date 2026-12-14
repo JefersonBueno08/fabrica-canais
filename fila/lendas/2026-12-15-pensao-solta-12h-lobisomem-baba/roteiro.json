@@ -1,0 +1,249 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "instagram": true,
+ "titulo": "O Lobisomem virou babá",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "O menino não dormia, e o uivo do Lobisomem salvou a noite 🌕",
+  "descricao": "O Lobisomem virou babá e o menino não queria dormir. O que um uivo manso pode fazer?\nQuem te acalma na hora de dormir? Conta aqui!\n#desenhoanimado #folclorebrasileiro #lobisomem",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "lobisomem",
+   "babá",
+   "humor",
+   "animação"
+  ],
+  "tiktok": "O menino não dormia, e o uivo do Lobisomem salvou a noite 🌕 #desenhoanimado #folclorebrasileiro #lobisomem"
+ },
+ "cenas": [
+  {
+   "fala": "O Lobisomem virou babá, e o menino não queria dormir de jeito nenhum!",
+   "fundo": "sala_noite",
+   "destaque": [
+    "babá",
+    "dormir"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "menino",
+     "pose": "bravo",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Não vou dormir! Tenho medo de monstro!",
+   "fundo": "sala_noite",
+   "destaque": [
+    "medo",
+    "monstro"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "susto"
+    }
+   ],
+   "quem": "menino"
+  },
+  {
+   "fala": "Medo de monstro? Eu entendo muito de monstro.",
+   "fundo": "sala_noite",
+   "destaque": [
+    "entendo"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha"
+    }
+   ],
+   "quem": "lobisomem"
+  },
+  {
+   "fala": "A lua cheia subiu na janela, e o Lobisomem sentiu a coceira.",
+   "fundo": "noite",
+   "destaque": [
+    "lua",
+    "coceira"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "lua"
+    }
+   ]
+  },
+  {
+   "fala": "Menino, não se assusta. Eu só uivo um pouquinho.",
+   "fundo": "sala_noite",
+   "destaque": [
+    "assusta",
+    "uivo"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "uiva",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "menino",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "lobisomem"
+  },
+  {
+   "fala": "O uivo saiu baixinho, mansinho, parecendo uma canção de ninar.",
+   "fundo": "noite",
+   "destaque": [
+    "baixinho",
+    "ninar"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica"
+    }
+   ]
+  },
+  {
+   "fala": "Faz de novo, Lobo? Eu gostei.",
+   "fundo": "sala_noite",
+   "destaque": [
+    "novo",
+    "gostei"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "feliz"
+    }
+   ],
+   "quem": "menino"
+  },
+  {
+   "fala": "Ele uivou três vezes, e o menino bocejou três vezes.",
+   "fundo": "sala_noite",
+   "destaque": [
+    "três",
+    "bocejou"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "uiva",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "menino",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Na quarta vez, o menino já dormia abraçado no rabo dele.",
+   "fundo": "sala_noite",
+   "destaque": [
+    "dormia",
+    "rabo"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "menino",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao"
+    }
+   ]
+  },
+  {
+   "fala": "Rapaz, o bairro inteiro vai querer você de babá!",
+   "fundo": "sala_noite",
+   "destaque": [
+    "bairro",
+    "babá"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": "direita"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ],
+   "quem": "lurdes"
+  },
+  {
+   "fala": "O uivo que era vergonha virou o melhor remédio pro sono.",
+   "fundo": "noite",
+   "destaque": [
+    "vergonha",
+    "remédio"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela"
+    }
+   ]
+  },
+  {
+   "fala": "E você, quem te acalma na hora de dormir?",
+   "fundo": "raios:laranja",
+   "destaque": [
+    "dormir"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

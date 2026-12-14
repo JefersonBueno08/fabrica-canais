@@ -1,0 +1,243 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "titulo": "O Saci chegou cedo demais",
+ "musica": "animada",
+ "textos": {
+  "shorts_titulo": "O Saci chegou às 5 da manhã com pão quente 🥖",
+  "descricao": "O Saci viveu atrasado a vida inteira, até o dia em que chegou cedo demais na pensão.\nPrefere o amigo que atrasa ou o que adianta? Conta aqui!\n#desenhoanimado #folclorebrasileiro #saci",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "saci",
+   "pensão",
+   "humor",
+   "animação"
+  ],
+  "tiktok": "O Saci chegou às 5 da manhã com pão quente 🥖 #desenhoanimado #folclorebrasileiro #saci"
+ },
+ "cenas": [
+  {
+   "fala": "O Saci chegou cedo demais. Eram cinco da manhã!",
+   "fundo": "rua_noite",
+   "destaque": [
+    "cedo",
+    "cinco"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "entra": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "quando": "cinco"
+    }
+   ]
+  },
+  {
+   "fala": "Bom dia, pensão! Pão quentinho, e chegando adiantado!",
+   "fundo": "pensao",
+   "destaque": [
+    "quentinho",
+    "adiantado"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora"
+    }
+   ],
+   "quem": "saci",
+   "objetos": [
+    {
+     "tipo": "pao"
+    }
+   ]
+  },
+  {
+   "fala": "Ele bateu na porta, apertou a campainha e ainda assobiou.",
+   "fundo": "pensao_aberta",
+   "destaque": [
+    "porta",
+    "campainha"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "São cinco da manhã! Eu só fui deitar às quatro!",
+   "fundo": "sala_noite",
+   "destaque": [
+    "cinco",
+    "quatro"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso"
+    }
+   ],
+   "quem": "lobisomem"
+  },
+  {
+   "fala": "Eu ia sonhar com uma música linda, Saci!",
+   "fundo": "sala_noite",
+   "destaque": [
+    "sonhar",
+    "música"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "triste"
+    }
+   ],
+   "quem": "iara"
+  },
+  {
+   "fala": "Mas vocês sempre reclamam que eu atraso!",
+   "fundo": "sala_noite",
+   "destaque": [
+    "reclamam",
+    "atraso"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "iara",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "saci"
+  },
+  {
+   "fala": "A Dona Lurdes apareceu de touca e com a cara amarrada.",
+   "fundo": "sala_noite",
+   "destaque": [
+    "touca",
+    "amarrada"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "bravo",
+     "entra": true
+    }
+   ]
+  },
+  {
+   "fala": "Saci, atrasar é ruim. Adiantar demais também é.",
+   "fundo": "sala_noite",
+   "destaque": [
+    "atrasar",
+    "demais"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "explica",
+     "lugar": "direita"
+    },
+    {
+     "quem": "saci",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    }
+   ],
+   "quem": "lurdes"
+  },
+  {
+   "fala": "Mas o cheiro desse pão... Acordei com fome!",
+   "fundo": "cozinha",
+   "destaque": [
+    "pão",
+    "fome"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "quem": "lurdes",
+   "objetos": [
+    {
+     "tipo": "pao",
+     "quando": "pão"
+    }
+   ]
+  },
+  {
+   "fala": "Em cinco minutos, a pensão inteira estava na mesa, sorrindo.",
+   "fundo": "cozinha",
+   "destaque": [
+    "mesa",
+    "sorrindo"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "centro"
+    },
+    {
+     "quem": "iara",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Combinado: amanhã chego às seis, nem antes nem depois!",
+   "fundo": "cozinha",
+   "destaque": [
+    "amanhã",
+    "seis"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora"
+    }
+   ],
+   "quem": "saci"
+  },
+  {
+   "fala": "Prefere o amigo que atrasa ou o que adianta?",
+   "fundo": "raios:laranja",
+   "destaque": [
+    "adianta"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

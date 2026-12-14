@@ -1,0 +1,260 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "titulo": "Fiado não paga a farinha",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Vendeu 30 reais e ficou com R$ 0 no caixa 😬",
+  "descricao": "A Dona Cida vendeu fiado e a farinha chegou cobrando. Dá pra vender sem ter dinheiro na mão?\nE você, venderia fiado pra um amigo? Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "fiado",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "Vendeu 30 reais e ficou com R$ 0 no caixa 😬 Valores ilustrativos, não é recomendação de investimento. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "A Dona Cida vendeu trinta reais e não tinha um centavo no caixa!",
+   "fundo": "padaria",
+   "destaque": [
+    "trinta",
+    "centavo"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 0",
+    "cor": "vermelho",
+    "quando": "centavo"
+   }
+  },
+  {
+   "fala": "Cida, põe dez pães no fiado? Eu pago na sexta!",
+   "fundo": "padaria",
+   "destaque": [
+    "fiado",
+    "sexta"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "freguesa"
+  },
+  {
+   "fala": "Claro, minha querida. Anotei tudo no caderno.",
+   "fundo": "padaria",
+   "destaque": [
+    "anotei",
+    "caderno"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "quem": "cida"
+  },
+  {
+   "fala": "Cada pão custa três reais. Dez pães são trinta.",
+   "fundo": "cozinha",
+   "destaque": [
+    "três",
+    "trinta"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "10 pães x 3",
+      "R$ 30"
+     ]
+    ],
+    "total": "FIADO R$ 30"
+   }
+  },
+  {
+   "fala": "Só que o moço da farinha bateu na porta, bem cedo.",
+   "fundo": "fachada_padaria",
+   "destaque": [
+    "farinha",
+    "porta"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "bravo",
+     "entra": true
+    }
+   ]
+  },
+  {
+   "fala": "Dona Cida, a farinha custou doze reais. Tem que ser hoje!",
+   "fundo": "padaria",
+   "destaque": [
+    "doze",
+    "hoje"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "bravo",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "gerente"
+  },
+  {
+   "fala": "No caixa tinha só cinco reais. Faltavam sete.",
+   "fundo": "cozinha",
+   "destaque": [
+    "cinco",
+    "sete"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Farinha",
+      "- 12"
+     ],
+     [
+      "Caixa",
+      "+ 5"
+     ]
+    ],
+    "total": "FALTAM R$ 7"
+   }
+  },
+  {
+   "fala": "Ela foi até a casa da Rosa e pediu com jeitinho.",
+   "fundo": "rua",
+   "destaque": [
+    "casa",
+    "jeitinho"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "entra": true
+    }
+   ]
+  },
+  {
+   "fala": "Ai, que vergonha! Esqueci! Toma, trinta reais.",
+   "fundo": "sala",
+   "destaque": [
+    "vergonha",
+    "trinta"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "vergonha"
+    }
+   ],
+   "quem": "freguesa",
+   "objetos": [
+    {
+     "tipo": "nota",
+     "texto": "30",
+     "quando": "trinta"
+    }
+   ]
+  },
+  {
+   "fala": "Cida pagou a farinha, e ainda sobraram vinte e três.",
+   "fundo": "padaria",
+   "destaque": [
+    "pagou",
+    "vinte"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "comemora"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Caixa",
+      "+ 35"
+     ],
+     [
+      "Farinha",
+      "- 12"
+     ]
+    ],
+    "total": "SOBRARAM R$ 23"
+   }
+  },
+  {
+   "fala": "Fiado é dinheiro que ainda não chegou. A farinha não espera.",
+   "fundo": "cozinha",
+   "destaque": [
+    "fiado",
+    "espera"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "quem": "cida"
+  },
+  {
+   "fala": "E você, venderia fiado pra um amigo?",
+   "fundo": "raios:laranja",
+   "destaque": [
+    "amigo"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}
