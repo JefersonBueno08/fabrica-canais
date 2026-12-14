@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-14T21:30:16.636Z",
+ "quando": "2026-12-14T22:24:51.576Z",
  "lendas": {
   "episodio": 2,
   "A": 0,
@@ -15,8 +15,11 @@
    {
     "titulo": "A Pensão da Dona Lurdes",
     "tipo": "novela",
+    "gancho": null,
+    "primeira_fala": "A Dona Lurdes tem sete dias pra salvar a pensão dela!",
+    "assistiu_pct": null,
     "quando": "2026-12-13",
-    "views_youtube": 1104,
+    "views_youtube": 1096,
     "curtidas_youtube": 10,
     "curtidas_instagram": 39,
     "comentarios_instagram": 3
@@ -24,25 +27,35 @@
    {
     "titulo": "O Saci entregou a pizza no teto",
     "tipo": "solta",
+    "gancho": null,
+    "primeira_fala": "O Saci prometeu entregar a pizza em um minuto!",
+    "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1200,
-    "curtidas_youtube": 16
-   },
-   {
-    "titulo": "O Lobisomem na entrevista de emprego",
-    "tipo": "solta",
-    "quando": "2026-12-14",
-    "views_youtube": 20,
-    "curtidas_youtube": 0
+    "views_youtube": 1219,
+    "curtidas_youtube": 17
    },
    {
     "titulo": "O Lobisomem contou a verdade na entrevista",
     "tipo": "novela",
+    "gancho": null,
+    "primeira_fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
+    "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 0,
+    "views_youtube": 266,
+    "curtidas_youtube": 9
+   },
+   {
+    "titulo": "O Lobisomem na entrevista de emprego",
+    "tipo": "solta",
+    "gancho": null,
+    "primeira_fala": "O Lobisomem ensaiou uma semana pra entrevista de emprego!",
+    "assistiu_pct": null,
+    "quando": "2026-12-14",
+    "views_youtube": 23,
     "curtidas_youtube": 0
    }
-  ]
+  ],
+  "ganchos": []
  },
  "nico": {
   "episodio": 2,
@@ -59,8 +72,11 @@
    {
     "titulo": "Padaria da Cida",
     "tipo": "novela",
+    "gancho": null,
+    "primeira_fala": "O Téo tem doze reais no caixa, e sete dias pra salvar a padaria da vó!",
+    "assistiu_pct": null,
     "quando": "2026-12-13",
-    "views_youtube": 1073,
+    "views_youtube": 1074,
     "curtidas_youtube": 24,
     "curtidas_instagram": 84,
     "comentarios_instagram": 24
@@ -68,24 +84,34 @@
    {
     "titulo": "O dinheiro que sumia do caixa",
     "tipo": "solta",
+    "gancho": null,
+    "primeira_fala": "A padaria vendeu bem a semana toda, mas o dinheiro sumiu!",
+    "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 945,
+    "views_youtube": 940,
     "curtidas_youtube": 16
    },
    {
     "titulo": "Vendeu tudo e perdeu dinheiro",
     "tipo": "solta",
+    "gancho": null,
+    "primeira_fala": "O Téo vendeu vinte bolos em uma hora, e perdeu dinheiro!",
+    "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 462,
-    "curtidas_youtube": 15
+    "views_youtube": 540,
+    "curtidas_youtube": 18
    },
    {
     "titulo": "A vó gravou a receita com o dedo na câmera",
     "tipo": "novela",
+    "gancho": null,
+    "primeira_fala": "O Téo tem quinze reais pra salvar a padaria da vó!",
+    "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1,
-    "curtidas_youtube": 0
+    "views_youtube": 29,
+    "curtidas_youtube": 1
    }
-  ]
+  ],
+  "ganchos": []
  }
 }
