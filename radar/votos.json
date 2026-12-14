@@ -1,19 +1,93 @@
 {
- "quando": "2026-12-14T03:57:59.879Z",
+ "quando": "2026-12-14T13:39:52.897Z",
  "lendas": {
   "episodio": 1,
-  "A": 0,
+  "A": 2,
   "B": 0,
   "opcaoA": "conta a verdade pro chefe.",
   "opcaoB": "esconde o rabo, e vai!",
-  "vencedor": null
+  "youtube": {
+   "comentarios": 0
+  },
+  "instagram": {
+   "curtidas": 39,
+   "comentarios": 3,
+   "A": 2
+  },
+  "vencedor": "A",
+  "comentarios_destaque": [
+   {
+    "rede": "instagram",
+    "texto": "Yara?! Eita",
+    "curtidas": 1
+   }
+  ],
+  "ultimos_videos": [
+   {
+    "titulo": "A Pensão da Dona Lurdes",
+    "tipo": "novela",
+    "quando": "2026-12-13",
+    "views_youtube": 967,
+    "curtidas_youtube": 10,
+    "curtidas_instagram": 39,
+    "comentarios_instagram": 3
+   },
+   {
+    "titulo": "O Lobisomem na entrevista de emprego",
+    "tipo": "solta",
+    "quando": "2026-12-14",
+    "views_youtube": 0,
+    "curtidas_youtube": 0
+   }
+  ]
  },
  "nico": {
   "episodio": 1,
-  "A": 0,
-  "B": 2,
+  "A": 5,
+  "B": 22,
   "opcaoA": "vende pão na porta da escola.",
   "opcaoB": "posta a receita da vó na internet.",
-  "vencedor": "B"
+  "youtube": {
+   "comentarios": 5,
+   "A": 1,
+   "B": 2
+  },
+  "instagram": {
+   "curtidas": 79,
+   "comentarios": 24,
+   "A": 4,
+   "B": 20
+  },
+  "vencedor": "B",
+  "comentarios_destaque": [
+   {
+    "rede": "youtube",
+    "texto": "Vender pão na escola",
+    "curtidas": 2
+   },
+   {
+    "rede": "youtube",
+    "texto": "vender o pão na escola",
+    "curtidas": 2
+   }
+  ],
+  "ultimos_videos": [
+   {
+    "titulo": "Padaria da Cida",
+    "tipo": "novela",
+    "quando": "2026-12-13",
+    "views_youtube": 1072,
+    "curtidas_youtube": 24,
+    "curtidas_instagram": 79,
+    "comentarios_instagram": 24
+   },
+   {
+    "titulo": "O dinheiro que sumia do caixa",
+    "tipo": "solta",
+    "quando": "2026-12-14",
+    "views_youtube": 345,
+    "curtidas_youtube": 8
+   }
+  ]
  }
 }
