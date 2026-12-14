@@ -20,6 +20,32 @@ if (rot.video_pronto) {
   fs.writeFileSync(path.join(pasta, "episodio.json"), JSON.stringify({ titulo: rot.titulo, textos: rot.textos }, null, 1)); console.log("video pronto entregue"); process.exit(0);
 }
 
+// maratona: junta os episódios já publicados num vídeo deitado (16:9) para o YouTube. Uso no roteiro: "maratona": ["2026-12-12-pensao-ep1", ...]
+if (rot.maratona) {
+  try {
+    if (!(rot.maratona.length >= 2 && rot.maratona.length <= 10)) throw new Error("a maratona precisa de 2 a 10 episódios");
+    if (!rot.textos?.youtube_titulo || !rot.textos?.descricao || !rot.textos?.tags?.length) throw new Error("faltam textos.youtube_titulo, descricao ou tags");
+    const canal = rot.canal || path.basename(path.dirname(process.env.ITEM_FILA || "")), REPO = process.env.GITHUB_REPOSITORY || "JefersonBueno08/fabrica-canais", eps = [];
+    for (const id of rot.maratona) {
+      const f = path.join(pasta, `ep-${eps.length}.mp4`), local = path.join(RAIZ, "resultados", `${canal}-${id}-9x16.mp4`);
+      if (fs.existsSync(local)) fs.copyFileSync(local, f);
+      else { const r = await fetch(`https://github.com/${REPO}/releases/download/videos/${canal}-${id}-9x16.mp4`); if (!r.ok) throw new Error(`o episódio ${id} ainda não tem vídeo pronto (HTTP ${r.status})`); fs.writeFileSync(f, Buffer.from(await r.arrayBuffer())); }
+      eps.push(f);
+    }
+    // cada episódio em pé no meio, com ele mesmo desfocado e escurecido dos lados
+    const fil = eps.map((_, i) => `[${i}:v]split[a${i}][b${i}];[a${i}]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,boxblur=30:3,eq=brightness=-0.18[f${i}];[b${i}]scale=-2:1080[p${i}];[f${i}][p${i}]overlay=(W-w)/2:0,fps=30,setsar=1,format=yuv420p[v${i}];[${i}:a]aresample=44100,aformat=channel_layouts=stereo[s${i}]`).join(";")
+      + ";" + eps.map((_, i) => `[v${i}][s${i}]`).join("") + `concat=n=${eps.length}:v=1:a=1[v][s]`;
+    const saida = path.join(RAIZ, "resultados", path.basename(pasta) + "-16x9.mp4"); fs.mkdirSync(path.dirname(saida), { recursive: true });
+    roda("ffmpeg", ["-y", "-v", "error", ...eps.flatMap((f) => ["-i", f]), "-filter_complex", fil, "-map", "[v]", "-map", "[s]", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", saida]);
+    roda("ffmpeg", ["-y", "-v", "error", "-ss", "2", "-i", saida, "-frames:v", "1", "-vf", "scale=1280:720", path.join(pasta, "thumb-youtube.png")]);
+    const d = +roda("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", saida]).stdout;
+    fs.writeFileSync(path.join(pasta, "episodio.json"), JSON.stringify({ titulo: rot.titulo || rot.textos.youtube_titulo, textos: rot.textos }, null, 1));
+    for (const f of eps) fs.rmSync(f, { force: true });
+    console.log(`maratona pronta: ${eps.length} episódios, ${Math.round(d)}s:`, saida);
+  } catch (e) { console.error("ERRO:", e.message); process.exitCode = 1; }
+  process.exit();
+}
+
 // ---------- regras que barram um episodio ruim antes de gastar voz ----------
 const faltam = [];
 if (!["pensao", "padaria"].includes(rot.serie)) faltam.push('"serie" precisa ser "pensao" ou "padaria"');

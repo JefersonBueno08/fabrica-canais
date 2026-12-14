@@ -20,9 +20,17 @@ Os dois canais agora são novelas em desenho animado, com personagens fixos, em 
 | 08:00 | história solta em pé | não |
 | 12:00 | história solta em pé | sim (`"instagram": true`) |
 | 18:00 | episódio da novela, com votação | sim (sozinho) |
-| 20:00 | história solta em pé (nas segundas, quartas e sextas este horário é do vídeo longo) | não |
+| 20:00 | história solta em pé; **nas segundas, quartas e sextas é a maratona deitada** (só YouTube) | não |
 
-O vídeo longo deitado ainda não existe no sistema: **enquanto o dono não liberar, escreva uma história solta às 20:00 também nas segundas, quartas e sextas.** Todos os em pé vão pro TikTok do canal.
+Todos os em pé vão pro TikTok do canal.
+
+### Maratona (segunda, quarta e sexta, 20:00)
+Os vídeos longos feitos do zero quase não tiveram views, então o vídeo deitado é a novela juntada (ordem do dono, 14/12/2026). Não tem voz nova nem desenho novo: o sistema junta os episódios que já saíram.
+- Escreva um dia antes, junto com as histórias soltas: `fila/<canal>/<AAAA-MM-DD>-<serie>-maratona/roteiro.json` e `agendar.json` com `{ "longo": "AAAA-MM-DDT20:00:00-03:00" }`.
+- `roteiro.json`: `{ "serie": "pensao", "formatos": ["16x9"], "titulo": "...", "maratona": ["2026-12-12-pensao-ep1", "2026-12-14-pensao-ep2"], "textos": { "youtube_titulo": "...", "descricao": "...", "tags": [...] } }`.
+- `maratona`: os nomes das pastas dos episódios da temporada atual que saem **até o dia anterior**, em ordem (2 a 10). Se a temporada tiver menos de 3, use os últimos 7 episódios da série.
+- `youtube_titulo`: até 70 letras, promete a história inteira ("A Pensão da Dona Lurdes: a semana inteira de uma vez 🏠"). `descricao`: 2 a 3 linhas, convida a ver o episódio de hoje às 18h e a votar nos comentários. Na padaria, a frase "valores ilustrativos, não é recomendação de investimento". 
+- Nesses dias não tem história solta às 20:00.
 
 O episódio da novela é escrito no próprio dia, depois de ler os votos. **As 3 histórias soltas são escritas um dia antes** (hoje você escreve as de amanhã); se as de hoje não existirem, escreva também as que ainda têm mais de 3 horas pela frente.
 
@@ -94,6 +102,8 @@ Regras da primeira cena:
 - A segunda cena já tem um personagem falando.
 
 **Prender até o fim:** troque o quadro a cada 3 ou 4 segundos (`cortes`, fundo novo ou personagem novo), ponha uma surpresa no meio e deixe a piada ou a virada para as últimas 3 cenas. Nada de explicar duas vezes a mesma coisa.
+
+**Final que puxa para ver de novo (todo vídeo):** a última fala termina ligada à primeira, para o vídeo recomeçar sem a pessoa perceber e ela assistir de novo. Exemplos: a primeira é "Na minha cidade, o Lobisomem trabalha de garçom." e a última termina em "...e foi assim que ele virou garçom."; ou a última é uma pergunta que a primeira fala responde. Na novela, a votação continua sendo o fim: a fala antes dela é que faz a ligação. Nunca termine com "tchau", "até amanhã", "se inscreva" ou o nome do canal.
 
 **Teste das aberturas (todo dia):**
 1. Nos 4 vídeos de cada canal no mesmo dia, use **4 tipos diferentes** de `gancho`.
