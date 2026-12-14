@@ -1,9 +1,19 @@
 {
- "quando": "2026-12-13T08:52:11.778Z",
+ "quando": "2026-12-14T03:57:59.879Z",
  "lendas": {
-  "erro": "nenhum episódio da série publicado ainda"
+  "episodio": 1,
+  "A": 0,
+  "B": 0,
+  "opcaoA": "conta a verdade pro chefe.",
+  "opcaoB": "esconde o rabo, e vai!",
+  "vencedor": null
  },
  "nico": {
-  "erro": "nenhum episódio da série publicado ainda"
+  "episodio": 1,
+  "A": 0,
+  "B": 2,
+  "opcaoA": "vende pão na porta da escola.",
+  "opcaoB": "posta a receita da vó na internet.",
+  "vencedor": "B"
  }
 }

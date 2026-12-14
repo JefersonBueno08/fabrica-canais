@@ -1,11 +1,43 @@
 [
  {
+  "id": "hslBaowDIdo",
+  "titulo": "O assobio na janela pediu café e eu prometi: se esquecesse, ele voltaria 🐦☕",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-13T23:00:16Z",
+  "duracao": "PT10M41S"
+ },
+ {
+  "id": "HaQsoOuwXf8",
+  "titulo": "Ela tem 7 dias pra salvar a pensão... e olha quem mora lá 😅",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-13T21:00:20Z",
+  "duracao": "PT45S"
+ },
+ {
+  "id": "GvpGxcrayng",
+  "titulo": "A trilha voltou ao mesmo lugar três vezes: a Caipora sabia da mentira 🔥 #shorts",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-13T19:00:14Z",
+  "duracao": "PT28S"
+ },
+ {
+  "id": "CODkD5W2Ntk",
+  "titulo": "A Cuca cantou a cantiga de ninar errada e o Léo quase terminou 🐊 #shorts",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-13T13:00:29Z",
+  "duracao": "PT28S"
+ },
+ {
   "id": "zef5GutKerA",
   "titulo": "A Iara só canta no chuveiro... e a rua inteira ouviu 🚿",
   "privacidade": "private",
   "publishAt": "2026-12-14T23:00:00Z",
   "enviado": "2026-12-13T07:37:17Z",
-  "duracao": "P0D"
+  "duracao": "PT39S"
  },
  {
   "id": "80nMYH5w63g",
@@ -32,14 +64,6 @@
   "duracao": "PT34S"
  },
  {
-  "id": "hslBaowDIdo",
-  "titulo": "O assobio na janela pediu café e eu prometi: se esquecesse, ele voltaria 🐦☕",
-  "privacidade": "private",
-  "publishAt": "2026-12-13T23:00:00Z",
-  "enviado": "2026-12-12T23:24:24Z",
-  "duracao": "PT10M41S"
- },
- {
   "id": "5mmCW8FaCtM",
   "titulo": "A voz da minha prima chamou de dentro da mata, mas ela estava do meu lado 🌳👁️",
   "privacidade": "public",
@@ -54,30 +78,6 @@
   "publishAt": null,
   "enviado": "2026-12-12T19:00:26Z",
   "duracao": "PT27S"
- },
- {
-  "id": "HaQsoOuwXf8",
-  "titulo": "Ela tem 7 dias pra salvar a pensão... e olha quem mora lá 😅",
-  "privacidade": "private",
-  "publishAt": "2026-12-13T21:00:00Z",
-  "enviado": "2026-12-12T15:04:27Z",
-  "duracao": "PT45S"
- },
- {
-  "id": "CODkD5W2Ntk",
-  "titulo": "A Cuca cantou a cantiga de ninar errada e o Léo quase terminou 🐊 #shorts",
-  "privacidade": "private",
-  "publishAt": "2026-12-13T13:00:00Z",
-  "enviado": "2026-12-12T14:50:03Z",
-  "duracao": "PT28S"
- },
- {
-  "id": "GvpGxcrayng",
-  "titulo": "A trilha voltou ao mesmo lugar três vezes: a Caipora sabia da mentira 🔥 #shorts",
-  "privacidade": "private",
-  "publishAt": "2026-12-13T19:00:00Z",
-  "enviado": "2026-12-12T14:48:05Z",
-  "duracao": "PT28S"
  },
  {
   "id": "MUidu_R-Ep0",
