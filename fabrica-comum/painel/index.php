@@ -19,8 +19,8 @@ $pct = fn($a, $b) => $b > 0 ? number_format(100 * $a / $b, 1, ',', '.') . '%' : 
 $estado = is_file(__DIR__ . '/data/estado.json') ? json_decode(file_get_contents(__DIR__ . '/data/estado.json'), true) : null;
 // dois canais no mesmo painel: ?canal=lendas (padrão) ou ?canal=nico
 $CANAIS = [
-  'lendas' => ['nome' => 'Lendas do Brasil', 'h1' => 'LENDAS <em>DO BRASIL</em>', 'yt' => 'https://www.youtube.com/@lendasdobrasilanoite', 'tt' => 'https://www.tiktok.com/@lendas.do.brasill', 'tag' => 'LENDAS', 'cor' => '#e0392b', 'horario' => 'Meta por dia: 1 Short (YouTube, TikTok e Instagram) e 1 vídeo deitado de uns 10 minutos no YouTube', 'tema' => 'formato'],
-  'nico' => ['nome' => 'Grana com Nico', 'h1' => 'GRANA <em>COM NICO</em>', 'yt' => 'https://www.youtube.com/@GranacomNico', 'tt' => 'https://www.tiktok.com/@grana.com.nico', 'tag' => 'NICO', 'cor' => '#f5c518', 'horario' => 'Meta por dia: 1 Short (YouTube, TikTok e Instagram) e 1 vídeo deitado de uns 10 minutos no YouTube', 'tema' => 'formato'],
+  'lendas' => ['nome' => 'Lendas do Brasil', 'h1' => 'LENDAS <em>DO BRASIL</em>', 'yt' => 'https://www.youtube.com/@lendasdobrasilanoite', 'tt' => 'https://www.tiktok.com/@lendas.do.brasill', 'tag' => 'LENDAS', 'cor' => '#e0392b', 'horario' => 'Meta: 4 vídeos por dia, todos os dias (8h, 12h, 18h novela com votação, 20h). Seg, qua e sex às 20h: maratona deitada no YouTube', 'tema' => 'formato'],
+  'nico' => ['nome' => 'Grana com Nico', 'h1' => 'GRANA <em>COM NICO</em>', 'yt' => 'https://www.youtube.com/@GranacomNico', 'tt' => 'https://www.tiktok.com/@grana.com.nico', 'tag' => 'NICO', 'cor' => '#f5c518', 'horario' => 'Meta: 4 vídeos por dia, todos os dias (8h, 12h, 18h novela com votação, 20h). Seg, qua e sex às 20h: maratona deitada no YouTube', 'tema' => 'formato'],
 ];
 $cn = isset($CANAIS[$_GET['canal'] ?? '']) ? $_GET['canal'] : 'lendas';
 $C = $CANAIS[$cn];
