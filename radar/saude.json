@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-15T12:31:23.883Z",
+ "gerado": "2026-12-15T12:36:09.844Z",
  "status": "atencao",
  "itens": [
   {
@@ -76,8 +76,8 @@
   },
   {
    "nome": "Radar do E Se? (referência)",
-   "ok": false,
-   "detalhe": "desatualizado há 14 h",
+   "ok": true,
+   "detalhe": "atualizado há 0 h",
    "grave": false
   }
  ]
