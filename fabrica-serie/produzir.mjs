@@ -51,7 +51,7 @@ if (rot.maratona) {
 const CINE = rot.modelo === "cidade", MAX = CINE ? { cenas: 28, letras: 1200, seg: 88 } : { cenas: 22, letras: 800, seg: 59 };
 const faltam = [];
 if (rot.modelo && !CINE) faltam.push('"modelo" só pode ser "cidade"');
-if (!["pensao", "padaria"].includes(rot.serie)) faltam.push('"serie" precisa ser "pensao" ou "padaria"');
+if (!["pensao", "padaria", "leo"].includes(rot.serie)) faltam.push('"serie" precisa ser "pensao", "padaria" ou "leo"');
 if (!(rot.cenas?.length >= 8 && rot.cenas.length <= MAX.cenas)) faltam.push(`entre 8 e ${MAX.cenas} cenas (tem ${rot.cenas?.length})`);
 const letras = (rot.cenas || []).reduce((s, c) => s + (c.fala || "").replace(/\[[^\]]*\]\s*/g, "").length, 0);
 if (letras < 380 || letras > MAX.letras) faltam.push(`falas somando de 380 a ${MAX.letras} letras (tem ${letras})`);

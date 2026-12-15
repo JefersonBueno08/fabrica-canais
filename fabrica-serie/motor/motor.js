@@ -12,7 +12,7 @@ const gente = (c, cab) => p => { const cfg = { som:'#8a5030', iris:'#4a2d18', ve
 const curto = c => orelhas(c) + chapado(ROSTO, c.pele, c.som, -22, -6) + P('M-126 -20C-140 -150 -70 -186 10 -180C100 -180 142 -130 126 -20Q110 -92 60 -104Q-30 -84 -92 -100Q-114 -70 -126 -20Z', c.cab, 9);
 const comprido = c => P('M0 -186C-170 -190 -160 -20 -158 150H158C160 -20 170 -190 0 -186Z', c.cab, 9) + chapado(ROSTO, c.pele, c.som, -22, -6) + P('M-124 0C-140 -110 -80 -170 0 -168C80 -170 140 -110 124 0Q104 -84 20 -116Q-70 -90 -124 0Z', c.cab, 9);
 const careca = c => orelhas(c) + chapado('M-120 -30C-126 -176 126 -176 120 -30C120 62 66 130 0 130C-66 130 -120 62 -120 -30Z', c.pele, c.som, -22, -6) + P('M-124 10Q-140 -50 -118 -80Q-104 -40 -108 10ZM124 10Q140 -50 118 -80Q104 -40 108 10Z', c.cab, 7);
-const ELENCO = { lurdes:LURDES, saci:SACI, iara:IARA, lobisomem:LOBO, teo:TEO, cida:VO,
+const ELENCO = { lurdes:LURDES, saci:SACI, iara:IARA, lobisomem:LOBO, teo:TEO, cida:VO, leo:LEO, clara:CLARA,
   chefe:gente({ pele:'#e0a27c', som:'#bf7c55', cab:'#5a4a44', roupa:'#3b4a7a', roupaS:'#2b365c', gravata:'#e3262e', longa:true }, careca),
   cliente:gente({ pele:'#8d5a3b', som:'#6d4229', cab:'#22141f', roupa:'#3d7bff', roupaS:'#2c5cc4' }, curto),
   freguesa:gente({ pele:'#c98a5c', som:'#a56a40', cab:'#3d1a0b', roupa:'#b0568a', roupaS:'#8b3f6b' }, comprido),
@@ -68,7 +68,7 @@ const fundo = (nome, t) => { const [a, b] = String(nome).split(':');
 
 // ---------- objetos: desenhados num quadrado de uns 440 de lado ----------
 const ESTRELA = `<path d="M0 -150L44 -50L150 -40L70 34L94 140L0 84L-94 140L-70 34L-150 -40L-44 -50Z" fill="#ffc21a" stroke="${INK}" stroke-width="12" stroke-linejoin="round"/>`;
-const OBJETOS = {
+const OBJETOS = { flor:FLOR, sabonete:SABONETE, perfume:PERFUME,
   pizza:() => PIZZA(0, 0, .8, 0), pao:() => PAO(0, 10, 2.3), doce:() => G(0, 90, .9, 0, CUPCAKE()), coracao:() => CORACAO(0, 10, 5), estrela:() => ESTRELA, lua:() => LUA(0, 0, 170),
   nota:o => G(0, 0, 1.5, 0, NOTA(esc(o.texto || '10'), '#f29b8b', '#8d2c22')), moeda:o => MOEDA(0, 0, 3.4, esc(o.texto || '1')),
   relogio:o => R(-230, -100, 460, 200, '#2b2440', 30, 12) + texto(0, 46, 140, esc(o.texto || '07:00'), '#ff6b5e'),
@@ -122,10 +122,10 @@ function pessoas(p, t, filtro = () => true){
     const k = q.entra ? eBack(prog(t, p.desde + .05, .4)) : 1, de = x < 540 ? -700 : 700, olhar = q.olha ? pega(OLHA, q.olha, 'olhar') : pose.olhar || [x < 400 ? .5 : x > 680 ? -.5 : 0, 0];
     const { dy = 0, ...resto } = pose, vira = b => ({ ...b, e:[-b.e[0], b.e[1]], h:[-b.h[0], b.h[1]], ang:-180 - (b.ang ?? -90) });
     if(x > 680 && q.pose === 'aponta') [resto.bE, resto.bD] = [vira(resto.bD), vira(resto.bE)];   // quem esta na direita aponta pra dentro
-    const fig = pega(ELENCO, q.quem, 'personagem')({ t:t + j, pisca:pisca(t, j * .8 + .3), frente:true, ...resto, olhar, boca:v || (fala && pose.boca === 'A' ? 'sorri' : pose.boca) });
+    const fig = pega(ELENCO, q.quem, 'personagem')({ t:t + j, pisca:pisca(t, j * .8 + .3), frente:true, ...resto, visual:q.visual, olhar, boca:v || (fala && pose.boca === 'A' ? 'sorri' : pose.boca) });
     const seg = q.segura ? G(0, 20, .8, 0, objeto(typeof q.segura === 'string' ? { tipo:q.segura } : q.segura, t)) : '';
     const colado = (c.objetos || []).filter(o => o.em === q.quem).map((o, n) => { const a = quando(o, i, p.desde - 1), [ox, oy, os] = o.lugar; return G(ox, oy, os * (t < a ? 0 : eBack(prog(t, a, .25))), Math.sin(t * 3 + n) * 4, objeto(o, t)); }).join('');   // objeto grudado no personagem (cabeca, mao)
-    return G(lerp(x + de, x, k), y + dy * s - (q.anda ? Math.abs(Math.sin(t * 9)) * 14 * s : 0), s, 0, (corpo ? PERNAS(t + j, q.anda, q.calca, undefined, q.quem === 'saci') : '') + fig + seg + colado);
+    return G(lerp(x + de, x, k), y + dy * s - (q.anda ? Math.abs(Math.sin(t * 9)) * 14 * s : 0), s, 0, (corpo ? PERNAS(t + j, q.anda, q.calca || (q.quem === 'clara' ? cCLA.pele : undefined), undefined, q.quem === 'saci') : '') + fig + seg + colado);
   }).join('');
 }
 const objeto = (o, t) => pega(OBJETOS, o.tipo, 'objeto')(o, t);
@@ -205,7 +205,7 @@ function PLACAR(t){
 }
 
 // ---------- legenda ----------
-const COR_QUEM = { teo:'#6ff2b4', cida:'#ffb0c4', lurdes:'#ffb0c4', saci:'#ff8f7a', iara:'#7ff0dc', lobisomem:'#b9c8ff' };
+const COR_QUEM = { teo:'#6ff2b4', cida:'#ffb0c4', lurdes:'#ffb0c4', saci:'#ff8f7a', iara:'#7ff0dc', lobisomem:'#b9c8ff', leo:'#ffcf7a', clara:'#ffd95a' };
 const LEG = []; ROT.cenas.forEach((c, i) => { const forte = new Set((c.destaque || []).map(norm)); for(const d of forte) if(!falasDe(i).some(w => norm(w.w) === d)) throw new Error(`cena ${i + 1}: destaque "${d}" não está na fala`);
   let b = []; const solta = () => { if(b.length) LEG.push([b, COR_QUEM[c.quem] || '#ffd02e', i]); b = []; };
   for(const w of falasDe(i)){ b.push({ ...w, forte:forte.has(norm(w.w)) }); if(b.length === 3 || /[.,!?:…]$/.test(w.w) || b.map(x => x.w).join(' ').length > 13) solta(); } solta(); });
