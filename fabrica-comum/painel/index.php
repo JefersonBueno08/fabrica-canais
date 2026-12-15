@@ -6,12 +6,20 @@ session_start();
 $arqSenha = __DIR__ . '/data/senha.hash';
 if (!is_dir(__DIR__ . '/data')) mkdir(__DIR__ . '/data', 0755, true);
 $temSenha = is_file($arqSenha);
+// passe de 30 dias por aparelho: validade + assinatura feita com o hash da senha (trocar a senha derruba todos)
+$passe = fn($ate) => $ate . '.' . hash_hmac('sha256', 'estudio|' . $ate, trim(file_get_contents($arqSenha)));
+$biscoito = fn($v, $ate) => setcookie('estudio', $v, ['expires' => $ate, 'path' => '/', 'secure' => true, 'httponly' => true, 'samesite' => 'Lax']);
+$entra = function () use ($passe, $biscoito) { session_regenerate_id(true); $_SESSION['dono'] = 1; $ate = time() + 30 * 86400; $biscoito($passe($ate), $ate); header('Location: ./'); exit; };
 if (isset($_POST['senha'])) {
-  if (!$temSenha && strlen($_POST['senha']) >= 6) { file_put_contents($arqSenha, password_hash($_POST['senha'], PASSWORD_DEFAULT)); $_SESSION['dono'] = 1; header('Location: ./'); exit; }
-  if ($temSenha && password_verify($_POST['senha'], trim(file_get_contents($arqSenha)))) { $_SESSION['dono'] = 1; header('Location: ./'); exit; }
+  if (!$temSenha && strlen($_POST['senha']) >= 6) { file_put_contents($arqSenha, password_hash($_POST['senha'], PASSWORD_DEFAULT)); $entra(); }
+  if ($temSenha && password_verify($_POST['senha'], trim(file_get_contents($arqSenha)))) $entra();
   $erro = $temSenha ? 'Senha errada.' : 'Use pelo menos 6 caracteres.';
 }
-if (isset($_GET['sair'])) { session_destroy(); header('Location: ./'); exit; }
+if (isset($_GET['sair'])) { session_destroy(); $biscoito('', 1); header('Location: ./'); exit; }
+if (empty($_SESSION['dono']) && $temSenha && is_string($_COOKIE['estudio'] ?? null)) {
+  $ate = (int)$_COOKIE['estudio'];
+  if ($ate > time() && hash_equals($passe($ate), $_COOKIE['estudio'])) $_SESSION['dono'] = 1;
+}
 $dono = !empty($_SESSION['dono']);
 $h = fn($s) => htmlspecialchars((string)$s, ENT_QUOTES, 'UTF-8');
 $n = fn($x) => number_format((float)$x, 0, ',', '.');
@@ -269,6 +277,7 @@ input,select,textarea{width:100%;background:var(--noite);color:var(--texto);bord
         <label for="senha"><?= $temSenha ? 'Senha do estúdio' : 'Crie uma senha (mínimo 6 caracteres)' ?></label>
         <input id="senha" name="senha" type="password" required autocomplete="<?= $temSenha ? 'current-password' : 'new-password' ?>">
         <button class="bt" type="submit"><?= $temSenha ? 'Entrar' : 'Criar senha e entrar' ?></button>
+        <p class="ap">Este aparelho fica conectado por 30 dias.</p>
         <div class="aviso t-erro" role="alert"><?= $h($erro ?? '') ?></div>
       </form>
     </div>
