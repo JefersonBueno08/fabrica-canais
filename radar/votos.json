@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-15T12:36:09.309Z",
+ "quando": "2026-12-15T15:28:56.245Z",
  "lendas": {
   "episodio": 2,
-  "A": 69,
-  "B": 2,
+  "A": 72,
+  "B": 65,
   "opcaoA": "leva o chuveiro pra rádio.",
   "opcaoB": "canta de olhos fechados.",
   "youtube": {
@@ -11,10 +11,10 @@
    "B": 1
   },
   "instagram": {
-   "curtidas": 42,
-   "comentarios": 72,
-   "A": 69,
-   "B": 1
+   "curtidas": 72,
+   "comentarios": 139,
+   "A": 72,
+   "B": 64
   },
   "vencedor": "A",
   "historico": [
@@ -30,14 +30,20 @@
    {
     "episodio": 2,
     "titulo": "O Lobisomem contou a verdade na entrevista",
-    "A": 69,
-    "B": 2,
+    "A": 72,
+    "B": 65,
     "opcaoA": "leva o chuveiro pra rádio.",
     "opcaoB": "canta de olhos fechados.",
     "vencedor": "A"
    }
   ],
-  "comentarios_destaque": [],
+  "comentarios_destaque": [
+   {
+    "rede": "instagram",
+    "texto": "undefined",
+    "curtidas": 2
+   }
+  ],
   "ultimos_videos": [
    {
     "titulo": "O Lobisomem contou a verdade na entrevista",
@@ -46,10 +52,10 @@
     "primeira_fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1192,
+    "views_youtube": 1212,
     "curtidas_youtube": 17,
-    "curtidas_instagram": 42,
-    "comentarios_instagram": 72
+    "curtidas_instagram": 72,
+    "comentarios_instagram": 139
    },
    {
     "titulo": "A Pensão da Dona Lurdes",
@@ -70,9 +76,9 @@
     "primeira_fala": "O Saci prometeu entregar a pizza em um minuto!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1426,
+    "views_youtube": 1429,
     "curtidas_youtube": 17,
-    "curtidas_instagram": 20,
+    "curtidas_instagram": 23,
     "comentarios_instagram": 1
    },
    {
@@ -82,7 +88,7 @@
     "primeira_fala": "A Iara canta lindo, mas só debaixo do chuveiro!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1165,
+    "views_youtube": 1193,
     "curtidas_youtube": 17
    },
    {
@@ -92,8 +98,20 @@
     "primeira_fala": "O Lobisomem ensaiou uma semana pra entrevista de emprego!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 50,
+    "views_youtube": 52,
     "curtidas_youtube": 0
+   },
+   {
+    "titulo": "O Lobisomem virou babá",
+    "tipo": "solta",
+    "gancho": null,
+    "primeira_fala": "O Lobisomem virou babá, e o menino não queria dormir de jeito nenhum!",
+    "assistiu_pct": null,
+    "quando": "2026-12-15",
+    "views_youtube": 10,
+    "curtidas_youtube": 1,
+    "curtidas_instagram": 0,
+    "comentarios_instagram": 0
    },
    {
     "titulo": "A chave que sumiu da pensão",
@@ -111,7 +129,7 @@
  "nico": {
   "episodio": 2,
   "A": 0,
-  "B": 3,
+  "B": 5,
   "opcaoA": "aceita os cem reais.",
   "opcaoB": "recusa, e vende mais.",
   "youtube": {
@@ -119,9 +137,9 @@
    "B": 1
   },
   "instagram": {
-   "curtidas": 8,
-   "comentarios": 3,
-   "B": 2
+   "curtidas": 12,
+   "comentarios": 5,
+   "B": 4
   },
   "vencedor": "B",
   "historico": [
@@ -138,7 +156,7 @@
     "episodio": 2,
     "titulo": "A vó gravou a receita com o dedo na câmera",
     "A": 0,
-    "B": 3,
+    "B": 5,
     "opcaoA": "aceita os cem reais.",
     "opcaoB": "recusa, e vende mais.",
     "vencedor": "B"
@@ -193,7 +211,7 @@
     "primeira_fala": "Todo fim de dia, sobravam quarenta pães na padaria!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 857,
+    "views_youtube": 910,
     "curtidas_youtube": 20
    },
    {
@@ -203,10 +221,10 @@
     "primeira_fala": "O Téo tem quinze reais pra salvar a padaria da vó!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 315,
-    "curtidas_youtube": 3,
-    "curtidas_instagram": 8,
-    "comentarios_instagram": 3
+    "views_youtube": 351,
+    "curtidas_youtube": 5,
+    "curtidas_instagram": 12,
+    "comentarios_instagram": 5
    },
    {
     "titulo": "Fiado não paga a farinha",
@@ -215,8 +233,20 @@
     "primeira_fala": "A Dona Cida vendeu trinta reais e não tinha um centavo no caixa!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 20,
-    "curtidas_youtube": 1
+    "views_youtube": 312,
+    "curtidas_youtube": 5
+   },
+   {
+    "titulo": "O pote do dia do susto",
+    "tipo": "solta",
+    "gancho": null,
+    "primeira_fala": "A geladeira da padaria pifou, e o Téo quase chorou!",
+    "assistiu_pct": null,
+    "quando": "2026-12-15",
+    "views_youtube": 1,
+    "curtidas_youtube": 0,
+    "curtidas_instagram": 0,
+    "comentarios_instagram": 0
    }
   ],
   "ganchos": []
