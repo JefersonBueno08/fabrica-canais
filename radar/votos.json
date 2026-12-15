@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-15T12:30:59.096Z",
+ "quando": "2026-12-15T12:36:09.309Z",
  "lendas": {
   "episodio": 2,
   "A": 69,
@@ -11,7 +11,7 @@
    "B": 1
   },
   "instagram": {
-   "curtidas": 40,
+   "curtidas": 42,
    "comentarios": 72,
    "A": 69,
    "B": 1
@@ -40,6 +40,18 @@
   "comentarios_destaque": [],
   "ultimos_videos": [
    {
+    "titulo": "O Lobisomem contou a verdade na entrevista",
+    "tipo": "novela",
+    "gancho": null,
+    "primeira_fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
+    "assistiu_pct": null,
+    "quando": "2026-12-14",
+    "views_youtube": 1192,
+    "curtidas_youtube": 17,
+    "curtidas_instagram": 42,
+    "comentarios_instagram": 72
+   },
+   {
     "titulo": "A Pensão da Dona Lurdes",
     "tipo": "novela",
     "gancho": null,
@@ -50,18 +62,6 @@
     "curtidas_youtube": 10,
     "curtidas_instagram": 39,
     "comentarios_instagram": 3
-   },
-   {
-    "titulo": "O Lobisomem contou a verdade na entrevista",
-    "tipo": "novela",
-    "gancho": null,
-    "primeira_fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
-    "assistiu_pct": null,
-    "quando": "2026-12-14",
-    "views_youtube": 1192,
-    "curtidas_youtube": 17,
-    "curtidas_instagram": 40,
-    "comentarios_instagram": 72
    },
    {
     "titulo": "O Saci entregou a pizza no teto",
@@ -82,7 +82,7 @@
     "primeira_fala": "A Iara canta lindo, mas só debaixo do chuveiro!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1169,
+    "views_youtube": 1165,
     "curtidas_youtube": 17
    },
    {
@@ -193,7 +193,7 @@
     "primeira_fala": "Todo fim de dia, sobravam quarenta pães na padaria!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 839,
+    "views_youtube": 857,
     "curtidas_youtube": 20
    },
    {
@@ -215,7 +215,7 @@
     "primeira_fala": "A Dona Cida vendeu trinta reais e não tinha um centavo no caixa!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 16,
+    "views_youtube": 20,
     "curtidas_youtube": 1
    }
   ],
