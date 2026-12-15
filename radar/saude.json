@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-15T12:37:10.541Z",
+ "gerado": "2026-12-15T13:04:48.805Z",
  "status": "atencao",
  "itens": [
   {
@@ -65,7 +65,7 @@
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "0 na fila de produção, nenhum travado",
+   "detalhe": "1 na fila de produção, nenhum travado",
    "grave": false
   },
   {
