@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-14T22:25:12.748Z",
+ "gerado": "2026-12-15T06:06:10.680Z",
  "status": "atencao",
  "itens": [
   {
@@ -17,7 +17,7 @@
   {
    "nome": "Autorização do Instagram",
    "ok": true,
-   "detalhe": "funcionando, vence em 57 dias",
+   "detalhe": "funcionando, vence em 59 dias",
    "grave": false
   },
   {
@@ -47,13 +47,13 @@
   {
    "nome": "Produção (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "0 na fila de produção, nenhum travado",
+   "detalhe": "4 na fila de produção, nenhum travado",
    "grave": false
   },
   {
    "nome": "Rotina diária de roteiros (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "último roteiro de 2026-12-15",
+   "detalhe": "último roteiro de 2026-12-16",
    "grave": false
   },
   {
@@ -65,19 +65,19 @@
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "0 na fila de produção, nenhum travado",
+   "detalhe": "4 na fila de produção, nenhum travado",
    "grave": false
   },
   {
    "nome": "Rotina diária de roteiros (Grana com Nico)",
    "ok": true,
-   "detalhe": "último roteiro de 2026-12-15",
+   "detalhe": "último roteiro de 2026-12-16",
    "grave": false
   },
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 1 h",
+   "detalhe": "atualizado há 8 h",
    "grave": false
   }
  ]
