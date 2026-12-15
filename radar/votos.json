@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-15T18:07:12.181Z",
+ "quando": "2026-12-15T19:48:29.705Z",
  "lendas": {
   "episodio": 2,
   "A": 72,
@@ -11,8 +11,8 @@
    "B": 1
   },
   "instagram": {
-   "curtidas": 73,
-   "comentarios": 139,
+   "curtidas": 74,
+   "comentarios": 140,
    "A": 72,
    "B": 64
   },
@@ -42,6 +42,11 @@
     "rede": "instagram",
     "texto": "undefined",
     "curtidas": 2
+   },
+   {
+    "rede": "instagram",
+    "texto": "A so pela resenha",
+    "curtidas": 0
    }
   ],
   "ultimos_videos": [
@@ -52,10 +57,10 @@
     "primeira_fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1249,
+    "views_youtube": 1269,
     "curtidas_youtube": 17,
-    "curtidas_instagram": 73,
-    "comentarios_instagram": 139
+    "curtidas_instagram": 74,
+    "comentarios_instagram": 140
    },
    {
     "titulo": "A Pensão da Dona Lurdes",
@@ -64,7 +69,7 @@
     "primeira_fala": "A Dona Lurdes tem sete dias pra salvar a pensão dela!",
     "assistiu_pct": null,
     "quando": "2026-12-13",
-    "views_youtube": 1240,
+    "views_youtube": 1245,
     "curtidas_youtube": 10,
     "curtidas_instagram": 39,
     "comentarios_instagram": 3
@@ -82,26 +87,26 @@
     "comentarios_instagram": 1
    },
    {
-    "titulo": "A Iara cantou no chuveiro e a rua ouviu",
-    "tipo": "solta",
-    "gancho": null,
-    "primeira_fala": "A Iara canta lindo, mas só debaixo do chuveiro!",
-    "assistiu_pct": null,
-    "quando": "2026-12-14",
-    "views_youtube": 1203,
-    "curtidas_youtube": 18
-   },
-   {
     "titulo": "O Lobisomem virou babá",
     "tipo": "solta",
     "gancho": null,
     "primeira_fala": "O Lobisomem virou babá, e o menino não queria dormir de jeito nenhum!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 774,
-    "curtidas_youtube": 27,
+    "views_youtube": 1168,
+    "curtidas_youtube": 24,
     "curtidas_instagram": 8,
     "comentarios_instagram": 0
+   },
+   {
+    "titulo": "A Iara cantou no chuveiro e a rua ouviu",
+    "tipo": "solta",
+    "gancho": null,
+    "primeira_fala": "A Iara canta lindo, mas só debaixo do chuveiro!",
+    "assistiu_pct": null,
+    "quando": "2026-12-14",
+    "views_youtube": 1209,
+    "curtidas_youtube": 18
    },
    {
     "titulo": "O Lobisomem na entrevista de emprego",
@@ -110,7 +115,7 @@
     "primeira_fala": "O Lobisomem ensaiou uma semana pra entrevista de emprego!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 52,
+    "views_youtube": 60,
     "curtidas_youtube": 0
    },
    {
@@ -120,7 +125,7 @@
     "primeira_fala": "A chave da pensão sumiu, e a Dona Lurdes já ia chamar o chaveiro!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 2,
+    "views_youtube": 3,
     "curtidas_youtube": 0
    }
   ],
@@ -129,12 +134,12 @@
  "nico": {
   "episodio": 2,
   "A": 0,
-  "B": 5,
+  "B": 6,
   "opcaoA": "aceita os cem reais.",
   "opcaoB": "recusa, e vende mais.",
   "youtube": {
-   "comentarios": 2,
-   "B": 1
+   "comentarios": 3,
+   "B": 2
   },
   "instagram": {
    "curtidas": 15,
@@ -156,7 +161,7 @@
     "episodio": 2,
     "titulo": "A vó gravou a receita com o dedo na câmera",
     "A": 0,
-    "B": 5,
+    "B": 6,
     "opcaoA": "aceita os cem reais.",
     "opcaoB": "recusa, e vende mais.",
     "vencedor": "B"
@@ -177,7 +182,7 @@
     "primeira_fala": "O Téo vendeu vinte bolos em uma hora, e perdeu dinheiro!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 924,
+    "views_youtube": 925,
     "curtidas_youtube": 13,
     "curtidas_instagram": 91,
     "comentarios_instagram": 0
@@ -189,7 +194,7 @@
     "primeira_fala": "O Téo tem doze reais no caixa, e sete dias pra salvar a padaria da vó!",
     "assistiu_pct": null,
     "quando": "2026-12-13",
-    "views_youtube": 1081,
+    "views_youtube": 1082,
     "curtidas_youtube": 24,
     "curtidas_instagram": 83,
     "comentarios_instagram": 24
@@ -201,9 +206,9 @@
     "primeira_fala": "A geladeira da padaria pifou, e o Téo quase chorou!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 241,
-    "curtidas_youtube": 3,
-    "curtidas_instagram": 20,
+    "views_youtube": 374,
+    "curtidas_youtube": 4,
+    "curtidas_instagram": 22,
     "comentarios_instagram": 0
    },
    {
@@ -213,8 +218,8 @@
     "primeira_fala": "O Téo tem quinze reais pra salvar a padaria da vó!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 425,
-    "curtidas_youtube": 6,
+    "views_youtube": 478,
+    "curtidas_youtube": 7,
     "curtidas_instagram": 15,
     "comentarios_instagram": 5
    },
@@ -225,7 +230,7 @@
     "primeira_fala": "A padaria vendeu bem a semana toda, mas o dinheiro sumiu!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 958,
+    "views_youtube": 959,
     "curtidas_youtube": 16
    },
    {
@@ -235,7 +240,7 @@
     "primeira_fala": "Todo fim de dia, sobravam quarenta pães na padaria!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 913,
+    "views_youtube": 926,
     "curtidas_youtube": 20
    },
    {
@@ -245,8 +250,8 @@
     "primeira_fala": "A Dona Cida vendeu trinta reais e não tinha um centavo no caixa!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 656,
-    "curtidas_youtube": 16
+    "views_youtube": 879,
+    "curtidas_youtube": 15
    }
   ],
   "ganchos": []
