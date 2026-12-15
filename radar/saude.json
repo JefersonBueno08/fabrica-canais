@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-15T16:41:55.436Z",
+ "gerado": "2026-12-15T18:07:25.850Z",
  "status": "atencao",
  "itens": [
   {
@@ -47,13 +47,13 @@
   {
    "nome": "Produção (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "0 na fila de produção, nenhum travado",
+   "detalhe": "1 na fila de produção, nenhum travado",
    "grave": false
   },
   {
    "nome": "Rotina diária de roteiros (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "último roteiro de 2026-12-16",
+   "detalhe": "último roteiro de 2026-12-17",
    "grave": false
   },
   {
@@ -77,7 +77,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 1 h",
+   "detalhe": "atualizado há 3 h",
    "grave": false
   }
  ]
