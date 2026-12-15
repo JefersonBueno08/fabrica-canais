@@ -1,0 +1,313 @@
+{
+ "serie": "padaria",
+ "episodio": 3,
+ "titulo": "O mercadão baixou o pão pra 50 centavos",
+ "gancho": "na_minha_cidade",
+ "musica": "animada",
+ "placar": [
+  [
+   "DIA",
+   "3/7"
+  ],
+  [
+   "NO CAIXA",
+   "R$ 60"
+  ],
+  [
+   "DÍVIDA",
+   "R$ 2.000",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "O mercadão vendeu pão a 50 centavos. O Téo REAGIU 🥖",
+  "descricao": "Padaria da Cida, dia 3 de 7. O mercado baixou o preço do pão, e vender barato demais pode ser o pior negócio.\nComenta A ou B: o mais votado decide o próximo episódio! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "preço",
+   "guerra de preço",
+   "educação financeira",
+   "empreendedorismo",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "O mercadão vendeu pão a 50 centavos. O Téo REAGIU 🥖 Comenta A ou B! Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, o pão custa menos que a farinha!",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "menos",
+    "farinha"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "aponta",
+     "lugar": "direita"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 0,50",
+    "cor": "vermelho",
+    "quando": "menos"
+   },
+   "cortes": [
+    {
+     "quando": "farinha",
+     "fundo": "cozinha",
+     "objetos": [
+      {
+       "tipo": "saco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Recusou os meus cem reais? Pão a cinquenta! Quero ver quem aguenta.",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "recusou",
+    "aguenta"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "aponta",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "quem": "gerente",
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "texto": "PÃO R$ 0,50",
+     "quando": "cinquenta"
+    }
+   ]
+  },
+  {
+   "fala": "Desculpa, Téo, mas lá está mais barato.",
+   "fundo": "padaria",
+   "destaque": [
+    "desculpa",
+    "barato"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "freguesa"
+  },
+  {
+   "fala": "Eu baixo o meu pão pra cinquenta também!",
+   "fundo": "padaria",
+   "destaque": [
+    "baixo",
+    "cinquenta"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "quem": "teo"
+  },
+  {
+   "fala": "Meu filho, o seu pão custa sessenta centavos pra fazer.",
+   "fundo": "cozinha",
+   "destaque": [
+    "custa",
+    "sessenta"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "quem": "cida",
+   "objetos": [
+    {
+     "tipo": "pao"
+    }
+   ]
+  },
+  {
+   "fala": "Cada pão vendido a cinquenta, ele perde dez centavos!",
+   "fundo": "raios:vermelho",
+   "destaque": [
+    "perde",
+    "dez"
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Pão vendido",
+      "+ 0,50"
+     ],
+     [
+      "Custo do pão",
+      "- 0,60"
+     ]
+    ],
+    "total": "PERDE R$ 0,10"
+   }
+  },
+  {
+   "fala": "Vender barato demais é fazer caridade com o meu dinheiro!",
+   "fundo": "padaria",
+   "destaque": [
+    "caridade",
+    "dinheiro"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "bravo"
+    }
+   ],
+   "quem": "cida"
+  },
+  {
+   "fala": "O Téo vendeu o que o mercado não tem: pão quentinho, por dois reais.",
+   "fundo": "cozinha",
+   "destaque": [
+    "quentinho",
+    "dois"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "balcao": true,
+   "objetos": [
+    {
+     "tipo": "pao"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "dois",
+     "grande": {
+      "texto": "R$ 2",
+      "cor": "verde",
+      "quando": "dois"
+     },
+     "fundo": "raios:amarelo"
+    }
+   ]
+  },
+  {
+   "fala": "A fila voltou! Foram trinta pães, e sobraram trinta e seis reais!",
+   "fundo": "raios:azul",
+   "destaque": [
+    "fila",
+    "sobraram"
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Vendeu 30 pães",
+      "+ 60"
+     ],
+     [
+      "Custo",
+      "- 24"
+     ]
+    ],
+    "total": "SOBROU R$ 36"
+   },
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 96",
+     "cor": "verde",
+     "quando": "sobraram"
+    }
+   }
+  },
+  {
+   "fala": "Preciso de duzentos pães pra festa, mas só pago depois!",
+   "fundo": "padaria",
+   "destaque": [
+    "duzentos",
+    "depois"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "aponta",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "freguesa"
+  },
+  {
+   "fala": "O pão não custa menos que a farinha. E agora, o que o Téo faz?",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "menos",
+    "téo"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "teo",
+  "cor": "verde",
+  "A": {
+   "fala": "aceita a encomenda e gasta o caixa.",
+   "carta": [
+    "Aceitar e",
+    "gastar o caixa"
+   ],
+   "icone": "saco"
+  },
+  "B": {
+   "fala": "pede metade do dinheiro adiantado.",
+   "carta": [
+    "Pedir metade",
+    "adiantado"
+   ],
+   "icone": {
+    "tipo": "nota",
+    "texto": "100"
+   }
+  }
+ }
+}

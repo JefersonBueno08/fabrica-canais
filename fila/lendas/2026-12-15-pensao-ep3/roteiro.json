@@ -1,0 +1,349 @@
+{
+ "serie": "pensao",
+ "episodio": 3,
+ "titulo": "A Iara levou o chuveiro pra rádio",
+ "gancho": "na_minha_cidade",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "3/7"
+  ],
+  [
+   "HÓSPEDES",
+   "3"
+  ],
+  [
+   "PAGANDO",
+   "1",
+   "verde"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "A Iara levou o CHUVEIRO pra cantar ao vivo na rádio 🚿",
+  "descricao": "A Pensão da Dona Lurdes, dia 3 de 7. A Iara só canta no chuveiro, e a rádio é ao vivo. Deu certo?\nComenta A ou B: o mais votado decide o próximo episódio!\n#desenhoanimado #folclorebrasileiro #iara",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "iara",
+   "saci",
+   "lobisomem",
+   "rádio",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "A Iara levou o CHUVEIRO pra cantar ao vivo na rádio 🚿 Comenta A ou B! #desenhoanimado #folclorebrasileiro #iara"
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, a rádio inteira tem um chuveiro dentro.",
+   "fundo": "palco",
+   "destaque": [
+    "rádio",
+    "chuveiro"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "nervoso"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "chuveiro",
+     "fundo": "banheiro",
+     "personagens": [
+      {
+       "quem": "iara",
+       "pose": "canta"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "musica"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Esse chuveiro pesa uma tonelada! Foi o vento!",
+   "fundo": "rua",
+   "destaque": [
+    "tonelada",
+    "vento"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ],
+   "quem": "saci"
+  },
+  {
+   "fala": "A Iara levou o chuveiro pra rádio. Sim, o chuveiro inteiro!",
+   "fundo": "rua",
+   "destaque": [
+    "levou",
+    "inteiro"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": "direita",
+     "entra": true
+    }
+   ]
+  },
+  {
+   "fala": "Canta bonito, querida. O prêmio é de quinhentos reais!",
+   "fundo": "sala",
+   "destaque": [
+    "prêmio",
+    "quinhentos"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "explica",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "iara",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "lurdes",
+   "objetos": [
+    {
+     "tipo": "nota",
+     "texto": "500",
+     "quando": "quinhentos"
+    }
+   ]
+  },
+  {
+   "fala": "Estamos ao vivo! Quem canta agora é a Iara!",
+   "fundo": "palco",
+   "destaque": [
+    "vivo",
+    "iara"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "comemora"
+    }
+   ],
+   "quem": "chefe"
+  },
+  {
+   "fala": "Tem gente demais olhando, eu não consigo!",
+   "fundo": "palco",
+   "destaque": [
+    "gente",
+    "consigo"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "nervoso"
+    }
+   ],
+   "quem": "iara",
+   "pausa": 0.4
+  },
+  {
+   "fala": "O Lobisomem ligou a mangueira, e caiu uma chuvinha no estúdio.",
+   "fundo": "escritorio",
+   "destaque": [
+    "mangueira",
+    "chuvinha"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "iara",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "chuvinha",
+     "fundo": "raios:azul",
+     "personagens": [
+      {
+       "quem": "iara",
+       "pose": "feliz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "A Iara fechou os olhos e cantou. O estúdio inteiro parou.",
+   "fundo": "raios:rosa",
+   "destaque": [
+    "cantou",
+    "parou"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica"
+    }
+   ]
+  },
+  {
+   "fala": "Ligaram duzentos ouvintes! O prêmio é seu, Iara!",
+   "fundo": "palco",
+   "destaque": [
+    "duzentos",
+    "prêmio"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "chefe",
+   "carimbo": {
+    "texto": "GANHOU",
+    "cor": "verde"
+   }
+  },
+  {
+   "fala": "Com o prêmio, a Iara pagou! Dois pagando, só falta o Saci.",
+   "fundo": "pensao",
+   "destaque": [
+    "pagou",
+    "saci"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "lurdes",
+   "placar": {
+    "PAGANDO": {
+     "texto": "2",
+     "cor": "verde",
+     "quando": "pagou"
+    }
+   }
+  },
+  {
+   "fala": "Eu pago amanhã! O vento levou o meu bolso.",
+   "fundo": "sala",
+   "destaque": [
+    "amanhã",
+    "bolso"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ],
+   "quem": "saci"
+  },
+  {
+   "fala": "Mas o chefe quis a Iara cantando toda manhã, às cinco!",
+   "fundo": "palco",
+   "destaque": [
+    "manhã",
+    "cinco"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "aponta",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "iara",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "quando": "cinco"
+    }
+   ]
+  },
+  {
+   "fala": "Foi assim que a rádio ganhou um chuveiro dentro. E agora, o que a Iara faz?",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "chuveiro",
+    "iara"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "iara",
+  "A": {
+   "fala": "assina o contrato da rádio.",
+   "carta": [
+    "Assinar o",
+    "contrato"
+   ],
+   "icone": "musica"
+  },
+  "B": {
+   "fala": "abre uma aula de canto na pensão.",
+   "carta": [
+    "Dar aula",
+    "de canto"
+   ],
+   "icone": "estrela"
+  }
+ }
+}

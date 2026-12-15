@@ -1,0 +1,292 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "titulo": "Quem comeu o bolo da Dona Lurdes?",
+ "gancho": "grito",
+ "musica": "animada",
+ "textos": {
+  "shorts_titulo": "Quem comeu o BOLO da Dona Lurdes? 🍰",
+  "descricao": "O bolo sumiu, o Saci culpou o vento, e a Dona Lurdes montou uma armadilha. O culpado ninguém esperava.\n#desenhoanimado #folclorebrasileiro #humor",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "saci",
+   "iara",
+   "lobisomem",
+   "mistério",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "Quem comeu o BOLO da Dona Lurdes? 🍰 #desenhoanimado #folclorebrasileiro #humor"
+ },
+ "cenas": [
+  {
+   "fala": "Quem comeu o bolo da Dona Lurdes?!",
+   "fundo": "pensao",
+   "destaque": [
+    "comeu",
+    "bolo"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "bravo"
+    }
+   ],
+   "quem": "lurdes",
+   "cortes": [
+    {
+     "quando": "comeu",
+     "fundo": "raios:vermelho",
+     "personagens": [
+      {
+       "quem": "lurdes",
+       "pose": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "alerta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Não fui eu! O vento passou e levou o bolo!",
+   "fundo": "pensao",
+   "destaque": [
+    "vento",
+    "bolo"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ],
+   "quem": "saci"
+  },
+  {
+   "fala": "Vento não deixa farelo. E esse farelo na boca do Lobisomem?",
+   "fundo": "sala",
+   "destaque": [
+    "farelo",
+    "lobisomem"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "aponta",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "lurdes"
+  },
+  {
+   "fala": "Eu só como carne, Dona Lurdes! Olha a Iara!",
+   "fundo": "sala",
+   "destaque": [
+    "carne",
+    "iara"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso"
+    }
+   ],
+   "quem": "lobisomem"
+  },
+  {
+   "fala": "Eu estava no chuveiro cantando! Pergunta pra água!",
+   "fundo": "banheiro",
+   "destaque": [
+    "chuveiro",
+    "água"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta"
+    }
+   ],
+   "quem": "iara"
+  },
+  {
+   "fala": "Ninguém confessou. Então, a Dona Lurdes montou uma armadilha.",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "confessou",
+    "armadilha"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "doce"
+    }
+   ]
+  },
+  {
+   "fala": "Deixou outro bolo na mesa e ficou de olho na madrugada.",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "bolo",
+    "madrugada"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "doce",
+     "lugar": "alto_esquerda"
+    },
+    {
+     "tipo": "relogio",
+     "lugar": "alto_direita"
+    }
+   ]
+  },
+  {
+   "fala": "Às três da manhã, a Dona Lurdes cochilou. E o bolo sumiu!",
+   "fundo": "noite",
+   "destaque": [
+    "cochilou",
+    "sumiu"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "normal"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "sumiu",
+     "fundo": "raios:amarelo",
+     "objetos": [
+      {
+       "tipo": "alerta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Dona Lurdes, tem glacê no seu pijama!",
+   "fundo": "sala",
+   "destaque": [
+    "glacê",
+    "pijama"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "aponta",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "saci"
+  },
+  {
+   "fala": "Eu?! Eu comi o meu próprio bolo dormindo?!",
+   "fundo": "sala",
+   "destaque": [
+    "comi",
+    "dormindo"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "susto"
+    }
+   ],
+   "quem": "lurdes",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Quem comeu o bolo? A própria Dona Lurdes!",
+   "fundo": "raios:laranja",
+   "destaque": [
+    "própria",
+    "lurdes"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "carimbo": {
+    "texto": "ELA MESMA",
+    "cor": "laranja"
+   }
+  },
+  {
+   "fala": "A gente te perdoa. Mas a próxima fatia é nossa!",
+   "fundo": "pensao",
+   "destaque": [
+    "perdoa",
+    "fatia"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "iara"
+  },
+  {
+   "fala": "Agora o bolo dorme trancado. E você, o que come de madrugada?",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "trancado",
+    "madrugada"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

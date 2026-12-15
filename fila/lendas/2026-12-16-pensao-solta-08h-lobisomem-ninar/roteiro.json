@@ -1,0 +1,255 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "titulo": "O Lobisomem uivou música de ninar",
+ "gancho": "na_minha_cidade",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "O Lobisomem uivou MÚSICA DE NINAR e a rua dormiu 🐺",
+  "descricao": "A menina nova da pensão tinha medo de trovão. Ninguém sabia o que fazer, até o Lobisomem aparecer de pijama.\n#desenhoanimado #folclorebrasileiro #lobisomem",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "lobisomem",
+   "música de ninar",
+   "trovão",
+   "saci",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "O Lobisomem uivou MÚSICA DE NINAR e a rua dormiu 🐺 #desenhoanimado #folclorebrasileiro #lobisomem"
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, o Lobisomem uiva música de ninar.",
+   "fundo": "noite",
+   "destaque": [
+    "lobisomem",
+    "ninar"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "uiva"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "lua"
+    }
+   ]
+  },
+  {
+   "fala": "Eu não consigo dormir, tem trovão lá fora!",
+   "fundo": "sala_noite",
+   "destaque": [
+    "trovão",
+    "dormir"
+   ],
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "susto"
+    }
+   ],
+   "quem": "menina"
+  },
+  {
+   "fala": "Calma, querida. Eu canto uma cantiga pra você.",
+   "fundo": "pensao",
+   "destaque": [
+    "calma",
+    "cantiga"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "explica"
+    }
+   ],
+   "quem": "lurdes"
+  },
+  {
+   "fala": "A Dona Lurdes cantou, mas desafinou tanto que o trovão pareceu bonito.",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "desafinou",
+    "trovão"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta"
+    }
+   ]
+  },
+  {
+   "fala": "Eu conto uma história rápida! Era uma vez... pronto, acabou!",
+   "fundo": "sala_noite",
+   "destaque": [
+    "história",
+    "acabou"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ],
+   "quem": "saci"
+  },
+  {
+   "fala": "Vocês são engraçados, mas eu ainda tô com medo.",
+   "fundo": "pensao",
+   "destaque": [
+    "engraçados",
+    "medo"
+   ],
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "triste"
+    }
+   ],
+   "quem": "menina"
+  },
+  {
+   "fala": "Aí o Lobisomem chegou de pijama, com cara de sono.",
+   "fundo": "sala_noite",
+   "destaque": [
+    "pijama",
+    "sono"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "normal",
+     "entra": true
+    }
+   ]
+  },
+  {
+   "fala": "Eu também tinha medo de trovão. Só que eu uivo.",
+   "fundo": "raios:azul",
+   "destaque": [
+    "medo",
+    "uivo"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha"
+    }
+   ],
+   "quem": "lobisomem"
+  },
+  {
+   "fala": "Ele uivou bem baixinho, igual música de ninar.",
+   "fundo": "noite",
+   "destaque": [
+    "baixinho",
+    "ninar"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "uiva"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto_esquerda"
+    },
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "baixinho"
+    }
+   ]
+  },
+  {
+   "fala": "A menina fechou os olhos. O trovão virou só barulhinho.",
+   "fundo": "sala_noite",
+   "destaque": [
+    "fechou",
+    "barulhinho"
+   ],
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "E dormiram todos: a menina, a Iara, o Saci e a Dona Lurdes.",
+   "fundo": "pensao",
+   "destaque": [
+    "dormiram",
+    "todos"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": "centro"
+    },
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Foi assim que o Lobisomem uivou música de ninar, e a rua dormiu.",
+   "fundo": "noite",
+   "destaque": [
+    "uivou",
+    "dormiu"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela"
+    }
+   ]
+  },
+  {
+   "fala": "E você, qual música te faz dormir?",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "você",
+    "música"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

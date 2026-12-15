@@ -1,0 +1,258 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "instagram": true,
+ "titulo": "O saco de farinha de vinte e cinco quilos",
+ "gancho": "pergunta",
+ "musica": "animada",
+ "textos": {
+  "shorts_titulo": "Ele comprou 25 QUILOS de farinha. Foi burrice? 🌾",
+  "descricao": "Saco grande é mais barato, mas a farinha estraga. O Téo teve uma ideia pra economizar sem perder nada.\nValores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "economia",
+   "compra em atacado",
+   "educação financeira",
+   "padaria",
+   "animação",
+   "dicas"
+  ],
+  "tiktok": "Ele comprou 25 QUILOS de farinha. Foi burrice? 🌾 Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Você compraria vinte e cinco quilos de farinha?",
+   "fundo": "feira",
+   "destaque": [
+    "vinte",
+    "quilos"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "grande": {
+    "texto": "25 KG",
+    "quando": "quilos"
+   },
+   "objetos": [
+    {
+     "tipo": "saco"
+    }
+   ]
+  },
+  {
+   "fala": "Vó, o saco grande custa cem reais! Dá quatro por quilo!",
+   "fundo": "feira",
+   "destaque": [
+    "cem",
+    "quatro"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "quem": "teo"
+  },
+  {
+   "fala": "Solto, o quilo custa seis reais. Parece negócio de ouro!",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "seis",
+    "ouro"
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda"
+    }
+   ]
+  },
+  {
+   "fala": "A padaria gasta dez quilos por semana, Téo.",
+   "fundo": "cozinha",
+   "destaque": [
+    "dez",
+    "semana"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "pensa"
+    }
+   ],
+   "quem": "cida"
+  },
+  {
+   "fala": "Daqui a três semanas, o resto vai embolorar.",
+   "fundo": "padaria",
+   "destaque": [
+    "três",
+    "embolorar"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "aponta"
+    }
+   ],
+   "quem": "cida",
+   "objetos": [
+    {
+     "tipo": "calendario"
+    }
+   ]
+  },
+  {
+   "fala": "Então eu comprei barato e vou jogar dinheiro fora?",
+   "fundo": "cozinha",
+   "destaque": [
+    "jogar",
+    "fora"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "quem": "teo"
+  },
+  {
+   "fala": "Aí o Téo teve uma ideia e correu pra pastelaria do Seu Raul.",
+   "fundo": "rua",
+   "destaque": [
+    "ideia",
+    "pastelaria"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "entra": true
+    }
+   ]
+  },
+  {
+   "fala": "Seu Raul, divide esse saco comigo? Cada um paga cinquenta!",
+   "fundo": "feira",
+   "destaque": [
+    "divide",
+    "cinquenta"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "teo"
+  },
+  {
+   "fala": "Fechado! Eu uso a farinha toda no pastel!",
+   "fundo": "feira",
+   "destaque": [
+    "fechado",
+    "pastel"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "comemora"
+    }
+   ],
+   "quem": "cliente"
+  },
+  {
+   "fala": "Doze quilos soltos custam setenta e dois. Dividindo, cinquenta!",
+   "fundo": "raios:azul",
+   "destaque": [
+    "setenta",
+    "cinquenta"
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "12 kg soltos",
+      "- 72"
+     ],
+     [
+      "Metade do saco",
+      "- 50"
+     ]
+    ],
+    "total": "ECONOMIA R$ 22"
+   }
+  },
+  {
+   "fala": "Comprou saco de gigante? Então divide com outro gigante!",
+   "fundo": "padaria",
+   "destaque": [
+    "gigante",
+    "divide"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "quem": "cida"
+  },
+  {
+   "fala": "Os dois ainda trocaram um pão por um pastel de brinde.",
+   "fundo": "cozinha",
+   "destaque": [
+    "pão",
+    "pastel"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao"
+    }
+   ]
+  },
+  {
+   "fala": "E aí, você compraria vinte e cinco quilos de farinha?",
+   "fundo": "raios:laranja",
+   "destaque": [
+    "você",
+    "farinha"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

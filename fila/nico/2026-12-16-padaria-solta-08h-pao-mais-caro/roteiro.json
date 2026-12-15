@@ -1,0 +1,256 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "titulo": "A vó subiu o pão vinte centavos e lucrou mais",
+ "gancho": "na_minha_cidade",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "A vó subiu o pão em 20 centavos e LUCROU mais 🥖",
+  "descricao": "Ela aumentou o pão em vinte centavos, perdeu dez fregueses e mesmo assim ganhou mais. Entenda a conta.\nValores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "preço",
+   "lucro",
+   "margem",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "A vó subiu o pão em 20 centavos e LUCROU mais 🥖 Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, a vó aumentou o pão e lucrou!",
+   "fundo": "fachada_padaria",
+   "destaque": [
+    "aumentou",
+    "lucrou"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "grande": {
+    "texto": "+ R$ 0,20",
+    "cor": "verde",
+    "quando": "aumentou"
+   }
+  },
+  {
+   "fala": "Vó, subir o preço? Vão fugir todos!",
+   "fundo": "padaria",
+   "destaque": [
+    "subir",
+    "fugir"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "confiante",
+     "lugar": "direita"
+    }
+   ],
+   "quem": "teo"
+  },
+  {
+   "fala": "O pão custa sessenta centavos pra fazer. Eu vendo por um real.",
+   "fundo": "cozinha",
+   "destaque": [
+    "sessenta",
+    "real"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "quem": "cida",
+   "objetos": [
+    {
+     "tipo": "pao"
+    }
+   ]
+  },
+  {
+   "fala": "Hoje sobram quarenta centavos. Com vinte a mais, sobram sessenta!",
+   "fundo": "raios:azul",
+   "destaque": [
+    "quarenta",
+    "sessenta"
+   ],
+   "grande": {
+    "texto": "R$ 1,20",
+    "cor": "verde",
+    "quando": "vinte"
+   }
+  },
+  {
+   "fala": "Na manhã seguinte, ela trocou a placa do pão.",
+   "fundo": "fachada_padaria",
+   "destaque": [
+    "trocou",
+    "placa"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "segura",
+     "segura": {
+      "tipo": "cartaz",
+      "texto": "R$ 1,20"
+     }
+    }
+   ]
+  },
+  {
+   "fala": "Subiu vinte centavos? Ah, tá! Me dá cinco pães!",
+   "fundo": "padaria",
+   "destaque": [
+    "vinte",
+    "cinco"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz"
+    }
+   ],
+   "quem": "freguesa"
+  },
+  {
+   "fala": "Foram noventa pães, dez a menos que ontem.",
+   "fundo": "padaria",
+   "destaque": [
+    "noventa",
+    "dez"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ],
+   "balcao": true,
+   "objetos": [
+    {
+     "tipo": "pao"
+    }
+   ]
+  },
+  {
+   "fala": "Só que cada pão rende mais, e o lucro cresceu!",
+   "fundo": "raios:verde",
+   "destaque": [
+    "lucro",
+    "cresceu"
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Antes: 100 pães",
+      "+ 40"
+     ],
+     [
+      "Agora: 90 pães",
+      "+ 54"
+     ]
+    ],
+    "total": "LUCRO + R$ 14"
+   }
+  },
+  {
+   "fala": "Vendi menos pão e dormi mais cedo. Duas vitórias!",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "menos",
+    "vitórias"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "quem": "cida"
+  },
+  {
+   "fala": "Vó, e por que a gente não sobe pra dois reais?",
+   "fundo": "padaria",
+   "destaque": [
+    "sobe",
+    "dois"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "quem": "teo"
+  },
+  {
+   "fala": "Aí o freguês vai pro mercadão. Tem limite, meu filho.",
+   "fundo": "padaria",
+   "destaque": [
+    "mercadão",
+    "limite"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "aponta"
+    }
+   ],
+   "quem": "cida"
+  },
+  {
+   "fala": "Foi assim que a vó aumentou o pão e lucrou.",
+   "fundo": "fachada_padaria",
+   "destaque": [
+    "aumentou",
+    "lucrou"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "E você, pagaria vinte centavos a mais?",
+   "fundo": "raios:laranja",
+   "destaque": [
+    "você",
+    "vinte"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}
