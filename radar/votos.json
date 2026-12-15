@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-15T15:30:05.996Z",
+ "quando": "2026-12-15T18:07:12.181Z",
  "lendas": {
   "episodio": 2,
   "A": 72,
@@ -11,7 +11,7 @@
    "B": 1
   },
   "instagram": {
-   "curtidas": 72,
+   "curtidas": 73,
    "comentarios": 139,
    "A": 72,
    "B": 64
@@ -52,9 +52,9 @@
     "primeira_fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1213,
+    "views_youtube": 1249,
     "curtidas_youtube": 17,
-    "curtidas_instagram": 72,
+    "curtidas_instagram": 73,
     "comentarios_instagram": 139
    },
    {
@@ -64,7 +64,7 @@
     "primeira_fala": "A Dona Lurdes tem sete dias pra salvar a pensão dela!",
     "assistiu_pct": null,
     "quando": "2026-12-13",
-    "views_youtube": 1233,
+    "views_youtube": 1240,
     "curtidas_youtube": 10,
     "curtidas_instagram": 39,
     "comentarios_instagram": 3
@@ -88,8 +88,20 @@
     "primeira_fala": "A Iara canta lindo, mas só debaixo do chuveiro!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1193,
-    "curtidas_youtube": 17
+    "views_youtube": 1203,
+    "curtidas_youtube": 18
+   },
+   {
+    "titulo": "O Lobisomem virou babá",
+    "tipo": "solta",
+    "gancho": null,
+    "primeira_fala": "O Lobisomem virou babá, e o menino não queria dormir de jeito nenhum!",
+    "assistiu_pct": null,
+    "quando": "2026-12-15",
+    "views_youtube": 774,
+    "curtidas_youtube": 27,
+    "curtidas_instagram": 8,
+    "comentarios_instagram": 0
    },
    {
     "titulo": "O Lobisomem na entrevista de emprego",
@@ -102,25 +114,13 @@
     "curtidas_youtube": 0
    },
    {
-    "titulo": "O Lobisomem virou babá",
-    "tipo": "solta",
-    "gancho": null,
-    "primeira_fala": "O Lobisomem virou babá, e o menino não queria dormir de jeito nenhum!",
-    "assistiu_pct": null,
-    "quando": "2026-12-15",
-    "views_youtube": 11,
-    "curtidas_youtube": 1,
-    "curtidas_instagram": 0,
-    "comentarios_instagram": 0
-   },
-   {
     "titulo": "A chave que sumiu da pensão",
     "tipo": "solta",
     "gancho": null,
     "primeira_fala": "A chave da pensão sumiu, e a Dona Lurdes já ia chamar o chaveiro!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 0,
+    "views_youtube": 2,
     "curtidas_youtube": 0
    }
   ],
@@ -137,7 +137,7 @@
    "B": 1
   },
   "instagram": {
-   "curtidas": 12,
+   "curtidas": 15,
    "comentarios": 5,
    "B": 4
   },
@@ -177,7 +177,7 @@
     "primeira_fala": "O Téo vendeu vinte bolos em uma hora, e perdeu dinheiro!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 920,
+    "views_youtube": 924,
     "curtidas_youtube": 13,
     "curtidas_instagram": 91,
     "comentarios_instagram": 0
@@ -191,8 +191,32 @@
     "quando": "2026-12-13",
     "views_youtube": 1081,
     "curtidas_youtube": 24,
-    "curtidas_instagram": 84,
+    "curtidas_instagram": 83,
     "comentarios_instagram": 24
+   },
+   {
+    "titulo": "O pote do dia do susto",
+    "tipo": "solta",
+    "gancho": null,
+    "primeira_fala": "A geladeira da padaria pifou, e o Téo quase chorou!",
+    "assistiu_pct": null,
+    "quando": "2026-12-15",
+    "views_youtube": 241,
+    "curtidas_youtube": 3,
+    "curtidas_instagram": 20,
+    "comentarios_instagram": 0
+   },
+   {
+    "titulo": "A vó gravou a receita com o dedo na câmera",
+    "tipo": "novela",
+    "gancho": null,
+    "primeira_fala": "O Téo tem quinze reais pra salvar a padaria da vó!",
+    "assistiu_pct": null,
+    "quando": "2026-12-14",
+    "views_youtube": 425,
+    "curtidas_youtube": 6,
+    "curtidas_instagram": 15,
+    "comentarios_instagram": 5
    },
    {
     "titulo": "O dinheiro que sumia do caixa",
@@ -211,20 +235,8 @@
     "primeira_fala": "Todo fim de dia, sobravam quarenta pães na padaria!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 857,
+    "views_youtube": 913,
     "curtidas_youtube": 20
-   },
-   {
-    "titulo": "A vó gravou a receita com o dedo na câmera",
-    "tipo": "novela",
-    "gancho": null,
-    "primeira_fala": "O Téo tem quinze reais pra salvar a padaria da vó!",
-    "assistiu_pct": null,
-    "quando": "2026-12-14",
-    "views_youtube": 351,
-    "curtidas_youtube": 5,
-    "curtidas_instagram": 12,
-    "comentarios_instagram": 5
    },
    {
     "titulo": "Fiado não paga a farinha",
@@ -233,22 +245,31 @@
     "primeira_fala": "A Dona Cida vendeu trinta reais e não tinha um centavo no caixa!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 316,
-    "curtidas_youtube": 5
-   },
-   {
-    "titulo": "O pote do dia do susto",
-    "tipo": "solta",
-    "gancho": null,
-    "primeira_fala": "A geladeira da padaria pifou, e o Téo quase chorou!",
-    "assistiu_pct": null,
-    "quando": "2026-12-15",
-    "views_youtube": 1,
-    "curtidas_youtube": 0,
-    "curtidas_instagram": 0,
-    "comentarios_instagram": 0
+    "views_youtube": 656,
+    "curtidas_youtube": 16
    }
   ],
   "ganchos": []
+ },
+ "leo": {
+  "erro": "nenhum episódio da série publicado ainda",
+  "cofre": {
+   "vale": {
+    "curtida": 1,
+    "comentario": 0.5,
+    "seguidor": 2
+   },
+   "desde": {
+    "youtube": 625,
+    "instagram": 12
+   },
+   "agora": {
+    "youtube": 625,
+    "instagram": 12
+   },
+   "episodios": {},
+   "seguidores_novos": 0,
+   "total": 0
+  }
  }
 }
