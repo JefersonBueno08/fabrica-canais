@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-15T18:08:31.675Z",
+ "gerado": "2026-12-15T18:12:14.433Z",
  "status": "atencao",
  "itens": [
   {
@@ -47,7 +47,7 @@
   {
    "nome": "Produção (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "1 na fila de produção, nenhum travado",
+   "detalhe": "0 na fila de produção, nenhum travado",
    "grave": false
   },
   {
