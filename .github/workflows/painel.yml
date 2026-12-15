@@ -5,9 +5,9 @@ on:
     paths: ["fila/**", "radar/**", "fabrica-comum/painel-estado.mjs", "fabrica-comum/metricas.mjs", "fabrica-comum/saude.mjs", "fabrica-terror/relatorio-semanal.json", "fabrica-nico/relatorio-semanal.json"]
   schedule:
     - cron: "5 * * * *"
-  # o horário do GitHub atrasa horas: estas rodadas também atualizam o painel
+  # o horário do GitHub atrasa horas: estas rodadas também atualizam o painel ("?" é curinga aqui, por isso o *)
   workflow_run:
-    workflows: ["Radar E Se? e referências", "Levar episódios pro TikTok e Instagram", "Produzir e agendar vídeos"]
+    workflows: ["Radar E Se*", "Levar episódios pro TikTok e Instagram", "Produzir e agendar vídeos"]
     types: [completed]
   workflow_dispatch:
 permissions:
