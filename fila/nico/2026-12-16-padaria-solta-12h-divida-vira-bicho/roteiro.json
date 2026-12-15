@@ -1,0 +1,978 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Toda dívida vira um bicho",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, toda dívida vira um bicho 🐾",
+  "descricao": "Na minha cidade, toda dívida vira um bicho. E o da minha vó estava escondido.\nValores ilustrativos, não é recomendação de investimento.\n#naminhacidade #historiasanimadas #desenhoanimado #dinheiro #plottwist",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "dinheiro",
+   "dívida",
+   "fiado",
+   "educação financeira",
+   "plot twist"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, toda dívida vira um bicho.",
+   "quem": "teo",
+   "destaque": [
+    "dívida",
+    "bicho"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade"
+   },
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "normal",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "em": "teo",
+     "lugar": [
+      10,
+      -590,
+      0.62
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "pato",
+     "lugar": [
+      10,
+      0.42
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "bicho",
+     "lugar": [
+      1060,
+      0.6
+     ],
+     "cor": "#ff8f5a",
+     "sombra": "#d9643a",
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "E ele te segue pela rua, pra todo mundo ver.",
+   "quem": "teo",
+   "destaque": [
+    "segue"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": [
+     330,
+     1060,
+     1.35
+    ],
+    "para": [
+     660,
+     1060,
+     1.35
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha",
+     "lugar": [
+      400,
+      0.6
+     ],
+     "anda": 110
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": [
+      150,
+      0.6
+     ],
+     "anda": 110
+    }
+   ]
+  },
+  {
+   "fala": "O Beto deve dez reais: um pintinho.",
+   "quem": "teo",
+   "destaque": [
+    "pintinho"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": [
+     760,
+     1010,
+     1.5
+    ],
+    "para": [
+     860,
+     1060,
+     1.6
+    ],
+    "quando": "pintinho"
+   },
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      740,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": [
+      960,
+      0.62
+     ],
+     "texto": "R$ 10",
+     "vira": false,
+     "quando": "dez"
+    }
+   ]
+  },
+  {
+   "fala": "A Rosa parcelou a geladeira em doze vezes: doze patinhos!",
+   "quem": "teo",
+   "destaque": [
+    "doze",
+    "patinhos"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": [
+     -250,
+     1060,
+     1.5
+    ],
+    "para": [
+     -590,
+     1010,
+     0.92
+    ],
+    "quando": "doze"
+   },
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso",
+     "lugar": [
+      -250,
+      0.58
+     ],
+     "anda": 40
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pato",
+     "fila": 12,
+     "passo": 64,
+     "lugar": [
+      -400,
+      0.36
+     ],
+     "anda": 40,
+     "quando": "geladeira"
+    }
+   ]
+  },
+  {
+   "fala": "O gerente do mercadão jura que o elefante é alugado.",
+   "quem": "teo",
+   "destaque": [
+    "elefante",
+    "alugado"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.9
+    ],
+    "para": [
+     1400,
+     1010,
+     0.98
+    ],
+    "quando": "elefante"
+   },
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante",
+     "lugar": [
+      1180,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "elefante",
+     "lugar": [
+      1570,
+      1.25
+     ],
+     "texto": "ALUGADO",
+     "vira": false,
+     "quando": "elefante"
+    }
+   ],
+   "tranco": {
+    "quando": "elefante"
+   }
+  },
+  {
+   "fala": "E tem uma regra: o que você esconde, cresce.",
+   "quem": "teo",
+   "destaque": [
+    "esconde",
+    "cresce"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     540,
+     1130,
+     1.9
+    ],
+    "para": [
+     540,
+     960,
+     1
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      540,
+      1
+     ],
+     "cresce": [
+      0.3,
+      1.9
+     ],
+     "humor": "bravo",
+     "quando": "tem"
+    }
+   ],
+   "tranco": {
+    "quando": "cresce"
+   }
+  },
+  {
+   "fala": "Só a minha vó nunca teve bicho nenhum.",
+   "quem": "teo",
+   "destaque": [
+    "nunca"
+   ],
+   "fundo": "padaria",
+   "camera": "aproxima",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "carimbo": {
+    "texto": "ZERO BICHO",
+    "cor": "verde",
+    "quando": "nunca"
+   }
+  },
+  {
+   "fala": "Mas, toda noite, eu escuto a mesma coisa.",
+   "quem": "teo",
+   "destaque": [
+    "noite"
+   ],
+   "fundo": "sala_noite",
+   "camera": {
+    "de": "meio",
+    "para": "rosto",
+    "quando": "mesma"
+   },
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "onda": {
+    "texto": "RONC!",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "coisa",
+    "som": "ronco"
+   }
+  },
+  {
+   "fala": "É o forno, meu filho!",
+   "quem": "cida",
+   "pausa": 0.55,
+   "destaque": [
+    "forno"
+   ],
+   "fundo": "cozinha_apagada",
+   "camera": "aproxima",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "O forno está desligado, vó.",
+   "quem": "teo",
+   "destaque": [
+    "desligado"
+   ],
+   "fundo": "cozinha_apagada",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ]
+  },
+  {
+   "fala": "Então é o vento!",
+   "quem": "cida",
+   "destaque": [
+    "vento"
+   ],
+   "fundo": "cozinha_apagada",
+   "camera": {
+    "de": "rosto",
+    "para": "rosto"
+   },
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Vento não pede pão.",
+   "quem": "teo",
+   "destaque": [
+    "pão"
+   ],
+   "fundo": "cozinha_apagada",
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   },
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "bravo",
+     "segura": "pao"
+    }
+   ]
+  },
+  {
+   "fala": "Aí, eu peguei a lanterna e fui até o depósito.",
+   "quem": "teo",
+   "destaque": [
+    "depósito"
+   ],
+   "fundo": "porta",
+   "camera": {
+    "de": [
+     540,
+     900,
+     1.05
+    ],
+    "para": [
+     540,
+     900,
+     1.4
+    ]
+   },
+   "lanterna": {
+    "de": [
+     160,
+     700
+    ],
+    "para": [
+     640,
+     860
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      250,
+      0.85
+     ],
+     "olha": "direita"
+    }
+   ],
+   "onda": {
+    "texto": "RONC!",
+    "lugar": [
+     600,
+     560
+    ],
+    "quando": "até",
+    "som": "ronco"
+   }
+  },
+  {
+   "fala": "E lá estava ele. Maior que a padaria!",
+   "quem": "teo",
+   "pausa": 0.6,
+   "destaque": [
+    "Maior"
+   ],
+   "fundo": "deposito",
+   "camera": {
+    "de": [
+     540,
+     820,
+     1.9
+    ],
+    "para": [
+     540,
+     900,
+     0.95
+    ],
+    "quando": "Maior"
+   },
+   "lanterna": {
+    "de": [
+     300,
+     760
+    ],
+    "para": [
+     400,
+     1080
+    ],
+    "acende": "Maior"
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      540,
+      2.5
+     ],
+     "mudo": true
+    }
+   ],
+   "tranco": {
+    "quando": "Maior"
+   },
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      130,
+      0.42
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Vó! A senhora deve tudo isso?",
+   "quem": "teo",
+   "destaque": [
+    "tudo"
+   ],
+   "fundo": "deposito",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      900,
+      1.9
+     ],
+     "atras": true,
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Vendi fiado pra rua inteira, e fiquei devendo a farinha.",
+   "quem": "cida",
+   "pausa": 0.5,
+   "destaque": [
+    "fiado",
+    "farinha"
+   ],
+   "fundo": "padaria",
+   "lembranca": true,
+   "camera": "afasta",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "titulo": "FIADO",
+     "texto": "RUA INTEIRA",
+     "lugar": "alto",
+     "quando": "fiado"
+    }
+   ]
+  },
+  {
+   "fala": "Tive vergonha de contar.",
+   "quem": "cida",
+   "destaque": [
+    "vergonha"
+   ],
+   "fundo": "deposito",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      200,
+      1.9
+     ],
+     "atras": true,
+     "mudo": true,
+     "humor": "triste"
+    }
+   ]
+  },
+  {
+   "fala": "Então, eu fiz a única coisa que faltava: abri a porta.",
+   "quem": "teo",
+   "destaque": [
+    "abri",
+    "porta"
+   ],
+   "fundo": "porta",
+   "camera": {
+    "de": [
+     470,
+     960,
+     1
+    ],
+    "para": [
+     430,
+     900,
+     1.15
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": [
+      200,
+      0.8
+     ]
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "abri",
+     "fundo": "cidade",
+     "corte": "seco",
+     "camera": {
+      "de": [
+       540,
+       900,
+       1.5
+      ],
+      "para": [
+       540,
+       830,
+       0.72
+      ]
+     },
+     "tranco": true,
+     "objetos": [
+      {
+       "tipo": "bicho",
+       "lugar": [
+        540,
+        3.1
+       ],
+       "humor": "triste",
+       "mudo": true
+      }
+     ],
+     "personagens": [
+      {
+       "quem": "teo",
+       "pose": "aponta",
+       "lugar": [
+        20,
+        0.5
+       ]
+      },
+      {
+       "quem": "freguesa",
+       "pose": "susto",
+       "lugar": [
+        1060,
+        0.48
+       ]
+      },
+      {
+       "quem": "cliente",
+       "pose": "susto",
+       "lugar": [
+        1230,
+        0.5
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "A rua viu, ficou quieta, e cada um pagou o seu pão.",
+   "quem": "teo",
+   "destaque": [
+    "pagou"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": [
+     1000,
+     1010,
+     1.7
+    ],
+    "para": [
+     640,
+     960,
+     1
+    ],
+    "quando": "cada"
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      420,
+      2
+     ],
+     "atras": true,
+     "mudo": true,
+     "humor": "triste"
+    },
+    {
+     "tipo": "nota",
+     "lugar": [
+      760,
+      0.5,
+      560
+     ],
+     "quando": "pagou"
+    },
+    {
+     "tipo": "nota",
+     "lugar": [
+      960,
+      0.5,
+      600
+     ],
+     "quando": "seu"
+    }
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "vergonha",
+     "lugar": [
+      860,
+      0.56
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "explica",
+     "lugar": [
+      1070,
+      0.56
+     ]
+    },
+    {
+     "quem": "cida",
+     "pose": "comemora",
+     "lugar": [
+      130,
+      0.56
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "A vó pagou a farinha, e o bicho foi encolhendo, encolhendo...",
+   "quem": "teo",
+   "destaque": [
+    "encolhendo"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": [
+     540,
+     900,
+     0.86
+    ],
+    "para": [
+     540,
+     1060,
+     1.25
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      540,
+      1
+     ],
+     "cresce": [
+      2.2,
+      0.35
+     ],
+     "mudo": true
+    }
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": [
+      250,
+      0.56
+     ]
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": [
+      830,
+      0.56
+     ]
+    }
+   ],
+   "som": {
+    "tipo": "plim",
+    "quando": "encolhendo"
+   }
+  },
+  {
+   "fala": "até caber na minha mão.",
+   "quem": "teo",
+   "destaque": [
+    "mão"
+   ],
+   "fundo": "cidade",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "em": "teo",
+     "lugar": [
+      162,
+      -150,
+      0.4
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Dívida escondida cresce. Dívida contada encolhe.",
+   "quem": "cida",
+   "destaque": [
+    "contada",
+    "encolhe"
+   ],
+   "fundo": "padaria",
+   "camera": "aproxima",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "em": "cida",
+     "lugar": [
+      -168,
+      -140,
+      0.4
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Já o elefante do gerente continua alugado.",
+   "quem": "teo",
+   "destaque": [
+    "alugado"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.9
+    ],
+    "para": [
+     1420,
+     940,
+     0.82
+    ],
+    "quando": "continua"
+   },
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso",
+     "lugar": [
+      1120,
+      0.56
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "elefante",
+     "lugar": [
+      1600,
+      2
+     ],
+     "texto": "ALUGADO",
+     "mudo": true
+    }
+   ],
+   "tranco": {
+    "quando": "alugado"
+   }
+  },
+  {
+   "fala": "E o seu bicho, que tamanho tem?",
+   "quem": "teo",
+   "destaque": [
+    "tamanho"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": "rosto",
+    "quando": "bicho"
+   },
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "olha": "frente"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "em": "teo",
+     "lugar": [
+      10,
+      -590,
+      0.62
+     ],
+     "mudo": true
+    }
+   ]
+  }
+ ]
+}

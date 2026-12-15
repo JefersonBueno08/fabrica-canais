@@ -19,8 +19,8 @@ function CIDADE(t, noite){
   const bandeira = [...Array(26)].map((_, i) => { const x = -860 + i * 110, y = 400 + Math.sin((i % 9) / 8 * Math.PI) * 60 + Math.sin(t * 3 + i) * 5; return P(`M${x} ${y}h70l-35 62z`, ['#f0512d', '#ffc21a', '#3d7bff', '#36b87b'][i % 4], 7); }).join('') + `<path d="M${[...Array(26)].map((_, i) => `${-860 + i * 110} ${400 + Math.sin((i % 9) / 8 * Math.PI) * 60 + Math.sin(t * 3 + i) * 5}h70`).join('L')}" stroke="${INK}" stroke-width="7" fill="none"/>`;
   return `<defs><linearGradient id="ceuC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${noite ? '#141a4a' : '#5cc3ee'}"/><stop offset="1" stop-color="${noite ? '#5a3f94' : '#d6f3fb'}"/></linearGradient></defs><rect x="-1400" y="-900" width="3900" height="2200" fill="url(#ceuC)"/>`
     + (noite ? ESTRELAS(t) + LUA(840, 260, 90) : nuvens(t) + `<circle cx="900" cy="180" r="90" fill="#ffd95a"/>`) + `<path d="M-1400 1000Q-900 620 -420 820T420 700T1240 790T2500 700V1300H-1400Z" fill="${noite ? '#3a3577' : '#8fd3a6'}"/>`
-    + CASA(-1130, 330, 520, noite ? '#8a5f7c' : '#ffb394', '#d9643a', noite, 0) + CASA(-760, 360, 660, noite ? '#5f6aa0' : '#a9c8f5', '#8a4fb0', noite, 1) + CASA(-350, 300, 500, noite ? '#8d7a6a' : '#ffe08a', '#d9643a', noite, 2) + LOJA(10, 600, 600, noite ? '#b98f6a' : '#ffcf86', '#f0512d', 'PADARIA DA CIDA', noite)
-    + CASA(670, 320, 560, noite ? '#6d5b9a' : '#c9b3ee', '#b93518', noite, 3) + LOJA(1050, 560, 680, noite ? '#7f93a8' : '#e6f0f7', '#3d7bff', 'MERCADÃO', noite) + CASA(1670, 340, 520, noite ? '#8a5f7c' : '#ffb394', '#8a4fb0', noite, 1) + bandeira
+    + CASA(-1130, 330, 520, noite ? '#8a5f7c' : '#ffb394', '#d9643a', noite, 0) + CASA(-760, 360, 660, noite ? '#5f6aa0' : '#a9c8f5', '#8a4fb0', noite, 1) + CASA(-350, 300, 500, noite ? '#8d7a6a' : '#ffe08a', '#d9643a', noite, 2) + LOJA(10, 600, 600, noite ? '#b98f6a' : '#ffcf86', '#f0512d', ROT.serie === 'pensao' ? 'PENSÃO DA LURDES' : 'PADARIA DA CIDA', noite)
+    + CASA(670, 320, 560, noite ? '#6d5b9a' : '#c9b3ee', '#b93518', noite, 3) + LOJA(1050, 560, 680, noite ? '#7f93a8' : '#e6f0f7', '#3d7bff', ROT.serie === 'pensao' ? 'RÁDIO' : 'MERCADÃO', noite) + CASA(1670, 340, 520, noite ? '#8a5f7c' : '#ffb394', '#8a4fb0', noite, 1) + bandeira
     + [-390, 640, 1640].map(x => ARVORE(x, t, noite)).join('') + [-800, 1020].map(x => POSTE(x, noite)).join('')
     + `<rect x="-1400" y="1200" width="3900" height="150" fill="${noite ? '#8b7fa6' : '#e4d8e0'}" stroke="${INK}" stroke-width="11"/><path d="${[...Array(26)].map((_, i) => `M${-1300 + i * 150} 1206l-34 138`).join('')}" stroke="${noite ? '#74698f' : '#c8b6c6'}" stroke-width="7"/><rect x="-1400" y="1350" width="3900" height="1400" fill="${noite ? '#3a3552' : '#6a627f'}" stroke="${INK}" stroke-width="11"/><path d="${[...Array(13)].map((_, i) => `M${-1300 + i * 300} 1720h170`).join('')}" stroke="#ffc21a" stroke-width="22"/>`;
 }
@@ -51,9 +51,9 @@ const BICHOS = {
 };
 
 // pernas de quem aparece de corpo inteiro (o desenho do elenco para na cintura); anda = balanco dos pes
-function PERNAS(t, anda, calca = '#3b4a7a', tenis = '#f0512d'){
-  const k = anda ? Math.sin(t * 9) * 46 : 0, pe = (x, d, f) => { const y = 540 - Math.max(0, d) * .6, c = x + d; return `<path d="M${x} 236L${c} ${y - 20}" stroke="${INK}" stroke-width="104"/><path d="M${x} 236L${c} ${y - 20}" stroke="${calca}" stroke-width="84"/>` + P(`M${c - 54} ${y + 20}q0-58 54-58t62 58z`, tenis, 10); };
-  return `<ellipse cx="0" cy="562" rx="180" ry="24" fill="${INK}" opacity=".22"/>` + pe(-62, k, 0) + pe(62, -k, 1);
+function PERNAS(t, anda, calca = '#3b4a7a', tenis = '#f0512d', uma = false){   // uma: o Saci tem uma perna so
+  const k = anda ? Math.sin(t * 9) * 46 : 0, pe = (x, d) => { const y = 540 - Math.max(0, d) * .6, c = x + d; return `<path d="M${x} 236L${c} ${y - 20}" stroke="${INK}" stroke-width="104"/><path d="M${x} 236L${c} ${y - 20}" stroke="${calca}" stroke-width="84"/>` + P(`M${c - 54} ${y + 20}q0-58 54-58t62 58z`, tenis, 10); };
+  return `<ellipse cx="0" cy="562" rx="180" ry="24" fill="${INK}" opacity=".22"/>` + (uma ? pe(0, 0) : pe(-62, k) + pe(62, -k));
 }
 const VINHETA = `<radialGradient id="vin" cx=".5" cy=".46" r=".78"><stop offset=".62" stop-color="#140a24" stop-opacity="0"/><stop offset="1" stop-color="#140a24" stop-opacity=".5"/></radialGradient><rect width="1080" height="1920" fill="url(#vin)"/>`;
 // som que se ve: aneis + palavra gigante

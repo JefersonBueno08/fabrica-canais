@@ -18,7 +18,7 @@ Os dois canais agora são novelas em desenho animado, com personagens fixos, em 
 | Hora | O que é | Vai pro Instagram? |
 |---|---|---|
 | 08:00 | história solta em pé | não |
-| 12:00 | história solta em pé | sim (`"instagram": true`) |
+| 12:00 | **história "Na minha cidade"** (história solta no modelo novo, seção 1.1) | sim (`"instagram": true`) |
 | 18:00 | episódio da novela, com votação | sim (sozinho) |
 | 20:00 | história solta em pé; **nas segundas, quartas e sextas é a maratona deitada** (só YouTube) | não |
 
@@ -41,6 +41,16 @@ O episódio da novela é escrito no próprio dia, depois de ler os votos. **As 3
 - Copie a estrutura de `fabrica-serie/exemplos/pensao-solta-pizza-no-teto.json` e `padaria-solta-leve-dois.json`.
 - **Cada uma precisa ser diferente de verdade.** Leia os títulos das últimas 30 histórias soltas do canal e não repita assunto, piada, conta nem formato do gancho. No mesmo dia, varie o personagem principal, os fundos e a música. Vídeos parecidos em massa podem fazer o YouTube limitar o canal.
 - Na padaria, cada uma ensina **uma** ideia de dinheiro, com a conta fechando. Na pensão, uma confusão engraçada que termina bem.
+
+### 1.1 A história das 12:00: modelo "Na minha cidade" (ordem do dono, 15/12/2026)
+Todo dia, nos dois canais, a partir de 17/12/2026 (o de 16/12 já está pronto). **Antes de escrever, leia `MODELO-CIDADE.md` inteiro** e copie a estrutura de `fabrica-serie/exemplos/cidade-divida-bicho.json`.
+- Campos obrigatórios: `"modelo": "cidade"`, `"avulso": true`, `"instagram": true`, `"gancho": "na_minha_cidade"`.
+- Vale o tamanho do `MODELO-CIDADE.md` (22 a 26 cenas, 800 a 1.050 letras), e não os 9 a 13 cenas da seção 3.
+- A regra impossível é nova todo dia. Leia os títulos que já começam com "Na minha cidade" no canal e não repita regra, segredo nem piada. A dívida que vira bicho já foi usada.
+- Escreva primeiro as 5 peças da história; só depois as cenas. Se a conferência falhar e não der para consertar, use uma história solta comum nesse horário: nunca deixe as 12:00 sem vídeo.
+
+### Datas
+Quem manda no dia e na hora é o `agendar.json`, não o nome da pasta: antes de escrever, veja nos `agendar.json` quais horários já estão ocupados. Horário ocupado não ganha outro vídeo.
 
 ### Episódio da novela
 1. Leia `fila/<canal>/*/roteiro.json` dos últimos episódios que têm `"serie": "pensao"` ou `"padaria"` (os outros são do formato antigo): a história continua deles. Nunca contradiga o que já aconteceu (quem já paga, quanto tem no caixa, em que dia estamos).
@@ -108,7 +118,7 @@ Regras da primeira cena:
 
 **Teste das aberturas (todo dia):**
 1. Nos 4 vídeos de cada canal no mesmo dia, use **4 tipos diferentes** de `gancho`.
-2. Na primeira semana (até 20/12/2026), use `na_minha_cidade` em pelo menos 1 vídeo por dia em cada canal (pedido do dono).
+2. O vídeo das 12:00 é sempre `na_minha_cidade` (seção 1.1). Os outros 3 do dia usam outros tipos.
 3. Leia `ganchos` em `radar/votos.json`: média de quanto do vídeo as pessoas assistem (`media_assistiu_pct`) por tipo. Quando um tipo tiver pelo menos 3 vídeos medidos e for o primeiro da lista, use-o em 2 dos 4 vídeos do dia e continue testando os outros nos outros 2. Nunca use o mesmo tipo nos 4.
 4. Se um tipo ficar por último 2 semanas seguidas com pelo menos 3 vídeos, pare de usar por uma semana.
 5. Você também pode inventar um tipo novo (nome curto, sem espaço) em no máximo 1 vídeo por dia por canal. Ele passa a aparecer em `ganchos` e é julgado igual aos outros.
@@ -119,7 +129,7 @@ Copie a estrutura de `fabrica-serie/exemplos/pensao.json` e `fabrica-serie/exemp
 - `serie`, `episodio` (número), `titulo`, `gancho` (seção 2.1), `musica`: `alegre`, `calma` ou `animada`.
 - `placar`: até 3 campos `["NOME", "valor", "cor"]`. Pensão: DIA, HÓSPEDES, PAGANDO. Padaria: DIA, NO CAIXA, DÍVIDA.
 - `textos`: `shorts_titulo` (até 70 letras, conta o conflito e não mente), `descricao` (2 linhas, "Comenta A ou B" e 3 hashtags) e `tags`. Na padaria a descrição precisa dizer "valores ilustrativos, não é recomendação de investimento".
-- `cenas`: 9 a 13 cenas, somando **450 a 700 letras de fala**.
+- `cenas`: 9 a 13 cenas, somando **450 a 700 letras de fala** (a história das 12:00 tem tamanho próprio: seção 1.1).
 - `votacao`: `quem` (personagem), `A` e `B` com `fala` (completa "Letra A: ..."), `carta` (2 linhas curtas) e `icone`. As três falas finais (A, B e "Comenta A ou B!") são criadas sozinhas: não escreva.
 
 Cada cena:

@@ -125,7 +125,7 @@ function pessoas(p, t, filtro = () => true){
     const fig = pega(ELENCO, q.quem, 'personagem')({ t:t + j, pisca:pisca(t, j * .8 + .3), frente:true, ...resto, olhar, boca:v || (fala && pose.boca === 'A' ? 'sorri' : pose.boca) });
     const seg = q.segura ? G(0, 20, .8, 0, objeto(typeof q.segura === 'string' ? { tipo:q.segura } : q.segura, t)) : '';
     const colado = (c.objetos || []).filter(o => o.em === q.quem).map((o, n) => { const a = quando(o, i, p.desde - 1), [ox, oy, os] = o.lugar; return G(ox, oy, os * (t < a ? 0 : eBack(prog(t, a, .25))), Math.sin(t * 3 + n) * 4, objeto(o, t)); }).join('');   // objeto grudado no personagem (cabeca, mao)
-    return G(lerp(x + de, x, k), y + dy * s - (q.anda ? Math.abs(Math.sin(t * 9)) * 14 * s : 0), s, 0, (corpo ? PERNAS(t + j, q.anda, q.calca) : '') + fig + seg + colado);
+    return G(lerp(x + de, x, k), y + dy * s - (q.anda ? Math.abs(Math.sin(t * 9)) * 14 * s : 0), s, 0, (corpo ? PERNAS(t + j, q.anda, q.calca, undefined, q.quem === 'saci') : '') + fig + seg + colado);
   }).join('');
 }
 const objeto = (o, t) => pega(OBJETOS, o.tipo, 'objeto')(o, t);

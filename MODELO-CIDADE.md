@@ -32,7 +32,7 @@ Regras: quem conta é um personagem (`"quem": "teo"` ou `"saci"`), em primeira p
 ## 3. O que muda no roteiro.json
 Vale tudo da seção 3 do `MANUAL-SERIE.md`, mais:
 - No topo: `"modelo": "cidade"`, `"avulso": true`, `"gancho": "na_minha_cidade"`. Sem `votacao` e sem `placar`.
-- **Fundos largos** (a câmera passeia): `cidade`, `cidade_noite`, `deposito`, `porta`, `porta_aberta`. Em `cidade`, a padaria fica em x 10 a 610, casas em -1130 a -50 e 670 a 990, mercadão em 1050 a 1610. Também existe `cozinha_apagada`.
+- **Fundos largos** (a câmera passeia): `cidade`, `cidade_noite`, `deposito`, `porta`, `porta_aberta`. Na pensão, os letreiros mudam sozinhos (PENSÃO DA LURDES e RÁDIO). Em `cidade`, a padaria fica em x 10 a 610, casas em -1130 a -50 e 670 a 990, mercadão em 1050 a 1610. Também existe `cozinha_apagada`.
 - **Corpo inteiro:** `"lugar": [x, tamanho]` em um personagem. Na cidade, tamanho 0.5 a 0.6. `"anda": 110` faz caminhar para a direita (negativo: esquerda).
 - **Objetos no chão:** `"lugar": [x, tamanho]` ou `[x, tamanho, altura do chão]`. Extras: `"fila": 12, "passo": 64`, `"anda"`, `"cresce": [0.3, 1.9]`, `"vira": true` (olha para a esquerda), `"atras": true` (atrás das pessoas), `"mudo": true` (sem som).
 - **Objeto grudado no personagem:** `"em": "teo", "lugar": [10, -590, 0.62]` (cabeça) ou `[162, -150, 0.4]` (mão).
@@ -48,3 +48,7 @@ Ritmo: a câmera muda em toda cena, no máximo 4 segundos por quadro, e no máxi
 - `descricao`: 1 ou 2 linhas e 5 hashtags. Na padaria, a frase "valores ilustrativos, não é recomendação de investimento".
 - Rode `--so-fotos` quando o ambiente deixar e olhe todas as fotos: ninguém cortado, nenhum rosto atrás de legenda ou de "RONC!", nada fora da tela.
 - Pergunte: a regra cabe numa frase? O último exemplo é engraçado? O segredo surpreende? A última fala devolve a pessoa para o começo?
+
+## 5. Ideias para começar (invente outras; nunca repita uma já usada)
+**Padaria (dinheiro):** todo preço fala em voz alta quanto custou · quem compra por impulso fica com a sacola grudada na mão · o dinheiro guardado no colchão encolhe um pouco por noite (inflação) · toda moeda economizada planta uma luzinha na janela · o troco esquecido volta para casa atrás do dono · quem anota os gastos enxerga no escuro.
+**Pensão (folclore e costumes):** toda desculpa esfarrapada vira vento · quem canta desafinado faz chover só na própria cabeça · o último a lavar a louça fica invisível até lavar · toda promessa não cumprida bate na porta à meia-noite, de chinelo · quem mente a idade ganha um bolo do tamanho da verdade · todo mundo espirra quando alguém fala mal dele.
