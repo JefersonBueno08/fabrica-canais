@@ -17,7 +17,7 @@ Os dois canais agora são novelas em desenho animado, com personagens fixos, em 
 
 | Hora | O que é | Vai pro Instagram? |
 |---|---|---|
-| 08:00 | história solta em pé | não |
+| 08:00 | história solta em pé, **feita a partir do radar de virais** (seção 1.2) | não |
 | 12:00 | **história "Na minha cidade"** (história solta no modelo novo, seção 1.1) | sim (`"instagram": true`) |
 | 18:00 | episódio da novela, com votação | sim (sozinho) |
 | 20:00 | história solta em pé; **nas segundas, quartas e sextas é a maratona deitada** (só YouTube) | não |
@@ -74,6 +74,23 @@ Como usar, todo dia:
 1. **Novela:** siga o vencedor e construa o episódio em volta do que o público escreveu. Se algum comentário destaque trouxer uma ideia, pergunta, piada ou personagem que caiba na história, o episódio **tem que usar pelo menos um** (sem citar nome de ninguém), e o gancho pode ser `publico_pediu`. Se vários comentários disserem a mesma coisa, essa é a ideia principal.
 2. **Histórias soltas:** quando houver uma ideia boa nos comentários que não cabe na novela, transforme em uma das histórias soltas do dia. Para o resto, escreva mais parecidas com as 3 primeiras de `ultimos_videos` (mesmo personagem principal, mesmo tipo de confusão ou conta) e evite o jeito das 3 últimas. Nunca copie o mesmo roteiro: repita o que agradou, com assunto novo.
 3. Se o público pedir algo proibido pela seção 2, ignore.
+
+### 1.2 O radar de virais (engenharia reversa, ordem do dono, 15/12/2026)
+`radar/virais.json` é atualizado uma vez por dia. Para cada canal, `virais` traz até 12 vídeos curtos em português que passaram muito do normal do próprio canal nos últimos 14 dias (`vezes_a_media`), com curtidas, comentários e duração. Se `quando` tiver mais de 3 dias ou houver `erro`, siga sem ele e avise no relatório.
+
+**Todo dia, em cada canal, a história das 08:00 nasce do radar:**
+1. Escolha 1 viral que combine com os nossos personagens. Dê preferência a muitas `vezes_a_media` **e** muitos comentários. Não use o mesmo `id` duas vezes (veja `inspirado` nos roteiros anteriores).
+2. Escreva para você, em uma linha cada: **o que prende** no título, **qual emoção** ele mexe (os `comentarios_top` mostram), **qual a estrutura** (pergunta impossível, regra estranha, contagem, confusão de família, virada) e **a duração**.
+3. Conte uma história **nossa** com essa estrutura: outro assunto, outros fatos, outra piada, nossos personagens. **Nunca** copie título, frase, história ou personagem, e não cite o vídeo. Teste: se alguém assistir aos dois, pode achar o ritmo parecido, nunca a história.
+4. Ponha no topo do roteiro `"inspirado": "<id do viral>"`. Ele aparece em `ultimos_videos` de `radar/votos.json`: estruturas que foram bem voltam com assunto novo, as que foram mal não.
+5. O resto do manual continua valendo. Ignore virais de terror, violência, religião, política, remédio, golpe ou ataque a alguém.
+
+O que o radar já mostrou em 15/12/2026: "Na minha cidade / Nessa cidade + regra estranha" está entre os formatos mais fortes do momento, com vários vídeos acima de 250 mil views. Capriche no das 12:00.
+
+**Nico: assunto do dia (dinheiro, economia e governo).** A história das 08:00 da padaria explica, com humor, uma coisa que mexe no bolso: juros (Selic), inflação, salário mínimo, imposto, 13º, dólar, INSS, conta de luz, orçamento. Use `economia` do mesmo arquivo: `numeros` são do Banco Central e `noticias` da Agência Brasil.
+- Todo número oficial falado ou escrito vem de `numeros` ou da página da notícia, se você conseguir abrir o `link`. Diga a data na `descricao` e a fonte ("Fonte: Banco Central, 11/2026"). Só com a manchete, não complete o que falta: explique a ideia sem número.
+- Explique o que muda **na padaria** ("a farinha subiu, e o pão?"). Uma ideia por vídeo, sem palavra difícil.
+- Sem lado político: nunca elogie nem critique governo, partido ou pessoa. Nunca indique investimento nem prometa ganho. A frase obrigatória da descrição continua.
 
 ## 2. A história
 Cada episódio tem 35 a 50 segundos e precisa destas cinco partes:

@@ -37,6 +37,9 @@ jobs:
       - name: Contar os votos A/B do último episódio de cada série
         continue-on-error: true
         run: node fabrica-comum/votos.mjs
+      - name: Procurar os virais do dia nos dois nichos (1 vez por dia)
+        continue-on-error: true
+        run: node fabrica-comum/radar-virais.mjs
       - name: Listar o que já está no nosso YouTube
         run: node fabrica-comum/listar-yt.mjs
       - name: Guardar
