@@ -27,7 +27,7 @@ $pct = fn($a, $b) => $b > 0 ? number_format(100 * $a / $b, 1, ',', '.') . '%' : 
 $estado = is_file(__DIR__ . '/data/estado.json') ? json_decode(file_get_contents(__DIR__ . '/data/estado.json'), true) : null;
 // dois canais no mesmo painel: ?canal=lendas (padrão) ou ?canal=nico
 $CANAIS = [
-  'lendas' => ['nome' => 'Lendas do Brasil', 'h1' => 'LENDAS <em>DO BRASIL</em>', 'yt' => 'https://www.youtube.com/@lendasdobrasilanoite', 'tt' => 'https://www.tiktok.com/@lendas.do.brasill', 'tag' => 'LENDAS', 'cor' => '#e0392b', 'horario' => 'Meta: 4 vídeos por dia, todos os dias (8h, 12h, 18h novela com votação, 20h). Seg, qua e sex às 20h: maratona deitada no YouTube', 'tema' => 'formato'],
+  'lendas' => ['nome' => 'Lendas do Brasil', 'h1' => 'LENDAS <em>DO BRASIL</em>', 'yt' => 'https://www.youtube.com/@lendasdobrasilanoite', 'tt' => 'https://www.tiktok.com/@lendas.do.brasill', 'tag' => 'LENDAS', 'cor' => '#e0392b', 'horario' => 'Meta: 4 vídeos por dia, todos os dias (8h, 12h, 18h novela com votação, 20h O Novo Léo com votação). Domingo às 10h: maratona deitada no YouTube', 'tema' => 'formato'],
   'nico' => ['nome' => 'Grana com Nico', 'h1' => 'GRANA <em>COM NICO</em>', 'yt' => 'https://www.youtube.com/@GranacomNico', 'tt' => 'https://www.tiktok.com/@grana.com.nico', 'tag' => 'NICO', 'cor' => '#f5c518', 'horario' => 'Meta: 4 vídeos por dia, todos os dias (8h, 12h, 18h novela com votação, 20h). Seg, qua e sex às 20h: maratona deitada no YouTube', 'tema' => 'formato'],
 ];
 $cn = isset($CANAIS[$_GET['canal'] ?? '']) ? $_GET['canal'] : 'lendas';
@@ -152,7 +152,7 @@ $grade = function ($dt) use ($dias, $h, $selo, $capa, $abertura) {
   foreach ($dias as $d) if (($d['data'] ?? '') === $dt) $l[$d['hora'] ?? ''] = $d;
   ksort($l); $o = '<ol class="slots">';
   foreach ($l as $hr => $d) {
-    $tipo = $d ? (($d['tipo'] ?? '') === 'longo' ? 'Maratona deitada' : (empty($d['avulso']) && !empty($d['novela']) ? 'Novela com votação' : 'História solta')) : ($hr === '18:00' ? 'Novela com votação' : 'História solta');
+    $tipo = $d ? (($d['tipo'] ?? '') === 'longo' ? 'Maratona deitada' : (str_contains($d['pasta'] ?? '', '-leo-ep') ? 'O Novo Léo, com votação' : (empty($d['avulso']) && !empty($d['novela']) ? 'Novela com votação' : 'História solta'))) : ($hr === '18:00' ? 'Novela com votação' : 'História solta');
     $o .= '<li class="slot"' . ($d ? ' data-quando="' . $h($dt . 'T' . $hr . ':00-03:00') . '"' : '') . '><div class="horario"><b>' . $h(str_replace(':00', 'h', $hr)) . '</b><span>' . $tipo . '</span></div>';
     $o .= $d ? $capa($d) . '<h4>' . $h($d['lenda'] ?? '') . '</h4>' . (!empty($d['abertura']) ? '<p class="ap">Abertura: ' . $h($abertura($d['abertura'])) . '</p>' : '') . '<div class="selos">' . $selo($d, 'youtube') . $selo($d, 'tiktok') . $selo($d, 'instagram') . '</div>'
       : '<p class="ap">' . ($hr === '18:00' ? 'O episódio é escrito às 4h30 do próprio dia, depois de contar os votos.' : 'Ainda não foi criado. O roteiro é escrito às 4h30 da manhã.') . '</p>';
@@ -346,6 +346,9 @@ input,select,textarea{width:100%;background:var(--noite);color:var(--texto);bord
 <!-- VOTOS -->
 <section class="aba" id="aba-publico" aria-labelledby="t-publico">
   <div class="cab"><div><h2 id="t-publico">O que o público decidiu</h2><p class="sub">Votos A ou B somados do YouTube e do Instagram, um por pessoa. O próximo episódio segue quem ganha.<?= !empty($V['quando']) ? ' Contado em ' . $h(date('d/m \à\s H:i', strtotime($V['quando']))) . '.' : '' ?></p></div></div>
+  <?php $L = $V['leo'] ?? null; $K = $L['cofre'] ?? null; if ($K): $din = fn($x) => 'R$ ' . number_format((float)$x, fmod((float)$x, 1) ? 2 : 0, ',', '.'); $soma = fn($k) => array_sum(array_column($K['episodios'] ?? [], $k)); ?>
+  <div class="cartao"><h3>Cofre do Léo: <?= $h($din($K['total'] ?? 0)) ?></h3><p class="ap"><?= $n($soma('curtidas')) ?> curtidas (R$ 1 cada), <?= $n($soma('comentarios')) ?> comentários (R$ 0,50 cada) e <?= $n($K['seguidores_novos'] ?? 0) ?> seguidores novos (R$ 2 cada), no YouTube do Lendas e no Instagram. É dinheiro de desenho.</p><?= isset($L['A']) ? '<h3>Votação do episódio ' . (int)$L['episodio'] . ' do Léo</h3>' . $duelo($L) : '<div class="vazio">A estreia é em 17/12 às 20h. A contagem começa depois dela.</div>' ?></div>
+  <?php endif; ?>
   <?php if (!isset($V['A'])): ?><div class="vazio">Os votos aparecem aqui depois da primeira contagem.</div><?php else: ?>
   <div class="cartao"><h3>Episódio <?= (int)$V['episodio'] ?> · votação mais recente</h3><?= $duelo($V, true) ?>
     <p class="ap" style="margin-bottom:0"><?php $p = []; foreach (['youtube' => 'YouTube', 'instagram' => 'Instagram'] as $r => $rn) if (isset($V[$r])) $p[] = $rn . ': ' . (int)($V[$r]['A'] ?? 0) . ' na A, ' . (int)($V[$r]['B'] ?? 0) . ' na B (' . $n($V[$r]['comentarios'] ?? 0) . ' comentários)'; echo $h(implode(' · ', $p)); ?><?= $p ? '. ' : '' ?>O TikTok não deixa ler os comentários.</p></div>

@@ -8,6 +8,7 @@ Os dois canais agora são novelas em desenho animado, com personagens fixos, em 
 | Canal | Pasta da fila | Série | `serie` |
 |---|---|---|---|
 | Lendas do Brasil | `fila/lendas/` | A Pensão da Dona Lurdes | `pensao` |
+| Lendas do Brasil, às 20:00 | `fila/lendas/` | O Novo Léo (30 dias, seção 1.3) | `leo` |
 | Grana com Nico | `fila/nico/` | Padaria da Cida | `padaria` |
 
 ## 1. O que fazer todo dia
@@ -20,19 +21,22 @@ Os dois canais agora são novelas em desenho animado, com personagens fixos, em 
 | 08:00 | história solta em pé, **feita a partir do radar de virais** (seção 1.2) | não |
 | 12:00 | **história "Na minha cidade"** (história solta no modelo novo, seção 1.1) | sim (`"instagram": true`) |
 | 18:00 | episódio da novela, com votação | sim (sozinho) |
-| 20:00 | história solta em pé; **nas segundas, quartas e sextas é a maratona deitada** (só YouTube) | não |
+| 20:00 no Lendas | **O Novo Léo**, todo dia de 17/12/2026 a 15/01/2027, com votação (seção 1.3) | sim (sozinho) |
+| 20:00 no Nico | história solta em pé; **nas segundas, quartas e sextas é a maratona deitada** (só YouTube) | não |
+| 10:00 de domingo, só no Lendas | maratona deitada (só YouTube) | não |
 
 Todos os em pé vão pro TikTok do canal.
 
-### Maratona (segunda, quarta e sexta, 20:00)
+### Maratona (Nico: segunda, quarta e sexta, 20:00. Lendas: domingo, 10:00)
+No Lendas, a de 16/12/2026 às 20:00 ainda sai; a partir de 17/12 é só no domingo às 10:00, em ordem do dono, e junta só episódios da pensão.
 Os vídeos longos feitos do zero quase não tiveram views, então o vídeo deitado é a novela juntada (ordem do dono, 14/12/2026). Não tem voz nova nem desenho novo: o sistema junta os episódios que já saíram.
-- Escreva um dia antes, junto com as histórias soltas: `fila/<canal>/<AAAA-MM-DD>-<serie>-maratona/roteiro.json` e `agendar.json` com `{ "longo": "AAAA-MM-DDT20:00:00-03:00" }`.
+- Escreva um dia antes, junto com as histórias soltas: `fila/<canal>/<AAAA-MM-DD>-<serie>-maratona/roteiro.json` e `agendar.json` com `{ "longo": "AAAA-MM-DDT20:00:00-03:00" }` (no Lendas, `T10:00:00-03:00`).
 - `roteiro.json`: `{ "serie": "pensao", "formatos": ["16x9"], "titulo": "...", "maratona": ["2026-12-12-pensao-ep1", "2026-12-14-pensao-ep2"], "textos": { "youtube_titulo": "...", "descricao": "...", "tags": [...] } }`.
 - `maratona`: os nomes das pastas dos episódios da temporada atual que saem **até o dia anterior**, em ordem (2 a 10). Se a temporada tiver menos de 3, use os últimos 7 episódios da série.
 - `youtube_titulo`: até 70 letras, promete a história inteira ("A Pensão da Dona Lurdes: a semana inteira de uma vez 🏠"). `descricao`: 2 a 3 linhas, convida a ver o episódio de hoje às 18h e a votar nos comentários. Na padaria, a frase "valores ilustrativos, não é recomendação de investimento". 
-- Nesses dias não tem história solta às 20:00.
+- No Nico, nesses dias não tem história solta às 20:00.
 
-O episódio da novela é escrito no próprio dia, depois de ler os votos. **As 3 histórias soltas são escritas um dia antes** (hoje você escreve as de amanhã); se as de hoje não existirem, escreva também as que ainda têm mais de 3 horas pela frente.
+O episódio da novela é escrito no próprio dia, depois de ler os votos. O do Léo também. **As histórias soltas (08:00 e 12:00; no Nico, também a das 20:00) são escritas um dia antes** (hoje você escreve as de amanhã); se as de hoje não existirem, escreva também as que ainda têm mais de 3 horas pela frente.
 
 ### Histórias soltas
 - Pasta: `fila/<canal>/<AAAA-MM-DD>-<serie>-solta-<HH>h-<assunto>/` com `roteiro.json` e `agendar.json` (`{ "shorts": "AAAA-MM-DDT08:00:00-03:00" }`, trocando a hora).
@@ -92,6 +96,43 @@ O que o radar já mostrou em 15/12/2026: "Na minha cidade / Nessa cidade + regra
 - Explique o que muda **na padaria** ("a farinha subiu, e o pão?"). Uma ideia por vídeo, sem palavra difícil.
 - Sem lado político: nunca elogie nem critique governo, partido ou pessoa. Nunca indique investimento nem prometa ganho. A frase obrigatória da descrição continua.
 
+### 1.3 O Novo Léo (ordem do dono, 15/12/2026)
+Série de **30 episódios** do canal Lendas, um por dia às **20:00**, de 17/12/2026 a 15/01/2027. O Léo é sujo, atrapalhado e de bom coração, e tem 30 dias para chamar a Clara, a florista, para o baile. O público ajuda: **curtida R$ 1, comentário R$ 0,50, seguidor novo R$ 2**. O episódio 1 já está pronto (`fila/lendas/2026-12-17-leo-ep1`, cópia em `fabrica-serie/exemplos/leo-ep1.json`): leia antes de escrever e copie a estrutura.
+
+**Todo dia, a partir de 18/12:** escreva o episódio de HOJE em `fila/lendas/<AAAA-MM-DD>-leo-ep<N>/`, com `agendar.json` `{ "shorts": "AAAA-MM-DDT20:00:00-03:00" }`, depois da contagem nova. `N` é o último episódio mais 1. Se um dia falhar, não pule número. Depois do 30 a série acaba: as 20:00 voltam a ser história solta e o relatório avisa o dono.
+
+**O dinheiro vem de `radar/votos.json`, em `leo.cofre`.** Nunca invente nem arredonde para cima. No topo do roteiro:
+`"cofre": { "total_contado": X, "entrou": E, "gastou": G, "sobrou": S }`
+- `X` = `leo.cofre.total`. `E` = `X` menos o `total_contado` do episódio anterior. `S` = `sobrou` anterior + `E` - `G`. `S` nunca é negativo: o Léo não compra o que não pode pagar.
+- Escolha o preço depois de ver o dinheiro: a compra do dia custa de metade a tudo o que ele tem. Se entrou pouco, a compra é pequena e engraçada (meio sabonete, um pente sem dentes). Se entrou zero, ele tenta de graça e dá errado.
+- Se `leo.cofre.erro` existir, use o total que estiver lá e avise no relatório.
+- Confira com `node fabrica-serie/leo-regras.mjs fila/lendas/<pasta>`. A produção barra se a conta não fechar.
+
+**Cada episódio tem, nesta ordem** (15 a 18 cenas, 600 a 750 letras, 40 a 50 segundos, `"modelo": "cidade"`):
+1. Gancho com o susto ou a vergonha do dia (seção 2.1; quem nunca viu entende).
+2. Quanto entrou, em número grande, falado para quem ajudou ("Vocês juntaram oitenta reais!").
+3. A compra ou atitude que ganhou a votação (`leo.vencedor`). Sem vencedor, escolha a mais divertida e não diga que votaram.
+4. O que dá errado de um jeito que ninguém previu. Uma piada de personagem.
+5. Um passo pequeno com a Clara: um olhar, uma frase, um mal-entendido.
+6. Problema novo e votação A ou B, com duas saídas que cabem no bolso dele. Use uma ideia de `leo.comentarios_destaque` sempre que couber.
+
+Uma vez por episódio, e só uma, lembre quanto vale cada ajuda, em uma frase e de jeito diferente. Nunca implore, nunca prometa prêmio, nunca peça dinheiro de verdade.
+
+| Dias | Fase | O visual no fim da fase | Como a fase termina |
+|---|---|---|---|
+| 1 a 7 | banho e cabelo | `sujo:false`, `cabelo:"cortado"`, `mosca:false` | a Clara passa por ele e não o reconhece |
+| 8 a 15 | roupa e perfume | `roupa:"camiseta"` | a primeira conversa de verdade dos dois |
+| 16 a 23 | coragem e emprego | continua | ele consegue um trabalho e ajuda a Clara em um aperto |
+| 24 a 30 | o grande encontro | `roupa:"social"` | o baile |
+
+- No topo, `"leo": { "sujo", "cabelo", "roupa", "mosca" }` é o visual do dia e **só melhora** (um acidente engraçado pode sujar dentro de um episódio, com `visual` no personagem daquela cena). Ele muda quando a compra acontece, não antes.
+- Placar: `DIA` `"N/30"`, `COFRE` e `BAILE EM`. O cofre começa com o que sobrou ontem mais o que entrou e, na compra, cai para `sobrou`.
+- **Segredo que só o público sabe:** a Clara guardou a flor murcha no dia 1. Dê uma pista pequena por semana e só revele no dia 30: ela gostava dele desde o começo, pelo jeito dele (gastou tudo no remédio da mãe). A moral é essa: o banho ajudou, o coração conquistou. Nunca diga que dinheiro ou roupa compra amor, nunca trate a Clara como prêmio (ela escolhe) e nunca humilhe o Léo por ser pobre.
+- No dia 30 a votação é sobre o que vem depois ("Letra A: o casamento"; "Letra B: a próxima pessoa para ajudar").
+- Os outros personagens são os da pensão, mas nada do que acontece aqui muda a novela das 18:00.
+- A descrição sempre traz: "O dinheiro do Léo é de mentirinha e só existe no desenho."
+- Elenco extra: `leo`, `clara`. Objetos extras: `flor` (`"murcha": true`), `sabonete`, `perfume`.
+
 ## 2. A história
 Cada episódio tem 35 a 50 segundos e precisa destas cinco partes:
 1. **Gancho (primeira fala):** segue a seção 2.1. Quem nunca viu a série entende. Nada de "no episódio anterior".
@@ -100,7 +141,7 @@ Cada episódio tem 35 a 50 segundos e precisa destas cinco partes:
 4. **Emoção ou consequência:** alguém ajuda alguém, ou a conta chega.
 5. **Problema novo + votação A ou B**, com duas saídas realmente diferentes e defensáveis.
 
-Cada temporada dura 7 episódios (o `DIA 1/7` do placar). O 7º resolve a pergunta da temporada e já abre a próxima com outro objetivo. A temporada seguinte recomeça em `1/7`, mas `episodio` continua subindo.
+Na pensão e na padaria, cada temporada dura 7 episódios (o `DIA 1/7` do placar). O 7º resolve a pergunta da temporada e já abre a próxima com outro objetivo. A temporada seguinte recomeça em `1/7`, mas `episodio` continua subindo.
 
 **Proibido:** terror, morte, sangue, tom sombrio, absurdo sem motivo, humilhar personagem, política, religião, marcas, pessoas reais e personagens de terceiros. Gente comum com problema de verdade, para o público querer ajudar.
 

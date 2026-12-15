@@ -644,5 +644,17 @@
    ],
    "icone": "perfume"
   }
+ },
+ "cofre": {
+  "total_contado": 0,
+  "entrou": 0,
+  "gastou": 0,
+  "sobrou": 0
+ },
+ "leo": {
+  "sujo": true,
+  "cabelo": "ninho",
+  "roupa": "trapo",
+  "mosca": true
  }
 }

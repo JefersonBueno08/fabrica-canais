@@ -5,6 +5,9 @@ import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert";
 import { fileURLToPath } from "node:url";
+// cofre da série "O Novo Léo": quanto o público juntou desde a estreia (dinheiro de mentirinha, só existe no desenho)
+const VALE = { curtida: 1, comentario: 0.5, seguidor: 2 };
+export const totalCofre = (eps, seguidores) => Object.values(eps).reduce((s, e) => s + e.curtidas * VALE.curtida + e.comentarios * VALE.comentario, 0) + Math.max(0, seguidores) * VALE.seguidor;
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 // "A" sozinho, "letra b", "opção A", "voto b" ou começo com a letra MAIÚSCULA seguida de pontuação/emoji. "A padaria é linda" não é voto.
 export function voto(txt) {
@@ -21,6 +24,7 @@ if (process.argv.includes("--teste")) {
   for (const [t, v] of [["A", "A"], ["b", "B"], ["B!!! 🐺", "B"], ["𝐀𝐚", "A"], ["Acho q b", "B"], ["B claro kakaka", "B"], ["acho que a padaria fecha", null], ["letra a com certeza", "A"], ["Voto na B", "B"], ["A, porque a verdade vale mais", "A"], ["A padaria é linda", null], ["a vó merece", null], ["bom demais", null], ["letra bonita", null], ["", null]]) assert.equal(voto(t), v, t);
   assert.equal(limpa("oi @fulano.1 olha https://x.com/a  isso"), "oi @... olha isso");
   assert.equal(nota({ views_youtube: 1000, assistiu_pct: 60, curtidas_instagram: 10 }), 800); assert.equal(nota({ views_youtube: 100 }), 50);
+  assert.equal(totalCofre({ 1: { curtidas: 10, comentarios: 5 }, 2: { curtidas: 1, comentarios: 0 } }, 3), 19.5); assert.equal(totalCofre({}, -4), 0);
   console.log("contagem de votos ok"); process.exit(0);
 }
 const lerJ = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return d; } };
@@ -36,19 +40,39 @@ async function igPost(link) {   // curtidas, nº de comentários e os comentári
   for (let i = 0; u && i < 10; i++) { const j = await igGet(u); c.push(...j.data); u = j.paging?.next; }
   return { curtidas: m.like_count ?? 0, comentarios: m.comments_count ?? 0, c };
 }
+// soma as curtidas e os comentários de todos os episódios e os seguidores novos (YouTube das Lendas + Instagram). O que falhar fica com o número da contagem anterior.
+async function cofre(eps, base) {
+  const a = antes.leo?.cofre || {}, c = base.cofre = { vale: VALE, desde: a.desde || {}, agora: { ...a.agora }, episodios: { ...a.episodios } }, erros = [];
+  try {
+    const env = lerEnv("fabrica-terror"), tk = (await (await fetch("https://oauth2.googleapis.com/token", { method: "POST", body: new URLSearchParams({ client_id: env.YT_CLIENT_ID, client_secret: env.YT_CLIENT_SECRET, refresh_token: env.YT_REFRESH_TOKEN, grant_type: "refresh_token" }) })).json()).access_token;
+    const yt = async (u) => { const r = await fetch("https://www.googleapis.com/youtube/v3/" + u, { headers: { authorization: `Bearer ${tk}` } }); if (!r.ok) throw new Error("YouTube HTTP " + r.status); return (await r.json()).items; };
+    c.agora.youtube = +(await yt("channels?part=statistics&mine=true"))[0].statistics.subscriberCount;   // shortcut: acima de 1.000 inscritos o YouTube arredonda (1.230), trocar pelo Analytics se incomodar
+    if (eps.length) for (const v of await yt(`videos?part=statistics&id=${eps.map((e) => e.y.id)}`)) { const n = eps.find((e) => e.y.id === v.id).r.episodio; c.episodios[n] = { ...c.episodios[n], yc: +v.statistics.likeCount || 0, yk: +v.statistics.commentCount || 0 }; }
+  } catch (e) { erros.push(String(e.message).slice(0, 80)); }
+  try {
+    c.agora.instagram = (await igGet(`/${IG.IG_USER_ID}?fields=followers_count`)).followers_count;
+    igMidias ??= (await igGet(`/${IG.IG_USER_ID}/media?fields=id,permalink,like_count,comments_count&limit=80`)).data;   // episódio que já saiu dos 80 últimos mantém o último número
+    for (const e of eps) { const m = igMidias.find((x) => e.ig && x.permalink?.replace(/\/$/, "") === e.ig.replace(/\/$/, "")); if (m) c.episodios[e.r.episodio] = { ...c.episodios[e.r.episodio], ic: m.like_count ?? 0, ik: m.comments_count ?? 0 }; }
+  } catch (e) { erros.push(String(e.message).slice(0, 80)); }
+  for (const rede of ["youtube", "instagram"]) if (c.agora[rede] != null && (!eps.length || c.desde[rede] == null)) c.desde[rede] = c.agora[rede];   // até a estreia, o ponto de partida acompanha o canal
+  for (const x of Object.values(c.episodios)) { x.curtidas = (x.yc || 0) + (x.ic || 0); x.comentarios = (x.yk || 0) + (x.ik || 0); }
+  c.seguidores_novos = ["youtube", "instagram"].reduce((s, r) => s + Math.max(0, (c.agora[r] ?? 0) - (c.desde[r] ?? 0)), 0);
+  c.total = Math.max(a.total || 0, totalCofre(c.episodios, c.seguidores_novos));   // curtida desfeita não tira dinheiro do Léo
+  if (erros.length) c.erro = erros.join(" | ");
+}
 const antes = lerJ(path.join(RAIZ, "radar/votos.json"), {});
 const saida = { quando: new Date().toISOString() };
-for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico"]]) {
-  const todos = fs.readdirSync(path.join(RAIZ, "fila", canal)).map((id) => { const d = path.join(RAIZ, "fila", canal, id), r = lerJ(path.join(d, "roteiro.json")), y = lerJ(path.join(d, "feito.json"))?.publicado?.youtube_shorts; return ["pensao", "padaria"].includes(r?.serie) && y?.id ? { r, y, ig: lerJ(path.join(d, "redes.json"), {})?.instagram?.link } : null; })
+for (const [canal, fab, pastaFila, serie] of [["lendas", "fabrica-terror", "lendas", "pensao"], ["nico", "fabrica-nico", "nico", "padaria"], ["leo", "fabrica-terror", "lendas", "leo"]]) {
+  const todos = fs.readdirSync(path.join(RAIZ, "fila", pastaFila)).map((id) => { const d = path.join(RAIZ, "fila", pastaFila, id), r = lerJ(path.join(d, "roteiro.json")), y = lerJ(path.join(d, "feito.json"))?.publicado?.youtube_shorts; return r?.serie === serie && y?.id ? { r, y, ig: lerJ(path.join(d, "redes.json"), {})?.instagram?.link } : null; })
     .filter((e) => e && new Date(e.y.agendado || e.y.quando) < new Date()).sort((a, b) => new Date(a.y.agendado || a.y.quando) - new Date(b.y.agendado || b.y.quando));
-  const eps = todos.filter((e) => !e.r.avulso), u = eps.at(-1); if (!u) { saida[canal] = { erro: "nenhum episódio da série publicado ainda" }; continue; }
+  const eps = todos.filter((e) => !e.r.avulso), u = eps.at(-1); if (!u) { saida[canal] = { erro: "nenhum episódio da série publicado ainda" }; if (canal === "leo") await cofre([], saida.leo); continue; }
   const base = saida[canal] = { episodio: u.r.episodio, A: 0, B: 0, opcaoA: u.r.votacao.A.fala, opcaoB: u.r.votacao.B.fala };
   const por = new Map(), destaque = [];   // um voto por pessoa em cada rede; vale o mais recente
   const env = lerEnv(fab); let tk;
   try {
     tk = (await (await fetch("https://oauth2.googleapis.com/token", { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" }, body: new URLSearchParams({ client_id: env.YT_CLIENT_ID, client_secret: env.YT_CLIENT_SECRET, refresh_token: env.YT_REFRESH_TOKEN, grant_type: "refresh_token" }) })).json()).access_token;
     // cada episódio publicado entra na playlist da série; falhar aqui não pode estragar a contagem
-    try {
+    if (PLAYLIST[canal]) try {
       const H = { authorization: `Bearer ${tk}`, "content-type": "application/json" }, P = "https://www.googleapis.com/youtube/v3/playlistItems?part=", tem = new Set(); let pg = "";
       do { const r = await fetch(`${P}contentDetails&maxResults=50&playlistId=${PLAYLIST[canal]}${pg}`, { headers: H }), j = await r.json(); if (!r.ok) throw new Error("HTTP " + r.status); for (const i of j.items) tem.add(i.contentDetails.videoId); pg = j.nextPageToken ? "&pageToken=" + j.nextPageToken : ""; } while (pg);
       for (const e of eps) if (!tem.has(e.y.id)) { const r = await fetch(P + "snippet", { method: "POST", headers: H, body: JSON.stringify({ snippet: { playlistId: PLAYLIST[canal], resourceId: { kind: "youtube#video", videoId: e.y.id } } }) }); if (!r.ok) throw new Error("HTTP " + r.status); }
@@ -84,5 +108,6 @@ for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico
     const g = {}; for (const v of base.ultimos_videos) if (v.gancho && v.assistiu_pct != null) (g[v.gancho] ||= []).push(v);
     base.ganchos = Object.entries(g).map(([gancho, l]) => ({ gancho, videos: l.length, media_assistiu_pct: Math.round(l.reduce((s, v) => s + v.assistiu_pct, 0) / l.length), media_views: Math.round(l.reduce((s, v) => s + v.views_youtube, 0) / l.length) })).sort((a, b) => b.media_assistiu_pct - a.media_assistiu_pct);
   } catch (e) { base.erro_desempenho = String(e.message).slice(0, 150); }
+  if (canal === "leo") await cofre(eps, base);
 }
 fs.mkdirSync(path.join(RAIZ, "radar"), { recursive: true }); fs.writeFileSync(path.join(RAIZ, "radar/votos.json"), JSON.stringify(saida, null, 1)); console.log(JSON.stringify(saida, null, 1));

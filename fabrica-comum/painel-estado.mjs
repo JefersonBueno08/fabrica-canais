@@ -52,7 +52,7 @@ for (const canal of ["lendas", "nico"]) {
       const longo = (rot.formatos || []).includes("16x9") && !(rot.formatos || []).includes("9x16");
       const quando = ag.longo || ag.shorts || feito?.quando || null;
       const dh = quando ? dataHora(quando) : { data: id.slice(0, 10), hora: "—" };
-      const video = Object.values(feito?.publicado || {}).find((v) => v && v.link), novela = ["pensao", "padaria"].includes(rot.serie);
+      const video = Object.values(feito?.publicado || {}).find((v) => v && v.link), novela = ["pensao", "padaria", "leo"].includes(rot.serie);
       const ytAg = Object.values(feito?.publicado || {}).map((v) => v?.agendado).find(Boolean);
       let situacao = "na fila de produção";
       if (feito) situacao = ytAg && new Date(ytAg) > agora ? "agendado" : "publicado";
@@ -72,7 +72,7 @@ for (const canal of ["lendas", "nico"]) {
     }
   }
   dias.sort((a, b) => (a.data + a.hora).localeCompare(b.data + b.hora));
-  canais[canal] = { dias, votos: { quando: votos.quando, ...votos[canal] }, metricas: { atualizado: new Date().toISOString(), youtube: yt, instagram: ig }, relatorio: lerJ(path.join(RAIZ, canal === "nico" ? "fabrica-nico" : "fabrica-terror", "relatorio-semanal.json")) };
+  canais[canal] = { dias, votos: { quando: votos.quando, ...votos[canal], ...(canal === "lendas" ? { leo: votos.leo } : {}) }, metricas: { atualizado: new Date().toISOString(), youtube: yt, instagram: ig }, relatorio: lerJ(path.join(RAIZ, canal === "nico" ? "fabrica-nico" : "fabrica-terror", "relatorio-semanal.json")) };
 }
 // Aba "Radar viral": vídeos mais rápidos do E Se? e dos canais de referência + a engenharia reversa escrita (radar/analise-referencias.json)
 const eseo = lerJ(path.join(RAIZ, "radar/eseo.json"), {}), refs = lerJ(path.join(RAIZ, "radar/refs.json"), {});

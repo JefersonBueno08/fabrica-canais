@@ -47,7 +47,7 @@ for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico
   if (temIG && TESTE) await api(`${GRAPH}/${env.IG_USER_ID}?fields=username`, { headers: { authorization: `Bearer ${env.IG_TOKEN}` } }).then((j) => console.log("  Instagram ok:", j.username), (e) => { falhas++; console.log("  Instagram ERRO", e.message); });
   for (const id of fs.readdirSync(path.join(RAIZ, "fila", canal))) {
     const d = path.join(RAIZ, "fila", canal, id), rot = lerJ(path.join(d, "roteiro.json")), yt = lerJ(path.join(d, "feito.json"))?.publicado?.youtube_shorts;
-    if (!["pensao", "padaria"].includes(rot?.serie) || !yt?.id) continue;
+    if (!["pensao", "padaria", "leo"].includes(rot?.serie) || !yt?.id) continue;
     if (lerJ(path.join(d, "agendar.json"))?.revisao) continue;   // esperando a aprovação do dono
     const quando = new Date(yt.agendado || yt.quando), idade = Date.now() - quando;
     const regF = path.join(d, "redes.json"), reg = lerJ(regF, {}), marcar = (rede, v) => { reg[rede] = v; fs.writeFileSync(regF, JSON.stringify(reg, null, 1)); };

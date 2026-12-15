@@ -6,6 +6,7 @@ import path from "node:path";
 import { spawn, spawnSync } from "node:child_process";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import puppeteer from "puppeteer-core";
+import { regrasLeo } from "./leo-regras.mjs";
 import { CHROME, CHROME_ARGS, RAIZ } from "../ambiente.mjs";
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url)), pasta = path.resolve(process.argv[2]), SO_FOTOS = process.argv.includes("--so-fotos");
@@ -59,6 +60,7 @@ if (letras < 380 || letras > MAX.letras) faltam.push(`falas somando de 380 a ${M
 if (rot.avulso ? rot.votacao : !rot.votacao?.A?.fala || !rot.votacao?.B?.fala || !rot.votacao?.quem) faltam.push(rot.avulso ? "história solta não tem votacao" : "votacao com quem, A e B");
 for (const k of ["shorts_titulo", "descricao", "tags"]) if (!rot.textos?.[k]?.length) faltam.push("textos." + k);
 if (rot.serie === "padaria" && !/não é recomendação|nao e recomendacao/i.test(rot.textos?.descricao || "")) faltam.push('a descrição da padaria precisa dizer "valores ilustrativos, não é recomendação de investimento"');
+if (rot.serie === "leo") faltam.push(...regrasLeo(rot));
 if (faltam.length) { console.error("ROTEIRO REPROVADO:\n- " + faltam.join("\n- ")); process.exit(1); }
 
 let nav;

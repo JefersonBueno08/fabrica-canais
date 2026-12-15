@@ -1,0 +1,660 @@
+{
+ "serie": "leo",
+ "modelo": "cidade",
+ "episodio": 1,
+ "instagram": true,
+ "gancho": "fedor",
+ "titulo": "O Novo Léo: dia 1",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "1/30"
+  ],
+  [
+   "COFRE",
+   "R$ 0",
+   "vermelho"
+  ],
+  [
+   "BAILE EM",
+   "30 dias"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Ele tem 30 dias pra conquistar a Clara. E FEDE 🤢🌷",
+  "descricao": "O Léo tem 30 dias, zero reais e muitas moscas. O que ele faz primeiro? Comenta A ou B.\nO dinheiro do Léo é de mentirinha e só existe no desenho.\n#desenhoanimado #novelaanimada #historiasanimadas",
+  "tags": [
+   "desenho animado",
+   "novela animada",
+   "história animada",
+   "o novo léo",
+   "vocês decidem",
+   "comédia"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "O Léo fede tanto que até a flor murchou!",
+   "destaque": [
+    "fede",
+    "murchou"
+   ],
+   "fundo": "cidade",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "flor",
+     "em": "leo",
+     "lugar": [
+      160,
+      -120,
+      0.7
+     ],
+     "mudo": true
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "murchou",
+     "personagens": [
+      {
+       "quem": "leo",
+       "pose": "susto",
+       "lugar": [
+        540,
+        0.6
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "flor",
+       "em": "leo",
+       "lugar": [
+        160,
+        -120,
+        0.7
+       ],
+       "mudo": true,
+       "murcha": true
+      }
+     ],
+     "tranco": true,
+     "camera": "rosto"
+    }
+   ]
+  },
+  {
+   "fala": "E ele ama a moça mais linda da cidade.",
+   "destaque": [
+    "ama",
+    "linda"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": [
+     1330,
+     1010,
+     0.95
+    ],
+    "para": "rosto",
+    "quem": "clara",
+    "quando": "linda"
+   },
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": [
+      1330,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": [
+      1130,
+      0.4,
+      560
+     ],
+     "quando": "linda"
+    },
+    {
+     "tipo": "coracao",
+     "lugar": [
+      1540,
+      0.3,
+      640
+     ],
+     "quando": "linda",
+     "mudo": true
+    }
+   ],
+   "som": {
+    "tipo": "plim",
+    "quando": "linda"
+   }
+  },
+  {
+   "fala": "Clara, quer ir ao baile comigo?",
+   "quem": "leo",
+   "destaque": [
+    "baile"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": [
+     1190,
+     1010,
+     1
+    ],
+    "para": [
+     1190,
+     960,
+     1.3
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "nervoso",
+     "lugar": [
+      1010,
+      0.6
+     ]
+    },
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": [
+      1380,
+      0.58
+     ],
+     "olha": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "flor",
+     "em": "leo",
+     "lugar": [
+      205,
+      -120,
+      0.6
+     ],
+     "murcha": true,
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Nossa! Estourou o esgoto?",
+   "quem": "clara",
+   "destaque": [
+    "esgoto"
+   ],
+   "fundo": "cidade",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "susto",
+     "lugar": [
+      1380,
+      0.58
+     ]
+    }
+   ],
+   "tranco": {
+    "quando": "esgoto"
+   }
+  },
+  {
+   "fala": "É... estourou, sim.",
+   "quem": "leo",
+   "pausa": 0.5,
+   "destaque": [
+    "sim"
+   ],
+   "fundo": "cidade",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": [
+      1010,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Léo, as moscas já pagam aluguel?",
+   "quem": "saci",
+   "destaque": [
+    "moscas",
+    "aluguel"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": [
+     300,
+     1010,
+     1.05
+    ],
+    "para": "meio"
+   },
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "triste",
+     "lugar": [
+      150,
+      0.6
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "aponta",
+     "lugar": [
+      470,
+      0.56
+     ],
+     "olha": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Gastei tudo no remédio da minha mãe. Ela sarou!",
+   "quem": "leo",
+   "pausa": 0.4,
+   "destaque": [
+    "mãe",
+    "sarou"
+   ],
+   "fundo": "rua",
+   "camera": "aproxima",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.95
+     ]
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "sarou",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "leo",
+       "pose": "feliz",
+       "lugar": [
+        540,
+        1.05
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "coracao",
+       "lugar": "alto_direita"
+      }
+     ],
+     "camera": {
+      "de": "meio"
+     }
+    }
+   ]
+  },
+  {
+   "fala": "Só que agora eu tenho zero reais.",
+   "quem": "leo",
+   "destaque": [
+    "zero"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": "meio"
+   },
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "grande": {
+    "texto": "R$ 0",
+    "quando": "zero",
+    "cor": "vermelho"
+   }
+  },
+  {
+   "fala": "O baile é daqui a trinta dias.",
+   "destaque": [
+    "trinta"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.8
+    ],
+    "para": [
+     540,
+     1010,
+     1
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.5
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "lugar": [
+      800,
+      0.8,
+      170
+     ],
+     "titulo": "FALTAM",
+     "texto": "30",
+     "quando": "trinta"
+    }
+   ]
+  },
+  {
+   "fala": "E quem vai ajudar o Léo é você!",
+   "destaque": [
+    "você"
+   ],
+   "fundo": "raios:laranja",
+   "camera": "aproxima",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.95
+     ]
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "você",
+     "fundo": "raios:verde",
+     "personagens": [
+      {
+       "quem": "leo",
+       "pose": "comemora",
+       "lugar": [
+        540,
+        0.95
+       ]
+      }
+     ],
+     "camera": {
+      "de": "meio"
+     },
+     "tranco": true
+    }
+   ]
+  },
+  {
+   "fala": "Cada curtida vale um real. Comentário, cinquenta centavos.",
+   "destaque": [
+    "curtida",
+    "Comentário"
+   ],
+   "fundo": "raios:roxo",
+   "conta": {
+    "titulo": "COFRE DO LÉO",
+    "linhas": [
+     [
+      "Curtida",
+      "R$ 1"
+     ],
+     [
+      "Comenta",
+      "R$ 0,50"
+     ],
+     [
+      "Seguidor",
+      "R$ 2"
+     ]
+    ],
+    "total": "DINHEIRO DE DESENHO"
+   }
+  },
+  {
+   "fala": "E cada seguidor novo vale dois reais!",
+   "destaque": [
+    "seguidor",
+    "dois"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.9
+    ],
+    "para": "meio",
+    "quem": "leo"
+   },
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora",
+     "lugar": [
+      400,
+      0.6
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": [
+      760,
+      0.56
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "texto": "2",
+     "lugar": [
+      590,
+      0.45,
+      330
+     ],
+     "quando": "seguidor"
+    }
+   ]
+  },
+  {
+   "fala": "O dinheiro é de desenho, mas o cheiro é de verdade!",
+   "quem": "saci",
+   "destaque": [
+    "desenho",
+    "cheiro"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": "meio",
+    "para": "rosto",
+    "quando": "cheiro"
+   },
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "explica",
+     "lugar": [
+      760,
+      0.58
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Só que ninguém viu isto...",
+   "pausa": 0.45,
+   "destaque": [
+    "ninguém"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     1330,
+     1010,
+     0.85
+    ],
+    "para": [
+     1330,
+     960,
+     1.2
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "pensa",
+     "lugar": [
+      1330,
+      0.58
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "A Clara guardou a flor murcha.",
+   "destaque": [
+    "guardou"
+   ],
+   "fundo": "cidade_noite",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "vergonha",
+     "lugar": [
+      1330,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "flor",
+     "em": "clara",
+     "lugar": [
+      150,
+      -90,
+      0.7
+     ],
+     "murcha": true,
+     "mudo": true
+    },
+    {
+     "tipo": "coracao",
+     "em": "clara",
+     "lugar": [
+      -190,
+      -440,
+      0.3
+     ],
+     "quando": "guardou",
+     "mudo": true
+    }
+   ],
+   "som": {
+    "tipo": "plim",
+    "quando": "guardou"
+   }
+  },
+  {
+   "fala": "E amanhã, o que o Léo faz primeiro?",
+   "destaque": [
+    "amanhã",
+    "primeiro"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   },
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "leo",
+  "A": {
+   "fala": "gasta tudo em um banho.",
+   "carta": [
+    "Um banho",
+    "caprichado"
+   ],
+   "icone": "sabonete"
+  },
+  "B": {
+   "fala": "compra perfume e disfarça.",
+   "carta": [
+    "Perfume",
+    "e disfarça"
+   ],
+   "icone": "perfume"
+  }
+ },
+ "cofre": {
+  "total_contado": 0,
+  "entrou": 0,
+  "gastou": 0,
+  "sobrou": 0
+ },
+ "leo": {
+  "sujo": true,
+  "cabelo": "ninho",
+  "roupa": "trapo",
+  "mosca": true
+ }
+}

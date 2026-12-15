@@ -26,11 +26,11 @@ for (const canal of ["lendas", "nico"]) {
     const p = path.join(d, id);
     if (!fs.existsSync(path.join(p, "roteiro.json")) || fs.existsSync(path.join(p, "feito.json"))) continue;
     if (SO && SO !== `${canal}/${id}`) continue;
-    if (PAUSA && ["pensao", "padaria"].includes(lerJ(path.join(p, "roteiro.json"))?.serie)) { console.log(`pausado pelo dono: ${canal}/${id}`); continue; }
+    if (PAUSA && ["pensao", "padaria", "leo"].includes(lerJ(path.join(p, "roteiro.json"))?.serie)) { console.log(`pausado pelo dono: ${canal}/${id}`); continue; }
     const err = lerJ(path.join(p, "erro.json"), { tentativas: 0 });
     if (err.tentativas >= 3) continue;
     const ag0 = lerJ(path.join(p, "agendar.json"), {}); const t0 = Math.min(...[ag0.shorts, ag0.longo].filter(Boolean).map((x) => +new Date(x)), Infinity);
-    if (t0 !== Infinity && t0 > Date.now() + 40 * 3600e3) continue; // longe demais: espera (limite diário de envios do YouTube)
+    if (t0 !== Infinity && t0 > Date.now() + 40 * 3600e3 && !ag0.ja) continue; // longe demais: espera (limite diário de envios do YouTube)
     itens.push({ canal, id, p, tentativas: err.tentativas });
   }
 }
@@ -47,7 +47,7 @@ for (const it of itens.slice(0, MAX)) {
     const rot = lerJ(path.join(pasta, "roteiro.json"));
     rot.canal = it.canal;
     fs.writeFileSync(path.join(pasta, "roteiro.json"), JSON.stringify(rot));
-    const a = spawnSync(process.execPath, [["pensao", "padaria"].includes(rot.serie) ? path.join(RAIZ, "fabrica-serie/produzir.mjs") : path.join(AQUI, "auto.mjs"), pasta], { encoding: "utf8", maxBuffer: 1e9, cwd: RAIZ, env: { ...process.env, ITEM_FILA: it.p } });
+    const a = spawnSync(process.execPath, [["pensao", "padaria", "leo"].includes(rot.serie) ? path.join(RAIZ, "fabrica-serie/produzir.mjs") : path.join(AQUI, "auto.mjs"), pasta], { encoding: "utf8", maxBuffer: 1e9, cwd: RAIZ, env: { ...process.env, ITEM_FILA: it.p } });
     const saidaAuto = (a.stdout || "") + (a.stderr || "");
     fs.writeFileSync(path.join(it.p, "log-auto.txt"), saidaAuto.slice(-8000));
     for (const fl of fs.existsSync(pasta) ? fs.readdirSync(pasta).filter((n) => n.startsWith("log-render-")) : []) fs.copyFileSync(path.join(pasta, fl), path.join(it.p, fl)); console.log(saidaAuto.slice(-6000));
