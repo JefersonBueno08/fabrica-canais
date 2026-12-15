@@ -66,12 +66,12 @@ const PESSOA = (x, y, s, pele, roupa, cab, t = 0, anda = 0) => { const p = Math.
 const NOTA = (v, cor, esc) => R(-120, -60, 240, 120, cor, 10, 9) + `<circle r="36" fill="#fff" opacity=".55"/>` + texto(0, 20, 56, v, esc);
 const MOEDA = (x, y, s, v = '1') => G(x, y, s, 0, `<circle r="44" fill="#ffc21a" stroke="${INK}" stroke-width="8"/><circle r="30" fill="#dfe4ee" stroke="${INK}" stroke-width="5"/>${texto(0, 16, 44, v, INK)}`);
 // cozinha de madrugada com forno a lenha
-function COZINHA(t, noite){
+function COZINHA(t, noite, apagado){
   const f = 1 + Math.sin(t * 13) * .06 + Math.sin(t * 21) * .04;
   return `<rect x="-200" y="-200" width="1480" height="2300" fill="${noite ? '#5a4670' : '#ffdc9c'}"/>${[...Array(40)].map((_, i) => `<rect x="${(i % 8) * 170 - 120 + (Math.floor(i / 8) % 2) * 85}" y="${340 + Math.floor(i / 8) * 130}" width="156" height="116" rx="8" fill="${noite ? '#664f7e' : '#ffd085'}"/>`).join('')}
     ${R(60, 400, 330, 360, noite ? '#1d2450' : '#8fdcff', 14, 12)}${noite ? `<circle cx="280" cy="510" r="52" fill="#fff3c4"/>${[[120, 470], [180, 620], [330, 680], [110, 690]].map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="${4 + Math.sin(t * 4 + i) * 2}" fill="#fff"/>`).join('')}` : `<circle cx="290" cy="500" r="50" fill="#ffd02e"/>`}<path d="M225 404v352M64 580h322" stroke="${INK}" stroke-width="11"/>
     ${P('M560 1080V700Q560 480 800 480T1040 700V1080Z', '#c96a43', 12)}${P('M640 1010V800Q640 660 800 660T960 800V1010Z', '#3a1620', 11)}
-    <g transform="translate(800 1010) scale(1 ${f})"><path d="M-130 0Q-150 -120 -80 -160Q-90 -90 -40 -110Q-40 -220 20 -250Q10 -150 60 -130Q90 -170 90 -200Q150 -90 130 0Z" fill="#ff8a2b"/><path d="M-70 0Q-80 -70 -30 -90Q-10 -150 20 -160Q20 -90 50 -80Q80 -40 70 0Z" fill="#ffe07a"/></g>
-    ${noite ? `<circle cx="800" cy="900" r="${430 * f}" fill="#ff9a3b" opacity=".16"/>` : ''}`;
+    ${apagado ? `<path d="M690 1004q110 -50 220 0z" fill="#5f5563"/>` : `<g transform="translate(800 1010) scale(1 ${f})"><path d="M-130 0Q-150 -120 -80 -160Q-90 -90 -40 -110Q-40 -220 20 -250Q10 -150 60 -130Q90 -170 90 -200Q150 -90 130 0Z" fill="#ff8a2b"/><path d="M-70 0Q-80 -70 -30 -90Q-10 -150 20 -160Q20 -90 50 -80Q80 -40 70 0Z" fill="#ffe07a"/></g>`}
+    ${noite && !apagado ? `<circle cx="800" cy="900" r="${430 * f}" fill="#ff9a3b" opacity=".16"/>` : ''}`;
 }
 const CUPCAKE = () => P('M-190 0H190L140 70H-140Z', '#fff', 10) + P('M-110 0L-130 -90H130L110 0Z', '#8a4b2a', 10) + P('M-146 -80Q-160 -150 -90 -156Q-80 -220 0 -224Q80 -220 90 -156Q160 -150 146 -80Q110 -50 80 -80Q40 -50 0 -80Q-40 -50 -80 -80Q-110 -50 -146 -80Z', '#ff8fb1', 9) + `<circle cy="-236" r="26" fill="#e3262e" stroke="${INK}" stroke-width="8"/>`;

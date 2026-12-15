@@ -47,11 +47,14 @@ if (rot.maratona) {
 }
 
 // ---------- regras que barram um episodio ruim antes de gastar voz ----------
+// modelo "Na minha cidade": historia completa com segredo no meio, por isso pode ser mais longa
+const CINE = rot.modelo === "cidade", MAX = CINE ? { cenas: 28, letras: 1200, seg: 88 } : { cenas: 22, letras: 800, seg: 59 };
 const faltam = [];
+if (rot.modelo && !CINE) faltam.push('"modelo" só pode ser "cidade"');
 if (!["pensao", "padaria"].includes(rot.serie)) faltam.push('"serie" precisa ser "pensao" ou "padaria"');
-if (!(rot.cenas?.length >= 8 && rot.cenas.length <= 22)) faltam.push(`entre 8 e 22 cenas (tem ${rot.cenas?.length})`);
+if (!(rot.cenas?.length >= 8 && rot.cenas.length <= MAX.cenas)) faltam.push(`entre 8 e ${MAX.cenas} cenas (tem ${rot.cenas?.length})`);
 const letras = (rot.cenas || []).reduce((s, c) => s + (c.fala || "").replace(/\[[^\]]*\]\s*/g, "").length, 0);
-if (letras < 380 || letras > 800) faltam.push(`falas somando de 380 a 800 letras (tem ${letras})`);
+if (letras < 380 || letras > MAX.letras) faltam.push(`falas somando de 380 a ${MAX.letras} letras (tem ${letras})`);
 (rot.cenas || []).forEach((c, i) => { if (!c.fala) faltam.push(`cena ${i + 1} sem fala`); if (!c.fundo) faltam.push(`cena ${i + 1} sem fundo`); if (!c.personagens?.length && !c.objetos?.length && !c.grande && !c.conta && !c.carimbo) faltam.push(`cena ${i + 1} vazia`); });
 if (rot.avulso ? rot.votacao : !rot.votacao?.A?.fala || !rot.votacao?.B?.fala || !rot.votacao?.quem) faltam.push(rot.avulso ? "história solta não tem votacao" : "votacao com quem, A e B");
 for (const k of ["shorts_titulo", "descricao", "tags"]) if (!rot.textos?.[k]?.length) faltam.push("textos." + k);
@@ -62,7 +65,7 @@ let nav;
 try {
   roda(PY, [path.join(AQUI, "som.py"), "voz", pasta]);
   const { D, T } = JSON.parse(fs.readFileSync(path.join(pasta, "tempos.json"), "utf8")), R = JSON.parse(fs.readFileSync(path.join(pasta, "roteiro-pronto.json"), "utf8"));
-  if (D < 25 || D > 59) throw new Error(`duração ${D.toFixed(1)}s fora de 25 a 59 s`);
+  if (D < 25 || D > MAX.seg) throw new Error(`duração ${D.toFixed(1)}s fora de 25 a ${MAX.seg} s`);
   const pag = path.join(pasta, "pagina"); fs.cpSync(path.join(AQUI, "motor"), pag, { recursive: true });
   fs.writeFileSync(path.join(pag, "episodio.js"), "window.EP = " + JSON.stringify({ D, T, R }).replace(/</g, "\\u003c") + ";");
 

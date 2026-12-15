@@ -9,7 +9,7 @@ ANT, FRA, THA = 'pt-BR-AntonioNeural', 'pt-BR-FranciscaNeural', 'pt-BR-ThalitaMu
 GRATIS = {'narrador': (ANT, '+14%', '+0Hz'), 'teo': (ANT, '+14%', '+24Hz'), 'cida': (FRA, '-4%', '-22Hz'), 'lurdes': (FRA, '+4%', '-10Hz'), 'saci': (ANT, '+18%', '+38Hz'), 'iara': (THA, '+6%', '+6Hz'), 'lobisomem': (ANT, '-4%', '-22Hz'),
           'chefe': (ANT, '+4%', '-30Hz'), 'cliente': (ANT, '+10%', '+10Hz'), 'freguesa': (THA, '+10%', '+0Hz'), 'menino': (FRA, '+16%', '+46Hz'), 'menina': (THA, '+14%', '+40Hz'), 'gerente': (ANT, '+6%', '-14Hz')}
 ELF = {'iara': 'lurdes', 'freguesa': 'lurdes', 'menina': 'lurdes'}; ELM = 'saci'   # figurantes pagos pegam emprestada uma voz do elenco
-SFX = {'pop': 'Diversos/Pop.wav', 'whoosh': 'Wooshes/Fast Swoosh 3.wav', 'impacto': 'Hits - impacts/Impact 01.mp3', 'moeda': 'Diversos/Coins/Coins_1.mp3', 'caixa': 'Diversos/Cash.wav', 'papel': 'Diversos/Paper Page Flip.wav', 'brilho': 'Ui/Magic Shine.wav', 'relogio': 'Diversos/LG_Sound - Clock Ticking (Wav).wav', 'erro': 'SFX Memes/windows error.mp3'}
+SFX = {'pop': 'Diversos/Pop.wav', 'whoosh': 'Wooshes/Fast Swoosh 3.wav', 'impacto': 'Hits - impacts/Impact 01.mp3', 'moeda': 'Diversos/Coins/Coins_1.mp3', 'caixa': 'Diversos/Cash.wav', 'papel': 'Diversos/Paper Page Flip.wav', 'brilho': 'Ui/Magic Shine.wav', 'relogio': 'Diversos/LG_Sound - Clock Ticking (Wav).wav', 'erro': 'SFX Memes/windows error.mp3', 'ronco': 'Cinematics/Deep Growl.wav', 'plim': 'Bells/Little Shine 04.wav'}
 SFXDB = {'pop': -15, 'whoosh': -17, 'impacto': -11, 'caixa': -12, 'moeda': -14}   # dB em relacao a voz; padrao -14
 MUSICA = {'alegre': 'videogame-alegre.mp3', 'calma': 'bossa-lofi.mp3', 'animada': 'funk-pop-animado.mp3'}; MUSDB = -17
 
