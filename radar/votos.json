@@ -1,18 +1,19 @@
 {
- "quando": "2026-12-15T12:20:26.233Z",
+ "quando": "2026-12-15T12:30:59.096Z",
  "lendas": {
   "episodio": 2,
-  "A": 66,
-  "B": 1,
+  "A": 69,
+  "B": 2,
   "opcaoA": "leva o chuveiro pra rádio.",
   "opcaoB": "canta de olhos fechados.",
   "youtube": {
-   "comentarios": 1
+   "comentarios": 1,
+   "B": 1
   },
   "instagram": {
    "curtidas": 40,
    "comentarios": 72,
-   "A": 66,
+   "A": 69,
    "B": 1
   },
   "vencedor": "A",
@@ -29,38 +30,15 @@
    {
     "episodio": 2,
     "titulo": "O Lobisomem contou a verdade na entrevista",
-    "A": 66,
-    "B": 1,
+    "A": 69,
+    "B": 2,
     "opcaoA": "leva o chuveiro pra rádio.",
     "opcaoB": "canta de olhos fechados.",
     "vencedor": "A"
    }
   ],
-  "comentarios_destaque": [
-   {
-    "rede": "instagram",
-    "texto": "𝐀𝐚",
-    "curtidas": 2
-   },
-   {
-    "rede": "youtube",
-    "texto": "B claro kakakaka",
-    "curtidas": 0
-   }
-  ],
+  "comentarios_destaque": [],
   "ultimos_videos": [
-   {
-    "titulo": "O Lobisomem contou a verdade na entrevista",
-    "tipo": "novela",
-    "gancho": null,
-    "primeira_fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
-    "assistiu_pct": null,
-    "quando": "2026-12-14",
-    "views_youtube": 1194,
-    "curtidas_youtube": 17,
-    "curtidas_instagram": 40,
-    "comentarios_instagram": 72
-   },
    {
     "titulo": "A Pensão da Dona Lurdes",
     "tipo": "novela",
@@ -68,10 +46,22 @@
     "primeira_fala": "A Dona Lurdes tem sete dias pra salvar a pensão dela!",
     "assistiu_pct": null,
     "quando": "2026-12-13",
-    "views_youtube": 1231,
+    "views_youtube": 1232,
     "curtidas_youtube": 10,
     "curtidas_instagram": 39,
     "comentarios_instagram": 3
+   },
+   {
+    "titulo": "O Lobisomem contou a verdade na entrevista",
+    "tipo": "novela",
+    "gancho": null,
+    "primeira_fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
+    "assistiu_pct": null,
+    "quando": "2026-12-14",
+    "views_youtube": 1192,
+    "curtidas_youtube": 17,
+    "curtidas_instagram": 40,
+    "comentarios_instagram": 72
    },
    {
     "titulo": "O Saci entregou a pizza no teto",
@@ -80,7 +70,7 @@
     "primeira_fala": "O Saci prometeu entregar a pizza em um minuto!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1427,
+    "views_youtube": 1426,
     "curtidas_youtube": 17,
     "curtidas_instagram": 20,
     "comentarios_instagram": 1
@@ -92,7 +82,7 @@
     "primeira_fala": "A Iara canta lindo, mas só debaixo do chuveiro!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1166,
+    "views_youtube": 1169,
     "curtidas_youtube": 17
    },
    {
@@ -121,7 +111,7 @@
  "nico": {
   "episodio": 2,
   "A": 0,
-  "B": 1,
+  "B": 3,
   "opcaoA": "aceita os cem reais.",
   "opcaoB": "recusa, e vende mais.",
   "youtube": {
@@ -130,7 +120,8 @@
   },
   "instagram": {
    "curtidas": 8,
-   "comentarios": 2
+   "comentarios": 3,
+   "B": 2
   },
   "vencedor": "B",
   "historico": [
@@ -147,18 +138,13 @@
     "episodio": 2,
     "titulo": "A vó gravou a receita com o dedo na câmera",
     "A": 0,
-    "B": 1,
+    "B": 3,
     "opcaoA": "aceita os cem reais.",
     "opcaoB": "recusa, e vende mais.",
     "vencedor": "B"
    }
   ],
   "comentarios_destaque": [
-   {
-    "rede": "instagram",
-    "texto": "Acho q b",
-    "curtidas": 2
-   },
    {
     "rede": "instagram",
     "texto": "Primeira fixa????",
@@ -207,7 +193,7 @@
     "primeira_fala": "Todo fim de dia, sobravam quarenta pães na padaria!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 843,
+    "views_youtube": 839,
     "curtidas_youtube": 20
    },
    {
@@ -220,7 +206,7 @@
     "views_youtube": 315,
     "curtidas_youtube": 3,
     "curtidas_instagram": 8,
-    "comentarios_instagram": 2
+    "comentarios_instagram": 3
    },
    {
     "titulo": "Fiado não paga a farinha",
@@ -229,7 +215,7 @@
     "primeira_fala": "A Dona Cida vendeu trinta reais e não tinha um centavo no caixa!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 12,
+    "views_youtube": 16,
     "curtidas_youtube": 1
    }
   ],
