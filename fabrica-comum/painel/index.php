@@ -27,15 +27,11 @@ $C = $CANAIS[$cn];
 $base = $cn === 'nico' ? ($estado['nico'] ?? []) : ($estado ?? []);
 $dias = $base['dias'] ?? [];
 $M = $base['metricas'] ?? [];
-$MAR = $base['maratona'] ?? [];
 $REL = $base['relatorio'] ?? null;
 $RAD = $base['radar'] ?? null;
-$mapaTema = []; foreach ($dias as $d) if (!empty($d['pasta'])) $mapaTema[$d['pasta']] = $d['lenda'] ?? '';
 $todasRefs = $dono && is_file(__DIR__ . '/data/referencias.json') ? (json_decode(file_get_contents(__DIR__ . '/data/referencias.json'), true) ?: []) : [];
 // cada referência leva [LENDAS] ou [NICO] no começo da nota; sem marca = Lendas (as antigas)
 $refs = array_values(array_filter($todasRefs, fn($r) => $cn === 'nico' ? str_starts_with($r['nota'] ?? '', '[NICO]') : !str_starts_with($r['nota'] ?? '', '[NICO]')));
-$conta = fn($s) => count(array_filter($dias, fn($d) => ($d['situacao'] ?? '') === $s));
-$cor = ['agendado' => '#b48cff', 'publicado' => 'var(--ok)', 'pronto' => 'var(--fila)', 'em produção' => 'var(--prod)', 'na fila de produção' => 'var(--fila)', 'segurado de propósito' => 'var(--prod)', 'não saiu (continua privado)' => 'var(--brasa)', 'atrasado (sem vídeo)' => 'var(--brasa)', 'erro ao publicar' => 'var(--brasa)'];
 $br = fn($d) => implode('/', array_reverse(explode('-', (string)$d)));
 
 // ---------- números ----------
@@ -62,9 +58,6 @@ foreach ([$shorts, $longos] as $l) foreach ($l as $v) {
   $porLenda[$k]['views'] += $v['views'] ?? 0; $porLenda[$k]['videos']++; $porLenda[$k]['eng'] += ($v['likes'] ?? 0) + ($v['comentarios'] ?? 0);
 }
 uasort($porLenda, fn($a, $b) => ($b['views'] / max(1, $b['videos'])) <=> ($a['views'] / max(1, $a['videos'])));
-$todos = array_merge(array_map(fn($v) => $v + ['plat' => 'Shorts'], $shorts), array_map(fn($v) => $v + ['plat' => 'Longo'], $longos), array_map(fn($v) => $v + ['plat' => 'TikTok'], $ttv), array_map(fn($v) => $v + ['plat' => 'Instagram'], $igv));
-usort($todos, fn($a, $b) => ($b['views'] ?? 0) <=> ($a['views'] ?? 0));
-$top = $todos[0] ?? null;
 // veredito: views de cada vídeo contra o vídeo do meio do mesmo tipo (só entre 2 e 21 dias no ar, pra comparar justo)
 $bom = $ruim = $fraco = [];
 foreach ([['Short', $shorts], ['Deitado', $longos]] as [$tp, $l]) {
@@ -75,17 +68,6 @@ foreach ([['Short', $shorts], ['Deitado', $longos]] as [$tp, $l]) {
   foreach ($l as $v) { $v += ['tp' => $tp, 'x' => $v['views'] / $meio]; if ($v['x'] >= 1.5) $bom[] = $v; elseif ($v['x'] <= .5) $ruim[] = $v; }
 }
 usort($bom, fn($a, $b) => $b['x'] <=> $a['x']); usort($ruim, fn($a, $b) => $a['x'] <=> $b['x']);
-$veredito = function ($l) use ($h, $n) { if (!$l) return '<div class="vazio">Ainda sem vídeos suficientes pra comparar.</div>'; $o = ''; foreach (array_slice($l, 0, 5) as $v) $o .= '<div class="ep"><span class="nn" style="width:64px">' . number_format($v['x'], 1, ',', '.') . '×</span><span><a href="https://youtu.be/' . rawurlencode($v['id']) . '" target="_blank" rel="noopener" style="color:var(--texto)">' . $h($v['titulo']) . '</a><br><span class="ap">' . $v['tp'] . ' · ' . $n($v['views']) . ' views' . (isset($v['retencao_pct']) ? ' · assistem ' . number_format(min(100, $v['retencao_pct']), 0) . '%' : '') . '</span></span></div>'; return $o; };
-// uma etiqueta por rede em cada publicação
-$selo = function ($d, $rede) use ($h) {
-  if ($rede === 'youtube') { $s = $d['situacao'] ?? '?'; $c = ['publicado' => 'var(--ok)', 'agendado' => '#b48cff'][$s] ?? (preg_match('/erro|não saiu/', $s) ? 'var(--brasa)' : 'var(--prod)'); $l = $d['links']['youtube'] ?? null; }
-  elseif (empty($d['novela'])) return '<span class="ap">só YouTube</span>';
-  elseif (($d['tipo'] ?? '') === 'longo') return '<span class="ap">só o Short vai</span>';
-  else { $r = $d['redes'][$rede] ?? null; $s = ['PUBLICADO' => 'publicado', 'AGENDADO' => 'agendado', 'NAO_VAI' => 'não vai (limite de 4 por dia)', 'RASCUNHO' => 'rascunho: toque em Postar', 'PUBLICANDO' => 'conferir no app', 'ERRO' => 'erro'][$r['status'] ?? ''] ?? 'ainda não enviado'; $c = ['publicado' => 'var(--ok)', 'erro' => 'var(--brasa)', 'ainda não enviado' => 'var(--apagado)'][$s] ?? 'var(--prod)'; if ($s === 'erro') $s .= ': ' . mb_strimwidth($r['erro'] ?? '', 0, 60, '…'); $l = $r['link'] ?? null; }
-  $x = '<span class="pilula" style="color:' . $c . '">' . $h($s) . '</span>';
-  return $l && str_starts_with($l, 'https://') ? '<a href="' . $h($l) . '" target="_blank" rel="noopener" style="text-decoration:none">' . $x . '</a>' : $x;
-};
-
 // metas de monetização (regras públicas das plataformas, conferir sempre no app)
 $inscritos = (int)($canal['inscritos'] ?? 0);
 $horasLongo = round($soma($longos, 'minutos_assistidos') / 60);
@@ -97,298 +79,353 @@ $metas = [
   ['YouTube · 10 milhões de views em Shorts (90 dias)', (int)$plat['Shorts']['views'], 10000000],
   ['TikTok · 10 mil seguidores (Programa de Recompensas)', (int)($tt['seguidores'] ?? 0), 10000],
 ];
-$barra = fn($a, $b) => '<div class="barra" role="img" aria-label="' . $pct($a, $b) . '"><i style="width:' . min(100, $b ? 100 * $a / $b : 0) . '%"></i></div>';
-
-// gráfico de barras simples (SVG)
-function grafico_barras($itens, $cor = 'var(--brasa)') {
+$serieDia = $yt['diario'] ?? [];
+$barra = fn($a, $b) => '<div class="barra" aria-hidden="true"><i style="width:' . min(100, $b ? 100 * $a / $b : 0) . '%"></i></div>';
+$ico = fn($i, $c = '') => '<svg class="ico ' . $c . '" aria-hidden="true"><use href="#i-' . $i . '"/></svg>';
+$ytId = fn($d) => preg_match('#^https://(?:youtu\.be/|www\.youtube\.com/(?:shorts/|watch\?v=))([\w-]{11})#', $d['links']['youtube'] ?? '', $m) ? $m[1] : null;
+// tipos de abertura em português simples (seção 2.1 do MANUAL-SERIE)
+$ABERTURA = ['na_minha_cidade' => 'Na minha cidade…', 'fim_primeiro' => 'Começa pelo fim', 'pergunta' => 'Pergunta', 'numero' => 'Número que espanta', 'grito' => 'Grito ou susto', 'segredo' => 'Segredo', 'publico_pediu' => 'O público pediu'];
+$abertura = fn($t) => $ABERTURA[$t] ?? ucfirst(str_replace('_', ' ', (string)$t));
+// barras deitadas: nome em cima, valor sempre escrito
+$barras = function ($itens, $sufixo = '') use ($h, $n) {
   if (!$itens) return '<div class="vazio">Sem dados ainda.</div>';
-  $max = max(1, max(array_column($itens, 1))); $w = 560; $lh = 34; $hh = count($itens) * $lh;
-  $s = "<svg viewBox='0 0 $w $hh' class='graf' role='img'>";
-  foreach (array_values($itens) as $i => [$rot, $v]) {
-    $y = $i * $lh; $bw = max(2, ($w - 300) * $v / $max);
-    $s .= "<text x='0' y='" . ($y + 19) . "' class='gr'>" . htmlspecialchars(mb_strimwidth($rot, 0, 34, '…')) . "</text>";
-    $s .= "<rect x='240' y='" . ($y + 6) . "' width='$bw' height='18' rx='3' fill='$cor'/>";
-    $s .= "<text x='" . (248 + $bw) . "' y='" . ($y + 20) . "' class='gv'>" . number_format($v, 0, ',', '.') . "</text>";
+  $max = max(1, max(array_column($itens, 1))); $o = '<ul class="barras">';
+  foreach ($itens as $i) $o .= '<li><div class="l"><span>' . $h($i[0]) . '</span><b>' . $n($i[1]) . $sufixo . '</b></div><div class="trilho" aria-hidden="true"><i style="width:' . max(.5, 100 * $i[1] / $max) . '%"></i></div>' . (!empty($i[2]) ? '<small>' . $h($i[2]) . '</small>' : '') . '</li>';
+  return $o . '</ul>';
+};
+$veredito = function ($l) use ($h, $n) {
+  if (!$l) return '<div class="vazio">Ainda sem vídeos suficientes pra comparar.</div>';
+  $o = '<ul class="lista">';
+  foreach (array_slice($l, 0, 5) as $v) $o .= '<li><b class="vezes">' . number_format($v['x'], 1, ',', '.') . '×</b><span><a href="https://youtu.be/' . rawurlencode($v['id']) . '" target="_blank" rel="noopener">' . $h($v['titulo']) . '</a><small>' . $v['tp'] . ' · ' . $n($v['views']) . ' views' . (isset($v['retencao_pct']) ? ' · assistem ' . number_format(min(100, $v['retencao_pct']), 0) . '%' : '') . '</small></span></li>';
+  return $o . '</ul>';
+};
+// uma etiqueta por rede: ícone da rede + símbolo + palavra (nunca só cor)
+$selo = function ($d, $rede) use ($h, $ico) {
+  $nome = ['youtube' => 'YouTube', 'tiktok' => 'TikTok', 'instagram' => 'Instagram'][$rede]; $l = null; $dica = '';
+  if ($rede === 'youtube') { $s = $d['situacao'] ?? '?'; $l = $d['links']['youtube'] ?? null; $t = $s === 'publicado' ? 'ok' : ($s === 'agendado' ? 'hora' : (preg_match('/erro|não saiu|atrasado|apagado/', $s) ? 'erro' : 'pausa')); }
+  elseif (empty($d['novela']) || ($d['tipo'] ?? '') === 'longo') { $s = 'só YouTube'; $t = 'nada'; }
+  else {
+    $r = $d['redes'][$rede] ?? null; $l = $r['link'] ?? null;
+    [$s, $t] = ['PUBLICADO' => ['publicado', 'ok'], 'AGENDADO' => ['agendado', 'hora'], 'NAO_VAI' => ['não vai', 'nada'], 'RASCUNHO' => ['toque em Postar', 'pausa'], 'PUBLICANDO' => ['conferir no app', 'pausa'], 'ERRO' => ['erro', 'erro']][$r['status'] ?? ''] ?? ['ainda não enviado', 'pausa'];
+    $dica = $s === 'erro' ? mb_strimwidth($r['erro'] ?? '', 0, 120, '…') : ($s === 'não vai' ? 'O Instagram recebe 4 por dia, somando os dois canais' : '');
   }
-  return $s . '</svg>';
-}
-function tabela($l, $h, $n, $comRet = true) {
+  $x = $ico($rede) . '<span class="so-leitor">' . $nome . ': </span>' . $ico('s-' . $t, 's') . '<span>' . $h($s) . '</span>';
+  $a = ' class="selo ' . $t . '"' . ($dica ? ' title="' . $h($dica) . '"' : '');
+  return $l && str_starts_with($l, 'https://') ? "<a$a href=\"" . $h($l) . "\" target=\"_blank\" rel=\"noopener\">$x</a>" : "<span$a>$x</span>";
+};
+$capa = function ($d) use ($h, $ytId, $ico) {
+  $t = $d['thumb'] ?? ''; $id = ($d['situacao'] ?? '') === 'publicado' ? $ytId($d) : null;
+  $src = preg_match('#^thumbs/[a-z0-9\-]+\.jpg$#', $t) ? $t : ($id ? "https://i.ytimg.com/vi/$id/mqdefault.jpg" : null);
+  return $src ? '<div class="capa"><img src="' . $h($src) . '" alt="" loading="lazy" onerror="this.remove()">' . $ico('play') . '</div>' : '';
+};
+function tabela($l, $h, $n, $comRet = true, $views = true) {
   if (!$l) return '<div class="vazio">Nenhum vídeo ainda.</div>';
-  $o = '<div class="rolar"><table><thead><tr><th>Vídeo</th><th>Views</th><th>Curtidas</th><th>Coment.</th><th>Engaj.</th>' . ($comRet ? '<th>Retenção</th><th>Inscritos</th>' : '') . '</tr></thead><tbody>';
+  $o = '<div class="rolar" tabindex="0" role="region" aria-label="Tabela de vídeos"><table class="ord"><thead><tr><th scope="col">Vídeo</th>' . ($views ? '<th scope="col">Views</th>' : '') . '<th scope="col">Curtidas</th><th scope="col">Coment.</th>' . ($views ? '<th scope="col">Engaj.</th>' : '') . ($comRet ? '<th scope="col">Assistem</th><th scope="col">Inscritos</th>' : '') . '</tr></thead><tbody>';
+  $c = fn($x, $t) => '<td data-v="' . ($x === null ? -1 : (float)$x) . '">' . $t . '</td>';
   foreach ($l as $v) {
-    $eng = ($v['views'] ?? 0) ? number_format(100 * (($v['likes'] ?? 0) + ($v['comentarios'] ?? 0)) / $v['views'], 1, ',', '.') . '%' : '–';
-    $link = !empty($v['link']) && str_starts_with($v['link'], 'https://') ? $v['link'] : (!empty($v['id']) ? "https://youtu.be/" . rawurlencode($v['id']) : null);
-    $o .= '<tr><td class="tv">' . ($link ? '<a href="' . $h($link) . '" target="_blank" rel="noopener">' . $h($v['titulo'] ?? '') . '</a>' : $h($v['titulo'] ?? '')) . '</td><td>' . $n($v['views'] ?? 0) . '</td><td>' . $n($v['likes'] ?? 0) . '</td><td>' . $n($v['comentarios'] ?? 0) . '</td><td>' . $eng . '</td>';
-    if ($comRet) $o .= '<td>' . (isset($v['retencao_pct']) ? number_format($v['retencao_pct'], 0) . '%' : '<span class="ap">em 1–2 dias</span>') . '</td><td>' . (isset($v['inscritos_ganhos']) ? '+' . (int)$v['inscritos_ganhos'] : '–') . '</td>';
+    $e = ($v['views'] ?? 0) ? 100 * (($v['likes'] ?? 0) + ($v['comentarios'] ?? 0)) / $v['views'] : null;
+    $link = !empty($v['link']) && str_starts_with($v['link'], 'https://') ? $v['link'] : (!empty($v['id']) ? 'https://youtu.be/' . rawurlencode($v['id']) : null);
+    $o .= '<tr><th scope="row">' . ($link ? '<a href="' . $h($link) . '" target="_blank" rel="noopener">' . $h($v['titulo'] ?? '') . '</a>' : $h($v['titulo'] ?? '')) . '</th>' . ($views ? $c($v['views'] ?? 0, $n($v['views'] ?? 0)) : '') . $c($v['likes'] ?? 0, $n($v['likes'] ?? 0)) . $c($v['comentarios'] ?? 0, $n($v['comentarios'] ?? 0)) . ($views ? $c($e, $e === null ? '–' : number_format($e, 1, ',', '.') . '%') : '');
+    if ($comRet) $o .= $c($v['retencao_pct'] ?? null, isset($v['retencao_pct']) ? number_format($v['retencao_pct'], 0) . '%' : '<small>em 1 a 3 dias</small>') . $c($v['inscritos_ganhos'] ?? null, isset($v['inscritos_ganhos']) ? '+' . (int)$v['inscritos_ganhos'] : '–');
     $o .= '</tr>';
   }
   return $o . '</tbody></table></div>';
 }
-function funil($etapas, $h, $n) {
-  $max = max(1, $etapas[0][1] ?? 1); $o = '<div class="funil">';
-  foreach ($etapas as $i => [$rot, $v, $nota]) {
-    $w = max(18, 100 * ($v ?? 0) / $max);
-    $taxa = $i > 0 && ($etapas[$i - 1][1] ?? 0) > 0 && $v !== null ? number_format(100 * $v / $etapas[$i - 1][1], 1, ',', '.') . '% da etapa anterior' : '';
-    $o .= '<div class="et"><div class="eb" style="width:' . $w . '%"><b>' . ($v === null ? '–' : $n($v)) . '</b> ' . $h($rot) . '</div><span class="ap">' . $h($taxa ?: $nota) . '</span></div>';
+$funil = function ($etapas) use ($h, $n) {
+  $max = max(1, $etapas[0][1]); $o = '<ol class="funil">';
+  foreach ($etapas as $i => [$rot, $v]) $o .= ($i ? '<li class="passa">' . ($etapas[$i - 1][1] ? number_format(100 * $v / $etapas[$i - 1][1], 1, ',', '.') . '% passaram' : '') . '</li>' : '') . '<li><div class="eb" style="width:' . max(.5, 100 * $v / $max) . '%" aria-hidden="true"></div><b>' . $n($v) . '</b> <span>' . $h($rot) . '</span></li>';
+  return $o . '</ol>';
+};
+
+// ---------- o que saiu e o que sai ----------
+$hoje = date('Y-m-d'); $amanha = date('Y-m-d', strtotime('+1 day'));
+$grade = function ($dt) use ($dias, $h, $selo, $capa, $abertura) {
+  $l = ['08:00' => null, '12:00' => null, '18:00' => null, '20:00' => null];
+  foreach ($dias as $d) if (($d['data'] ?? '') === $dt) $l[$d['hora'] ?? ''] = $d;
+  ksort($l); $o = '<ol class="slots">';
+  foreach ($l as $hr => $d) {
+    $tipo = $d ? (($d['tipo'] ?? '') === 'longo' ? 'Maratona deitada' : (empty($d['avulso']) && !empty($d['novela']) ? 'Novela com votação' : 'História solta')) : ($hr === '18:00' ? 'Novela com votação' : 'História solta');
+    $o .= '<li class="slot"' . ($d ? ' data-quando="' . $h($dt . 'T' . $hr . ':00-03:00') . '"' : '') . '><div class="horario"><b>' . $h(str_replace(':00', 'h', $hr)) . '</b><span>' . $tipo . '</span></div>';
+    $o .= $d ? $capa($d) . '<h4>' . $h($d['lenda'] ?? '') . '</h4>' . (!empty($d['abertura']) ? '<p class="ap">Abertura: ' . $h($abertura($d['abertura'])) . '</p>' : '') . '<div class="selos">' . $selo($d, 'youtube') . $selo($d, 'tiktok') . $selo($d, 'instagram') . '</div>'
+      : '<p class="ap">' . ($hr === '18:00' ? 'O episódio é escrito às 4h30 do próprio dia, depois de contar os votos.' : 'Ainda não foi criado. O roteiro é escrito às 4h30 da manhã.') . '</p>';
+    $o .= '</li>';
   }
-  return $o . '</div>';
-}
-$serieDia = $yt['diario'] ?? [];
+  return $o . '</ol>';
+};
+// ---------- votos ----------
+$V = $base['votos'] ?? []; $hist = $V['historico'] ?? [];
+$duelo = function ($e, $grande = false) use ($h, $n, $ico) {
+  $a = (int)($e['A'] ?? 0); $b = (int)($e['B'] ?? 0); $t = $a + $b; $pa = $t ? (int)round(100 * $a / $t) : 0; $w = $e['vencedor'] ?? null;
+  $lado = fn($k, $q, $p) => '<div class="lado-' . $k . ($w === $k ? ' ganhou' : '') . '"><div class="letra">' . $k . '</div><div><b>' . $n($q) . ' voto' . ($q === 1 ? '' : 's') . ($t ? ' · ' . $p . '%' : '') . '</b><span>' . $h(rtrim($e['opcao' . $k] ?? '', '.')) . '</span>' . ($w === $k ? '<em>' . $ico('s-ok') . 'na frente</em>' : '') . '</div></div>';
+  return '<div class="duelo' . ($grande ? ' grande' : '') . '"><div class="lados">' . $lado('A', $a, $pa) . $lado('B', $b, 100 - $pa) . '</div>' . ($t ? '<div class="divide" aria-hidden="true">' . ($a ? '<i class="a" style="flex:' . $a . '"></i>' : '') . ($b ? '<i class="b" style="flex:' . $b . '"></i>' : '') . '</div>' : '<p class="ap">Ninguém votou ainda.</p>') . '</div>';
+};
+// ---------- últimos 7 dias fechados contra os 7 anteriores ----------
+$soma7 = fn($de, $f) => array_sum(array_map($f, array_slice($serieDia, $de, 7)));
+$sete = count($serieDia) >= 14; $fv = fn($d) => $d['views'] ?? 0; $fs = fn($d) => ($d['ganhos'] ?? 0) - ($d['perdidos'] ?? 0);
+$v7 = $soma7(-7, $fv); $s7 = $soma7(-7, $fs); $sAntes = $soma7(-14, $fs); $vDif = $v7 - $soma7(-14, $fv);
+$mais = fn($x) => ($x > 0 ? '+' : '') . $n($x);
+$ultDia = $serieDia ? end($serieDia)['dia'] : null;
+$DADOS = ['diario' => array_map(fn($d) => ['dia' => $d['dia'], 'views' => (int)$d['views'], 'saldo' => (int)$fs($d)], $serieDia),
+  'pontos' => array_values(array_map(fn($v) => ['t' => $v['titulo'], 'x' => min(100, round($v['retencao_pct'], 1)), 'y' => (int)$v['views'], 'nova' => isset($novela[$v['id']])], array_filter($shorts, fn($v) => isset($v['retencao_pct']))))];
+$MENU = ['Dia a dia' => ['geral' => ['Início', 'casa'], 'publico' => ['Votos', 'voto'], 'calendario' => ['Agenda', 'agenda']], 'Números' => ['shorts' => ['YouTube', 'youtube'], 'instagram' => ['Instagram', 'instagram'], 'tiktok' => ['TikTok', 'tiktok'], 'funil' => ['Funil', 'funil']], 'Melhorar' => ['semana' => ['Semana', 'grafico'], 'radar' => ['Radar viral', 'radar'], 'refs' => ['Mandar ideia', 'ideia']]];
 ?><!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>Estúdio dos canais</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap">
+<meta name="theme-color" content="#07081f">
+<title>Estúdio Bueno · LENDAS e NICO</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap">
 <style>
-:root{--noite:#0b1020;--painel:#131a2e;--linha:#26314f;--texto:#ece4c9;--apagado:#9aa3b8;--brasa:#e0392b;--lua:#ece4c9;--ok:#45d483;--fila:#4ea1ff;--prod:#f3a83b;
---ft:"Oswald","Arial Narrow",Impact,sans-serif;--fx:"Inter",system-ui,sans-serif;--fm:"JetBrains Mono",ui-monospace,monospace;color-scheme:dark}
-*{box-sizing:border-box}body{margin:0;background:var(--noite);color:var(--texto);font:15px/1.5 var(--fx)}
-.casca{max-width:1180px;margin:0 auto;padding:20px max(16px,env(safe-area-inset-right)) 60px max(16px,env(safe-area-inset-left))}
-header{display:flex;gap:20px;align-items:center;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--linha)}
-.lua{width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff7e0,var(--lua) 55%,#c9c0a2);box-shadow:0 0 40px rgba(236,228,201,.35);flex:none}
-h1{font:700 clamp(28px,5vw,44px)/1 var(--ft);letter-spacing:.02em;margin:0}h1 em{font-style:normal;color:var(--brasa)}
-h2{font:500 18px var(--ft);letter-spacing:.06em;text-transform:uppercase;margin:30px 0 12px}h3{font:500 15px var(--ft);letter-spacing:.05em;text-transform:uppercase;margin:22px 0 8px;color:var(--apagado)}
-.sub,.ap{color:var(--apagado)}.sub{margin:6px 0 0}.ap{font-size:12px}.plat{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
-.plat a{color:var(--texto);border:1px solid var(--linha);border-radius:8px;padding:6px 12px;text-decoration:none;font-size:13px}
-nav.abas{display:flex;gap:6px;overflow-x:auto;margin:18px 0 4px;padding-bottom:4px;scrollbar-width:thin}
-nav.abas button{width:auto;margin:0;background:var(--painel);border:1px solid var(--linha);color:var(--texto);font:500 14px var(--ft);letter-spacing:.05em;text-transform:uppercase;padding:9px 14px;white-space:nowrap}
-nav.abas button[aria-selected=true]{background:var(--brasa);border-color:var(--brasa);color:var(--sobre,#fff)}
-.aba{display:none}.aba.on{display:block}
-.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:16px}
-.num{background:var(--painel);border:1px solid var(--linha);border-radius:10px;padding:12px 14px;min-width:0}.num b{display:block;font:700 28px var(--ft)}.num span{color:var(--apagado);font-size:13px}
-.cartao{background:var(--painel);border:1px solid var(--linha);border-radius:12px;padding:16px;margin-top:12px;min-width:0}
-.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
-.grade{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;align-items:start}@media(max-width:900px){.grade{grid-template-columns:minmax(0,1fr)}}
-.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
-.dia{background:var(--painel);border:1px solid var(--linha);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
-.dia img,.sem{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#05070d}.sem{display:grid;place-items:center;color:var(--apagado);font:12px var(--fm)}
-.info{padding:10px 12px;display:flex;flex-direction:column;gap:4px;flex:1}.quando{font:12px var(--fm);color:var(--apagado)}.gancho{font-size:13px;color:var(--apagado)}
-.pilula{font-size:12px;font-weight:600;border:1px solid currentColor;border-radius:99px;padding:2px 9px;width:fit-content}
-.links{display:flex;gap:10px;font-size:13px;margin-top:auto;padding-top:6px;flex-wrap:wrap}.links a,td a{color:var(--fila)}
-.lado{background:var(--painel);border:1px solid var(--linha);border-radius:12px;padding:18px;position:sticky;top:12px}.lado h2{margin-top:0}
-label{display:block;font-size:13px;color:var(--apagado);margin:12px 0 4px}
-input,select,textarea{width:100%;background:var(--noite);color:var(--texto);border:1px solid var(--linha);border-radius:8px;padding:10px;font:inherit}textarea{min-height:90px}
-input:focus,select:focus,textarea:focus,button:focus-visible{outline:2px solid var(--brasa);outline-offset:1px}
-button{background:var(--brasa);color:var(--sobre,#fff);border:0;border-radius:8px;padding:11px 16px;font:600 15px var(--fx);cursor:pointer;width:100%;margin-top:14px}button:disabled{opacity:.5}
-.aviso{font-size:13px;margin-top:10px;min-height:20px}.refs{display:flex;flex-direction:column;gap:8px;margin-top:16px}
-.ref{border:1px solid var(--linha);border-radius:8px;padding:10px;font-size:13px;overflow-wrap:anywhere}.ref .t{color:var(--apagado);font:11px var(--fm)}.ref a{color:var(--fila)}
-.vazio{color:var(--apagado);border:1px dashed var(--linha);border-radius:10px;padding:16px}
-.rolar{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:8px 10px;border-bottom:1px solid var(--linha);text-align:right;white-space:nowrap}th{color:var(--apagado);font-weight:500;font-size:12px}
-td.tv,th:first-child{text-align:left;white-space:normal;min-width:220px}
-.graf{width:100%;height:auto}.gr{fill:var(--texto);font:16px var(--fx)}.gv{fill:var(--apagado);font:15px var(--fm)}
-.funil{display:flex;flex-direction:column;gap:8px}.et{display:flex;flex-direction:column;gap:2px}.eb{background:linear-gradient(90deg,var(--brasa),#8a1f16);border-radius:6px;padding:8px 12px;white-space:nowrap;font-size:14px}.eb b{font:700 18px var(--ft)}
-.barra{height:10px;background:var(--noite);border:1px solid var(--linha);border-radius:99px;overflow:hidden;margin:6px 0 2px}.barra i{display:block;height:100%;background:var(--ok)}
-.meta{padding:10px 0;border-bottom:1px solid var(--linha)}.meta:last-child{border:0}.meta .l{display:flex;justify-content:space-between;gap:10px;font-size:14px;flex-wrap:wrap}
-ul.dicas{margin:0;padding-left:20px}ul.dicas li{margin:6px 0}
-.ep{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--linha);font-size:14px}.ep:last-child{border:0}.ep .nn{font:700 20px var(--ft);color:var(--brasa);width:34px;flex:none}
-.trava{text-align:center;padding:40px 16px}
-.canais{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}.canais a{padding:8px 14px;border-radius:99px;border:1px solid var(--linha);color:var(--texto);text-decoration:none;font:500 14px var(--ft);letter-spacing:.05em;text-transform:uppercase}.canais a.on{background:var(--brasa);border-color:var(--brasa);color:#0b1020}
-.votos{display:flex;gap:8px;flex-wrap:wrap}.voto{width:auto;margin:0;background:var(--painel);border:1px solid var(--brasa);color:var(--texto)}
+:root{--noite:#07081f;--sup:#0e1128;--sup2:#171b3a;--linha:#2a3060;--texto:#f1f2ff;--apagado:#b0b6d9;--azul:#8c97ff;--viol:#9887ef;--a:#338ced;--b:#e76624;--ok:#45d483;--alerta:#f3b04b;--erro:#ff7a70;
+--ft:"Montserrat","Arial Black",sans-serif;--fx:"Inter",system-ui,sans-serif;--lado:232px;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--noite);color:var(--texto);font:16px/1.5 var(--fx);min-height:100vh}
+/* fundo vivo do Bueno: 5 manchas de cor, uma delas na cor do canal */
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}.aurora i{position:absolute;width:48vmax;height:48vmax;border-radius:50%;opacity:.24;background:radial-gradient(circle,var(--m),transparent 65%);animation:boia 28s ease-in-out infinite alternate}
+.aurora i:nth-child(1){--m:#3b44c8;left:-12%;top:-22%;opacity:.4}.aurora i:nth-child(2){--m:#7c3aed;right:-14%;top:-12%;animation-duration:34s}.aurora i:nth-child(3){--m:var(--canal);left:38%;bottom:-38%;opacity:.16;animation-duration:40s}.aurora i:nth-child(4){--m:#0891b2;left:-20%;bottom:-25%;opacity:.16}.aurora i:nth-child(5){--m:#c026d3;right:-18%;bottom:-18%;opacity:.16;animation-duration:31s}
+@keyframes boia{to{transform:translate(7vw,5vh) scale(1.14)}}
+a{color:#aab3ff;text-underline-offset:3px}h1,h2,h3,h4{font-family:var(--ft);line-height:1.2;margin:0}h2{font-size:clamp(25px,3.2vw,36px);font-weight:900;letter-spacing:-.02em}h3{font-size:18px;font-weight:800}.h22{font-size:22px}
+small,.ap{color:var(--apagado);font-size:14px}.sub{color:var(--apagado);margin:6px 0 0;max-width:68ch}
+.ico{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pular{position:fixed;left:12px;top:-80px;z-index:50;background:#fff;color:#07081f;padding:12px 18px;border-radius:10px;font-weight:700}.pular:focus{top:12px}
+:focus-visible{outline:3px solid #fff;outline-offset:2px;border-radius:8px}main:focus{outline:0}
+.menu{position:fixed;inset:0 auto 0 0;width:var(--lado);padding:20px 14px;background:#090b22;border-right:1px solid var(--linha);overflow-y:auto;display:flex;flex-direction:column;gap:4px;z-index:20}
+.marca{font:900 24px/1 var(--ft);letter-spacing:-.03em;padding:4px 10px 10px}.marca b{color:var(--azul);text-shadow:0 0 22px #5b6bff}.marca small{display:block;font:500 14px var(--fx);letter-spacing:0;margin-top:8px}
+.menu .grupo{font-size:14px;font-weight:600;color:var(--apagado);padding:14px 12px 4px}
+.menu a{display:flex;align-items:center;gap:12px;min-height:46px;flex:none;padding:0 12px;border-radius:12px;color:var(--texto);text-decoration:none;font-weight:600;transition:background .15s}
+.menu a:hover{background:var(--sup2)}.menu a[aria-current=page]{background:#3b44c8;color:#fff;box-shadow:0 0 26px rgba(91,107,255,.45)}.menu .fim{margin-top:auto;padding-top:14px}
+.embaixo,.folha{display:none}
+main,.topo{margin-left:var(--lado);padding-inline:clamp(16px,3vw,36px);max-width:1400px}main{padding-bottom:60px}
+.topo{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-block:20px 8px}
+.canais{display:flex;background:var(--sup);border:1px solid var(--linha);border-radius:14px;padding:4px}.canais a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;color:var(--texto);text-decoration:none;font-weight:700}.canais a::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}.canais a[aria-current]{background:var(--sup2);box-shadow:inset 0 0 0 2px var(--c)}
+.redes{display:flex;gap:8px;margin-left:auto}.redes a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--linha);border-radius:12px;background:var(--sup);color:var(--texto);text-decoration:none;font-weight:600;font-size:15px}.redes a:hover{border-color:var(--azul)}
+.aba{display:none}.aba.on{display:block;animation:entra .35s cubic-bezier(.2,.8,.2,1)}@keyframes entra{from{transform:translateY(10px)}}
+.cab{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:24px 0 14px}
+.cartao{background:var(--sup);border:1px solid var(--linha);border-radius:18px;padding:20px;margin-top:16px;min-width:0}.cartao>h3{margin-bottom:14px}.topo-c{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}.com-ico{display:flex;gap:8px}
+.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:16px;margin-top:16px}.duas>.cartao{margin-top:0}
+.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin-top:16px}
+.num{background:var(--sup);border:1px solid var(--linha);border-radius:18px;padding:16px 18px;min-width:0;display:flex;flex-direction:column;gap:4px}.num .r{display:flex;align-items:center;gap:8px;color:var(--apagado);font-size:15px;font-weight:500;line-height:1.25}.num b{font:900 clamp(28px,3vw,38px)/1.1 var(--ft);letter-spacing:-.03em;text-shadow:0 0 28px rgba(140,151,255,.45)}
+.delta{display:flex;align-items:center;gap:5px;font-size:14px;line-height:1.3;color:var(--apagado)}.delta .ico{width:16px;height:16px}.sobe .ico,.t-ok{color:var(--ok)}.cai .ico,.t-erro{color:var(--erro)}.t-atencao{color:var(--alerta)}
+.alerta{border-radius:14px;border:1px solid var(--linha);background:var(--sup);margin-top:12px}.alerta summary{display:flex;gap:10px;align-items:center;cursor:pointer;min-height:48px;padding:8px 16px;font-weight:600;list-style:none}.alerta summary::-webkit-details-marker{display:none}.alerta summary small{margin-left:auto;text-decoration:underline;white-space:nowrap}.alerta ul{margin:0;padding:4px 18px 16px;list-style:none;display:grid;gap:8px}.alerta li{display:flex;gap:10px;font-size:15px}
+.slots{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.slot{background:var(--sup);border:1px solid var(--linha);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}.slot.proximo{border-color:var(--azul);box-shadow:0 0 0 1px var(--azul),0 0 34px rgba(91,107,255,.35)}
+.horario{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.horario b{font:900 26px/1 var(--ft)}.horario span{font-size:14px;color:var(--apagado)}.horario em{font-style:normal;font-weight:700;font-size:14px;color:#cdd3ff;width:100%}h4{font-size:16px;font-weight:700}.slot p{margin:0}
+.capa{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:linear-gradient(135deg,#1e2547,#3b44c8);display:grid;place-items:center}.capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}.capa .ico{width:34px;height:34px;opacity:.75}
+.selos{display:flex;flex-direction:column;gap:6px;margin-top:auto}.selo{display:flex;align-items:center;gap:8px;min-height:38px;padding:0 10px;border-radius:10px;background:var(--sup2);color:var(--texto);font-size:14px;font-weight:600;text-decoration:none}a.selo:hover{background:#242a58}.selo .ico{width:18px;height:18px}.selo.ok .s{color:var(--ok)}.selo.hora .s{color:var(--azul)}.selo.erro .s{color:var(--erro)}.selo.pausa .s{color:var(--alerta)}.selo.nada{color:var(--apagado);background:none}td .selo{display:inline-flex}
+.seg{display:inline-flex;background:var(--noite);border:1px solid var(--linha);border-radius:12px;padding:3px}.seg button{min-height:42px;padding:0 14px;border:0;border-radius:9px;background:none;color:var(--texto);font:600 15px var(--fx);cursor:pointer}.seg button[aria-pressed=true]{background:#3b44c8}
+.duelo .lados{display:grid;grid-template-columns:1fr 1fr;gap:12px}.duelo .lados>div{display:flex;gap:12px;background:var(--sup2);border:1px solid transparent;border-radius:14px;padding:14px;min-width:0}.duelo .lados span{display:block;color:var(--apagado);font-size:15px}.duelo em{display:flex;align-items:center;gap:6px;font-style:normal;font-weight:700;font-size:14px;margin-top:4px}.duelo em .ico{width:16px;height:16px;color:var(--ok)}
+.letra{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font:900 24px var(--ft);color:#07081f;flex:none}.lado-A .letra{background:var(--a)}.lado-B .letra{background:var(--b)}.duelo .lado-A.ganhou{border-color:var(--a);box-shadow:0 0 26px rgba(51,140,237,.3)}.duelo .lado-B.ganhou{border-color:var(--b);box-shadow:0 0 26px rgba(231,102,36,.3)}
+.divide{display:flex;gap:2px;height:16px;margin-top:12px}.divide i{display:block;min-width:4px}.divide .a{background:var(--a)}.divide .b{background:var(--b)}.divide i:first-child{border-radius:4px 0 0 4px}.divide i:last-child{border-radius:0 4px 4px 0}.divide i:only-child{border-radius:4px}.grande .letra{width:60px;height:60px;font-size:34px}.grande .lados b{font:900 22px var(--ft)}.grande .divide{height:24px}.placar+.placar{margin-top:24px}.placar p{margin:0 0 8px}
+.lista{list-style:none;margin:0;padding:0}.lista li{display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--linha)}.lista li:first-child{border:0;padding-top:0}.lista small{display:block}.lista li a:not(.selo){color:var(--texto);font-weight:600}.vezes{font:900 20px var(--ft);width:66px;flex:none}.cresce{flex:1}
+.barras{list-style:none;margin:0;padding:0;display:grid;gap:14px}.barras .l{display:flex;justify-content:space-between;gap:12px;font-size:15px}.barras .l span{overflow-wrap:anywhere}.trilho{height:12px;margin-top:5px}.trilho i{display:block;height:100%;min-width:2px;background:var(--viol);border-radius:0 4px 4px 0}
+.barra{height:12px;background:var(--sup2);border-radius:99px;overflow:hidden;margin:8px 0 4px}.barra i{display:block;height:100%;min-width:3px;background:var(--viol);border-radius:99px}.metas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 28px}.metas b{font:900 24px var(--ft)}.metas .l{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.funil{list-style:none;margin:0;padding:0}.funil li:not(.passa) b{font:900 24px var(--ft)}.funil .eb{height:24px;min-width:3px;background:var(--viol);border-radius:0 4px 4px 0;margin-bottom:4px}.funil .passa{padding:10px 0 10px 14px;margin:6px 0 6px 10px;border-left:2px dashed var(--linha);color:var(--apagado);font-size:14px}
+.graf{position:relative;height:260px}.graf.baixo{height:180px}.graf.alto{height:330px}.graf svg{display:block;width:100%;height:100%;border-radius:8px}.graf text{font:13px var(--fx);fill:var(--apagado)}.graf .forte{fill:var(--texto);font-weight:700}.graf .eixo{stroke:var(--linha)}
+.dica{position:absolute;left:0;top:0;pointer-events:none;background:#fff;color:#10132e;border-radius:10px;padding:8px 12px;font-size:14px;line-height:1.35;width:max-content;max-width:230px;box-shadow:0 8px 30px #0008;z-index:5;visibility:hidden}.dica b{display:block;font-size:16px}
+.leg{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--apagado)}.leg span{display:flex;align-items:center;gap:7px}.leg i{width:12px;height:12px;border-radius:50%}
+.tab summary{cursor:pointer;min-height:44px;padding-top:10px;color:var(--apagado);font-size:15px}
+.rolar{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}th,td{padding:11px 12px;border-bottom:1px solid var(--linha);text-align:right;white-space:nowrap}thead th{color:var(--apagado);font-weight:600;font-size:14px}th:first-child{text-align:left;white-space:normal;min-width:240px;font-weight:500}.esq,#saiu td,#saiu thead th{text-align:left}td.esq{white-space:normal;min-width:170px}tbody a:not(.selo){color:var(--texto)}tbody tr:hover{background:var(--sup2)}
+thead button{all:unset;cursor:pointer;min-height:32px;line-height:32px}thead button:focus-visible{outline:3px solid #fff}thead [aria-sort] button{color:var(--texto)}
+.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px}.dia{background:var(--sup);border:1px solid var(--linha);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.coment{margin:0;padding:0;list-style:none;display:grid;gap:10px}.coment li{background:var(--sup2);border-radius:4px 16px 16px 16px;padding:12px 14px;display:flex;justify-content:space-between;gap:12px;overflow-wrap:anywhere}.coment small{white-space:nowrap;display:flex;gap:6px;align-items:center}.coment .ico{width:16px;height:16px}
+ul.dicas{margin:0;padding-left:20px;display:grid;gap:8px}.vazio{color:var(--apagado);border:1px dashed var(--linha);border-radius:14px;padding:18px}
+.atalhos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin-top:16px}.atalhos a{display:flex;align-items:center;gap:12px;min-height:60px;padding:0 18px;border-radius:16px;background:var(--sup2);border:1px solid var(--linha);color:var(--texto);font-weight:700;text-decoration:none}.atalhos a:hover{border-color:var(--azul)}.atalhos .ico{color:var(--azul);width:26px;height:26px}
+.grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:24px;align-items:start}label{display:block;font-size:15px;font-weight:600;margin:14px 0 6px}
+input,select,textarea{width:100%;background:var(--noite);color:var(--texto);border:1px solid #5a63a8;border-radius:12px;padding:12px;min-height:48px;font:inherit}textarea{min-height:110px}#busca{max-width:280px}
+.bt{background:#4d58ea;color:#fff;border:0;border-radius:12px;min-height:50px;padding:0 20px;font:700 16px var(--fx);cursor:pointer;width:100%;margin-top:16px}.bt:hover{background:#5661f0}.bt:disabled{opacity:.5}.votos{display:flex;gap:10px;flex-wrap:wrap}.voto{width:auto;margin:0;background:var(--sup2);border:1px solid var(--azul)}
+.aviso{font-size:15px;margin-top:10px;min-height:22px}.refs{display:grid;gap:10px}.ref{border:1px solid var(--linha);background:var(--sup);border-radius:14px;padding:14px;overflow-wrap:anywhere}
+.entrar{max-width:430px;margin:12vh auto 0}.entrar .marca{font-size:40px;padding:0 0 20px}.entrar .cartao{padding:26px}
+@media(max-width:1180px){.slots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.grade{grid-template-columns:minmax(0,1fr)}.menu{display:none}main,.topo{margin-left:0}main{padding-bottom:110px}.topo{padding-top:14px}.canais{width:100%}.canais a{flex:1;justify-content:center;padding:0 8px;font-size:15px}.redes{margin:0;width:100%}.redes a{flex:1;justify-content:center;padding:0 6px}
+.embaixo{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;inset:auto 0 0;z-index:30;background:#0a0c26;border-top:1px solid var(--linha);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}.embaixo a,.embaixo button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;border:0;border-radius:12px;background:none;color:var(--apagado);font:600 13px var(--fx);text-decoration:none;cursor:pointer}.embaixo [aria-current=page]{color:#fff;background:#3b44c8}
+.folha[open]{display:block;width:100%;max-width:none;margin:auto 0 0;border:0;border-top:1px solid var(--linha);border-radius:24px 24px 0 0;background:#0d1030;color:var(--texto);padding:20px 16px calc(24px + env(safe-area-inset-bottom))}.folha::backdrop{background:#000a}.folha div{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.folha a{display:flex;align-items:center;gap:12px;min-height:56px;padding:0 14px;border-radius:14px;background:var(--sup2);color:var(--texto);font-weight:600;text-decoration:none}}
+@media(max-width:560px){.slots{grid-template-columns:minmax(0,1fr)}.numeros{grid-template-columns:1fr 1fr;gap:10px}.num{padding:14px}.num .r .ico{display:none}.cartao{padding:16px}.duelo .lados{grid-template-columns:1fr}.graf{height:230px}#busca{max-width:none}
+#saiu,#saiu tbody,#saiu tr,#saiu td,#saiu th{display:block;border:0;padding:3px 0}#saiu thead{display:none}#saiu tr{border-bottom:1px solid var(--linha);padding:12px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body style="--brasa:<?= $C['cor'] ?>;--sobre:<?= $cn === 'nico' ? '#0b1020' : '#fff' ?>">
-<div class="casca">
-<header>
-  <div class="lua" aria-hidden="true"></div>
-  <div style="flex:1;min-width:0">
-    <h1><?= $C['h1'] ?></h1>
-    <p class="sub">Estúdio dos canais: números de cada plataforma, o funil de quem chega até virar inscrito, a análise da semana, o que vem aí e a caixa de ideias.</p>
-    <?php if ($dono): ?><div class="canais" role="tablist" aria-label="Canal"><?php foreach ($CANAIS as $k => $c): ?><a href="?canal=<?= $k ?>" class="<?= $k === $cn ? 'on' : '' ?>"><?= $h($c['nome']) ?></a><?php endforeach; ?></div><?php endif; ?>
-    <div class="plat">
-      <a href="<?= $h($C['yt']) ?>" target="_blank" rel="noopener">YouTube</a>
-      <a href="<?= $h($C['tt']) ?>" target="_blank" rel="noopener">TikTok</a>
-      <a href="https://www.instagram.com/grana.com.nico/" target="_blank" rel="noopener">Instagram</a>
-      <?php if ($dono): ?><a href="?sair=1">Sair</a><?php endif; ?>
+<body style="--canal:<?= $C['cor'] ?>">
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<?php foreach ([
+  'casa' => '<path d="M3 11 12 3l9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>', 'voto' => '<path d="M4 4h16v12H9l-5 4z"/><path d="m9 10 2 2 4-4"/>', 'agenda' => '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  'youtube' => '<rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/>', 'instagram' => '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01"/>', 'tiktok' => '<path d="M14 3v11.5a4 4 0 1 1-4-4M14 3c.4 3 2.4 5 5.5 5.2"/>',
+  'funil' => '<path d="M3 4h18l-7 9v7l-4-2v-5z"/>', 'grafico' => '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>', 'radar' => '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="m12 12 6-6"/>', 'ideia' => '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/>',
+  'mais' => '<path d="M4 6h16M4 12h16M4 18h16"/>', 'sair' => '<path d="M10 4H5v16h5M15 8l4 4-4 4M19 12H9"/>', 'play' => '<path d="m8 5 11 7-11 7z"/>', 'gente' => '<circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 4.5a4 4 0 0 1 0 7M22 21c0-3-1.5-5-4-5.7"/>', 'olho' => '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', 'curtir' => '<path d="M12 20S3 14.500 3 8.500A4.500 4.500 0 0 1 12 7a4.500 4.500 0 0 1 9 1.500C21 14.500 12 20 12 20z"/>',
+  'sobe' => '<path d="M12 19V5M6 11l6-6 6 6"/>', 'cai' => '<path d="M12 5v14M6 13l6 6 6-6"/>', 's-ok' => '<path d="m5 12 5 5 9-10"/>', 's-hora' => '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', 's-erro' => '<path d="M12 3 2 20h20zM12 10v4M12 17h.01"/>', 's-pausa' => '<circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/>', 's-nada' => '<path d="M6 12h12"/>',
+] as $k => $p): ?><symbol id="i-<?= $k ?>" viewBox="0 0 24 24"><?= $p ?></symbol><?php endforeach; ?>
+</defs></svg>
+
+<?php if (!$dono): ?>
+<main style="margin:0 auto">
+  <div class="entrar">
+    <h1 class="marca">Estúdio <b>Bueno</b></h1>
+    <div class="cartao">
+      <h3>Entrar</h3>
+      <p class="sub"><?= $temSenha ? 'Os números dos canais ficam só pra você.' : 'Primeiro acesso: crie a senha do estúdio (só você vai usar).' ?></p>
+      <form method="post">
+        <label for="senha"><?= $temSenha ? 'Senha do estúdio' : 'Crie uma senha (mínimo 6 caracteres)' ?></label>
+        <input id="senha" name="senha" type="password" required autocomplete="<?= $temSenha ? 'current-password' : 'new-password' ?>">
+        <button class="bt" type="submit"><?= $temSenha ? 'Entrar' : 'Criar senha e entrar' ?></button>
+        <div class="aviso t-erro" role="alert"><?= $h($erro ?? '') ?></div>
+      </form>
     </div>
+  </div>
+</main>
+<?php else: ?>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<nav class="menu" aria-label="Menu principal">
+  <h1 class="marca">Estúdio <b>Bueno</b><small>Seus canais no automático</small></h1>
+  <?php foreach ($MENU as $g => $its): ?><div class="grupo"><?= $g ?></div><?php foreach ($its as $id => [$rot, $ic]): ?><a href="#<?= $id ?>" data-aba="<?= $id ?>"><?= $ico($ic) . $rot ?></a><?php endforeach; endforeach; ?>
+  <div class="fim"><a href="?sair=1"><?= $ico('sair') ?>Sair</a></div>
+</nav>
+<nav class="embaixo" aria-label="Menu rápido">
+  <?php foreach (['geral' => ['Início', 'casa'], 'publico' => ['Votos', 'voto'], 'calendario' => ['Agenda', 'agenda'], 'shorts' => ['YouTube', 'youtube']] as $id => [$rot, $ic]): ?><a href="#<?= $id ?>" data-aba="<?= $id ?>"><?= $ico($ic) . $rot ?></a><?php endforeach; ?>
+  <button type="button" id="abre-mais" aria-haspopup="dialog"><?= $ico('mais') ?>Mais</button>
+</nav>
+<dialog class="folha" id="folha" aria-label="Todas as telas"><h3>Todas as telas</h3><div><?php foreach ($MENU as $its) foreach ($its as $id => [$rot, $ic]): ?><a href="#<?= $id ?>" data-aba="<?= $id ?>"><?= $ico($ic) . $rot ?></a><?php endforeach; ?><a href="?sair=1"><?= $ico('sair') ?>Sair</a></div><form method="dialog"><button class="bt">Fechar</button></form></dialog>
+
+<header class="topo">
+  <nav class="canais" aria-label="Escolher o canal"><?php foreach ($CANAIS as $k => $c): ?><a href="?canal=<?= $k ?>" style="--c:<?= $c['cor'] ?>" <?= $k === $cn ? 'aria-current="true"' : '' ?>><?= $h($c['nome']) ?></a><?php endforeach; ?></nav>
+  <div class="redes" role="group" aria-label="Abrir o perfil em cada rede">
+    <a href="<?= $h($C['yt']) ?>" target="_blank" rel="noopener"><?= $ico('youtube') ?>YouTube</a>
+    <a href="<?= $h($C['tt']) ?>" target="_blank" rel="noopener"><?= $ico('tiktok') ?>TikTok</a>
+    <a href="https://www.instagram.com/grana.com.nico/" target="_blank" rel="noopener"><?= $ico('instagram') ?>Instagram</a>
   </div>
 </header>
 
-<?php if (!$dono): ?>
-  <div class="cartao trava" style="max-width:420px;margin:30px auto">
-    <h2 style="margin-top:0">Entrar no estúdio</h2>
-    <p class="sub"><?= $temSenha ? 'Os números do canal ficam só pra você.' : 'Primeiro acesso: crie a senha do estúdio (só você vai usar).' ?></p>
-    <form method="post" style="text-align:left">
-      <label for="senha"><?= $temSenha ? 'Senha do estúdio' : 'Crie uma senha (mínimo 6 caracteres)' ?></label>
-      <input id="senha" name="senha" type="password" autocomplete="<?= $temSenha ? 'current-password' : 'new-password' ?>">
-      <button type="submit"><?= $temSenha ? 'Entrar' : 'Criar senha e entrar' ?></button>
-      <div class="aviso"><?= $h($erro ?? '') ?></div>
-    </form>
-  </div>
-<?php else: ?>
+<main id="conteudo" tabindex="-1">
 
-<?php $SAU = $estado['saude'] ?? null; if ($SAU): $corS = ['ok' => '#45d483', 'atencao' => '#f3a83b', 'erro' => '#e0392b'][$SAU['status'] ?? 'ok'] ?? '#9aa3b8'; $txtS = ['ok' => 'Tudo certo', 'atencao' => 'Atenção', 'erro' => 'Problema'][$SAU['status'] ?? 'ok'] ?? '?'; ?>
-<details class="cartao" style="border-color:<?= $corS ?>;margin:10px 0" <?= ($SAU['status'] ?? 'ok') !== 'ok' ? 'open' : '' ?>>
-  <summary style="cursor:pointer;font-weight:700"><span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:<?= $corS ?>;margin-right:8px"></span>Saúde do sistema: <?= $h($txtS) ?> <small style="font-weight:400;color:var(--apagado)">· conferido <?= $h(isset($SAU['gerado']) ? date('d/m H:i', strtotime($SAU['gerado'])) : '') ?></small></summary>
-  <ul class="dicas" style="margin-top:10px"><?php foreach (($SAU['itens'] ?? []) as $it): ?>
-    <li><?= !empty($it['ok']) ? '✅' : (!empty($it['grave']) ? '🛑' : '⚠️') ?> <b><?= $h($it['nome'] ?? '') ?>:</b> <?= $h($it['detalhe'] ?? '') ?></li>
-  <?php endforeach; ?></ul>
-</details>
-<?php endif; ?>
+<!-- INÍCIO -->
+<section class="aba" id="aba-geral" aria-labelledby="t-geral">
+  <div class="cab"><div><h2 id="t-geral"><?= $h($C['nome']) ?></h2><p class="sub"><?= !empty($M['atualizado']) ? 'Números de ' . $h(date('d/m \à\s H:i', strtotime($M['atualizado']))) : 'Aguardando a primeira coleta' ?>. Atualiza sozinho ao longo do dia, sem o seu PC.</p></div></div>
+  <?php if ($SAU = $estado['saude'] ?? null): $st = $SAU['status'] ?? 'ok'; $ruins = array_values(array_filter($SAU['itens'] ?? [], fn($i) => empty($i['ok']))); ?>
+  <details class="alerta" <?= $st === 'erro' ? 'open' : '' ?>><summary><span class="com-ico t-<?= $h($st) ?>"><?= $ico($st === 'ok' ? 's-ok' : 's-erro') ?></span><span><?= !$ruins ? 'Tudo funcionando' : $h(count($ruins) === 1 ? $ruins[0]['nome'] . ': ' . $ruins[0]['detalhe'] : count($ruins) . ' pontos pedem atenção') ?></span><small>ver tudo</small></summary>
+    <ul><?php foreach ($SAU['itens'] ?? [] as $it): $c = !empty($it['ok']) ? 'ok' : (!empty($it['grave']) ? 'erro' : 'atencao'); ?><li><span class="t-<?= $c ?>"><?= $ico($c === 'ok' ? 's-ok' : 's-erro') ?></span><span><b><?= $h($it['nome'] ?? '') ?>:</b> <?= $h($it['detalhe'] ?? '') ?></span></li><?php endforeach; ?></ul></details>
+  <?php endif; ?>
 
-<nav class="abas" role="tablist">
-  <?php foreach (['geral' => 'Visão geral', 'posts' => 'Publicações', 'longos' => 'YouTube deitado', 'shorts' => 'YouTube Shorts', 'tiktok' => 'TikTok', 'instagram' => 'Instagram', 'funil' => 'Funil', 'radar' => 'Radar viral', 'semana' => 'Análise da semana', 'calendario' => 'Criação e agenda', 'refs' => 'Ideias e referências'] as $id => $rot): ?>
-    <button role="tab" data-aba="<?= $id ?>" aria-selected="false"><?= $rot ?></button>
-  <?php endforeach; ?>
-</nav>
-<p class="ap">Números atualizados <?= !empty($M['atualizado']) ? 'em ' . $h(date('d/m H:i', strtotime($M['atualizado']))) : '(aguardando a 1ª coleta)' ?> · atualiza sozinho de hora em hora, sem precisar do seu PC.</p>
-
-<!-- VISÃO GERAL -->
-<section class="aba" id="aba-geral">
   <div class="numeros">
-    <div class="num"><b><?= $n($inscritos) ?></b><span>inscritos no YouTube</span></div>
-    <div class="num"><b><?= isset($ig['seguidores']) ? $n($ig['seguidores']) : '–' ?></b><span>seguidores no Instagram</span></div>
-    <div class="num"><b><?= $n($totViews) ?></b><span>views somadas (YouTube e Instagram)</span></div>
-    <div class="num"><b><?= $n($plat['Shorts']['eng'] + $plat['Longos 16:9']['eng'] + $plat['Instagram']['eng']) ?></b><span>curtidas + comentários</span></div>
-    <div class="num"><b><?= $conta('publicado') ?></b><span>posts publicados</span></div>
-    <div class="num"><b><?= $conta('agendado') ?></b><span>agendados</span></div>
+    <div class="num"><span class="r"><?= $ico('gente') ?>Inscritos no YouTube</span><b data-conta><?= $n($inscritos) ?></b><?php if ($sete): ?><span class="delta"><?= $mais($s7) ?> em 7 dias (antes: <?= $mais($sAntes) ?>)</span><?php endif; ?></div>
+    <div class="num"><span class="r"><?= $ico('olho') ?>Views no YouTube em 7 dias</span><b data-conta><?= $n($v7) ?></b><?php if ($sete): ?><span class="delta <?= $vDif >= 0 ? 'sobe' : 'cai' ?>"><?= $ico($vDif >= 0 ? 'sobe' : 'cai') . $n(abs($vDif)) . ($vDif >= 0 ? ' a mais' : ' a menos') ?> que nos 7 dias antes</span><?php endif; ?></div>
+    <div class="num"><span class="r"><?= $ico('instagram') ?>Seguidores no Instagram</span><b data-conta><?= isset($ig['seguidores']) ? $n($ig['seguidores']) : '–' ?></b><span class="delta">um perfil para os dois canais</span></div>
+    <div class="num"><span class="r"><?= $ico('curtir') ?>Curtidas e comentários</span><b data-conta><?= $n($plat['Shorts']['eng'] + $plat['Longos 16:9']['eng'] + $plat['Instagram']['eng']) ?></b><span class="delta">YouTube e Instagram, desde novembro</span></div>
   </div>
+
+  <div class="cab"><h3 class="h22">Os vídeos do dia</h3><div class="seg" role="group" aria-label="Escolher o dia"><button type="button" data-mostra="dia-hoje" aria-pressed="true">Hoje</button><button type="button" data-mostra="dia-amanha" aria-pressed="false">Amanhã</button></div></div>
+  <div id="dia-hoje"><?= $grade($hoje) ?></div><div id="dia-amanha" hidden><?= $grade($amanha) ?></div>
+
   <div class="duas">
-    <div class="cartao"><h3 style="margin-top:0;color:var(--ok)">Dando certo</h3><?= $veredito($bom) ?></div>
-    <div class="cartao"><h3 style="margin-top:0;color:#ff6b5e">Não está dando certo</h3><?php foreach ($fraco as [$tp, $q, $v]): ?><div class="ep"><span><b><?= $tp === 'Deitado' ? 'Os vídeos deitados' : 'Os Shorts' ?> quase não são vistos:</b> <?= $q ?> vídeos somam <?= $n($v) ?> views.</span></div><?php endforeach; ?><?= $veredito($ruim) ?></div>
+    <div class="cartao"><div class="topo-c"><h3>Votação do episódio <?= (int)($V['episodio'] ?? 0) ?: '' ?></h3><a href="#publico">Ver todos os votos</a></div><?= isset($V['A']) ? $duelo($V) : '<div class="vazio">A votação aparece aqui depois do primeiro episódio.</div>' ?></div>
+    <div class="cartao"><h3>Saldo de inscritos por dia</h3><div class="graf baixo" data-graf="saldo"></div></div>
   </div>
-  <p class="ap">O número grande compara com o vídeo do meio do mesmo tipo: 2× teve o dobro das views, 0,3× teve menos de um terço. Só entram vídeos com 2 a 21 dias no ar.</p>
+  <div class="cartao"><div class="topo-c"><h3>Views por dia no YouTube</h3><div class="seg" role="group" aria-label="Período do gráfico"><?php foreach ([7, 14, 30] as $q): ?><button type="button" data-periodo="<?= $q ?>" aria-pressed="<?= $q === 14 ? 'true' : 'false' ?>"><?= $q ?> dias</button><?php endforeach; ?></div></div>
+    <div class="graf" data-graf="views"></div><p class="ap">O YouTube fecha esses números com 1 a 3 dias de atraso<?= $ultDia ? '. Último dia fechado: ' . $h(substr($br($ultDia), 0, 5)) : '' ?>.</p>
+    <details class="tab"><summary>Ver em tabela</summary><div class="rolar"><table><thead><tr><th scope="col">Dia</th><th scope="col">Views</th><th scope="col">Saldo de inscritos</th></tr></thead><tbody><?php foreach (array_reverse(array_slice($DADOS['diario'], -30)) as $d): ?><tr><th scope="row"><?= $h($br($d['dia'])) ?></th><td><?= $n($d['views']) ?></td><td><?= $mais($d['saldo']) ?></td></tr><?php endforeach; ?></tbody></table></div></details></div>
   <div class="duas">
-    <div class="cartao"><h3 style="margin-top:0">Views por vitrine</h3><?= grafico_barras(array_map(fn($k, $v) => [$k, $v['views']], array_keys($plat), $plat)) ?></div>
-    <div class="cartao"><h3 style="margin-top:0">Média de views por <?= $C['tema'] ?></h3><?= grafico_barras(array_map(fn($k, $v) => [$k, round($v['views'] / max(1, $v['videos']))], array_keys($porLenda), $porLenda), 'var(--fila)') ?></div>
+    <div class="cartao"><h3 class="com-ico"><span class="t-ok"><?= $ico('sobe') ?></span>Dando certo</h3><?= $veredito($bom) ?></div>
+    <div class="cartao"><h3 class="com-ico"><span class="t-erro"><?= $ico('cai') ?></span>Não está dando certo</h3><?php foreach ($fraco as [$tp, $q, $v]): ?><p style="margin-top:0"><b><?= $tp === 'Deitado' ? 'Os vídeos deitados' : 'Os Shorts' ?> quase não são vistos:</b> <?= $q ?> vídeos somam <?= $n($v) ?> views.</p><?php endforeach; ?><?= $veredito($ruim) ?></div>
   </div>
-  <?php if ($top): ?><div class="cartao"><h3 style="margin-top:0">Campeão até agora</h3><b><?= $h($top['titulo']) ?></b> <span class="ap">(<?= $h($top['plat']) ?>)</span><div><?= $n($top['views']) ?> views · <?= $n($top['likes'] ?? 0) ?> curtidas</div></div><?php endif; ?>
-  <div class="cartao"><h3 style="margin-top:0">Metas de monetização</h3>
-    <?php foreach ($metas as [$rot, $a, $b]): ?><div class="meta"><div class="l"><span><?= $h($rot) ?></span><span class="ap"><?= $n($a) ?> / <?= $n($b) ?> · <?= $pct($a, $b) ?></span></div><?= $barra($a, $b) ?></div><?php endforeach; ?>
-    <p class="ap">Regras públicas das plataformas em nov/2026; confira no app antes de contar com elas.</p>
-  </div>
+  <p class="ap">O número grande compara com o vídeo do meio do mesmo tipo: 2× teve o dobro das views. Só entram vídeos com 2 a 21 dias no ar, por isso a série nova aparece aqui aos poucos.</p>
+  <div class="cartao"><h3>Metas para ganhar dinheiro</h3><div class="metas">
+    <?php foreach ($metas as [$rot, $a, $b]): if (str_starts_with($rot, 'TikTok')) continue; ?><div><div class="l"><span><?= $h($rot) ?></span><b><?= $pct(min($a, $b), $b) ?></b></div><?= $barra($a, $b) ?><small><?= $n($a) ?> de <?= $n($b) ?></small></div><?php endforeach; ?></div>
+    <p class="ap" style="margin-bottom:0">Regras públicas das plataformas em novembro de 2026. Confira no app antes de contar com elas. O TikTok pede 10 mil seguidores, mas não libera esse número para o painel.</p></div>
+  <div class="atalhos"><a href="#publico"><?= $ico('voto') ?>Ver votos</a><a href="#calendario"><?= $ico('agenda') ?>Abrir a agenda</a><a href="#refs"><?= $ico('ideia') ?>Mandar uma ideia</a></div>
 </section>
 
-<!-- PUBLICAÇÕES: o que saiu e o que não saiu em cada rede -->
-<section class="aba" id="aba-posts">
-  <p class="sub">O que foi criado e onde saiu. O YouTube é conferido direto no canal, não só no nosso registro.</p>
-  <div class="rolar" style="margin-top:12px"><table><thead><tr><th>Vídeo</th><th>Dia</th><th>Tipo</th><th>YouTube</th><th>TikTok</th><th>Instagram</th></tr></thead><tbody>
-  <?php foreach (array_slice(array_reverse($dias), 0, 60) as $d): ?><tr><td class="tv"><?= $h($d['lenda'] ?? '') ?></td><td><?= $h(substr($br($d['data'] ?? ''), 0, 5)) ?> <?= $h($d['hora'] ?? '') ?></td><td><?= ($d['tipo'] ?? '') === 'longo' ? 'Deitado' : 'Short' ?></td><?php foreach (['youtube', 'tiktok', 'instagram'] as $r): ?><td><?= $selo($d, $r) ?></td><?php endforeach; ?></tr><?php endforeach; ?>
-  </tbody></table></div>
+<!-- VOTOS -->
+<section class="aba" id="aba-publico" aria-labelledby="t-publico">
+  <div class="cab"><div><h2 id="t-publico">O que o público decidiu</h2><p class="sub">Votos A ou B somados do YouTube e do Instagram, um por pessoa. O próximo episódio segue quem ganha.<?= !empty($V['quando']) ? ' Contado em ' . $h(date('d/m \à\s H:i', strtotime($V['quando']))) . '.' : '' ?></p></div></div>
+  <?php if (!isset($V['A'])): ?><div class="vazio">Os votos aparecem aqui depois da primeira contagem.</div><?php else: ?>
+  <div class="cartao"><h3>Episódio <?= (int)$V['episodio'] ?> · votação mais recente</h3><?= $duelo($V, true) ?>
+    <p class="ap" style="margin-bottom:0"><?php $p = []; foreach (['youtube' => 'YouTube', 'instagram' => 'Instagram'] as $r => $rn) if (isset($V[$r])) $p[] = $rn . ': ' . (int)($V[$r]['A'] ?? 0) . ' na A, ' . (int)($V[$r]['B'] ?? 0) . ' na B (' . $n($V[$r]['comentarios'] ?? 0) . ' comentários)'; echo $h(implode(' · ', $p)); ?><?= $p ? '. ' : '' ?>O TikTok não deixa ler os comentários.</p></div>
+  <div class="duas">
+    <div class="cartao"><h3>Placar dos episódios</h3><?php if (!$hist): ?><div class="vazio">O placar começa no próximo episódio.</div><?php endif; foreach (array_reverse($hist) as $e): ?><div class="placar"><p><b>Episódio <?= (int)$e['episodio'] ?></b> <small><?= $h($e['titulo'] ?? '') ?></small></p><?= $duelo($e) ?></div><?php endforeach; ?></div>
+    <div class="cartao"><h3>Comentários que podem virar ideia</h3><?php if (empty($V['comentarios_destaque'])): ?><div class="vazio">Nenhum comentário fora dos votos ainda.</div><?php else: ?><ul class="coment"><?php foreach ($V['comentarios_destaque'] as $c): ?><li><span><?= $h($c['texto'] ?? '') ?></span><small><?= $ico(($c['rede'] ?? '') === 'instagram' ? 'instagram' : 'youtube') ?><span class="so-leitor"><?= $h($c['rede'] ?? '') ?></span><?= $ico('curtir') ?><span class="so-leitor">curtidas:</span> <?= (int)($c['curtidas'] ?? 0) ?></small></li><?php endforeach; ?></ul><?php endif; ?></div>
+  </div>
+  <div class="cartao"><h3>Qual abertura segura mais gente</h3><?php if (empty($V['ganchos'])): ?><div class="vazio">O teste começou em 15/12. O YouTube leva de 1 a 3 dias para dizer quanto cada vídeo foi assistido, e o ranking aparece aqui sozinho.</div><?php else: echo $barras(array_map(fn($g) => [$abertura($g['gancho']), $g['media_assistiu_pct'], $g['videos'] . ($g['videos'] === 1 ? ' vídeo' : ' vídeos') . ' · média de ' . $n($g['media_views']) . ' views'], $V['ganchos']), '%'); endif; ?></div>
+  <div class="cartao"><h3>Vídeos da série, do melhor para o pior</h3><div class="rolar" tabindex="0" role="region" aria-label="Tabela dos vídeos da série"><table class="ord"><thead><tr><th scope="col">Vídeo</th><th scope="col">Dia</th><th scope="col">Views YouTube</th><th scope="col">Assistem</th><th scope="col">Curtidas YouTube</th><th scope="col">Curtidas Instagram</th><th scope="col">Coment. Instagram</th></tr></thead><tbody>
+    <?php foreach ($V['ultimos_videos'] ?? [] as $v): ?><tr><th scope="row"><b><?= $h($v['titulo'] ?? '') ?></b><br><small><?= ($v['tipo'] ?? '') === 'novela' ? 'Novela' : 'História solta' ?><?= !empty($v['gancho']) ? ' · ' . $h($abertura($v['gancho'])) : '' ?> · “<?= $h($v['primeira_fala'] ?? '') ?>”</small></th><td data-v="<?= (int)strtotime($v['quando'] ?? '') ?>"><?= $h(substr($br($v['quando'] ?? ''), 0, 5)) ?></td><?php foreach (['views_youtube', 'assistiu_pct', 'curtidas_youtube', 'curtidas_instagram', 'comentarios_instagram'] as $k): $x = $v[$k] ?? null; ?><td data-v="<?= $h($x ?? -1) ?>"><?= $x === null ? '–' : $n($x) . ($k === 'assistiu_pct' ? '%' : '') ?></td><?php endforeach; ?></tr><?php endforeach; ?></tbody></table></div></div>
+  <?php endif; ?>
 </section>
 
-<!-- LONGOS -->
-<section class="aba" id="aba-longos">
-  <div class="numeros">
-    <div class="num"><b><?= $plat['Longos 16:9']['videos'] ?></b><span>vídeos longos</span></div>
-    <div class="num"><b><?= $n($plat['Longos 16:9']['views']) ?></b><span>views</span></div>
-    <div class="num"><b><?= $n($horasLongo) ?> h</b><span>horas assistidas</span></div>
-    <div class="num"><b><?= $pct($plat['Longos 16:9']['eng'], $plat['Longos 16:9']['views']) ?></b><span>engajamento</span></div>
-  </div>
-  <h2>Cada vídeo longo</h2><?= tabela($longos, $h, $n) ?>
-  <div class="cartao"><h3 style="margin-top:0">O que olhar aqui</h3><ul class="dicas">
-    <li><b>Retenção acima de 40%</b> num vídeo de 10+ min é sinal de que o YouTube vai empurrar. Abaixo de 25%, o gancho dos primeiros 20 s precisa mudar.</li>
-    <li><b>Horas assistidas</b> é a meta que paga: 4.000 h em 12 meses. Os longos "7 noites" (10 a 14 min) são feitos pra isso.</li>
-    <li>Longo que vai bem ganha <b>Parte 2</b> no calendário automaticamente.</li></ul></div>
+<!-- AGENDA -->
+<section class="aba" id="aba-calendario" aria-labelledby="t-cal">
+  <div class="cab"><div><h2 id="t-cal">Agenda</h2><p class="sub"><?= $h($C['horario']) ?>.</p></div></div>
+  <?php $fut = array_filter($dias, fn($d) => ($d['data'] ?? '') >= $hoje); $pas = array_reverse(array_filter($dias, fn($d) => ($d['data'] ?? '') < $hoje)); ?>
+  <?php if (!$fut): ?><div class="vazio">Nada criado de hoje em diante.</div><?php else: ?><div class="cal"><?php foreach ($fut as $d): ?><article class="dia"><?= $capa($d) ?><small><?= $h($d['data'] === $hoje ? 'Hoje' : ($d['data'] === $amanha ? 'Amanhã' : substr($br($d['data']), 0, 5))) ?> · <?= $h($d['hora'] ?? '') ?> · <?= ($d['tipo'] ?? '') === 'longo' ? 'Deitado' : 'Short' ?></small><h4><?= $h($d['lenda'] ?? '') ?></h4><small><?= $h($d['gancho'] ?? '') ?></small><div class="selos"><?= $selo($d, 'youtube') . $selo($d, 'tiktok') . $selo($d, 'instagram') ?></div></article><?php endforeach; ?></div><?php endif; ?>
+  <div class="cartao"><div class="topo-c"><h3>O que já saiu</h3><input type="search" id="busca" aria-label="Buscar vídeo pelo nome" placeholder="Buscar vídeo…"></div>
+  <div class="rolar"><table id="saiu"><thead><tr><th scope="col">Vídeo</th><th scope="col">Dia</th><th scope="col">YouTube</th><th scope="col">TikTok</th><th scope="col">Instagram</th></tr></thead><tbody>
+  <?php foreach ($pas as $d): ?><tr><th scope="row"><?= $h($d['lenda'] ?? '') ?></th><td><?= $h(substr($br($d['data'] ?? ''), 0, 5)) ?> · <?= $h($d['hora'] ?? '') ?><?= ($d['tipo'] ?? '') === 'longo' ? ' · deitado' : '' ?></td><?php foreach (['youtube', 'tiktok', 'instagram'] as $r): ?><td><?= $selo($d, $r) ?></td><?php endforeach; ?></tr><?php endforeach; ?>
+  </tbody></table></div><p class="ap" id="nada" role="status"></p></div>
 </section>
 
-<!-- SHORTS -->
-<section class="aba" id="aba-shorts">
-  <div class="numeros">
-    <div class="num"><b><?= $plat['Shorts']['videos'] ?></b><span>Shorts</span></div>
-    <div class="num"><b><?= $n($plat['Shorts']['views']) ?></b><span>views</span></div>
-    <div class="num"><b><?= $n($plat['Shorts']['videos'] ? $plat['Shorts']['views'] / $plat['Shorts']['videos'] : 0) ?></b><span>média por Short</span></div>
-    <div class="num"><b><?= $pct($plat['Shorts']['eng'], $plat['Shorts']['views']) ?></b><span>engajamento</span></div>
+<!-- YOUTUBE -->
+<section class="aba" id="aba-shorts" aria-labelledby="t-yt">
+  <div class="cab"><div><h2 id="t-yt">YouTube</h2><p class="sub">Todos os vídeos no ar desde novembro. Toque no título de uma coluna para ordenar.</p></div><div class="seg" role="group" aria-label="Tipo de vídeo"><button type="button" data-mostra="tipo-curto" aria-pressed="true">Shorts</button><button type="button" data-mostra="tipo-longo" aria-pressed="false">Deitados</button></div></div>
+  <?php $quatro = function ($k, $rot, $r3, $v3) use ($plat, $n, $pct) { foreach ([[$rot, $n($plat[$k]['videos'])], ['Views', $n($plat[$k]['views'])], [$r3, $v3], ['Curtem ou comentam', $pct($plat[$k]['eng'], $plat[$k]['views'])]] as [$r, $v]) echo '<div class="num"><span class="r">' . $r . '</span><b>' . $v . '</b></div>'; }; ?>
+  <div id="tipo-curto">
+    <div class="numeros"><?php $quatro('Shorts', 'Shorts no ar', 'Média por Short', $n($plat['Shorts']['views'] / max(1, $plat['Shorts']['videos']))); ?></div>
+    <div class="cartao"><div class="topo-c"><h3>Quem segura o público ganha mais views?</h3><div class="leg"><span><i style="background:var(--a)"></i>Formato antigo</span><span><i style="background:var(--b)"></i>Série nova</span></div></div><div class="graf alto" data-graf="pontos"></div><p class="ap" style="margin-bottom:0">Cada bolinha é um Short. Mais à direita: as pessoas assistem mais do vídeo. Mais alto: mais views. A série nova entra quando o YouTube liberar a porcentagem dela. Os mesmos números estão na tabela abaixo.</p></div>
+    <div class="duas"><div class="cartao"><h3>Média de views por formato</h3><?= $barras(array_map(fn($k, $v) => [$k, round($v['views'] / max(1, $v['videos'])), $v['videos'] . ' vídeos'], array_keys($porLenda), $porLenda)) ?></div>
+    <div class="cartao"><h3>Como ler</h3><ul class="dicas"><li>No Short, o que manda é <b>quanto do vídeo as pessoas assistem</b>. Acima de 80%, a abertura está boa.</li><li>Curtidas e comentários acima de 3% das views é bom para canal novo.</li></ul></div></div>
+    <div class="cartao"><h3>Cada Short</h3><?= tabela($shorts, $h, $n) ?></div>
   </div>
-  <h2>Cada Short</h2><?= tabela($shorts, $h, $n) ?>
-  <div class="cartao"><h3 style="margin-top:0">O que olhar aqui</h3><ul class="dicas">
-    <li>No Short, a métrica que manda é <b>quantos continuam assistindo</b> depois do 1º segundo. Retenção acima de 80% = gancho bom.</li>
-    <li>Engajamento acima de 3% (curtidas + comentários sobre views) é bom pra canal novo.</li>
-    <li>Cada Short leva pro próximo da série: quem viu a Parte 1 cai na Parte 2.</li></ul></div>
-</section>
-
-<!-- TIKTOK -->
-<?php $env = fn($r, $st) => count(array_filter($dias, fn($d) => in_array($d['redes'][$r]['status'] ?? '', $st, true))); ?>
-<section class="aba" id="aba-tiktok">
-  <div class="numeros">
-    <div class="num"><b><?= $env('tiktok', ['PUBLICADO']) ?></b><span>publicados pelo sistema</span></div>
-    <div class="num"><b><?= $env('tiktok', ['RASCUNHO']) ?></b><span>enviados como rascunho</span></div>
-    <div class="num"><b><?= $env('tiktok', ['ERRO']) ?></b><span>com erro</span></div>
+  <div id="tipo-longo" hidden>
+    <div class="numeros"><?php $quatro('Longos 16:9', 'Vídeos deitados', 'Horas assistidas', $n($horasLongo)); ?></div>
+    <div class="cartao"><p style="margin:0">O formato antigo de 10 minutos parou porque quase ninguém via. No lugar entrou a <b>maratona</b>: os episódios juntos num vídeo só, segunda, quarta e sexta às 20h.</p></div>
+    <div class="cartao"><h3>Cada vídeo deitado</h3><?= tabela($longos, $h, $n) ?></div>
   </div>
-  <div class="cartao"><h3 style="margin-top:0">Views e seguidores do TikTok</h3><p style="margin:0">O TikTok ainda não liberou esses números para o nosso aplicativo. Por enquanto, veja no próprio app.</p></div>
 </section>
 
 <!-- INSTAGRAM -->
-<section class="aba" id="aba-instagram">
-  <p class="sub">@grana.com.nico recebe os Shorts dos dois canais, por isso os números são os mesmos nas duas páginas.</p>
-  <?php if (!empty($ig['erro'])): ?><div class="cartao" style="border-color:var(--brasa)">A última coleta falhou: <?= $h($ig['erro']) ?></div><?php endif; ?>
-  <div class="numeros">
-    <div class="num"><b><?= isset($ig['seguidores']) ? $n($ig['seguidores']) : '–' ?></b><span>seguidores</span></div>
-    <div class="num"><b><?= count($igv) ?></b><span>vídeos</span></div>
-    <div class="num"><b><?= !empty($ig['aviso']) ? '–' : $n($plat['Instagram']['views']) ?></b><span>views</span></div>
-    <div class="num"><b><?= $n($plat['Instagram']['eng']) ?></b><span>curtidas + comentários</span></div>
-  </div>
-  <?php if (!empty($ig['aviso'])): ?><p class="ap">O Instagram não liberou as views: <?= $h($ig['aviso']) ?></p><?php endif; ?>
-  <h2>Cada vídeo</h2><?= tabela($igv, $h, $n, false) ?>
+<section class="aba" id="aba-instagram" aria-labelledby="t-ig">
+  <div class="cab"><div><h2 id="t-ig">Instagram</h2><p class="sub">@grana.com.nico recebe vídeos dos dois canais, por isso os números são iguais nas duas páginas.</p></div></div>
+  <?php if (!empty($ig['erro'])): ?><div class="cartao t-erro">A última coleta falhou: <?= $h($ig['erro']) ?></div><?php endif; ?>
+  <div class="numeros"><div class="num"><span class="r">Seguidores</span><b><?= isset($ig['seguidores']) ? $n($ig['seguidores']) : '–' ?></b></div><div class="num"><span class="r">Vídeos</span><b><?= count($igv) ?></b></div><div class="num"><span class="r">Curtidas</span><b><?= $n($soma($igv, 'likes')) ?></b></div><div class="num"><span class="r">Comentários</span><b><?= $n($soma($igv, 'comentarios')) ?></b></div></div>
+  <?php if (!empty($ig['aviso'])): ?><p class="ap">As views não aparecem porque a chave do Instagram não tem essa permissão. Veja no app.</p><?php endif; ?>
+  <?php $igTop = $igv; usort($igTop, fn($a, $b) => ($b['likes'] + $b['comentarios']) <=> ($a['likes'] + $a['comentarios'])); ?>
+  <div class="cartao"><h3>Curtidas e comentários por vídeo</h3><?= $barras(array_map(fn($v) => [trim(preg_replace('/#\S+/u', '', $v['titulo'] ?? '')), $v['likes'] + $v['comentarios'], $v['likes'] . ' curtidas · ' . $v['comentarios'] . ' comentários'], array_slice($igTop, 0, 10))) ?></div>
+  <div class="cartao"><h3>Cada vídeo</h3><?= tabela($igv, $h, $n, false, empty($ig['aviso'])) ?></div>
+</section>
+
+<!-- TIKTOK -->
+<?php $env = fn($st) => count(array_filter($dias, fn($d) => ($d['redes']['tiktok']['status'] ?? '') === $st)); ?>
+<section class="aba" id="aba-tiktok" aria-labelledby="t-tt">
+  <div class="cab"><div><h2 id="t-tt">TikTok</h2><p class="sub">Recebe todos os vídeos em pé deste canal.</p></div></div>
+  <div class="numeros"><div class="num"><span class="r">Publicados</span><b><?= $env('PUBLICADO') ?></b></div><div class="num"><span class="r">Agendados</span><b><?= $env('AGENDADO') ?></b></div><div class="num"><span class="r">Com erro</span><b><?= $env('ERRO') ?></b></div></div>
+  <div class="cartao"><h3>Views e seguidores</h3><p style="margin:0">O TikTok não libera esses números nem os comentários para o painel. <a href="<?= $h($C['tt']) ?>" target="_blank" rel="noopener">Abrir o perfil no TikTok</a></p></div>
+  <div class="cartao"><h3>Vídeos enviados</h3><ul class="lista"><?php foreach (array_reverse(array_filter($dias, fn($d) => !empty($d['redes']['tiktok']))) as $d): ?><li><span class="cresce"><b><?= $h($d['lenda'] ?? '') ?></b><small><?= $h(substr($br($d['data']), 0, 5)) ?> · <?= $h($d['hora']) ?></small></span><?= $selo($d, 'tiktok') ?></li><?php endforeach; ?></ul></div>
 </section>
 
 <!-- FUNIL -->
-<section class="aba" id="aba-funil">
-  <p class="sub">Do primeiro contato até virar fã: quanto cada etapa segura da anterior.</p>
-  <div class="duas">
-    <div class="cartao"><h3 style="margin-top:0">YouTube (Shorts + longos)</h3><?= funil([
-      ['viram um vídeo', $plat['Shorts']['views'] + $plat['Longos 16:9']['views'], ''],
-      ['curtiram ou comentaram', $plat['Shorts']['eng'] + $plat['Longos 16:9']['eng'], ''],
-      ['se inscreveram (pelos vídeos)', ($plat['Shorts']['insc'] + $plat['Longos 16:9']['insc']) ?: null, 'aparece em 1–2 dias (Analytics)'],
-      ['inscritos no canal hoje', $inscritos, ''],
-    ], $h, $n) ?></div>
-    <div class="cartao"><h3 style="margin-top:0">Instagram</h3><?= funil([
-      ['viram um vídeo', $plat['Instagram']['views'], ''],
-      ['curtiram ou comentaram', $plat['Instagram']['eng'], ''],
-      ['seguem o perfil', (int)($ig['seguidores'] ?? 0), ''],
-    ], $h, $n) ?></div>
-  </div>
-  <div class="cartao"><h3 style="margin-top:0">Onde o funil vaza (e o que a série faz)</h3><ul class="dicas">
-    <li><b>Vê e não comenta:</b> todo episódio termina com a votação A ou B.</li>
-    <li><b>Comenta e não segue:</b> o voto só aparece no episódio seguinte, então seguir vale a pena.</li>
-    <li><b>Segue e não volta:</b> história contínua, com horário fixo e playlist da série em ordem.</li></ul></div>
-</section>
-
-<!-- CALENDÁRIO -->
-<section class="aba" id="aba-calendario">
-  <p class="sub"><?= $h($C['horario']) ?>. <?= !empty($base['atualizado']) ? 'Atualizado em ' . $h(date('d/m/Y H:i', strtotime($base['atualizado']))) : '' ?></p>
-  <?php if (!$dias): ?><div class="vazio">O calendário aparece aqui assim que o agendador mandar a primeira atualização.</div><?php else: ?>
-  <div class="cal">
-  <?php foreach ($dias as $d): $sit = $d['situacao'] ?? '?'; $thumb = $d['thumb'] ?? null; ?>
-    <article class="dia">
-      <?php if ($thumb && preg_match('#^thumbs/[a-z0-9\-]+\.jpg$#', $thumb)): ?><img src="<?= $h($thumb) ?>" alt="Thumbnail <?= $h($d['lenda'] ?? '') ?>" loading="lazy">
-      <?php else: ?><div class="sem"><?= ($d['tipo'] ?? '') === 'longo' ? 'VÍDEO LONGO 16:9' : 'SEM THUMB AINDA' ?></div><?php endif; ?>
-      <div class="info">
-        <span class="quando"><?= $h($br($d['data'] ?? '')) ?> · <?= $h($d['hora'] ?? '') ?> · <?= ($d['tipo'] ?? '') === 'longo' ? 'Deitado' : 'Short' ?></span>
-        <b><?= $h($d['lenda'] ?? '') ?><?= !empty($d['parte']) ? ' · Parte ' . (int)$d['parte'] : '' ?></b>
-        <span class="gancho"><?= $h($d['gancho'] ?? '') ?></span>
-        <span class="pilula" style="color:<?= $cor[$sit] ?? 'var(--apagado)' ?>">● <?= $h($sit) ?></span>
-        <div class="links">
-          <?php if (!empty($d['links']['youtube']) && str_starts_with($d['links']['youtube'], 'https://')): ?><a href="<?= $h($d['links']['youtube']) ?>" target="_blank" rel="noopener">YouTube</a><?php endif; ?>
-          
-        </div>
-      </div>
-    </article>
-  <?php endforeach; ?>
-  </div><?php endif; ?>
+<section class="aba" id="aba-funil" aria-labelledby="t-fu">
+  <div class="cab"><div><h2 id="t-fu">Do play até virar inscrito</h2><p class="sub">Quanta gente passa de uma etapa para a outra no YouTube, desde novembro.</p></div></div>
+  <div class="duas"><div class="cartao"><h3>Funil do YouTube</h3><?= $funil([['views', $plat['Shorts']['views'] + $plat['Longos 16:9']['views']], ['curtidas e comentários', $plat['Shorts']['eng'] + $plat['Longos 16:9']['eng']], ['inscritos que vieram dos vídeos', $plat['Shorts']['insc'] + $plat['Longos 16:9']['insc']]]) ?></div>
+  <div class="cartao"><h3>Onde as pessoas escapam e o que a série faz</h3><ul class="dicas"><li><b>Vê e não comenta:</b> todo episódio termina com a votação A ou B.</li><li><b>Comenta e não segue:</b> o resultado só aparece no episódio seguinte.</li><li><b>Segue e não volta:</b> história contínua, horário fixo e playlist em ordem.</li></ul></div></div>
 </section>
 
 <!-- RADAR VIRAL (coletado todo dia antes da produção) -->
 <section class="aba" id="aba-radar">
+  <div class="cab"><h2>Radar viral</h2></div>
   <?php if (!$RAD): ?><div class="vazio">O radar roda todo dia antes da produção e mostra aqui o que está explodindo no nicho.</div><?php else: ?>
-  <p class="sub">O que mais cresceu no nicho nas últimas <?= (int)($RAD['janela_horas'] ?? 72) ?> horas (views por hora) · atualizado <?= $h(date('d/m H:i', strtotime($RAD['atualizado'] ?? 'now'))) ?></p>
+  <p class="sub">Os vídeos que mais crescem nos canais de referência, em views por hora · atualizado <?= $h(date('d/m H:i', strtotime($RAD['atualizado'] ?? 'now'))) ?></p>
   <?php if (!empty($RAD['analise'])): $A = $RAD['analise']; ?>
-  <div class="cartao"><h3 style="margin-top:0">Engenharia reversa do dia</h3>
+  <div class="cartao"><h3>Engenharia reversa do dia</h3>
     <?php if (!empty($A['resumo'])): ?><p><?= $h($A['resumo']) ?></p><?php endif; ?>
     <?php foreach (['porque_viralizou' => 'Por que viralizou', 'padroes' => 'Padrões que se repetem', 'nossa_versao' => 'O que virou vídeo nosso'] as $k => $rot): if (empty($A[$k])) continue; ?>
       <h3><?= $rot ?></h3><ul class="dicas"><?php foreach ((array)$A[$k] as $x): ?><li><?= $h(is_array($x) ? implode(' — ', $x) : $x) ?></li><?php endforeach; ?></ul>
     <?php endforeach; ?></div>
   <?php endif; ?>
-  <div class="cartao"><h3 style="margin-top:0">Views por hora (top 10)</h3><?= grafico_barras(array_map(fn($v) => [$v['titulo'] ?? '', (float)($v['por_hora'] ?? 0)], array_slice($RAD['top'] ?? [], 0, 10)), $C['cor']) ?></div>
+  <div class="cartao"><h3>Views por hora (top 10)</h3><?= $barras(array_map(fn($v) => [$v['titulo'] ?? '', (float)($v['por_hora'] ?? 0)], array_slice($RAD['top'] ?? [], 0, 10))) ?></div>
   <div class="cal" style="margin-top:12px">
   <?php foreach (array_slice($RAD['top'] ?? [], 0, 15) as $v): ?>
     <article class="dia">
-      <?php if (!empty($v['thumb']) && str_starts_with($v['thumb'], 'https://i.ytimg.com/')): ?><img src="<?= $h($v['thumb']) ?>" alt="" loading="lazy"><?php else: ?><div class="sem"><?= $h($v['formato'] ?? '') ?></div><?php endif; ?>
-      <div class="info"><span class="quando"><?= $h($v['formato'] ?? '') ?> · <?= $n($v['por_hora'] ?? 0) ?> views/hora · <?= $n($v['views'] ?? 0) ?> no total</span>
-        <b><?= $h($v['titulo'] ?? '') ?></b><span class="gancho"><?= $h($v['canal'] ?? '') ?></span>
-        <div class="links"><?php if (!empty($v['link']) && str_starts_with($v['link'], 'https://youtu.be/')): ?><a href="<?= $h($v['link']) ?>" target="_blank" rel="noopener">ver no YouTube</a><?php endif; ?></div></div>
+      <?php if (!empty($v['thumb']) && str_starts_with($v['thumb'], 'https://i.ytimg.com/')): ?><div class="capa"><img src="<?= $h($v['thumb']) ?>" alt="" loading="lazy"></div><?php else: ?><div class="capa"><?= $h($v['formato'] ?? '') ?></div><?php endif; ?>
+      <small><?= $h($v['formato'] ?? '') ?> · <?= $n($v['por_hora'] ?? 0) ?> views/hora · <?= $n($v['views'] ?? 0) ?> no total</small>
+        <b><?= $h($v['titulo'] ?? '') ?></b><small><?= $h($v['canal'] ?? '') ?></small>
+        <div class="links"><?php if (!empty($v['link']) && str_starts_with($v['link'], 'https://youtu.be/')): ?><a href="<?= $h($v['link']) ?>" target="_blank" rel="noopener">Ver no YouTube</a><?php endif; ?></div>
     </article>
   <?php endforeach; ?></div>
   <?php endif; ?>
@@ -396,39 +433,40 @@ ul.dicas{margin:0;padding-left:20px}ul.dicas li{margin:6px 0}
 
 <!-- ANÁLISE DA SEMANA (escrita pela análise automática de domingo) -->
 <section class="aba" id="aba-semana">
+  <div class="cab"><h2>Análise da semana</h2></div>
   <?php if (!$REL): ?><div class="vazio">A primeira análise sai na sexta-feira: vídeo por vídeo, quais ganchos e chamadas deram mais retorno, e o plano da semana seguinte já ajustado.</div>
   <?php else: ?>
   <p class="sub">Semana <?= $h($REL['semana'] ?? implode(' a ', array_map($br, $REL['periodo'] ?? []))) ?> · gerada em <?= $h(isset($REL['gerado']) ? date('d/m H:i', strtotime($REL['gerado'])) : '') ?></p>
   <div class="numeros">
     <?php foreach (($REL['numeros'] ?? []) as $k => $v): ?><div class="num"><b><?= is_numeric($v) ? $n($v) : $h($v) ?></b><span><?= $h(str_replace('_', ' ', $k)) ?></span></div><?php endforeach; ?>
-    <?php if (isset($REL['nota'])): ?><div class="num"><b style="color:<?= $C['cor'] ?>"><?= $h($REL['nota']) ?>/10</b><span>nota da semana</span></div><?php endif; ?>
+    <?php if (isset($REL['nota'])): ?><div class="num"><b><?= $h($REL['nota']) ?>/10</b><span>nota da semana</span></div><?php endif; ?>
   </div>
-  <?php if (!empty($REL['erro'])): ?><div class="cartao" style="border-color:var(--brasa)">A análise falhou: <?= $h($REL['erro']) ?></div><?php endif; ?>
-  <?php if (!empty($REL['melhores_variantes'])): ?><div class="cartao"><h3 style="margin-top:0">O que mais rendeu (média de views)</h3><?= grafico_barras(array_map(fn($g) => [str_replace('=', ': ', $g['variante'] ?? ''), (float)($g['views_medias'] ?? 0)], array_slice($REL['melhores_variantes'], 0, 8)), $C['cor']) ?><p class="ap">Poucos vídeos por grupo: leia como pista, não como certeza.</p></div><?php endif; ?>
-  <?php if (!empty($REL['resumo'])): ?><div class="cartao"><h3 style="margin-top:0">Resumo</h3><p style="margin:0"><?= $h($REL['resumo']) ?></p></div><?php endif; ?>
+  <?php if (!empty($REL['erro'])): ?><div class="cartao" >A análise falhou: <?= $h($REL['erro']) ?></div><?php endif; ?>
+  <?php if (!empty($REL['melhores_variantes'])): ?><div class="cartao"><h3>O que mais rendeu (média de views)</h3><?= $barras(array_map(fn($g) => [str_replace(['cta=', 'genero=', 'duracao=', 'tom=', 'gancho=', 'legenda=', '-'], ['Final: ', 'Gênero: ', 'Duração: ', 'Tom: ', 'Abertura: ', 'Legenda: ', ' '], $g['variante'] ?? ''), (float)($g['views_medias'] ?? 0)], array_slice($REL['melhores_variantes'], 0, 8))) ?><p class="ap">Poucos vídeos por grupo: leia como pista, não como certeza.</p></div><?php endif; ?>
+  <?php if (!empty($REL['resumo'])): ?><div class="cartao"><h3>Resumo</h3><p style="margin:0"><?= $h($REL['resumo']) ?></p></div><?php endif; ?>
   <div class="duas">
-    <?php if (!empty($REL['melhores_ganchos'])): ?><div class="cartao"><h3 style="margin-top:0">Ganchos que mais seguraram (média de views)</h3><?= grafico_barras(array_map(fn($g) => [$g['tipo'] ?? '', (float)($g['media_views'] ?? 0)], $REL['melhores_ganchos']), $C['cor']) ?>
+    <?php if (!empty($REL['melhores_ganchos'])): ?><div class="cartao"><h3>Ganchos que mais seguraram (média de views)</h3><?= $barras(array_map(fn($g) => [$g['tipo'] ?? '', (float)($g['media_views'] ?? 0)], $REL['melhores_ganchos'])) ?>
       <ul class="dicas"><?php foreach ($REL['melhores_ganchos'] as $g): ?><li><b><?= $h($g['tipo'] ?? '') ?>:</b> "<?= $h($g['exemplo'] ?? '') ?>"</li><?php endforeach; ?></ul></div><?php endif; ?>
-    <?php if (!empty($REL['melhores_cta'])): ?><div class="cartao"><h3 style="margin-top:0">Chamadas (CTA) que mais deram retorno</h3><?= grafico_barras(array_map(fn($g) => [$g['tipo'] ?? '', (float)($g['media'] ?? 0)], $REL['melhores_cta']), 'var(--ok)') ?>
+    <?php if (!empty($REL['melhores_cta'])): ?><div class="cartao"><h3>Chamadas (CTA) que mais deram retorno</h3><?= $barras(array_map(fn($g) => [$g['tipo'] ?? '', (float)($g['media'] ?? 0)], $REL['melhores_cta'])) ?>
       <ul class="dicas"><?php foreach ($REL['melhores_cta'] as $g): ?><li><b><?= $h($g['tipo'] ?? '') ?>:</b> "<?= $h($g['exemplo'] ?? '') ?>" <span class="ap"><?= $h($g['medida'] ?? '') ?></span></li><?php endforeach; ?></ul></div><?php endif; ?>
   </div>
-  <?php if (!empty($REL['videos'])): ?><h2>Vídeo por vídeo</h2><div class="rolar"><table><thead><tr><th>Vídeo</th><th>Onde</th><th>Views</th><th>Retenção</th><th>Gancho</th><th>Chamada final</th><?php $det = !empty($REL['videos'][0]['veredito']); if ($det): ?><th>O que fez de diferente</th><th>Veredito</th><?php endif; ?></tr></thead><tbody>
-    <?php foreach ($REL['videos'] as $v): $vc = ['repetir' => 'var(--ok)', 'ajustar' => 'var(--prod)', 'parar' => 'var(--brasa)'][$v['veredito'] ?? ''] ?? 'var(--apagado)'; ?>
-      <tr><td class="tv"><?= $h($v['titulo'] ?? '') ?></td><td><?= $h($v['plataforma'] ?? (($v['tipo'] ?? '') === 'youtube_longo' ? 'Deitado' : 'Short')) ?></td><td><?= $n($v['views'] ?? 0) ?></td><td><?= isset($v['retencao']) || isset($v['retencao_pct']) ? number_format(min(100, $v['retencao'] ?? $v['retencao_pct']), 0) . '%' : '–' ?></td>
-        <td style="white-space:normal;min-width:160px;text-align:left"><b><?= $h($v['gancho_tipo'] ?? $v['variante']['gancho'] ?? '–') ?></b><br><span class="ap"><?= $h($v['gancho'] ?? '') ?></span></td><td style="white-space:normal;min-width:140px;text-align:left"><?= $h($v['cta'] ?? $v['variante']['cta'] ?? '–') ?></td>
-        <?php if ($det): ?><td style="white-space:normal;min-width:200px;text-align:left"><?= $h($v['nota'] ?? '') ?></td><td><span class="pilula" style="color:<?= $vc ?>"><?= $h($v['veredito'] ?? '') ?></span></td><?php endif; ?></tr>
-    <?php endforeach; ?></tbody></table></div><?php endif; ?>
+  <?php if (!empty($REL['videos'])): ?><div class="cartao"><h3>Vídeo por vídeo</h3><div class="rolar" tabindex="0" role="region" aria-label="Vídeo por vídeo"><table><thead><tr><th>Vídeo</th><th>Onde</th><th>Views</th><th>Retenção</th><th class="esq">Abertura</th><th class="esq">Final</th><?php $det = !empty($REL['videos'][0]['veredito']); if ($det): ?><th>O que fez de diferente</th><th>Veredito</th><?php endif; ?></tr></thead><tbody>
+    <?php foreach ($REL['videos'] as $v): $vc = ['repetir' => 'ok', 'ajustar' => 'pausa', 'parar' => 'erro'][$v['veredito'] ?? ''] ?? 'nada'; ?>
+      <tr><th scope="row"><?= $h($v['titulo'] ?? '') ?></th><td><?= $h($v['plataforma'] ?? (($v['tipo'] ?? '') === 'youtube_longo' ? 'Deitado' : 'Short')) ?></td><td><?= $n($v['views'] ?? 0) ?></td><td><?= isset($v['retencao']) || isset($v['retencao_pct']) ? number_format(min(100, $v['retencao'] ?? $v['retencao_pct']), 0) . '%' : '–' ?></td>
+        <td class="esq"><b><?= $h($v['gancho_tipo'] ?? $v['variante']['gancho'] ?? '–') ?></b><br><span class="ap"><?= $h($v['gancho'] ?? '') ?></span></td><td class="esq"><?= $h($v['cta'] ?? $v['variante']['cta'] ?? '–') ?></td>
+        <?php if ($det): ?><td class="esq"><?= $h($v['nota'] ?? '') ?></td><td><span class="selo <?= $vc ?>"><?= $ico('s-' . $vc, 's') . $h($v['veredito'] ?? '') ?></span></td><?php endif; ?></tr>
+    <?php endforeach; ?></tbody></table></div></div><?php endif; ?>
   <div class="duas">
-    <?php if (!empty($REL['decisoes'])): ?><div class="cartao"><h3 style="margin-top:0">O que muda a partir de agora</h3><ul class="dicas"><?php foreach ($REL['decisoes'] as $x): ?><li><?= $h($x) ?></li><?php endforeach; ?></ul></div><?php endif; ?>
-    <?php if (!empty($REL['proxima_semana'])): ?><div class="cartao"><h3 style="margin-top:0">Plano da próxima semana</h3><?php foreach ($REL['proxima_semana'] as $p): ?><div class="ep"><span class="nn" style="font-size:15px;width:56px"><?= $h($p['dia'] ?? '') ?></span><span><b><?= $h($p['tema'] ?? '') ?></b><br><span class="ap"><?= $h($p['por_que'] ?? '') ?></span></span></div><?php endforeach; ?></div><?php endif; ?>
+    <?php if (!empty($REL['decisoes'])): ?><div class="cartao"><h3>O que muda a partir de agora</h3><ul class="dicas"><?php foreach ($REL['decisoes'] as $x): ?><li><?= $h($x) ?></li><?php endforeach; ?></ul></div><?php endif; ?>
+    <?php if (!empty($REL['proxima_semana'])): ?><div class="cartao"><h3>Plano da próxima semana</h3><?php foreach ($REL['proxima_semana'] as $p): ?><div class="com-ico" style="margin-bottom:12px"><span style="width:56px;font-weight:700"><?= $h($p['dia'] ?? '') ?></span><span><b><?= $h($p['tema'] ?? '') ?></b><br><span class="ap"><?= $h($p['por_que'] ?? '') ?></span></span></div><?php endforeach; ?></div><?php endif; ?>
   </div>
   <div class="duas"><?php foreach (['novidades' => 'Novidades da semana', 'deu_bom' => 'O que deu bom', 'nao_deu_bom' => 'O que não deu bom', 'criacao' => 'Criação', 'radar' => 'Radar da semana'] as $k => $rot): if (empty($REL[$k])) continue; ?>
-    <div class="cartao"><h3 style="margin-top:0"><?= $rot ?></h3><ul class="dicas"><?php foreach ((array)$REL[$k] as $kk => $x): ?><li><?= is_string($kk) ? '<b>' . $h(str_replace('_', ' ', $kk)) . ':</b> ' : '' ?><?= $h(is_array($x) ? implode(' — ', $x) : $x) ?></li><?php endforeach; ?></ul></div>
+    <div class="cartao"><h3><?= $rot ?></h3><ul class="dicas"><?php foreach ((array)$REL[$k] as $kk => $x): ?><li><?= is_string($kk) ? '<b>' . $h(str_replace('_', ' ', $kk)) . ':</b> ' : '' ?><?= $h(is_array($x) ? implode(' — ', $x) : $x) ?></li><?php endforeach; ?></ul></div>
   <?php endforeach; ?></div>
   <?php if (!empty($REL['enquete']['opcoes'])): $votou = array_values(array_filter($refs, fn($r) => str_contains($r['nota'] ?? '', 'VOTO:'))); ?>
-  <div class="cartao"><h3 style="margin-top:0">Enquete: <?= $h($REL['enquete']['pergunta'] ?? 'O que você prefere?') ?></h3>
+  <div class="cartao"><h3>Enquete: <?= $h($REL['enquete']['pergunta'] ?? 'O que você prefere?') ?></h3>
     <p class="sub" style="margin:0 0 8px">Seu voto vai direto pra produção e entra no plano da semana.<?= $votou ? ' Último voto: <b>' . $h(trim(explode('VOTO:', $votou[0]['nota'])[1] ?? '')) . '</b>' : '' ?></p>
-    <div class="votos"><?php foreach ($REL['enquete']['opcoes'] as $o): ?><button type="button" class="voto" data-voto="<?= $h($o) ?>"><?= $h($o) ?></button><?php endforeach; ?></div>
+    <div class="votos"><?php foreach ($REL['enquete']['opcoes'] as $o): ?><button type="button" class="bt voto" data-voto="<?= $h($o) ?>"><?= $h($o) ?></button><?php endforeach; ?></div>
     <div class="aviso" id="voto-aviso" role="status"></div></div>
   <?php endif; ?>
   <?php endif; ?>
@@ -436,13 +474,14 @@ ul.dicas{margin:0;padding-left:20px}ul.dicas li{margin:6px 0}
 
 <!-- REFERÊNCIAS / IDEIAS -->
 <section class="aba" id="aba-refs">
+  <div class="cab"><h2>Mandar ideia</h2></div>
   <div class="grade"><div>
-    <h2 style="margin-top:12px">O que você já mandou</h2>
+    <h3 style="margin-bottom:12px">O que você já mandou</h3>
     <div class="refs">
     <?php if (!$refs): ?><div class="vazio">Nada ainda.</div><?php endif; ?>
     <?php foreach (array_slice($refs, 0, 40) as $r): ?>
       <div class="ref">
-        <div class="t"><?= $h(date('d/m H:i', strtotime($r['criado'] ?? 'now'))) ?> · <?= $h($r['tipo'] ?? '') ?> · <?= $h($r['status'] ?? 'nova') ?></div>
+        <div><small><?= $h(date('d/m H:i', strtotime($r['criado'] ?? 'now'))) ?> · <?= $h($r['tipo'] ?? '') ?> · <?= $h($r['status'] ?? 'nova') ?></small></div>
         <div><?= $h($r['nota'] ?? '') ?></div>
         <?php if (!empty($r['link'])): ?><a href="<?= $h($r['link']) ?>" target="_blank" rel="noopener"><?= $h($r['link']) ?></a><?php endif; ?>
         <?php if (!empty($r['arquivo'])): ?> · <a href="<?= $h($r['arquivo']) ?>" target="_blank">arquivo</a><?php endif; ?>
@@ -450,12 +489,12 @@ ul.dicas{margin:0;padding-left:20px}ul.dicas li{margin:6px 0}
       </div>
     <?php endforeach; ?>
     </div></div>
-  <aside class="lado" style="margin-top:12px">
-    <h2>Sugira uma ideia</h2>
+  <aside class="cartao" style="margin-top:0">
+    <h3>Sugira uma ideia</h3>
     <p class="sub" style="margin:0">Uma história, um tema, um vídeo que bombou ou um ajuste. A produção lê na próxima madrugada, analisa e responde aqui embaixo de cada ideia (ex.: "bacana, entra no dia 05").</p>
     <form id="form-ref">
-      <input type="hidden" name="canal" id="ref-canal" value="<?= $h($C['tag']) ?>">
-      <p class="ap" style="margin:10px 0 0">Vai pro canal: <b style="color:<?= $C['cor'] ?>"><?= $h($C['nome']) ?></b> (troque no topo)</p>
+      
+      <p class="ap" style="margin:10px 0 0">Vai pro canal: <b><?= $h($C['nome']) ?></b> (troque no topo)</p>
       <label for="ref-tipo">Tipo</label>
       <select id="ref-tipo" name="tipo">
         <option value="video">Vídeo de referência (estrutura, ritmo, visual)</option>
@@ -468,43 +507,157 @@ ul.dicas{margin:0;padding-left:20px}ul.dicas li{margin:6px 0}
       <textarea id="ref-nota" name="nota" placeholder="Ex.: quero esse ritmo de cortes e a voz mais lenta no começo"></textarea>
       <label for="ref-arquivo">Arquivo (opcional, até 50 MB)</label>
       <input id="ref-arquivo" name="arquivo" type="file" accept="image/*,video/*,application/pdf">
-      <button type="submit" id="ref-enviar">Enviar pra produção</button>
+      <button class="bt" type="submit" id="ref-enviar">Enviar pra produção</button>
       <div class="aviso" id="ref-aviso" role="status"></div>
     </form>
   </aside></div>
 </section>
 
+</main>
+
+<script type="application/json" id="dados"><?= json_encode($DADOS, JSON_HEX_TAG | JSON_HEX_AMP | JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE) ?></script>
 <script>
-const bts = [...document.querySelectorAll('nav.abas button')];
-function abre(id) {
-  if (!document.getElementById('aba-' + id)) id = 'geral';
-  bts.forEach((b) => b.setAttribute('aria-selected', b.dataset.aba === id));
-  document.querySelectorAll('.aba').forEach((s) => s.classList.toggle('on', s.id === 'aba-' + id));
+const $$ = (s, r = document) => [...r.querySelectorAll(s)], parado = matchMedia('(prefers-reduced-motion:reduce)').matches;
+// ---------- telas (os endereços antigos continuam valendo) ----------
+const VELHAS = { posts: 'calendario', longos: 'shorts' };
+function abre() {
+  let id = location.hash.slice(1); if (id === 'conteudo') return;
+  if (id === 'longos') document.querySelector('[data-mostra=tipo-longo]').click();
+  id = VELHAS[id] || id; if (!document.getElementById('aba-' + id)) id = 'geral';
+  $$('[data-aba]').forEach((a) => a.dataset.aba === id ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  $$('.aba').forEach((s) => s.classList.toggle('on', s.id === 'aba-' + id));
+  folha.close(); scrollTo(0, 0);
 }
-bts.forEach((b) => b.addEventListener('click', () => { history.replaceState(null, '', '#' + b.dataset.aba); abre(b.dataset.aba); }));
-abre(location.hash.slice(1));
-document.querySelectorAll('.canais a').forEach((a) => a.addEventListener('click', () => { a.href += location.hash; }));
-document.querySelectorAll('.voto').forEach((b) => b.addEventListener('click', async () => {
+const folha = document.getElementById('folha');
+document.getElementById('abre-mais').addEventListener('click', () => folha.showModal());
+folha.addEventListener('click', (e) => { if (e.target === folha || e.target.closest('a')) folha.close(); });
+addEventListener('hashchange', abre);
+$$('.canais a').forEach((a) => a.addEventListener('click', () => { a.hash = location.hash; }));
+// botões que trocam um bloco pelo outro (hoje/amanhã, Shorts/deitados)
+const aperta = (b) => $$('button', b.parentNode).forEach((x) => x.setAttribute('aria-pressed', x === b));
+$$('[data-mostra]').forEach((b) => b.addEventListener('click', () => { aperta(b); $$('[data-mostra]', b.parentNode).forEach((x) => { document.getElementById(x.dataset.mostra).hidden = x !== b; }); }));
+
+// ---------- próximo vídeo ----------
+const prox = $$('.slot[data-quando]').find((s) => new Date(s.dataset.quando) > Date.now());
+if (prox) {
+  const em = document.createElement('em'); prox.classList.add('proximo'); prox.querySelector('.horario').append(em);
+  const conta = () => { const m = Math.max(0, Math.round((new Date(prox.dataset.quando) - Date.now()) / 6e4)); em.textContent = 'Próximo: em ' + (m >= 60 ? Math.floor(m / 60) + ' h ' : '') + (m % 60) + ' min'; };
+  conta(); setInterval(conta, 3e4);
+}
+// números grandes contam até o valor, como nos vídeos
+if (!parado) $$('[data-conta]').forEach((el) => {
+  const fim = el.textContent, v = +fim.replace(/\./g, ''); if (!v) return; const t0 = performance.now();
+  (function q(t) { const p = Math.min(1, Math.max(0, (t - t0) / 900)); el.textContent = p < 1 ? Math.round(v * (1 - (1 - p) ** 3)).toLocaleString('pt-BR') : fim; if (p < 1) requestAnimationFrame(q); })(t0);
+});
+
+// ---------- gráficos ----------
+const D = JSON.parse(document.getElementById('dados').textContent), nb = (x) => x.toLocaleString('pt-BR');
+const dm = (d) => d.slice(8) + '/' + d.slice(5, 7), sem = (d) => ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'][new Date(d + 'T12:00').getDay()];
+let periodo = 14;
+function no(tag, at, pai, txt) { const e = document.createElementNS('http://www.w3.org/2000/svg', tag); for (const k in at) e.setAttribute(k, at[k]); if (txt != null) e.textContent = txt; pai.append(e); return e; }
+const redondo = (m) => { const p = 10 ** Math.floor(Math.log10(Math.max(1, m))); return [1, 2, 2.5, 5, 10].map((k) => k * p).find((k) => k >= m); };
+function base(el, resumo) {
+  const W = el.clientWidth, H = el.clientHeight; el.textContent = '';
+  const svg = no('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', tabindex: 0, 'aria-label': resumo }, el);
+  const dica = document.createElement('div'); dica.className = 'dica'; dica.setAttribute('role', 'status'); el.append(dica);
+  const mostra = (x, y, titulo, linha) => {
+    const b = document.createElement('b'); b.textContent = titulo; dica.replaceChildren(b, linha); dica.style.visibility = 'visible';
+    dica.style.left = Math.max(0, Math.min(W - dica.offsetWidth, x - dica.offsetWidth / 2)) + 'px'; dica.style.top = (y - dica.offsetHeight - 14 < 0 ? y + 16 : y - dica.offsetHeight - 14) + 'px';
+  };
+  return { W, H, svg, mostra, some: () => { dica.style.visibility = 'hidden'; } };
+}
+// mouse, toque e setas do teclado escolhem o ponto i
+function escolhe(g, total, acha, vai, sai) {
+  let i = total - 1; const some = () => { g.some(); sai(); };
+  g.svg.addEventListener('pointermove', (e) => { const r = g.svg.getBoundingClientRect(); vai(i = acha(e.clientX - r.left, e.clientY - r.top)); });
+  g.svg.addEventListener('pointerleave', some); g.svg.addEventListener('blur', some); g.svg.addEventListener('focus', () => { if (g.svg.matches(':focus-visible')) vai(i); });
+  g.svg.addEventListener('keydown', (e) => { const p = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!p) return; e.preventDefault(); vai(i = Math.max(0, Math.min(total - 1, i + p))); });
+}
+const vazio = (el) => { el.innerHTML = '<div class="vazio">O YouTube ainda não liberou esses números.</div>'; };
+const DES = {
+  views(el) {
+    const d = D.diario.slice(-periodo); if (d.length < 2) return vazio(el);
+    const soma = d.reduce((s, x) => s + x.views, 0), g = base(el, `Views por dia, últimos ${d.length} dias fechados. Total ${nb(soma)}. Use as setas para ver cada dia.`);
+    const E = 52, R = g.W - 14, T = 22, B = g.H - 28, top = redondo(Math.max(...d.map((x) => x.views))), X = (i) => E + (R - E) * i / (d.length - 1), Y = (v) => B - (B - T) * v / top;
+    for (const f of [0, .5, 1]) { no('line', { x1: E, x2: R, y1: Y(top * f), y2: Y(top * f), class: 'eixo' }, g.svg); no('text', { x: E - 8, y: Y(top * f) + 4, 'text-anchor': 'end' }, g.svg, nb(top * f)); }
+    const passo = Math.ceil(d.length / Math.max(2, Math.floor((R - E) / 70)));
+    d.forEach((x, i) => { if ((d.length - 1 - i) % passo === 0) no('text', { x: X(i), y: g.H - 8, 'text-anchor': i === d.length - 1 ? 'end' : 'middle' }, g.svg, dm(x.dia)); });
+    const gr = no('linearGradient', { id: 'gv', x1: 0, x2: 0, y1: 0, y2: 1 }, no('defs', {}, g.svg)); no('stop', { offset: 0, 'stop-color': '#9887ef', 'stop-opacity': .38 }, gr); no('stop', { offset: 1, 'stop-color': '#9887ef', 'stop-opacity': 0 }, gr);
+    const L = d.map((x, i) => `${i ? 'L' : 'M'}${X(i)} ${Y(x.views)}`).join('');
+    no('path', { d: `${L}L${R} ${B}L${E} ${B}Z`, fill: 'url(#gv)' }, g.svg);
+    no('path', { d: L, fill: 'none', stroke: '#9887ef', 'stroke-width': 2, 'stroke-linejoin': 'round', style: 'filter:drop-shadow(0 0 7px #7c5cff)' }, g.svg);
+    const m = d.reduce((a, x, i) => x.views > d[a].views ? i : a, 0);
+    no('circle', { cx: X(m), cy: Y(d[m].views), r: 5, fill: '#9887ef', stroke: '#0e1128', 'stroke-width': 2 }, g.svg);
+    no('text', { x: X(m), y: Y(d[m].views) - 10, class: 'forte', 'text-anchor': m > d.length * .85 ? 'end' : m < d.length * .15 ? 'start' : 'middle' }, g.svg, nb(d[m].views));
+    const c = no('g', { visibility: 'hidden' }, g.svg), l = no('line', { y1: T, y2: B, stroke: '#b0b6d9' }, c), p = no('circle', { r: 6, fill: '#fff', stroke: '#9887ef', 'stroke-width': 3 }, c);
+    escolhe(g, d.length, (x) => Math.max(0, Math.min(d.length - 1, Math.round((x - E) / (R - E) * (d.length - 1)))), (i) => { const x = X(i), y = Y(d[i].views); c.setAttribute('visibility', 'visible'); l.setAttribute('x1', x); l.setAttribute('x2', x); p.setAttribute('cx', x); p.setAttribute('cy', y); g.mostra(x, y, nb(d[i].views) + ' views', `${sem(d[i].dia)}, ${dm(d[i].dia)}`); }, () => c.setAttribute('visibility', 'hidden'));
+  },
+  saldo(el) {
+    const d = D.diario.slice(-14); if (!d.length) return vazio(el);
+    const g = base(el, `Saldo de inscritos por dia, últimos ${d.length} dias fechados. Total ${nb(d.reduce((s, x) => s + x.saldo, 0))}. Use as setas para ver cada dia.`);
+    const T = 20, B = g.H - 26, mx = Math.max(1, ...d.map((x) => x.saldo)), mn = Math.min(0, ...d.map((x) => x.saldo)), Y = (v) => T + (B - T) * (mx - v) / (mx - mn), pw = g.W / d.length, bw = Math.min(24, pw - 2);
+    const bs = d.map((x, i) => { const cx = pw * (i + .5), h = Math.abs(Y(x.saldo) - Y(0)), r = Math.min(4, h), s = x.saldo < 0 ? 1 : -1, y0 = Y(0), y1 = y0 + s * h, e = cx - bw / 2, f = cx + bw / 2;
+      return no('path', { d: h ? `M${e} ${y0}V${y1 - s * r}Q${e} ${y1} ${e + r} ${y1}H${f - r}Q${f} ${y1} ${f} ${y1 - s * r}V${y0}Z` : `M${e} ${y0}H${f}`, fill: '#9887ef' }, g.svg); });
+    no('line', { x1: 0, x2: g.W, y1: Y(0), y2: Y(0), stroke: '#5a63a8' }, g.svg);
+    const m = d.findIndex((x) => x.saldo === mx); if (mx > 0 && m >= 0) no('text', { x: pw * (m + .5), y: T - 6, 'text-anchor': 'middle', class: 'forte' }, g.svg, '+' + mx);
+    no('text', { x: 0, y: g.H - 6 }, g.svg, dm(d[0].dia)); no('text', { x: g.W, y: g.H - 6, 'text-anchor': 'end' }, g.svg, dm(d.at(-1).dia));
+    escolhe(g, d.length, (x) => Math.max(0, Math.min(d.length - 1, Math.floor(x / pw))), (i) => { bs.forEach((b, k) => b.setAttribute('opacity', k === i ? 1 : .45)); g.mostra(pw * (i + .5), Y(Math.max(0, d[i].saldo)), (d[i].saldo > 0 ? '+' : '') + d[i].saldo + ' inscritos', `${sem(d[i].dia)}, ${dm(d[i].dia)}`); }, () => bs.forEach((b) => b.setAttribute('opacity', 1)));
+  },
+  pontos(el) {
+    const d = D.pontos.slice().sort((a, b) => a.x - b.x); if (d.length < 2) return vazio(el);
+    const g = base(el, `${d.length} Shorts: quanto do vídeo as pessoas assistem e quantas views teve. Use as setas para ver cada um.`);
+    const E = 52, R = g.W - 14, T = 14, B = g.H - 46, top = redondo(Math.max(...d.map((x) => x.y))), x0 = Math.floor(d[0].x / 10) * 10, x1 = Math.max(x0 + 10, Math.ceil(d.at(-1).x / 10) * 10), X = (v) => E + (R - E) * (v - x0) / (x1 - x0), Y = (v) => B - (B - T) * v / top;
+    for (const f of [0, .5, 1]) { no('line', { x1: E, x2: R, y1: Y(top * f), y2: Y(top * f), class: 'eixo' }, g.svg); no('text', { x: E - 8, y: Y(top * f) + 4, 'text-anchor': 'end' }, g.svg, nb(top * f)); }
+    for (let v = x0; v <= x1; v += (x1 - x0 > 50 ? 20 : 10)) no('text', { x: X(v), y: B + 20, 'text-anchor': v === x1 ? 'end' : 'middle' }, g.svg, v + '%');
+    no('text', { x: (E + R) / 2, y: g.H - 6, 'text-anchor': 'middle' }, g.svg, 'quanto do vídeo as pessoas assistem');
+    const cs = d.map((p) => no('circle', { cx: X(p.x), cy: Y(p.y), r: 6, fill: p.nova ? '#e76624' : '#338ced', stroke: '#0e1128', 'stroke-width': 2 }, g.svg));
+    const marca = (i) => cs.forEach((c, k) => { c.setAttribute('r', k === i ? 9 : 6); c.setAttribute('opacity', i < 0 || k === i ? 1 : .5); });
+    escolhe(g, d.length, (x, y) => d.reduce((a, p, i) => { const q = (X(p.x) - x) ** 2 + (Y(p.y) - y) ** 2; return q < a[0] ? [q, i] : a; }, [1 / 0, 0])[1], (i) => { marca(i); g.mostra(X(d[i].x), Y(d[i].y), nb(d[i].y) + ' views · ' + Math.round(d[i].x) + '%', d[i].t); }, () => marca(-1));
+  },
+};
+const ro = new ResizeObserver((l) => l.forEach((e) => { if (e.contentRect.width) DES[e.target.dataset.graf](e.target); }));
+$$('[data-graf]').forEach((el) => ro.observe(el));
+$$('[data-periodo]').forEach((b) => b.addEventListener('click', () => { aperta(b); periodo = +b.dataset.periodo; DES.views(document.querySelector('[data-graf=views]')); }));
+
+// ---------- tabelas: ordenar e buscar ----------
+$$('table.ord').forEach((t) => $$('thead th', t).forEach((th, i) => {
+  const b = document.createElement('button'); b.type = 'button'; b.textContent = th.textContent; th.replaceChildren(b);
+  b.addEventListener('click', () => {
+    const cresce = th.getAttribute('aria-sort') === 'descending' || (!i && !th.hasAttribute('aria-sort')), v = (r) => i ? +r.cells[i].dataset.v : r.cells[0].textContent.trim();
+    $$('thead th', t).forEach((x) => { x.removeAttribute('aria-sort'); x.firstChild.textContent = x.firstChild.textContent.replace(/ [↑↓]$/, ''); });
+    th.setAttribute('aria-sort', cresce ? 'ascending' : 'descending'); b.textContent += cresce ? ' ↑' : ' ↓';
+    t.tBodies[0].append(...[...t.rows].slice(1).sort((x, y) => (i ? v(x) - v(y) : v(x).localeCompare(v(y), 'pt-BR')) * (cresce ? 1 : -1)));
+  });
+}));
+const simples = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+document.getElementById('busca').addEventListener('input', (e) => {
+  const q = simples(e.target.value.trim()); let tem = 0;
+  $$('#saiu tbody tr').forEach((r) => { r.hidden = !simples(r.cells[0].textContent).includes(q); tem += !r.hidden; });
+  document.getElementById('nada').textContent = tem ? '' : 'Nenhum vídeo com esse nome.';
+});
+
+// ---------- enquete e caixa de ideias ----------
+const TAG = '[<?= $C['tag'] ?>] ';
+$$('.voto').forEach((b) => b.addEventListener('click', async () => {
   const av = document.getElementById('voto-aviso'); av.textContent = 'Enviando voto…';
-  const fd = new FormData(); fd.set('tipo', 'lenda'); fd.set('nota', '[<?= $C['tag'] ?>] VOTO: ' + b.dataset.voto);
+  const fd = new FormData(); fd.set('tipo', 'lenda'); fd.set('nota', TAG + 'VOTO: ' + b.dataset.voto);
   try { const j = await (await fetch('api.php?acao=referencia', { method: 'POST', body: fd })).json(); av.textContent = j.ok ? 'Voto registrado: ' + b.dataset.voto : 'Não deu: ' + (j.erro || 'erro'); }
-  catch { av.textContent = 'Falhou a conexão.'; }
+  catch { av.textContent = 'Falhou a conexão. Tente de novo.'; }
 }));
 document.getElementById('form-ref').addEventListener('submit', async (e) => {
   e.preventDefault();
-  const f = e.target, aviso = document.getElementById('ref-aviso'), bt = document.getElementById('ref-enviar');
+  const aviso = document.getElementById('ref-aviso'), bt = document.getElementById('ref-enviar');
   bt.disabled = true; aviso.textContent = 'Enviando…';
   try {
-    const fd = new FormData(f); fd.set('nota', '[' + document.getElementById('ref-canal').value + '] ' + (fd.get('nota') || ''));
-    const r = await fetch('api.php?acao=referencia', { method: 'POST', body: fd });
-    const j = await r.json();
+    const fd = new FormData(e.target); fd.set('nota', TAG + (fd.get('nota') || ''));
+    const j = await (await fetch('api.php?acao=referencia', { method: 'POST', body: fd })).json();
     if (j.ok) { aviso.textContent = 'Enviado. A produção usa nas próximas criações.'; setTimeout(() => location.reload(), 900); }
     else aviso.textContent = 'Não deu: ' + (j.erro || 'erro');
   } catch { aviso.textContent = 'Falhou a conexão. Tente de novo.'; }
   bt.disabled = false;
 });
+abre();
 </script>
 <?php endif; ?>
-</div>
 </body>
 </html>

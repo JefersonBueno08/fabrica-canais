@@ -8,9 +8,9 @@ import { fileURLToPath } from "node:url";
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 // "A" sozinho, "letra b", "opção A", "voto b" ou começo com a letra MAIÚSCULA seguida de pontuação/emoji. "A padaria é linda" não é voto.
 export function voto(txt) {
-  const s = String(txt).trim(), so = s.normalize("NFD").replace(/[^a-zA-Z]/g, "").toLowerCase();
+  const s = String(txt).normalize("NFKC").trim(), so = s.normalize("NFD").replace(/[^a-zA-Z]/g, "").toLowerCase();
   if (/^a+$/.test(so) || /^b+$/.test(so)) return so[0].toUpperCase();
-  const m = s.match(/\b(?:letra|op[cç][aã]o|voto(?: na| no)?|team|time)\s+([ab])(?![a-zà-ú])/i) || s.match(/^([AB])\s*[^\sA-Za-zÀ-ú0-9]/);
+  const m = s.match(/\b(?:letra|op[cç][aã]o|voto(?: na| no)?|team|time)\s+([ab])(?![a-zà-ú])/i) || s.match(/^acho q(?:ue)?(?: [eé])?\s+([ab])[^\wà-ú]*$/i) || s.match(/^([ab])\s+(?:claro|com certeza|sem d[uú]vida|sempre)(?![a-zà-ú])/i) || s.match(/^([AB])\s*[^\sA-Za-zÀ-ú0-9]/);
   return m ? m[1].toUpperCase() : null;
 }
 // texto de comentário vai pro repositório público: sem nome, sem @, sem link, curto
@@ -18,7 +18,7 @@ export const limpa = (t) => String(t).replace(/@[\w.]+/g, "@...").replace(/https
 // nota do vídeo: views que foram assistidas de verdade + curtidas do Instagram (sem o % ainda, conta metade)
 export const nota = (v) => v.views_youtube * (v.assistiu_pct ?? 50) / 100 + 20 * (v.curtidas_instagram || 0);
 if (process.argv.includes("--teste")) {
-  for (const [t, v] of [["A", "A"], ["b", "B"], ["B!!! 🐺", "B"], ["letra a com certeza", "A"], ["Voto na B", "B"], ["A, porque a verdade vale mais", "A"], ["A padaria é linda", null], ["a vó merece", null], ["bom demais", null], ["letra bonita", null], ["", null]]) assert.equal(voto(t), v, t);
+  for (const [t, v] of [["A", "A"], ["b", "B"], ["B!!! 🐺", "B"], ["𝐀𝐚", "A"], ["Acho q b", "B"], ["B claro kakaka", "B"], ["acho que a padaria fecha", null], ["letra a com certeza", "A"], ["Voto na B", "B"], ["A, porque a verdade vale mais", "A"], ["A padaria é linda", null], ["a vó merece", null], ["bom demais", null], ["letra bonita", null], ["", null]]) assert.equal(voto(t), v, t);
   assert.equal(limpa("oi @fulano.1 olha https://x.com/a  isso"), "oi @... olha isso");
   assert.equal(nota({ views_youtube: 1000, assistiu_pct: 60, curtidas_instagram: 10 }), 800); assert.equal(nota({ views_youtube: 100 }), 50);
   console.log("contagem de votos ok"); process.exit(0);
@@ -36,6 +36,7 @@ async function igPost(link) {   // curtidas, nº de comentários e os comentári
   for (let i = 0; u && i < 10; i++) { const j = await igGet(u); c.push(...j.data); u = j.paging?.next; }
   return { curtidas: m.like_count ?? 0, comentarios: m.comments_count ?? 0, c };
 }
+const antes = lerJ(path.join(RAIZ, "radar/votos.json"), {});
 const saida = { quando: new Date().toISOString() };
 for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico"]]) {
   const todos = fs.readdirSync(path.join(RAIZ, "fila", canal)).map((id) => { const d = path.join(RAIZ, "fila", canal, id), r = lerJ(path.join(d, "roteiro.json")), y = lerJ(path.join(d, "feito.json"))?.publicado?.youtube_shorts; return ["pensao", "padaria"].includes(r?.serie) && y?.id ? { r, y, ig: lerJ(path.join(d, "redes.json"), {})?.instagram?.link } : null; })
@@ -67,6 +68,9 @@ for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico
   } catch (e) { base.erro_instagram = String(e.message).slice(0, 150); }
   for (const [q, v] of por) { base[v]++; const r = q.startsWith("ig:") ? "instagram" : "youtube"; base[r] && (base[r][v] = (base[r][v] || 0) + 1); }
   base.vencedor = base.A === base.B ? null : base.A > base.B ? "A" : "B";
+  // placar de cada episódio, pro painel: se as duas redes falharem, vale a contagem anterior
+  const hist = antes[canal]?.historico || [], velho = hist.find((h) => h.episodio === base.episodio);
+  base.historico = [...hist.filter((h) => h.episodio !== base.episodio), velho && !base.youtube && !base.instagram ? velho : { episodio: base.episodio, titulo: u.r.titulo, A: base.A, B: base.B, opcaoA: base.opcaoA, opcaoB: base.opcaoB, vencedor: base.vencedor }].sort((a, b) => a.episodio - b.episodio).slice(-30);
   base.comentarios_destaque = destaque.filter((c) => c.texto.length > 3).sort((a, b) => b.curtidas - a.curtidas).slice(0, 8);
   // como foram os últimos vídeos da série: a rotina repete o que o público gostou
   try {

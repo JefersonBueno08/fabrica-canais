@@ -35,6 +35,7 @@ async function thumbPara(slug, canal, dir) {
 }
 
 const agora = Date.now();
+const votos = lerJ(path.join(RAIZ, "radar/votos.json"), {});
 const canais = {}, ig = await instagram(lerEnv("fabrica-nico")), PAUSA = fs.existsSync(path.join(RAIZ, "PAUSADO.md")), SEGURADOS = new Set(Object.values(lerJ(path.join(RAIZ, "fila/segurar.json"), {})).flat());
 if (ig.erro) console.log("instagram:", ig.erro);
 for (const canal of ["lendas", "nico"]) {
@@ -65,13 +66,13 @@ for (const canal of ["lendas", "nico"]) {
       const thumb = await thumbPara(slug, canal, dir);
       dias.push({
         data: dh.data, hora: dh.hora, tipo: longo ? "longo" : "curto", lenda: rot.titulo, parte: 0,
-        gancho: rot.gancho || rot.textos?.shorts_titulo || rot.titulo, pasta: slug, situacao,
+        gancho: novela ? rot.textos?.shorts_titulo || rot.textos?.youtube_titulo || rot.titulo : rot.gancho || rot.textos?.shorts_titulo || rot.titulo, ...(novela ? { abertura: rot.gancho || null, avulso: !!rot.avulso, maratona: !!rot.maratona } : {}), pasta: slug, situacao,
         variante: rot.variante || null, novela, links: { youtube: video?.link || null }, redes: Object.fromEntries(["tiktok", "instagram"].filter((r) => redes[r]).map((r) => [r, { status: redes[r].status, link: redes[r].link, erro: redes[r].erro }])), ...(thumb ? { thumb } : {}),
       });
     }
   }
   dias.sort((a, b) => (a.data + a.hora).localeCompare(b.data + b.hora));
-  canais[canal] = { dias, metricas: { atualizado: new Date().toISOString(), youtube: yt, instagram: ig }, relatorio: lerJ(path.join(RAIZ, canal === "nico" ? "fabrica-nico" : "fabrica-terror", "relatorio-semanal.json")) };
+  canais[canal] = { dias, votos: { quando: votos.quando, ...votos[canal] }, metricas: { atualizado: new Date().toISOString(), youtube: yt, instagram: ig }, relatorio: lerJ(path.join(RAIZ, canal === "nico" ? "fabrica-nico" : "fabrica-terror", "relatorio-semanal.json")) };
 }
 // Aba "Radar viral": vídeos mais rápidos do E Se? e dos canais de referência + a engenharia reversa escrita (radar/analise-referencias.json)
 const eseo = lerJ(path.join(RAIZ, "radar/eseo.json"), {}), refs = lerJ(path.join(RAIZ, "radar/refs.json"), {});
@@ -80,7 +81,7 @@ for (const v of eseo.por_vph || []) itens.push({ titulo: v.titulo, por_hora: v.v
 for (const c of refs.canais || []) for (const v of c.top_vph || []) itens.push({ titulo: v.titulo, por_hora: v.vph, views: v.views, formato: `${v.tipo} ${Math.round(v.duracao_s / 60)} min`, canal: c.titulo, thumb: `https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`, link: `https://youtu.be/${v.id}` });
 itens.sort((a, b) => b.por_hora - a.por_hora);
 const radarPainel = { atualizado: eseo.atualizado || refs.gerado || new Date().toISOString(), janela_horas: 0, analise: lerJ(path.join(RAIZ, "radar/analise-referencias.json")), top: itens.slice(0, 20) };
-const estado = { atualizado: new Date().toISOString(), dias: canais.lendas.dias, metricas: canais.lendas.metricas, relatorio: canais.lendas.relatorio, radar: radarPainel, saude: lerJ(path.join(RAIZ, "radar/saude.json")), nico: { dias: canais.nico.dias, metricas: canais.nico.metricas, relatorio: canais.nico.relatorio, radar: radarPainel } };
+const estado = { atualizado: new Date().toISOString(), dias: canais.lendas.dias, votos: canais.lendas.votos, metricas: canais.lendas.metricas, relatorio: canais.lendas.relatorio, radar: radarPainel, saude: lerJ(path.join(RAIZ, "radar/saude.json")), nico: { dias: canais.nico.dias, votos: canais.nico.votos, metricas: canais.nico.metricas, relatorio: canais.nico.relatorio, radar: radarPainel } };
 if (SECO) { fs.writeFileSync(path.join(RAIZ, "motions/estado-previa.json"), JSON.stringify(estado)); console.log("gravado em motions/estado-previa.json, nada enviado"); process.exit(0); }
 if (!env.LENDAS_API_TOKEN) { console.log("sem LENDAS_API_TOKEN: nada enviado"); process.exit(1); }
 const r = await F(`${SITE}?acao=estado`, { method: "POST", headers: { ...H, "content-type": "application/json" }, body: JSON.stringify(estado) });

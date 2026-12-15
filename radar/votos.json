@@ -1,17 +1,66 @@
 {
- "quando": "2026-12-14T22:24:51.576Z",
+ "quando": "2026-12-15T12:20:26.233Z",
  "lendas": {
   "episodio": 2,
-  "A": 0,
-  "B": 0,
+  "A": 66,
+  "B": 1,
   "opcaoA": "leva o chuveiro pra rádio.",
   "opcaoB": "canta de olhos fechados.",
   "youtube": {
-   "comentarios": 0
+   "comentarios": 1
   },
-  "vencedor": null,
-  "comentarios_destaque": [],
+  "instagram": {
+   "curtidas": 40,
+   "comentarios": 72,
+   "A": 66,
+   "B": 1
+  },
+  "vencedor": "A",
+  "historico": [
+   {
+    "episodio": 1,
+    "titulo": "A Pensão da Dona Lurdes",
+    "A": 2,
+    "B": 0,
+    "opcaoA": "conta a verdade pro chefe.",
+    "opcaoB": "esconde o rabo, e vai!",
+    "vencedor": "A"
+   },
+   {
+    "episodio": 2,
+    "titulo": "O Lobisomem contou a verdade na entrevista",
+    "A": 66,
+    "B": 1,
+    "opcaoA": "leva o chuveiro pra rádio.",
+    "opcaoB": "canta de olhos fechados.",
+    "vencedor": "A"
+   }
+  ],
+  "comentarios_destaque": [
+   {
+    "rede": "instagram",
+    "texto": "𝐀𝐚",
+    "curtidas": 2
+   },
+   {
+    "rede": "youtube",
+    "texto": "B claro kakakaka",
+    "curtidas": 0
+   }
+  ],
   "ultimos_videos": [
+   {
+    "titulo": "O Lobisomem contou a verdade na entrevista",
+    "tipo": "novela",
+    "gancho": null,
+    "primeira_fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
+    "assistiu_pct": null,
+    "quando": "2026-12-14",
+    "views_youtube": 1194,
+    "curtidas_youtube": 17,
+    "curtidas_instagram": 40,
+    "comentarios_instagram": 72
+   },
    {
     "titulo": "A Pensão da Dona Lurdes",
     "tipo": "novela",
@@ -19,7 +68,7 @@
     "primeira_fala": "A Dona Lurdes tem sete dias pra salvar a pensão dela!",
     "assistiu_pct": null,
     "quando": "2026-12-13",
-    "views_youtube": 1096,
+    "views_youtube": 1231,
     "curtidas_youtube": 10,
     "curtidas_instagram": 39,
     "comentarios_instagram": 3
@@ -31,18 +80,20 @@
     "primeira_fala": "O Saci prometeu entregar a pizza em um minuto!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1219,
-    "curtidas_youtube": 17
+    "views_youtube": 1427,
+    "curtidas_youtube": 17,
+    "curtidas_instagram": 20,
+    "comentarios_instagram": 1
    },
    {
-    "titulo": "O Lobisomem contou a verdade na entrevista",
-    "tipo": "novela",
+    "titulo": "A Iara cantou no chuveiro e a rua ouviu",
+    "tipo": "solta",
     "gancho": null,
-    "primeira_fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
+    "primeira_fala": "A Iara canta lindo, mas só debaixo do chuveiro!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 266,
-    "curtidas_youtube": 9
+    "views_youtube": 1166,
+    "curtidas_youtube": 17
    },
    {
     "titulo": "O Lobisomem na entrevista de emprego",
@@ -51,7 +102,17 @@
     "primeira_fala": "O Lobisomem ensaiou uma semana pra entrevista de emprego!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 23,
+    "views_youtube": 50,
+    "curtidas_youtube": 0
+   },
+   {
+    "titulo": "A chave que sumiu da pensão",
+    "tipo": "solta",
+    "gancho": null,
+    "primeira_fala": "A chave da pensão sumiu, e a Dona Lurdes já ia chamar o chaveiro!",
+    "assistiu_pct": null,
+    "quando": "2026-12-15",
+    "views_youtube": 0,
     "curtidas_youtube": 0
    }
   ],
@@ -60,15 +121,63 @@
  "nico": {
   "episodio": 2,
   "A": 0,
-  "B": 0,
+  "B": 1,
   "opcaoA": "aceita os cem reais.",
   "opcaoB": "recusa, e vende mais.",
   "youtube": {
-   "comentarios": 0
+   "comentarios": 2,
+   "B": 1
   },
-  "vencedor": null,
-  "comentarios_destaque": [],
+  "instagram": {
+   "curtidas": 8,
+   "comentarios": 2
+  },
+  "vencedor": "B",
+  "historico": [
+   {
+    "episodio": 1,
+    "titulo": "Padaria da Cida",
+    "A": 5,
+    "B": 22,
+    "opcaoA": "vende pão na porta da escola.",
+    "opcaoB": "posta a receita da vó na internet.",
+    "vencedor": "B"
+   },
+   {
+    "episodio": 2,
+    "titulo": "A vó gravou a receita com o dedo na câmera",
+    "A": 0,
+    "B": 1,
+    "opcaoA": "aceita os cem reais.",
+    "opcaoB": "recusa, e vende mais.",
+    "vencedor": "B"
+   }
+  ],
+  "comentarios_destaque": [
+   {
+    "rede": "instagram",
+    "texto": "Acho q b",
+    "curtidas": 2
+   },
+   {
+    "rede": "instagram",
+    "texto": "Primeira fixa????",
+    "curtidas": 2
+   }
+  ],
   "ultimos_videos": [
+   {
+    "titulo": "Vendeu tudo e perdeu dinheiro",
+    "tipo": "solta",
+    "gancho": null,
+    "primeira_fala": "O Téo vendeu vinte bolos em uma hora, e perdeu dinheiro!",
+    "assistiu_pct": null,
+    "quando": "2026-12-14",
+    "views_youtube": 920,
+    "curtidas_youtube": 13,
+    "curtidas_instagram": 91,
+    "comentarios_instagram": 0
+   },
    {
     "titulo": "Padaria da Cida",
     "tipo": "novela",
@@ -76,7 +185,7 @@
     "primeira_fala": "O Téo tem doze reais no caixa, e sete dias pra salvar a padaria da vó!",
     "assistiu_pct": null,
     "quando": "2026-12-13",
-    "views_youtube": 1074,
+    "views_youtube": 1081,
     "curtidas_youtube": 24,
     "curtidas_instagram": 84,
     "comentarios_instagram": 24
@@ -88,18 +197,18 @@
     "primeira_fala": "A padaria vendeu bem a semana toda, mas o dinheiro sumiu!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 940,
+    "views_youtube": 956,
     "curtidas_youtube": 16
    },
    {
-    "titulo": "Vendeu tudo e perdeu dinheiro",
+    "titulo": "O pão que sobra é dinheiro jogado fora",
     "tipo": "solta",
     "gancho": null,
-    "primeira_fala": "O Téo vendeu vinte bolos em uma hora, e perdeu dinheiro!",
+    "primeira_fala": "Todo fim de dia, sobravam quarenta pães na padaria!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 540,
-    "curtidas_youtube": 18
+    "views_youtube": 843,
+    "curtidas_youtube": 20
    },
    {
     "titulo": "A vó gravou a receita com o dedo na câmera",
@@ -108,7 +217,19 @@
     "primeira_fala": "O Téo tem quinze reais pra salvar a padaria da vó!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 29,
+    "views_youtube": 315,
+    "curtidas_youtube": 3,
+    "curtidas_instagram": 8,
+    "comentarios_instagram": 2
+   },
+   {
+    "titulo": "Fiado não paga a farinha",
+    "tipo": "solta",
+    "gancho": null,
+    "primeira_fala": "A Dona Cida vendeu trinta reais e não tinha um centavo no caixa!",
+    "assistiu_pct": null,
+    "quando": "2026-12-15",
+    "views_youtube": 12,
     "curtidas_youtube": 1
    }
   ],
