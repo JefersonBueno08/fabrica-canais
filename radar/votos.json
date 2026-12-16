@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-16T06:01:45.111Z",
+ "quando": "2026-12-16T06:15:18.784Z",
  "lendas": {
   "episodio": 3,
   "A": 0,
@@ -53,7 +53,7 @@
     "primeira_fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1345,
+    "views_youtube": 1342,
     "curtidas_youtube": 17,
     "curtidas_instagram": 74,
     "comentarios_instagram": 140
@@ -89,7 +89,7 @@
     "primeira_fala": "Na minha cidade, a rádio inteira tem um chuveiro dentro.",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 1109,
+    "views_youtube": 1088,
     "curtidas_youtube": 18,
     "curtidas_instagram": 30,
     "comentarios_instagram": 0
@@ -113,7 +113,7 @@
     "primeira_fala": "A Iara canta lindo, mas só debaixo do chuveiro!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1265,
+    "views_youtube": 1262,
     "curtidas_youtube": 19
    },
    {
@@ -123,7 +123,7 @@
     "primeira_fala": "O Saci chegou cedo demais. Eram cinco da manhã!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 1050,
+    "views_youtube": 1019,
     "curtidas_youtube": 18
    },
    {
@@ -133,7 +133,7 @@
     "primeira_fala": "O Lobisomem ensaiou uma semana pra entrevista de emprego!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 65,
+    "views_youtube": 66,
     "curtidas_youtube": 0
    },
    {
@@ -249,7 +249,7 @@
     "primeira_fala": "A geladeira da padaria pifou, e o Téo quase chorou!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 934,
+    "views_youtube": 938,
     "curtidas_youtube": 6,
     "curtidas_instagram": 36,
     "comentarios_instagram": 0
@@ -303,7 +303,7 @@
     "primeira_fala": "O Téo pegou cinquenta reais emprestados e acabou devendo noventa!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 529,
+    "views_youtube": 530,
     "curtidas_youtube": 11
    }
   ],
