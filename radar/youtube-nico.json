@@ -1,5 +1,21 @@
 [
  {
+  "id": "h5kAnOXVOZA",
+  "titulo": "Ele pegou R$ 50 emprestado e acabou devendo R$ 90 😱",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-15T23:00:22Z",
+  "duracao": "PT37S"
+ },
+ {
+  "id": "lvoo7XwKZyg",
+  "titulo": "O mercadão vendeu pão a 50 centavos. O Téo REAGIU 🥖",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-15T21:00:34Z",
+  "duracao": "PT50S"
+ },
+ {
   "id": "XA-yRC0498g",
   "titulo": "A geladeira quebrou e um pote salvou a padaria 🧊",
   "privacidade": "public",
@@ -48,14 +64,6 @@
   "duracao": "PT45S"
  },
  {
-  "id": "lvoo7XwKZyg",
-  "titulo": "O mercadão vendeu pão a 50 centavos. O Téo REAGIU 🥖",
-  "privacidade": "private",
-  "publishAt": "2026-12-15T21:00:00Z",
-  "enviado": "2026-12-15T06:18:18Z",
-  "duracao": "PT50S"
- },
- {
   "id": "DDaxLuz5hrU",
   "titulo": "Fazer MENOS pão deu mais lucro pra padaria 🥖",
   "privacidade": "public",
@@ -78,14 +86,6 @@
   "publishAt": null,
   "enviado": "2026-12-14T15:00:39Z",
   "duracao": "PT43S"
- },
- {
-  "id": "h5kAnOXVOZA",
-  "titulo": "Ele pegou R$ 50 emprestado e acabou devendo R$ 90 😱",
-  "privacidade": "private",
-  "publishAt": "2026-12-15T23:00:00Z",
-  "enviado": "2026-12-14T14:03:35Z",
-  "duracao": "PT37S"
  },
  {
   "id": "wJ_HbeRZfMg",

@@ -1,22 +1,20 @@
 {
- "quando": "2026-12-15T19:48:29.705Z",
+ "quando": "2026-12-16T06:01:45.111Z",
  "lendas": {
-  "episodio": 2,
-  "A": 72,
-  "B": 65,
-  "opcaoA": "leva o chuveiro pra rádio.",
-  "opcaoB": "canta de olhos fechados.",
+  "episodio": 3,
+  "A": 0,
+  "B": 1,
+  "opcaoA": "assina o contrato da rádio.",
+  "opcaoB": "abre uma aula de canto na pensão.",
   "youtube": {
    "comentarios": 1,
    "B": 1
   },
   "instagram": {
-   "curtidas": 74,
-   "comentarios": 140,
-   "A": 72,
-   "B": 64
+   "curtidas": 30,
+   "comentarios": 0
   },
-  "vencedor": "A",
+  "vencedor": "B",
   "historico": [
    {
     "episodio": 1,
@@ -35,20 +33,18 @@
     "opcaoA": "leva o chuveiro pra rádio.",
     "opcaoB": "canta de olhos fechados.",
     "vencedor": "A"
-   }
-  ],
-  "comentarios_destaque": [
-   {
-    "rede": "instagram",
-    "texto": "undefined",
-    "curtidas": 2
    },
    {
-    "rede": "instagram",
-    "texto": "A so pela resenha",
-    "curtidas": 0
+    "episodio": 3,
+    "titulo": "A Iara levou o chuveiro pra rádio",
+    "A": 0,
+    "B": 1,
+    "opcaoA": "assina o contrato da rádio.",
+    "opcaoB": "abre uma aula de canto na pensão.",
+    "vencedor": "B"
    }
   ],
+  "comentarios_destaque": [],
   "ultimos_videos": [
    {
     "titulo": "O Lobisomem contou a verdade na entrevista",
@@ -57,7 +53,7 @@
     "primeira_fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1269,
+    "views_youtube": 1345,
     "curtidas_youtube": 17,
     "curtidas_instagram": 74,
     "comentarios_instagram": 140
@@ -67,7 +63,7 @@
     "tipo": "novela",
     "gancho": null,
     "primeira_fala": "A Dona Lurdes tem sete dias pra salvar a pensão dela!",
-    "assistiu_pct": null,
+    "assistiu_pct": 58,
     "quando": "2026-12-13",
     "views_youtube": 1245,
     "curtidas_youtube": 10,
@@ -81,10 +77,22 @@
     "primeira_fala": "O Saci prometeu entregar a pizza em um minuto!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1429,
+    "views_youtube": 1444,
     "curtidas_youtube": 17,
     "curtidas_instagram": 23,
     "comentarios_instagram": 1
+   },
+   {
+    "titulo": "A Iara levou o chuveiro pra rádio",
+    "tipo": "novela",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Na minha cidade, a rádio inteira tem um chuveiro dentro.",
+    "assistiu_pct": null,
+    "quando": "2026-12-15",
+    "views_youtube": 1109,
+    "curtidas_youtube": 18,
+    "curtidas_instagram": 30,
+    "comentarios_instagram": 0
    },
    {
     "titulo": "O Lobisomem virou babá",
@@ -93,9 +101,9 @@
     "primeira_fala": "O Lobisomem virou babá, e o menino não queria dormir de jeito nenhum!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 1168,
-    "curtidas_youtube": 24,
-    "curtidas_instagram": 8,
+    "views_youtube": 1492,
+    "curtidas_youtube": 25,
+    "curtidas_instagram": 11,
     "comentarios_instagram": 0
    },
    {
@@ -105,7 +113,17 @@
     "primeira_fala": "A Iara canta lindo, mas só debaixo do chuveiro!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 1209,
+    "views_youtube": 1265,
+    "curtidas_youtube": 19
+   },
+   {
+    "titulo": "O Saci chegou cedo demais",
+    "tipo": "solta",
+    "gancho": null,
+    "primeira_fala": "O Saci chegou cedo demais. Eram cinco da manhã!",
+    "assistiu_pct": null,
+    "quando": "2026-12-15",
+    "views_youtube": 1050,
     "curtidas_youtube": 18
    },
    {
@@ -115,7 +133,7 @@
     "primeira_fala": "O Lobisomem ensaiou uma semana pra entrevista de emprego!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 60,
+    "views_youtube": 65,
     "curtidas_youtube": 0
    },
    {
@@ -132,19 +150,18 @@
   "ganchos": []
  },
  "nico": {
-  "episodio": 2,
+  "episodio": 3,
   "A": 0,
-  "B": 6,
-  "opcaoA": "aceita os cem reais.",
-  "opcaoB": "recusa, e vende mais.",
+  "B": 3,
+  "opcaoA": "aceita a encomenda e gasta o caixa.",
+  "opcaoB": "pede metade do dinheiro adiantado.",
   "youtube": {
-   "comentarios": 3,
-   "B": 2
+   "comentarios": 0
   },
   "instagram": {
-   "curtidas": 15,
+   "curtidas": 66,
    "comentarios": 5,
-   "B": 4
+   "B": 3
   },
   "vencedor": "B",
   "historico": [
@@ -165,13 +182,27 @@
     "opcaoA": "aceita os cem reais.",
     "opcaoB": "recusa, e vende mais.",
     "vencedor": "B"
+   },
+   {
+    "episodio": 3,
+    "titulo": "O mercadão baixou o pão pra 50 centavos",
+    "A": 0,
+    "B": 3,
+    "opcaoA": "aceita a encomenda e gasta o caixa.",
+    "opcaoB": "pede metade do dinheiro adiantado.",
+    "vencedor": "B"
    }
   ],
   "comentarios_destaque": [
    {
     "rede": "instagram",
-    "texto": "Primeira fixa????",
+    "texto": "C pagar tudo agora",
     "curtidas": 2
+   },
+   {
+    "rede": "instagram",
+    "texto": "Primeiro comentário fixa. Bb",
+    "curtidas": 0
    }
   ],
   "ultimos_videos": [
@@ -182,7 +213,7 @@
     "primeira_fala": "O Téo vendeu vinte bolos em uma hora, e perdeu dinheiro!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 925,
+    "views_youtube": 932,
     "curtidas_youtube": 13,
     "curtidas_instagram": 91,
     "comentarios_instagram": 0
@@ -192,12 +223,24 @@
     "tipo": "novela",
     "gancho": null,
     "primeira_fala": "O Téo tem doze reais no caixa, e sete dias pra salvar a padaria da vó!",
-    "assistiu_pct": null,
+    "assistiu_pct": 57,
     "quando": "2026-12-13",
-    "views_youtube": 1082,
-    "curtidas_youtube": 24,
+    "views_youtube": 1094,
+    "curtidas_youtube": 25,
     "curtidas_instagram": 83,
     "comentarios_instagram": 24
+   },
+   {
+    "titulo": "O mercadão baixou o pão pra 50 centavos",
+    "tipo": "novela",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Na minha cidade, o pão custa menos que a farinha!",
+    "assistiu_pct": null,
+    "quando": "2026-12-15",
+    "views_youtube": 918,
+    "curtidas_youtube": 20,
+    "curtidas_instagram": 66,
+    "comentarios_instagram": 5
    },
    {
     "titulo": "O pote do dia do susto",
@@ -206,9 +249,9 @@
     "primeira_fala": "A geladeira da padaria pifou, e o Téo quase chorou!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 374,
-    "curtidas_youtube": 4,
-    "curtidas_instagram": 22,
+    "views_youtube": 934,
+    "curtidas_youtube": 6,
+    "curtidas_instagram": 36,
     "comentarios_instagram": 0
    },
    {
@@ -218,9 +261,9 @@
     "primeira_fala": "O Téo tem quinze reais pra salvar a padaria da vó!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 478,
-    "curtidas_youtube": 7,
-    "curtidas_instagram": 15,
+    "views_youtube": 799,
+    "curtidas_youtube": 13,
+    "curtidas_instagram": 16,
     "comentarios_instagram": 5
    },
    {
@@ -230,7 +273,7 @@
     "primeira_fala": "A padaria vendeu bem a semana toda, mas o dinheiro sumiu!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 959,
+    "views_youtube": 987,
     "curtidas_youtube": 16
    },
    {
@@ -240,8 +283,8 @@
     "primeira_fala": "Todo fim de dia, sobravam quarenta pães na padaria!",
     "assistiu_pct": null,
     "quando": "2026-12-14",
-    "views_youtube": 926,
-    "curtidas_youtube": 20
+    "views_youtube": 947,
+    "curtidas_youtube": 21
    },
    {
     "titulo": "Fiado não paga a farinha",
@@ -250,8 +293,18 @@
     "primeira_fala": "A Dona Cida vendeu trinta reais e não tinha um centavo no caixa!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 879,
+    "views_youtube": 934,
     "curtidas_youtube": 15
+   },
+   {
+    "titulo": "Cinquenta emprestados viraram noventa",
+    "tipo": "solta",
+    "gancho": null,
+    "primeira_fala": "O Téo pegou cinquenta reais emprestados e acabou devendo noventa!",
+    "assistiu_pct": null,
+    "quando": "2026-12-15",
+    "views_youtube": 529,
+    "curtidas_youtube": 11
    }
   ],
   "ganchos": []
@@ -265,12 +318,12 @@
     "seguidor": 2
    },
    "desde": {
-    "youtube": 625,
-    "instagram": 12
+    "youtube": 627,
+    "instagram": 15
    },
    "agora": {
-    "youtube": 625,
-    "instagram": 12
+    "youtube": 627,
+    "instagram": 15
    },
    "episodios": {},
    "seguidores_novos": 0,
