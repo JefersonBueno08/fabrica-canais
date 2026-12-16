@@ -19,14 +19,15 @@ const lerJ = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, "utf8
 
 const PAUSA = fs.existsSync(path.join(RAIZ, "PAUSADO.md")); // segura só as séries novas
 const itens = [];
-for (const canal of ["lendas", "nico"]) {
+for (const canal of ["lendas", "nico", "juca"]) {
   const d = path.join(FILA, canal);
   if (!fs.existsSync(d)) continue;
+  if (canal === "juca" && !/^YT_REFRESH_TOKEN=\S/m.test(fs.existsSync(path.join(RAIZ, "fabrica-juca/.env.local")) ? fs.readFileSync(path.join(RAIZ, "fabrica-juca/.env.local"), "utf8") : "")) { console.log("juca: esperando a autorização do YouTube"); continue; } // sem chave não gasta tentativa
   for (const id of fs.readdirSync(d).sort()) {
     const p = path.join(d, id);
     if (!fs.existsSync(path.join(p, "roteiro.json")) || fs.existsSync(path.join(p, "feito.json"))) continue;
     if (SO && SO !== `${canal}/${id}`) continue;
-    if (PAUSA && ["pensao", "padaria", "leo"].includes(lerJ(path.join(p, "roteiro.json"))?.serie)) { console.log(`pausado pelo dono: ${canal}/${id}`); continue; }
+    if (PAUSA && ["pensao", "padaria", "leo", "juca"].includes(lerJ(path.join(p, "roteiro.json"))?.serie)) { console.log(`pausado pelo dono: ${canal}/${id}`); continue; }
     const err = lerJ(path.join(p, "erro.json"), { tentativas: 0 });
     if (err.tentativas >= 3) continue;
     const ag0 = lerJ(path.join(p, "agendar.json"), {}); const t0 = Math.min(...[ag0.shorts, ag0.longo].filter(Boolean).map((x) => +new Date(x)), Infinity);
@@ -47,7 +48,7 @@ for (const it of itens.slice(0, MAX)) {
     const rot = lerJ(path.join(pasta, "roteiro.json"));
     rot.canal = it.canal;
     fs.writeFileSync(path.join(pasta, "roteiro.json"), JSON.stringify(rot));
-    const a = spawnSync(process.execPath, [["pensao", "padaria", "leo"].includes(rot.serie) ? path.join(RAIZ, "fabrica-serie/produzir.mjs") : path.join(AQUI, "auto.mjs"), pasta], { encoding: "utf8", maxBuffer: 1e9, cwd: RAIZ, env: { ...process.env, ITEM_FILA: it.p } });
+    const a = spawnSync(process.execPath, [it.canal === "juca" ? path.join(RAIZ, "fabrica-juca/produzir.mjs") : ["pensao", "padaria", "leo"].includes(rot.serie) ? path.join(RAIZ, "fabrica-serie/produzir.mjs") : path.join(AQUI, "auto.mjs"), pasta], { encoding: "utf8", maxBuffer: 1e9, cwd: RAIZ, env: { ...process.env, ITEM_FILA: it.p } });
     const saidaAuto = (a.stdout || "") + (a.stderr || "");
     fs.writeFileSync(path.join(it.p, "log-auto.txt"), saidaAuto.slice(-8000));
     for (const fl of fs.existsSync(pasta) ? fs.readdirSync(pasta).filter((n) => n.startsWith("log-render-")) : []) fs.copyFileSync(path.join(pasta, fl), path.join(it.p, fl)); console.log(saidaAuto.slice(-6000));
@@ -59,11 +60,11 @@ for (const it of itens.slice(0, MAX)) {
     const dests = [];
     if ((rot.formatos || ["9x16"]).includes("9x16")) dests.push(["--shorts", ag.shorts]);
     if (longo) dests.push(["--longo", ag.longo || ag.shorts]);
-    if (TIKTOK && ag.tiktok !== "nao") dests.push(["--tiktok", ag.tiktok || ag.shorts]);
+    if (TIKTOK && it.canal !== "juca" && ag.tiktok !== "nao") dests.push(["--tiktok", ag.tiktok || ag.shorts]);
     let alguma = false;
     for (const [flag, quando] of dests) {
       const pa = [path.join(FAB, "publicar.mjs"), pasta, flag, ...(ag.revisao ? ["--privado"] : quando ? ["--agendar", quando] : [])];
-      const r = spawnSync(process.execPath, pa, { cwd: FAB, encoding: "utf8", env: process.env });
+      const r = spawnSync(process.execPath, pa, { cwd: FAB, encoding: "utf8", env: { ...process.env, ...(it.canal === "juca" ? { FAB_CHAVES: path.join(RAIZ, "fabrica-juca"), YT_CANAL: "UCtVO9SWhUqeIQK__onzckDQ" } : {}) } });
       const sp = ((r.stdout || "") + " " + (r.stderr || "")).trim(); console.log(sp.slice(-800)); (feito.saidas ||= []).push(sp.slice(-500));
       if (r.status === 0) alguma = true; else feito.erros = [...(feito.erros || []), flag];
     }

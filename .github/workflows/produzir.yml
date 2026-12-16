@@ -46,17 +46,19 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-pip fonts-liberation > /dev/null
           npm install --no-audit --no-fund
-          pip install --quiet kokoro-onnx soundfile numpy edge-tts 2>/dev/null || pip install --quiet --break-system-packages kokoro-onnx soundfile numpy edge-tts || true
+          pip install --quiet kokoro-onnx soundfile numpy scipy edge-tts 2>/dev/null || pip install --quiet --break-system-packages kokoro-onnx soundfile numpy scipy edge-tts || true
 
       - name: Escrever as chaves (só na máquina temporária, nunca no repositório)
         if: steps.pend.outputs.n != '0'
         env:
           ENV_LENDAS: ${{ secrets.ENV_LENDAS }}
           ENV_NICO: ${{ secrets.ENV_NICO }}
+          ENV_JUCA: ${{ secrets.ENV_JUCA }}
         run: |
           echo "$ENV_LENDAS" > fabrica-terror/.env.local
           echo "$ENV_NICO" > fabrica-nico/.env.local
-          for f in fabrica-terror/.env.local fabrica-nico/.env.local; do
+          echo "$ENV_JUCA" > fabrica-juca/.env.local
+          for f in fabrica-terror/.env.local fabrica-nico/.env.local fabrica-juca/.env.local; do
             echo "" >> $f; echo "YT_PRIVACIDADE=public" >> $f; echo "TT_DESLIGADO=1" >> $f
           done
 

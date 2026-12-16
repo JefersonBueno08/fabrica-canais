@@ -30,9 +30,11 @@ jobs:
         env:
           ENV_LENDAS: ${{ secrets.ENV_LENDAS }}
           ENV_NICO: ${{ secrets.ENV_NICO }}
+          ENV_JUCA: ${{ secrets.ENV_JUCA }}
         run: |
           echo "$ENV_LENDAS" > fabrica-terror/.env.local
           echo "$ENV_NICO" > fabrica-nico/.env.local
+          echo "$ENV_JUCA" > fabrica-juca/.env.local
       - name: Conferir a saúde do sistema
         continue-on-error: true
         env:

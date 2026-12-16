@@ -99,4 +99,4 @@ def mix():
     fala = np.abs(v) > .02; b = m + fx; d = 20 * np.log10(np.sqrt((v[fala] ** 2).mean()) / np.sqrt((b[fala] ** 2).mean()))
     sf.write(PASTA / 'audio.wav', np.tanh((v + b) * 1.0), SR); print(f'voz {d:.1f} dB acima do fundo')
     if d < 12: raise SystemExit('fundo alto demais em relacao a voz')
-asyncio.run(voz()) if sys.argv[1] == 'voz' else mix()
+if __name__ == '__main__': asyncio.run(voz()) if sys.argv[1] == 'voz' else mix()

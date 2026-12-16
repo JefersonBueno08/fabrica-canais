@@ -11,16 +11,16 @@ const lerEnv = (f) => (fs.existsSync(f) ? Object.fromEntries(fs.readFileSync(f, 
 const T = (u, o = {}) => fetch(u, { ...o, signal: AbortSignal.timeout(20000) });
 const itens = [];
 const add = (nome, ok, detalhe, grave = false) => itens.push({ nome, ok, detalhe, grave });
-const FAB = { lendas: "fabrica-terror", nico: "fabrica-nico" };
-const rotulo = { lendas: "Lendas do Brasil", nico: "Grana com Nico" };
+const FAB = { lendas: "fabrica-terror", nico: "fabrica-nico", juca: "fabrica-juca" };
+const rotulo = { lendas: "Lendas do Brasil", nico: "Grana com Nico", juca: "Vai Que, Juca" };
 
 // 1) autorização do YouTube de cada canal
-for (const c of ["lendas", "nico"]) {
+for (const c of ["lendas", "nico", "juca"]) {
   const env = lerEnv(path.join(RAIZ, FAB[c], ".env.local"));
   try {
     const r = await T("https://oauth2.googleapis.com/token", { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" }, body: new URLSearchParams({ client_id: env.YT_CLIENT_ID || "", client_secret: env.YT_CLIENT_SECRET || "", refresh_token: env.YT_REFRESH_TOKEN || "", grant_type: "refresh_token" }) });
     const j = await r.json();
-    add(`Autorização do YouTube (${rotulo[c]})`, !!j.access_token, j.access_token ? "funcionando" : `VENCEU ou foi revogada (${j.error}). É preciso autorizar de novo e atualizar o Secret ENV_${c === "nico" ? "NICO" : "LENDAS"}`, true);
+    add(`Autorização do YouTube (${rotulo[c]})`, !!j.access_token, j.access_token ? "funcionando" : `VENCEU ou foi revogada (${j.error}). É preciso autorizar de novo e atualizar o Secret ENV_${c.toUpperCase()}`, !!env.YT_REFRESH_TOKEN || c !== "juca");
   } catch (e) { add(`Autorização do YouTube (${rotulo[c]})`, false, "não deu pra conferir: " + String(e.message).slice(0, 80)); }
 }
 
@@ -52,7 +52,7 @@ if (process.env.ELEVENLABS_API_KEY) {
 
 // 3) produção e agenda (a partir da fila do repositório)
 const agora = Date.now();
-for (const c of ["lendas", "nico"]) {
+for (const c of ["lendas", "nico", "juca"]) {
   const base = path.join(RAIZ, "fila", c);
   let pend = 0, erros = 0, futuras24 = 0, futuras48 = 0, ultimoFeito = 0, ultimoRoteiro = "";
   if (fs.existsSync(base)) for (const id of fs.readdirSync(base)) {
@@ -66,10 +66,11 @@ for (const c of ["lendas", "nico"]) {
       if (v?.agendado && !v.cancelado) { const dt = +new Date(v.agendado) - agora; if (dt > 0 && dt <= 24 * 36e5) futuras24++; if (dt > 0 && dt <= 48 * 36e5) futuras48++; }
     }
   }
-  add(`Vídeos agendados nas próximas 24 h (${rotulo[c]})`, futuras24 >= 1, futuras24 >= 1 ? `${futuras24} agendado(s)` : "nenhum vídeo agendado pras próximas 24 h: o canal pode ficar sem postar", false);
+  if (c !== "juca") add(`Vídeos agendados nas próximas 24 h (${rotulo[c]})`, futuras24 >= 1, futuras24 >= 1 ? `${futuras24} agendado(s)` : "nenhum vídeo agendado pras próximas 24 h: o canal pode ficar sem postar", false);
   add(`Produção (${rotulo[c]})`, erros === 0, erros ? `${erros} vídeo(s) falharam 3 vezes e pararam. Veja o erro.json na fila` : `${pend} na fila de produção, nenhum travado`);
   const dias = ultimoRoteiro ? Math.round((agora - +new Date(ultimoRoteiro.slice(0, 10) + "T12:00:00-03:00")) / 864e5) : 99;
-  add(`Rotina diária de roteiros (${rotulo[c]})`, dias <= 2, dias <= 2 ? `último roteiro de ${ultimoRoteiro.slice(0, 10)}` : `sem roteiro novo há ${dias} dias: a rotina da nuvem pode ter parado`);
+  const folga = c === "juca" ? 5 : 2;
+  add(`Rotina ${c === "juca" ? "semanal" : "diária"} de roteiros (${rotulo[c]})`, dias <= folga, dias <= folga ? `último roteiro de ${ultimoRoteiro.slice(0, 10)}` : `sem roteiro novo há ${dias} dias: a rotina da nuvem pode ter parado`);
 }
 
 // 4) radar

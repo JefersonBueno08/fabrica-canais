@@ -10,7 +10,7 @@ import { exec } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
-const ENV = path.join(AQUI, ".env.local");
+const ENV = path.join(process.env.FAB_CHAVES || AQUI, ".env.local"); // FAB_CHAVES: pasta das chaves de outro canal (fabrica-juca)
 const env = {};
 if (fs.existsSync(ENV)) for (const l of fs.readFileSync(ENV, "utf8").split(/\r?\n/)) { const m = l.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/); if (m) env[m[1]] = m[2]; }
 function gravar(chave, valor) {
@@ -35,9 +35,10 @@ if (qual === "youtube") {
       body: new URLSearchParams({ code: c, client_id: env.YT_CLIENT_ID, client_secret: env.YT_CLIENT_SECRET, redirect_uri: redirect, grant_type: "authorization_code" }) });
     const j = await r.json();
     if (j.refresh_token) {
-      gravar("YT_REFRESH_TOKEN", j.refresh_token);
       const canal = await (await fetch("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", { headers: { authorization: `Bearer ${j.access_token}` } })).json();
       const nome = canal.items?.[0]?.snippet?.title || "(canal não encontrado)";
+      if (process.env.YT_CANAL && canal.items?.[0]?.id !== process.env.YT_CANAL) { res.end(`Canal errado: ${nome}. Nada foi guardado. Rode de novo e escolha o outro canal.`); console.log("Canal errado:", nome); srv.close(); return; }
+      gravar("YT_REFRESH_TOKEN", j.refresh_token);
       res.end(`Pronto! Canal ligado: ${nome}. Pode fechar esta aba.`);
       console.log("YouTube ligado ao canal:", nome);
     } else { res.end("Falhou: " + (j.error_description || j.error)); console.log("Falhou:", j.error, j.error_description); }

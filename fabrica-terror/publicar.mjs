@@ -11,7 +11,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
-const ENV = path.join(AQUI, ".env.local");
+const ENV = path.join(process.env.FAB_CHAVES || AQUI, ".env.local"); // FAB_CHAVES: pasta das chaves de outro canal (fabrica-juca)
 const args = process.argv.slice(2);
 const pasta = path.resolve(args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--agendar") || ".");
 const tem = (f) => args.includes(f);
@@ -61,6 +61,7 @@ async function tokenYT() {
 }
 async function subirYT(arquivo, titulo, comThumb) {
   const tk = await tokenYT();
+  if (process.env.YT_CANAL) { const c = (await (await ok(await fetch("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", { headers: { authorization: `Bearer ${tk}` } }), "canal")).json()).items?.[0]; if (c?.id !== process.env.YT_CANAL) throw new Error("a chave está ligada em outro canal: " + c?.snippet?.title); } // nunca publica no canal errado
   const tam = fs.statSync(arquivo).size;
   const meta = {
     snippet: { title: titulo.slice(0, 100), description: tx.descricao || "", tags: tx.tags || [], categoryId: "24", defaultLanguage: "pt-BR", defaultAudioLanguage: "pt-BR" },
@@ -77,6 +78,11 @@ async function subirYT(arquivo, titulo, comThumb) {
       await ok(await fetch(`https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${v.id}&uploadType=media`, { method: "POST", headers: { authorization: `Bearer ${tk}`, "content-type": "image/png" }, body: fs.readFileSync(thumb) }), "thumbnail");
     } catch (e) { console.log("  thumbnail não entrou (o canal precisa estar verificado por telefone):", e.message.slice(0, 160)); }
   }
+  const leg = path.join(pasta, "legenda.srt");
+  if (fs.existsSync(leg)) try {
+    const lim = "fabrica" + Date.now(), corpo = `--${lim}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify({ snippet: { videoId: v.id, language: "pt-BR", name: "" } })}\r\n--${lim}\r\nContent-Type: application/octet-stream\r\n\r\n${fs.readFileSync(leg, "utf8")}\r\n--${lim}--`;
+    await ok(await fetch("https://www.googleapis.com/upload/youtube/v3/captions?uploadType=multipart&part=snippet", { method: "POST", headers: { authorization: `Bearer ${tk}`, "content-type": `multipart/related; boundary=${lim}` }, body: corpo }), "legenda");
+  } catch (e) { console.log("  legenda não entrou:", e.message.slice(0, 160)); }
   return { id: v.id, link: `https://youtu.be/${v.id}`, status: v.status?.uploadStatus, privacidade: v.status?.privacyStatus, agendado: v.status?.publishAt || null, quando: new Date().toISOString() };
 }
 

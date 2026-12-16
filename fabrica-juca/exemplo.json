@@ -1,0 +1,49 @@
+{
+  "serie": "juca",
+  "formatos": ["16x9"],
+  "titulo": "E se você carregasse uma porta nas costas por 7 anos?",
+  "vinheta": ["E SE VOCÊ CARREGASSE", "UMA PORTA NAS COSTAS", "POR 7 ANOS?"],
+  "idade": 16,
+  "capa": { "texto": "7 ANOS", "cara": "esforco", "coisa": { "tipo": "porta_com_alca", "tam": 1.25, "gira": 12 } },
+  "textos": {
+    "youtube_titulo": "E se você carregasse uma porta nas costas por 7 anos?",
+    "descricao": "A Vó Dalva amarrou uma porta nas suas costas quando você tinha nove anos. Ela não disse para onde a porta abria.\n\nHistória inventada, com personagens inventados.\n\nVocê teria aberto a porta no primeiro dia? Conta nos comentários.",
+    "tags": ["e se", "história animada", "desenho animado", "vai que juca", "animação brasileira", "história em segunda pessoa"]
+  },
+  "desenhos": {
+    "porta_com_alca": { "mao": 0.3, "formas": [
+      ["r", -150, -520, 300, 520, "#b5573a", 10, 13], ["r", -108, -474, 216, 180, "#cf7350", 8, 9], ["r", -108, -250, 216, 200, "#cf7350", 8, 9],
+      ["l", "M-70 -520Q-70 -600 0 -600T70 -520", "#ffc21a", 22], ["c", 104, -270, 17, "#ffc21a", 8]
+    ] }
+  },
+  "capitulos": [
+    { "nome": "A rua que sumiu", "musica": "tensao", "falas": [
+      { "quem": "narrador", "texto": "A sua rua está sumindo. Casa por casa. Da esquerda para a direita.", "cenas": [
+        { "fundo": "rua", "camera": "media", "move": "entra", "pessoas": [{ "quem": "juca", "x": 960, "cara": "susto", "olha": "esquerda" }], "coisas": [{ "tipo": "porta_com_alca", "x": 1180, "tam": 1 }], "sons": [["grave", 0], ["vento", 0.6]] },
+        { "na": "Casa", "fundo": "rua", "camera": "aberta", "move": "esquerda", "treme": true, "pessoas": [{ "quem": "senhora", "x": 420, "ate": 900, "faz": "corre", "cara": "susto" }, { "quem": "moco", "x": 780, "ate": 1420, "faz": "corre", "cara": "susto" }], "efeitos": ["perigo"], "sons": [["gritos", 0], ["corrida", 0.2]] }
+      ] },
+      { "quem": "narrador", "texto": "Todo mundo corre para o outro lado. Só você não corre. Você tem uma porta amarrada nas costas.", "cenas": [
+        { "fundo": "feira", "publico": "medo", "camera": "aberta", "selo": { "texto": "CORRE!", "onde": "esquerda", "cor": "#ff5d4f" }, "sons": [["gritos", 0], ["pop", 0.1]] },
+        { "na": "Só", "fundo": "rua", "camera": "perto", "pessoas": [{ "quem": "juca", "x": 960, "cara": "decidido", "olha": "esquerda" }] },
+        { "na": "porta", "fundo": "raios:laranja", "camera": "aberta", "coisas": [{ "tipo": "porta_com_alca", "x": 960, "y": 900, "tam": 1.3, "faz": "cai" }] }
+      ] }
+    ] },
+    { "nome": "Sete anos antes", "musica": "alegre", "falas": [
+      { "quem": "narrador", "texto": "Sete anos antes, você tem nove anos. A Vó Dalva aparece na sala com uma porta.", "cenas": [
+        { "fundo": "sala", "camera": "media", "em": "juca", "faixa": "7 ANOS ANTES", "pessoas": [{ "quem": "juca", "idade": 8, "x": 620, "cara": "feliz", "olha": "direita" }, { "quem": "bolacha", "x": 940, "tam": 0.8 }] },
+        { "na": "Vó", "fundo": "sala", "camera": "aberta", "pessoas": [{ "quem": "vo", "x": 1560, "ate": 1160, "faz": "anda", "cara": "esforco", "pose": "segura" }, { "quem": "juca", "idade": 8, "x": 560, "cara": "surpreso", "olha": "direita" }], "coisas": [{ "tipo": "porta_com_alca", "x": 1400, "ate": [1000, 965], "faz": "vai", "frente": true }], "sons": [["passo", 0.2], ["passo", 0.8], ["ranger", 1.2]] }
+      ] },
+      { "quem": "vo", "texto": "Veste. E não abre.", "pausa": 0.35, "cenas": [{ "fundo": "sala", "camera": "rosto", "em": "vo", "pessoas": [{ "quem": "vo", "x": 1160, "cara": "bravo", "olha": "esquerda", "pose": "aponta" }, { "quem": "juca", "idade": 8, "x": 560 }] }] },
+      { "quem": "jucap", "texto": "E se alguém bater?", "pausa": 0.3, "cenas": [{ "fundo": "sala", "camera": "rosto", "em": "juca", "pessoas": [{ "quem": "juca", "idade": 8, "x": 620, "cara": "preocupado", "olha": "cima" }] }] },
+      { "quem": "vo", "texto": "Aí você corre.", "pausa": 0.4, "cenas": [{ "fundo": "sala", "camera": "perto", "move": "mergulho", "pessoas": [{ "quem": "vo", "x": 1160, "cara": "decidido" }], "sons": [["grave", 0.2]] }] }
+    ] },
+    { "nome": "Toc, toc", "musica": "calma", "falas": [
+      { "quem": "narrador", "texto": "Na escola, a porta não passa na porta. Você assiste à aula do corredor.", "cenas": [
+        { "fundo": "escola", "camera": "media", "treme": true, "pessoas": [{ "quem": "juca", "x": 900, "cara": "esforco", "faz": "treme", "pose": "empurra", "vira": true }], "coisas": [{ "tipo": "porta_com_alca", "x": 1120 }], "sons": [["batida", 0.2], ["erro", 0.8]] },
+        { "na": "assiste", "fundo": "sala_de_aula", "camera": "aberta", "pessoas": [{ "quem": "nilton", "x": 700, "cara": "desconfiado", "olha": "direita", "pose": "cintura" }, { "quem": "juca", "x": 1580, "cara": "cansado", "faz": "senta" }], "coisas": [{ "tipo": "placa", "texto": "SILÊNCIO", "x": 1120, "faz": "surge" }], "balao": { "texto": "De novo, Juca?", "em": "nilton" } }
+      ] },
+      { "quem": null, "mudo": 1.6, "cenas": [{ "fundo": "quarto", "noite": true, "camera": "media", "em": "porta_com_alca", "pessoas": [{ "quem": "juca", "x": 560, "faz": "dorme" }], "coisas": [{ "tipo": "porta_com_alca", "x": 1180, "faz": "treme" }], "efeitos": ["sombra"], "sons": [["silencio", 0], ["batidinha", 0.5]] }] },
+      { "quem": "narrador", "texto": "E, numa noite, alguém bate. Do lado de dentro.", "pausa": 0.5, "cenas": [{ "fundo": "quarto", "noite": true, "camera": "perto", "move": "mergulho", "pessoas": [{ "quem": "juca", "x": 700, "cara": "susto", "olha": "direita" }], "coisas": [{ "tipo": "porta_com_alca", "x": 1180, "faz": "balanca" }], "efeitos": ["sombra"], "sons": [["piano", 0.2], ["grave", 1.5]] }] }
+    ] }
+  ]
+}

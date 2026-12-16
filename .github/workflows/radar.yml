@@ -23,9 +23,11 @@ jobs:
         env:
           ENV_NICO: ${{ secrets.ENV_NICO }}
           ENV_LENDAS: ${{ secrets.ENV_LENDAS }}
+          ENV_JUCA: ${{ secrets.ENV_JUCA }}
         run: |
           echo "$ENV_NICO" > fabrica-nico/.env.local
           echo "$ENV_LENDAS" > fabrica-terror/.env.local
+          echo "$ENV_JUCA" > fabrica-juca/.env.local
       - name: Diagnóstico das autorizações do YouTube
         continue-on-error: true
         run: node fabrica-comum/diag-yt.mjs
@@ -40,6 +42,9 @@ jobs:
       - name: Procurar os virais do dia nos dois nichos (1 vez por dia)
         continue-on-error: true
         run: node fabrica-comum/radar-virais.mjs
+      - name: Números e comentários do Vai Que, Juca
+        continue-on-error: true
+        run: node fabrica-juca/numeros.mjs
       - name: Listar o que já está no nosso YouTube
         run: node fabrica-comum/listar-yt.mjs
       - name: Guardar
