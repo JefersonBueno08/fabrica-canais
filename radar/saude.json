@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-16T03:03:18.744Z",
+ "gerado": "2026-12-16T04:25:59.052Z",
  "status": "atencao",
  "itens": [
   {
@@ -13,6 +13,12 @@
    "ok": true,
    "detalhe": "funcionando",
    "grave": true
+  },
+  {
+   "nome": "Autorização do YouTube (Vai Que, Juca)",
+   "ok": false,
+   "detalhe": "VENCEU ou foi revogada (invalid_request). É preciso autorizar de novo e atualizar o Secret ENV_JUCA",
+   "grave": false
   },
   {
    "nome": "Autorização do Instagram",
@@ -75,9 +81,21 @@
    "grave": false
   },
   {
+   "nome": "Produção (Vai Que, Juca)",
+   "ok": true,
+   "detalhe": "0 na fila de produção, nenhum travado",
+   "grave": false
+  },
+  {
+   "nome": "Rotina semanal de roteiros (Vai Que, Juca)",
+   "ok": false,
+   "detalhe": "sem roteiro novo há 99 dias: a rotina da nuvem pode ter parado",
+   "grave": false
+  },
+  {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 7 h",
+   "detalhe": "atualizado há 9 h",
    "grave": false
   }
  ]
