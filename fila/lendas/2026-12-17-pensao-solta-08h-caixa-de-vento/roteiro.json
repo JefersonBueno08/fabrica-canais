@@ -1,0 +1,286 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "instagram": false,
+ "gancho": "segredo",
+ "inspirado": "BjiKD3tgFiE",
+ "titulo": "A caixa cheia de vento da Dona Lurdes",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Ninguém contou pra Dona Lurdes o que tinha na caixa 🎁",
+  "descricao": "Os três hóspedes sem dinheiro deram os presentes mais esquisitos da pensão. E a Dona Lurdes guardava um segredo também.\nQual foi o presente mais esquisito que você já ganhou?\n#desenhoanimado #folclorebrasileiro #natal",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "saci",
+   "iara",
+   "lobisomem",
+   "natal",
+   "presente",
+   "animação"
+  ],
+  "tiktok": "Ninguém contou pra Dona Lurdes o que tinha na caixa 🎁 #desenhoanimado #folclorebrasileiro #natal"
+ },
+ "cenas": [
+  {
+   "fala": "Ninguém contou pra Dona Lurdes o que tem na caixa!",
+   "destaque": [
+    "Ninguém",
+    "caixa"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "presente",
+     "lugar": "alto"
+    }
+   ],
+   "carimbo": {
+    "texto": "SEGREDO",
+    "cor": "vermelho",
+    "quando": "Ninguém"
+   }
+  },
+  {
+   "fala": "Shhh! Ela está chegando, esconde o presente!",
+   "quem": "saci",
+   "destaque": [
+    "chegando",
+    "esconde"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Era Natal, e os três hóspedes, sem um centavo, juntaram o que tinham.",
+   "destaque": [
+    "Natal",
+    "centavo"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": "centro"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Eu vou cantar uma música no chuveiro pra ela!",
+   "quem": "iara",
+   "destaque": [
+    "cantar",
+    "chuveiro"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica"
+    }
+   ]
+  },
+  {
+   "fala": "Eu dou um cobertor, feito do meu próprio pelo.",
+   "quem": "lobisomem",
+   "destaque": [
+    "cobertor",
+    "pelo"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "E eu dou a caixa mais valiosa do mundo!",
+   "quem": "saci",
+   "destaque": [
+    "caixa",
+    "valiosa"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "caixa",
+     "lugar": "alto"
+    }
+   ]
+  },
+  {
+   "fala": "Que barulho é esse? Ai, uma surpresa!",
+   "quem": "lurdes",
+   "destaque": [
+    "barulho",
+    "surpresa"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "susto"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "fala": "Abre, Dona Lurdes! É o vento mais fresco do mundo!",
+   "quem": "saci",
+   "destaque": [
+    "Abre",
+    "vento"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "aponta",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "caixa",
+     "lugar": "alto"
+    }
+   ]
+  },
+  {
+   "fala": "Ela abriu, e um ventinho refrescou a pensão inteira.",
+   "destaque": [
+    "abriu",
+    "ventinho"
+   ],
+   "fundo": "raios:azul",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "Cobertor de pelo? Que quentinho! E a canção, que linda!",
+   "quem": "lurdes",
+   "destaque": [
+    "quentinho",
+    "linda"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao"
+    }
+   ]
+  },
+  {
+   "fala": "Foi aí que a Dona Lurdes tirou uma torta de debaixo da mesa.",
+   "destaque": [
+    "torta",
+    "mesa"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "confiante"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "doce",
+     "lugar": "alto"
+    }
+   ]
+  },
+  {
+   "fala": "Eu também tinha um segredo, meus filhos. Sentem, que tem pra todos!",
+   "quem": "lurdes",
+   "destaque": [
+    "segredo",
+    "todos"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "Era só vento na caixa. Qual o presente mais esquisito que você já ganhou?",
+   "destaque": [
+    "vento",
+    "esquisito"
+   ],
+   "fundo": "raios:roxo",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "serie": "pensao",
+ "episodio": 4,
+ "titulo": "A Iara abriu uma escolinha de canto no chuveiro",
+ "gancho": "pergunta",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "4/7"
+  ],
+  [
+   "HÓSPEDES",
+   "3"
+  ],
+  [
+   "PAGANDO",
+   "2",
+   "verde"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "A Iara abriu uma aula de canto, e choveu dentro da sala 🚿",
+  "descricao": "A Pensão da Dona Lurdes, dia 4 de 7. A Iara só canta debaixo d'água, mas abriu uma escolinha de canto. Quem vai pagar a diária?\nComenta A ou B: o mais votado decide o próximo episódio!\n#desenhoanimado #folclorebrasileiro #iara",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "iara",
+   "saci",
+   "lobisomem",
+   "aula de canto",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "A Iara abriu uma aula de canto, e choveu dentro da sala 🚿 Comenta A ou B! #desenhoanimado #folclorebrasileiro #iara"
+ },
+ "cenas": [
+  {
+   "fala": "Você pagaria pra aprender a cantar no chuveiro?",
+   "destaque": [
+    "pagaria",
+    "chuveiro"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta"
+    }
+   ],
+   "grande": {
+    "texto": "AULA DE CANTO",
+    "quando": "cantar"
+   }
+  },
+  {
+   "fala": "Gente, a aula de canto começa agora!",
+   "quem": "iara",
+   "destaque": [
+    "aula",
+    "agora"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "titulo": "AULA DE CANTO",
+     "texto": "R$ 10",
+     "quando": "aula"
+    }
+   ]
+  },
+  {
+   "fala": "Vocês votaram, e a Iara abriu uma escolinha na pensão.",
+   "destaque": [
+    "votaram",
+    "escolinha"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "carimbo": {
+    "texto": "VOCÊS DECIDIRAM",
+    "cor": "verde",
+    "quando": "votaram"
+   }
+  },
+  {
+   "fala": "Aula pra quê? O vento canta por mim!",
+   "quem": "saci",
+   "destaque": [
+    "vento",
+    "canta"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Dez reais por aluno. Vieram doze, e a sala lotou!",
+   "destaque": [
+    "Dez",
+    "doze"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "menina",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "grande": {
+    "texto": "12 ALUNOS",
+    "quando": "doze"
+   }
+  },
+  {
+   "fala": "Só consigo cantar com água caindo. Todo mundo de guarda-chuva!",
+   "quem": "iara",
+   "destaque": [
+    "água",
+    "guarda-chuva"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Doze guarda-chuvas abertos, um chuveiro ligado, e choveu dentro da sala!",
+   "destaque": [
+    "guarda-chuvas",
+    "choveu"
+   ],
+   "fundo": "raios:azul",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica"
+    }
+   ]
+  },
+  {
+   "fala": "Meu assoalho! Quem vai secar tudo isso?",
+   "quem": "lurdes",
+   "destaque": [
+    "assoalho",
+    "secar"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "bravo"
+    }
+   ]
+  },
+  {
+   "fala": "Aí o Saci rodou pela sala e assobiou a melodia mais linda!",
+   "destaque": [
+    "rodou",
+    "linda"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica"
+    }
+   ]
+  },
+  {
+   "fala": "Saci, você canta melhor que eu!",
+   "quem": "iara",
+   "destaque": [
+    "melhor"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Foi o vento! Eu juro que foi o vento!",
+   "quem": "saci",
+   "destaque": [
+    "vento",
+    "juro"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha"
+    }
+   ]
+  },
+  {
+   "fala": "Vento nenhum! Vira professor, e eu desconto a sua diária.",
+   "quem": "lurdes",
+   "destaque": [
+    "professor",
+    "desconto"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "placar": {
+    "PAGANDO": {
+     "texto": "3",
+     "cor": "verde",
+     "quando": "desconto"
+    }
+   }
+  },
+  {
+   "fala": "Três pagando! Aprender a cantar no chuveiro custa dez reais. E agora, o que o Saci faz?",
+   "destaque": [
+    "pagando",
+    "saci"
+   ],
+   "fundo": "raios:roxo",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "saci",
+  "A": {
+   "fala": "canta ao vivo na rádio.",
+   "carta": [
+    "Cantar ao vivo",
+    "na rádio"
+   ],
+   "icone": "musica"
+  },
+  "B": {
+   "fala": "só canta pra pensão.",
+   "carta": [
+    "Cantar só",
+    "pra pensão"
+   ],
+   "icone": "coracao"
+  }
+ }
+}

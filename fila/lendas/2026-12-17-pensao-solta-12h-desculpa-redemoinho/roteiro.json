@@ -1,0 +1,857 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Toda desculpa vira redemoinho",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, toda desculpa esfarrapada vira redemoinho 🌪️",
+  "descricao": "Na minha cidade, toda desculpa esfarrapada vira redemoinho. Só o Saci nunca teve um, e o motivo é de derreter o coração.\n#naminhacidade #historiasanimadas #desenhoanimado #folclorebrasileiro #saci",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "folclore brasileiro",
+   "saci",
+   "desculpa",
+   "verdade",
+   "plot twist"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, toda desculpa esfarrapada vira redemoinho.",
+   "quem": "lobisomem",
+   "destaque": [
+    "desculpa",
+    "redemoinho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "normal",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade"
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -100 L90 -100 L65 -55 L-70 -55 Z M-60 -50 L60 -50 L40 -10 L-45 -10 Z M-35 -5 L35 -5 L18 40 L-20 40 Z\" fill=\"#cfe8f5\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "lugar": [
+      -250,
+      1.04,
+      40
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -100 L90 -100 L65 -55 L-70 -55 Z M-60 -50 L60 -50 L40 -10 L-45 -10 Z M-35 -5 L35 -5 L18 40 L-20 40 Z\" fill=\"#cfe8f5\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "lugar": [
+      1000,
+      1.1700000000000002,
+      40
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Ele te segue pela rua, cada vez maior.",
+   "quem": "lobisomem",
+   "destaque": [
+    "segue",
+    "maior"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha",
+     "lugar": [
+      400,
+      0.6
+     ],
+     "anda": 110
+    }
+   ],
+   "camera": {
+    "de": [
+     330,
+     1060,
+     1.35
+    ],
+    "para": [
+     660,
+     1060,
+     1.35
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -100 L90 -100 L65 -55 L-70 -55 Z M-60 -50 L60 -50 L40 -10 L-45 -10 Z M-35 -5 L35 -5 L18 40 L-20 40 Z\" fill=\"#cfe8f5\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "lugar": [
+      150,
+      1.5,
+      0
+     ],
+     "anda": 110,
+     "cresce": [
+      1,
+      2.2
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "O menino jurou que o cachorro comeu o dever: redemoinho!",
+   "quem": "lobisomem",
+   "destaque": [
+    "cachorro",
+    "redemoinho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "vergonha",
+     "lugar": [
+      740,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     760,
+     1010,
+     1.5
+    ],
+    "para": [
+     860,
+     1060,
+     1.6
+    ],
+    "quando": "cachorro"
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -100 L90 -100 L65 -55 L-70 -55 Z M-60 -50 L60 -50 L40 -10 L-45 -10 Z M-35 -5 L35 -5 L18 40 L-20 40 Z\" fill=\"#cfe8f5\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "lugar": [
+      960,
+      1.56,
+      0
+     ],
+     "mudo": true,
+     "quando": "redemoinho"
+    }
+   ]
+  },
+  {
+   "fala": "A Rosa culpou o trânsito: redemoinho de ônibus!",
+   "quem": "lobisomem",
+   "destaque": [
+    "trânsito",
+    "ônibus"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso",
+     "lugar": [
+      -250,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     -250,
+     1060,
+     1.5
+    ],
+    "para": [
+     -590,
+     1010,
+     0.92
+    ],
+    "quando": "trânsito"
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -100 L90 -100 L65 -55 L-70 -55 Z M-60 -50 L60 -50 L40 -10 L-45 -10 Z M-35 -5 L35 -5 L18 40 L-20 40 Z\" fill=\"#cfe8f5\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "lugar": [
+      -420,
+      3.3800000000000003,
+      0
+     ],
+     "mudo": true,
+     "quando": "ônibus"
+    }
+   ]
+  },
+  {
+   "fala": "O chefe culpou a internet: o redemoinho levou a mesa!",
+   "quem": "lobisomem",
+   "destaque": [
+    "internet",
+    "mesa"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "bravo",
+     "lugar": [
+      1180,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.9
+    ],
+    "para": [
+     1400,
+     1010,
+     0.98
+    ],
+    "quando": "internet"
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -100 L90 -100 L65 -55 L-70 -55 Z M-60 -50 L60 -50 L40 -10 L-45 -10 Z M-35 -5 L35 -5 L18 40 L-20 40 Z\" fill=\"#cfe8f5\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "lugar": [
+      1500,
+      3.9000000000000004,
+      0
+     ],
+     "mudo": true,
+     "quando": "levou"
+    }
+   ],
+   "tranco": {
+    "quando": "levou"
+   }
+  },
+  {
+   "fala": "Cada mentirinha cresce o redemoinho, e leva o seu chapéu.",
+   "quem": "lobisomem",
+   "destaque": [
+    "mentirinha",
+    "chapéu"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1130,
+     1.9
+    ],
+    "para": [
+     540,
+     960,
+     1
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -100 L90 -100 L65 -55 L-70 -55 Z M-60 -50 L60 -50 L40 -10 L-45 -10 Z M-35 -5 L35 -5 L18 40 L-20 40 Z\" fill=\"#cfe8f5\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "lugar": [
+      540,
+      2,
+      0
+     ],
+     "cresce": [
+      0.8,
+      3
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Aqui todo mundo fala a verdade, ou segura o chapéu.",
+   "quem": "lobisomem",
+   "destaque": [
+    "verdade",
+    "chapéu"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      300,
+      0.56
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": [
+      790,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     1.7
+    ],
+    "para": [
+     540,
+     1010,
+     0.9
+    ],
+    "quando": "verdade"
+   }
+  },
+  {
+   "fala": "Só o Saci nunca teve redemoinho nenhum.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Saci",
+    "nunca"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     600,
+     1010,
+     0.9
+    ],
+    "para": [
+     540,
+     1010,
+     1.5
+    ],
+    "quando": "Saci"
+   },
+   "carimbo": {
+    "texto": "ZERO REDEMOINHO",
+    "cor": "verde",
+    "quando": "nunca"
+   }
+  },
+  {
+   "fala": "Ele atrasa todo dia, e dá desculpa!",
+   "quem": "lobisomem",
+   "destaque": [
+    "atrasa",
+    "desculpa"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "afasta"
+  },
+  {
+   "fala": "Foi o vento! O vento atrasou a minha entrega!",
+   "quem": "saci",
+   "destaque": [
+    "vento",
+    "entrega"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -100 L90 -100 L65 -55 L-70 -55 Z M-60 -50 L60 -50 L40 -10 L-45 -10 Z M-35 -5 L35 -5 L18 40 L-20 40 Z\" fill=\"#cfe8f5\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "lugar": [
+      150,
+      0.52,
+      0
+     ],
+     "mudo": true,
+     "quando": "vento"
+    }
+   ]
+  },
+  {
+   "fala": "Só saiu uma brisinha de nada.",
+   "quem": "lobisomem",
+   "destaque": [
+    "brisinha"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Fiquei curioso: como ele escapa?",
+   "quem": "lobisomem",
+   "destaque": [
+    "curioso",
+    "escapa"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Segui o Saci, escondido.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Segui",
+    "escondido"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": [
+      300,
+      0.6
+     ],
+     "olha": "direita"
+    },
+    {
+     "quem": "saci",
+     "pose": "normal",
+     "lugar": [
+      900,
+      0.55
+     ],
+     "anda": -120
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1030,
+     1.4
+    ],
+    "para": [
+     700,
+     1030,
+     1.2
+    ]
+   }
+  },
+  {
+   "fala": "Na esquina, ele parou pra ajudar uma vovó a atravessar.",
+   "quem": "lobisomem",
+   "destaque": [
+    "esquina",
+    "vovó"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": [
+      500,
+      0.6
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": [
+      700,
+      0.55
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     500,
+     1010,
+     1.7
+    ],
+    "para": [
+     600,
+     1010,
+     1.2
+    ],
+    "quando": "esquina"
+   }
+  },
+  {
+   "fala": "Depois, soltou a pipa de um menino presa no fio.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Depois",
+    "pipa"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": [
+      500,
+      0.6
+     ]
+    },
+    {
+     "quem": "menino",
+     "pose": "feliz",
+     "lugar": [
+      800,
+      0.5
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     400,
+     1010,
+     1.3
+    ],
+    "para": [
+     800,
+     1010,
+     1.5
+    ],
+    "quando": "pipa"
+   }
+  },
+  {
+   "fala": "Aí eu entendi: ele nunca inventou desculpa nenhuma.",
+   "quem": "lobisomem",
+   "destaque": [
+    "entendi",
+    "nenhuma"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "pausa": 0.5,
+   "camera": {
+    "de": [
+     540,
+     830,
+     1.9
+    ],
+    "para": [
+     540,
+     1000,
+     0.95
+    ],
+    "quando": "entendi"
+   },
+   "tranco": {
+    "quando": "entendi"
+   }
+  },
+  {
+   "fala": "O atraso era verdade. Ele tinha vergonha de ser bonzinho.",
+   "quem": "lobisomem",
+   "destaque": [
+    "verdade",
+    "vergonha"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Se eu contar, vão rir de mim.",
+   "quem": "saci",
+   "destaque": [
+    "contar",
+    "rir"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Rir? Saci, você é o melhor entregador daqui!",
+   "quem": "lurdes",
+   "destaque": [
+    "melhor",
+    "entregador"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "A rua aplaudiu, e os redemoinhos pararam pra aplaudir também.",
+   "quem": "lobisomem",
+   "destaque": [
+    "aplaudiu",
+    "pararam"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "comemora",
+     "lugar": [
+      200,
+      0.55
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": [
+      900,
+      0.55
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     1.5
+    ],
+    "para": [
+     540,
+     960,
+     0.8
+    ],
+    "quando": "rua"
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -100 L90 -100 L65 -55 L-70 -55 Z M-60 -50 L60 -50 L40 -10 L-45 -10 Z M-35 -5 L35 -5 L18 40 L-20 40 Z\" fill=\"#cfe8f5\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "lugar": [
+      100,
+      0.78,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -100 L90 -100 L65 -55 L-70 -55 Z M-60 -50 L60 -50 L40 -10 L-45 -10 Z M-35 -5 L35 -5 L18 40 L-20 40 Z\" fill=\"#cfe8f5\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "lugar": [
+      1000,
+      0.78,
+      0
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Desculpa inventada cresce. Verdade atrasada chega.",
+   "quem": "lurdes",
+   "destaque": [
+    "cresce",
+    "chega"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Ele ainda diz que foi o vento, e a gente sorri.",
+   "quem": "lobisomem",
+   "destaque": [
+    "vento",
+    "sorri"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": [
+      250,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     1.3
+    ],
+    "para": [
+     540,
+     1010,
+     0.9
+    ]
+   }
+  },
+  {
+   "fala": "E a sua desculpa, que tamanho tem?",
+   "quem": "lobisomem",
+   "destaque": [
+    "desculpa",
+    "tamanho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "olha": "frente"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": "rosto",
+    "quando": "desculpa"
+   }
+  }
+ ]
+}

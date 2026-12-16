@@ -1,0 +1,976 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Moeda guardada acende uma luz",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, toda moeda guardada acende uma luz ✨",
+  "descricao": "Na minha cidade, toda moeda guardada acende uma luzinha na janela. E a da minha vó estava coberta com um pano.\nValores ilustrativos, não é recomendação de investimento.\n#naminhacidade #historiasanimadas #desenhoanimado #dinheiro #plottwist",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "dinheiro",
+   "guardar dinheiro",
+   "economizar",
+   "educação financeira",
+   "plot twist"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, moeda guardada acende uma luz na janela.",
+   "quem": "teo",
+   "destaque": [
+    "moeda",
+    "luz"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "normal",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade"
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "em": "teo",
+     "lugar": [
+      10,
+      -590,
+      0.5
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "estrela",
+     "lugar": [
+      -250,
+      0.4,
+      600
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "estrela",
+     "lugar": [
+      1000,
+      0.45,
+      600
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "E todo mundo vê quem está guardando.",
+   "quem": "teo",
+   "destaque": [
+    "vê",
+    "guardando"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": [
+      400,
+      0.6
+     ],
+     "anda": 110
+    }
+   ],
+   "camera": {
+    "de": [
+     330,
+     1060,
+     1.35
+    ],
+    "para": [
+     660,
+     1060,
+     1.35
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": [
+      -80,
+      0.4,
+      600
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "estrela",
+     "lugar": [
+      700,
+      0.4,
+      600
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "estrela",
+     "lugar": [
+      880,
+      0.35,
+      600
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "O Beto guardou dez reais: uma luzinha.",
+   "quem": "teo",
+   "destaque": [
+    "dez",
+    "luzinha"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": [
+      740,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     760,
+     1010,
+     1.5
+    ],
+    "para": [
+     860,
+     1060,
+     1.6
+    ],
+    "quando": "dez"
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": [
+      960,
+      0.5,
+      640
+     ],
+     "mudo": true,
+     "texto": "R$ 10",
+     "quando": "dez"
+    }
+   ]
+  },
+  {
+   "fala": "A Rosa guardou o décimo terceiro: a janela virou pisca-pisca!",
+   "quem": "teo",
+   "destaque": [
+    "décimo",
+    "pisca-pisca"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "comemora",
+     "lugar": [
+      -250,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     -250,
+     1060,
+     1.5
+    ],
+    "para": [
+     -590,
+     1010,
+     0.92
+    ],
+    "quando": "décimo"
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "fila": 8,
+     "passo": 70,
+     "lugar": [
+      -600,
+      0.3,
+      600
+     ],
+     "mudo": true,
+     "quando": "janela"
+    }
+   ]
+  },
+  {
+   "fala": "O gerente tem a maior janela, mas a luz é alugada.",
+   "quem": "teo",
+   "destaque": [
+    "maior",
+    "alugada"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante",
+     "lugar": [
+      1180,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.9
+    ],
+    "para": [
+     1400,
+     1010,
+     0.98
+    ],
+    "quando": "maior"
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": [
+      1450,
+      1.1,
+      560
+     ],
+     "mudo": true,
+     "texto": "ALUGADA",
+     "quando": "alugada"
+    }
+   ]
+  },
+  {
+   "fala": "Mas, se você gasta a moeda, a luz apaga na hora.",
+   "quem": "teo",
+   "destaque": [
+    "gasta",
+    "apaga"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1130,
+     1.9
+    ],
+    "para": [
+     540,
+     960,
+     1
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": [
+      300,
+      0.4,
+      600
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "estrela",
+     "lugar": [
+      780,
+      0.4,
+      600
+     ],
+     "mudo": true
+    }
+   ],
+   "tranco": {
+    "quando": "apaga"
+   }
+  },
+  {
+   "fala": "E o bairro descobre que o seu bolso ficou vazio.",
+   "quem": "teo",
+   "destaque": [
+    "bairro",
+    "vazio"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "vergonha",
+     "lugar": [
+      300,
+      0.56
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      790,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     1.7
+    ],
+    "para": [
+     540,
+     1010,
+     0.9
+    ],
+    "quando": "bairro"
+   }
+  },
+  {
+   "fala": "Só a janela da minha vó está escura faz tempo.",
+   "quem": "teo",
+   "destaque": [
+    "vó",
+    "escura"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": [
+      250,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     600,
+     1010,
+     0.9
+    ],
+    "para": [
+     310,
+     1010,
+     1.5
+    ],
+    "quando": "vó"
+   }
+  },
+  {
+   "fala": "A vó guarda moeda todo dia. Eu vejo ela guardando.",
+   "quem": "teo",
+   "destaque": [
+    "guarda",
+    "todo"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto"
+    }
+   ]
+  },
+  {
+   "fala": "Mas a janela dela nunca acende.",
+   "quem": "teo",
+   "destaque": [
+    "nunca",
+    "acende"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal"
+    }
+   ],
+   "camera": "afasta",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Vó, a senhora não guarda nada?",
+   "quem": "teo",
+   "destaque": [
+    "guarda",
+    "nada"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Guardo, filho. É pouquinho.",
+   "quem": "cida",
+   "destaque": [
+    "pouquinho"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Então por que a janela não acende?",
+   "quem": "teo",
+   "destaque": [
+    "janela"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Acende. Eu que cubro.",
+   "quem": "cida",
+   "destaque": [
+    "cubro"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "pausa": 0.5,
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ela cobria a luzinha com um pano, pequenininha, quase invisível.",
+   "quem": "teo",
+   "destaque": [
+    "pano",
+    "pequenininha"
+   ],
+   "fundo": "cidade_noite",
+   "pausa": 0.5,
+   "camera": {
+    "de": [
+     310,
+     1010,
+     1.1
+    ],
+    "para": [
+     310,
+     1000,
+     1.9
+    ],
+    "quando": "pano"
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": [
+      310,
+      0.5,
+      620
+     ],
+     "mudo": true,
+     "quando": "luzinha"
+    },
+    {
+     "tipo": "desenho",
+     "lugar": [
+      310,
+      1.0,
+      620
+     ],
+     "quando": "pano",
+     "svg": "<path d=\"M-60 -50 L60 -50 L60 50 L-60 50 Z\" fill=\"#7b7b86\" stroke=\"#22141f\" stroke-width=\"10\"/>"
+    }
+   ]
+  },
+  {
+   "fala": "Tinha vergonha. Minha luz é a menor da rua.",
+   "quem": "cida",
+   "destaque": [
+    "vergonha",
+    "menor"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Vó, luz pequena também ilumina!",
+   "quem": "teo",
+   "destaque": [
+    "ilumina"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "em": "teo",
+     "lugar": [
+      162,
+      -150,
+      0.4
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Aí, eu tirei o pano.",
+   "quem": "teo",
+   "destaque": [
+    "tirei",
+    "pano"
+   ],
+   "fundo": "porta",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": [
+      250,
+      0.8
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     960,
+     1
+    ],
+    "para": [
+     430,
+     900,
+     1.2
+    ]
+   },
+   "cortes": [
+    {
+     "quando": "tirei",
+     "fundo": "cidade_noite",
+     "corte": "seco",
+     "tranco": true,
+     "camera": {
+      "de": [
+       310,
+       1000,
+       1.9
+      ],
+      "para": [
+       310,
+       1010,
+       1.1
+      ]
+     },
+     "objetos": [
+      {
+       "tipo": "estrela",
+       "lugar": [
+        310,
+        0.9,
+        620
+       ],
+       "mudo": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "A luzinha da vó clareou a rua. Pequena, mas acesa todo dia.",
+   "quem": "teo",
+   "destaque": [
+    "clareou",
+    "todo"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": [
+      310,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     310,
+     1000,
+     1.3
+    ],
+    "para": [
+     540,
+     960,
+     0.9
+    ],
+    "quando": "clareou"
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": [
+      310,
+      0.8,
+      640
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "estrela",
+     "lugar": [
+      560,
+      0.4,
+      600
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "estrela",
+     "lugar": [
+      -60,
+      0.4,
+      600
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Um por um, os vizinhos tiraram o pano das janelas.",
+   "quem": "teo",
+   "destaque": [
+    "vizinhos",
+    "janelas"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": [
+      740,
+      0.56
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "comemora",
+     "lugar": [
+      -250,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     900,
+     1010,
+     1.3
+    ],
+    "para": [
+     -200,
+     1010,
+     1.3
+    ],
+    "quando": "vizinhos"
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": [
+      960,
+      0.5,
+      640
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "estrela",
+     "lugar": [
+      -250,
+      0.5,
+      640
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "estrela",
+     "lugar": [
+      0,
+      0.45,
+      600
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "estrela",
+     "lugar": [
+      700,
+      0.4,
+      600
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Luzinhas pequenas, mas a rua virou um céu de estrelas.",
+   "quem": "teo",
+   "destaque": [
+    "pequenas",
+    "estrelas"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     540,
+     1130,
+     1.9
+    ],
+    "para": [
+     540,
+     960,
+     0.74
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "fila": 10,
+     "passo": 100,
+     "lugar": [
+      -380,
+      0.35,
+      640
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "estrela",
+     "fila": 8,
+     "passo": 110,
+     "lugar": [
+      -100,
+      0.4,
+      560
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Pouquinho todo dia ilumina mais que muito num dia só.",
+   "quem": "cida",
+   "destaque": [
+    "pouquinho",
+    "ilumina"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "em": "cida",
+     "lugar": [
+      -168,
+      -140,
+      0.4
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Já o gerente continua pagando o aluguel da luz dele.",
+   "quem": "teo",
+   "destaque": [
+    "gerente",
+    "aluguel"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso",
+     "lugar": [
+      1120,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.9
+    ],
+    "para": [
+     1420,
+     940,
+     0.82
+    ],
+    "quando": "continua"
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": [
+      1450,
+      1.1,
+      560
+     ],
+     "mudo": true,
+     "texto": "ALUGADA"
+    }
+   ],
+   "tranco": {
+    "quando": "aluguel"
+   }
+  },
+  {
+   "fala": "E a sua janela, tem luzinha acesa?",
+   "quem": "teo",
+   "destaque": [
+    "janela",
+    "acesa"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "olha": "frente"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": "rosto",
+    "quando": "janela"
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "em": "teo",
+     "lugar": [
+      10,
+      -590,
+      0.5
+     ],
+     "mudo": true
+    }
+   ]
+  }
+ ]
+}

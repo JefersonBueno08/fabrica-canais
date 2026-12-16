@@ -1,0 +1,338 @@
+{
+ "serie": "padaria",
+ "episodio": 4,
+ "titulo": "A chuva derrubou a festa de duzentos pães",
+ "gancho": "numero",
+ "musica": "animada",
+ "placar": [
+  [
+   "DIA",
+   "4/7"
+  ],
+  [
+   "NO CAIXA",
+   "R$ 96",
+   "verde"
+  ],
+  [
+   "DÍVIDA",
+   "R$ 2.000",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Ela encomendou 200 pães e cancelou. O Téo não perdeu nada 🥖",
+  "descricao": "Padaria da Cida, dia 4 de 7. Uma encomenda gigante, uma festa cancelada pela chuva e um combinado que salvou o Téo.\nComenta A ou B: o mais votado decide o próximo episódio! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "encomenda",
+   "pagamento adiantado",
+   "educação financeira",
+   "empreendedorismo",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "Ela encomendou 200 pães e cancelou. O Téo não perdeu nada 🥖 Comenta A ou B! Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Duzentos pães pra amanhã, e ela só paga depois!",
+   "destaque": [
+    "Duzentos",
+    "depois"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "aponta",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "grande": {
+    "texto": "200 PÃES",
+    "quando": "Duzentos"
+   }
+  },
+  {
+   "fala": "Eu faço, dona Rosa. Mas metade adiantado!",
+   "quem": "teo",
+   "destaque": [
+    "metade",
+    "adiantado"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Vocês votaram: o Téo pediu duzentos reais antes de acender o forno.",
+   "destaque": [
+    "votaram",
+    "duzentos"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "carimbo": {
+    "texto": "VOCÊS DECIDIRAM",
+    "cor": "verde",
+    "quando": "votaram"
+   }
+  },
+  {
+   "fala": "Desconfia de mim, Téo? Eu pago no sábado!",
+   "quem": "freguesa",
+   "destaque": [
+    "Desconfia",
+    "sábado"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "bravo",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Confiança é bom, filha. Combinado escrito é melhor.",
+   "quem": "cida",
+   "destaque": [
+    "Combinado",
+    "escrito"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "quando": "escrito"
+    }
+   ]
+  },
+  {
+   "fala": "Com os duzentos, ele comprou farinha e ovos. Sobraram quarenta.",
+   "destaque": [
+    "duzentos",
+    "quarenta"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "balcao": true,
+   "conta": {
+    "linhas": [
+     [
+      "Adiantado",
+      "+ 200"
+     ],
+     [
+      "Farinha e ovos",
+      "- 160"
+     ]
+    ],
+    "total": "SOBROU R$ 40"
+   },
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 136",
+     "cor": "verde",
+     "quando": "sobraram"
+    }
+   }
+  },
+  {
+   "fala": "O forno não parou a noite inteira. Duzentos pães!",
+   "destaque": [
+    "noite",
+    "Duzentos"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto"
+    }
+   ]
+  },
+  {
+   "fala": "Téo, a chuva acabou com a festa! Cancela tudo!",
+   "quem": "freguesa",
+   "destaque": [
+    "chuva",
+    "festa"
+   ],
+   "fundo": "rua",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Mas, dona Rosa, eu já assei os duzentos!",
+   "quem": "teo",
+   "destaque": [
+    "assei",
+    "duzentos"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ]
+  },
+  {
+   "fala": "E o prejuízo? Zero! Os ingredientes já estavam pagos.",
+   "destaque": [
+    "prejuízo",
+    "pagos"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "carimbo": {
+    "texto": "SEM PREJUÍZO",
+    "cor": "verde",
+    "quando": "Zero"
+   }
+  },
+  {
+   "fala": "Na chuva, a vizinhança fez fila: oitenta pães, a dois reais!",
+   "destaque": [
+    "fila",
+    "oitenta"
+   ],
+   "fundo": "fachada_padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "+ R$ 160",
+    "cor": "verde",
+    "quando": "oitenta"
+   },
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 296",
+     "cor": "verde",
+     "quando": "oitenta"
+    }
+   }
+  },
+  {
+   "fala": "Adiantado protege o seu trabalho, meu filho.",
+   "quem": "cida",
+   "destaque": [
+    "adiantado",
+    "protege"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto"
+    }
+   ]
+  },
+  {
+   "fala": "No sábado, ela voltou: quinhentos pães, e só paga depois! E agora, o que o Téo faz?",
+   "destaque": [
+    "quinhentos",
+    "téo"
+   ],
+   "fundo": "raios:roxo",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "teo",
+  "cor": "verde",
+  "A": {
+   "fala": "aceita os quinhentos sozinho.",
+   "carta": [
+    "Aceitar os",
+    "quinhentos"
+   ],
+   "icone": "saco"
+  },
+  "B": {
+   "fala": "chama ajuda e divide o lucro.",
+   "carta": [
+    "Chamar ajuda",
+    "e dividir"
+   ],
+   "icone": "coracao"
+  }
+ },
+ "avulso": false
+}
