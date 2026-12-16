@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-16T04:25:59.052Z",
+ "gerado": "2026-12-16T04:37:41.565Z",
  "status": "atencao",
  "itens": [
   {
@@ -17,7 +17,7 @@
   {
    "nome": "Autorização do YouTube (Vai Que, Juca)",
    "ok": false,
-   "detalhe": "VENCEU ou foi revogada (invalid_request). É preciso autorizar de novo e atualizar o Secret ENV_JUCA",
+   "detalhe": "ainda não foi autorizado",
    "grave": false
   },
   {
