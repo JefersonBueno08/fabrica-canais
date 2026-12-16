@@ -1,8 +1,9 @@
 {
  "tiktok": {
-  "status": "AGENDADO",
+  "status": "PUBLICADO",
   "via": "buffer",
   "post_id": "6b20dd20dc6fd2a39f4065cd",
-  "quando": "2026-12-16T15:00:00.000Z"
+  "quando": "2026-12-16T15:06:00.081Z",
+  "link": "https://tiktok.com/@lendas.do.brasill/video/7719918107187236097"
  }
 }
