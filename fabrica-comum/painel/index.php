@@ -640,7 +640,8 @@ $truque = function ($t) { foreach (['/\bcidade\b/iu' => 'Cidade com regra absurd
     </div></div>
   <aside class="cartao" style="margin-top:0">
     <h3>Sugira uma ideia</h3>
-    <p class="sub" style="margin:0">Uma história, um tema, um vídeo que bombou ou um ajuste. A produção lê na próxima madrugada, analisa e responde aqui embaixo de cada ideia (ex.: "bacana, entra no dia 05").</p>
+    <p class="sub" style="margin:0">Uma história, um tema, um vídeo que bombou ou um ajuste. <?= $cn === 'juca' ? 'O roteirista lê às 6h30 de segunda, terça, quinta e sexta' : 'O roteirista lê todo dia às 4h30' ?> e a resposta aparece embaixo da ideia, com o dia em que ela entra.</p>
+    <p class="ap" style="margin:10px 0 0"><b class="claro">Atenção:</b> a ideia passa por um arquivo público do projeto. Não escreva senha, telefone nem nome de pessoas.</p>
     <form id="form-ref">
       
       <p class="ap" style="margin:10px 0 0">Vai pro canal: <b><?= $h($C['nome']) ?></b> (troque no topo)</p>
@@ -654,7 +655,7 @@ $truque = function ($t) { foreach (['/\bcidade\b/iu' => 'Cidade com regra absurd
       <input id="ref-link" name="link" type="url" placeholder="https://…">
       <label for="ref-nota">O que você quer copiar ou mudar</label>
       <textarea id="ref-nota" name="nota" placeholder="Ex.: quero esse ritmo de cortes e a voz mais lenta no começo"></textarea>
-      <label for="ref-arquivo">Arquivo (opcional, até 50 MB)</label>
+      <label for="ref-arquivo">Arquivo (opcional, até 50 MB). O roteirista não abre arquivos: conte no texto o que você quer</label>
       <input id="ref-arquivo" name="arquivo" type="file" accept="image/*,video/*,application/pdf">
       <button class="bt" type="submit" id="ref-enviar">Enviar pra produção</button>
       <div class="aviso" id="ref-aviso" role="status"></div>
@@ -824,7 +825,7 @@ document.getElementById('form-ref').addEventListener('submit', async (e) => {
   try {
     const fd = new FormData(e.target); fd.set('nota', TAG + (fd.get('nota') || ''));
     const j = await (await fetch('api.php?acao=referencia', { method: 'POST', body: fd })).json();
-    if (j.ok) { aviso.textContent = 'Enviado. A produção usa nas próximas criações.'; setTimeout(() => location.reload(), 900); }
+    if (j.ok) { aviso.textContent = 'Enviado. O roteirista responde aqui na próxima rodada.'; setTimeout(() => location.reload(), 900); }
     else aviso.textContent = 'Não deu: ' + (j.erro || 'erro');
   } catch { aviso.textContent = 'Falhou a conexão. Tente de novo.'; }
   bt.disabled = false;

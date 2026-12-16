@@ -2,7 +2,7 @@ name: Atualizar o painel (lendas.admei.cloud)
 on:
   push:
     branches: [main]
-    paths: ["fila/**", "radar/**", "fabrica-comum/painel-estado.mjs", "fabrica-comum/funil.mjs", "fabrica-comum/painel/index.php", "fabrica-comum/metricas.mjs", "fabrica-comum/saude.mjs", "fabrica-terror/relatorio-semanal.json", "fabrica-nico/relatorio-semanal.json"]
+    paths: ["fila/**", "radar/**", "fabrica-comum/painel-estado.mjs", "fabrica-comum/funil.mjs", "fabrica-comum/pedidos.mjs", "fabrica-comum/painel/index.php", "fabrica-comum/metricas.mjs", "fabrica-comum/saude.mjs", "fabrica-terror/relatorio-semanal.json", "fabrica-nico/relatorio-semanal.json"]
   schedule:
     - cron: "5 * * * *"
   # o horário do GitHub atrasa horas: estas rodadas também atualizam o painel ("?" é curinga aqui, por isso o *)
@@ -40,6 +40,9 @@ jobs:
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: node fabrica-comum/saude.mjs
+      - name: Levar as ideias do dono ao roteirista e devolver as respostas
+        continue-on-error: true
+        run: node fabrica-comum/pedidos.mjs
       - name: Enviar o estado ao painel
         run: for t in 1 2 3; do node fabrica-comum/painel-estado.mjs && exit 0; sleep 20; done; exit 1
       - name: Publicar a página do painel
@@ -49,6 +52,6 @@ jobs:
         run: |
           git config user.name "fabrica-bot"
           git config user.email "fabrica-bot@users.noreply.github.com"
-          git add -f radar/saude.json
+          git add -f radar/saude.json radar/pedidos.json
           git diff --cached --quiet || git commit -m "saúde do sistema [skip ci]" -q
           for t in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
