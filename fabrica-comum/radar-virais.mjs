@@ -14,6 +14,11 @@ const BUSCAS = {
   lendas: ["historinha animada", "desenho animado engraçado", "história animada", "folclore brasileiro", "saci lobisomem", "cada curtida vale", "animação comédia", "na minha cidade", "novela animada", "e se fosse real", "história com final surpreendente", "vocês decidem história"],
   nico: ["educação financeira", "inflação preço", "taxa selic", "salário mínimo", "imposto de renda", "dívida cartão de crédito", "economizar dinheiro", "história sobre dinheiro", "economia explicada", "juros explicado", "aposentadoria inss", "animação dinheiro"],
 };
+// radar de criatividade: canais de história animada em segunda pessoa ("E se você...", "POV") que estouraram com poucos vídeos. Pedido do dono, 15/12/2026.
+const ORIGEM = {
+  lendas: "mikoif ifversetales conchaser ifnation-f4z doomperk what_if_effect jeremybearimytheory ifinite-c5h whatiflorestales iflord realaside ifologyfilms coolstickstories oddlyelswhere suddenlyyoutv theiflab07 possiblo-pro mundo_do_e_se eseocifial supondobr zero.hora.sobrevivencia quasepossivel vieiratoons guerranotelhado".split(" "),
+  nico: "grananamesa1 pontodevistarico japensou.brasil oconselheirooculto parabla planilhadavida poventrenos thefinance_pov".split(" "),
+};
 const mediana = (l) => { const s = [...l].sort((a, b) => a - b), m = s.length >> 1; return s.length ? (s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2) : 0; };
 const seg = (d) => { const m = String(d).match(/PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/) || []; return (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0); };
 const limpa = (t) => String(t).replace(/@[\w.]+/g, "@...").replace(/https?:\/\/\S+/g, "").replace(/\s+/g, " ").trim().slice(0, 140);   // repositório público: sem nome nem link
@@ -53,6 +58,14 @@ for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico
       lista.push({ id: v.id, titulo: limpa(v.snippet.title), busca: ids.get(v.id), vezes_a_media: x, views: views(v), curtidas_por_mil: Math.round((+v.statistics.likeCount || 0) / views(v) * 1000), comentarios: +v.statistics.commentCount || 0, duracao_s: seg(v.contentDetails.duration), publicado: v.snippet.publishedAt.slice(0, 10), descricao: limpa(v.snippet.description), comentarios_top: com, link: "https://youtu.be/" + v.id });
     }
     saida[canal] = { buscas, examinados: ids.size, virais: lista };
+    // vídeos longos (4 a 50 min) dos últimos 21 dias que passaram do normal do próprio canal
+    const ideias = [], semAcesso = [];
+    for (const h of ORIGEM[canal]) try {
+      const c = (await get(`channels?part=id,statistics&forHandle=${h}`)).items[0], longos = (await detalhes((await get(`playlistItems?part=contentDetails&maxResults=40&playlistId=UU${c.id.slice(2)}`)).items.map((i) => i.contentDetails.videoId))).filter((v) => seg(v.contentDetails.duration) >= 240 && seg(v.contentDetails.duration) <= 3000);
+      for (const v of longos) { const x = vezes(views(v), longos.filter((o) => o.id !== v.id).map(views)); if (x >= 2 && views(v) >= 20000 && Date.now() - new Date(v.snippet.publishedAt) < 21 * DIA) ideias.push({ id: v.id, titulo: limpa(v.snippet.title), canal: "@" + h, inscritos: +c.statistics.subscriberCount || 0, vezes_a_media: x, views: views(v), duracao_s: seg(v.contentDetails.duration), publicado: v.snippet.publishedAt.slice(0, 10), idioma: portugues(v) ? "pt" : "en", link: "https://youtu.be/" + v.id }); }
+    } catch { semAcesso.push(h); }
+    saida[canal].ideias = ideias.sort((a, b) => b.vezes_a_media * Math.log10(b.views) - a.vezes_a_media * Math.log10(a.views)).slice(0, 20);
+    if (semAcesso.length) saida[canal].sem_acesso = semAcesso;
   } catch (e) { saida[canal] = { ...antes[canal], erro: String(e.message).slice(0, 150) }; }   // falhou: fica o de ontem
 }
 // números oficiais: séries do Banco Central (SGS)
@@ -65,4 +78,4 @@ try { const x = await (await pega("https://agenciabrasil.ebc.com.br/rss/economia
   saida.economia.noticias = x.split("<item>").slice(1, 13).map((b) => ({ titulo: limpa(t(b, "title")), link: t(b, "link"), data: t(b, "pubDate").slice(0, 16) })); }
 catch (e) { saida.economia.erro_noticias = e.message.slice(0, 80); }
 fs.writeFileSync(SAIDA, JSON.stringify(saida, null, 1));
-for (const c of ["lendas", "nico"]) console.log(c, saida[c].erro || `${saida[c].examinados} examinados, ${saida[c].virais.length} virais`);
+for (const c of ["lendas", "nico"]) console.log(c, saida[c].erro || `${saida[c].examinados} examinados, ${saida[c].virais.length} virais, ${saida[c].ideias.length} ideias longas`);
