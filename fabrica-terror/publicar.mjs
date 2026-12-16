@@ -15,7 +15,7 @@ const ENV = path.join(process.env.FAB_CHAVES || AQUI, ".env.local"); // FAB_CHAV
 const args = process.argv.slice(2);
 const pasta = path.resolve(args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--agendar") || ".");
 const tem = (f) => args.includes(f);
-const destinos = ["--shorts", "--longo", "--tiktok"].filter(tem);
+const destinos = ["--shorts", "--longo", "--tiktok", ...args.filter((a) => /^--corte=\d$/.test(a))].filter(tem); // --corte=N: corte em pé de um vídeo longo (canal Juca)
 const quer = (d) => destinos.length === 0 || destinos.includes(d);
 const TESTE = tem("--teste");
 
@@ -79,7 +79,7 @@ async function subirYT(arquivo, titulo, comThumb) {
     } catch (e) { console.log("  thumbnail não entrou (o canal precisa estar verificado por telefone):", e.message.slice(0, 160)); }
   }
   const leg = path.join(pasta, "legenda.srt");
-  if (fs.existsSync(leg)) try {
+  if (comThumb && fs.existsSync(leg)) try {
     const lim = "fabrica" + Date.now(), corpo = `--${lim}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify({ snippet: { videoId: v.id, language: "pt-BR", name: "" } })}\r\n--${lim}\r\nContent-Type: application/octet-stream\r\n\r\n${fs.readFileSync(leg, "utf8")}\r\n--${lim}--`;
     await ok(await fetch("https://www.googleapis.com/upload/youtube/v3/captions?uploadType=multipart&part=snippet", { method: "POST", headers: { authorization: `Bearer ${tk}`, "content-type": `multipart/related; boundary=${lim}` }, body: corpo }), "legenda");
   } catch (e) { console.log("  legenda não entrou:", e.message.slice(0, 160)); }
@@ -138,6 +138,7 @@ async function subirTT(arquivo, legenda) {
 const tarefas = [];
 if (quer("--shorts")) tarefas.push(["youtube_shorts", vid9, () => subirYT(vid9, tx.shorts_titulo || ep.titulo, false)]);
 if (quer("--longo")) tarefas.push(["youtube_longo", vid16, () => subirYT(vid16, tx.youtube_titulo || ep.titulo, true)]);
+for (const d of destinos.filter((x) => x.startsWith("--corte="))) { const n = +d.slice(8), arq = path.join(RES, `${nome}-corte${n}-9x16.mp4`); tarefas.push([`youtube_corte${n}`, arq, () => { tx.descricao = `${(tx.descricao || "").split("\n\nCapítulos:")[0]}\n\nHistória completa no canal${reg.youtube_longo?.link ? ": " + reg.youtube_longo.link : ""}.`; return subirYT(arq, tx.cortes[n - 1].titulo, false); }]); }
 if (quer("--tiktok")) tarefas.push(["tiktok", vid9, () => subirTT(vid9, tx.tiktok || ep.titulo)]);
 
 let falhou = false;

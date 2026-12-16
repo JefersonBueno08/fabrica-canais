@@ -3,6 +3,7 @@
   "formatos": ["16x9"],
   "titulo": "E se você carregasse uma porta nas costas por 7 anos?",
   "vinheta": ["E SE VOCÊ CARREGASSE", "UMA PORTA NAS COSTAS", "POR 7 ANOS?"],
+  "cortes": [{ "cap": 1, "titulo": "A porta que você nunca pode largar" }],
   "idade": 16,
   "capa": { "texto": "7 ANOS", "cara": "esforco", "coisa": { "tipo": "porta_com_alca", "tam": 1.25, "gira": 12 } },
   "textos": {

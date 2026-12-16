@@ -61,8 +61,9 @@ Pasta `fila/juca/<AAAA-MM-DD do dia em que sai>-<assunto>/` com:
 - `agendar.json`: `{ "longo": "AAAA-MM-DDT18:00:00-03:00", "ja": true }`
 - `roteiro.json`: copie a **estrutura** de `fabrica-juca/exemplo.json` (a história da porta é só demonstração: não use a ideia dela).
 
-Campos do topo: `serie` "juca", `formatos` ["16x9"], `titulo`, `vinheta` (o título em 3 pedaços, o do meio é o impossível), `idade` (16), `capa`, `textos`, `desenhos`, `capitulos`.
+Campos do topo: `serie` "juca", `formatos` ["16x9"], `titulo`, `vinheta` (o título em 3 pedaços, o do meio é o impossível), `idade` (16), `cortes`, `capa`, `textos`, `desenhos`, `capitulos`.
 - **Título:** "E se você ...?", até 75 letras. `textos.youtube_titulo` é igual.
+- **Cortes em pé (`cortes`):** toda história vira também 3 vídeos em pé, que saem às 12:00 dos 3 dias seguintes e chamam para a história completa. `"cortes": [{ "cap": 1, "titulo": "..." }, { "cap": 3, "titulo": "..." }, { "cap": 6, "titulo": "..." }]`. O primeiro é sempre o capítulo 1 (o perigo); escolha os outros dois entre os mais engraçados ou fortes, que se entendam sozinhos, e nunca depois do segredo (a conferência diz até qual capítulo pode). Títulos diferentes, de 15 a 70 letras, sem contar o final. O título da história (`vinheta`) aparece no alto, a legenda embaixo. Nesses capítulos, deixe quem fala e o objeto entre x 300 e 1620, porque as beiradas são cortadas.
 - **Capa:** `{ "texto": "500 KG", "cara": "susto", "coisa": { "tipo": "...", "tam": 1.2, "gira": 10 } }`. Juca entra sozinho na esquerda. Texto de até 10 letras por linha, que **completa** o título sem repetir. A coisa tem que encher a direita (uns 600 de altura).
 - **Descrição:** duas frases que dão vontade sem contar o segredo, uma linha "História inventada, com personagens inventados.", a pergunta do final. Os capítulos entram sozinhos.
 

@@ -3,7 +3,7 @@
 // --fotos = conferencia e folhas de imagem, sem renderizar (se a voz nao responder, usa tempos estimados).
 // Feito a mao (video-1): saida em resultados/juca-<video>.mp4 + capitulos e legenda. Roteiro automatico: resultados/<pasta>-16x9.mp4, e na pasta episodio.json, capa e legenda.
 import fs from "node:fs"; import path from "node:path"; import { spawn, spawnSync } from "node:child_process"; import { fileURLToPath, pathToFileURL } from "node:url"; import { once } from "node:events";
-import puppeteer from "puppeteer-core"; import { RAIZ, CHROME, CHROME_ARGS, NA_NUVEM } from "../ambiente.mjs"; import { confereRoteiro, titulosAntigos, tempos } from "./regras.mjs";
+import puppeteer from "puppeteer-core"; import { RAIZ, CHROME, CHROME_ARGS, NA_NUVEM } from "../ambiente.mjs"; import { confereRoteiro, titulosAntigos, tempos } from "./regras.mjs"; import { cortes } from "./em-pe.mjs";
 const AQUI = path.dirname(fileURLToPath(import.meta.url)), nome = process.argv[2], arg = (k) => process.argv.find((a) => a.startsWith(`--${k}=`))?.split("=")[1], FPS = 30, ABAS = +(arg("abas") || (NA_NUVEM ? 4 : 5)), FOTOS = process.argv.includes("--fotos");
 const ROT = nome && fs.existsSync(path.join(nome, "roteiro.json")) ? JSON.parse(fs.readFileSync(path.join(nome, "roteiro.json"), "utf8")) : null;
 if (!ROT && !(nome && fs.existsSync(path.join(AQUI, nome + ".js")))) { console.error("uso: node fabrica-juca/produzir.mjs <video-1 | pasta com roteiro.json> [--fotos]"); process.exit(1); }
@@ -31,7 +31,7 @@ try {
   const hms = (s, l) => { const m = Math.floor(s / 60); return l ? `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}:${String(Math.floor(s % 60)).padStart(2, "0")},${String(Math.floor((s % 1) * 1000)).padStart(3, "0")}` : `${m}:${String(Math.floor(s % 60)).padStart(2, "0")}`; };
   const capitulos = c.caps.map((x) => `${hms(x.t)} ${x.nome}`).join("\n"); let n = 0;
   if (ROT) {   // o que o publicador le: textos com os capitulos, e a capa em 1280x720
-    fs.writeFileSync(path.join(pasta, "episodio.json"), JSON.stringify({ titulo: ROT.titulo, textos: { ...ROT.textos, descricao: `${ROT.textos.descricao.trim()}\n\nCapítulos:\n${capitulos}` } }));
+    fs.writeFileSync(path.join(pasta, "episodio.json"), JSON.stringify({ titulo: ROT.titulo, textos: { ...ROT.textos, cortes: ROT.cortes, descricao: `${ROT.textos.descricao.trim()}\n\nCapítulos:\n${capitulos}` } }));
     await a.p.evaluate(() => { palco.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">${CAPA()}${VINHETA}</svg>`; }); await a.p.screenshot({ path: path.join(pasta, "capa.png") }); roda("ffmpeg", ["-y", "-v", "error", "-i", path.join(pasta, "capa.png"), "-vf", "scale=1280:720:flags=lanczos", path.join(pasta, "thumb-youtube.png")]);
   } else fs.writeFileSync(pasta + "-capitulos.txt", capitulos);
   fs.writeFileSync(ROT ? path.join(pasta, "legenda.srt") : pasta + "-legenda.srt", falas.flatMap((f, i) => { const w = T[i].w, l = []; for (let k = 0; k < w.length; k += 9) { const q = w.slice(k, k + 9); l.push(`${++n}\n${hms(q[0].start, 1)} --> ${hms(q.at(-1).end, 1)}\n${q.map((x) => x.w).join(" ")}\n`); } return l; }).join("\n"));
@@ -50,5 +50,6 @@ try {
     roda("ffmpeg", ["-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", path.join(pasta, "lista.txt"), ...corte, "-i", path.join(pasta, "audio.wav"), "-af", `${L}:measured_I=${j.input_i}:measured_TP=${j.input_tp}:measured_LRA=${j.input_lra}:measured_thresh=${j.input_thresh}:offset=${j.target_offset}:linear=true,aresample=48000`, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-movflags", "+faststart", saida]);
     const d = +spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", saida], { encoding: "utf8" }).stdout; if (Math.abs(d - (ate - de) / FPS) > 0.3) throw new Error(`vídeo com ${d}s, esperado ${(ate - de) / FPS}s`);
     console.log(`pronto em ${((Date.now() - t0) / 60000).toFixed(1)} min: ${saida}`);
+    if (ROT?.cortes && de === 0 && ate === tot) await cortes({ ROT, falas, T, pasta, saida, abre, roda }).catch((e) => console.error("cortes em pé falharam (o vídeo deitado segue):", e.message));
   }
 } catch (e) { console.error("ERRO:", e.message); process.exitCode = 1; } finally { for (const b of abertos) await b.nav.close().catch(() => {}); }

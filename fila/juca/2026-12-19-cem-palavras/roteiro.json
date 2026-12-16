@@ -9,7 +9,8 @@
   "FALAR 100 PALAVRAS",
   "POR DIA, POR 6 ANOS?"
  ],
- "idade": 16,
+ "cortes": [{ "cap": 1, "titulo": "Ele só tem 3 palavras para salvar o Caio" }, { "cap": 3, "titulo": "100 palavras por dia? Ele gastou tudo às 9 da manhã 😂" }, { "cap": 6, "titulo": "Juca Mudo falou pela primeira vez em 6 anos" }],
+  "idade": 16,
  "capa": {
   "texto": "FALTAM|3",
   "cara": "susto",

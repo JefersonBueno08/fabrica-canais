@@ -60,6 +60,7 @@ for (const it of itens.slice(0, MAX)) {
     const dests = [];
     if ((rot.formatos || ["9x16"]).includes("9x16")) dests.push(["--shorts", ag.shorts]);
     if (longo) dests.push(["--longo", ag.longo || ag.shorts]);
+    if (it.canal === "juca" && ag.longo) (rot.cortes || []).forEach((_, i) => dests.push([`--corte=${i + 1}`, new Date(+new Date(ag.longo) + (18 + i * 24) * 36e5).toISOString()])); // em pé: 12:00 dos 3 dias seguintes
     if (TIKTOK && it.canal !== "juca" && ag.tiktok !== "nao") dests.push(["--tiktok", ag.tiktok || ag.shorts]);
     let alguma = false;
     for (const [flag, quando] of dests) {
