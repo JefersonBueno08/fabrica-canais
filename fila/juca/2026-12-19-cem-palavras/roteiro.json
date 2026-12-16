@@ -1,0 +1,6705 @@
+{
+ "serie": "juca",
+ "formatos": [
+  "16x9"
+ ],
+ "titulo": "E se você só pudesse falar 100 palavras por dia por 6 anos?",
+ "vinheta": [
+  "E SE VOCÊ SÓ PUDESSE",
+  "FALAR 100 PALAVRAS",
+  "POR DIA, POR 6 ANOS?"
+ ],
+ "idade": 16,
+ "capa": {
+  "texto": "FALTAM|3",
+  "cara": "susto",
+  "coisa": {
+   "tipo": "colar_97",
+   "tam": 1.9,
+   "gira": 10
+  }
+ },
+ "textos": {
+  "youtube_titulo": "E se você só pudesse falar 100 palavras por dia por 6 anos?",
+  "descricao": "Aos dez anos, a Vó Dalva prende no seu pescoço um colar que conta cada palavra que você fala. Passou de cem, ele apita, e ela nunca explica por quê.\n\nHistória inventada, com personagens inventados. Não se esconda dentro de armários nem suba em arquibancadas velhas.\n\nE você? Se soubesse do guarda-roupa, você teria desobedecido no debate? Conta nos comentários.",
+  "tags": [
+   "e se",
+   "história animada",
+   "desenho animado",
+   "vai que juca",
+   "animação brasileira",
+   "história em segunda pessoa",
+   "100 palavras",
+   "vó dalva"
+  ]
+ },
+ "desenhos": {
+  "colar": {
+   "mao": 0.3,
+   "centro": true,
+   "formas": [
+    [
+     "l",
+     "M-50 -115C-170 -260 -130 -380 0 -380C130 -380 170 -260 50 -115",
+     "#22141f",
+     26
+    ],
+    [
+     "l",
+     "M-50 -115C-170 -260 -130 -380 0 -380C130 -380 170 -260 50 -115",
+     "#ffc21a",
+     12
+    ],
+    [
+     "r",
+     -150,
+     -120,
+     300,
+     250,
+     "#7c8aa8",
+     34,
+     12
+    ],
+    [
+     "r",
+     -110,
+     -80,
+     220,
+     140,
+     "#1d3b2a",
+     16,
+     9
+    ],
+    [
+     "l",
+     "M-80 -10L-50 -10L-35 -45L-15 25L5 -35L25 15L40 -10L80 -10",
+     "#36d37b",
+     9
+    ],
+    [
+     "c",
+     -95,
+     95,
+     14,
+     "#ffc21a",
+     7
+    ],
+    [
+     "c",
+     95,
+     95,
+     14,
+     "#ffc21a",
+     7
+    ],
+    [
+     "l",
+     "M-120 -100L-60 -100",
+     "#ffffff",
+     10
+    ]
+   ]
+  },
+  "colar_97": {
+   "mao": 0.3,
+   "centro": true,
+   "formas": [
+    [
+     "l",
+     "M-50 -115C-170 -260 -130 -380 0 -380C130 -380 170 -260 50 -115",
+     "#22141f",
+     26
+    ],
+    [
+     "l",
+     "M-50 -115C-170 -260 -130 -380 0 -380C130 -380 170 -260 50 -115",
+     "#ffc21a",
+     12
+    ],
+    [
+     "r",
+     -150,
+     -120,
+     300,
+     250,
+     "#7c8aa8",
+     34,
+     12
+    ],
+    [
+     "r",
+     -110,
+     -80,
+     220,
+     140,
+     "#3b2a10",
+     16,
+     9
+    ],
+    [
+     "t",
+     0,
+     10,
+     100,
+     "97",
+     "#ffe23d"
+    ],
+    [
+     "c",
+     -95,
+     95,
+     14,
+     "#ffc21a",
+     7
+    ],
+    [
+     "c",
+     95,
+     95,
+     14,
+     "#ffc21a",
+     7
+    ],
+    [
+     "l",
+     "M-120 -100L-60 -100",
+     "#ffffff",
+     10
+    ]
+   ]
+  },
+  "colar_apito": {
+   "mao": 0.3,
+   "centro": true,
+   "formas": [
+    [
+     "l",
+     "M-50 -115C-170 -260 -130 -380 0 -380C130 -380 170 -260 50 -115",
+     "#22141f",
+     26
+    ],
+    [
+     "l",
+     "M-50 -115C-170 -260 -130 -380 0 -380C130 -380 170 -260 50 -115",
+     "#ffc21a",
+     12
+    ],
+    [
+     "l",
+     "M-200 -60Q-240 0 -200 60M-250 -100Q-310 0 -250 100M200 -60Q240 0 200 60M250 -100Q310 0 250 100",
+     "#ff5d4f",
+     13
+    ],
+    [
+     "r",
+     -150,
+     -120,
+     300,
+     250,
+     "#c22d2d",
+     34,
+     12
+    ],
+    [
+     "r",
+     -110,
+     -80,
+     220,
+     140,
+     "#ffe23d",
+     16,
+     9
+    ],
+    [
+     "t",
+     0,
+     10,
+     100,
+     "!!!",
+     "#c22d2d"
+    ],
+    [
+     "l",
+     "M-120 -100L-60 -100",
+     "#ffffff",
+     10
+    ]
+   ]
+  },
+  "guarda_roupa": {
+   "mao": 0.2,
+   "formas": [
+    [
+     "e",
+     0,
+     0,
+     280,
+     24,
+     "#000000",
+     0
+    ],
+    [
+     "r",
+     -230,
+     -620,
+     460,
+     600,
+     "#a8643a",
+     10,
+     13
+    ],
+    [
+     "r",
+     -190,
+     -580,
+     380,
+     520,
+     "#5a2f1a",
+     6,
+     10
+    ],
+    [
+     "l",
+     "M-190 -470H190",
+     "#a8643a",
+     14
+    ],
+    [
+     "l",
+     "M-120 -470V-400M0 -470V-410M110 -470V-395",
+     "#e8cfa0",
+     8
+    ],
+    [
+     "c",
+     -40,
+     -150,
+     16,
+     "#d6a968",
+     0
+    ],
+    [
+     "r",
+     -250,
+     -660,
+     500,
+     60,
+     "#8a4f2c",
+     10,
+     12
+    ],
+    [
+     "r",
+     -210,
+     -20,
+     50,
+     30,
+     "#5a2f1a",
+     4,
+     9
+    ],
+    [
+     "r",
+     160,
+     -20,
+     50,
+     30,
+     "#5a2f1a",
+     4,
+     9
+    ],
+    [
+     "l",
+     "M-200 -600L-150 -600",
+     "#f0c79a",
+     9
+    ]
+   ]
+  },
+  "tabuas": {
+   "mao": 0.2,
+   "formas": [
+    [
+     "e",
+     0,
+     0,
+     470,
+     30,
+     "#000000",
+     0
+    ],
+    [
+     "p",
+     "M-420 0L-300 -250L-260 -230L-370 0Z",
+     "#8a5a3a",
+     11
+    ],
+    [
+     "p",
+     "M-460 -40L380 -230L400 -180L-440 10Z",
+     "#c98f52",
+     12
+    ],
+    [
+     "p",
+     "M-300 -10L420 -60L430 -10L-290 30Z",
+     "#b5733f",
+     12
+    ],
+    [
+     "p",
+     "M-100 0L80 -330L130 -310L-50 10Z",
+     "#a8643a",
+     12
+    ],
+    [
+     "p",
+     "M150 0L260 -280L310 -260L200 10Z",
+     "#8a5a3a",
+     11
+    ],
+    [
+     "p",
+     "M-380 -150L300 -120L300 -80L-380 -110Z",
+     "#d6a968",
+     11
+    ],
+    [
+     "l",
+     "M-300 -140L-260 -140M100 -110L160 -110",
+     "#f0d9a8",
+     8
+    ],
+    [
+     "c",
+     380,
+     -20,
+     18,
+     "#7c8aa8",
+     8
+    ]
+   ]
+  },
+  "guarda_roupa_mao": {
+   "mao": 0.2,
+   "formas": [
+    [
+     "e",
+     0,
+     0,
+     280,
+     24,
+     "#000000",
+     0
+    ],
+    [
+     "r",
+     -230,
+     -620,
+     460,
+     600,
+     "#a8643a",
+     10,
+     13
+    ],
+    [
+     "r",
+     -190,
+     -580,
+     380,
+     520,
+     "#5a2f1a",
+     6,
+     10
+    ],
+    [
+     "l",
+     "M-190 -470H190",
+     "#a8643a",
+     14
+    ],
+    [
+     "l",
+     "M-120 -470V-400M0 -470V-410M110 -470V-395",
+     "#e8cfa0",
+     8
+    ],
+    [
+     "c",
+     -40,
+     -150,
+     16,
+     "#d6a968",
+     0
+    ],
+    [
+     "r",
+     -250,
+     -660,
+     500,
+     60,
+     "#8a4f2c",
+     10,
+     12
+    ],
+    [
+     "r",
+     -210,
+     -20,
+     50,
+     30,
+     "#5a2f1a",
+     4,
+     9
+    ],
+    [
+     "r",
+     160,
+     -20,
+     50,
+     30,
+     "#5a2f1a",
+     4,
+     9
+    ],
+    [
+     "l",
+     "M-200 -600L-150 -600",
+     "#f0c79a",
+     9
+    ],
+    [
+     "c",
+     60,
+     -150,
+     30,
+     "#e8cfa0",
+     0
+    ],
+    [
+     "l",
+     "M38 -172L28 -215M54 -178L52 -228M70 -178L76 -224M84 -170L96 -208M88 -146L118 -160",
+     "#e8cfa0",
+     12
+    ]
+   ]
+  }
+ },
+ "capitulos": [
+  {
+   "nome": "Ninguém fica quieto",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "A arquibancada da escola acabou de cair. A chuva grita. A sirene grita. Trezentas pessoas gritam o mesmo nome.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "publico": "susto",
+       "treme": true,
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "quedona",
+         0
+        ],
+        [
+         "gritos",
+         0.5
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "tabuas",
+         "x": 960,
+         "tam": 1.3
+        }
+       ]
+      },
+      {
+       "na": "chuva",
+       "fundo": "quadra",
+       "camera": "media",
+       "publico": "medo",
+       "efeitos": [
+        "chuva",
+        "perigo"
+       ],
+       "sons": [
+        [
+         "alarme",
+         0.2
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "tabuas",
+         "x": 1000,
+         "tam": 1.1
+        }
+       ]
+      },
+      {
+       "na": "Trezentas",
+       "fundo": "quadra",
+       "camera": "aberta",
+       "publico": "grita",
+       "efeitos": [
+        "chuva"
+       ],
+       "selo": {
+        "texto": "CAIO!",
+        "onde": "cima",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Caio. Ele está embaixo daquela montanha de tábuas. Ninguém sabe onde.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "em": "tabuas",
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "sons": [
+        [
+         "ranger",
+         0.2
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "tabuas",
+         "x": 960,
+         "tam": 1.2,
+         "faz": "treme"
+        }
+       ]
+      },
+      {
+       "na": "Ninguém",
+       "fundo": "quadra",
+       "camera": "media",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 760,
+         "cara": "susto",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "senhora",
+         "x": 1160,
+         "cara": "preocupado",
+         "olha": "esquerda",
+         "pose": "susto"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E você é o único que sabe o que fazer. Só que você não pode falar.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "Só",
+       "fundo": "quadra",
+       "camera": "rosto",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "baixo",
+         "pose": "toca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No seu peito, um colar de ferro conta cada palavra que sai da sua boca.",
+     "cenas": [
+      {
+       "fundo": "raios:azul",
+       "camera": "media",
+       "sons": [
+        [
+         "clique",
+         0.1
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_97",
+         "x": 960,
+         "y": 720,
+         "tam": 1.3,
+         "faz": "surge"
+        }
+       ]
+      },
+      {
+       "na": "conta",
+       "fundo": "raios:azul",
+       "camera": "media",
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 960,
+         "y": 560,
+         "tam": 1.2,
+         "valor": 97,
+         "texto": "PALAVRAS HOJE"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Hoje ele marca noventa e sete. Se passar de cem, ele apita. E ninguém nunca mais ouve o Caio.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "efeitos": [
+        "chuva"
+       ],
+       "selo": {
+        "texto": "97 / 100",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "baixo"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_97",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "apita",
+       "fundo": "raios:vermelho",
+       "camera": "media",
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_apito",
+         "x": 960,
+         "y": 720,
+         "tam": 1.2,
+         "faz": "treme"
+        }
+       ]
+      },
+      {
+       "na": "ninguém",
+       "fundo": "quadra",
+       "camera": "perto",
+       "em": "tabuas",
+       "move": "mergulho",
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "sons": [
+        [
+         "grave",
+         0.2
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "tabuas",
+         "x": 960,
+         "tam": 1.2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.8,
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "publico": "olha",
+       "efeitos": [
+        "chuva",
+        "clarao"
+       ],
+       "selo": {
+        "texto": "SHHH!",
+        "onde": "direita",
+        "cor": "#ffffff"
+       },
+       "sons": [
+        [
+         "silencio",
+         0
+        ],
+        [
+         "grave",
+         0.3
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_97",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Seis anos antes",
+   "musica": "alegre",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Seis anos antes, você tem dez anos e fala sem parar. Fala comendo. Fala dormindo. Fala no banho, com o sabonete.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "faixa": "6 ANOS ANTES",
+       "efeitos": [
+        "lembranca"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "idade": 10,
+         "pose": "alto"
+        }
+       ]
+      },
+      {
+       "na": "comendo",
+       "fundo": "cozinha",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "gargalha",
+         "olha": "direita",
+         "idade": 10,
+         "faz": "senta"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1160
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "mesa",
+         "x": 991,
+         "texto": "prato"
+        }
+       ]
+      },
+      {
+       "na": "dormindo",
+       "fundo": "quarto",
+       "camera": "media",
+       "balao": {
+        "texto": "E aí o pastel...",
+        "em": "juca"
+       },
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "idade": 10,
+         "faz": "dorme"
+        }
+       ]
+      },
+      {
+       "na": "banho",
+       "fundo": "vazio",
+       "camera": "perto",
+       "balao": {
+        "texto": "Né, sabonete?",
+        "em": "juca"
+       },
+       "sons": [
+        [
+         "pop",
+         0.2
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "direita",
+         "idade": 10,
+         "pose": "aponta"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O papagaio da vizinha aprende a dizer chega. Foi você que ensinou, sem querer.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "balao": {
+        "texto": "Chega! Chega!",
+        "em": "senhora"
+       },
+       "sons": [
+        [
+         "risos",
+         0.3
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1160,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "pose": "cintura"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "feliz",
+         "olha": "direita",
+         "idade": 10
+        }
+       ]
+      },
+      {
+       "na": "Foi",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "frente",
+         "idade": 10,
+         "pose": "toca"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Um dia, a Vó Dalva coloca uma caixinha na mesa.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "sons": [
+        [
+         "caixa",
+         0.4
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1160,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "oferece"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "surpreso",
+         "olha": "direita",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "caixa",
+         "x": 954,
+         "tam": 0.6
+        }
+       ]
+      },
+      {
+       "na": "caixinha",
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "caixa",
+       "coisas": [
+        {
+         "tipo": "caixa",
+         "x": 960,
+         "tam": 1.1,
+         "faz": "surge",
+         "texto": "NÃO ABRE|NA RUA"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Abaixa a cabeça.",
+     "pausa": 0.35,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1200,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "pose": "segura",
+         "mao": "colar"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O colar fecha com um clique.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "sons": [
+        [
+         "clique",
+         0.5
+        ]
+       ],
+       "junto": true,
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1180,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "toca"
+        },
+        {
+         "quem": "juca",
+         "x": 780,
+         "cara": "susto",
+         "olha": "cima",
+         "idade": 10
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "jucap",
+     "texto": "O que é isso, Vó? É um relógio? Conta passo? É de comer?",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "surpreso",
+         "olha": "baixo",
+         "idade": 10,
+         "pose": "segura"
+        }
+       ]
+      },
+      {
+       "na": "Conta",
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "feliz",
+         "olha": "direita",
+         "idade": 10,
+         "pose": "aponta"
+        },
+        {
+         "quem": "vo",
+         "x": 1160,
+         "cara": "desconfiado",
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na telinha do colar, aparece um número. Treze.",
+     "pausa": 0.4,
+     "cenas": [
+      {
+       "fundo": "raios:verde",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 720,
+         "tam": 1.2
+        }
+       ]
+      },
+      {
+       "na": "Treze",
+       "fundo": "raios:verde",
+       "camera": "media",
+       "sons": [
+        [
+         "plim",
+         0.3
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 960,
+         "y": 560,
+         "tam": 1.2,
+         "valor": 13,
+         "texto": "PALAVRAS"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Cem por dia. Passou, ele apita.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "em": "vo",
+       "selo": {
+        "texto": "100 POR DIA",
+        "onde": "esquerda",
+        "cor": "#ffe23d"
+       },
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "pose": "aponta"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "jucap",
+     "texto": "Por quanto tempo?",
+     "pausa": 0.3,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "preocupado",
+         "olha": "cima",
+         "idade": 10
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Até eu dizer chega.",
+     "pausa": 0.4,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "move": "mergulho",
+       "sons": [
+        [
+         "grave",
+         0.2
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "calmo",
+         "olha": "frente"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela vira as costas. A Vó gastou treze palavras. Você, dezesseis. E ela nem usa colar.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1160,
+         "pose": "costas"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "susto",
+         "olha": "direita",
+         "idade": 10
+        }
+       ]
+      },
+      {
+       "na": "Você",
+       "fundo": "sala",
+       "camera": "perto",
+       "selo": {
+        "texto": "16",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "frente",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 742,
+         "tam": 0.2,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "nem",
+       "fundo": "cozinha",
+       "camera": "perto",
+       "selo": {
+        "texto": "13",
+        "onde": "direita",
+        "cor": "#36d37b"
+       },
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "pose": "cafe"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Cem por dia",
+   "musica": "animada",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "O primeiro dia acaba às nove da manhã. Você gasta cem palavras contando um sonho para o Bolacha.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "relogio",
+         "x": 960,
+         "y": 480,
+         "tam": 1,
+         "valor": 60
+        }
+       ]
+      },
+      {
+       "na": "Você",
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "gargalha",
+         "olha": "direita",
+         "idade": 10,
+         "pose": "alto"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1160
+        }
+       ]
+      },
+      {
+       "na": "sonho",
+       "fundo": "sala",
+       "camera": "perto",
+       "selo": {
+        "texto": "100!",
+        "onde": "direita",
+        "cor": "#ff5d4f"
+       },
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "cara": "triste"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O colar apita até meia-noite. O Bolacha vai dormir na casa do vizinho.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ],
+       "efeitos": [
+        "perigo"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "baixo",
+         "idade": 10,
+         "faz": "treme"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_apito",
+         "x": 960,
+         "y": 742,
+         "tam": 0.2,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "Bolacha",
+       "fundo": "rua",
+       "noite": true,
+       "camera": "aberta",
+       "sons": [
+        [
+         "passo",
+         0.2
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 800,
+         "faz": "anda",
+         "ate": 1150
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1450,
+         "texto": "VIZINHO"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Então você aprende a economizar. Na padaria, você pede pão com mímica.",
+     "cenas": [
+      {
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "decidido",
+         "olha": "frente",
+         "idade": 10,
+         "pose": "cintura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 1300,
+         "y": 560,
+         "tam": 0.8,
+         "valor": 100,
+         "texto": "POR DIA"
+        }
+       ]
+      },
+      {
+       "na": "padaria",
+       "fundo": "predio:PADARIA",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "esforco",
+         "olha": "direita",
+         "idade": 10,
+         "pose": "alto"
+        },
+        {
+         "quem": "moca",
+         "x": 1160,
+         "cara": "desconfiado",
+         "olha": "esquerda"
+        }
+       ]
+      },
+      {
+       "na": "mímica",
+       "fundo": "predio:PADARIA",
+       "camera": "perto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "nervoso",
+         "olha": "direita",
+         "idade": 10,
+         "pose": "empurra"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "moca",
+     "texto": "Uma panela? Você quer uma panela?",
+     "cenas": [
+      {
+       "fundo": "predio:PADARIA",
+       "camera": "perto",
+       "em": "moca",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 1250,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "oferece",
+         "mao": "panela"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você sai com uma panela e sem pão. A moça acha que fez um ótimo negócio.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "sons": [
+        [
+         "passo",
+         0.2
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "cansado",
+         "olha": "direita",
+         "idade": 10,
+         "faz": "anda",
+         "ate": 1100,
+         "mao": "panela"
+        }
+       ]
+      },
+      {
+       "na": "moça",
+       "fundo": "predio:PADARIA",
+       "camera": "perto",
+       "selo": {
+        "texto": "VENDIDO!",
+        "onde": "direita",
+        "cor": "#36d37b"
+       },
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na escola, escrever não conta. Então sua prova de história tem trinta linhas.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente",
+         "idade": 10,
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "papel",
+         "x": 1350,
+         "tam": 0.9,
+         "faz": "surge"
+        }
+       ]
+      },
+      {
+       "na": "prova",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "em": "papel",
+       "sons": [
+        [
+         "papel",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "papel",
+         "x": 960,
+         "tam": 1.4,
+         "texto": "ERA UMA VEZ|BLA BLA BLA|BLA BLA BLA"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Trinta linhas? Você nunca disse trinta palavras na minha aula!",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "em": "nilton",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1250,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "pose": "segura",
+         "mao": "papel"
+        }
+       ]
+      },
+      {
+       "na": "nunca",
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1160,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "nervoso",
+         "olha": "direita",
+         "idade": 10
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você tira dez. O Professor Nilton desconfia até hoje.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "em": "papel",
+       "selo": {
+        "texto": "DEZ!",
+        "onde": "direita",
+        "cor": "#36d37b"
+       },
+       "coisas": [
+        {
+         "tipo": "papel",
+         "x": 960,
+         "tam": 1.3,
+         "texto": "NOTA|10"
+        }
+       ]
+      },
+      {
+       "na": "Nilton",
+       "fundo": "sala_de_aula",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "pose": "cintura"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Mas o pior é numa noite de calor. Você fala dormindo. Cento e doze palavras sobre pastel.",
+     "cenas": [
+      {
+       "fundo": "quarto",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "idade": 10,
+         "faz": "dorme"
+        }
+       ]
+      },
+      {
+       "na": "dormindo",
+       "fundo": "quarto",
+       "noite": true,
+       "camera": "perto",
+       "balao": {
+        "texto": "Pastel de queijo...",
+        "em": "juca"
+       },
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1000,
+         "idade": 10,
+         "faz": "dorme"
+        }
+       ]
+      },
+      {
+       "na": "Cento",
+       "fundo": "quarto",
+       "noite": true,
+       "camera": "media",
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 960,
+         "y": 540,
+         "tam": 1.2,
+         "valor": 112,
+         "texto": "PALAVRAS"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O colar apita até o sol nascer. Na semana seguinte, o vizinho muda de casa. Leva o papagaio.",
+     "cenas": [
+      {
+       "fundo": "quarto",
+       "noite": true,
+       "camera": "media",
+       "selo": {
+        "texto": "PIIIIII!",
+        "onde": "cima",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ],
+       "efeitos": [
+        "perigo"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1000,
+         "idade": 10,
+         "faz": "dorme"
+        }
+       ]
+      },
+      {
+       "na": "semana",
+       "fundo": "rua",
+       "camera": "media",
+       "sons": [
+        [
+         "caixa",
+         0.3
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1250,
+         "cara": "cansado",
+         "olha": "esquerda",
+         "pose": "segura",
+         "mao": "caixa"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "caixa",
+         "x": 700,
+         "texto": "MUDANÇA"
+        }
+       ]
+      },
+      {
+       "na": "Leva",
+       "fundo": "rua",
+       "camera": "media",
+       "balao": {
+        "texto": "Chega!",
+        "em": "senhora"
+       },
+       "sons": [
+        [
+         "risos",
+         0.4
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 900,
+         "cara": "bravo",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 1400
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Juca Mudo",
+   "musica": "calma",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Com treze anos, a escola inteira já tem um apelido para você.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "faixa": "3 ANOS DEPOIS",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "frente",
+         "idade": 13,
+         "faz": "anda",
+         "ate": 1100
+        }
+       ]
+      },
+      {
+       "na": "apelido",
+       "fundo": "escola",
+       "camera": "aberta",
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "texto": "ri"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Olha ele! O Juca Mudo! Fala alguma coisa, Juca Mudo!",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "perto",
+       "em": "caio",
+       "selo": {
+        "texto": "JUCA MUDO",
+        "onde": "baixo",
+        "cor": "#ff5d4f"
+       },
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 670,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "aponta"
+        }
+       ]
+      },
+      {
+       "na": "Fala",
+       "fundo": "escola",
+       "camera": "media",
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1160,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "pose": "alto"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "triste",
+         "olha": "baixo",
+         "idade": 13
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Esse é o Caio. Ele fala por dois. Às vezes por três.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "perto",
+       "move": "parada",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "pose": "cintura"
+        }
+       ]
+      },
+      {
+       "na": "três",
+       "fundo": "cantina",
+       "camera": "media",
+       "balao": {
+        "texto": "E outra coisa...",
+        "em": "caio"
+       },
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "alto",
+         "faz": "senta"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você não responde. Responder custa palavras. E as melhores você guarda para a noite.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "idade": 13,
+         "pose": "costas"
+        }
+       ]
+      },
+      {
+       "na": "melhores",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "media",
+       "balao": {
+        "texto": "Boa noite, Vó.",
+        "em": "juca"
+       },
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "feliz",
+         "olha": "direita",
+         "idade": 13,
+         "faz": "senta"
+        },
+        {
+         "quem": "vo",
+         "x": 1160,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Mas uma coisa estranha acontece. Quem fala pouco começa a ouvir tudo.",
+     "cenas": [
+      {
+       "fundo": "quarto",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "cima",
+         "idade": 13
+        }
+       ]
+      },
+      {
+       "na": "ouvir",
+       "fundo": "raios:roxo",
+       "camera": "rosto",
+       "move": "mergulho",
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "idade": 13,
+         "pose": "toca"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você sabe quem vem pelo barulho do passo. Ouve a pipoca antes de estourar. Ouve o Bolacha pensar em roubar o bife.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "sons": [
+        [
+         "passo",
+         0
+        ],
+        [
+         "passo",
+         0.5
+        ]
+       ],
+       "balao": {
+        "texto": "Oi, Vó.",
+        "em": "juca"
+       },
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 720,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "idade": 13
+        },
+        {
+         "quem": "vo",
+         "x": 1400,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "faz": "anda",
+         "ate": 1100
+        }
+       ]
+      },
+      {
+       "na": "pipoca",
+       "fundo": "cozinha",
+       "camera": "media",
+       "sons": [
+        [
+         "pop",
+         0.8
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "direita",
+         "idade": 13,
+         "pose": "aponta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "panela",
+         "x": 1350
+        }
+       ]
+      },
+      {
+       "na": "Bolacha",
+       "fundo": "cozinha",
+       "camera": "media",
+       "selo": {
+        "texto": "NEM PENSA",
+        "onde": "cima",
+        "cor": "#ff5d4f"
+       },
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 760,
+         "cara": "desconfiado"
+        },
+        {
+         "quem": "juca",
+         "x": 1160,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "idade": 13,
+         "pose": "aponta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "mesa",
+         "x": 600,
+         "texto": "prato"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E ouve a Vó, toda noite, bater duas vezes no guarda-roupa velho da sala. Toc, toc.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1200,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "toca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 820
+        }
+       ]
+      },
+      {
+       "na": "Toc",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "perto",
+       "em": "guarda_roupa",
+       "sons": [
+        [
+         "batidinha",
+         0
+        ],
+        [
+         "batidinha",
+         0.4
+        ]
+       ],
+       "selo": {
+        "texto": "TOC, TOC",
+        "onde": "cima",
+        "cor": "#ffffff"
+       },
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1260,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "toca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 880
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O guarda-roupa não tem porta. A Vó tirou faz anos. Diz que é moda.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "em": "guarda_roupa",
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 960,
+         "tam": 1.2
+        }
+       ]
+      },
+      {
+       "na": "moda",
+       "fundo": "sala",
+       "camera": "media",
+       "selo": {
+        "texto": "MODA",
+        "onde": "baixo",
+        "cor": "#ffe23d"
+       },
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1160,
+         "cara": "orgulhoso",
+         "olha": "esquerda",
+         "pose": "cintura"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "idade": 13
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 960
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Vó, por que você bate no guarda-roupa?",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 640,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "idade": 13
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Para saber se tem gente.",
+     "pausa": 0.3,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1280,
+         "cara": "feliz",
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela ri. Você ri. Mas a mão dela demora um pouco na madeira.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1160,
+         "cara": "gargalha",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "gargalha",
+         "olha": "direita",
+         "idade": 13
+        }
+       ]
+      },
+      {
+       "na": "mão",
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "vo",
+       "move": "parada",
+       "sons": [
+        [
+         "piano",
+         0.2
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1150,
+         "cara": "triste",
+         "olha": "esquerda",
+         "pose": "toca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 800
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "E por que cem palavras, Vó?",
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "perto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 640,
+         "cara": "preocupado",
+         "olha": "direita",
+         "idade": 13
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.5,
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "rosto",
+       "em": "vo",
+       "sons": [
+        [
+         "gole",
+         0.4
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "cafe"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela finge que não ouve. E a Vó ouve até formiga tossir.",
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1160,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "costas"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "idade": 13
+        }
+       ]
+      },
+      {
+       "na": "formiga",
+       "fundo": "cozinha",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "desconfiado",
+         "olha": "frente",
+         "idade": 13,
+         "pose": "cintura"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "A final do debate",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Com dezesseis anos, chega a grande final do debate da escola. O prêmio é uma viagem para a praia.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "publico": "olha",
+       "faixa": "HOJE",
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 960,
+         "texto": "FINAL DO|DEBATE"
+        }
+       ]
+      },
+      {
+       "na": "viagem",
+       "fundo": "praia",
+       "camera": "media",
+       "efeitos": [
+        "lembranca"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 706,
+         "tam": 0.24,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Do outro lado do palco, quem está? O Caio, é claro.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "publico": "olha",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "decidido",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1160,
+         "cara": "orgulhoso",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 760,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "Caio",
+       "fundo": "quadra",
+       "camera": "perto",
+       "move": "parada",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "pose": "cintura"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Vai ser fácil. O meu adversário fala cem palavras por dia.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "em": "caio",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 670,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "aponta"
+        }
+       ]
+      },
+      {
+       "na": "cem",
+       "fundo": "quadra",
+       "camera": "media",
+       "publico": "ri",
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1160,
+         "cara": "gargalha",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "triste",
+         "olha": "baixo"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 760,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A plateia ri. A Vó está lá no fundo, de braço cruzado.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "publico": "ri",
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ],
+       "selo": {
+        "texto": "HA HA HA",
+        "onde": "cima",
+        "cor": "#ffe23d"
+       }
+      },
+      {
+       "na": "Vó",
+       "fundo": "escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "desconfiado",
+         "olha": "frente",
+         "pose": "cintura"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Professor Nilton liga o microfone. Você olha para o colar. Ele marca zero.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "publico": "olha",
+       "sons": [
+        [
+         "clique",
+         0.4
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1160,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "oferece"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "nervoso",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 760,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "colar",
+       "fundo": "raios:azul",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 720,
+         "tam": 1.2
+        }
+       ]
+      },
+      {
+       "na": "zero",
+       "fundo": "raios:azul",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 960,
+         "y": 560,
+         "tam": 1.2,
+         "valor": 0,
+         "texto": "PALAVRAS HOJE"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Juca, você tem cinco minutos.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "em": "nilton",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1250,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "aponta"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Cinco minutos dão umas setecentas e cinquenta palavras.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "y": 520,
+         "tam": 1.1,
+         "texto": "5 min"
+        }
+       ]
+      },
+      {
+       "na": "setecentas",
+       "fundo": "quadra",
+       "camera": "media",
+       "selo": {
+        "texto": "750!",
+        "onde": "direita",
+        "cor": "#ff5d4f"
+       },
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 960,
+         "y": 540,
+         "tam": 1.2,
+         "valor": 750,
+         "texto": "PALAVRAS"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.6,
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "rosto",
+       "move": "mergulho",
+       "sons": [
+        [
+         "silencio",
+         0
+        ],
+        [
+         "riser",
+         0.2
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "baixo"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você respira fundo. E desobedece.",
+     "pausa": 0.6,
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "desobedece",
+       "fundo": "raios:laranja",
+       "camera": "media",
+       "efeitos": [
+        "clarao"
+       ],
+       "sons": [
+        [
+         "boom",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente",
+         "pose": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "O colar apita",
+   "musica": "epica",
+   "falas": [
+    {
+     "quem": "juca",
+     "texto": "Boa noite. Eu passei seis anos calado. Então eu tenho muita coisa guardada.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "publico": "olha",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "pose": "aponta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "Então",
+       "fundo": "quadra",
+       "camera": "media",
+       "publico": "olha",
+       "selo": {
+        "texto": "UAU",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na palavra cem, o colar apita. A plateia acha que é efeito especial e bate palma no ritmo.",
+     "cenas": [
+      {
+       "fundo": "raios:vermelho",
+       "camera": "media",
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_apito",
+         "x": 960,
+         "y": 720,
+         "tam": 1.2,
+         "faz": "treme"
+        }
+       ]
+      },
+      {
+       "na": "plateia",
+       "fundo": "quadra",
+       "camera": "aberta",
+       "publico": "grita",
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "palma",
+       "fundo": "quadra",
+       "camera": "media",
+       "publico": "grita",
+       "efeitos": [
+        "confete"
+       ],
+       "sons": [
+        [
+         "torcidona",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_apito",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você fala de tudo que ouviu calado. Do diretor, que canta no banheiro. Da cantina, que esquenta o pastel de ontem.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "direita",
+         "pose": "aponta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_apito",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "diretor",
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "balao": {
+        "texto": "Lá lá lá!",
+        "em": "senhor"
+       },
+       "sons": [
+        [
+         "risos",
+         0.4
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "cima",
+         "pose": "alto"
+        }
+       ]
+      },
+      {
+       "na": "cantina",
+       "fundo": "cantina",
+       "camera": "media",
+       "selo": {
+        "texto": "DE ONTEM",
+        "onde": "cima",
+        "cor": "#ff5d4f"
+       },
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 1160,
+         "cara": "nervoso",
+         "olha": "esquerda",
+         "pose": "segura",
+         "mao": "panela"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "desconfiado",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_apito",
+         "x": 760,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Isso não vale! Ele está lendo a minha mente!",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "em": "caio",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1250,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "susto"
+        }
+       ]
+      },
+      {
+       "na": "lendo",
+       "fundo": "quadra",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "frente",
+         "pose": "toca",
+         "faz": "treme"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você ganha. A escola grita o seu nome. O apelido Juca Mudo morre ali, no palco.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "publico": "grita",
+       "efeitos": [
+        "confete"
+       ],
+       "sons": [
+        [
+         "torcidona",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "alto",
+         "mao": "trofeu"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_apito",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "nome",
+       "fundo": "quadra",
+       "camera": "aberta",
+       "publico": "grita",
+       "selo": {
+        "texto": "JUCA! JUCA!",
+        "onde": "cima",
+        "cor": "#ffe23d"
+       }
+      },
+      {
+       "na": "morre",
+       "fundo": "escola",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 960,
+         "texto": "JUCA MUDO",
+         "faz": "cai"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Pela primeira vez, todo mundo quer ouvir você. E você fala a tarde inteira.",
+     "cenas": [
+      {
+       "fundo": "cantina",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 660,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "moca",
+         "x": 980,
+         "cara": "gargalha",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "moco",
+         "x": 1260,
+         "cara": "feliz",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_apito",
+         "x": 660,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "tarde",
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 660,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "alto"
+        },
+        {
+         "quem": "senhora",
+         "x": 984,
+         "cara": "feliz",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "nilton",
+         "x": 1260,
+         "cara": "surpreso",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_apito",
+         "x": 660,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Duas mil e trezentas palavras. O colar apita tanto que fica rouco.",
+     "cenas": [
+      {
+       "fundo": "raios:amarelo",
+       "camera": "media",
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 960,
+         "y": 540,
+         "tam": 1.3,
+         "valor": 2300,
+         "texto": "PALAVRAS"
+        }
+       ]
+      },
+      {
+       "na": "rouco",
+       "fundo": "raios:amarelo",
+       "camera": "media",
+       "selo": {
+        "texto": "piii...",
+        "onde": "direita",
+        "cor": "#ffffff"
+       },
+       "sons": [
+        [
+         "erro",
+         0.2
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_apito",
+         "x": 960,
+         "y": 720,
+         "tam": 1.1,
+         "faz": "balanca"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Ninguém ouviu",
+   "musica": "triste",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Só no fim da festa você percebe. A cadeira lá do fundo está vazia.",
+     "pausa": 0.5,
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "publico": "olha",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "cadeira",
+       "fundo": "escola",
+       "camera": "perto",
+       "em": "cadeira",
+       "move": "parada",
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "cadeira",
+         "x": 960,
+         "tam": 1.1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você procura a Vó no pátio, na cantina, no portão. Nada.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "sons": [
+        [
+         "corrida",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "preocupado",
+         "olha": "direita",
+         "faz": "corre",
+         "ate": 1200
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 700,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true,
+         "faz": "vai",
+         "ate": [
+          1200,
+          610
+         ]
+        }
+       ]
+      },
+      {
+       "na": "cantina",
+       "fundo": "cantina",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "preocupado",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "portão",
+       "fundo": "rua",
+       "noite": true,
+       "camera": "perto",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "triste",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.6,
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "perto",
+       "move": "parada",
+       "sons": [
+        [
+         "silencio",
+         0
+        ],
+        [
+         "grilo",
+         0.3
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "preocupado",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Até que, do banheiro do fundo, vem um barulho fraquinho. Toc, toc.",
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "surpreso",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "porta",
+         "x": 1250
+        }
+       ]
+      },
+      {
+       "na": "Toc",
+       "fundo": "fundos_escola",
+       "camera": "perto",
+       "em": "porta",
+       "sons": [
+        [
+         "batidinha",
+         0
+        ],
+        [
+         "batidinha",
+         0.45
+        ]
+       ],
+       "selo": {
+        "texto": "toc, toc",
+        "onde": "direita",
+        "cor": "#ffffff"
+       },
+       "coisas": [
+        {
+         "tipo": "porta",
+         "x": 960,
+         "tam": 1.1,
+         "faz": "treme"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A tranca velha emperrou. A Vó está presa ali faz uma hora e meia.",
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "perto",
+       "treme": true,
+       "sons": [
+        [
+         "ranger",
+         0
+        ],
+        [
+         "batida",
+         0.6
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "empurra"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 760,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        },
+        {
+         "tipo": "porta",
+         "x": 1150
+        }
+       ]
+      },
+      {
+       "na": "presa",
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "sons": [
+        [
+         "ranger",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1000,
+         "cara": "cansado",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "juca",
+         "x": 600,
+         "cara": "susto",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 600,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        },
+        {
+         "tipo": "porta",
+         "x": 1500,
+         "texto": "aberta"
+        }
+       ]
+      },
+      {
+       "na": "hora",
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "selo": {
+        "texto": "1H30",
+        "onde": "direita",
+        "cor": "#ff5d4f"
+       },
+       "coisas": [
+        {
+         "tipo": "relogio",
+         "x": 960,
+         "y": 500,
+         "tam": 1,
+         "valor": 540
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela bateu a festa inteira. Ninguém ouviu. Todo mundo estava ouvindo você.",
+     "pausa": 0.4,
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "perto",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "baixo"
+        }
+       ]
+      },
+      {
+       "na": "Todo",
+       "fundo": "quadra",
+       "camera": "media",
+       "publico": "grita",
+       "efeitos": [
+        "lembranca"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_apito",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Vó! Desculpa. Eu não ouvi.",
+     "pausa": 0.4,
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "perto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "choro",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 650,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela não briga. Não fala nada. Só segura o seu braço até em casa, com a mão gelada.",
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1160,
+         "cara": "triste",
+         "olha": "baixo"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 760,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "braço",
+       "fundo": "rua",
+       "noite": true,
+       "camera": "media",
+       "junto": true,
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ],
+        [
+         "passo",
+         0.6
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 800,
+         "cara": "triste",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 1100
+        },
+        {
+         "quem": "juca",
+         "x": 1100,
+         "cara": "triste",
+         "olha": "esquerda",
+         "faz": "anda",
+         "ate": 1400
+        }
+       ]
+      },
+      {
+       "na": "gelada",
+       "fundo": "rua",
+       "noite": true,
+       "camera": "perto",
+       "em": "vo",
+       "junto": true,
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 800,
+         "cara": "triste",
+         "olha": "direita",
+         "pose": "toca"
+        },
+        {
+         "quem": "juca",
+         "x": 1100,
+         "cara": "triste",
+         "olha": "baixo"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "O guarda-roupa",
+   "musica": "triste",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Em casa, a Vó para na frente do guarda-roupa velho. Bate duas vezes. E desta vez, ela fala.",
+     "pausa": 0.6,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1160,
+         "cara": "triste",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 957
+        },
+        {
+         "tipo": "colar",
+         "x": 760,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "Bate",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "perto",
+       "em": "guarda_roupa",
+       "sons": [
+        [
+         "batidinha",
+         0
+        ],
+        [
+         "batidinha",
+         0.4
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "triste",
+         "olha": "esquerda",
+         "pose": "toca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 900
+        }
+       ]
+      },
+      {
+       "na": "fala",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "rosto",
+       "move": "mergulho",
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "triste",
+         "olha": "frente"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Você tinha três anos. Era seu aniversário. Casa cheia.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "rosto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "triste",
+         "olha": "esquerda"
+        }
+       ]
+      },
+      {
+       "na": "aniversário",
+       "fundo": "sala",
+       "camera": "aberta",
+       "efeitos": [
+        "lembranca",
+        "confete"
+       ],
+       "faixa": "13 ANOS ANTES",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "idade": 6,
+         "pose": "alto"
+        },
+        {
+         "quem": "moca",
+         "x": 560,
+         "cara": "gargalha",
+         "olha": "direita"
+        },
+        {
+         "quem": "senhor",
+         "x": 1360,
+         "cara": "gargalha",
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Você brincou de esconder aqui dentro. A porta fechou.",
+     "fora": true,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "efeitos": [
+        "lembranca"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "feliz",
+         "olha": "direita",
+         "idade": 6,
+         "faz": "corre",
+         "ate": 860
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 1150
+        },
+        {
+         "tipo": "porta",
+         "x": 1150
+        }
+       ]
+      },
+      {
+       "na": "fechou",
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "porta",
+       "efeitos": [
+        "lembranca"
+       ],
+       "sons": [
+        [
+         "batida",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 960
+        },
+        {
+         "tipo": "porta",
+         "x": 960,
+         "faz": "treme"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Todo mundo falava, ria, cantava. Eu também.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "efeitos": [
+        "lembranca"
+       ],
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 660,
+         "cara": "gargalha",
+         "olha": "direita"
+        },
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "novo": true
+        },
+        {
+         "quem": "senhor",
+         "x": 1260,
+         "cara": "gargalha",
+         "olha": "esquerda"
+        }
+       ]
+      },
+      {
+       "na": "também",
+       "fundo": "sala",
+       "camera": "perto",
+       "efeitos": [
+        "lembranca"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "novo": true,
+         "pose": "alto"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Você bateu nessa porta por duas horas. Ninguém ouviu.",
+     "pausa": 0.5,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "porta",
+       "efeitos": [
+        "lembranca",
+        "sombra"
+       ],
+       "sons": [
+        [
+         "batidinha",
+         0
+        ],
+        [
+         "batidinha",
+         0.4
+        ],
+        [
+         "batidinha",
+         1
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 960
+        },
+        {
+         "tipo": "porta",
+         "x": 960,
+         "faz": "treme"
+        }
+       ]
+      },
+      {
+       "na": "Ninguém",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "rosto",
+       "move": "parada",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "choro",
+         "olha": "baixo"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você olha lá dentro. No fundo da madeira, tem a marca de uma mão pequenininha.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 640,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 1150
+        },
+        {
+         "tipo": "colar",
+         "x": 640,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "marca",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "perto",
+       "em": "guarda_roupa_mao",
+       "move": "mergulho",
+       "sons": [
+        [
+         "piano",
+         0.2
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa_mao",
+         "x": 960,
+         "tam": 1.3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Eu só te achei quando a festa acabou e a casa ficou quieta.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "perto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "choro",
+         "olha": "esquerda"
+        }
+       ]
+      },
+      {
+       "na": "quieta",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "rosto",
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "choro",
+         "olha": "baixo"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Por isso a porta sumiu. Por isso ela bate toda noite. Ela ainda está procurando você.",
+     "pausa": 0.6,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "sombra"
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 960,
+         "tam": 1.2
+        }
+       ]
+      },
+      {
+       "na": "bate",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "perto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1150,
+         "cara": "triste",
+         "olha": "esquerda",
+         "pose": "toca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 800
+        }
+       ]
+      },
+      {
+       "na": "procurando",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "rosto",
+       "move": "mergulho",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "choro",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "O colar não era castigo, Juca. Era para você ouvir o que eu não ouvi.",
+     "pausa": 0.5,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "perto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "triste",
+         "olha": "esquerda",
+         "pose": "toca"
+        }
+       ]
+      },
+      {
+       "na": "ouvir",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1160,
+         "cara": "choro",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "choro",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 760,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 2.0,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "perto",
+       "junto": true,
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 880,
+         "cara": "choro",
+         "olha": "direita",
+         "pose": "abraca"
+        },
+        {
+         "quem": "vo",
+         "x": 1060,
+         "cara": "choro",
+         "olha": "esquerda",
+         "pose": "abraca"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Então ela tira uma chavinha do bolso. A chave do colar.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1160,
+         "cara": "triste",
+         "olha": "esquerda",
+         "pose": "oferece"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "surpreso",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 760,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "chave",
+       "fundo": "raios:bege",
+       "camera": "media",
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 720,
+         "tam": 1.2,
+         "faz": "balanca"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Ainda não, Vó.",
+     "pausa": 0.7,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "perto",
+       "em": "juca",
+       "move": "parada",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "decidido",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 650,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "A festa da chuva",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Um mês depois, é a festa de fim de ano. A quadra está lotada. O céu está preto.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "publico": "olha",
+       "faixa": "UM MÊS DEPOIS",
+       "efeitos": [
+        "confete"
+       ],
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "céu",
+       "fundo": "quadra",
+       "camera": "aberta",
+       "publico": "olha",
+       "efeitos": [
+        "escurece"
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você passou o dia inteiro contando histórias para a Vó. O colar marca noventa e sete.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "balao": {
+        "texto": "E aí o Caio...",
+        "em": "juca"
+       },
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "gargalha",
+         "olha": "direita",
+         "faz": "senta"
+        },
+        {
+         "quem": "vo",
+         "x": 1160,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 760,
+         "y": 690,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "noventa",
+       "fundo": "raios:azul",
+       "camera": "media",
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 960,
+         "y": 540,
+         "tam": 1.2,
+         "valor": 97,
+         "texto": "PALAVRAS HOJE"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Às sete e dez, vem o vento. Às sete e onze, a arquibancada velha range.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "publico": "olha",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "relogio",
+         "x": 1500,
+         "y": 300,
+         "tam": 0.6,
+         "valor": 60
+        }
+       ]
+      },
+      {
+       "na": "onze",
+       "fundo": "quadra",
+       "camera": "perto",
+       "em": "tabuas",
+       "sons": [
+        [
+         "ranger",
+         0
+        ]
+       ],
+       "efeitos": [
+        "chuva"
+       ],
+       "coisas": [
+        {
+         "tipo": "tabuas",
+         "x": 960,
+         "tam": 1.1,
+         "faz": "treme"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Às sete e doze, ela cai. Com o Caio embaixo, procurando o celular.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "publico": "susto",
+       "treme": true,
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "quedona",
+         0.2
+        ],
+        [
+         "gritos",
+         0.5
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "tabuas",
+         "x": 960,
+         "tam": 1.2,
+         "faz": "cai"
+        }
+       ]
+      },
+      {
+       "na": "Caio",
+       "fundo": "quadra",
+       "camera": "perto",
+       "efeitos": [
+        "chuva",
+        "perigo"
+       ],
+       "selo": {
+        "texto": "CAIO!",
+        "onde": "direita",
+        "cor": "#ff5d4f"
+       },
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "susto",
+         "olha": "cima",
+         "pose": "susto",
+         "faz": "chao"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Caio! Alguém viu o Caio?",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "em": "senhora",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1250,
+         "cara": "choro",
+         "olha": "esquerda",
+         "pose": "alto"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "moco",
+     "texto": "Liga a sirene! Grita mais alto!",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "alarme",
+         0.3
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 960,
+         "cara": "bravo",
+         "olha": "frente",
+         "pose": "aponta"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Trezentas pessoas gritam. A chuva bate no telhado. Ninguém escuta nada. E aí você entende.",
+     "pausa": 0.3,
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "publico": "grita",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "chuva",
+       "fundo": "quadra",
+       "camera": "media",
+       "efeitos": [
+        "chuva"
+       ],
+       "coisas": [
+        {
+         "tipo": "tabuas",
+         "x": 960,
+         "tam": 1.1
+        }
+       ]
+      },
+      {
+       "na": "entende",
+       "fundo": "quadra",
+       "camera": "rosto",
+       "move": "mergulho",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_97",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Três palavras",
+   "musica": "epica",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Você corre para o meio da quadra. Levanta o braço. Faz a mímica de silêncio.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "efeitos": [
+        "chuva",
+        "linhas"
+       ],
+       "sons": [
+        [
+         "corrida",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "decidido",
+         "olha": "direita",
+         "faz": "corre",
+         "ate": 1000
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_97",
+         "x": 700,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true,
+         "faz": "vai",
+         "ate": [
+          1000,
+          610
+         ]
+        }
+       ]
+      },
+      {
+       "na": "braço",
+       "fundo": "quadra",
+       "camera": "media",
+       "publico": "olha",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_97",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "mímica",
+       "fundo": "quadra",
+       "camera": "perto",
+       "efeitos": [
+        "chuva"
+       ],
+       "selo": {
+        "texto": "SHHH!",
+        "onde": "direita",
+        "cor": "#ffffff"
+       },
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "frente",
+         "pose": "toca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_97",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ninguém entende. Uma senhora te oferece uma panela.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "publico": "grita",
+       "efeitos": [
+        "chuva"
+       ]
+      },
+      {
+       "na": "senhora",
+       "fundo": "quadra",
+       "camera": "perto",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "erro",
+         0.3
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1250,
+         "cara": "preocupado",
+         "olha": "esquerda",
+         "pose": "oferece",
+         "mao": "panela"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Mas a Vó entende. Ela pega a panela. E bate duas vezes. Toc, toc.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente"
+        }
+       ]
+      },
+      {
+       "na": "panela",
+       "fundo": "quadra",
+       "camera": "media",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1160,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "pose": "segura",
+         "mao": "panela"
+        },
+        {
+         "quem": "senhora",
+         "x": 760,
+         "cara": "surpreso",
+         "olha": "direita"
+        }
+       ]
+      },
+      {
+       "na": "Toc",
+       "fundo": "quadra",
+       "camera": "perto",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "impacto",
+         0
+        ],
+        [
+         "impacto",
+         0.45
+        ]
+       ],
+       "selo": {
+        "texto": "TOC! TOC!",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "bravo",
+         "olha": "frente",
+         "pose": "alto",
+         "mao": "panela"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A quadra inteira para. Trezentas bocas fechadas. Só sobra a chuva.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "publico": "olha",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "chuva",
+       "fundo": "quadra",
+       "camera": "media",
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "tabuas",
+         "x": 960,
+         "tam": 1.2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você fecha os olhos. Seis anos ouvindo a pipoca antes de estourar.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "rosto",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "pose": "toca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_97",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "pipoca",
+       "fundo": "cozinha",
+       "camera": "media",
+       "efeitos": [
+        "lembranca"
+       ],
+       "sons": [
+        [
+         "pop",
+         0.3
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "direita",
+         "idade": 13,
+         "pose": "aponta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "panela",
+         "x": 1350
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Lá embaixo da madeira, tem uma respiração. Fraca. Bem fraca.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "em": "tabuas",
+       "move": "mergulho",
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "coisas": [
+        {
+         "tipo": "tabuas",
+         "x": 960,
+         "tam": 1.3
+        }
+       ]
+      },
+      {
+       "na": "Fraca",
+       "fundo": "quadra",
+       "camera": "rosto",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "baixo"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_97",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E aí vem o trovão. O som some. Uma criança começa a chorar.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "publico": "susto",
+       "efeitos": [
+        "clarao",
+        "chuva"
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "explosao",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "som",
+       "fundo": "quadra",
+       "camera": "perto",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_97",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "criança",
+       "fundo": "quadra",
+       "camera": "aberta",
+       "publico": "medo",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você precisa que o Caio faça barulho. E só tem três palavras.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "baixo"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_97",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "três",
+       "fundo": "raios:vermelho",
+       "camera": "media",
+       "selo": {
+        "texto": "FALTAM 3",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "coisas": [
+        {
+         "tipo": "colar_97",
+         "x": 960,
+         "y": 720,
+         "tam": 1.2,
+         "faz": "pula"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Caio. Bate.",
+     "pausa": 0.5,
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "em": "juca",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "decidido",
+         "olha": "baixo",
+         "pose": "baixa"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "tabuas",
+         "x": 1400,
+         "tam": 0.9
+        },
+        {
+         "tipo": "colar_97",
+         "x": 900,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Noventa e nove. Nada. Um segundo. Dois.",
+     "cenas": [
+      {
+       "fundo": "raios:azul",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 960,
+         "y": 540,
+         "tam": 1.2,
+         "valor": 99,
+         "texto": "PALAVRAS HOJE"
+        }
+       ]
+      },
+      {
+       "na": "Nada",
+       "fundo": "quadra",
+       "camera": "perto",
+       "em": "tabuas",
+       "move": "parada",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "tabuas",
+         "x": 960,
+         "tam": 1.2
+        }
+       ]
+      },
+      {
+       "na": "Dois",
+       "fundo": "quadra",
+       "camera": "rosto",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_97",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Toc. Toc. Do lado direito. Os homens já estão correndo para o esquerdo.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "em": "tabuas",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "batidinha",
+         0
+        ],
+        [
+         "batidinha",
+         0.45
+        ]
+       ],
+       "selo": {
+        "texto": "toc, toc",
+        "onde": "direita",
+        "cor": "#ffffff"
+       },
+       "coisas": [
+        {
+         "tipo": "tabuas",
+         "x": 960,
+         "tam": 1.2,
+         "faz": "treme"
+        }
+       ]
+      },
+      {
+       "na": "homens",
+       "fundo": "quadra",
+       "camera": "media",
+       "efeitos": [
+        "chuva",
+        "linhas"
+       ],
+       "sons": [
+        [
+         "corrida",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 1300,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "faz": "corre",
+         "ate": 800
+        },
+        {
+         "quem": "senhor",
+         "x": 1650,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "faz": "corre",
+         "ate": 1150
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você tem uma palavra. Uma só. Você aponta. E gasta.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "rosto",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "riser",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_97",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "aponta",
+       "fundo": "quadra",
+       "camera": "media",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "aponta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_97",
+         "x": 700,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        },
+        {
+         "tipo": "tabuas",
+         "x": 1450,
+         "tam": 0.8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Direita!",
+     "pausa": 0.3,
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "rosto",
+       "efeitos": [
+        "chuva",
+        "clarao"
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "impacto",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "bravo",
+         "olha": "direita",
+         "pose": "aponta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_97",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O colar marca cem. E fica quieto. Trezentas mãos levantam as tábuas do lado certo.",
+     "cenas": [
+      {
+       "fundo": "raios:verde",
+       "camera": "media",
+       "sons": [
+        [
+         "plim",
+         0.4
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 960,
+         "y": 540,
+         "tam": 1.3,
+         "valor": 100,
+         "texto": "PALAVRAS HOJE"
+        }
+       ]
+      },
+      {
+       "na": "quieto",
+       "fundo": "raios:verde",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 720,
+         "tam": 1.2
+        }
+       ]
+      },
+      {
+       "na": "mãos",
+       "fundo": "quadra",
+       "camera": "media",
+       "publico": "olha",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ],
+        [
+         "ranger",
+         0.4
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 760,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "alto"
+        },
+        {
+         "quem": "senhor",
+         "x": 1160,
+         "cara": "esforco",
+         "olha": "esquerda",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "tabuas",
+         "x": 960,
+         "tam": 1.1,
+         "faz": "balanca"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E lá está ele. Encolhido num buraco da madeira. Inteiro, com um braço torto.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "publico": "grita",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "torcidona",
+         0.4
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "susto",
+         "olha": "cima",
+         "faz": "chao"
+        }
+       ]
+      },
+      {
+       "na": "Inteiro",
+       "fundo": "quadra",
+       "camera": "perto",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "frente",
+         "faz": "chao",
+         "gesso": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Juca? Era você? Eu ouvi você. No meio de tudo.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "em": "caio",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1250,
+         "cara": "choro",
+         "olha": "esquerda",
+         "faz": "chao"
+        }
+       ]
+      },
+      {
+       "na": "meio",
+       "fundo": "quadra",
+       "camera": "media",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1160,
+         "cara": "choro",
+         "olha": "esquerda",
+         "faz": "chao"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "feliz",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 760,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você não responde. Não pode. Só levanta o polegar. E o Caio ri chorando.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 610,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "Caio",
+       "fundo": "quadra",
+       "camera": "perto",
+       "efeitos": [
+        "chuva",
+        "confete"
+       ],
+       "sons": [
+        [
+         "torcidona",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "faz": "chao",
+         "gesso": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "A porta volta",
+   "musica": "calma",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Naquela noite, a Vó para na frente do guarda-roupa. Mas não bate.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "calmo",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 850
+        }
+       ]
+      },
+      {
+       "na": "bate",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "rosto",
+       "move": "parada",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "feliz",
+         "olha": "frente"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela coloca a porta de volta, com três parafusos novos.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "media",
+       "sons": [
+        [
+         "raspa",
+         0
+        ],
+        [
+         "clique",
+         1.2
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1300,
+         "cara": "esforco",
+         "olha": "esquerda",
+         "pose": "empurra"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 900
+        },
+        {
+         "tipo": "porta",
+         "x": 1250,
+         "faz": "vai",
+         "ate": [
+          900,
+          965
+         ]
+        }
+       ]
+      },
+      {
+       "na": "parafusos",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "perto",
+       "em": "porta",
+       "sons": [
+        [
+         "clique",
+         0
+        ],
+        [
+         "clique",
+         0.3
+        ],
+        [
+         "clique",
+         0.6
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 960
+        },
+        {
+         "tipo": "porta",
+         "x": 960,
+         "cor": "#c97a4a"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Pronto. Agora ela pode fechar.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "perto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "orgulhoso",
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Depois ela senta do seu lado no sofá. Tira a chavinha do bolso. E abre o colar.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1160,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "calmo",
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 760,
+         "y": 690,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "chavinha",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "perto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1200,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "oferece",
+         "faz": "senta"
+        }
+       ]
+      },
+      {
+       "na": "abre",
+       "fundo": "raios:bege",
+       "camera": "media",
+       "sons": [
+        [
+         "clique",
+         0.1
+        ],
+        [
+         "brilho",
+         0.4
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 620,
+         "tam": 1.2,
+         "faz": "vai",
+         "ate": [
+          960,
+          1250
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Chega.",
+     "pausa": 0.8,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "rosto",
+       "move": "mergulho",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "feliz",
+         "olha": "frente"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Uma palavra só. A que ela guardou seis anos para dizer.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "perto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "choro",
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ]
+      },
+      {
+       "na": "guardou",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1160,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "feliz",
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você abre a boca. E não fala nada. Fica ali, ouvindo a chuva com ela.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "faz": "senta"
+        }
+       ]
+      },
+      {
+       "na": "ouvindo",
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 660,
+         "cara": "calmo",
+         "olha": "direita",
+         "faz": "senta"
+        },
+        {
+         "quem": "vo",
+         "x": 1008,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "faz": "senta"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1260,
+         "faz": "dorme"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Noventa e nove",
+   "musica": "feliz",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Uma semana depois, o Caio aparece na varanda. De braço engessado. E estranhamente quieto.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "faixa": "UMA SEMANA DEPOIS",
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 470,
+         "cara": "calmo",
+         "olha": "direita",
+         "gesso": true,
+         "faz": "anda",
+         "ate": 760
+        },
+        {
+         "quem": "juca",
+         "x": 1160,
+         "cara": "surpreso",
+         "olha": "esquerda"
+        }
+       ]
+      },
+      {
+       "na": "quieto",
+       "fundo": "varanda",
+       "camera": "perto",
+       "move": "parada",
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "gesso": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Você está bem? Faz uma hora que você não fala nada.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "desconfiado",
+         "olha": "direita"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele abre a gola da camisa. Lá dentro, tem um colar igualzinho ao seu. Marcando noventa e nove.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 760,
+         "cara": "nervoso",
+         "olha": "direita",
+         "gesso": true,
+         "pose": "toca"
+        },
+        {
+         "quem": "juca",
+         "x": 1160,
+         "cara": "desconfiado",
+         "olha": "esquerda"
+        }
+       ]
+      },
+      {
+       "na": "colar",
+       "fundo": "varanda",
+       "camera": "perto",
+       "move": "mergulho",
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "frente",
+         "gesso": true
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 960,
+         "y": 555,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "noventa",
+       "fundo": "raios:rosa",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 960,
+         "y": 540,
+         "tam": 1.2,
+         "valor": 99,
+         "texto": "PALAVRAS HOJE"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Desde o sexto ano. Eu queria ouvir igual a você.",
+     "pausa": 0.4,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "em": "caio",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1250,
+         "cara": "nervoso",
+         "olha": "esquerda",
+         "gesso": true
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 1250,
+         "y": 555,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Três anos chamando você de Juca Mudo. Com um colar escondido debaixo da camisa.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "efeitos": [
+        "lembranca"
+       ],
+       "balao": {
+        "texto": "Juca Mudo!",
+        "em": "caio"
+       },
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 760,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 1160,
+         "cara": "cansado",
+         "olha": "esquerda",
+         "idade": 13
+        }
+       ]
+      },
+      {
+       "na": "colar",
+       "fundo": "varanda",
+       "camera": "rosto",
+       "selo": {
+        "texto": "O QUÊ?",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "frente"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Pronto. Até amanhã.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "em": "caio",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1250,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "gesso": true
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar",
+         "x": 1250,
+         "y": 555,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "amanhã",
+       "fundo": "varanda",
+       "camera": "media",
+       "sons": [
+        [
+         "alarme",
+         0.2
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1250,
+         "cara": "susto",
+         "olha": "esquerda",
+         "gesso": true,
+         "faz": "treme"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_apito",
+         "x": 1250,
+         "y": 555,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O colar dele apita. O Bolacha sai correndo. A Vó aparece na porta com a panela.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "sons": [
+        [
+         "alarme",
+         0
+        ],
+        [
+         "latido",
+         0.4
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1100,
+         "cara": "nervoso",
+         "olha": "frente",
+         "gesso": true,
+         "faz": "treme"
+        },
+        {
+         "quem": "bolacha",
+         "x": 500,
+         "faz": "corre",
+         "ate": 100
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "colar_apito",
+         "x": 1100,
+         "y": 555,
+         "tam": 0.28,
+         "frente": true
+        }
+       ]
+      },
+      {
+       "na": "Vó",
+       "fundo": "varanda",
+       "camera": "perto",
+       "selo": {
+        "texto": "TOC, TOC?",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "desconfiado",
+         "olha": "frente",
+         "pose": "segura",
+         "mao": "panela"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E você, que hoje pode falar o quanto quiser, só ri. Sem gastar nada.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "gargalha",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1160,
+         "cara": "nervoso",
+         "olha": "esquerda",
+         "gesso": true
+        }
+       ]
+      },
+      {
+       "na": "ri",
+       "fundo": "varanda",
+       "camera": "perto",
+       "efeitos": [
+        "confete"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E você? Se soubesse do guarda-roupa, você teria desobedecido no debate? Conta nos comentários.",
+     "pausa": 0.5,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "calmo",
+         "olha": "direita"
+        },
+        {
+         "quem": "vo",
+         "x": 1160,
+         "cara": "feliz",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_roupa",
+         "x": 967
+        }
+       ]
+      },
+      {
+       "na": "Conta",
+       "fundo": "raios:amarelo",
+       "camera": "media",
+       "selo": {
+        "texto": "COMENTA!",
+        "onde": "direita",
+        "cor": "#ff5d4f"
+       },
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "aponta"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
