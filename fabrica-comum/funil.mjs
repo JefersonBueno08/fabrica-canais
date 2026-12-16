@@ -33,7 +33,7 @@ export function funil(dias, videos, testes = [], mudancas = [], agora = Date.now
       const g = todos.filter((d) => noTeste(d) && GRUPO[t.por](d) === nome && velho(d, agora)).map((d) => VALOR[t.medida](d.v)).filter((x) => x != null);
       return { nome, medidos: g.length, criados: dias.filter((d) => noTeste(d) && GRUPO[t.por](d) === nome).length, valor: r1(mediana(g)) };
     }).sort((a, b) => (b.valor ?? -1) - (a.valor ?? -1) || b.criados - a.criados);
-    const prontos = grupos.filter((g) => g.medidos >= MIN), [a, b] = prontos, falta = grupos.reduce((s, g) => s + Math.max(0, MIN - g.medidos), 0);
+    const prontos = grupos.filter((g) => g.medidos >= MIN), [a, b] = prontos, falta = grupos.map((g) => Math.max(0, MIN - g.medidos)).concat(MIN, MIN).sort((x, y) => x - y).slice(0, 2).reduce((x, y) => x + y);   // o que falta para os 2 grupos mais adiantados
     const situacao = prontos.length < 2 ? "coletando" : a.valor >= 1.2 * b.valor ? "tem vencedor" : "empate";
     return { id: t.id, nome: t.nome, pergunta: t.pergunta, inicio: t.inicio, medida: t.medida, grupos, situacao, ...(situacao === "tem vencedor" ? { vencedor: a.nome } : {}), falta, minimo: MIN };
   });
@@ -54,6 +54,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url) && process.argv.includes(
   assert.equal(f.normal, 1000); assert.equal(f.bateram, 6); assert.equal(f.testes[0].situacao, "tem vencedor"); assert.equal(f.testes[0].vencedor, "grito");
   const c = (a) => f.chance({ abertura: a, formato: "História solta", hora: "08:00" }).pct; assert.ok(c("grito") > c("numero")); assert.equal(f.chance({ longo: true }), null);
   assert.ok(f.mudancas[0].antes && f.mudancas[0].depois); assert.equal(f.diario.length, 3);
-  const g = funil([l[0][0]], [l[0][1]], T, [], agora); assert.equal(g.testes[0].situacao, "coletando"); assert.equal(g.testes[0].falta, 4); assert.equal(g.chance({ hora: "08:00" }), null);
+  const g = funil([l[0][0]], [l[0][1]], T, [], agora); assert.equal(g.testes[0].situacao, "coletando"); assert.equal(g.testes[0].falta, 9); assert.equal(g.chance({ hora: "08:00" }), null);
   assert.equal(funil([], [], T, [], agora).normal, null); console.log("funil ok");
 }

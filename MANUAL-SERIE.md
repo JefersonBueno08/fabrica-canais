@@ -53,6 +53,14 @@ Todo dia, nos dois canais, a partir de 17/12/2026 (o de 16/12 já está pronto).
 - A regra impossível é nova todo dia. Leia os títulos que já começam com "Na minha cidade" no canal e não repita regra, segredo nem piada. A dívida que vira bicho já foi usada.
 - Escreva primeiro as 5 peças da história; só depois as cenas. Se a conferência falhar e não der para consertar, use uma história solta comum nesse horário: nunca deixe as 12:00 sem vídeo.
 
+### 1.4 Ideias do dia, para o painel do dono (ordem do dono, 16/12/2026)
+Depois de escrever os vídeos, leia o dia mais novo de `radar/virais-dias.json` (YouTube, TikTok e Instagram juntos, por canal: `lendas`, `nico`, `juca`) e acrescente o dia de hoje em `radar/ideias.json`, no mesmo formato dos dias que já estão lá: **3 ideias por canal**, cada uma com `titulo`, `ideia` (2 frases, com a virada do final), `por_que` (1 frase) e `base` (`titulo`, `link`, `rede`, `views` e `vezes_a_media` copiados do vídeo que inspirou).
+- Use só a estrutura do viral. Nunca a história, o título, as frases ou os personagens dele. Não repita ideia de outro dia.
+- Evite notícia, política, propaganda e meme de terceiro como base. No Nico, cada ideia ensina uma coisa de dinheiro, sem indicar investimento. No Juca, sempre "E se você...?".
+- Guarde só os 30 dias mais novos e confira que o arquivo abre: `node -e "JSON.parse(require('fs').readFileSync('radar/ideias.json'))"`. Entra no mesmo commit: `git add fila radar/ideias.json`.
+- Essas ideias também servem para as histórias das 08:00 dos dias seguintes.
+- Se mudar alguma regra dos vídeos por ordem do dono, acrescente uma linha em `mudancas` de `radar/testes.json`, com a data de verdade. Não mexa no resto desse arquivo.
+
 ### Datas
 Quem manda no dia e na hora é o `agendar.json`, não o nome da pasta: antes de escrever, veja nos `agendar.json` quais horários já estão ocupados. Horário ocupado não ganha outro vídeo.
 
