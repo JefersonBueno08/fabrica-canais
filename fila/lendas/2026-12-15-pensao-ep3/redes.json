@@ -1,14 +1,16 @@
 {
  "instagram": {
-  "status": "AGENDADO",
+  "status": "PUBLICADO",
   "via": "buffer",
   "post_id": "6b20dd19dc6fd2a39f4065c7",
-  "quando": "2026-12-15T21:00:00.000Z"
+  "quando": "2026-12-15T21:05:58.589Z",
+  "link": "https://www.instagram.com/reel/Dg-8w3xhYAb/"
  },
  "tiktok": {
-  "status": "AGENDADO",
+  "status": "PUBLICADO",
   "via": "buffer",
   "post_id": "6b20dd1ba5cb3e7f6109ed61",
-  "quando": "2026-12-15T21:00:00.000Z"
+  "quando": "2026-12-15T21:03:43.946Z",
+  "link": "https://tiktok.com/@lendas.do.brasill/video/7719638907037568264"
  }
 }
