@@ -20,7 +20,7 @@ for (const c of ["lendas", "nico", "juca"]) {
   try {
     const r = await T("https://oauth2.googleapis.com/token", { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" }, body: new URLSearchParams({ client_id: env.YT_CLIENT_ID || "", client_secret: env.YT_CLIENT_SECRET || "", refresh_token: env.YT_REFRESH_TOKEN || "", grant_type: "refresh_token" }) });
     const j = await r.json();
-    add(`Autorização do YouTube (${rotulo[c]})`, !!j.access_token, j.access_token ? "funcionando" : `VENCEU ou foi revogada (${j.error}). É preciso autorizar de novo e atualizar o Secret ENV_${c.toUpperCase()}`, !!env.YT_REFRESH_TOKEN || c !== "juca");
+    add(`Autorização do YouTube (${rotulo[c]})`, !!j.access_token, j.access_token ? "funcionando" : !env.YT_REFRESH_TOKEN ? "ainda não foi autorizado" : `VENCEU ou foi revogada (${j.error}). É preciso autorizar de novo e atualizar o Secret ENV_${c.toUpperCase()}`, !!env.YT_REFRESH_TOKEN || c !== "juca");
   } catch (e) { add(`Autorização do YouTube (${rotulo[c]})`, false, "não deu pra conferir: " + String(e.message).slice(0, 80)); }
 }
 
