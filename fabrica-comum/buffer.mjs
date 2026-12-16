@@ -57,6 +57,16 @@ export async function situacaoBuffer(chave, id) {
   return p;
 }
 
+// posts publicados com as métricas que cada rede entrega (o Buffer atualiza 1 vez por dia, por 30 dias). Até 4 páginas: o plano grátis tem limite de pedidos
+export async function postsBuffer(chave) {
+  const contas = await contasBuffer(chave), rede = Object.fromEntries(contas.map((c) => [c.id, c.service])), l = [];
+  for (const org of new Set(contas.map((c) => c.org))) for (let depois = null, i = 0; i < 4; i++) {
+    const { posts } = await gql(chave, "query($i: PostsInput!, $a: String) { posts(first: 100, after: $a, input: $i) { edges { node { id channelId externalLink metrics { type value } } } pageInfo { endCursor hasNextPage } } }", { i: { organizationId: org, filter: { status: ["sent"] } }, a: depois });
+    l.push(...posts.edges.map((e) => ({ ...e.node, channelService: rede[e.node.channelId] }))); depois = posts.pageInfo.endCursor; if (!posts.pageInfo.hasNextPage) break;
+  }
+  return l;
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const env = fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), "../fabrica-nico/.env.local"), "utf8"), chave = env.match(/^BUFFER_API_KEY=(.+)$/m)?.[1].trim();
   if (!chave) { console.log("sem BUFFER_API_KEY em fabrica-nico/.env.local"); process.exit(1); }

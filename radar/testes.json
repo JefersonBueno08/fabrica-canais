@@ -1,0 +1,175 @@
+{
+ "leia": "Testes e mudanças que aparecem na tela Funil do painel. Mudou algo nos vídeos? Acrescente uma linha em mudancas, com a data de verdade.",
+ "testes": [
+  {
+   "id": "aberturas",
+   "canais": [
+    "lendas",
+    "nico"
+   ],
+   "nome": "Tipo de abertura",
+   "pergunta": "Qual começo faz mais gente assistir?",
+   "por": "abertura",
+   "medida": "views",
+   "inicio": "2026-12-15"
+  },
+  {
+   "id": "segura",
+   "canais": [
+    "lendas",
+    "nico"
+   ],
+   "nome": "Formato que segura mais",
+   "pergunta": "Em qual tipo de história as pessoas ficam até mais tarde?",
+   "por": "formato",
+   "medida": "retencao",
+   "inicio": "2026-12-13",
+   "fora": [
+    "Formato antigo"
+   ]
+  },
+  {
+   "id": "horario",
+   "canais": [
+    "lendas",
+    "nico"
+   ],
+   "nome": "Melhor horário",
+   "pergunta": "Em qual horário o vídeo rende mais?",
+   "por": "hora",
+   "medida": "views",
+   "inicio": "2026-12-13"
+  },
+  {
+   "id": "votacao",
+   "canais": [
+    "lendas",
+    "nico"
+   ],
+   "nome": "Votação A ou B",
+   "pergunta": "Pedir voto faz comentar mais do que uma pergunta simples?",
+   "por": "votacao",
+   "medida": "comentarios",
+   "inicio": "2026-12-13"
+  },
+  {
+   "id": "serie",
+   "canais": [
+    "lendas",
+    "nico"
+   ],
+   "nome": "Série nova contra formato antigo",
+   "pergunta": "A série em desenho rende mais que os vídeos de antes?",
+   "por": "era",
+   "medida": "views",
+   "inicio": "2026-12-01"
+  }
+ ],
+ "mudancas": [
+  {
+   "data": "2026-12-17",
+   "canais": [
+    "lendas"
+   ],
+   "o_que": "Estreia de O Novo Léo, todo dia às 20h",
+   "por_que": "30 dias de história em que cada curtida vira dinheiro no cofre dele."
+  },
+  {
+   "data": "2026-12-16",
+   "canais": [
+    "juca"
+   ],
+   "o_que": "Cada história longa virou também 3 vídeos em pé",
+   "por_que": "O Short é a porta de entrada: traz gente nova para a história completa."
+  },
+  {
+   "data": "2026-12-16",
+   "canais": [
+    "juca"
+   ],
+   "o_que": "Canal no automático: 2 histórias longas por semana",
+   "por_que": "Os canais de referência explodem com histórias de 8 a 20 minutos contadas para “você”."
+  },
+  {
+   "data": "2026-12-16",
+   "canais": [
+    "lendas",
+    "nico",
+    "juca"
+   ],
+   "o_que": "Fotos e banners novos nos três canais",
+   "por_que": "Quem chega pelo vídeo precisa reconhecer o canal na hora."
+  },
+  {
+   "data": "2026-12-16",
+   "canais": [
+    "lendas",
+    "nico",
+    "juca"
+   ],
+   "o_que": "Radar passou a ler também o TikTok e o Instagram",
+   "por_que": "O que explode numa rede costuma chegar nas outras dias depois."
+  },
+  {
+   "data": "2026-12-16",
+   "canais": [
+    "lendas",
+    "nico"
+   ],
+   "o_que": "História “Na minha cidade” todo dia ao meio-dia",
+   "por_que": "Regra impossível logo na primeira frase, no modelo que mais viraliza no nicho."
+  },
+  {
+   "data": "2026-12-15",
+   "canais": [
+    "lendas",
+    "nico"
+   ],
+   "o_que": "Aberturas testadas nos 3 primeiros segundos",
+   "por_que": "É onde a maioria das pessoas decide ficar ou passar o vídeo."
+  },
+  {
+   "data": "2026-12-15",
+   "canais": [
+    "lendas",
+    "nico"
+   ],
+   "o_que": "Radar diário de virais ligado ao roteirista",
+   "por_que": "A história das 8h usa a estrutura do que está explodindo, com ideia própria."
+  },
+  {
+   "data": "2026-12-14",
+   "canais": [
+    "lendas",
+    "nico"
+   ],
+   "o_que": "Final ligado à primeira fala",
+   "por_que": "Dá vontade de ver de novo, e repetição conta a favor no Short."
+  },
+  {
+   "data": "2026-12-14",
+   "canais": [
+    "lendas",
+    "nico"
+   ],
+   "o_que": "4 vídeos por dia em cada canal",
+   "por_que": "Mais tentativas por semana: o teste aprende mais rápido."
+  },
+  {
+   "data": "2026-12-13",
+   "canais": [
+    "lendas"
+   ],
+   "o_que": "Série nova: A Pensão da Dona Lurdes, com votação",
+   "por_que": "Personagens fixos e o público decidindo fazem a pessoa voltar."
+  },
+  {
+   "data": "2026-12-13",
+   "canais": [
+    "nico"
+   ],
+   "o_que": "Série nova: Padaria da Cida, com votação",
+   "por_que": "Personagens fixos e o público decidindo fazem a pessoa voltar."
+  }
+ ]
+}

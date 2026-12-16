@@ -88,7 +88,7 @@ for (const [canal, fab, pastaFila, serie] of [["lendas", "fabrica-terror", "lend
   } catch (e) { base.erro = String(e.message).slice(0, 150); }
   if (u.ig && IG.IG_TOKEN) try {
     const p = await igPost(u.ig);
-    if (p) { base.instagram = { curtidas: p.curtidas, comentarios: p.comentarios }; for (const c of p.c) { const v = voto(c.text), q = "ig:" + (c.username || c.id); if (v) { if (!por.has(q)) por.set(q, v); } else destaque.push({ rede: "instagram", texto: limpa(c.text), curtidas: c.like_count || 0 }); } }
+    if (p) { base.instagram = { curtidas: p.curtidas, comentarios: p.comentarios }; for (const c of p.c) { const v = voto(c.text), q = "ig:" + (c.username || c.id); if (v) { if (!por.has(q)) por.set(q, v); } else destaque.push({ rede: "instagram", texto: limpa(c.text || ""), curtidas: c.like_count || 0 }); } }
   } catch (e) { base.erro_instagram = String(e.message).slice(0, 150); }
   for (const [q, v] of por) { base[v]++; const r = q.startsWith("ig:") ? "instagram" : "youtube"; base[r] && (base[r][v] = (base[r][v] || 0) + 1); }
   base.vencedor = base.A === base.B ? null : base.A > base.B ? "A" : "B";
