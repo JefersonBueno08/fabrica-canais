@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-17T15:20:14.639Z",
+ "quando": "2026-12-17T20:44:08.809Z",
  "lendas": {
   "episodio": 4,
   "A": 1,
@@ -11,7 +11,7 @@
    "A": 1
   },
   "instagram": {
-   "curtidas": 8,
+   "curtidas": 9,
    "comentarios": 0
   },
   "vencedor": "A",
@@ -60,9 +60,9 @@
     "tipo": "novela",
     "gancho": null,
     "primeira_fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
-    "assistiu_pct": 68,
+    "assistiu_pct": 67,
     "quando": "2026-12-14",
-    "views_youtube": 1361,
+    "views_youtube": 1367,
     "curtidas_youtube": 17,
     "curtidas_instagram": 74,
     "comentarios_instagram": 140
@@ -72,11 +72,23 @@
     "tipo": "novela",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Na minha cidade, a rádio inteira tem um chuveiro dentro.",
-    "assistiu_pct": null,
+    "assistiu_pct": 39,
     "quando": "2026-12-15",
-    "views_youtube": 1222,
+    "views_youtube": 1219,
     "curtidas_youtube": 19,
     "curtidas_instagram": 68,
+    "comentarios_instagram": 0
+   },
+   {
+    "titulo": "O Lobisomem virou babá",
+    "tipo": "solta",
+    "gancho": null,
+    "primeira_fala": "O Lobisomem virou babá, e o menino não queria dormir de jeito nenhum!",
+    "assistiu_pct": 74,
+    "quando": "2026-12-15",
+    "views_youtube": 1733,
+    "curtidas_youtube": 28,
+    "curtidas_instagram": 14,
     "comentarios_instagram": 0
    },
    {
@@ -86,7 +98,7 @@
     "primeira_fala": "A Dona Lurdes tem sete dias pra salvar a pensão dela!",
     "assistiu_pct": 60,
     "quando": "2026-12-13",
-    "views_youtube": 1275,
+    "views_youtube": 1277,
     "curtidas_youtube": 11,
     "curtidas_instagram": 39,
     "comentarios_instagram": 3
@@ -96,33 +108,21 @@
     "tipo": "solta",
     "gancho": null,
     "primeira_fala": "O Saci prometeu entregar a pizza em um minuto!",
-    "assistiu_pct": 68,
+    "assistiu_pct": 67,
     "quando": "2026-12-14",
-    "views_youtube": 1469,
+    "views_youtube": 1476,
     "curtidas_youtube": 17,
     "curtidas_instagram": 23,
     "comentarios_instagram": 1
-   },
-   {
-    "titulo": "O Lobisomem virou babá",
-    "tipo": "solta",
-    "gancho": null,
-    "primeira_fala": "O Lobisomem virou babá, e o menino não queria dormir de jeito nenhum!",
-    "assistiu_pct": null,
-    "quando": "2026-12-15",
-    "views_youtube": 1729,
-    "curtidas_youtube": 28,
-    "curtidas_instagram": 14,
-    "comentarios_instagram": 0
    },
    {
     "titulo": "A Iara cantou no chuveiro e a rua ouviu",
     "tipo": "solta",
     "gancho": null,
     "primeira_fala": "A Iara canta lindo, mas só debaixo do chuveiro!",
-    "assistiu_pct": 61,
+    "assistiu_pct": 60,
     "quando": "2026-12-14",
-    "views_youtube": 1299,
+    "views_youtube": 1301,
     "curtidas_youtube": 20
    },
    {
@@ -132,20 +132,10 @@
     "primeira_fala": "Você pagaria pra aprender a cantar no chuveiro?",
     "assistiu_pct": null,
     "quando": "2026-12-16",
-    "views_youtube": 1154,
+    "views_youtube": 1180,
     "curtidas_youtube": 19,
-    "curtidas_instagram": 8,
+    "curtidas_instagram": 9,
     "comentarios_instagram": 0
-   },
-   {
-    "titulo": "O Saci chegou cedo demais",
-    "tipo": "solta",
-    "gancho": null,
-    "primeira_fala": "O Saci chegou cedo demais. Eram cinco da manhã!",
-    "assistiu_pct": null,
-    "quando": "2026-12-15",
-    "views_youtube": 1300,
-    "curtidas_youtube": 23
    },
    {
     "titulo": "O Lobisomem uivou música de ninar",
@@ -154,8 +144,30 @@
     "primeira_fala": "Na minha cidade, o Lobisomem uiva música de ninar.",
     "assistiu_pct": null,
     "quando": "2026-12-16",
-    "views_youtube": 1243,
-    "curtidas_youtube": 28
+    "views_youtube": 1401,
+    "curtidas_youtube": 33
+   },
+   {
+    "titulo": "Toda desculpa vira redemoinho",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Na minha cidade, toda desculpa esfarrapada vira redemoinho.",
+    "assistiu_pct": null,
+    "quando": "2026-12-17",
+    "views_youtube": 835,
+    "curtidas_youtube": 15,
+    "curtidas_instagram": 12,
+    "comentarios_instagram": 0
+   },
+   {
+    "titulo": "O Saci chegou cedo demais",
+    "tipo": "solta",
+    "gancho": null,
+    "primeira_fala": "O Saci chegou cedo demais. Eram cinco da manhã!",
+    "assistiu_pct": 47,
+    "quando": "2026-12-15",
+    "views_youtube": 1302,
+    "curtidas_youtube": 23
    },
    {
     "titulo": "Quem comeu o bolo da Dona Lurdes?",
@@ -164,7 +176,7 @@
     "primeira_fala": "Quem comeu o bolo da Dona Lurdes?!",
     "assistiu_pct": null,
     "quando": "2026-12-16",
-    "views_youtube": 1195,
+    "views_youtube": 1215,
     "curtidas_youtube": 23
    },
    {
@@ -175,15 +187,15 @@
     "primeira_fala": "Ninguém contou pra Dona Lurdes o que tem na caixa!",
     "assistiu_pct": null,
     "quando": "2026-12-17",
-    "views_youtube": 1013,
-    "curtidas_youtube": 15
+    "views_youtube": 1130,
+    "curtidas_youtube": 17
    },
    {
     "titulo": "O Lobisomem na entrevista de emprego",
     "tipo": "solta",
     "gancho": null,
     "primeira_fala": "O Lobisomem ensaiou uma semana pra entrevista de emprego!",
-    "assistiu_pct": 46,
+    "assistiu_pct": 44,
     "quando": "2026-12-14",
     "views_youtube": 73,
     "curtidas_youtube": 0
@@ -193,23 +205,20 @@
     "tipo": "solta",
     "gancho": null,
     "primeira_fala": "A chave da pensão sumiu, e a Dona Lurdes já ia chamar o chaveiro!",
-    "assistiu_pct": null,
+    "assistiu_pct": 0,
     "quando": "2026-12-15",
     "views_youtube": 7,
     "curtidas_youtube": 0
-   },
-   {
-    "titulo": "Toda desculpa vira redemoinho",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Na minha cidade, toda desculpa esfarrapada vira redemoinho.",
-    "assistiu_pct": null,
-    "quando": "2026-12-17",
-    "views_youtube": 1,
-    "curtidas_youtube": 0
    }
   ],
-  "ganchos": []
+  "ganchos": [
+   {
+    "gancho": "na_minha_cidade",
+    "videos": 1,
+    "media_assistiu_pct": 39,
+    "media_views": 1219
+   }
+  ]
  },
  "nico": {
   "episodio": 4,
@@ -276,9 +285,9 @@
     "tipo": "solta",
     "gancho": null,
     "primeira_fala": "O Téo vendeu vinte bolos em uma hora, e perdeu dinheiro!",
-    "assistiu_pct": 74,
+    "assistiu_pct": 73,
     "quando": "2026-12-14",
-    "views_youtube": 1002,
+    "views_youtube": 1003,
     "curtidas_youtube": 17,
     "curtidas_instagram": 91,
     "comentarios_instagram": 0
@@ -288,12 +297,24 @@
     "tipo": "novela",
     "gancho": null,
     "primeira_fala": "O Téo tem doze reais no caixa, e sete dias pra salvar a padaria da vó!",
-    "assistiu_pct": 62,
+    "assistiu_pct": 63,
     "quando": "2026-12-13",
     "views_youtube": 1095,
     "curtidas_youtube": 25,
     "curtidas_instagram": 83,
     "comentarios_instagram": 24
+   },
+   {
+    "titulo": "Moeda guardada acende uma luz",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Na minha cidade, moeda guardada acende uma luz na janela.",
+    "assistiu_pct": null,
+    "quando": "2026-12-17",
+    "views_youtube": 1025,
+    "curtidas_youtube": 19,
+    "curtidas_instagram": 90,
+    "comentarios_instagram": 0
    },
    {
     "titulo": "A chuva derrubou a festa de duzentos pães",
@@ -302,7 +323,7 @@
     "primeira_fala": "Duzentos pães pra amanhã, e ela só paga depois!",
     "assistiu_pct": null,
     "quando": "2026-12-16",
-    "views_youtube": 864,
+    "views_youtube": 862,
     "curtidas_youtube": 23,
     "curtidas_instagram": 84,
     "comentarios_instagram": 0
@@ -324,9 +345,9 @@
     "tipo": "novela",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Na minha cidade, o pão custa menos que a farinha!",
-    "assistiu_pct": null,
+    "assistiu_pct": 49,
     "quando": "2026-12-15",
-    "views_youtube": 1005,
+    "views_youtube": 1009,
     "curtidas_youtube": 20,
     "curtidas_instagram": 70,
     "comentarios_instagram": 6
@@ -336,9 +357,9 @@
     "tipo": "solta",
     "gancho": null,
     "primeira_fala": "A geladeira da padaria pifou, e o Téo quase chorou!",
-    "assistiu_pct": null,
+    "assistiu_pct": 39,
     "quando": "2026-12-15",
-    "views_youtube": 985,
+    "views_youtube": 995,
     "curtidas_youtube": 8,
     "curtidas_instagram": 69,
     "comentarios_instagram": 0
@@ -348,7 +369,7 @@
     "tipo": "novela",
     "gancho": null,
     "primeira_fala": "O Téo tem quinze reais pra salvar a padaria da vó!",
-    "assistiu_pct": 125,
+    "assistiu_pct": 78,
     "quando": "2026-12-14",
     "views_youtube": 939,
     "curtidas_youtube": 16,
@@ -362,7 +383,7 @@
     "primeira_fala": "A padaria vendeu bem a semana toda, mas o dinheiro sumiu!",
     "assistiu_pct": 66,
     "quando": "2026-12-14",
-    "views_youtube": 999,
+    "views_youtube": 1000,
     "curtidas_youtube": 16
    },
    {
@@ -376,21 +397,11 @@
     "curtidas_youtube": 21
    },
    {
-    "titulo": "A vó subiu o pão vinte centavos e lucrou mais",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Na minha cidade, a vó aumentou o pão e lucrou!",
-    "assistiu_pct": null,
-    "quando": "2026-12-16",
-    "views_youtube": 1034,
-    "curtidas_youtube": 32
-   },
-   {
     "titulo": "Fiado não paga a farinha",
     "tipo": "solta",
     "gancho": null,
     "primeira_fala": "A Dona Cida vendeu trinta reais e não tinha um centavo no caixa!",
-    "assistiu_pct": null,
+    "assistiu_pct": 60,
     "quando": "2026-12-15",
     "views_youtube": 988,
     "curtidas_youtube": 19
@@ -400,10 +411,20 @@
     "tipo": "solta",
     "gancho": null,
     "primeira_fala": "O Téo pegou cinquenta reais emprestados e acabou devendo noventa!",
-    "assistiu_pct": null,
+    "assistiu_pct": 55,
     "quando": "2026-12-15",
-    "views_youtube": 926,
+    "views_youtube": 968,
     "curtidas_youtube": 22
+   },
+   {
+    "titulo": "A vó subiu o pão vinte centavos e lucrou mais",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Na minha cidade, a vó aumentou o pão e lucrou!",
+    "assistiu_pct": null,
+    "quando": "2026-12-16",
+    "views_youtube": 1036,
+    "curtidas_youtube": 32
    },
    {
     "titulo": "O saco de farinha de vinte e cinco quilos",
@@ -412,21 +433,18 @@
     "primeira_fala": "Você compraria vinte e cinco quilos de farinha?",
     "assistiu_pct": null,
     "quando": "2026-12-17",
-    "views_youtube": 309,
-    "curtidas_youtube": 3
-   },
-   {
-    "titulo": "Moeda guardada acende uma luz",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Na minha cidade, moeda guardada acende uma luz na janela.",
-    "assistiu_pct": null,
-    "quando": "2026-12-17",
-    "views_youtube": 0,
-    "curtidas_youtube": 0
+    "views_youtube": 717,
+    "curtidas_youtube": 15
    }
   ],
-  "ganchos": []
+  "ganchos": [
+   {
+    "gancho": "na_minha_cidade",
+    "videos": 1,
+    "media_assistiu_pct": 49,
+    "media_views": 1009
+   }
+  ]
  },
  "leo": {
   "erro": "nenhum episódio da série publicado ainda",
@@ -437,11 +455,11 @@
     "seguidor": 2
    },
    "desde": {
-    "youtube": 638,
+    "youtube": 641,
     "instagram": 17
    },
    "agora": {
-    "youtube": 638,
+    "youtube": 641,
     "instagram": 17
    },
    "episodios": {},
