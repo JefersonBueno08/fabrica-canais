@@ -1,5 +1,5 @@
 {
- "tentativas": 1,
+ "tentativas": 2,
  "erro": "render não gerou o vídeo (auto.mjs status 1) :: voz gratis: 45.4s, 13 falas, 617 letras | ERRO: Uncaught Error: cena 3: destaque \"umso\" n￣o est￡ na fala | ",
- "quando": "2026-12-17T06:26:42.920Z"
+ "quando": "2026-12-17T06:26:52.767Z"
 }
