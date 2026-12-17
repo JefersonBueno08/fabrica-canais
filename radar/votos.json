@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-17T06:06:52.801Z",
+ "quando": "2026-12-17T06:30:27.258Z",
  "lendas": {
   "episodio": 4,
   "A": 1,
@@ -74,7 +74,7 @@
     "primeira_fala": "Na minha cidade, a rádio inteira tem um chuveiro dentro.",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 1220,
+    "views_youtube": 1218,
     "curtidas_youtube": 19,
     "curtidas_instagram": 68,
     "comentarios_instagram": 0
@@ -122,7 +122,7 @@
     "primeira_fala": "A Iara canta lindo, mas só debaixo do chuveiro!",
     "assistiu_pct": 61,
     "quando": "2026-12-14",
-    "views_youtube": 1296,
+    "views_youtube": 1293,
     "curtidas_youtube": 20
    },
    {
@@ -154,7 +154,7 @@
     "primeira_fala": "Quem comeu o bolo da Dona Lurdes?!",
     "assistiu_pct": null,
     "quando": "2026-12-16",
-    "views_youtube": 1183,
+    "views_youtube": 1182,
     "curtidas_youtube": 22
    },
    {
@@ -164,7 +164,7 @@
     "primeira_fala": "Na minha cidade, o Lobisomem uiva música de ninar.",
     "assistiu_pct": null,
     "quando": "2026-12-16",
-    "views_youtube": 1171,
+    "views_youtube": 1175,
     "curtidas_youtube": 28
    },
    {
@@ -200,7 +200,7 @@
    "comentarios": 1
   },
   "instagram": {
-   "curtidas": 55,
+   "curtidas": 59,
    "comentarios": 0
   },
   "vencedor": null,
@@ -305,7 +305,7 @@
     "primeira_fala": "A geladeira da padaria pifou, e o Téo quase chorou!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 941,
+    "views_youtube": 945,
     "curtidas_youtube": 6,
     "curtidas_instagram": 69,
     "comentarios_instagram": 0
@@ -319,7 +319,7 @@
     "quando": "2026-12-16",
     "views_youtube": 816,
     "curtidas_youtube": 21,
-    "curtidas_instagram": 55,
+    "curtidas_instagram": 59,
     "comentarios_instagram": 0
    },
    {
@@ -361,7 +361,7 @@
     "primeira_fala": "Na minha cidade, a vó aumentou o pão e lucrou!",
     "assistiu_pct": null,
     "quando": "2026-12-16",
-    "views_youtube": 1033,
+    "views_youtube": 1034,
     "curtidas_youtube": 32
    },
    {
@@ -371,8 +371,8 @@
     "primeira_fala": "A Dona Cida vendeu trinta reais e não tinha um centavo no caixa!",
     "assistiu_pct": null,
     "quando": "2026-12-15",
-    "views_youtube": 954,
-    "curtidas_youtube": 18
+    "views_youtube": 962,
+    "curtidas_youtube": 19
    },
    {
     "titulo": "Cinquenta emprestados viraram noventa",
@@ -396,11 +396,11 @@
     "seguidor": 2
    },
    "desde": {
-    "youtube": 634,
+    "youtube": 632,
     "instagram": 16
    },
    "agora": {
-    "youtube": 634,
+    "youtube": 632,
     "instagram": 16
    },
    "episodios": {},
