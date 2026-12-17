@@ -1,0 +1,379 @@
+{
+ "serie": "padaria",
+ "episodio": 5,
+ "titulo": "O Téo prometeu quinhentos pães e entregou menos",
+ "gancho": "fim_primeiro",
+ "musica": "animada",
+ "placar": [
+  [
+   "DIA",
+   "5/7"
+  ],
+  [
+   "NO CAIXA",
+   "R$ 296",
+   "verde"
+  ],
+  [
+   "DÍVIDA",
+   "R$ 2.000",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Ele prometeu 500 pães e entregou 380. Quanto custou? 🥖",
+  "descricao": "Padaria da Cida, dia 5 de 7. O Téo aceitou uma encomenda gigante sozinho, e a conta chegou. Pagar uma ajuda teria sido mais barato?\nComenta A ou B: o mais votado decide o próximo episódio! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "encomenda",
+   "capacidade",
+   "educação financeira",
+   "empreendedorismo",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "Ele prometeu 500 pães e entregou 380 🥖 Comenta A ou B! Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Ele prometeu quinhentos pães e entregou trezentos e oitenta!",
+   "fundo": "padaria",
+   "destaque": [
+    "quinhentos",
+    "oitenta"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "bravo",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    }
+   ],
+   "grande": {
+    "texto": "380 DE 500",
+    "cor": "vermelho",
+    "quando": "quinhentos"
+   }
+  },
+  {
+   "fala": "Dona Rosa, quinhentos pães por quinhentos reais, às sete!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "quinhentos",
+    "sete"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Téo, o forno só faz cem pães por hora, filho.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "cem",
+    "hora"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "quando": "hora"
+    }
+   ]
+  },
+  {
+   "fala": "Dá tempo, vó! Eu aceito tudo sozinho!",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "tudo",
+    "sozinho"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Ele gastou duzentos e cinquenta em farinha e ovos.",
+   "fundo": "feira",
+   "destaque": [
+    "duzentos",
+    "farinha"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "balcao": true,
+   "conta": {
+    "linhas": [
+     [
+      "Caixa",
+      "296"
+     ],
+     [
+      "Farinha e ovos",
+      "- 250"
+     ]
+    ],
+    "total": "SOBROU R$ 46"
+   },
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 46",
+     "cor": "vermelho",
+     "quando": "farinha"
+    }
+   }
+  },
+  {
+   "fala": "Às três da manhã, o Téo já dormia em pé.",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "três",
+    "dormia"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "quando": "três"
+    }
+   ]
+  },
+  {
+   "fala": "Às sete, só tinham saído trezentos e oitenta pães.",
+   "fundo": "fachada_padaria",
+   "destaque": [
+    "sete",
+    "oitenta"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "380",
+    "cor": "vermelho",
+    "quando": "oitenta"
+   },
+   "cortes": [
+    {
+     "quando": "oitenta",
+     "fundo": "raios:vermelho",
+     "personagens": [
+      {
+       "quem": "teo",
+       "pose": "susto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Cadê os outros cento e vinte? Meu cliente espera!",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "vinte",
+    "espera"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "bravo"
+    }
+   ]
+  },
+  {
+   "fala": "O forno cansou. E eu também.",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "forno",
+    "cansou"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ]
+  },
+  {
+   "fala": "Pago só o que chegou: trezentos e oitenta reais.",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "chegou",
+    "oitenta"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "confiante",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    }
+   ],
+   "carimbo": {
+    "texto": "PAGOU 380",
+    "cor": "verde",
+    "quando": "chegou"
+   },
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 426",
+     "cor": "verde",
+     "quando": "oitenta"
+    }
+   }
+  },
+  {
+   "fala": "Com ajuda de sessenta reais, sobrava cento e noventa!",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "sessenta",
+    "noventa"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "grande": {
+    "texto": "+ R$ 190",
+    "cor": "verde",
+    "quando": "noventa"
+   }
+  },
+  {
+   "fala": "Aceitar tudo sozinho sai mais caro que pagar uma ajuda.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "sozinho",
+    "ajuda"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto"
+    }
+   ]
+  },
+  {
+   "fala": "O restaurante ligou: cem pães por dia, a oitenta centavos.",
+   "fundo": "fachada_padaria",
+   "destaque": [
+    "cem",
+    "oitenta"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "confiante",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "quando": "ligou"
+    }
+   ]
+  },
+  {
+   "fala": "Cem pães garantidos, mas mais baratos. Dessa vez, o Téo entrega?",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "garantidos",
+    "entrega"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "teo",
+  "cor": "verde",
+  "A": {
+   "fala": "vende cem pães por dia pro restaurante.",
+   "carta": [
+    "Vender pro",
+    "restaurante"
+   ],
+   "icone": "saco"
+  },
+  "B": {
+   "fala": "vende só na padaria, a um real.",
+   "carta": [
+    "Vender só",
+    "na padaria"
+   ],
+   "icone": "moeda"
+  }
+ },
+ "avulso": false
+}

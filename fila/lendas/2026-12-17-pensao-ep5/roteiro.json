@@ -1,0 +1,339 @@
+{
+ "serie": "pensao",
+ "episodio": 5,
+ "titulo": "O Saci cantou ao vivo, e o Lobisomem uivou junto",
+ "gancho": "grito",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "5/7"
+  ],
+  [
+   "HÓSPEDES",
+   "3"
+  ],
+  [
+   "PAGANDO",
+   "3",
+   "verde"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "O Saci cantou ao vivo na rádio e o Lobisomem uivou junto 🎙️",
+  "descricao": "A Pensão da Dona Lurdes, dia 5 de 7. O Saci entrou no ar sem voz, e a noite virou um dueto inesperado. Faltam dois dias pra pagar o dono!\nComenta A ou B: o mais votado decide o próximo episódio!\n#desenhoanimado #folclorebrasileiro #saci",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "saci",
+   "lobisomem",
+   "rádio",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "O Saci cantou ao vivo na rádio e o Lobisomem uivou junto 🎙️ Comenta A ou B! #desenhoanimado #folclorebrasileiro #saci"
+ },
+ "cenas": [
+  {
+   "fala": "Saci! Falta um minuto, e cadê a sua voz?!",
+   "quem": "chefe",
+   "fundo": "palco",
+   "destaque": [
+    "minuto",
+    "voz"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "bravo",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "grande": {
+    "texto": "AO VIVO",
+    "cor": "vermelho",
+    "quando": "Saci"
+   }
+  },
+  {
+   "fala": "Vocês votaram: o Saci vai cantar ao vivo na rádio.",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "votaram",
+    "vivo"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto"
+    }
+   ],
+   "carimbo": {
+    "texto": "VOCÊS DECIDIRAM",
+    "cor": "verde",
+    "quando": "votaram"
+   }
+  },
+  {
+   "fala": "Eu só assobio, moço! Cantar é com a Iara!",
+   "quem": "saci",
+   "fundo": "palco",
+   "destaque": [
+    "assobio",
+    "Iara"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha",
+     "lugar": "direita"
+    },
+    {
+     "quem": "iara",
+     "pose": "explica",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "A luz vermelha acendeu: no ar!",
+   "fundo": "palco",
+   "destaque": [
+    "vermelha",
+    "ar"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "texto": "NO AR",
+     "quando": "vermelha"
+    }
+   ]
+  },
+  {
+   "fala": "Boa noite, povo! Eu vou cantar... eu vou... assobiar!",
+   "quem": "saci",
+   "fundo": "palco",
+   "destaque": [
+    "cantar",
+    "assobiar"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "E assobiou a música inteira, sem errar uma nota!",
+   "fundo": "palco",
+   "destaque": [
+    "inteira",
+    "nota"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica"
+    }
+   ]
+  },
+  {
+   "fala": "Quarenta ligações em um minuto! Todo mundo quer ouvir de novo!",
+   "quem": "menina",
+   "fundo": "escritorio",
+   "destaque": [
+    "Quarenta",
+    "ligações"
+   ],
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "40 LIGAÇÕES",
+    "cor": "verde",
+    "quando": "Quarenta"
+   }
+  },
+  {
+   "fala": "Saci, eu pago cento e cinquenta reais por noite!",
+   "quem": "chefe",
+   "fundo": "escritorio",
+   "destaque": [
+    "cento",
+    "noite"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "nota",
+     "texto": "150",
+     "quando": "cento"
+    }
+   ]
+  },
+  {
+   "fala": "Na segunda música, o Lobisomem ouviu o rádio do trabalho.",
+   "fundo": "rua_noite",
+   "destaque": [
+    "segunda",
+    "Lobisomem"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "lua"
+    }
+   ]
+  },
+  {
+   "fala": "Auuuu!",
+   "quem": "lobisomem",
+   "fundo": "rua_noite",
+   "destaque": [
+    "Auuuu"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "uiva"
+    }
+   ],
+   "tranco": {
+    "quando": "Auuuu"
+   }
+  },
+  {
+   "fala": "O uivo entrou na transmissão! Dueto do Saci com o Lobisomem!",
+   "quem": "chefe",
+   "fundo": "palco",
+   "destaque": [
+    "uivo",
+    "dueto"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "Com o cachê, o Saci pagou a diária, e sobrou pro cofre da pensão.",
+   "fundo": "sala",
+   "destaque": [
+    "cachê",
+    "cofre"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Cachê",
+      "+ 150"
+     ],
+     [
+      "Diária",
+      "- 30"
+     ]
+    ],
+    "total": "NO COFRE R$ 120"
+   }
+  },
+  {
+   "fala": "Meus meninos! Mas faltam dois dias, e o dono do prédio vem cobrar tudo!",
+   "quem": "lurdes",
+   "fundo": "pensao",
+   "destaque": [
+    "dois",
+    "cobrar"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso"
+    }
+   ],
+   "grande": {
+    "texto": "FALTAM 2 DIAS",
+    "cor": "vermelho",
+    "quando": "dois"
+   }
+  },
+  {
+   "fala": "Dois dias pra pagar o dono. E o Saci ainda tem voz, ou foi o vento?",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "pagar",
+    "vento"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "lurdes",
+  "A": {
+   "fala": "faz uma festa na pensão pra juntar dinheiro.",
+   "carta": [
+    "Fazer uma",
+    "festa"
+   ],
+   "icone": "musica"
+  },
+  "B": {
+   "fala": "pede mais prazo ao dono do prédio.",
+   "carta": [
+    "Pedir mais",
+    "prazo"
+   ],
+   "icone": "coracao"
+  }
+ },
+ "avulso": false
+}

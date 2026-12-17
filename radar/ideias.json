@@ -114,5 +114,83 @@
     }
    }
   ]
+ },
+ "2026-12-17": {
+  "lendas": [
+   {
+    "titulo": "Na minha cidade, quem espirra três vezes ganha um desejo",
+    "ideia": "O bairro inteiro fica cheirando pimenta pra espirrar. O Lobisomem espirra sem querer e deseja o que ninguém esperava: que a Dona Lurdes descanse um dia.",
+    "por_que": "Regra curiosa e fácil de desenhar; o desejo do final vira emoção.",
+    "base": {
+     "titulo": "Só na minha cidade#humor #comedia",
+     "link": "https://youtu.be/ZdcYgyF9sog",
+     "rede": "youtube",
+     "views": 666019,
+     "vezes_a_media": 289.7
+    }
+   },
+   {
+    "titulo": "Quando o Saci esconde a chave, ninguém sai de casa",
+    "ideia": "A pensão inteira atrasada pro casamento, cada um com a chave de um jeito. A chave estava no bolso da Dona Lurdes o tempo todo.",
+    "por_que": "Contagem regressiva em família que todo mundo já viveu.",
+    "base": {
+     "titulo": "Faltam 5 minutos pro culto e ninguém tá pronto",
+     "link": "https://youtu.be/orvEhRzzuBM",
+     "rede": "youtube",
+     "views": 751740,
+     "vezes_a_media": 370.7
+    }
+   },
+   {
+    "titulo": "Na minha cidade, a lua cheia só sai se você agradecer",
+    "ideia": "Todo mundo agradece de dentro de casa, menos o rabugento da esquina. A lua some, e é um menino que ensina o jeito certo.",
+    "por_que": "Regra com castigo simples e personagem do folclore.",
+    "base": {
+     "titulo": "Na minha cidade, depois do banho, o espelho embaçado deixa você mudar uma coisa no rosto.",
+     "link": "https://youtu.be/I75tpUypG88",
+     "rede": "youtube",
+     "views": 452563,
+     "vezes_a_media": 329
+    }
+   }
+  ],
+  "nico": [
+   {
+    "titulo": "Quanto sobra de um aumento de R$ 40?",
+    "ideia": "O Téo ganha aumento e descobre que a cesta subiu quase igual. A Cida mostra a conta que fecha em R$ 1,44.",
+    "por_que": "Fórmula 'X não significa Y' com número concreto, que o público confere.",
+    "base": {
+     "titulo": "Receber PIX não significa pagar Imposto de Renda!",
+     "link": "https://youtu.be/8_jIAXzRXHE",
+     "rede": "youtube",
+     "views": 274923,
+     "vezes_a_media": 274.9
+    }
+   },
+   {
+    "titulo": "Na minha cidade, o troco esquecido volta atrás do dono",
+    "ideia": "A rua inteira é seguida por moedas. O Téo descobre que o troco que ele esquecia sempre voltava pra casa da avó, que guardava tudo num pote.",
+    "por_que": "Regra impossível ligada a dinheiro e segredo de família.",
+    "base": {
+     "titulo": "Nesta cidade, o dinheiro apodrece em 7 dias",
+     "link": "https://youtu.be/Pwifs-EYE3s",
+     "rede": "youtube",
+     "views": 95424,
+     "vezes_a_media": 69.2
+    }
+   },
+   {
+    "titulo": "A nota de R$ 50 que a Cida não aceitou",
+    "ideia": "Uma cliente paga com nota estranha e a Cida ensina o Téo a conferir. No fim, a nota era de verdade, e o erro era dele.",
+    "por_que": "Pergunta 'qual é a falsa' prende e ensina um cuidado real.",
+    "base": {
+     "titulo": "Qual dessas duas notas de R$ 50 é falsa?",
+     "link": "https://youtu.be/23O_CRZJedI",
+     "rede": "youtube",
+     "views": 56199,
+     "vezes_a_media": 45
+    }
+   }
+  ]
  }
 }

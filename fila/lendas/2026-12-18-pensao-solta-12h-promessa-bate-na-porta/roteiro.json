@@ -1,0 +1,769 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Promessa quebrada bate na porta",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, promessa quebrada bate na sua porta 🚪",
+  "descricao": "Na minha cidade, promessa quebrada bate na sua porta à meia-noite. E a Dona Lurdes guardava a mais antiga.\n#naminhacidade #historiasanimadas #desenhoanimado #folclorebrasileiro #plottwist",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "folclore brasileiro",
+   "promessa",
+   "plot twist"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, promessa quebrada bate na sua porta.",
+   "quem": "lobisomem",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "promessa",
+    "porta"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "normal",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade"
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "cor": "#9aa6c8",
+     "sombra": "#6b78a0",
+     "mudo": true,
+     "em": "lobisomem",
+     "lugar": [
+      10,
+      -590,
+      0.5
+     ],
+     "humor": "triste"
+    },
+    {
+     "tipo": "bicho",
+     "cor": "#9aa6c8",
+     "sombra": "#6b78a0",
+     "mudo": true,
+     "lugar": [
+      1060,
+      0.5
+     ],
+     "humor": "triste"
+    }
+   ]
+  },
+  {
+   "fala": "À meia-noite em ponto, de chinelo: toc, toc, toc.",
+   "quem": "lobisomem",
+   "fundo": "porta",
+   "destaque": [
+    "meia-noite",
+    "chinelo"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.85
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     1.05
+    ],
+    "para": [
+     540,
+     900,
+     1.4
+    ]
+   },
+   "onda": {
+    "texto": "TOC TOC",
+    "lugar": [
+     600,
+     560
+    ],
+    "quando": "toc",
+    "som": "ronco"
+   }
+  },
+  {
+   "fala": "O Saci prometeu uma pizza em um minuto.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "pizza",
+    "minuto"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha",
+     "lugar": [
+      560,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     560,
+     1010,
+     1.5
+    ],
+    "para": [
+     800,
+     1060,
+     1.2
+    ],
+    "quando": "pizza"
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "cor": "#9aa6c8",
+     "sombra": "#6b78a0",
+     "mudo": true,
+     "fila": 10,
+     "passo": 64,
+     "lugar": [
+      860,
+      0.45
+     ],
+     "humor": "bravo",
+     "quando": "pizza"
+    }
+   ]
+  },
+  {
+   "fala": "A Iara prometeu cantar na praça. A promessa dorme na pia.",
+   "quem": "lobisomem",
+   "fundo": "banheiro",
+   "destaque": [
+    "Iara",
+    "pia"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "cor": "#9aa6c8",
+     "sombra": "#6b78a0",
+     "mudo": true,
+     "lugar": [
+      820,
+      0.6
+     ],
+     "humor": "dorme"
+    }
+   ]
+  },
+  {
+   "fala": "O chefe prometeu aumento. Hoje a promessa tem até mesa.",
+   "quem": "lobisomem",
+   "fundo": "escritorio",
+   "destaque": [
+    "chefe",
+    "mesa"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ],
+   "camera": "afasta",
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "cor": "#9aa6c8",
+     "sombra": "#6b78a0",
+     "mudo": true,
+     "lugar": [
+      760,
+      0.9
+     ],
+     "humor": "bravo",
+     "quando": "mesa"
+    }
+   ]
+  },
+  {
+   "fala": "Ela entra, senta no sofá, e come o bolo da casa.",
+   "quem": "lobisomem",
+   "fundo": "sala_noite",
+   "destaque": [
+    "sofá",
+    "bolo"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "cor": "#9aa6c8",
+     "sombra": "#6b78a0",
+     "mudo": true,
+     "lugar": [
+      760,
+      1
+     ],
+     "humor": "bravo"
+    },
+    {
+     "tipo": "doce",
+     "lugar": "centro",
+     "quando": "bolo"
+    }
+   ]
+  },
+  {
+   "fala": "E só vai embora quando você cumpre.",
+   "quem": "lobisomem",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "embora",
+    "cumpre"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1130,
+     1.9
+    ],
+    "para": [
+     540,
+     960,
+     1
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "cor": "#9aa6c8",
+     "sombra": "#6b78a0",
+     "mudo": true,
+     "lugar": [
+      540,
+      1
+     ],
+     "cresce": [
+      0.3,
+      1.9
+     ],
+     "humor": "bravo",
+     "quando": "embora"
+    }
+   ],
+   "tranco": {
+    "quando": "cumpre"
+   }
+  },
+  {
+   "fala": "Só a Dona Lurdes nunca recebeu visita nenhuma.",
+   "quem": "lobisomem",
+   "fundo": "pensao",
+   "destaque": [
+    "Lurdes",
+    "nunca"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima",
+   "carimbo": {
+    "texto": "NINGUÉM BATEU",
+    "cor": "verde",
+    "quando": "nunca"
+   }
+  },
+  {
+   "fala": "Mas, toda noite, ela deixa a luz da cozinha acesa.",
+   "quem": "lobisomem",
+   "fundo": "sala_noite",
+   "destaque": [
+    "noite",
+    "luz"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto",
+    "quando": "luz"
+   }
+  },
+  {
+   "fala": "Dona Lurdes, por que a luz fica acesa?",
+   "quem": "lobisomem",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "luz",
+    "acesa"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "É... é pro chá esquentar, meu filho!",
+   "quem": "lurdes",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "chá",
+    "esquentar"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso"
+    }
+   ],
+   "pausa": 0.5,
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Aí, eu desci a escada sem fazer um barulho.",
+   "quem": "lobisomem",
+   "fundo": "sala_noite",
+   "destaque": [
+    "desci",
+    "barulho"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": [
+      250,
+      0.85
+     ],
+     "olha": "direita"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     1.05
+    ],
+    "para": [
+     540,
+     900,
+     1.4
+    ]
+   },
+   "lanterna": {
+    "de": [
+     160,
+     700
+    ],
+    "para": [
+     640,
+     860
+    ]
+   }
+  },
+  {
+   "fala": "E lá estava a promessa mais antiga, tomando chá.",
+   "quem": "lobisomem",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "antiga",
+    "chá"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": [
+      130,
+      0.42
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "vergonha",
+     "lugar": [
+      880,
+      0.5
+     ]
+    }
+   ],
+   "pausa": 0.6,
+   "camera": {
+    "de": [
+     540,
+     820,
+     1.9
+    ],
+    "para": [
+     540,
+     900,
+     0.95
+    ],
+    "quando": "antiga"
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "cor": "#9aa6c8",
+     "sombra": "#6b78a0",
+     "mudo": true,
+     "lugar": [
+      540,
+      2.2
+     ],
+     "humor": "triste",
+     "quando": "antiga"
+    }
+   ],
+   "tranco": {
+    "quando": "antiga"
+   }
+  },
+  {
+   "fala": "Vinte anos. Eu prometi ligar pra minha irmã.",
+   "quem": "lurdes",
+   "fundo": "cozinha",
+   "destaque": [
+    "Vinte",
+    "irmã"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "pausa": 0.4,
+   "camera": "rosto",
+   "lembranca": true,
+   "objetos": [
+    {
+     "tipo": "celular",
+     "quando": "ligar"
+    }
+   ]
+  },
+  {
+   "fala": "Brigamos por causa de um bolo, e eu nunca liguei.",
+   "quem": "lurdes",
+   "fundo": "cozinha",
+   "destaque": [
+    "bolo",
+    "nunca"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "camera": "aproxima",
+   "lembranca": true
+  },
+  {
+   "fala": "Então, eu fiz a única coisa que faltava: entreguei o telefone.",
+   "quem": "lobisomem",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "única",
+    "telefone"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "confiante",
+     "lugar": "esquerda",
+     "segura": "celular"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio",
+    "quando": "entreguei"
+   }
+  },
+  {
+   "fala": "Ela respirou fundo e discou. Chamou duas vezes.",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "discou",
+    "duas"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "aproxima",
+   "onda": {
+    "texto": "TRIM!",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "duas",
+    "som": "plim"
+   }
+  },
+  {
+   "fala": "Alô? Irmã? Sou eu. Desculpa a demora.",
+   "quem": "lurdes",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "Irmã",
+    "Desculpa"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Do outro lado, um choro baixinho, e: vem pra cá.",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "choro",
+    "vem"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "coracao"
+    }
+   ]
+  },
+  {
+   "fala": "A promessa foi encolhendo, até caber na mão dela.",
+   "fundo": "cozinha",
+   "destaque": [
+    "encolhendo",
+    "mão"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": [
+      300,
+      0.7
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     0.86
+    ],
+    "para": [
+     540,
+     1060,
+     1.25
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "cor": "#9aa6c8",
+     "sombra": "#6b78a0",
+     "mudo": true,
+     "lugar": [
+      760,
+      1
+     ],
+     "cresce": [
+      2.2,
+      0.35
+     ],
+     "humor": "dorme",
+     "quando": "encolhendo"
+    }
+   ],
+   "som": {
+    "tipo": "plim",
+    "quando": "encolhendo"
+   }
+  },
+  {
+   "fala": "Promessa cumprida vira abraço. Quebrada, vira visita.",
+   "quem": "lobisomem",
+   "fundo": "pensao",
+   "destaque": [
+    "abraço",
+    "visita"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E a sua promessa, já bateu na sua porta?",
+   "quem": "lobisomem",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "promessa",
+    "porta"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "olha": "frente"
+    },
+    {
+     "quem": "saci",
+     "pose": "normal",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": "rosto",
+    "quando": "porta"
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "cor": "#9aa6c8",
+     "sombra": "#6b78a0",
+     "mudo": true,
+     "em": "lobisomem",
+     "lugar": [
+      10,
+      -590,
+      0.5
+     ],
+     "humor": "triste"
+    },
+    {
+     "tipo": "bicho",
+     "cor": "#9aa6c8",
+     "sombra": "#6b78a0",
+     "mudo": true,
+     "lugar": [
+      1060,
+      0.5
+     ],
+     "humor": "triste"
+    }
+   ]
+  }
+ ]
+}

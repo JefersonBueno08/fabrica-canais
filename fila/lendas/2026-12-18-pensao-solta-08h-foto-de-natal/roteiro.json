@@ -1,0 +1,276 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "inspirado": "orvEhRzzuBM",
+ "titulo": "Cinco minutos pra foto de Natal na pensão",
+ "gancho": "numero",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Faltam 5 minutos pra foto de Natal e ninguém tá pronto 📸",
+  "descricao": "A Dona Lurdes tem cinco minutos pra tirar a foto de Natal, e cada hóspede tem uma desculpa. Qual foi a foto mais bagunçada da sua família?\n#desenhoanimado #folclorebrasileiro #natal",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "natal",
+   "saci",
+   "iara",
+   "lobisomem",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "Faltam 5 minutos pra foto de Natal e ninguém tá pronto 📸 #desenhoanimado #folclorebrasileiro #natal"
+ },
+ "cenas": [
+  {
+   "fala": "Cinco minutos pra foto de Natal, e ninguém está pronto!",
+   "quem": "lurdes",
+   "fundo": "sala",
+   "destaque": [
+    "Cinco",
+    "pronto"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso"
+    }
+   ],
+   "grande": {
+    "texto": "5 MINUTOS",
+    "cor": "vermelho",
+    "quando": "Cinco"
+   }
+  },
+  {
+   "fala": "Saci! Cadê o seu sapato?",
+   "quem": "lurdes",
+   "fundo": "sala",
+   "destaque": [
+    "Saci",
+    "sapato"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "aponta",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Preciso de um só, dona, e o vento levou!",
+   "quem": "saci",
+   "fundo": "sala",
+   "destaque": [
+    "um só",
+    "vento"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Ele achou o sapato dentro da geladeira.",
+   "fundo": "cozinha",
+   "destaque": [
+    "sapato",
+    "geladeira"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "caixa",
+     "texto": "SAPATO",
+     "quando": "sapato"
+    }
+   ]
+  },
+  {
+   "fala": "Iara! Falta um minuto!",
+   "quem": "lurdes",
+   "fundo": "sala",
+   "destaque": [
+    "Iara",
+    "minuto"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "bravo"
+    }
+   ]
+  },
+  {
+   "fala": "Já vou, dona! O cabelo só seca debaixo d'água!",
+   "quem": "iara",
+   "fundo": "banheiro",
+   "destaque": [
+    "cabelo",
+    "água"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "O Lobisomem passou o pente, e o pente quebrou.",
+   "fundo": "sala",
+   "destaque": [
+    "pente",
+    "quebrou"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha"
+    }
+   ]
+  },
+  {
+   "fala": "Dona Lurdes, o pente desistiu de mim.",
+   "quem": "lobisomem",
+   "fundo": "sala",
+   "destaque": [
+    "pente",
+    "desistiu"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste"
+    }
+   ]
+  },
+  {
+   "fala": "Todo mundo junto! Sorrindo! Três, dois, um...",
+   "quem": "lurdes",
+   "fundo": "sala",
+   "destaque": [
+    "Sorrindo",
+    "um"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": "centro"
+    },
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "Sorrindo",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "lurdes",
+       "pose": "comemora"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Clique! Saiu o Saci com o sapato na cabeça, a Iara molhada e o Lobisomem de juba em pé.",
+   "fundo": "pensao",
+   "destaque": [
+    "Clique",
+    "sapato"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "tranco": {
+    "quando": "Clique"
+   }
+  },
+  {
+   "fala": "E a Dona Lurdes, no meio, chorando de rir.",
+   "fundo": "pensao",
+   "destaque": [
+    "chorando",
+    "rir"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao"
+    }
+   ]
+  },
+  {
+   "fala": "É a foto mais bagunçada e a mais linda que eu já vi.",
+   "quem": "lurdes",
+   "fundo": "pensao",
+   "destaque": [
+    "bagunçada",
+    "linda"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "Faltavam cinco minutos, e a família estava inteira. Na sua casa, quem demora mais?",
+   "fundo": "raios:rosa",
+   "destaque": [
+    "cinco",
+    "demora"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

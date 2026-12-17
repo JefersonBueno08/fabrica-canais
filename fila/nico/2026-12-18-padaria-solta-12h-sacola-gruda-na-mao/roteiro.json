@@ -1,0 +1,868 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Toda compra por impulso gruda na mão",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, toda compra por impulso gruda na mão 🛍️",
+  "descricao": "Na minha cidade, toda compra por impulso gruda na mão. E a minha vó tinha um segredo escondido no caderno.\nValores ilustrativos, não é recomendação de investimento.\n#naminhacidade #historiasanimadas #desenhoanimado #dinheiro #plottwist",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "dinheiro",
+   "compra por impulso",
+   "educação financeira",
+   "plot twist"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, toda compra por impulso gruda na mão.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "compra",
+    "gruda"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "normal",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade"
+   },
+   "objetos": [
+    {
+     "tipo": "saco",
+     "em": "teo",
+     "lugar": [
+      162,
+      -150,
+      0.4
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "saco",
+     "em": "freguesa",
+     "lugar": [
+      162,
+      -150,
+      0.4
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "saco",
+     "em": "cliente",
+     "lugar": [
+      162,
+      -150,
+      0.4
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "E só solta quando você usa ou devolve.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "solta",
+    "devolve"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha",
+     "lugar": [
+      400,
+      0.6
+     ],
+     "anda": 110
+    }
+   ],
+   "camera": {
+    "de": [
+     330,
+     1060,
+     1.35
+    ],
+    "para": [
+     660,
+     1060,
+     1.35
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "saco",
+     "em": "teo",
+     "lugar": [
+      162,
+      -150,
+      0.4
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "O Beto levou dois aspiradores, um em cada mão.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "aspiradores",
+    "mão"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      740,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     760,
+     1010,
+     1.5
+    ],
+    "para": [
+     860,
+     1060,
+     1.6
+    ],
+    "quando": "aspiradores"
+   },
+   "objetos": [
+    {
+     "tipo": "caixa",
+     "em": "cliente",
+     "lugar": [
+      162,
+      -150,
+      0.4
+     ],
+     "texto": "ASPIRADOR",
+     "mudo": true
+    },
+    {
+     "tipo": "caixa",
+     "em": "cliente",
+     "lugar": [
+      -162,
+      -150,
+      0.4
+     ],
+     "texto": "ASPIRADOR",
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "A Rosa comprou doze vasos, e eles andam atrás dela!",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "doze",
+    "vasos"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso",
+     "lugar": [
+      -250,
+      0.58
+     ],
+     "anda": 40
+    }
+   ],
+   "camera": {
+    "de": [
+     -250,
+     1060,
+     1.5
+    ],
+    "para": [
+     -590,
+     1010,
+     0.92
+    ],
+    "quando": "doze"
+   },
+   "objetos": [
+    {
+     "tipo": "saco",
+     "fila": 12,
+     "passo": 64,
+     "lugar": [
+      -400,
+      0.36
+     ],
+     "anda": 40,
+     "quando": "doze"
+    }
+   ]
+  },
+  {
+   "fala": "O gerente comprou uma lancha e anda com ela na mão.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "lancha",
+    "mão"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante",
+     "lugar": [
+      1180,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.9
+    ],
+    "para": [
+     1400,
+     1010,
+     0.98
+    ],
+    "quando": "lancha"
+   },
+   "objetos": [
+    {
+     "tipo": "caixa",
+     "lugar": [
+      1570,
+      1.25
+     ],
+     "texto": "LANCHA",
+     "mudo": true,
+     "quando": "lancha"
+    }
+   ],
+   "tranco": {
+    "quando": "lancha"
+   }
+  },
+  {
+   "fala": "E a sacola pesa um pouco mais a cada hora.",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "pesa",
+    "hora"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1130,
+     1.9
+    ],
+    "para": [
+     540,
+     960,
+     1
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "saco",
+     "lugar": [
+      540,
+      1
+     ],
+     "cresce": [
+      0.3,
+      1.9
+     ],
+     "quando": "pesa"
+    }
+   ]
+  },
+  {
+   "fala": "Só a minha vó nunca andou com sacola na mão.",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "vó",
+    "nunca"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima",
+   "carimbo": {
+    "texto": "MÃO LIVRE",
+    "cor": "verde",
+    "quando": "nunca"
+   }
+  },
+  {
+   "fala": "A minha? Um jogo de trezentos reais. Comprei ontem.",
+   "quem": "teo",
+   "fundo": "sala",
+   "destaque": [
+    "jogo",
+    "trezentos"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "saco",
+     "em": "teo",
+     "lugar": [
+      162,
+      -150,
+      0.4
+     ],
+     "texto": "R$ 300",
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Mas, toda noite, eu ouvia a vó mexendo na cozinha.",
+   "quem": "teo",
+   "fundo": "sala_noite",
+   "destaque": [
+    "noite",
+    "cozinha"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto",
+    "quando": "noite"
+   }
+  },
+  {
+   "fala": "Vó, o que a senhora está fazendo?",
+   "quem": "teo",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "senhora",
+    "fazendo"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Nada, meu filho! Só anotando uma coisa.",
+   "quem": "cida",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "Nada",
+    "anotando"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "nervoso"
+    }
+   ],
+   "pausa": 0.5,
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Quando ela dormiu, eu peguei a lanterna.",
+   "quem": "teo",
+   "fundo": "cozinha_apagada",
+   "destaque": [
+    "dormiu",
+    "lanterna"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      250,
+      0.85
+     ],
+     "olha": "direita"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     1.05
+    ],
+    "para": [
+     540,
+     900,
+     1.4
+    ]
+   },
+   "lanterna": {
+    "de": [
+     160,
+     700
+    ],
+    "para": [
+     640,
+     860
+    ]
+   }
+  },
+  {
+   "fala": "E lá estava ele: um caderno velho, cheio de páginas.",
+   "quem": "teo",
+   "fundo": "cozinha_apagada",
+   "destaque": [
+    "caderno",
+    "páginas"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      130,
+      0.42
+     ]
+    }
+   ],
+   "pausa": 0.6,
+   "camera": {
+    "de": [
+     540,
+     820,
+     1.9
+    ],
+    "para": [
+     540,
+     900,
+     0.95
+    ],
+    "quando": "caderno"
+   },
+   "lanterna": {
+    "de": [
+     300,
+     760
+    ],
+    "para": [
+     400,
+     1080
+    ],
+    "acende": "caderno"
+   },
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": [
+      540,
+      1
+     ],
+     "texto": "CADERNO",
+     "quando": "caderno"
+    }
+   ],
+   "tranco": {
+    "quando": "caderno"
+   }
+  },
+  {
+   "fala": "Cada página: algo que ela quis comprar. Tudo riscado.",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "página",
+    "riscado"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "carta",
+     "texto": "TV · 12/03",
+     "quando": "página"
+    }
+   ]
+  },
+  {
+   "fala": "Trinta e sete páginas. Mil e duzentos reais guardados.",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "páginas",
+    "guardados"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto",
+   "grande": {
+    "texto": "R$ 1.200",
+    "cor": "verde",
+    "quando": "Mil"
+   }
+  },
+  {
+   "fala": "Quando eu quero muito, escrevo e espero um dia.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "escrevo",
+    "espero"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Aí, eu escrevi no caderno: jogo, trezentos reais.",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "escrevi",
+    "jogo"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "carta",
+     "texto": "JOGO R$ 300",
+     "quando": "jogo"
+    }
+   ]
+  },
+  {
+   "fala": "A sacola soltou da minha mão, e eu devolvi o jogo.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "soltou",
+    "devolvi"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": [
+      300,
+      0.6
+     ],
+     "anda": 60
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1010,
+     1.5
+    ],
+    "para": [
+     540,
+     1010,
+     0.9
+    ],
+    "quando": "soltou"
+   },
+   "objetos": [
+    {
+     "tipo": "nota",
+     "lugar": [
+      760,
+      0.5,
+      560
+     ],
+     "quando": "devolvi"
+    }
+   ]
+  },
+  {
+   "fala": "A rua inteira viu, e foi devolvendo, uma por uma.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "rua",
+    "devolvendo"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      860,
+      0.56
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "explica",
+     "lugar": [
+      1070,
+      0.56
+     ]
+    },
+    {
+     "quem": "cida",
+     "pose": "comemora",
+     "lugar": [
+      130,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1000,
+     1010,
+     1.7
+    ],
+    "para": [
+     640,
+     960,
+     1
+    ],
+    "quando": "devolvendo"
+   },
+   "objetos": [
+    {
+     "tipo": "saco",
+     "lugar": [
+      760,
+      0.5,
+      560
+     ],
+     "anda": -40,
+     "quando": "devolvendo"
+    }
+   ]
+  },
+  {
+   "fala": "Até o gerente devolveu a lancha, bem devagar.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "gerente",
+    "lancha"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "vergonha",
+     "lugar": [
+      1120,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.9
+    ],
+    "para": [
+     1420,
+     940,
+     0.82
+    ],
+    "quando": "devolveu"
+   },
+   "objetos": [
+    {
+     "tipo": "caixa",
+     "lugar": [
+      1600,
+      1.25
+     ],
+     "texto": "LANCHA",
+     "anda": 60,
+     "mudo": true
+    }
+   ],
+   "tranco": {
+    "quando": "lancha"
+   }
+  },
+  {
+   "fala": "Se amanhã você ainda quiser, é compra. Se não, era impulso.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "amanhã",
+    "impulso"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E na sua mão, o que está grudado?",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "sua",
+    "grudado"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "olha": "frente"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "normal",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": "rosto",
+    "quando": "mão"
+   },
+   "objetos": [
+    {
+     "tipo": "saco",
+     "em": "teo",
+     "lugar": [
+      162,
+      -150,
+      0.4
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "saco",
+     "em": "freguesa",
+     "lugar": [
+      162,
+      -150,
+      0.4
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "saco",
+     "em": "cliente",
+     "lugar": [
+      162,
+      -150,
+      0.4
+     ],
+     "mudo": true
+    }
+   ]
+  }
+ ]
+}

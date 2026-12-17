@@ -1,0 +1,222 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "inspirado": "8_jIAXzRXHE",
+ "titulo": "Aumento de quarenta reais não é dinheiro novo",
+ "gancho": "numero",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Aumento de R$ 40 e o Téo comprou MENOS. Por quê? 💸",
+  "descricao": "Aumento de salário não significa que você ganhou mais: tudo depende da inflação. Entenda a conta da padaria.\nFonte: Banco Central, IPCA em 12 meses, 11/2026. Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "inflação",
+   "aumento de salário",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "Aumento de R$ 40 e o Téo comprou MENOS 💸 Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Aumento de quarenta reais, e o Téo comprou menos!",
+   "fundo": "padaria",
+   "destaque": [
+    "quarenta",
+    "menos"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "+ R$ 40",
+    "cor": "verde",
+    "quando": "quarenta"
+   }
+  },
+  {
+   "fala": "Téo, seu salário subiu de oitocentos pra oitocentos e quarenta.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "subiu",
+    "quarenta"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Vó, eu tô rico! Hoje eu compro de tudo!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "rico",
+    "tudo"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "No mercado, a cesta de oitocentos já custava oitocentos e trinta e nove.",
+   "fundo": "feira",
+   "destaque": [
+    "cesta",
+    "trinta"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "balcao": true,
+   "grande": {
+    "texto": "R$ 839",
+    "cor": "vermelho",
+    "quando": "trinta"
+   }
+  },
+  {
+   "fala": "Subiu tudo! Cadê o meu aumento?!",
+   "quem": "teo",
+   "fundo": "feira",
+   "destaque": [
+    "Subiu",
+    "aumento"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "tranco": {
+    "quando": "Subiu"
+   }
+  },
+  {
+   "fala": "Em doze meses, os preços subiram quase cinco por cento.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "preços",
+    "cinco"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "texto": "4,82%",
+     "quando": "preços"
+    }
+   ]
+  },
+  {
+   "fala": "Dos quarenta, quase tudo foi só pra pagar mais caro.",
+   "fundo": "padaria",
+   "destaque": [
+    "quase",
+    "caro"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Aumento",
+      "+ 40,00"
+     ],
+     [
+      "Preços subiram",
+      "- 38,56"
+     ]
+    ],
+    "total": "SOBROU R$ 1,44"
+   }
+  },
+  {
+   "fala": "Então aumento não é dinheiro novo?",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "aumento",
+    "novo"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ]
+  },
+  {
+   "fala": "Só é dinheiro novo se for maior que a inflação.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "maior",
+    "inflação"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto"
+    }
+   ]
+  },
+  {
+   "fala": "Quarenta reais pareciam muito. E o seu aumento, ganhou da inflação?",
+   "fundo": "raios:azul",
+   "destaque": [
+    "Quarenta",
+    "ganhou"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}
