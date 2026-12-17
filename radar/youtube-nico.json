@@ -1,5 +1,53 @@
 [
  {
+  "id": "GhJOtE3U7RM",
+  "titulo": "Na minha cidade, toda moeda guardada acende uma luz ✨",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-17T15:00:22Z",
+  "duracao": "PT1M11S"
+ },
+ {
+  "id": "scQYx-uFbnM",
+  "titulo": "Padaria da Cida: os 5 primeiros dias de uma vez 🥖",
+  "privacidade": "private",
+  "publishAt": "2026-12-18T23:00:00Z",
+  "enviado": "2026-12-17T13:03:00Z",
+  "duracao": "PT4M17S"
+ },
+ {
+  "id": "wXpcFj2BY20",
+  "titulo": "Ele comprou 25 QUILOS de farinha. Foi burrice? 🌾",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-17T11:00:00Z",
+  "duracao": "PT48S"
+ },
+ {
+  "id": "JHTojHssefc",
+  "titulo": "Na minha cidade, toda compra por impulso gruda na mão 🛍️",
+  "privacidade": "private",
+  "publishAt": "2026-12-18T15:00:00Z",
+  "enviado": "2026-12-17T06:38:28Z",
+  "duracao": "PT1M10S"
+ },
+ {
+  "id": "30baWwVZ1nU",
+  "titulo": "Aumento de R$ 40 e o Téo comprou MENOS. Por quê? 💸",
+  "privacidade": "private",
+  "publishAt": "2026-12-18T11:00:00Z",
+  "enviado": "2026-12-17T06:35:03Z",
+  "duracao": "PT37S"
+ },
+ {
+  "id": "H7qfR_VLh-g",
+  "titulo": "Ele prometeu 500 pães e entregou 380. Quanto custou? 🥖",
+  "privacidade": "private",
+  "publishAt": "2026-12-17T21:00:00Z",
+  "enviado": "2026-12-17T06:33:21Z",
+  "duracao": "PT57S"
+ },
+ {
   "id": "aF-tB-hQHuY",
   "titulo": "Padaria da Cida: os 3 primeiros dias de uma vez 🥖",
   "privacidade": "public",
@@ -40,14 +88,6 @@
   "duracao": "PT45S"
  },
  {
-  "id": "GhJOtE3U7RM",
-  "titulo": "Na minha cidade, toda moeda guardada acende uma luz ✨",
-  "privacidade": "private",
-  "publishAt": "2026-12-17T15:00:00Z",
-  "enviado": "2026-12-16T06:32:33Z",
-  "duracao": "PT1M11S"
- },
- {
   "id": "h5kAnOXVOZA",
   "titulo": "Ele pegou R$ 50 emprestado e acabou devendo R$ 90 😱",
   "privacidade": "public",
@@ -78,14 +118,6 @@
   "publishAt": null,
   "enviado": "2026-12-15T11:00:17Z",
   "duracao": "PT44S"
- },
- {
-  "id": "wXpcFj2BY20",
-  "titulo": "Ele comprou 25 QUILOS de farinha. Foi burrice? 🌾",
-  "privacidade": "private",
-  "publishAt": "2026-12-17T11:00:00Z",
-  "enviado": "2026-12-15T06:23:51Z",
-  "duracao": "PT48S"
  },
  {
   "id": "DDaxLuz5hrU",
@@ -286,37 +318,5 @@
   "publishAt": null,
   "enviado": "2026-12-10T11:00:15Z",
   "duracao": "PT33S"
- },
- {
-  "id": "x1B9RQb--Hw",
-  "titulo": "Você acorda com R$ 1 MILHÃO, mas perde 10% por dia 😱 #shorts",
-  "privacidade": "public",
-  "publishAt": null,
-  "enviado": "2026-12-09T15:30:02Z",
-  "duracao": "PT42S"
- },
- {
-  "id": "llwFEkn8ovM",
-  "titulo": "Meu rival me desafiou a GASTAR o salário em 1 dia 😅 #shorts",
-  "privacidade": "private",
-  "publishAt": null,
-  "enviado": "2026-12-09T13:08:45Z",
-  "duracao": "PT38S"
- },
- {
-  "id": "R3PUUr-XTRw",
-  "titulo": "E se você carregasse uma DÍVIDA SECRETA por 10 anos? 😨 #shorts",
-  "privacidade": "private",
-  "publishAt": null,
-  "enviado": "2026-12-09T13:01:15Z",
-  "duracao": "PT41S"
- },
- {
-  "id": "IoVFaK61QE0",
-  "titulo": "Seu saldo é o seu TEMPO de vida: zerou, acabou ⏳ #shorts",
-  "privacidade": "public",
-  "publishAt": null,
-  "enviado": "2026-12-09T12:30:29Z",
-  "duracao": "PT36S"
  }
 ]
