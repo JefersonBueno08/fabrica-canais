@@ -1,0 +1,300 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "segredo",
+ "titulo": "Os envelopes secretos da Dona Cida",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Ninguém sabe o que tem nos envelopes da vó 💌",
+  "descricao": "Todo sábado, a Dona Cida abre quatro envelopes. O Téo achou que era segredo, e era uma aula de dinheiro.\nValores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "envelopes",
+   "orçamento",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "Ninguém sabe o que tem nos envelopes da vó 💌 Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Ninguém sabe o que tem nos envelopes da vó!",
+   "quem": "teo",
+   "destaque": [
+    "Ninguém",
+    "envelopes"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "envelopes",
+     "fundo": "raios:roxo",
+     "personagens": [
+      {
+       "quem": "teo",
+       "pose": "pensa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "carta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Todo sábado, ela separa o dinheiro da semana em quatro envelopes.",
+   "destaque": [
+    "sábado",
+    "quatro"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "pensa"
+    }
+   ],
+   "balcao": true,
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": "alto_esquerda",
+     "texto": "LUZ",
+     "quando": "quatro"
+    },
+    {
+     "tipo": "carta",
+     "lugar": "alto_direita",
+     "texto": "GÁS",
+     "quando": "envelopes"
+    }
+   ]
+  },
+  {
+   "fala": "Vó, a senhora esconde dinheiro de mim?",
+   "quem": "teo",
+   "destaque": [
+    "esconde"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Escondo nada, meu filho. Senta aqui que eu mostro.",
+   "quem": "cida",
+   "destaque": [
+    "Senta"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Trezentos reais da semana: cento e cinquenta pra farinha.",
+   "destaque": [
+    "Trezentos",
+    "farinha"
+   ],
+   "fundo": "raios:azul",
+   "conta": {
+    "linhas": [
+     [
+      "Farinha",
+      "- 150"
+     ],
+     [
+      "Luz",
+      "- 60"
+     ],
+     [
+      "Gás",
+      "- 50"
+     ],
+     [
+      "Folga",
+      "- 40"
+     ]
+    ],
+    "total": "SOBRAM R$ 0"
+   }
+  },
+  {
+   "fala": "Sessenta pra luz, cinquenta pro gás, e quarenta pra folga.",
+   "quem": "cida",
+   "destaque": [
+    "Sessenta",
+    "folga"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Folga? Esse envelope é meu, vó?",
+   "quem": "teo",
+   "destaque": [
+    "Folga"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "É de quem trabalhou a semana inteira. E pode gastar tudo.",
+   "quem": "cida",
+   "destaque": [
+    "trabalhou",
+    "tudo"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "O Téo comprou sorvete pra todas as crianças da rua.",
+   "destaque": [
+    "sorvete",
+    "crianças"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "menino",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "doce",
+     "lugar": "alto",
+     "quando": "sorvete"
+    }
+   ]
+  },
+  {
+   "fala": "Quando a conta de luz chegou, o envelope da luz já estava cheio.",
+   "destaque": [
+    "luz",
+    "cheio"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": "alto",
+     "texto": "LUZ",
+     "quando": "cheio"
+    }
+   ]
+  },
+  {
+   "fala": "Eu só gastei o que tinha destino, e o resto foi com alegria.",
+   "quem": "cida",
+   "destaque": [
+    "destino",
+    "alegria"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Dá um destino pra cada real antes de gastar.",
+   "destaque": [
+    "destino",
+    "real"
+   ],
+   "fundo": "raios:amarelo",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "grande": {
+    "texto": "UM DESTINO PRA CADA REAL",
+    "cor": "verde",
+    "quando": "destino"
+   }
+  },
+  {
+   "fala": "E você, tem um envelope só pra se divertir?",
+   "destaque": [
+    "envelope",
+    "divertir"
+   ],
+   "fundo": "raios:laranja",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

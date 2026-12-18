@@ -1,0 +1,645 @@
+{
+ "serie": "leo",
+ "modelo": "cidade",
+ "episodio": 2,
+ "instagram": true,
+ "gancho": "numero",
+ "titulo": "O Novo Léo: dia 2",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "2/30"
+  ],
+  [
+   "COFRE",
+   "R$ 125,50",
+   "verde"
+  ],
+  [
+   "BAILE EM",
+   "29 dias"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Vocês juntaram R$ 125,50 e o Léo tomou banho. Mas olha o cabelo 🛁🐥",
+  "descricao": "O Léo tomou o banho mais caro da cidade, e a Clara notou. Mas tinha um pintinho no cabelo dele! Corta ou penteia? Comenta A ou B.\nO dinheiro do Léo é de mentirinha e só existe no desenho.\n#desenhoanimado #novelaanimada #historiasanimadas",
+  "tags": [
+   "desenho animado",
+   "novela animada",
+   "história animada",
+   "o novo léo",
+   "vocês decidem",
+   "comédia"
+  ]
+ },
+ "votacao": {
+  "quem": "leo",
+  "A": {
+   "fala": "corta o cabelo no barbeiro.",
+   "carta": [
+    "Cortar o",
+    "cabelo"
+   ],
+   "icone": "moeda"
+  },
+  "B": {
+   "fala": "desembaraça com um pente emprestado.",
+   "carta": [
+    "Pente",
+    "emprestado"
+   ],
+   "icone": "ideia"
+  }
+ },
+ "cofre": {
+  "total_contado": 125.5,
+  "entrou": 125.5,
+  "gastou": 100,
+  "sobrou": 25.5
+ },
+ "leo": {
+  "sujo": false,
+  "cabelo": "ninho",
+  "roupa": "trapo",
+  "mosca": false
+ },
+ "cenas": [
+  {
+   "fala": "Cento e vinte reais: finalmente, o Léo vai se lavar!",
+   "destaque": [
+    "Cento",
+    "lavar"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "visual": {
+      "sujo": true,
+      "mosca": true
+     }
+    }
+   ],
+   "camera": "rosto",
+   "cortes": [
+    {
+     "quando": "lavar",
+     "personagens": [
+      {
+       "quem": "leo",
+       "pose": "susto",
+       "lugar": [
+        540,
+        0.6
+       ],
+       "visual": {
+        "sujo": true,
+        "mosca": true
+       }
+      }
+     ],
+     "camera": "rosto",
+     "tranco": true
+    }
+   ]
+  },
+  {
+   "fala": "Vocês juntaram cento e vinte e cinco reais e meio!",
+   "destaque": [
+    "Vocês",
+    "meio"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "visual": {
+      "sujo": true,
+      "mosca": true
+     }
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio",
+    "quando": "juntaram"
+   },
+   "grande": {
+    "texto": "R$ 125,50",
+    "cor": "verde",
+    "quando": "cinco"
+   }
+  },
+  {
+   "fala": "Léo, com isso dá pra comprar um banho inteiro!",
+   "quem": "saci",
+   "destaque": [
+    "banho",
+    "inteiro"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": [
+      300,
+      0.6
+     ],
+     "visual": {
+      "sujo": true,
+      "mosca": true
+     }
+    },
+    {
+     "quem": "saci",
+     "pose": "confiante",
+     "lugar": [
+      780,
+      0.56
+     ],
+     "olha": "esquerda"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "para": [
+     540,
+     960,
+     1.25
+    ]
+   }
+  },
+  {
+   "fala": "Vou no salão da Dona Nena. Banho de espuma: cem reais.",
+   "quem": "leo",
+   "destaque": [
+    "salão",
+    "cem"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "visual": {
+      "sujo": true,
+      "mosca": true
+     }
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "nota",
+     "lugar": [
+      800,
+      0.5,
+      560
+     ],
+     "texto": "100",
+     "quando": "cem"
+    }
+   ]
+  },
+  {
+   "fala": "A lama saiu só no terceiro banho.",
+   "destaque": [
+    "lama",
+    "terceiro"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 25,50",
+     "cor": "amarelo",
+     "quando": "lama"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "sabonete",
+     "lugar": "alto_direita",
+     "quando": "lama"
+    }
+   ]
+  },
+  {
+   "fala": "Meu Deus, esse tanque nunca esteve tão sujo!",
+   "quem": "freguesa",
+   "destaque": [
+    "tanque",
+    "sujo"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.58
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "sujo"
+   }
+  },
+  {
+   "fala": "A mosca esperou na porta, de luto.",
+   "destaque": [
+    "mosca",
+    "luto"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": [
+      1130,
+      0.6
+     ],
+     "olha": "esquerda"
+    }
+   ],
+   "camera": {
+    "de": [
+     1130,
+     1010,
+     1.4
+    ],
+    "para": [
+     1130,
+     1010,
+     0.9
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": [
+      380,
+      0.4,
+      560
+     ],
+     "quando": "mosca",
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Moço, viu o Léo? Ele fede, e você é cheiroso.",
+   "quem": "saci",
+   "destaque": [
+    "Léo",
+    "cheiroso"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "normal",
+     "lugar": [
+      300,
+      0.56
+     ],
+     "olha": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": [
+      780,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto",
+    "quando": "cheiroso"
+   }
+  },
+  {
+   "fala": "Sou eu, Saci! Eu tomei banho!",
+   "quem": "leo",
+   "destaque": [
+    "banho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Então por que tem um pintinho na sua cabeça?",
+   "quem": "saci",
+   "destaque": [
+    "pintinho",
+    "cabeça"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "aponta",
+     "lugar": [
+      300,
+      0.56
+     ],
+     "olha": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": [
+      780,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": [
+     780,
+     1010,
+     1.5
+    ],
+    "quando": "pintinho"
+   },
+   "tranco": {
+    "quando": "pintinho"
+   },
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "em": "leo",
+     "lugar": [
+      10,
+      -590,
+      0.62
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Sem lama, o ninho do cabelo apareceu.",
+   "destaque": [
+    "ninho",
+    "apareceu"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "em": "leo",
+     "lugar": [
+      10,
+      -590,
+      0.62
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Léo? Você está... cheiroso.",
+   "quem": "clara",
+   "destaque": [
+    "cheiroso"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "nervoso",
+     "lugar": [
+      1010,
+      0.6
+     ],
+     "olha": "direita"
+    },
+    {
+     "quem": "clara",
+     "pose": "susto",
+     "lugar": [
+      1380,
+      0.58
+     ],
+     "olha": "esquerda"
+    }
+   ],
+   "camera": {
+    "de": [
+     1190,
+     1010,
+     1.0
+    ],
+    "para": [
+     1190,
+     960,
+     1.3
+    ]
+   }
+  },
+  {
+   "fala": "É o sabonete! Quer dizer... é o pintinho.",
+   "quem": "leo",
+   "destaque": [
+    "sabonete",
+    "pintinho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Pelo menos, o esgoto sarou.",
+   "quem": "clara",
+   "destaque": [
+    "esgoto",
+    "sarou"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.58
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": [
+      800,
+      0.4,
+      560
+     ],
+     "quando": "sarou",
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "E ninguém viu a Clara regar a flor murcha.",
+   "destaque": [
+    "regar",
+    "murcha"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "vergonha",
+     "lugar": [
+      1330,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1330,
+     1010,
+     0.9
+    ],
+    "para": "rosto",
+    "quando": "regar"
+   },
+   "objetos": [
+    {
+     "tipo": "flor",
+     "em": "clara",
+     "lugar": [
+      150,
+      -90,
+      0.7
+     ],
+     "murcha": true,
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Cada seguidor novo vale dois reais, e o baile é em vinte e nove dias!",
+   "destaque": [
+    "seguidor",
+    "vinte"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Sobraram vinte e cinco reais e meio. Corta o cabelo, ou penteia?",
+   "destaque": [
+    "Sobraram",
+    "penteia"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "em": "leo",
+     "lugar": [
+      10,
+      -590,
+      0.62
+     ],
+     "mudo": true
+    }
+   ]
+  }
+ ]
+}

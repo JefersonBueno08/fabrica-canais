@@ -1,0 +1,335 @@
+{
+ "serie": "padaria",
+ "episodio": 6,
+ "titulo": "O restaurante quis pagar menos pelo pão",
+ "gancho": "grito",
+ "musica": "animada",
+ "placar": [
+  [
+   "DIA",
+   "6/7"
+  ],
+  [
+   "NO CAIXA",
+   "R$ 296",
+   "verde"
+  ],
+  [
+   "DÍVIDA",
+   "R$ 2.000",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "O restaurante quis pagar menos pelo pão. O Téo aceitou? 🥖",
+  "descricao": "Padaria da Cida, dia 6 de 7. Cem pães por dia parecem um sonho, até a conta chegar. Quanto o Téo precisa cobrar pra sobrar dinheiro?\nComenta A ou B: o mais votado decide o próximo episódio! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "preço",
+   "custo",
+   "lucro",
+   "educação financeira",
+   "empreendedorismo",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "O restaurante quis pagar menos pelo pão 🥖 Comenta A ou B! Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Téo! O restaurante quer pagar menos pelo pão!",
+   "quem": "cida",
+   "destaque": [
+    "restaurante",
+    "menos"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "grande": {
+    "texto": "MENOS!",
+    "cor": "vermelho",
+    "quando": "menos"
+   }
+  },
+  {
+   "fala": "Vocês votaram: o Téo vende cem pães por dia pro restaurante.",
+   "destaque": [
+    "votaram",
+    "cem"
+   ],
+   "fundo": "raios:amarelo",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "carimbo": {
+    "texto": "VOCÊS DECIDIRAM",
+    "cor": "verde",
+    "quando": "votaram"
+   }
+  },
+  {
+   "fala": "Oitenta ficou caro. Setenta centavos o pão, e fechamos!",
+   "quem": "gerente",
+   "destaque": [
+    "oitenta",
+    "setenta"
+   ],
+   "fundo": "fachada_padaria",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "quando": "setenta"
+    }
+   ]
+  },
+  {
+   "fala": "Cem pães todo dia! Vó, eu aceito!",
+   "quem": "teo",
+   "destaque": [
+    "aceito"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Calma, Téo. Quanto custa fazer um pão?",
+   "quem": "cida",
+   "destaque": [
+    "custa"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Cinquenta centavos, vó. Só a farinha e o gás.",
+   "quem": "teo",
+   "destaque": [
+    "Cinquenta"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "explica"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "A oitenta, cem pães deixam trinta reais de lucro.",
+   "destaque": [
+    "oitenta",
+    "trinta"
+   ],
+   "fundo": "raios:azul",
+   "conta": {
+    "linhas": [
+     [
+      "100 pães a 0,80",
+      "+ 80"
+     ],
+     [
+      "Custo dos pães",
+      "- 50"
+     ]
+    ],
+    "total": "SOBRAM R$ 30"
+   }
+  },
+  {
+   "fala": "A setenta, sobram só vinte. É menos que vender na padaria!",
+   "destaque": [
+    "setenta",
+    "vinte"
+   ],
+   "fundo": "raios:vermelho",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "100 pães a 0,70",
+      "+ 70"
+     ],
+     [
+      "Custo dos pães",
+      "- 50"
+     ]
+    ],
+    "total": "SOBRAM R$ 20"
+   }
+  },
+  {
+   "fala": "Seu Vado, oitenta, ou eu levo meus cem pães pra outro lugar.",
+   "quem": "teo",
+   "destaque": [
+    "oitenta",
+    "outro"
+   ],
+   "fundo": "fachada_padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "gerente",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Tá bom, tá bom! Oitenta, e entrega às cinco da manhã!",
+   "quem": "gerente",
+   "destaque": [
+    "Oitenta",
+    "cinco"
+   ],
+   "fundo": "fachada_padaria",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "No fim do dia, o restaurante deixou trinta, e a padaria, mais trinta.",
+   "destaque": [
+    "trinta"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Restaurante",
+      "+ 30"
+     ],
+     [
+      "Padaria",
+      "+ 30"
+     ]
+    ],
+    "total": "NO CAIXA R$ 356"
+   }
+  },
+  {
+   "fala": "Preço bom é o que cobre o custo e ainda sobra.",
+   "quem": "cida",
+   "destaque": [
+    "custo",
+    "sobra"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Falta um dia, e a dívida ainda é enorme. O que o Téo faz?",
+   "destaque": [
+    "dia",
+    "dívida"
+   ],
+   "fundo": "raios:roxo",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "cida",
+  "cor": "verde",
+  "A": {
+   "fala": "pede mais um mês de prazo pra pagar a dívida.",
+   "carta": [
+    "Pedir mais",
+    "prazo"
+   ],
+   "icone": "calendario"
+  },
+  "B": {
+   "fala": "faz uma grande venda de Natal amanhã.",
+   "carta": [
+    "Venda de",
+    "Natal"
+   ],
+   "icone": "presente"
+  }
+ },
+ "avulso": false
+}

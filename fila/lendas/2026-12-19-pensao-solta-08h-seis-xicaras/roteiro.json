@@ -1,0 +1,290 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "inspirado": "Jswv5hvT_sE",
+ "gancho": "pergunta",
+ "titulo": "Seis xícaras e uma surpresa na pensão",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Quem pôs seis xícaras na mesa da pensão? ☕",
+  "descricao": "Só moram três na pensão, mas a mesa amanheceu com seis xícaras e café quente. Quem fez isso?\nO final vai te derreter. Qual foi a última surpresa que você ganhou?\n#desenhoanimado #folclorebrasileiro #pensao",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "saci",
+   "iara",
+   "lobisomem",
+   "surpresa",
+   "aniversário",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "Quem pôs seis xícaras na mesa da pensão? ☕ #desenhoanimado #folclorebrasileiro #pensao"
+ },
+ "cenas": [
+  {
+   "fala": "Quem pôs seis xícaras na mesa da pensão?",
+   "quem": "lurdes",
+   "destaque": [
+    "seis",
+    "xícaras"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M100 -30Q190 -30 180 40Q170 100 90 90\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"30\"/><path d=\"M-120 -70H110L90 120Q-5 160 -100 120Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"-5\" cy=\"-70\" rx=\"115\" ry=\"28\" fill=\"#6d4229\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "lugar": "alto",
+     "quando": "seis"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "xícaras",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "lurdes",
+       "pose": "pensa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pergunta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Só moram três aqui, e ninguém acordou antes de mim!",
+   "quem": "lurdes",
+   "destaque": [
+    "três",
+    "acordou"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Não fui eu, dona! Foi o vento!",
+   "quem": "saci",
+   "destaque": [
+    "vento"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha"
+    }
+   ]
+  },
+  {
+   "fala": "Eu estava no chuveiro, cantando baixinho.",
+   "quem": "iara",
+   "destaque": [
+    "chuveiro",
+    "baixinho"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta"
+    }
+   ]
+  },
+  {
+   "fala": "Eu acordei agora. Mas que cheiro bom de café!",
+   "quem": "lobisomem",
+   "destaque": [
+    "acordei",
+    "café"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "Na cozinha, tinha café quente, bolo de milho e dois pratos de sobra.",
+   "destaque": [
+    "café",
+    "bolo"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "susto"
+    }
+   ],
+   "balcao": true,
+   "objetos": [
+    {
+     "tipo": "doce",
+     "lugar": "alto",
+     "quando": "bolo"
+    }
+   ]
+  },
+  {
+   "fala": "Ladrão que faz café? Isso eu nunca vi!",
+   "quem": "lurdes",
+   "destaque": [
+    "Ladrão",
+    "café"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "bravo"
+    }
+   ]
+  },
+  {
+   "fala": "Então, alguém bateu na janela, três vezes.",
+   "destaque": [
+    "janela",
+    "três"
+   ],
+   "fundo": "pensao_aberta",
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "menino",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "tranco": {
+    "quando": "bateu"
+   }
+  },
+  {
+   "fala": "Feliz aniversário, Dona Lurdes!",
+   "quem": "menina",
+   "destaque": [
+    "aniversário"
+   ],
+   "fundo": "pensao_aberta",
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "menino",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "carimbo": {
+    "texto": "SURPRESA!",
+    "cor": "amarelo",
+    "quando": "aniversário"
+   }
+  },
+  {
+   "fala": "Hoje a senhora faz sessenta anos, e a gente não deixou esquecer.",
+   "quem": "saci",
+   "destaque": [
+    "sessenta",
+    "esquecer"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Eu nem lembrei! Meus meninos, que bobagem a minha!",
+   "quem": "lurdes",
+   "destaque": [
+    "lembrei"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "grande": {
+    "texto": "60 ANOS",
+    "cor": "amarelo",
+    "quando": "lembrei"
+   }
+  },
+  {
+   "fala": "Foram seis xícaras, e o melhor café da pensão.",
+   "destaque": [
+    "seis",
+    "melhor"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "E você, quando foi a última vez que alguém te surpreendeu?",
+   "destaque": [
+    "última",
+    "surpreendeu"
+   ],
+   "fundo": "raios:laranja",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

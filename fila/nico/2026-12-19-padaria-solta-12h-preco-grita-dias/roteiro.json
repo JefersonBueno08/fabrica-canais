@@ -1,0 +1,681 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Todo preço grita quantos dias de trabalho custa",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, todo preço grita quantos dias de trabalho custa 📢",
+  "descricao": "Na minha cidade, todo preço grita quantos dias de trabalho custa. Só a minha vó nunca ouviu um grito.\nValores ilustrativos, não é recomendação de investimento.\n#naminhacidade #historiasanimadas #desenhoanimado #dinheiro #plottwist",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "dinheiro",
+   "preço",
+   "educação financeira",
+   "plot twist",
+   "padaria"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, todo preço grita quantos dias de trabalho custa.",
+   "quem": "teo",
+   "destaque": [
+    "preço",
+    "grita"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "normal",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade"
+   }
+  },
+  {
+   "fala": "O tênis do Beto grita: doze dias de trabalho!",
+   "quem": "teo",
+   "destaque": [
+    "tênis",
+    "doze"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      740,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     760,
+     1010,
+     1.5
+    ],
+    "para": [
+     860,
+     1060,
+     1.6
+    ],
+    "quando": "doze"
+   },
+   "onda": {
+    "texto": "12 DIAS!",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "doze"
+   }
+  },
+  {
+   "fala": "O celular da Rosa grita: dois meses inteirinhos!",
+   "quem": "teo",
+   "destaque": [
+    "celular",
+    "meses"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso",
+     "lugar": [
+      300,
+      0.58
+     ],
+     "anda": 40
+    }
+   ],
+   "camera": {
+    "de": [
+     -250,
+     1060,
+     1.5
+    ],
+    "para": [
+     -590,
+     1010,
+     0.92
+    ],
+    "quando": "dois"
+   },
+   "onda": {
+    "texto": "2 MESES!",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "dois"
+   }
+  },
+  {
+   "fala": "O gerente do mercadão comprou um elefante: duzentos anos!",
+   "quem": "teo",
+   "destaque": [
+    "elefante",
+    "duzentos"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante",
+     "lugar": [
+      1180,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.9
+    ],
+    "para": [
+     1400,
+     1010,
+     0.98
+    ],
+    "quando": "elefante"
+   },
+   "tranco": {
+    "quando": "duzentos"
+   },
+   "objetos": [
+    {
+     "tipo": "elefante",
+     "lugar": [
+      1570,
+      1.25
+     ],
+     "texto": "200 ANOS",
+     "vira": false,
+     "quando": "elefante"
+    }
+   ]
+  },
+  {
+   "fala": "E o grito te segue pela rua até você pagar.",
+   "quem": "teo",
+   "destaque": [
+    "grito",
+    "pagar"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "nervoso",
+     "lugar": [
+      400,
+      0.6
+     ],
+     "anda": 110
+    }
+   ],
+   "camera": {
+    "de": [
+     330,
+     1060,
+     1.35
+    ],
+    "para": [
+     660,
+     1060,
+     1.35
+    ]
+   },
+   "onda": {
+    "texto": "PAGA!",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "pagar"
+   }
+  },
+  {
+   "fala": "Só a minha vó nunca ouviu um preço gritar.",
+   "quem": "teo",
+   "destaque": [
+    "nunca"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima",
+   "carimbo": {
+    "texto": "SILÊNCIO",
+    "cor": "verde",
+    "quando": "nunca"
+   }
+  },
+  {
+   "fala": "Mas, toda noite, ouço sussurros no quarto dela.",
+   "quem": "teo",
+   "destaque": [
+    "noite",
+    "sussurros"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto",
+    "quando": "sussurros"
+   },
+   "onda": {
+    "texto": "PSIU...",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "sussurros"
+   }
+  },
+  {
+   "fala": "Pão, dois minutos. Farinha, uma hora. Luz, um dia.",
+   "quem": "cida",
+   "destaque": [
+    "minutos",
+    "hora"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "aproxima",
+   "pausa": 0.55
+  },
+  {
+   "fala": "Vó, com quem a senhora fala?",
+   "quem": "teo",
+   "destaque": [
+    "quem"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Com o meu caderno, filho. Eu converto tudo em dias.",
+   "quem": "cida",
+   "destaque": [
+    "caderno",
+    "dias"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Eu abri o caderno. Cada página tinha um preço.",
+   "quem": "teo",
+   "destaque": [
+    "caderno",
+    "preço"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio",
+    "quando": "abri"
+   },
+   "tranco": {
+    "quando": "abri"
+   },
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "titulo": "CADERNO",
+     "texto": "EM DIAS",
+     "lugar": "alto_direita",
+     "quando": "abri"
+    }
+   ]
+  },
+  {
+   "fala": "Comprei um fogão em vinte vezes e paguei por dois.",
+   "quem": "cida",
+   "destaque": [
+    "fogão",
+    "dois"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "lembranca": true,
+   "pausa": 0.5,
+   "camera": "afasta"
+  },
+  {
+   "fala": "Desde então, eu escuto o preço antes de ele gritar.",
+   "quem": "cida",
+   "destaque": [
+    "escuto",
+    "gritar"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Peguei o caderno e fui à loja de tênis.",
+   "quem": "teo",
+   "destaque": [
+    "caderno",
+    "tênis"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": [
+      250,
+      0.6
+     ],
+     "anda": 110
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1010,
+     1.05
+    ],
+    "para": [
+     640,
+     1010,
+     1.0
+    ]
+   }
+  },
+  {
+   "fala": "A rua inteira começou a gritar junto!",
+   "quem": "teo",
+   "destaque": [
+    "rua",
+    "gritar"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "susto",
+     "lugar": [
+      930,
+      0.52
+     ]
+    },
+    {
+     "quem": "gerente",
+     "pose": "nervoso",
+     "lugar": [
+      1180,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     0.86
+    ],
+    "para": [
+     540,
+     1010,
+     1.2
+    ],
+    "quando": "gritar"
+   },
+   "tranco": {
+    "quando": "gritar"
+   },
+   "onda": {
+    "texto": "DIAS! MESES!",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "inteira"
+   }
+  },
+  {
+   "fala": "Dias, meses, anos! Ninguém conseguia comprar nada!",
+   "quem": "teo",
+   "destaque": [
+    "anos",
+    "Ninguém"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "nervoso",
+     "lugar": [
+      700,
+      0.58
+     ]
+    }
+   ],
+   "camera": "afasta",
+   "tranco": {
+    "quando": "anos"
+   }
+  },
+  {
+   "fala": "Eu levantei o caderno: Gente, faz a conta antes!",
+   "quem": "teo",
+   "destaque": [
+    "levantei",
+    "conta"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto",
+    "quando": "conta"
+   }
+  },
+  {
+   "fala": "Um por um, eles calcularam, e o grito foi baixando.",
+   "quem": "teo",
+   "destaque": [
+    "calcularam",
+    "baixando"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      300,
+      0.58
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": [
+      800,
+      0.58
+     ]
+    }
+   ],
+   "camera": "afasta",
+   "som": {
+    "tipo": "plim",
+    "quando": "baixando"
+   }
+  },
+  {
+   "fala": "Eu levei o tênis de quatro dias, e fui feliz.",
+   "quem": "teo",
+   "destaque": [
+    "tênis",
+    "quatro"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Quem faz a conta antes não escuta o preço depois.",
+   "quem": "cida",
+   "destaque": [
+    "conta",
+    "depois"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Já o elefante do gerente ainda grita: duzentos anos!",
+   "quem": "teo",
+   "destaque": [
+    "elefante",
+    "duzentos"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso",
+     "lugar": [
+      1120,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.9
+    ],
+    "para": [
+     1420,
+     940,
+     0.82
+    ],
+    "quando": "ainda"
+   },
+   "tranco": {
+    "quando": "duzentos"
+   },
+   "objetos": [
+    {
+     "tipo": "elefante",
+     "lugar": [
+      1600,
+      2
+     ],
+     "texto": "200 ANOS",
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "E o último preço que você pagou, quantos dias gritou?",
+   "quem": "teo",
+   "destaque": [
+    "último",
+    "gritou"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "olha": "frente"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": "rosto",
+    "quando": "preço"
+   }
+  }
+ ]
+}

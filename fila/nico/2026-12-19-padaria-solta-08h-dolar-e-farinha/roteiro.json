@@ -1,0 +1,288 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "inspirado": "2gvAd_sEaNU",
+ "gancho": "pergunta",
+ "titulo": "Por que o pão sobe quando o dólar sobe",
+ "musica": "animada",
+ "textos": {
+  "shorts_titulo": "Por que o pão sobe quando o dólar sobe? 💵🥖",
+  "descricao": "O Téo achou que dólar era coisa de gente rica, até a farinha subir. Entenda como o dólar chega na padaria.\nFonte: Banco Central, 17/12/2026. Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "dólar",
+   "farinha",
+   "inflação",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "Por que o pão sobe quando o dólar sobe? 💵🥖 Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Por que o pão sobe quando o dólar sobe?",
+   "quem": "teo",
+   "destaque": [
+    "pão",
+    "dólar"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "dólar",
+     "fundo": "raios:verde",
+     "personagens": [
+      {
+       "quem": "teo",
+       "pose": "susto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "moeda"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "A farinha subiu, Dona Cida. O trigo vem de navio.",
+   "quem": "gerente",
+   "destaque": [
+    "farinha",
+    "navio"
+   ],
+   "fundo": "fachada_padaria",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "explica",
+     "lugar": "direita"
+    },
+    {
+     "quem": "cida",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Mas eu nem uso dólar, vó!",
+   "quem": "teo",
+   "destaque": [
+    "dólar"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "confiante",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Quem vende o trigo lá fora cobra em dólar, meu filho.",
+   "quem": "cida",
+   "destaque": [
+    "trigo",
+    "dólar"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "quando": "dólar"
+    }
+   ]
+  },
+  {
+   "fala": "Hoje, um dólar vale perto de cinco reais e setenta e três.",
+   "destaque": [
+    "dólar",
+    "setenta"
+   ],
+   "fundo": "raios:azul",
+   "grande": {
+    "texto": "US$ 1 = R$ 5,73",
+    "cor": "verde",
+    "quando": "dólar"
+   }
+  },
+  {
+   "fala": "Dólar mais caro deixa a farinha de fora mais cara também.",
+   "quem": "teo",
+   "destaque": [
+    "caro",
+    "farinha"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "Então eu subo o preço do pão?",
+   "quem": "teo",
+   "destaque": [
+    "subo"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "aponta",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Antes, olha o que não depende do dólar.",
+   "quem": "cida",
+   "destaque": [
+    "depende"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "O fubá nasce aqui pertinho, e quase não subiu.",
+   "destaque": [
+    "fubá",
+    "pertinho"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "balcao": true,
+   "objetos": [
+    {
+     "tipo": "saco",
+     "lugar": "alto_esquerda",
+     "quando": "fubá"
+    }
+   ]
+  },
+  {
+   "fala": "Bolo de fubá! Sai barato e todo mundo gosta!",
+   "quem": "teo",
+   "destaque": [
+    "Bolo",
+    "barato"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "doce",
+     "lugar": "alto",
+     "quando": "Bolo"
+    }
+   ]
+  },
+  {
+   "fala": "Vendeu o bolo, a farinha sobrou, e o caixa respirou.",
+   "destaque": [
+    "bolo",
+    "respirou"
+   ],
+   "fundo": "fachada_padaria",
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Dólar alto deixa mais caro o que vem de fora.",
+   "quem": "cida",
+   "destaque": [
+    "Dólar",
+    "fora"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "E na sua casa, o que ficou mais caro com o dólar?",
+   "destaque": [
+    "casa",
+    "dólar"
+   ],
+   "fundo": "raios:laranja",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

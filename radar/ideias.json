@@ -192,5 +192,121 @@
     }
    }
   ]
+ },
+ "2026-12-18": {
+  "lendas": [
+   {
+    "titulo": "Na minha cidade, quem briga fica grudado até pedir desculpa",
+    "ideia": "O Saci e a Iara brigam por causa do chuveiro e acordam grudados pelo ombro. Só se soltam quando cada um descobre o que o outro precisava, e a Dona Lurdes ri por último.",
+    "por_que": "Regra física fácil de desenhar, com pessoas que já brigam na série.",
+    "base": {
+     "titulo": "Se brigar, gruda #nestacidade #animação #videoanimado #historiadobetinho",
+     "link": "https://www.tiktok.com/@historiadobetinho/video/7718244967742770438",
+     "rede": "tiktok",
+     "views": 109700,
+     "vezes_a_media": 20.2
+    }
+   },
+   {
+    "titulo": "Na minha cidade, todo mundo tem na testa quantos favores já fez",
+    "ideia": "A Dona Lurdes tem o maior número da cidade, e o dono do prédio tem zero. Ele passa um dia ajudando todo mundo e o número muda no último segundo.",
+    "por_que": "Número visível cria curiosidade imediata e termina em emoção.",
+    "base": {
+     "titulo": "Número na testa #historiadobetinho #nestacidade #historiaanimada #animação #desenhoanimado",
+     "link": "https://www.tiktok.com/@historiadobetinho/video/7717828936327023924",
+     "rede": "tiktok",
+     "views": 93200,
+     "vezes_a_media": 17.2
+    }
+   },
+   {
+    "titulo": "O Natal em que a Dona Lurdes ganhou carvão",
+    "ideia": "Ela abre o presente do amigo-secreto e é carvão. A pensão toda tenta descobrir quem foi, e o carvão acende o fogão que aquece a ceia dos vizinhos.",
+    "por_que": "Natal com mistério de família e virada carinhosa.",
+    "base": {
+     "titulo": "Papai noel deu carvão pra Nina #nestacidade #historiadobetinho #historias #animação",
+     "link": "https://youtu.be/BjiKD3tgFiE",
+     "rede": "youtube",
+     "views": 2953892,
+     "vezes_a_media": 254.3
+    }
+   }
+  ],
+  "nico": [
+   {
+    "titulo": "Téo vira patrão por um dia e descobre quanto custa cada pão",
+    "ideia": "Ele manda na padaria e se espanta com salário, luz e farinha antes do primeiro lucro. A Cida só observa, e no fim ele devolve o crachá de patrão.",
+    "por_que": "Inversão de papéis com conta fechando: custo fixo explicado de verdade.",
+    "base": {
+     "titulo": "Patrão vs Funcionário: A Inversão de Papéis",
+     "link": "https://youtu.be/gAC2IPleoAw",
+     "rede": "youtube",
+     "views": 539033,
+     "vezes_a_media": 11.3
+    }
+   },
+   {
+    "titulo": "O saldo bonito que não era do Téo",
+    "ideia": "O app mostra oitocentos reais, mas seiscentos são boletos que vencem na semana. A Cida risca a conta no balcão e mostra o que é dinheiro livre.",
+    "por_que": "Saldo não é sobra: ideia simples que todo mundo confunde.",
+    "base": {
+     "titulo": "Se toda vez que você abre o app aparece aquele saldo bonito, uma hora a vontade de gastar vence. Deixar a reserva em outro banco cria uma ba",
+     "link": "https://www.instagram.com/reel/DgvfswpNbMv/",
+     "rede": "instagram",
+     "views": 51187,
+     "vezes_a_media": 3.6
+    }
+   },
+   {
+    "titulo": "E se a máquina de cartão da padaria nunca recusasse?",
+    "ideia": "O Téo passa tudo no cartão e a máquina sempre aprova, até a fatura chegar. A Cida conta em voz alta quantos dias de pão ela vai levar pra pagar.",
+    "por_que": "Premissa em segunda pessoa com consequência clara: limite não é dinheiro.",
+    "base": {
+     "titulo": "E se o seu cartão NUNCA pudesse ser RECUSADO?",
+     "link": "https://youtu.be/yqxmJvyMR9w",
+     "rede": "youtube",
+     "views": 193464,
+     "vezes_a_media": 18.6
+    }
+   }
+  ],
+  "juca": [
+   {
+    "titulo": "E se todo mundo perdesse a vergonha, menos você?",
+    "ideia": "Você passa um dia numa cidade onde ninguém sente vergonha de nada. No fim, a sua vergonha é a única coisa que ainda segura o bairro.",
+    "por_que": "Premissa social em segunda pessoa que dá pra desenhar inteira.",
+    "base": {
+     "titulo": "What If Everyone Had No Shame Except You?",
+     "link": "https://youtu.be/mBN4wuep4-E",
+     "rede": "youtube",
+     "views": 210968,
+     "vezes_a_media": 15.1
+    }
+   },
+   {
+    "titulo": "E se você fosse criado por cachorros de rua por 10 anos?",
+    "ideia": "Você aprende a farejar medo e a dividir comida. Quando volta pra casa, o que sua mãe estranha primeiro é o jeito de dormir.",
+    "por_que": "Criação diferente com choque de volta pra civilização.",
+    "base": {
+     "titulo": "What If You Were Raised by Lions?",
+     "link": "https://youtu.be/WCvNd_RHqXA",
+     "rede": "youtube",
+     "views": 577436,
+     "vezes_a_media": 23.2
+    }
+   },
+   {
+    "titulo": "E se você vivesse 1 ano de treino em 1 dia?",
+    "ideia": "Você acorda com o corpo de quem treinou 365 dias, mas com a cabeça de ontem. O primeiro teste é o campeonato do bairro, daqui a duas horas.",
+    "por_que": "Prazo curto e superpoder com custo escondido.",
+    "base": {
+     "titulo": "What If You Simulated 100 YEARS of Training in 1 Day?",
+     "link": "https://youtu.be/P9yzb1hOcPo",
+     "rede": "youtube",
+     "views": 2646032,
+     "vezes_a_media": 25.9
+    }
+   }
+  ]
  }
 }

@@ -1,0 +1,655 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Quem deixa a louça suja fica invisível",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, quem deixa a louça suja fica invisível 🍽️",
+  "descricao": "Na minha cidade, quem deixa a louça suja fica invisível. Só a Dona Lurdes nunca sumiu... e o motivo é de dar um nó na garganta.\n#naminhacidade #historiasanimadas #desenhoanimado #folclorebrasileiro #plottwist",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "folclore brasileiro",
+   "lobisomem",
+   "pensão",
+   "plot twist",
+   "humor"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, quem deixa a louça suja fica invisível.",
+   "quem": "lobisomem",
+   "destaque": [
+    "louça",
+    "invisível"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "normal",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade"
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<ellipse cx=\"0\" cy=\"30\" rx=\"95\" ry=\"24\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"90\" ry=\"22\" fill=\"#e8f1ff\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"85\" ry=\"20\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "lugar": [
+      1060,
+      0.5
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Você some inteirinho, e só a voz fica pra trás.",
+   "quem": "lobisomem",
+   "destaque": [
+    "inteirinho",
+    "voz"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1010,
+     1.4
+    ],
+    "para": [
+     300,
+     1010,
+     0.95
+    ],
+    "quando": "voz"
+   },
+   "onda": {
+    "texto": "CADÊ?",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "voz"
+   }
+  },
+  {
+   "fala": "O Saci largou uma panela suja e sumiu. Só o vento ficou.",
+   "quem": "lobisomem",
+   "destaque": [
+    "panela",
+    "vento"
+   ],
+   "fundo": "cidade",
+   "camera": {
+    "de": [
+     760,
+     1010,
+     1.6
+    ],
+    "para": [
+     860,
+     1060,
+     1.2
+    ],
+    "quando": "sumiu"
+   },
+   "tranco": {
+    "quando": "sumiu"
+   },
+   "objetos": [
+    {
+     "tipo": "balao",
+     "texto": "FOI O VENTO!",
+     "lugar": "alto",
+     "quando": "vento"
+    }
+   ]
+  },
+  {
+   "fala": "Cadê o candidato? Só estou ouvindo uma voz!",
+   "quem": "gerente",
+   "destaque": [
+    "candidato",
+    "voz"
+   ],
+   "fundo": "escritorio",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "O chefe da rádio sumiu três semanas, e ninguém notou.",
+   "quem": "lobisomem",
+   "destaque": [
+    "rádio",
+    "ninguém"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "normal",
+     "lugar": [
+      1180,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.9
+    ],
+    "para": [
+     1400,
+     1010,
+     0.98
+    ],
+    "quando": "semanas"
+   },
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "rádio"
+    }
+   ]
+  },
+  {
+   "fala": "É só lavar a louça, e pof, a pessoa volta cheia de espuma.",
+   "quem": "lobisomem",
+   "destaque": [
+    "lavar",
+    "espuma"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto",
+    "quando": "pof"
+   },
+   "tranco": {
+    "quando": "pof"
+   }
+  },
+  {
+   "fala": "Só a Dona Lurdes nunca ficou invisível.",
+   "quem": "lobisomem",
+   "destaque": [
+    "nunca"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima",
+   "carimbo": {
+    "texto": "SEMPRE VISÍVEL",
+    "cor": "verde",
+    "quando": "nunca"
+   }
+  },
+  {
+   "fala": "Mas, toda madrugada, a pia da pensão faz barulho.",
+   "quem": "lobisomem",
+   "destaque": [
+    "madrugada",
+    "barulho"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto",
+    "quando": "barulho"
+   },
+   "onda": {
+    "texto": "PLIC PLIC",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "barulho",
+    "som": "plim"
+   }
+  },
+  {
+   "fala": "Eu levantei de pijama e fui espiar pela porta.",
+   "quem": "lobisomem",
+   "destaque": [
+    "pijama",
+    "porta"
+   ],
+   "fundo": "porta",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": [
+      250,
+      0.85
+     ],
+     "olha": "direita"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     1.05
+    ],
+    "para": [
+     540,
+     900,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "E lá estava ela, lavando tudo sozinha, às quatro.",
+   "quem": "lobisomem",
+   "destaque": [
+    "sozinha",
+    "quatro"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     820,
+     1.9
+    ],
+    "para": [
+     540,
+     900,
+     0.95
+    ],
+    "quando": "ela"
+   },
+   "balcao": true,
+   "pausa": 0.5,
+   "tranco": {
+    "quando": "ela"
+   }
+  },
+  {
+   "fala": "Se a louça ficar suja, vocês somem. E eu fico sozinha.",
+   "quem": "lurdes",
+   "destaque": [
+    "somem",
+    "sozinha"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Dona Lurdes, a regra é pra quem deixa. A senhora, nunca.",
+   "quem": "lobisomem",
+   "destaque": [
+    "regra",
+    "nunca"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Mas a casa vazia dói demais, meu filho.",
+   "quem": "lurdes",
+   "destaque": [
+    "vazia",
+    "dói"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Eu fiz o que faltava: acordei a pensão inteira.",
+   "quem": "lobisomem",
+   "destaque": [
+    "acordei",
+    "inteira"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "vergonha",
+     "lugar": "centro"
+    },
+    {
+     "quem": "iara",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "afasta"
+  },
+  {
+   "fala": "Eu lavo e canto, que a água é minha amiga!",
+   "quem": "iara",
+   "destaque": [
+    "lavo",
+    "canto"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta"
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "canto"
+    }
+   ]
+  },
+  {
+   "fala": "E eu seco, que o vento ajuda!",
+   "quem": "saci",
+   "destaque": [
+    "seco",
+    "vento"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "vento"
+   }
+  },
+  {
+   "fala": "De manhã, a rua inteira lavava junto.",
+   "quem": "lobisomem",
+   "destaque": [
+    "rua",
+    "lavava"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      300,
+      0.58
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": [
+      800,
+      0.58
+     ]
+    },
+    {
+     "quem": "menino",
+     "pose": "feliz",
+     "lugar": [
+      1150,
+      0.5
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1000,
+     1010,
+     1.7
+    ],
+    "para": [
+     640,
+     960,
+     1.0
+    ],
+    "quando": "inteira"
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<ellipse cx=\"0\" cy=\"30\" rx=\"95\" ry=\"24\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"90\" ry=\"22\" fill=\"#e8f1ff\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"85\" ry=\"20\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "lugar": [
+      -300,
+      0.4
+     ],
+     "fila": 8,
+     "passo": 120,
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Sabão pra todo lado, e ninguém sumiu mais.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Sabão",
+    "sumiu"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     0.86
+    ],
+    "para": [
+     540,
+     1060,
+     1.25
+    ]
+   },
+   "som": {
+    "tipo": "plim",
+    "quando": "sumiu"
+   }
+  },
+  {
+   "fala": "Obrigada, meus meninos. Hoje eu dormi até as sete!",
+   "quem": "lurdes",
+   "destaque": [
+    "Obrigada",
+    "sete"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Quem divide a pia nunca fica sozinho.",
+   "quem": "lurdes",
+   "destaque": [
+    "divide",
+    "sozinho"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "explica"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Já o chefe da rádio continua invisível. Ninguém percebeu.",
+   "quem": "lobisomem",
+   "destaque": [
+    "continua",
+    "percebeu"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso",
+     "lugar": [
+      1120,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.9
+    ],
+    "para": [
+     1420,
+     940,
+     0.82
+    ],
+    "quando": "continua"
+   }
+  },
+  {
+   "fala": "E na sua casa, quem lava a louça?",
+   "quem": "lobisomem",
+   "destaque": [
+    "sua",
+    "louça"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "olha": "frente"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": "rosto",
+    "quando": "casa"
+   }
+  }
+ ]
+}

@@ -1,0 +1,342 @@
+{
+ "serie": "pensao",
+ "episodio": 6,
+ "titulo": "A festa da pensão foi um desastre e deu lucro",
+ "gancho": "fim_primeiro",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "6/7"
+  ],
+  [
+   "HÓSPEDES",
+   "3"
+  ],
+  [
+   "PAGANDO",
+   "3",
+   "verde"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "A festa da pensão foi um desastre, e mesmo assim deu lucro 🎉",
+  "descricao": "A Pensão da Dona Lurdes, dia 6 de 7. Com cento e vinte reais e um dia pela frente, só uma festa pode salvar a pensão. Ou será que não?\nComenta A ou B: o mais votado decide o próximo episódio!\n#desenhoanimado #folclorebrasileiro #saci",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "saci",
+   "iara",
+   "lobisomem",
+   "festa",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "A festa da pensão foi um desastre, e mesmo assim deu lucro 🎉 Comenta A ou B! #desenhoanimado #folclorebrasileiro #saci"
+ },
+ "cenas": [
+  {
+   "fala": "A festa foi um desastre, e mesmo assim deu lucro!",
+   "quem": "lurdes",
+   "destaque": [
+    "desastre",
+    "lucro"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "desastre",
+     "fundo": "raios:vermelho",
+     "personagens": [
+      {
+       "quem": "lurdes",
+       "pose": "susto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "alerta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Quinhentos reais amanhã, e só tem cento e vinte no cofre!",
+   "quem": "lurdes",
+   "destaque": [
+    "Quinhentos",
+    "cento"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 120",
+    "cor": "vermelho",
+    "quando": "cento"
+   }
+  },
+  {
+   "fala": "Vamos dar uma festa aqui, com ingresso a dez reais!",
+   "quem": "lurdes",
+   "destaque": [
+    "festa",
+    "dez"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "titulo": "FESTA",
+     "texto": "R$ 10",
+     "lugar": "alto",
+     "quando": "festa"
+    }
+   ]
+  },
+  {
+   "fala": "Eu enfeito tudo num minuto! Só não garanto as bandeirinhas.",
+   "quem": "saci",
+   "destaque": [
+    "minuto",
+    "bandeirinhas"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "O vento levou as bandeirinhas pro teto. Foi o vento, dona!",
+   "quem": "saci",
+   "destaque": [
+    "vento",
+    "teto"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha",
+     "lugar": "direita"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "bravo",
+     "lugar": "esquerda"
+    }
+   ],
+   "tranco": {
+    "quando": "vento"
+   }
+  },
+  {
+   "fala": "A Iara cantou do chuveiro, e a casa virou um palco.",
+   "destaque": [
+    "chuveiro",
+    "palco"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica"
+    }
+   ]
+  },
+  {
+   "fala": "Boa noite, entrem, por favor, e cuidado com o degrau.",
+   "quem": "lobisomem",
+   "destaque": [
+    "entrem",
+    "degrau"
+   ],
+   "fundo": "pensao_aberta",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "Quarenta convidados! A pizza chegou pelo teto.",
+   "destaque": [
+    "Quarenta",
+    "pizza"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pizza",
+     "quando": "pizza"
+    }
+   ]
+  },
+  {
+   "fala": "Que festa maluca! Quero outra!",
+   "quem": "menina",
+   "destaque": [
+    "maluca",
+    "outra"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "Quarenta ingressos deram quatrocentos, e a comida custou noventa.",
+   "destaque": [
+    "Quarenta",
+    "noventa"
+   ],
+   "fundo": "raios:verde",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Ingressos",
+      "+ 400"
+     ],
+     [
+      "Comida",
+      "- 90"
+     ]
+    ],
+    "total": "SOBRARAM R$ 310"
+   }
+  },
+  {
+   "fala": "Com os cento e vinte do cofre, são quatrocentos e trinta!",
+   "quem": "lurdes",
+   "destaque": [
+    "quatrocentos",
+    "trinta"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 430",
+    "cor": "verde",
+    "quando": "quatrocentos"
+   }
+  },
+  {
+   "fala": "Quinhentos, Dona Lurdes. Amanhã, ou a pensão é minha.",
+   "quem": "gerente",
+   "destaque": [
+    "Quinhentos",
+    "pensão"
+   ],
+   "fundo": "escritorio",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante"
+    }
+   ],
+   "carimbo": {
+    "texto": "FALTAM R$ 70",
+    "cor": "vermelho",
+    "quando": "Amanhã"
+   }
+  },
+  {
+   "fala": "Setenta reais em um dia. A pensão consegue, ou não?",
+   "destaque": [
+    "Setenta",
+    "consegue"
+   ],
+   "fundo": "raios:roxo",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "lurdes",
+  "A": {
+   "fala": "faz uma segunda festa amanhã cedo.",
+   "carta": [
+    "Segunda",
+    "festa"
+   ],
+   "icone": "musica"
+  },
+  "B": {
+   "fala": "conta tudo pro dono e pede um acordo.",
+   "carta": [
+    "Pedir um",
+    "acordo"
+   ],
+   "icone": "coracao"
+  }
+ },
+ "avulso": false
+}
