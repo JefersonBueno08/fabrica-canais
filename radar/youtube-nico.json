@@ -1,5 +1,53 @@
 [
  {
+  "id": "JHTojHssefc",
+  "titulo": "Na minha cidade, toda compra por impulso gruda na mão 🛍️",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-18T15:00:07Z",
+  "duracao": "PT1M10S"
+ },
+ {
+  "id": "30baWwVZ1nU",
+  "titulo": "Aumento de R$ 40 e o Téo comprou MENOS. Por quê? 💸",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-18T11:00:05Z",
+  "duracao": "PT37S"
+ },
+ {
+  "id": "pAZ_G7F1kFE",
+  "titulo": "Ninguém sabe o que tem nos envelopes da vó 💌",
+  "privacidade": "private",
+  "publishAt": "2026-12-19T23:00:00Z",
+  "enviado": "2026-12-18T09:33:41Z",
+  "duracao": "PT44S"
+ },
+ {
+  "id": "WUgTtJIYFyc",
+  "titulo": "Na minha cidade, todo preço grita quantos dias de trabalho custa 📢",
+  "privacidade": "private",
+  "publishAt": "2026-12-19T15:00:00Z",
+  "enviado": "2026-12-18T06:44:39Z",
+  "duracao": "PT1M12S"
+ },
+ {
+  "id": "LzlX2ShGdh4",
+  "titulo": "Por que o pão sobe quando o dólar sobe? 💵🥖",
+  "privacidade": "private",
+  "publishAt": "2026-12-19T11:00:00Z",
+  "enviado": "2026-12-18T06:40:13Z",
+  "duracao": "PT40S"
+ },
+ {
+  "id": "akY88g1mBoE",
+  "titulo": "O restaurante quis pagar menos pelo pão. O Téo aceitou? 🥖",
+  "privacidade": "private",
+  "publishAt": "2026-12-18T21:00:00Z",
+  "enviado": "2026-12-18T06:37:58Z",
+  "duracao": "PT59S"
+ },
+ {
   "id": "XBbnh9O8Ipg",
   "titulo": "Quatro reais por dia compraram o tênis dos sonhos 👟",
   "privacidade": "public",
@@ -38,22 +86,6 @@
   "publishAt": null,
   "enviado": "2026-12-17T11:00:00Z",
   "duracao": "PT48S"
- },
- {
-  "id": "JHTojHssefc",
-  "titulo": "Na minha cidade, toda compra por impulso gruda na mão 🛍️",
-  "privacidade": "private",
-  "publishAt": "2026-12-18T15:00:00Z",
-  "enviado": "2026-12-17T06:38:28Z",
-  "duracao": "PT1M10S"
- },
- {
-  "id": "30baWwVZ1nU",
-  "titulo": "Aumento de R$ 40 e o Téo comprou MENOS. Por quê? 💸",
-  "privacidade": "private",
-  "publishAt": "2026-12-18T11:00:00Z",
-  "enviado": "2026-12-17T06:35:03Z",
-  "duracao": "PT37S"
  },
  {
   "id": "aF-tB-hQHuY",
@@ -286,37 +318,5 @@
   "publishAt": null,
   "enviado": "2026-12-10T23:00:19Z",
   "duracao": "PT11M35S"
- },
- {
-  "id": "NUHcjhiGxQ0",
-  "titulo": "Quase mandei R$ 800 pro GOLPISTA na rodoviária 😨 #shorts",
-  "privacidade": "public",
-  "publishAt": null,
-  "enviado": "2026-12-10T21:00:10Z",
-  "duracao": "PT32S"
- },
- {
-  "id": "zpeyz6Uy65s",
-  "titulo": "Achei R$ 4.000 dentro de uma geladeira velha 🧊 #shorts",
-  "privacidade": "public",
-  "publishAt": null,
-  "enviado": "2026-12-10T17:00:03Z",
-  "duracao": "PT30S"
- },
- {
-  "id": "9VzO_w5sM-M",
-  "titulo": "Me empresta R$ 30 e devolve R$ 50 sábado? ARMADILHA ⚽ #shorts",
-  "privacidade": "public",
-  "publishAt": null,
-  "enviado": "2026-12-10T14:00:11Z",
-  "duracao": "PT30S"
- },
- {
-  "id": "9lNIri5-iT4",
-  "titulo": "9 MINUTOS pra salvar a máquina de costura da minha vó ⏱️ #shorts",
-  "privacidade": "public",
-  "publishAt": null,
-  "enviado": "2026-12-10T11:00:15Z",
-  "duracao": "PT33S"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-18T06:08:06.567Z",
+ "quando": "2026-12-18T15:16:12.465Z",
  "lendas": {
   "episodio": 5,
   "A": 0,
@@ -10,7 +10,7 @@
    "comentarios": 0
   },
   "instagram": {
-   "curtidas": 1,
+   "curtidas": 5,
    "comentarios": 0
   },
   "vencedor": null,
@@ -88,13 +88,25 @@
     "comentarios_instagram": 0
    },
    {
+    "titulo": "Toda desculpa vira redemoinho",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Na minha cidade, toda desculpa esfarrapada vira redemoinho.",
+    "assistiu_pct": null,
+    "quando": "2026-12-17",
+    "views_youtube": 1030,
+    "curtidas_youtube": 18,
+    "curtidas_instagram": 55,
+    "comentarios_instagram": 0
+   },
+   {
     "titulo": "O Lobisomem virou babá",
     "tipo": "solta",
     "gancho": null,
     "primeira_fala": "O Lobisomem virou babá, e o menino não queria dormir de jeito nenhum!",
     "assistiu_pct": 74,
     "quando": "2026-12-15",
-    "views_youtube": 1758,
+    "views_youtube": 1762,
     "curtidas_youtube": 29,
     "curtidas_instagram": 14,
     "comentarios_instagram": 0
@@ -124,25 +136,13 @@
     "comentarios_instagram": 1
    },
    {
-    "titulo": "Toda desculpa vira redemoinho",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Na minha cidade, toda desculpa esfarrapada vira redemoinho.",
-    "assistiu_pct": null,
-    "quando": "2026-12-17",
-    "views_youtube": 1009,
-    "curtidas_youtube": 19,
-    "curtidas_instagram": 25,
-    "comentarios_instagram": 0
-   },
-   {
     "titulo": "O Lobisomem uivou música de ninar",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Na minha cidade, o Lobisomem uiva música de ninar.",
     "assistiu_pct": null,
     "quando": "2026-12-16",
-    "views_youtube": 1588,
+    "views_youtube": 1602,
     "curtidas_youtube": 38
    },
    {
@@ -152,7 +152,7 @@
     "primeira_fala": "A Iara canta lindo, mas só debaixo do chuveiro!",
     "assistiu_pct": 60,
     "quando": "2026-12-14",
-    "views_youtube": 1305,
+    "views_youtube": 1306,
     "curtidas_youtube": 20
    },
    {
@@ -162,7 +162,7 @@
     "primeira_fala": "Você pagaria pra aprender a cantar no chuveiro?",
     "assistiu_pct": null,
     "quando": "2026-12-16",
-    "views_youtube": 1229,
+    "views_youtube": 1237,
     "curtidas_youtube": 20,
     "curtidas_instagram": 8,
     "comentarios_instagram": 0
@@ -174,7 +174,7 @@
     "primeira_fala": "Quem comeu o bolo da Dona Lurdes?!",
     "assistiu_pct": null,
     "quando": "2026-12-16",
-    "views_youtube": 1247,
+    "views_youtube": 1255,
     "curtidas_youtube": 23
    },
    {
@@ -184,7 +184,7 @@
     "primeira_fala": "O Saci chegou cedo demais. Eram cinco da manhã!",
     "assistiu_pct": 47,
     "quando": "2026-12-15",
-    "views_youtube": 1311,
+    "views_youtube": 1314,
     "curtidas_youtube": 23
    },
    {
@@ -195,7 +195,7 @@
     "primeira_fala": "Ninguém contou pra Dona Lurdes o que tem na caixa!",
     "assistiu_pct": null,
     "quando": "2026-12-17",
-    "views_youtube": 1176,
+    "views_youtube": 1177,
     "curtidas_youtube": 17
    },
    {
@@ -205,10 +205,21 @@
     "primeira_fala": "Saci! Falta um minuto, e cadê a sua voz?!",
     "assistiu_pct": null,
     "quando": "2026-12-17",
-    "views_youtube": 882,
-    "curtidas_youtube": 17,
-    "curtidas_instagram": 1,
+    "views_youtube": 908,
+    "curtidas_youtube": 20,
+    "curtidas_instagram": 5,
     "comentarios_instagram": 0
+   },
+   {
+    "titulo": "Cinco minutos pra foto de Natal na pensão",
+    "tipo": "solta",
+    "gancho": "numero",
+    "inspirado": "orvEhRzzuBM",
+    "primeira_fala": "Cinco minutos pra foto de Natal, e ninguém está pronto!",
+    "assistiu_pct": null,
+    "quando": "2026-12-18",
+    "views_youtube": 778,
+    "curtidas_youtube": 14
    },
    {
     "titulo": "O Lobisomem na entrevista de emprego",
@@ -228,6 +239,16 @@
     "assistiu_pct": 0,
     "quando": "2026-12-15",
     "views_youtube": 8,
+    "curtidas_youtube": 0
+   },
+   {
+    "titulo": "Promessa quebrada bate na porta",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Na minha cidade, promessa quebrada bate na sua porta.",
+    "assistiu_pct": null,
+    "quando": "2026-12-18",
+    "views_youtube": 0,
     "curtidas_youtube": 0
    }
   ],
@@ -251,7 +272,7 @@
    "A": 2
   },
   "instagram": {
-   "curtidas": 61,
+   "curtidas": 62,
    "comentarios": 0
   },
   "vencedor": "A",
@@ -311,9 +332,9 @@
     "primeira_fala": "O Téo vendeu vinte bolos em uma hora, e perdeu dinheiro!",
     "assistiu_pct": 73,
     "quando": "2026-12-14",
-    "views_youtube": 1005,
+    "views_youtube": 1006,
     "curtidas_youtube": 17,
-    "curtidas_instagram": 90,
+    "curtidas_instagram": 89,
     "comentarios_instagram": 0
    },
    {
@@ -335,7 +356,7 @@
     "primeira_fala": "Na minha cidade, moeda guardada acende uma luz na janela.",
     "assistiu_pct": null,
     "quando": "2026-12-17",
-    "views_youtube": 1055,
+    "views_youtube": 1056,
     "curtidas_youtube": 17,
     "curtidas_instagram": 91,
     "comentarios_instagram": 0
@@ -347,8 +368,8 @@
     "primeira_fala": "Duzentos pães pra amanhã, e ela só paga depois!",
     "assistiu_pct": null,
     "quando": "2026-12-16",
-    "views_youtube": 862,
-    "curtidas_youtube": 23,
+    "views_youtube": 961,
+    "curtidas_youtube": 25,
     "curtidas_instagram": 84,
     "comentarios_instagram": 0
    },
@@ -371,10 +392,22 @@
     "primeira_fala": "Na minha cidade, o pão custa menos que a farinha!",
     "assistiu_pct": 49,
     "quando": "2026-12-15",
-    "views_youtube": 1014,
+    "views_youtube": 1015,
     "curtidas_youtube": 20,
     "curtidas_instagram": 70,
     "comentarios_instagram": 6
+   },
+   {
+    "titulo": "O Téo prometeu quinhentos pães e entregou menos",
+    "tipo": "novela",
+    "gancho": "fim_primeiro",
+    "primeira_fala": "Ele prometeu quinhentos pães e entregou trezentos e oitenta!",
+    "assistiu_pct": null,
+    "quando": "2026-12-17",
+    "views_youtube": 1031,
+    "curtidas_youtube": 31,
+    "curtidas_instagram": 62,
+    "comentarios_instagram": 0
    },
    {
     "titulo": "O pote do dia do susto",
@@ -386,18 +419,6 @@
     "views_youtube": 995,
     "curtidas_youtube": 8,
     "curtidas_instagram": 68,
-    "comentarios_instagram": 0
-   },
-   {
-    "titulo": "O Téo prometeu quinhentos pães e entregou menos",
-    "tipo": "novela",
-    "gancho": "fim_primeiro",
-    "primeira_fala": "Ele prometeu quinhentos pães e entregou trezentos e oitenta!",
-    "assistiu_pct": null,
-    "quando": "2026-12-17",
-    "views_youtube": 1027,
-    "curtidas_youtube": 31,
-    "curtidas_instagram": 61,
     "comentarios_instagram": 0
    },
    {
@@ -429,7 +450,7 @@
     "primeira_fala": "Todo fim de dia, sobravam quarenta pães na padaria!",
     "assistiu_pct": 61,
     "quando": "2026-12-14",
-    "views_youtube": 1008,
+    "views_youtube": 1010,
     "curtidas_youtube": 21
    },
    {
@@ -463,24 +484,45 @@
     "curtidas_youtube": 32
    },
    {
-    "titulo": "O saco de farinha de vinte e cinco quilos",
-    "tipo": "solta",
-    "gancho": "pergunta",
-    "primeira_fala": "Você compraria vinte e cinco quilos de farinha?",
-    "assistiu_pct": null,
-    "quando": "2026-12-17",
-    "views_youtube": 860,
-    "curtidas_youtube": 14
-   },
-   {
     "titulo": "Quatro reais por dia compraram o tênis",
     "tipo": "solta",
     "gancho": "numero",
     "primeira_fala": "Cento e vinte reais: esse é o tênis do Téo!",
     "assistiu_pct": null,
     "quando": "2026-12-17",
-    "views_youtube": 798,
+    "views_youtube": 895,
+    "curtidas_youtube": 19
+   },
+   {
+    "titulo": "O saco de farinha de vinte e cinco quilos",
+    "tipo": "solta",
+    "gancho": "pergunta",
+    "primeira_fala": "Você compraria vinte e cinco quilos de farinha?",
+    "assistiu_pct": null,
+    "quando": "2026-12-17",
+    "views_youtube": 862,
+    "curtidas_youtube": 14
+   },
+   {
+    "titulo": "Aumento de quarenta reais não é dinheiro novo",
+    "tipo": "solta",
+    "gancho": "numero",
+    "inspirado": "8_jIAXzRXHE",
+    "primeira_fala": "Aumento de quarenta reais, e o Téo comprou menos!",
+    "assistiu_pct": null,
+    "quando": "2026-12-18",
+    "views_youtube": 621,
     "curtidas_youtube": 17
+   },
+   {
+    "titulo": "Toda compra por impulso gruda na mão",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Na minha cidade, toda compra por impulso gruda na mão.",
+    "assistiu_pct": null,
+    "quando": "2026-12-18",
+    "views_youtube": 0,
+    "curtidas_youtube": 0
    }
   ],
   "ganchos": [
@@ -488,13 +530,13 @@
     "gancho": "na_minha_cidade",
     "videos": 1,
     "media_assistiu_pct": 49,
-    "media_views": 1014
+    "media_views": 1015
    }
   ]
  },
  "leo": {
   "episodio": 1,
-  "A": 10,
+  "A": 22,
   "B": 0,
   "opcaoA": "gasta tudo em um banho.",
   "opcaoB": "compra perfume e disfarça.",
@@ -503,16 +545,16 @@
    "A": 1
   },
   "instagram": {
-   "curtidas": 38,
-   "comentarios": 17,
-   "A": 9
+   "curtidas": 124,
+   "comentarios": 29,
+   "A": 21
   },
   "vencedor": "A",
   "historico": [
    {
     "episodio": 1,
     "titulo": "O Novo Léo: dia 1",
-    "A": 10,
+    "A": 22,
     "B": 0,
     "opcaoA": "gasta tudo em um banho.",
     "opcaoB": "compra perfume e disfarça.",
@@ -534,10 +576,10 @@
     "primeira_fala": "O Léo fede tanto que até a flor murchou!",
     "assistiu_pct": null,
     "quando": "2026-12-17",
-    "views_youtube": 1039,
-    "curtidas_youtube": 25,
-    "curtidas_instagram": 38,
-    "comentarios_instagram": 17
+    "views_youtube": 1069,
+    "curtidas_youtube": 27,
+    "curtidas_instagram": 124,
+    "comentarios_instagram": 29
    }
   ],
   "ganchos": [],
@@ -552,21 +594,21 @@
     "instagram": 17
    },
    "agora": {
-    "youtube": 658,
-    "instagram": 25
+    "youtube": 659,
+    "instagram": 39
    },
    "episodios": {
     "1": {
-     "yc": 25,
+     "yc": 27,
      "yk": 4,
-     "ic": 38,
-     "ik": 17,
-     "curtidas": 63,
-     "comentarios": 21
+     "ic": 124,
+     "ik": 29,
+     "curtidas": 151,
+     "comentarios": 33
     }
    },
-   "seguidores_novos": 25,
-   "total": 125.5
+   "seguidores_novos": 40,
+   "total": 247.5
   }
  }
 }
