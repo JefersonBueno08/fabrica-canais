@@ -1,515 +1,1128 @@
 {
  "canal": "nico",
  "periodo": [
-  "2026-12-04",
-  "2026-12-11"
+  "2026-12-10",
+  "2026-12-17"
  ],
- "gerado": "2026-12-12T04:41:52.693Z",
+ "gerado": "2026-12-18T17:00:27.053Z",
  "placar": {
-  "media_geral_views": 211,
+  "media_geral_views": 417,
   "vencedoras": [
-   "gancho=na-minha-cidade",
-   "cta=parte-2",
-   "premissa=dinheiro",
-   "tom=engracado",
-   "cta=pergunta",
-   "cta=enquete",
-   "cta=comenta"
+   "tom=alegre",
+   "genero=comedia-de-erro",
+   "gancho=confissao",
+   "genero=golpe-frustrado",
+   "gancho=contagem-regressiva",
+   "gancho=dialogo"
   ],
   "para_testar": [
-   "cta=segue",
-   "genero=ficcao-cientifica",
-   "duracao=25-30s",
-   "genero=misterio",
-   "tom=misterio",
-   "legenda=quadrinho",
-   "gancho=numero-absurdo",
-   "genero=emocionante",
-   "tom=emocionante",
-   "gancho=imagina-se",
-   "premissa=tempo",
-   "gancho=se-x-nao-y",
-   "duracao=30-40s",
+   "gancho=pergunta",
+   "premissa=patinete-promocao-extras",
+   "premissa=pix-falso",
+   "premissa=sitio-50-reais-semana",
+   "tom=calma",
+   "genero=esporte-competicao",
+   "premissa=penalti-premio",
+   "premissa=compra-em-cadeia",
+   "genero=esporte-rivalidade",
+   "premissa=juros-abusivos",
+   "premissa=entregador-falso-taxa-pix",
+   "gancho=contagem",
+   "genero=rivalidade",
+   "premissa=feira-limao-venda-fiado",
+   "genero=corrida-contra-o-relogio",
+   "premissa=leilao",
+   "premissa=taxista-pote-do-troco",
+   "gancho=numero",
+   "gancho=objeto-misterioso",
+   "premissa=dinheiro-escondido",
+   "premissa=aquario-barato-sai-caro",
+   "genero=mentor-misterioso",
+   "genero=sobrevivencia",
+   "premissa=ligacao-falso-banco",
+   "premissa=reserva-da-mae",
+   "genero=emocao",
+   "premissa=presente-um-ano-de-economia",
+   "premissa=pague-se-primeiro",
+   "tom=calmo",
+   "gancho=cena-de-acao",
    "gancho=premissa-de-filme",
+   "genero=suspense",
+   "tom=misterio",
    "gancho=relogio-de-vida",
-   "premissa=jogo",
-   "genero=esporte",
-   "cta=desafio",
-   "tom=epico",
-   "genero=comedia",
+   "duracao=25-30s",
+   "legenda=quadrinho",
+   "gancho=se-x-nao-y",
+   "genero=negocio",
+   "premissa=barraca-de-pastel",
+   "duracao=11-12min",
+   "premissa=apagao-do-pix",
+   "genero=ficcao-cientifica",
+   "duracao=10-11min",
+   "premissa=tempo",
+   "genero=negocio-rivalidade",
+   "premissa=lava-jato-balde-azul",
    "duracao=10-12min",
    "legenda=padrao",
    "gancho=regra-absurda",
    "genero=drama",
    "premissa=reserva",
-   "tom=leve"
+   "tom=leve",
+   "gancho=numero-absurdo",
+   "genero=emocionante",
+   "cta=segue",
+   "genero=comedia",
+   "duracao=30-40s",
+   "cta=comenta",
+   "genero=esporte",
+   "cta=desafio",
+   "tom=epico",
+   "cta=parte-2",
+   "gancho=imagina-se"
   ],
   "regra": "vencedora = 3+ vídeos e média de views >= 1,5x a média geral"
  },
  "melhores_variantes": [
   {
-   "variante": "cta=segue",
+   "variante": "gancho=pergunta",
    "videos": 1,
-   "views_medias": 1017,
-   "retencao_media": 61.9,
+   "views_medias": 952,
+   "retencao_media": 43,
    "inscritos": 0
   },
   {
-   "variante": "genero=ficcao-cientifica",
+   "variante": "premissa=patinete-promocao-extras",
    "videos": 1,
-   "views_medias": 837,
-   "retencao_media": 55.7,
+   "views_medias": 952,
+   "retencao_media": 43,
+   "inscritos": 0
+  },
+  {
+   "variante": "premissa=pix-falso",
+   "videos": 1,
+   "views_medias": 941,
+   "retencao_media": 55,
    "inscritos": 1
   },
   {
-   "variante": "duracao=25-30s",
-   "videos": 2,
-   "views_medias": 826,
-   "retencao_media": 53.3,
-   "inscritos": 3
-  },
-  {
-   "variante": "genero=misterio",
+   "variante": "premissa=sitio-50-reais-semana",
    "videos": 1,
-   "views_medias": 814,
-   "retencao_media": 50.9,
+   "views_medias": 906,
+   "retencao_media": 65.1,
    "inscritos": 2
   },
   {
-   "variante": "tom=misterio",
+   "variante": "tom=calma",
    "videos": 1,
-   "views_medias": 814,
-   "retencao_media": 50.9,
+   "views_medias": 906,
+   "retencao_media": 65.1,
    "inscritos": 2
   }
  ],
  "todas_variantes": [
   {
-   "variante": "cta=segue",
+   "variante": "gancho=pergunta",
    "videos": 1,
-   "views_medias": 1017,
-   "retencao_media": 61.9,
+   "views_medias": 952,
+   "retencao_media": 43,
+   "inscritos": 0
+  },
+  {
+   "variante": "premissa=patinete-promocao-extras",
+   "videos": 1,
+   "views_medias": 952,
+   "retencao_media": 43,
+   "inscritos": 0
+  },
+  {
+   "variante": "premissa=pix-falso",
+   "videos": 1,
+   "views_medias": 941,
+   "retencao_media": 55,
+   "inscritos": 1
+  },
+  {
+   "variante": "premissa=sitio-50-reais-semana",
+   "videos": 1,
+   "views_medias": 906,
+   "retencao_media": 65.1,
+   "inscritos": 2
+  },
+  {
+   "variante": "tom=calma",
+   "videos": 1,
+   "views_medias": 906,
+   "retencao_media": 65.1,
+   "inscritos": 2
+  },
+  {
+   "variante": "genero=esporte-competicao",
+   "videos": 1,
+   "views_medias": 900,
+   "retencao_media": 49.2,
+   "inscritos": 1
+  },
+  {
+   "variante": "premissa=penalti-premio",
+   "videos": 1,
+   "views_medias": 900,
+   "retencao_media": 49.2,
+   "inscritos": 1
+  },
+  {
+   "variante": "premissa=compra-em-cadeia",
+   "videos": 1,
+   "views_medias": 898,
+   "retencao_media": 50.4,
+   "inscritos": 2
+  },
+  {
+   "variante": "genero=esporte-rivalidade",
+   "videos": 1,
+   "views_medias": 897,
+   "retencao_media": 73,
+   "inscritos": 1
+  },
+  {
+   "variante": "premissa=juros-abusivos",
+   "videos": 1,
+   "views_medias": 897,
+   "retencao_media": 73,
+   "inscritos": 1
+  },
+  {
+   "variante": "premissa=entregador-falso-taxa-pix",
+   "videos": 1,
+   "views_medias": 894,
+   "retencao_media": 41.3,
+   "inscritos": 2
+  },
+  {
+   "variante": "gancho=contagem",
+   "videos": 1,
+   "views_medias": 893,
+   "retencao_media": 44.7,
+   "inscritos": 1
+  },
+  {
+   "variante": "genero=rivalidade",
+   "videos": 1,
+   "views_medias": 893,
+   "retencao_media": 44.7,
+   "inscritos": 1
+  },
+  {
+   "variante": "premissa=feira-limao-venda-fiado",
+   "videos": 1,
+   "views_medias": 893,
+   "retencao_media": 44.7,
+   "inscritos": 1
+  },
+  {
+   "variante": "genero=corrida-contra-o-relogio",
+   "videos": 1,
+   "views_medias": 884,
+   "retencao_media": 35.8,
+   "inscritos": 3
+  },
+  {
+   "variante": "premissa=leilao",
+   "videos": 1,
+   "views_medias": 884,
+   "retencao_media": 35.8,
+   "inscritos": 3
+  },
+  {
+   "variante": "tom=alegre",
+   "videos": 4,
+   "views_medias": 821,
+   "retencao_media": 53,
+   "inscritos": 3
+  },
+  {
+   "variante": "genero=comedia-de-erro",
+   "videos": 3,
+   "views_medias": 795,
+   "retencao_media": 46.3,
+   "inscritos": 2
+  },
+  {
+   "variante": "gancho=confissao",
+   "videos": 3,
+   "views_medias": 794,
+   "retencao_media": 55.2,
+   "inscritos": 3
+  },
+  {
+   "variante": "genero=golpe-frustrado",
+   "videos": 3,
+   "views_medias": 759,
+   "retencao_media": 51.8,
+   "inscritos": 3
+  },
+  {
+   "variante": "premissa=taxista-pote-do-troco",
+   "videos": 1,
+   "views_medias": 723,
+   "retencao_media": 74.3,
+   "inscritos": 1
+  },
+  {
+   "variante": "gancho=contagem-regressiva",
+   "videos": 3,
+   "views_medias": 712,
+   "retencao_media": 45.3,
+   "inscritos": 4
+  },
+  {
+   "variante": "gancho=dialogo",
+   "videos": 4,
+   "views_medias": 702,
+   "retencao_media": 65.2,
+   "inscritos": 4
+  },
+  {
+   "variante": "gancho=numero",
+   "videos": 2,
+   "views_medias": 650,
+   "retencao_media": 51.3,
+   "inscritos": 3
+  },
+  {
+   "variante": "gancho=objeto-misterioso",
+   "videos": 1,
+   "views_medias": 636,
+   "retencao_media": 60.5,
+   "inscritos": 1
+  },
+  {
+   "variante": "premissa=dinheiro-escondido",
+   "videos": 1,
+   "views_medias": 636,
+   "retencao_media": 60.5,
+   "inscritos": 1
+  },
+  {
+   "variante": "duracao=30s",
+   "videos": 19,
+   "views_medias": 614,
+   "retencao_media": 54.7,
+   "inscritos": 16
+  },
+  {
+   "variante": "legenda=pop",
+   "videos": 16,
+   "views_medias": 540,
+   "retencao_media": 49.8,
+   "inscritos": 12
+  },
+  {
+   "variante": "premissa=aquario-barato-sai-caro",
+   "videos": 1,
+   "views_medias": 535,
+   "retencao_media": 45.6,
+   "inscritos": 0
+  },
+  {
+   "variante": "tom=tenso",
+   "videos": 11,
+   "views_medias": 529,
+   "retencao_media": 44.1,
+   "inscritos": 9
+  },
+  {
+   "variante": "genero=mentor-misterioso",
+   "videos": 2,
+   "views_medias": 509,
+   "retencao_media": 73.2,
+   "inscritos": 1
+  },
+  {
+   "variante": "cta=pergunta",
+   "videos": 25,
+   "views_medias": 466,
+   "retencao_media": 49.4,
+   "inscritos": 16
+  },
+  {
+   "variante": "genero=sobrevivencia",
+   "videos": 2,
+   "views_medias": 461,
+   "retencao_media": 34.3,
+   "inscritos": 2
+  },
+  {
+   "variante": "premissa=ligacao-falso-banco",
+   "videos": 1,
+   "views_medias": 443,
+   "retencao_media": 59,
+   "inscritos": 0
+  },
+  {
+   "variante": "premissa=reserva-da-mae",
+   "videos": 1,
+   "views_medias": 401,
+   "retencao_media": 52.2,
+   "inscritos": 1
+  },
+  {
+   "variante": "genero=misterio",
+   "videos": 3,
+   "views_medias": 358,
+   "retencao_media": 52.1,
+   "inscritos": 2
+  },
+  {
+   "variante": "genero=emocao",
+   "videos": 1,
+   "views_medias": 351,
+   "retencao_media": 50.9,
+   "inscritos": 0
+  },
+  {
+   "variante": "premissa=presente-um-ano-de-economia",
+   "videos": 1,
+   "views_medias": 351,
+   "retencao_media": 50.9,
+   "inscritos": 0
+  },
+  {
+   "variante": "legenda=caixa",
+   "videos": 9,
+   "views_medias": 343,
+   "retencao_media": 35.8,
+   "inscritos": 4
+  },
+  {
+   "variante": "premissa=pague-se-primeiro",
+   "videos": 1,
+   "views_medias": 295,
+   "retencao_media": 72,
+   "inscritos": 0
+  },
+  {
+   "variante": "tom=calmo",
+   "videos": 1,
+   "views_medias": 295,
+   "retencao_media": 72,
+   "inscritos": 0
+  },
+  {
+   "variante": "tom=emocionante",
+   "videos": 5,
+   "views_medias": 281,
+   "retencao_media": 41.7,
+   "inscritos": 2
+  },
+  {
+   "variante": "gancho=cena-de-acao",
+   "videos": 2,
+   "views_medias": 226,
+   "retencao_media": 30.8,
+   "inscritos": 0
+  },
+  {
+   "variante": "gancho=premissa-de-filme",
+   "videos": 1,
+   "views_medias": 83,
+   "retencao_media": 75.6,
+   "inscritos": 0
+  },
+  {
+   "variante": "genero=suspense",
+   "videos": 2,
+   "views_medias": 59,
+   "retencao_media": 59.9,
+   "inscritos": 0
+  },
+  {
+   "variante": "tom=misterio",
+   "videos": 1,
+   "views_medias": 36,
+   "retencao_media": 43.7,
+   "inscritos": 0
+  },
+  {
+   "variante": "gancho=relogio-de-vida",
+   "videos": 1,
+   "views_medias": 35,
+   "retencao_media": 44.2,
+   "inscritos": 0
+  },
+  {
+   "variante": "cta=enquete",
+   "videos": 4,
+   "views_medias": 31,
+   "retencao_media": 29.8,
+   "inscritos": 0
+  },
+  {
+   "variante": "duracao=25-30s",
+   "videos": 2,
+   "views_medias": 25,
+   "retencao_media": 48.4,
+   "inscritos": 0
+  },
+  {
+   "variante": "legenda=quadrinho",
+   "videos": 2,
+   "views_medias": 20,
+   "retencao_media": 34.4,
+   "inscritos": 0
+  },
+  {
+   "variante": "gancho=se-x-nao-y",
+   "videos": 2,
+   "views_medias": 18,
+   "retencao_media": 21.9,
+   "inscritos": 0
+  },
+  {
+   "variante": "genero=negocio",
+   "videos": 1,
+   "views_medias": 16,
+   "retencao_media": 19.9,
+   "inscritos": 0
+  },
+  {
+   "variante": "premissa=barraca-de-pastel",
+   "videos": 1,
+   "views_medias": 16,
+   "retencao_media": 19.9,
+   "inscritos": 0
+  },
+  {
+   "variante": "duracao=11-12min",
+   "videos": 1,
+   "views_medias": 16,
+   "retencao_media": 19.9,
+   "inscritos": 0
+  },
+  {
+   "variante": "premissa=apagao-do-pix",
+   "videos": 1,
+   "views_medias": 15,
+   "retencao_media": 3.5,
+   "inscritos": 0
+  },
+  {
+   "variante": "premissa=dinheiro",
+   "videos": 13,
+   "views_medias": 13,
+   "retencao_media": 34.8,
    "inscritos": 0
   },
   {
    "variante": "genero=ficcao-cientifica",
    "videos": 1,
-   "views_medias": 837,
-   "retencao_media": 55.7,
-   "inscritos": 1
-  },
-  {
-   "variante": "duracao=25-30s",
-   "videos": 2,
-   "views_medias": 826,
-   "retencao_media": 53.3,
-   "inscritos": 3
-  },
-  {
-   "variante": "genero=misterio",
-   "videos": 1,
-   "views_medias": 814,
-   "retencao_media": 50.9,
-   "inscritos": 2
-  },
-  {
-   "variante": "tom=misterio",
-   "videos": 1,
-   "views_medias": 814,
-   "retencao_media": 50.9,
-   "inscritos": 2
-  },
-  {
-   "variante": "legenda=quadrinho",
-   "videos": 2,
-   "views_medias": 752,
-   "retencao_media": 44.7,
-   "inscritos": 4
-  },
-  {
-   "variante": "gancho=numero-absurdo",
-   "videos": 1,
-   "views_medias": 690,
-   "retencao_media": 38.5,
-   "inscritos": 2
-  },
-  {
-   "variante": "genero=emocionante",
-   "videos": 1,
-   "views_medias": 690,
-   "retencao_media": 38.5,
-   "inscritos": 2
-  },
-  {
-   "variante": "tom=emocionante",
-   "videos": 1,
-   "views_medias": 690,
-   "retencao_media": 38.5,
-   "inscritos": 2
-  },
-  {
-   "variante": "gancho=na-minha-cidade",
-   "videos": 6,
-   "views_medias": 564,
-   "retencao_media": 46.4,
-   "inscritos": 2
-  },
-  {
-   "variante": "gancho=imagina-se",
-   "videos": 2,
-   "views_medias": 560,
-   "retencao_media": 38.6,
+   "views_medias": 13,
+   "retencao_media": 53,
    "inscritos": 0
   },
   {
-   "variante": "cta=parte-2",
-   "videos": 3,
-   "views_medias": 448,
-   "retencao_media": 52.3,
+   "variante": "duracao=10-11min",
+   "videos": 2,
+   "views_medias": 12,
+   "retencao_media": 3.1,
    "inscritos": 0
   },
   {
    "variante": "premissa=tempo",
    "videos": 2,
-   "views_medias": 433,
-   "retencao_media": 55.8,
-   "inscritos": 1
+   "views_medias": 8,
+   "retencao_media": 26.5,
+   "inscritos": 0
   },
   {
-   "variante": "gancho=se-x-nao-y",
-   "videos": 2,
-   "views_medias": 425,
-   "retencao_media": 54.5,
-   "inscritos": 2
+   "variante": "genero=negocio-rivalidade",
+   "videos": 1,
+   "views_medias": 8,
+   "retencao_media": 2.6,
+   "inscritos": 0
   },
   {
-   "variante": "premissa=dinheiro",
-   "videos": 19,
-   "views_medias": 416,
-   "retencao_media": 43,
-   "inscritos": 8
-  },
-  {
-   "variante": "tom=engracado",
-   "videos": 17,
-   "views_medias": 393,
-   "retencao_media": 41.4,
-   "inscritos": 4
-  },
-  {
-   "variante": "cta=pergunta",
-   "videos": 8,
-   "views_medias": 364,
-   "retencao_media": 146.7,
-   "inscritos": 5
-  },
-  {
-   "variante": "duracao=30-40s",
-   "videos": 2,
-   "views_medias": 363,
-   "retencao_media": 48.3,
-   "inscritos": 2
-  },
-  {
-   "variante": "cta=enquete",
-   "videos": 4,
-   "views_medias": 333,
-   "retencao_media": 46.6,
-   "inscritos": 3
-  },
-  {
-   "variante": "cta=comenta",
-   "videos": 7,
-   "views_medias": 321,
-   "retencao_media": 31.4,
-   "inscritos": 1
-  },
-  {
-   "variante": "legenda=pop",
-   "videos": 4,
-   "views_medias": 264,
-   "retencao_media": 255.7,
-   "inscritos": 2
+   "variante": "premissa=lava-jato-balde-azul",
+   "videos": 1,
+   "views_medias": 8,
+   "retencao_media": 2.6,
+   "inscritos": 0
   },
   {
    "variante": "gancho=e-se",
-   "videos": 9,
-   "views_medias": 241,
-   "retencao_media": 38.4,
-   "inscritos": 2
-  },
-  {
-   "variante": "gancho=premissa-de-filme",
-   "videos": 2,
-   "views_medias": 239,
-   "retencao_media": 47,
+   "videos": 8,
+   "views_medias": 6,
+   "retencao_media": 35,
    "inscritos": 0
   },
   {
-   "variante": "genero=suspense",
+   "variante": "gancho=na-minha-cidade",
    "videos": 3,
-   "views_medias": 220,
-   "retencao_media": 49.1,
-   "inscritos": 1
-  },
-  {
-   "variante": "tom=tenso",
-   "videos": 3,
-   "views_medias": 220,
-   "retencao_media": 49.1,
-   "inscritos": 1
-  },
-  {
-   "variante": "gancho=relogio-de-vida",
-   "videos": 1,
-   "views_medias": 182,
-   "retencao_media": 53.5,
-   "inscritos": 1
-  },
-  {
-   "variante": "legenda=caixa",
-   "videos": 3,
-   "views_medias": 171,
-   "retencao_media": 50.7,
+   "views_medias": 6,
+   "retencao_media": 20.2,
    "inscritos": 0
   },
   {
-   "variante": "duracao=30s",
-   "videos": 4,
-   "views_medias": 167,
-   "retencao_media": 251.3,
-   "inscritos": 1
-  },
-  {
-   "variante": "premissa=jogo",
-   "videos": 2,
-   "views_medias": 51,
-   "retencao_media": 33.8,
+   "variante": "tom=engracado",
+   "videos": 10,
+   "views_medias": 3,
+   "retencao_media": 31.7,
    "inscritos": 0
-  },
-  {
-   "variante": "genero=esporte",
-   "videos": 1,
-   "views_medias": 28,
-   "retencao_media": 55.8,
-   "inscritos": 0
-  },
-  {
-   "variante": "cta=desafio",
-   "videos": 1,
-   "views_medias": 28,
-   "retencao_media": 55.8,
-   "inscritos": 0
-  },
-  {
-   "variante": "tom=epico",
-   "videos": 1,
-   "views_medias": 28,
-   "retencao_media": 55.8,
-   "inscritos": 0
-  },
-  {
-   "variante": "genero=comedia",
-   "videos": 2,
-   "views_medias": 22,
-   "retencao_media": 40.9,
-   "inscritos": 1
   },
   {
    "variante": "duracao=10-12min",
    "videos": 2,
-   "views_medias": 19,
-   "retencao_media": 39.8,
-   "inscritos": 1
+   "views_medias": 3,
+   "retencao_media": 0,
+   "inscritos": 0
   },
   {
    "variante": "legenda=padrao",
    "videos": 1,
-   "views_medias": 9,
-   "retencao_media": 23.7,
-   "inscritos": 1
+   "views_medias": 3,
+   "retencao_media": 0,
+   "inscritos": 0
   },
   {
    "variante": "gancho=regra-absurda",
    "videos": 1,
-   "views_medias": 7,
-   "retencao_media": 857.9,
+   "views_medias": 3,
+   "retencao_media": 47.2,
    "inscritos": 0
   },
   {
    "variante": "genero=drama",
    "videos": 1,
-   "views_medias": 7,
-   "retencao_media": 857.9,
+   "views_medias": 3,
+   "retencao_media": 47.2,
    "inscritos": 0
   },
   {
    "variante": "premissa=reserva",
    "videos": 1,
-   "views_medias": 7,
-   "retencao_media": 857.9,
+   "views_medias": 3,
+   "retencao_media": 47.2,
    "inscritos": 0
   },
   {
    "variante": "tom=leve",
    "videos": 1,
-   "views_medias": 7,
-   "retencao_media": 857.9,
+   "views_medias": 3,
+   "retencao_media": 47.2,
+   "inscritos": 0
+  },
+  {
+   "variante": "gancho=numero-absurdo",
+   "videos": 1,
+   "views_medias": 3,
+   "retencao_media": 25.1,
+   "inscritos": 0
+  },
+  {
+   "variante": "genero=emocionante",
+   "videos": 1,
+   "views_medias": 3,
+   "retencao_media": 25.1,
+   "inscritos": 0
+  },
+  {
+   "variante": "cta=segue",
+   "videos": 1,
+   "views_medias": 3,
+   "retencao_media": 7.5,
+   "inscritos": 0
+  },
+  {
+   "variante": "genero=comedia",
+   "videos": 2,
+   "views_medias": 2,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "duracao=30-40s",
+   "videos": 2,
+   "views_medias": 2,
+   "retencao_media": 12.6,
+   "inscritos": 0
+  },
+  {
+   "variante": "cta=comenta",
+   "videos": 2,
+   "views_medias": 2,
+   "retencao_media": 45,
+   "inscritos": 0
+  },
+  {
+   "variante": "genero=esporte",
+   "videos": 1,
+   "views_medias": 2,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "cta=desafio",
+   "videos": 1,
+   "views_medias": 2,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "tom=epico",
+   "videos": 1,
+   "views_medias": 2,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "cta=parte-2",
+   "videos": 2,
+   "views_medias": 1,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "gancho=imagina-se",
+   "videos": 1,
+   "views_medias": 0,
+   "retencao_media": 0,
    "inscritos": 0
   }
  ],
  "videos": [
   {
-   "id": "dhlJvurjmbk",
-   "link": "https://youtu.be/dhlJvurjmbk",
-   "views": 1028,
-   "minutos": 201,
-   "retencao_pct": 40,
+   "id": "q4ZtbKG4kwk",
+   "link": "https://youtu.be/q4ZtbKG4kwk",
+   "views": 1093,
+   "minutos": 330,
+   "retencao_pct": 62.7,
+   "inscritos": 2,
+   "item": "2026-12-12-padaria-ep1",
+   "tipo": "youtube_shorts",
+   "titulo": "Padaria da Cida",
+   "variante": null
+  },
+  {
+   "id": "DDaxLuz5hrU",
+   "link": "https://youtu.be/DDaxLuz5hrU",
+   "views": 998,
+   "minutos": 229,
+   "retencao_pct": 61.5,
+   "inscritos": 3,
+   "item": "2026-12-14-padaria-solta-20h-pao-que-sobra",
+   "tipo": "youtube_shorts",
+   "titulo": "O pão que sobra é dinheiro jogado fora",
+   "variante": null
+  },
+  {
+   "id": "wJ_HbeRZfMg",
+   "link": "https://youtu.be/wJ_HbeRZfMg",
+   "views": 998,
+   "minutos": 279,
+   "retencao_pct": 65.7,
+   "inscritos": 2,
+   "item": "2026-12-14-padaria-solta-08h-caderno-do-cafe",
+   "tipo": "youtube_shorts",
+   "titulo": "O dinheiro que sumia do caixa",
+   "variante": null
+  },
+  {
+   "id": "sIO47fknSQE",
+   "link": "https://youtu.be/sIO47fknSQE",
+   "views": 968,
+   "minutos": 280,
+   "retencao_pct": 73.4,
    "inscritos": 0,
-   "item": "2026-12-03-pedagio-do-quero-curto2",
+   "item": "2026-12-14-padaria-solta-12h-leve-dois",
    "tipo": "youtube_shorts",
-   "titulo": "Imagina a sua mesada sumindo a cada palavra",
-   "variante": {
-    "gancho": "imagina-se",
-    "premissa": "dinheiro",
-    "cta": "comenta",
-    "tom": "engracado"
-   }
+   "titulo": "Vendeu tudo e perdeu dinheiro",
+   "variante": null
   },
   {
-   "id": "ZwpZKRSXDiM",
-   "link": "https://youtu.be/ZwpZKRSXDiM",
-   "views": 1017,
-   "minutos": 382,
-   "retencao_pct": 75.4,
+   "id": "6k-aTemlFdQ",
+   "link": "https://youtu.be/6k-aTemlFdQ",
+   "views": 952,
+   "minutos": 112,
+   "retencao_pct": 43,
    "inscritos": 0,
-   "item": "2026-12-04-centavo-dobra-curto1",
+   "item": "2026-12-13-patinete-49-reais-curto4",
    "tipo": "youtube_shorts",
-   "titulo": "E se você trocasse R$ 1 milhão por 1 centavo que dobra?",
+   "titulo": "O patinete custava R$ 49,90. O Lucas gastou quase R$ 400 🛴",
    "variante": {
-    "gancho": "e-se",
-    "premissa": "dinheiro",
-    "cta": "parte-2",
-    "tom": "engracado"
-   }
-  },
-  {
-   "id": "yj8oSTHgCaQ",
-   "link": "https://youtu.be/yj8oSTHgCaQ",
-   "views": 1017,
-   "minutos": 326,
-   "retencao_pct": 61.9,
-   "inscritos": 0,
-   "item": "2026-12-04-centavo-dobra-curto2",
-   "tipo": "youtube_shorts",
-   "titulo": "O Lucas pegou R$ 1 milhão e ficou sem nada em 14 dias",
-   "variante": {
-    "gancho": "na-minha-cidade",
-    "premissa": "dinheiro",
-    "cta": "segue",
-    "tom": "engracado"
-   }
-  },
-  {
-   "id": "qDMfX0gizvM",
-   "link": "https://youtu.be/qDMfX0gizvM",
-   "views": 963,
-   "minutos": 188,
-   "retencao_pct": 43.2,
-   "inscritos": 1,
-   "item": "2026-12-05-divida-dobra-curto2",
-   "tipo": "youtube_shorts",
-   "titulo": "Paguei R$ 3.200 por uma pipa de R$ 50",
-   "variante": {
-    "gancho": "na-minha-cidade",
-    "premissa": "dinheiro",
-    "cta": "comenta",
-    "tom": "engracado"
-   }
-  },
-  {
-   "id": "-wMIklCm2-E",
-   "link": "https://youtu.be/-wMIklCm2-E",
-   "views": 957,
-   "minutos": 209,
-   "retencao_pct": 46.2,
-   "inscritos": 1,
-   "item": "2026-12-05-divida-dobra-curto1",
-   "tipo": "youtube_shorts",
-   "titulo": "E se uma dívida de R$ 50 virasse R$ 26 bilhões?",
-   "variante": {
-    "gancho": "e-se",
-    "premissa": "dinheiro",
-    "cta": "pergunta",
-    "tom": "engracado"
-   }
-  },
-  {
-   "id": "MU8PgnaUJE4",
-   "link": "https://youtu.be/MU8PgnaUJE4",
-   "views": 837,
-   "minutos": 160,
-   "retencao_pct": 55.7,
-   "inscritos": 1,
-   "item": "2026-12-08-preco-em-horas-curto1",
-   "tipo": "youtube_shorts",
-   "titulo": "Na minha cidade, o preço de tudo vem em horas de trabalho",
-   "variante": {
-    "gancho": "na-minha-cidade",
-    "genero": "ficcao-cientifica",
-    "premissa": "tempo",
-    "duracao": "25-30s",
+    "gancho": "pergunta",
+    "genero": "comedia-de-erro",
+    "premissa": "patinete-promocao-extras",
+    "duracao": "30s",
     "legenda": "pop",
     "cta": "pergunta",
-    "tom": "engracado"
+    "tom": "alegre"
    }
   },
   {
-   "id": "7VC4h7ijJXc",
-   "link": "https://youtu.be/7VC4h7ijJXc",
-   "views": 814,
-   "minutos": 173,
-   "retencao_pct": 50.9,
-   "inscritos": 2,
-   "item": "2026-12-08-cinco-reais-misterio-curto2",
+   "id": "NUHcjhiGxQ0",
+   "link": "https://youtu.be/NUHcjhiGxQ0",
+   "views": 941,
+   "minutos": 132,
+   "retencao_pct": 55,
+   "inscritos": 1,
+   "item": "2026-12-10-golpe-pix-rodoviaria-curto6",
    "tipo": "youtube_shorts",
-   "titulo": "Se aparecer R$ 5 na sua carteira, NÃO gaste",
+   "titulo": "Quase mandei R$ 800 pro GOLPISTA na rodoviária 😨",
    "variante": {
-    "gancho": "se-x-nao-y",
+    "gancho": "confissao",
+    "genero": "golpe-frustrado",
+    "premissa": "pix-falso",
+    "duracao": "30s",
+    "legenda": "pop",
+    "cta": "pergunta",
+    "tom": "tenso"
+   }
+  },
+  {
+   "id": "XA-yRC0498g",
+   "link": "https://youtu.be/XA-yRC0498g",
+   "views": 938,
+   "minutos": 101,
+   "retencao_pct": 38.6,
+   "inscritos": 1,
+   "item": "2026-12-15-padaria-solta-12h-pote-da-geladeira",
+   "tipo": "youtube_shorts",
+   "titulo": "O pote do dia do susto",
+   "variante": null
+  },
+  {
+   "id": "UZQ9pAm0tj8",
+   "link": "https://youtu.be/UZQ9pAm0tj8",
+   "views": 934,
+   "minutos": 240,
+   "retencao_pct": 59.7,
+   "inscritos": 2,
+   "item": "2026-12-15-padaria-solta-08h-fiado-farinha",
+   "tipo": "youtube_shorts",
+   "titulo": "Fiado não paga a farinha",
+   "variante": null
+  },
+  {
+   "id": "lvoo7XwKZyg",
+   "link": "https://youtu.be/lvoo7XwKZyg",
+   "views": 928,
+   "minutos": 211,
+   "retencao_pct": 49.4,
+   "inscritos": 2,
+   "item": "2026-12-15-padaria-ep3",
+   "tipo": "youtube_shorts",
+   "titulo": "O mercadão baixou o pão pra 50 centavos",
+   "variante": null
+  },
+  {
+   "id": "JarUe1aQD8Y",
+   "link": "https://youtu.be/JarUe1aQD8Y",
+   "views": 906,
+   "minutos": 114,
+   "retencao_pct": 65.1,
+   "inscritos": 2,
+   "item": "2026-12-13-sitio-50-reais-semana-curto3",
+   "tipo": "youtube_shorts",
+   "titulo": "Meu tio me deixou no sítio com R$ 50 pra 7 dias. Quase não deu 🌾",
+   "variante": {
+    "gancho": "confissao",
+    "genero": "sobrevivencia",
+    "premissa": "sitio-50-reais-semana",
+    "duracao": "30s",
+    "legenda": "pop",
+    "cta": "pergunta",
+    "tom": "calma"
+   }
+  },
+  {
+   "id": "OMqO1hPhBR4",
+   "link": "https://youtu.be/OMqO1hPhBR4",
+   "views": 900,
+   "minutos": 123,
+   "retencao_pct": 49.2,
+   "inscritos": 1,
+   "item": "2026-12-11-penalti-premio-curto1",
+   "tipo": "youtube_shorts",
+   "titulo": "Eu perdi o pênalti e fiquei devendo R$ 500 pro time ⚽",
+   "variante": {
+    "gancho": "contagem-regressiva",
+    "genero": "esporte-competicao",
+    "premissa": "penalti-premio",
+    "duracao": "30s",
+    "legenda": "pop",
+    "cta": "pergunta",
+    "tom": "tenso"
+   }
+  },
+  {
+   "id": "zFJJSNoERh8",
+   "link": "https://youtu.be/zFJJSNoERh8",
+   "views": 898,
+   "minutos": 104,
+   "retencao_pct": 50.4,
+   "inscritos": 2,
+   "item": "2026-12-11-cabo-9-reais-curto3",
+   "tipo": "youtube_shorts",
+   "titulo": "Comprei um cabo de R$ 9 e saí devendo R$ 1.309 😂",
+   "variante": {
+    "gancho": "numero",
+    "genero": "comedia-de-erro",
+    "premissa": "compra-em-cadeia",
+    "duracao": "30s",
+    "legenda": "pop",
+    "cta": "pergunta",
+    "tom": "alegre"
+   }
+  },
+  {
+   "id": "9VzO_w5sM-M",
+   "link": "https://youtu.be/9VzO_w5sM-M",
+   "views": 897,
+   "minutos": 185,
+   "retencao_pct": 73,
+   "inscritos": 1,
+   "item": "2026-12-10-emprestimo-do-beto-curto4",
+   "tipo": "youtube_shorts",
+   "titulo": "Me empresta R$ 30 e devolve R$ 50 sábado? ARMADILHA",
+   "variante": {
+    "gancho": "dialogo",
+    "genero": "esporte-rivalidade",
+    "premissa": "juros-abusivos",
+    "duracao": "30s",
+    "legenda": "caixa",
+    "cta": "pergunta",
+    "tom": "alegre"
+   }
+  },
+  {
+   "id": "KwsVLsYCKoc",
+   "link": "https://youtu.be/KwsVLsYCKoc",
+   "views": 894,
+   "minutos": 59,
+   "retencao_pct": 41.3,
+   "inscritos": 2,
+   "item": "2026-12-13-entregador-taxa-pix-curto2",
+   "tipo": "youtube_shorts",
+   "titulo": "O entregador cobrou R$ 80 no Pix na porta da minha tia. Era golpe 📦",
+   "variante": {
+    "gancho": "dialogo",
+    "genero": "golpe-frustrado",
+    "premissa": "entregador-falso-taxa-pix",
+    "duracao": "30s",
+    "legenda": "caixa",
+    "cta": "pergunta",
+    "tom": "tenso"
+   }
+  },
+  {
+   "id": "7ZF2H_52kHA",
+   "link": "https://youtu.be/7ZF2H_52kHA",
+   "views": 893,
+   "minutos": 65,
+   "retencao_pct": 44.7,
+   "inscritos": 1,
+   "item": "2026-12-13-feira-limao-fiado-curto1",
+   "tipo": "youtube_shorts",
+   "titulo": "Faltavam 10 segundos e o Beto jurava que tinha ganhado a barraca 🍋",
+   "variante": {
+    "gancho": "contagem",
+    "genero": "rivalidade",
+    "premissa": "feira-limao-venda-fiado",
+    "duracao": "30s",
+    "legenda": "pop",
+    "cta": "pergunta",
+    "tom": "tenso"
+   }
+  },
+  {
+   "id": "9lNIri5-iT4",
+   "link": "https://youtu.be/9lNIri5-iT4",
+   "views": 884,
+   "minutos": 87,
+   "retencao_pct": 35.8,
+   "inscritos": 3,
+   "item": "2026-12-10-leilao-maquina-da-vo-curto3",
+   "tipo": "youtube_shorts",
+   "titulo": "9 MINUTOS pra salvar a máquina de costura da minha vó",
+   "variante": {
+    "gancho": "contagem-regressiva",
+    "genero": "corrida-contra-o-relogio",
+    "premissa": "leilao",
+    "duracao": "30s",
+    "legenda": "pop",
+    "cta": "pergunta",
+    "tom": "tenso"
+   }
+  },
+  {
+   "id": "JzIEfpgEOVw",
+   "link": "https://youtu.be/JzIEfpgEOVw",
+   "views": 836,
+   "minutos": 242,
+   "retencao_pct": 78.3,
+   "inscritos": 0,
+   "item": "2026-12-14-padaria-ep2",
+   "tipo": "youtube_shorts",
+   "titulo": "A vó gravou a receita com o dedo na câmera",
+   "variante": null
+  },
+  {
+   "id": "EV4aOvFNqYk",
+   "link": "https://youtu.be/EV4aOvFNqYk",
+   "views": 723,
+   "minutos": 99,
+   "retencao_pct": 74.3,
+   "inscritos": 1,
+   "item": "2026-12-12-taxista-troco-curto1",
+   "tipo": "youtube_shorts",
+   "titulo": "O taxista me pediu o troco e me mostrou o pote de R$ 7.300 🚕",
+   "variante": {
+    "gancho": "dialogo",
+    "genero": "mentor-misterioso",
+    "premissa": "taxista-pote-do-troco",
+    "duracao": "30s",
+    "legenda": "pop",
+    "cta": "pergunta",
+    "tom": "tenso"
+   }
+  },
+  {
+   "id": "zpeyz6Uy65s",
+   "link": "https://youtu.be/zpeyz6Uy65s",
+   "views": 636,
+   "minutos": 84,
+   "retencao_pct": 60.5,
+   "inscritos": 1,
+   "item": "2026-12-10-ferro-velho-geladeira-curto5",
+   "tipo": "youtube_shorts",
+   "titulo": "Achei R$ 4.000 dentro de uma geladeira velha",
+   "variante": {
+    "gancho": "objeto-misterioso",
     "genero": "misterio",
-    "premissa": "dinheiro",
-    "duracao": "25-30s",
-    "legenda": "quadrinho",
-    "cta": "enquete",
-    "tom": "misterio"
-   }
-  },
-  {
-   "id": "wNXu_uuHYnk",
-   "link": "https://youtu.be/wNXu_uuHYnk",
-   "views": 690,
-   "minutos": 97,
-   "retencao_pct": 38.5,
-   "inscritos": 2,
-   "item": "2026-12-07-um-real-por-dia-curto2",
-   "tipo": "youtube_shorts",
-   "titulo": "R$ 1 por dia levou minha vó até o MAR",
-   "variante": {
-    "gancho": "numero-absurdo",
-    "genero": "emocionante",
-    "premissa": "dinheiro",
-    "duracao": "30-40s",
-    "legenda": "quadrinho",
+    "premissa": "dinheiro-escondido",
+    "duracao": "30s",
+    "legenda": "caixa",
     "cta": "pergunta",
     "tom": "emocionante"
    }
   },
   {
+   "id": "h5kAnOXVOZA",
+   "link": "https://youtu.be/h5kAnOXVOZA",
+   "views": 554,
+   "minutos": 69,
+   "retencao_pct": 54.7,
+   "inscritos": 0,
+   "item": "2026-12-15-padaria-solta-20h-juros-do-menino",
+   "tipo": "youtube_shorts",
+   "titulo": "Cinquenta emprestados viraram noventa",
+   "variante": null
+  },
+  {
+   "id": "RcZtj_WvXzM",
+   "link": "https://youtu.be/RcZtj_WvXzM",
+   "views": 535,
+   "minutos": 41,
+   "retencao_pct": 45.6,
+   "inscritos": 0,
+   "item": "2026-12-12-aquario-30-reais-curto2",
+   "tipo": "youtube_shorts",
+   "titulo": "Comprei um aquário de R$ 30 e gastei R$ 412 😂🐠",
+   "variante": {
+    "gancho": "confissao",
+    "genero": "comedia-de-erro",
+    "premissa": "aquario-barato-sai-caro",
+    "duracao": "30s",
+    "legenda": "caixa",
+    "cta": "pergunta",
+    "tom": "alegre"
+   }
+  },
+  {
+   "id": "EiJnvua6O4U",
+   "link": "https://youtu.be/EiJnvua6O4U",
+   "views": 443,
+   "minutos": 43,
+   "retencao_pct": 59,
+   "inscritos": 0,
+   "item": "2026-12-12-banco-ligou-vo-curto3",
+   "tipo": "youtube_shorts",
+   "titulo": "O \"banco\" ligou pra minha vó: \"transfira tudo AGORA\" 📞🚨",
+   "variante": {
+    "gancho": "cena-de-acao",
+    "genero": "golpe-frustrado",
+    "premissa": "ligacao-falso-banco",
+    "duracao": "30s",
+    "legenda": "pop",
+    "cta": "pergunta",
+    "tom": "tenso"
+   }
+  },
+  {
+   "id": "Hcet7uuCVPI",
+   "link": "https://youtu.be/Hcet7uuCVPI",
+   "views": 401,
+   "minutos": 26,
+   "retencao_pct": 52.2,
+   "inscritos": 1,
+   "item": "2026-12-11-mochila-300-reais-curto4",
+   "tipo": "youtube_shorts",
+   "titulo": "Apareceram R$ 300 na minha mochila e ninguém assumiu 😨",
+   "variante": {
+    "gancho": "numero",
+    "genero": "misterio",
+    "premissa": "reserva-da-mae",
+    "duracao": "30s",
+    "legenda": "pop",
+    "cta": "pergunta",
+    "tom": "emocionante"
+   }
+  },
+  {
+   "id": "kwmdE52itYE",
+   "link": "https://youtu.be/kwmdE52itYE",
+   "views": 351,
+   "minutos": 22,
+   "retencao_pct": 50.9,
+   "inscritos": 0,
+   "item": "2026-12-12-presente-5-reais-semana-curto4",
+   "tipo": "youtube_shorts",
+   "titulo": "Guardei R$ 5 por semana durante um ano pro presente da minha mãe 🎁",
+   "variante": {
+    "gancho": "contagem-regressiva",
+    "genero": "emocao",
+    "premissa": "presente-um-ano-de-economia",
+    "duracao": "30s",
+    "legenda": "pop",
+    "cta": "pergunta",
+    "tom": "emocionante"
+   }
+  },
+  {
+   "id": "d4f96jjFmqU",
+   "link": "https://youtu.be/d4f96jjFmqU",
+   "views": 295,
+   "minutos": 22,
+   "retencao_pct": 72,
+   "inscritos": 0,
+   "item": "2026-12-11-picole-latinha-curto2",
+   "tipo": "youtube_shorts",
+   "titulo": "O vendedor de picolé da praia tinha 3 quiosques e um segredo 🍦",
+   "variante": {
+    "gancho": "dialogo",
+    "genero": "mentor-misterioso",
+    "premissa": "pague-se-primeiro",
+    "duracao": "30s",
+    "legenda": "pop",
+    "cta": "pergunta",
+    "tom": "calmo"
+   }
+  },
+  {
    "id": "x1B9RQb--Hw",
    "link": "https://youtu.be/x1B9RQb--Hw",
-   "views": 474,
-   "minutos": 88,
-   "retencao_pct": 53.5,
+   "views": 83,
+   "minutos": 22,
+   "retencao_pct": 75.6,
    "inscritos": 0,
    "item": "2026-12-09-milhao-perde-dez-por-cento-curto2",
    "tipo": "youtube_shorts",
@@ -525,58 +1138,32 @@
    }
   },
   {
-   "id": "DGnFi0nLtAY",
-   "link": "https://youtu.be/DGnFi0nLtAY",
-   "views": 422,
-   "minutos": 59,
-   "retencao_pct": 51.8,
+   "id": "7VC4h7ijJXc",
+   "link": "https://youtu.be/7VC4h7ijJXc",
+   "views": 36,
+   "minutos": 7,
+   "retencao_pct": 43.7,
    "inscritos": 0,
-   "item": "2026-12-03-arvore-do-cofrinho",
+   "item": "2026-12-08-cinco-reais-misterio-curto2",
    "tipo": "youtube_shorts",
-   "titulo": "Na minha cidade, todo cofrinho vira uma árvore com o tempo",
-   "variante": null
-  },
-  {
-   "id": "AHCD7yyPAkg",
-   "link": "https://youtu.be/AHCD7yyPAkg",
-   "views": 240,
-   "minutos": 30,
-   "retencao_pct": 36.2,
-   "inscritos": 0,
-   "item": "2026-12-05-salario-1-por-cento-curto2",
-   "tipo": "youtube_shorts",
-   "titulo": "O salário da minha mãe caiu pra R$ 51",
+   "titulo": "Se aparecer R$ 5 na sua carteira, NÃO gaste",
    "variante": {
-    "gancho": "na-minha-cidade",
+    "gancho": "se-x-nao-y",
+    "genero": "misterio",
     "premissa": "dinheiro",
-    "cta": "comenta",
-    "tom": "engracado"
-   }
-  },
-  {
-   "id": "TzTTiY-3Tt8",
-   "link": "https://youtu.be/TzTTiY-3Tt8",
-   "views": 230,
-   "minutos": 27,
-   "retencao_pct": 43.1,
-   "inscritos": 0,
-   "item": "2026-12-06-mercado-5-por-cento-curto2",
-   "tipo": "youtube_shorts",
-   "titulo": "Minha mãe guardou R$ 2.000 no colchão e perdeu tudo",
-   "variante": {
-    "gancho": "na-minha-cidade",
-    "premissa": "dinheiro",
-    "cta": "parte-2",
-    "tom": "engracado"
+    "duracao": "25-30s",
+    "legenda": "quadrinho",
+    "cta": "enquete",
+    "tom": "misterio"
    }
   },
   {
    "id": "IoVFaK61QE0",
    "link": "https://youtu.be/IoVFaK61QE0",
-   "views": 182,
-   "minutos": 25,
-   "retencao_pct": 53.5,
-   "inscritos": 1,
+   "views": 35,
+   "minutos": 4,
+   "retencao_pct": 44.2,
+   "inscritos": 0,
    "item": "2026-12-09-saldo-e-seu-tempo-curto1",
    "tipo": "youtube_shorts",
    "titulo": "Se o seu saldo for o seu tempo de vida, NÃO gaste",
@@ -591,23 +1178,91 @@
    }
   },
   {
-   "id": "0X345P_yeys",
-   "link": "https://youtu.be/0X345P_yeys",
-   "views": 173,
-   "minutos": 12,
-   "retencao_pct": 33,
+   "id": "O4kdT5-k3Ms",
+   "link": "https://youtu.be/O4kdT5-k3Ms",
+   "views": 16,
+   "minutos": 42,
+   "retencao_pct": 19.9,
    "inscritos": 0,
-   "item": "2026-12-04-emprestimo-amigo",
+   "item": "2026-12-10-barraca-pastel-21-dias-longo",
+   "tipo": "youtube_longo",
+   "titulo": "E se você herdasse uma barraca de pastel com R$ 3.000 de dívida e 21 DIAS?",
+   "variante": {
+    "gancho": "e-se",
+    "genero": "negocio",
+    "premissa": "barraca-de-pastel",
+    "duracao": "11-12min",
+    "legenda": "caixa",
+    "cta": "pergunta",
+    "tom": "emocionante"
+   }
+  },
+  {
+   "id": "I8qlR0ZeLDQ",
+   "link": "https://youtu.be/I8qlR0ZeLDQ",
+   "views": 15,
+   "minutos": 5,
+   "retencao_pct": 3.5,
+   "inscritos": 0,
+   "item": "2026-12-11-apagao-pix-7-dias-longo",
+   "tipo": "youtube_longo",
+   "titulo": "E se o Pix e o cartão saíssem do ar por 7 DIAS e você só tivesse R$ 200 em dinheiro?",
+   "variante": {
+    "gancho": "e-se",
+    "genero": "sobrevivencia",
+    "premissa": "apagao-do-pix",
+    "duracao": "10-11min",
+    "legenda": "caixa",
+    "cta": "pergunta",
+    "tom": "tenso"
+   }
+  },
+  {
+   "id": "MU8PgnaUJE4",
+   "link": "https://youtu.be/MU8PgnaUJE4",
+   "views": 13,
+   "minutos": 1,
+   "retencao_pct": 53,
+   "inscritos": 0,
+   "item": "2026-12-08-preco-em-horas-curto1",
    "tipo": "youtube_shorts",
-   "titulo": "Na minha cidade, quem empresta dinheiro pro amigo perde os dois",
-   "variante": null
+   "titulo": "Na minha cidade, o preço de tudo vem em horas de trabalho",
+   "variante": {
+    "gancho": "na-minha-cidade",
+    "genero": "ficcao-cientifica",
+    "premissa": "tempo",
+    "duracao": "25-30s",
+    "legenda": "pop",
+    "cta": "pergunta",
+    "tom": "engracado"
+   }
+  },
+  {
+   "id": "Uc-L_Sza0r4",
+   "link": "https://youtu.be/Uc-L_Sza0r4",
+   "views": 8,
+   "minutos": 1,
+   "retencao_pct": 2.6,
+   "inscritos": 0,
+   "item": "2026-12-13-lava-jato-balde-azul-longo",
+   "tipo": "youtube_longo",
+   "titulo": "Tinha 30 dias e R$ 200 pra juntar R$ 3.000 contra o Beto: o balde azul 🚗💧",
+   "variante": {
+    "gancho": "cena-de-acao",
+    "genero": "negocio-rivalidade",
+    "premissa": "lava-jato-balde-azul",
+    "duracao": "10-11min",
+    "legenda": "caixa",
+    "cta": "pergunta",
+    "tom": "tenso"
+   }
   },
   {
    "id": "0wTM4nh8YC4",
    "link": "https://youtu.be/0wTM4nh8YC4",
-   "views": 143,
-   "minutos": 27,
-   "retencao_pct": 44.5,
+   "views": 4,
+   "minutos": 3,
+   "retencao_pct": 166.6,
    "inscritos": 0,
    "item": "2026-12-05-salario-1-por-cento-curto1",
    "tipo": "youtube_shorts",
@@ -620,122 +1275,12 @@
    }
   },
   {
-   "id": "GkN1XHik5Y4",
-   "link": "https://youtu.be/GkN1XHik5Y4",
-   "views": 134,
-   "minutos": 16,
-   "retencao_pct": 35.1,
-   "inscritos": 0,
-   "item": "2026-12-03-promocao-so-hoje",
-   "tipo": "youtube_shorts",
-   "titulo": "Na minha cidade, toda promoção só hoje faz fila de sombras",
-   "variante": null
-  },
-  {
-   "id": "I_kcAmk2JQQ",
-   "link": "https://youtu.be/I_kcAmk2JQQ",
-   "views": 97,
-   "minutos": 21,
-   "retencao_pct": 38.4,
-   "inscritos": 0,
-   "item": "2026-12-03-pedagio-do-quero-curto1",
-   "tipo": "youtube_shorts",
-   "titulo": "Na minha cidade, toda vez que você diz eu quero, paga pedágio",
-   "variante": {
-    "gancho": "na-minha-cidade",
-    "premissa": "jogo",
-    "cta": "parte-2",
-    "tom": "engracado"
-   }
-  },
-  {
-   "id": "fbo8lS-jqIU",
-   "link": "https://youtu.be/fbo8lS-jqIU",
-   "views": 92,
-   "minutos": 11,
-   "retencao_pct": 37.1,
-   "inscritos": 0,
-   "item": "2026-12-06-mercado-5-por-cento-curto1",
-   "tipo": "youtube_shorts",
-   "titulo": "R$ 2.000 que não compram nem um pão",
-   "variante": {
-    "gancho": "imagina-se",
-    "premissa": "dinheiro",
-    "cta": "pergunta",
-    "tom": "engracado"
-   }
-  },
-  {
-   "id": "v49023O1UhU",
-   "link": "https://youtu.be/v49023O1UhU",
-   "views": 39,
-   "minutos": 7,
-   "retencao_pct": 53.6,
-   "inscritos": 0,
-   "item": "2026-12-03-compra-mais-cara-curto1",
-   "tipo": "youtube_shorts",
-   "titulo": "Na minha cidade, cada compra deixa tudo mais caro",
-   "variante": null
-  },
-  {
-   "id": "mBw-GMB36JI",
-   "link": "https://youtu.be/mBw-GMB36JI",
-   "views": 35,
-   "minutos": 6,
-   "retencao_pct": 58.1,
-   "inscritos": 0,
-   "item": "2026-12-07-tenis-sem-juros-curto1",
-   "tipo": "youtube_shorts",
-   "titulo": "Se a loja disser 'sem juros', NÃO compre assim",
-   "variante": {
-    "gancho": "se-x-nao-y",
-    "genero": "comedia",
-    "premissa": "dinheiro",
-    "duracao": "30-40s",
-    "legenda": "caixa",
-    "cta": "enquete",
-    "tom": "engracado"
-   }
-  },
-  {
-   "id": "o2jX6Lrcpd8",
-   "link": "https://youtu.be/o2jX6Lrcpd8",
-   "views": 35,
-   "minutos": 9,
-   "retencao_pct": 57.8,
-   "inscritos": 0,
-   "item": "2026-12-03-compra-mais-cara-curto2",
-   "tipo": "youtube_shorts",
-   "titulo": "Na minha cidade, o remédio da vó custou o quádruplo",
-   "variante": null
-  },
-  {
-   "id": "XPSD-xYaG_4",
-   "link": "https://youtu.be/XPSD-xYaG_4",
-   "views": 28,
-   "minutos": 35,
-   "retencao_pct": 55.8,
-   "inscritos": 0,
-   "item": "2026-12-07-corrida-do-pote-longo",
-   "tipo": "youtube_longo",
-   "titulo": "E se você guardasse R$ 100 por mês por 40 ANOS?",
-   "variante": {
-    "gancho": "e-se",
-    "genero": "esporte",
-    "premissa": "tempo",
-    "duracao": "10-12min",
-    "legenda": "pop",
-    "cta": "desafio",
-    "tom": "epico"
-   }
-  },
-  {
    "id": "-JSSpulRdhc",
    "link": "https://youtu.be/-JSSpulRdhc",
-   "views": 9,
-   "minutos": 23,
-   "retencao_pct": 23.7,
-   "inscritos": 1,
+   "views": 3,
+   "minutos": 0,
+   "retencao_pct": 0,
+   "inscritos": 0,
    "item": "2026-12-08-saldo-na-testa-longo",
    "tipo": "youtube_longo",
    "titulo": "E se o seu saldo aparecesse na testa por 30 DIAS?",
@@ -750,23 +1295,23 @@
    }
   },
   {
-   "id": "sQD3FTS9H44",
-   "link": "https://youtu.be/sQD3FTS9H44",
-   "views": 7,
-   "minutos": 2,
-   "retencao_pct": 91.5,
+   "id": "GkN1XHik5Y4",
+   "link": "https://youtu.be/GkN1XHik5Y4",
+   "views": 3,
+   "minutos": 0,
+   "retencao_pct": 0,
    "inscritos": 0,
-   "item": "2026-12-02-dinheiro-dobra-curto1",
+   "item": "2026-12-03-promocao-so-hoje",
    "tipo": "youtube_shorts",
-   "titulo": "Na minha cidade, o dinheiro dobra todo dia",
+   "titulo": "Na minha cidade, toda promoção só hoje faz fila de sombras",
    "variante": null
   },
   {
    "id": "uMkqdARkNG0",
    "link": "https://youtu.be/uMkqdARkNG0",
-   "views": 7,
-   "minutos": 9,
-   "retencao_pct": 857.9,
+   "views": 3,
+   "minutos": 0,
+   "retencao_pct": 47.2,
    "inscritos": 0,
    "item": "2026-12-09-cem-reais-um-dia-curto5",
    "tipo": "youtube_shorts",
@@ -782,57 +1327,48 @@
    }
   },
   {
-   "id": "xPxQ0fPc8dc",
-   "link": "https://youtu.be/xPxQ0fPc8dc",
-   "views": 7,
+   "id": "wNXu_uuHYnk",
+   "link": "https://youtu.be/wNXu_uuHYnk",
+   "views": 3,
    "minutos": 0,
-   "retencao_pct": 0.6,
+   "retencao_pct": 25.1,
    "inscritos": 0,
-   "item": "2026-12-03-compra-mais-cara-longo",
-   "tipo": "youtube_longo",
-   "titulo": "E se tudo ficasse mais CARO a cada compra sua?",
-   "variante": null
-  },
-  {
-   "id": "pFJc8-xUmck",
-   "link": "https://youtu.be/pFJc8-xUmck",
-   "views": 5,
-   "minutos": 18,
-   "retencao_pct": 29.1,
-   "inscritos": 0,
-   "item": "2026-12-03-pedagio-do-quero-longo",
-   "tipo": "youtube_longo",
-   "titulo": "E se você pagasse um PEDÁGIO a cada eu quero?",
+   "item": "2026-12-07-um-real-por-dia-curto2",
+   "tipo": "youtube_shorts",
+   "titulo": "R$ 1 por dia levou minha vó até o MAR",
    "variante": {
-    "gancho": "e-se",
-    "premissa": "jogo",
-    "cta": "comenta",
-    "tom": "engracado"
+    "gancho": "numero-absurdo",
+    "genero": "emocionante",
+    "premissa": "dinheiro",
+    "duracao": "30-40s",
+    "legenda": "quadrinho",
+    "cta": "pergunta",
+    "tom": "emocionante"
    }
   },
   {
-   "id": "EY1b_KLM7kQ",
-   "link": "https://youtu.be/EY1b_KLM7kQ",
-   "views": 4,
-   "minutos": 14,
-   "retencao_pct": 26.4,
+   "id": "yj8oSTHgCaQ",
+   "link": "https://youtu.be/yj8oSTHgCaQ",
+   "views": 3,
+   "minutos": 0,
+   "retencao_pct": 7.5,
    "inscritos": 0,
-   "item": "2026-12-05-divida-dobra-longo",
-   "tipo": "youtube_longo",
-   "titulo": "E se uma dívida de R$ 50 DOBRASSE todo dia?",
+   "item": "2026-12-04-centavo-dobra-curto2",
+   "tipo": "youtube_shorts",
+   "titulo": "O Lucas pegou R$ 1 milhão e ficou sem nada em 14 dias",
    "variante": {
-    "gancho": "e-se",
+    "gancho": "na-minha-cidade",
     "premissa": "dinheiro",
-    "cta": "comenta",
+    "cta": "segue",
     "tom": "engracado"
    }
   },
   {
    "id": "NuggHjDRhCk",
    "link": "https://youtu.be/NuggHjDRhCk",
-   "views": 4,
-   "minutos": 16,
-   "retencao_pct": 28.5,
+   "views": 2,
+   "minutos": 26,
+   "retencao_pct": 89.9,
    "inscritos": 0,
    "item": "2026-12-04-centavo-dobra-longo",
    "tipo": "youtube_longo",
@@ -845,150 +1381,25 @@
    }
   },
   {
-   "id": "R0ZEIs_EyJQ",
-   "link": "https://youtu.be/R0ZEIs_EyJQ",
-   "views": 4,
-   "minutos": 0,
-   "retencao_pct": 43.1,
-   "inscritos": 0,
-   "item": null,
-   "tipo": null,
-   "titulo": null,
-   "variante": null
-  },
-  {
-   "id": "R3PUUr-XTRw",
-   "link": "https://youtu.be/R3PUUr-XTRw",
-   "views": 3,
-   "minutos": 0,
-   "retencao_pct": 40.4,
-   "inscritos": 0,
-   "item": "2026-12-10-divida-secreta-10-anos-curto1",
-   "tipo": "youtube_shorts",
-   "titulo": "E se você carregasse uma dívida secreta por 10 anos?",
-   "variante": {
-    "gancho": "premissa-de-filme",
-    "genero": "suspense",
-    "premissa": "dinheiro",
-    "duracao": "30s",
-    "legenda": "caixa",
-    "cta": "pergunta",
-    "tom": "tenso"
-   }
-  },
-  {
-   "id": "S_humVehIRk",
-   "link": "https://youtu.be/S_humVehIRk",
-   "views": 3,
+   "id": "XPSD-xYaG_4",
+   "link": "https://youtu.be/XPSD-xYaG_4",
+   "views": 2,
    "minutos": 0,
    "retencao_pct": 0,
    "inscritos": 0,
-   "item": null,
-   "tipo": null,
-   "titulo": null,
-   "variante": null
-  },
-  {
-   "id": "Acvwl0vDDDA",
-   "link": "https://youtu.be/Acvwl0vDDDA",
-   "views": 2,
-   "minutos": 0,
-   "retencao_pct": 18.3,
-   "inscritos": 0,
-   "item": "2026-12-02-dinheiro-dobra-curto2",
-   "tipo": "youtube_shorts",
-   "titulo": "Na minha cidade, a geladeira queimou no dia 14",
-   "variante": null
-  },
-  {
-   "id": "FRzVHf2EuLI",
-   "link": "https://youtu.be/FRzVHf2EuLI",
-   "views": 2,
-   "minutos": 4,
-   "retencao_pct": 16.4,
-   "inscritos": 0,
-   "item": "2026-12-06-mercado-5-por-cento-longo",
+   "item": "2026-12-07-corrida-do-pote-longo",
    "tipo": "youtube_longo",
-   "titulo": "E se o preço de tudo SUBISSE 5% por dia?",
+   "titulo": "E se você guardasse R$ 100 por mês por 40 ANOS?",
    "variante": {
     "gancho": "e-se",
-    "premissa": "dinheiro",
-    "cta": "comenta",
-    "tom": "engracado"
+    "genero": "esporte",
+    "premissa": "tempo",
+    "duracao": "10-12min",
+    "legenda": "pop",
+    "cta": "desafio",
+    "tom": "epico"
    }
-  },
-  {
-   "id": "LGj0IHJ6ucE",
-   "link": "https://youtu.be/LGj0IHJ6ucE",
-   "views": 2,
-   "minutos": 0,
-   "retencao_pct": 40.7,
-   "inscritos": 0,
-   "item": "2026-12-04-emprestimo-amigo",
-   "tipo": "youtube_longo",
-   "titulo": "Na minha cidade, quem empresta dinheiro pro amigo perde os dois",
-   "variante": null
-  },
-  {
-   "id": "j-ZdttEwy0A",
-   "link": "https://youtu.be/j-ZdttEwy0A",
-   "views": 2,
-   "minutos": 1,
-   "retencao_pct": 11,
-   "inscritos": 0,
-   "item": "2026-12-02-dinheiro-dobra-longo",
-   "tipo": "youtube_longo",
-   "titulo": "E se o seu dinheiro DOBRASSE todo dia?",
-   "variante": null
-  },
-  {
-   "id": "wvU_eJnUZ88",
-   "link": "https://youtu.be/wvU_eJnUZ88",
-   "views": 2,
-   "minutos": 0,
-   "retencao_pct": 0,
-   "inscritos": 0,
-   "item": null,
-   "tipo": null,
-   "titulo": null,
-   "variante": null
-  },
-  {
-   "id": "1FR2H6k00HU",
-   "link": "https://youtu.be/1FR2H6k00HU",
-   "views": 1,
-   "minutos": 0,
-   "retencao_pct": 0,
-   "inscritos": 0,
-   "item": null,
-   "tipo": null,
-   "titulo": null,
-   "variante": null
-  },
-  {
-   "id": "4w5Zg5j2JRE",
-   "link": "https://youtu.be/4w5Zg5j2JRE",
-   "views": 1,
-   "minutos": 0,
-   "retencao_pct": 0,
-   "inscritos": 0,
-   "item": null,
-   "tipo": null,
-   "titulo": null,
-   "variante": null
-  },
-  {
-   "id": "5ltj5pf7mJU",
-   "link": "https://youtu.be/5ltj5pf7mJU",
-   "views": 1,
-   "minutos": 0,
-   "retencao_pct": 0,
-   "inscritos": 0,
-   "item": null,
-   "tipo": null,
-   "titulo": null,
-   "variante": null
   }
  ],
- "leitura": "Melhor até agora: cta=segue (1017 views em média, retenção 61.9%)."
+ "leitura": "Melhor até agora: gancho=pergunta (952 views em média, retenção 43%)."
 }

@@ -1,29 +1,29 @@
-# Análise semanal (2026-12-04 a 2026-12-11)
+# Análise semanal (2026-12-10 a 2026-12-17)
 
 ## lendas
-Melhor até agora: genero=acao (1583 views em média, retenção 52.8%).
+Melhor até agora: premissa=cuca-cantiga-de-ninar (1633 views em média, retenção 72.3%).
 
-- Na minha cidade, ninguém responde quando chamam o nome de noite: 2232 views, retenção 60.3%, +9 inscritos  https://youtu.be/1dD0-ERG12M
-- Na minha cidade, a primeira palavra que você fala vira você: 1595 views, retenção 57.3%, +9 inscritos · {"gancho":"na-minha-cidade","premissa":"outra","cta":"parte-2","tom":"engracado"} https://youtu.be/JOGzpvmZkEY
-- Se o trovão bater duas vezes, NÃO ande devagar: 1583 views, retenção 52.8%, +7 inscritos · {"gancho":"se-x-nao-y","genero":"acao","premissa":"outra","duracao":"30-40s","legenda":"pop","cta":"enquete","tom":"epico"} https://youtu.be/rHqrk6tmn_s
-- Na minha cidade, o apelido vira o seu trabalho: 1526 views, retenção 41.2%, +0 inscritos · {"gancho":"na-minha-cidade","premissa":"outra","cta":"parte-2","tom":"engracado"} https://youtu.be/frMQx6kSY1c
-- Eu falei NADA e virei invisível: 1509 views, retenção 51.2%, +7 inscritos · {"gancho":"na-minha-cidade","premissa":"outra","cta":"pergunta","tom":"engracado"} https://youtu.be/mBVuhpu9LCw
-- Se o seu cachorro começar a falar, NÃO peça nada pra ele: 1361 views, retenção 81.3%, +9 inscritos · {"gancho":"se-x-nao-y","genero":"comedia","premissa":"outra","duracao":"25-30s","legenda":"padrao","cta":"pergunta","tom":"engracado"} https://youtu.be/y65v5lDx8Xo
-- Na minha cidade, se o galo cantar à meia-noite, ninguém abre a porta: 1142 views, retenção 71.3%, +7 inscritos  https://youtu.be/wI-UhpSOvgk
-- Na minha cidade, todo dia você acorda com um super-poder diferente: 1127 views, retenção 41.1%, +3 inscritos · {"gancho":"na-minha-cidade","premissa":"outra","cta":"pergunta","tom":"engracado"} https://youtu.be/gXGZ8M336Eg
-- Na minha cidade, todo mundo nasce com uma estrela na mão: 1098 views, retenção 46.4%, +5 inscritos · {"gancho":"na-minha-cidade","genero":"fofura","premissa":"outra","duracao":"30-40s","legenda":"caixa","cta":"segue","tom":"emocionante"} https://youtu.be/DWQuv_VwxXs
-- Meu cachorro virou delegado e prendeu meu pai: 1010 views, retenção 54.1%, +5 inscritos · {"gancho":"na-minha-cidade","premissa":"outra","cta":"pergunta","tom":"engracado"} https://youtu.be/fQqDU3Qg-mI
+- _N9t57MkSTw: 1663 views, retenção 107.6%, +4 inscritos  https://youtu.be/_N9t57MkSTw
+- A Cuca cantou a cantiga de ninar errada e o Léo quase terminou 🐊: 1633 views, retenção 72.3%, +3 inscritos · {"gancho":"cena-de-acao","genero":"lenda-folclore","premissa":"cuca-cantiga-de-ninar","duracao":"30s","legenda":"quadrinho","cta":"pergunta","tom":"tenso"} https://youtu.be/CODkD5W2Ntk
+- O Lobisomem virou babá: 1505 views, retenção 74.2%, +6 inscritos  https://youtu.be/mmu1dEPliKk
+- O Saci entregou a pizza no teto: 1450 views, retenção 67.5%, +4 inscritos  https://youtu.be/lpP-0xvzOZA
+- Apostei com o Saci que ele não roubava meu chapéu. Perdi 🌀🎩: 1414 views, retenção 59.2%, +1 inscritos · {"gancho":"confissao","genero":"aposta-com-a-lenda","premissa":"saci-redemoinho-chapeu","duracao":"30s","legenda":"quadrinho","cta":"pergunta","tom":"tenso"} https://youtu.be/-3h75klIyTA
+- O Lobisomem contou a verdade na entrevista: 1355 views, retenção 67%, +1 inscritos  https://youtu.be/R5130MOXJ_I
+- A Iara cantou no chuveiro e a rua ouviu: 1281 views, retenção 60.3%, +3 inscritos  https://youtu.be/zef5GutKerA
+- A Pensão da Dona Lurdes: 1254 views, retenção 60.4%, +0 inscritos  https://youtu.be/HaQsoOuwXf8
+- O moço de chapéu na festa junina não era gente: 1227 views, retenção 68.4%, +5 inscritos · {"gancho":"cena-de-acao","genero":"festa-junina","premissa":"boto","duracao":"30s","legenda":"padrao","cta":"pergunta","tom":"misterioso"} https://youtu.be/EQCvUwtBg3U
+- A voz no rio chamou o Juca pelo nome e ele entrou na água 😨🌊: 1123 views, retenção 55.8%, +5 inscritos · {"gancho":"dialogo","genero":"pescaria","premissa":"iara","duracao":"30s","legenda":"padrao","cta":"pergunta","tom":"tenso"} https://youtu.be/cIrgJyF-VWU
 
 ## nico
-Melhor até agora: cta=segue (1017 views em média, retenção 61.9%).
+Melhor até agora: gancho=pergunta (952 views em média, retenção 43%).
 
-- Imagina a sua mesada sumindo a cada palavra: 1028 views, retenção 40%, +0 inscritos · {"gancho":"imagina-se","premissa":"dinheiro","cta":"comenta","tom":"engracado"} https://youtu.be/dhlJvurjmbk
-- E se você trocasse R$ 1 milhão por 1 centavo que dobra?: 1017 views, retenção 75.4%, +0 inscritos · {"gancho":"e-se","premissa":"dinheiro","cta":"parte-2","tom":"engracado"} https://youtu.be/ZwpZKRSXDiM
-- O Lucas pegou R$ 1 milhão e ficou sem nada em 14 dias: 1017 views, retenção 61.9%, +0 inscritos · {"gancho":"na-minha-cidade","premissa":"dinheiro","cta":"segue","tom":"engracado"} https://youtu.be/yj8oSTHgCaQ
-- Paguei R$ 3.200 por uma pipa de R$ 50: 963 views, retenção 43.2%, +1 inscritos · {"gancho":"na-minha-cidade","premissa":"dinheiro","cta":"comenta","tom":"engracado"} https://youtu.be/qDMfX0gizvM
-- E se uma dívida de R$ 50 virasse R$ 26 bilhões?: 957 views, retenção 46.2%, +1 inscritos · {"gancho":"e-se","premissa":"dinheiro","cta":"pergunta","tom":"engracado"} https://youtu.be/-wMIklCm2-E
-- Na minha cidade, o preço de tudo vem em horas de trabalho: 837 views, retenção 55.7%, +1 inscritos · {"gancho":"na-minha-cidade","genero":"ficcao-cientifica","premissa":"tempo","duracao":"25-30s","legenda":"pop","cta":"pergunta","tom":"engracado"} https://youtu.be/MU8PgnaUJE4
-- Se aparecer R$ 5 na sua carteira, NÃO gaste: 814 views, retenção 50.9%, +2 inscritos · {"gancho":"se-x-nao-y","genero":"misterio","premissa":"dinheiro","duracao":"25-30s","legenda":"quadrinho","cta":"enquete","tom":"misterio"} https://youtu.be/7VC4h7ijJXc
-- R$ 1 por dia levou minha vó até o MAR: 690 views, retenção 38.5%, +2 inscritos · {"gancho":"numero-absurdo","genero":"emocionante","premissa":"dinheiro","duracao":"30-40s","legenda":"quadrinho","cta":"pergunta","tom":"emocionante"} https://youtu.be/wNXu_uuHYnk
-- Você acorda com R$ 1 milhão, mas perde 10% por dia. Quanto sobra?: 474 views, retenção 53.5%, +0 inscritos · {"gancho":"premissa-de-filme","genero":"suspense","premissa":"dinheiro","duracao":"30s","legenda":"caixa","cta":"enquete","tom":"tenso"} https://youtu.be/x1B9RQb--Hw
-- Na minha cidade, todo cofrinho vira uma árvore com o tempo: 422 views, retenção 51.8%, +0 inscritos  https://youtu.be/DGnFi0nLtAY
+- Padaria da Cida: 1093 views, retenção 62.7%, +2 inscritos  https://youtu.be/q4ZtbKG4kwk
+- O pão que sobra é dinheiro jogado fora: 998 views, retenção 61.5%, +3 inscritos  https://youtu.be/DDaxLuz5hrU
+- O dinheiro que sumia do caixa: 998 views, retenção 65.7%, +2 inscritos  https://youtu.be/wJ_HbeRZfMg
+- Vendeu tudo e perdeu dinheiro: 968 views, retenção 73.4%, +0 inscritos  https://youtu.be/sIO47fknSQE
+- O patinete custava R$ 49,90. O Lucas gastou quase R$ 400 🛴: 952 views, retenção 43%, +0 inscritos · {"gancho":"pergunta","genero":"comedia-de-erro","premissa":"patinete-promocao-extras","duracao":"30s","legenda":"pop","cta":"pergunta","tom":"alegre"} https://youtu.be/6k-aTemlFdQ
+- Quase mandei R$ 800 pro GOLPISTA na rodoviária 😨: 941 views, retenção 55%, +1 inscritos · {"gancho":"confissao","genero":"golpe-frustrado","premissa":"pix-falso","duracao":"30s","legenda":"pop","cta":"pergunta","tom":"tenso"} https://youtu.be/NUHcjhiGxQ0
+- O pote do dia do susto: 938 views, retenção 38.6%, +1 inscritos  https://youtu.be/XA-yRC0498g
+- Fiado não paga a farinha: 934 views, retenção 59.7%, +2 inscritos  https://youtu.be/UZQ9pAm0tj8
+- O mercadão baixou o pão pra 50 centavos: 928 views, retenção 49.4%, +2 inscritos  https://youtu.be/lvoo7XwKZyg
+- Meu tio me deixou no sítio com R$ 50 pra 7 dias. Quase não deu 🌾: 906 views, retenção 65.1%, +2 inscritos · {"gancho":"confissao","genero":"sobrevivencia","premissa":"sitio-50-reais-semana","duracao":"30s","legenda":"pop","cta":"pergunta","tom":"calma"} https://youtu.be/JarUe1aQD8Y
