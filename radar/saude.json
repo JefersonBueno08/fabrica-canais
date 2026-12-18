@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T06:09:45.943Z",
+ "gerado": "2026-12-18T06:18:19.374Z",
  "status": "atencao",
  "itens": [
   {
@@ -52,14 +52,14 @@
   },
   {
    "nome": "Produção (Lendas do Brasil)",
-   "ok": false,
-   "detalhe": "1 vídeo(s) falharam 3 vezes e pararam. Veja o erro.json na fila",
+   "ok": true,
+   "detalhe": "5 na fila de produção, nenhum travado",
    "grave": false
   },
   {
    "nome": "Rotina diária de roteiros (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "último roteiro de 2026-12-18",
+   "detalhe": "último roteiro de 2026-12-19",
    "grave": false
   },
   {
@@ -71,13 +71,13 @@
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "0 na fila de produção, nenhum travado",
+   "detalhe": "4 na fila de produção, nenhum travado",
    "grave": false
   },
   {
    "nome": "Rotina diária de roteiros (Grana com Nico)",
    "ok": true,
-   "detalhe": "último roteiro de 2026-12-18",
+   "detalhe": "último roteiro de 2026-12-19",
    "grave": false
   },
   {
