@@ -1,5 +1,21 @@
 [
  {
+  "id": "scQYx-uFbnM",
+  "titulo": "Padaria da Cida: os 5 primeiros dias de uma vez 🥖",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-18T23:00:37Z",
+  "duracao": "PT4M17S"
+ },
+ {
+  "id": "akY88g1mBoE",
+  "titulo": "O restaurante quis pagar menos pelo pão. O Téo aceitou? 🥖",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-18T21:00:16Z",
+  "duracao": "PT59S"
+ },
+ {
   "id": "JHTojHssefc",
   "titulo": "Na minha cidade, toda compra por impulso gruda na mão 🛍️",
   "privacidade": "public",
@@ -40,14 +56,6 @@
   "duracao": "PT40S"
  },
  {
-  "id": "akY88g1mBoE",
-  "titulo": "O restaurante quis pagar menos pelo pão. O Téo aceitou? 🥖",
-  "privacidade": "private",
-  "publishAt": "2026-12-18T21:00:00Z",
-  "enviado": "2026-12-18T06:37:58Z",
-  "duracao": "PT59S"
- },
- {
   "id": "XBbnh9O8Ipg",
   "titulo": "Quatro reais por dia compraram o tênis dos sonhos 👟",
   "privacidade": "public",
@@ -70,14 +78,6 @@
   "publishAt": null,
   "enviado": "2026-12-17T15:00:22Z",
   "duracao": "PT1M11S"
- },
- {
-  "id": "scQYx-uFbnM",
-  "titulo": "Padaria da Cida: os 5 primeiros dias de uma vez 🥖",
-  "privacidade": "private",
-  "publishAt": "2026-12-18T23:00:00Z",
-  "enviado": "2026-12-17T13:03:00Z",
-  "duracao": "PT4M17S"
  },
  {
   "id": "wXpcFj2BY20",
