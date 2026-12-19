@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-19T07:45:37.344Z",
+ "gerado": "2026-12-19T12:03:19.072Z",
  "status": "atencao",
  "itens": [
   {
@@ -71,7 +71,7 @@
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "1 na fila de produção, nenhum travado",
+   "detalhe": "0 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -95,7 +95,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 2 h",
+   "detalhe": "atualizado há 6 h",
    "grave": false
   }
  ]
