@@ -1,0 +1,638 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Todo mundo espirra quando falam mal dele",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, todo mundo espirra quando falam mal dele 🤧",
+  "descricao": "Na minha cidade, todo mundo espirra quando falam mal dele. E a Dona Lurdes espirrava de madrugada.\n#naminhacidade #historiasanimadas #desenhoanimado #folclorebrasileiro #plottwist",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "folclore brasileiro",
+   "saci",
+   "espirro",
+   "plot twist",
+   "humor"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, todo mundo espirra quando falam mal.",
+   "quem": "saci",
+   "destaque": [
+    "espirra",
+    "mal"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "normal",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade"
+   },
+   "objetos": [
+    {
+     "tipo": "ideia",
+     "lugar": "alto_direita",
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Cochicham seu nome, e atchim! Lá vem espirro.",
+   "quem": "saci",
+   "destaque": [
+    "cochicham",
+    "atchim"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      400,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     330,
+     1060,
+     1.35
+    ],
+    "para": [
+     660,
+     1060,
+     1.35
+    ]
+   },
+   "tranco": {
+    "quando": "atchim"
+   }
+  },
+  {
+   "fala": "Quem fala mal nem vê. O outro espirra na hora.",
+   "quem": "saci",
+   "destaque": [
+    "fala",
+    "espirra"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "explica",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Falaram mal do pão. O padeiro espirrou farinha!",
+   "quem": "saci",
+   "destaque": [
+    "pão",
+    "farinha"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "bravo",
+     "lugar": [
+      -250,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     -250,
+     1060,
+     1.5
+    ],
+    "para": [
+     -590,
+     1010,
+     0.92
+    ],
+    "quando": "farinha"
+   },
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": [
+      -420,
+      0.5
+     ],
+     "quando": "pão"
+    }
+   ]
+  },
+  {
+   "fala": "O Beto falou mal do vizinho: três espirros!",
+   "quem": "saci",
+   "destaque": [
+    "Beto",
+    "três"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      740,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     760,
+     1010,
+     1.5
+    ],
+    "para": [
+     860,
+     1060,
+     1.6
+    ],
+    "quando": "três"
+   }
+  },
+  {
+   "fala": "O Lobisomem espirrou tão forte que derrubou a ponte.",
+   "quem": "saci",
+   "destaque": [
+    "Lobisomem",
+    "ponte"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": [
+      1180,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.9
+    ],
+    "para": [
+     1400,
+     1010,
+     0.98
+    ],
+    "quando": "ponte"
+   },
+   "tranco": {
+    "quando": "ponte"
+   }
+  },
+  {
+   "fala": "Por isso, todo mundo fala mal só baixinho.",
+   "quem": "saci",
+   "destaque": [
+    "todo",
+    "baixinho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Só a Dona Lurdes nunca espirrou. Nem uma vez.",
+   "quem": "saci",
+   "destaque": [
+    "Lurdes",
+    "nunca"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Mas, de noite, ouço atchim vindo da cozinha.",
+   "quem": "saci",
+   "destaque": [
+    "noite",
+    "atchim"
+   ],
+   "fundo": "cozinha_apagada",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "atchim"
+   }
+  },
+  {
+   "fala": "Fui espiar. Quem fala mal dela de madrugada?",
+   "quem": "saci",
+   "destaque": [
+    "espiar",
+    "madrugada"
+   ],
+   "fundo": "cozinha_apagada",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "lanterna": {
+    "de": [
+     540,
+     300
+    ],
+    "para": [
+     540,
+     700
+    ],
+    "acende": "espiar"
+   }
+  },
+  {
+   "fala": "Sou velha. Sou lenta. Ninguém precisa de mim.",
+   "quem": "lurdes",
+   "destaque": [
+    "velha",
+    "lenta"
+   ],
+   "fundo": "cozinha_apagada",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.5
+  },
+  {
+   "fala": "Atchim! Atchim! Atchim!",
+   "quem": "lurdes",
+   "destaque": [
+    "Atchim"
+   ],
+   "fundo": "cozinha_apagada",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "susto"
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "Atchim"
+   }
+  },
+  {
+   "fala": "Dona, quem fala mal da senhora é a senhora!",
+   "quem": "saci",
+   "destaque": [
+    "quem",
+    "senhora"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.6
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "vergonha",
+     "lugar": [
+      780,
+      0.6
+     ],
+     "olha": "esquerda"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "para": [
+     540,
+     960,
+     1.25
+    ]
+   }
+  },
+  {
+   "fala": "Eu espirro por mim todo dia. Nunca contei.",
+   "quem": "lurdes",
+   "destaque": [
+    "espirro",
+    "contei"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Saci, você nunca me deixou espirrar sozinha!",
+   "quem": "lurdes",
+   "destaque": [
+    "nunca",
+    "sozinha"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu gritei da janela: a Dona Lurdes é a melhor!",
+   "quem": "saci",
+   "destaque": [
+    "gritei",
+    "melhor"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "tudo",
+    "quando": "gritei"
+   }
+  },
+  {
+   "fala": "A Iara cantou, o Lobisomem uivou, e a rua elogiou.",
+   "destaque": [
+    "Iara",
+    "elogiou"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta",
+     "lugar": [
+      300,
+      0.56
+     ]
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "uiva",
+     "lugar": [
+      780,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.9
+    ],
+    "para": [
+     540,
+     1060,
+     1.4
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto"
+    }
+   ]
+  },
+  {
+   "fala": "Atchim! O último espirro saiu em coração.",
+   "destaque": [
+    "último",
+    "coração"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "coração"
+    }
+   ]
+  },
+  {
+   "fala": "Falar bem é remédio. Principalmente de si mesmo.",
+   "quem": "saci",
+   "destaque": [
+    "remédio",
+    "mesmo"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E o Lobisomem consertou a ponte, com um espirro.",
+   "quem": "saci",
+   "destaque": [
+    "Lobisomem",
+    "ponte"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": [
+      1180,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.9
+    ],
+    "para": [
+     1420,
+     940,
+     0.82
+    ],
+    "quando": "ponte"
+   }
+  },
+  {
+   "fala": "Hoje a pensão só espirra de pó.",
+   "quem": "saci",
+   "destaque": [
+    "pensão",
+    "pó"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E você, quantas vezes espirrou hoje, sem ninguém saber?",
+   "quem": "saci",
+   "destaque": [
+    "espirrou",
+    "saber"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "olha": "frente"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": "rosto",
+    "quando": "espirrou"
+   }
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "fim_primeiro",
+ "titulo": "Dez parcelas pequenas somaram uma conta grande",
+ "musica": "animada",
+ "textos": {
+  "shorts_titulo": "O Téo comprou a batedeira em 10x sem juros e ficou sem pão 🛒",
+  "descricao": "Parcela pequena parece pouca, mas a soma come o lucro. Você sabe quanto já tem de parcela por mês?\nValores ilustrativos, não é recomendação de investimento.\n#parcelas #dinheiro #educacaofinanceira",
+  "tags": [
+   "parcelas",
+   "sem juros",
+   "dinheiro",
+   "orçamento",
+   "educação financeira",
+   "desenho animado",
+   "padaria"
+  ],
+  "tiktok": "O Téo comprou a batedeira em 10x e ficou sem pão 🛒 Valores ilustrativos. #parcelas #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "O Téo comprou a batedeira e ficou sem pão!",
+   "destaque": [
+    "batedeira",
+    "pão"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ],
+   "grande": {
+    "texto": "SEM PÃO",
+    "cor": "vermelho",
+    "quando": "sem"
+   },
+   "tranco": {
+    "quando": "batedeira"
+   }
+  },
+  {
+   "fala": "Três dias antes, ele viu a oferta no celular.",
+   "destaque": [
+    "Três",
+    "oferta"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita",
+     "quando": "oferta"
+    }
+   ]
+  },
+  {
+   "fala": "Dez parcelas sem juros de oitenta e nove e noventa!",
+   "quem": "teo",
+   "destaque": [
+    "Dez",
+    "noventa"
+   ],
+   "fundo": "raios:amarelo",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "10x R$ 89,90",
+    "cor": "amarelo",
+    "quando": "Dez"
+   }
+  },
+  {
+   "fala": "Cabe no bolso, vó! É menos de noventa reais por mês!",
+   "quem": "teo",
+   "destaque": [
+    "bolso",
+    "noventa"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Filho, quantas parcelas você já tem em outras compras?",
+   "quem": "cida",
+   "destaque": [
+    "quantas",
+    "parcelas"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Só duas: o forno elétrico e a vitrine, filha.",
+   "quem": "teo",
+   "destaque": [
+    "duas",
+    "vitrine"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha"
+    }
+   ],
+   "tranco": {
+    "quando": "duas"
+   }
+  },
+  {
+   "fala": "Cento e vinte, cento e cinquenta, e a batedeira: trezentos e sessenta.",
+   "destaque": [
+    "cento",
+    "sessenta"
+   ],
+   "fundo": "raios:vermelho",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "bravo"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Forno",
+      "- 120"
+     ],
+     [
+      "Vitrine",
+      "- 150"
+     ],
+     [
+      "Batedeira",
+      "- 90"
+     ]
+    ],
+    "total": "PARCELAS R$ 360"
+   }
+  },
+  {
+   "fala": "O lucro do mês é seiscentos. Parcela já come mais da metade!",
+   "destaque": [
+    "seiscentos",
+    "metade"
+   ],
+   "fundo": "raios:vermelho",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "60%",
+    "cor": "vermelho",
+    "quando": "metade"
+   }
+  },
+  {
+   "fala": "Sem juros não é de graça, Téo. É só dinheiro futuro gasto antes.",
+   "quem": "cida",
+   "destaque": [
+    "juros",
+    "futuro"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Foi aí que o caixa não deu pra comprar a farinha.",
+   "destaque": [
+    "caixa",
+    "farinha"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ]
+  },
+  {
+   "fala": "Antes de parcelar, some todas as parcelas que já tem.",
+   "quem": "cida",
+   "destaque": [
+    "some",
+    "parcelas"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "O Téo cancelou a batedeira dentro do prazo, e a farinha voltou.",
+   "destaque": [
+    "cancelou",
+    "farinha"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    },
+    {
+     "quem": "cida",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto_direita",
+     "quando": "farinha"
+    }
+   ]
+  },
+  {
+   "fala": "Você sabe quanto já tem de parcela, ou ficou sem pão também?",
+   "quem": "teo",
+   "destaque": [
+    "parcela",
+    "pão"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

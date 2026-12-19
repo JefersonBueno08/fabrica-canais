@@ -1,0 +1,270 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "inspirado": "O4maTYAZW9k",
+ "gancho": "numero",
+ "titulo": "Mil seiscentos e vinte e um reais e o fone de oitocentos",
+ "musica": "animada",
+ "textos": {
+  "shorts_titulo": "Salário mínimo de R$ 1.621: o Beto quis um fone de R$ 800 🎧",
+  "descricao": "O salário mínimo é de R$ 1.621 (Fonte: Banco Central, 12/2026). O Beto quis gastar quase metade num fone. E você, faz a conta das contas fixas antes de gastar?\nValores ilustrativos, não é recomendação de investimento.\n#salariominimo #dinheiro #educacaofinanceira",
+  "tags": [
+   "salário mínimo",
+   "dinheiro",
+   "contas fixas",
+   "orçamento",
+   "educação financeira",
+   "desenho animado",
+   "padaria"
+  ],
+  "tiktok": "Salário mínimo de R$ 1.621: o Beto quis um fone de R$ 800 🎧 Valores ilustrativos. #salariominimo #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Mil seiscentos e vinte e um reais! Acabou de cair!",
+   "quem": "cliente",
+   "destaque": [
+    "Mil",
+    "cair"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 1.621",
+    "cor": "verde",
+    "quando": "Mil"
+   },
+   "cortes": [
+    {
+     "quando": "cair",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "cliente",
+       "pose": "comemora"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "moeda"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "É o salário mínimo do mês. Beto, vai fazer o quê?",
+   "quem": "teo",
+   "destaque": [
+    "salário",
+    "mínimo"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cliente",
+     "pose": "confiante",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Fone de oitocentos reais! Já tá no carrinho, Téo!",
+   "quem": "cliente",
+   "destaque": [
+    "Fone",
+    "oitocentos"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita",
+     "quando": "Fone"
+    }
+   ]
+  },
+  {
+   "fala": "Beto, antes de gastar, conta as contas fixas.",
+   "quem": "cida",
+   "destaque": [
+    "antes",
+    "fixas"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica",
+     "lugar": "direita"
+    },
+    {
+     "quem": "cliente",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Aluguel quinhentos, comida seiscentos, ônibus duzentos.",
+   "destaque": [
+    "Aluguel",
+    "ônibus"
+   ],
+   "fundo": "raios:azul",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Aluguel",
+      "- 500"
+     ],
+     [
+      "Comida",
+      "- 600"
+     ],
+     [
+      "Ônibus",
+      "- 200"
+     ]
+    ],
+    "total": "FIXAS R$ 1.300"
+   }
+  },
+  {
+   "fala": "De mil seiscentos e vinte e um, sobram trezentos e vinte e um.",
+   "destaque": [
+    "sobram",
+    "vinte"
+   ],
+   "fundo": "raios:vermelho",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 321",
+    "cor": "vermelho",
+    "quando": "sobram"
+   },
+   "tranco": {
+    "quando": "sobram"
+   }
+  },
+  {
+   "fala": "O fone de oitocentos levaria mais de dois meses de sobra!",
+   "quem": "teo",
+   "destaque": [
+    "fone",
+    "dois"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "triste"
+    }
+   ]
+  },
+  {
+   "fala": "Então escolhe um de cento e vinte, e guarda o resto no pote.",
+   "quem": "cida",
+   "destaque": [
+    "cento",
+    "pote"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante",
+     "lugar": "direita"
+    },
+    {
+     "quem": "cliente",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro as contas, depois o gosto. Foi o fone de cento e vinte!",
+   "quem": "cliente",
+   "destaque": [
+    "contas",
+    "cento"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita"
+    }
+   ]
+  },
+  {
+   "fala": "Mil seiscentos e vinte e um reais valem mais com a conta feita.",
+   "quem": "cida",
+   "destaque": [
+    "conta",
+    "feita"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Mil seiscentos e vinte e um! E você, já fez a sua conta?",
+   "quem": "teo",
+   "destaque": [
+    "Mil",
+    "conta"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

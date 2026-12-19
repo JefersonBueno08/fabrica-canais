@@ -1,0 +1,461 @@
+{
+ "serie": "leo",
+ "modelo": "cidade",
+ "episodio": 3,
+ "instagram": true,
+ "gancho": "fim_primeiro",
+ "titulo": "O Novo Léo: dia 3",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "3/30"
+  ],
+  [
+   "COFRE",
+   "R$ 143,50",
+   "verde"
+  ],
+  [
+   "BAILE EM",
+   "28 dias"
+  ]
+ ],
+ "votacao": {
+  "quem": "leo",
+  "A": {
+   "fala": "compra um sapato no brechó.",
+   "carta": [
+    "Sapato no",
+    "brechó"
+   ],
+   "icone": "moeda"
+  },
+  "B": {
+   "fala": "paga um dentista pro sorriso.",
+   "carta": [
+    "Dentista",
+    "pro sorriso"
+   ],
+   "icone": "estrela"
+  }
+ },
+ "cofre": {
+  "total_contado": 393.5,
+  "entrou": 268,
+  "gastou": 150,
+  "sobrou": 143.5
+ },
+ "leo": {
+  "sujo": false,
+  "cabelo": "cortado",
+  "roupa": "trapo",
+  "mosca": false
+ },
+ "textos": {
+  "shorts_titulo": "Vocês juntaram R$ 268 e o Léo cortou o cabelo. Quatro pintinhos moravam lá 💇🐥",
+  "descricao": "O Léo cortou o cabelo e a Clara quase não o reconheceu. Sapato no brechó ou dentista? Comenta A ou B.\nO dinheiro do Léo é de mentirinha e só existe no desenho.\n#desenhoanimado #novelaanimada #historiasanimadas",
+  "tags": [
+   "desenho animado",
+   "novela animada",
+   "história animada",
+   "o novo léo",
+   "vocês decidem",
+   "comédia"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "O Léo saiu da barbearia com quatro pintinhos no colo!",
+   "destaque": [
+    "quatro",
+    "pintinhos"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "visual": {
+      "cabelo": "ninho"
+     }
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "quatro"
+   }
+  },
+  {
+   "fala": "Vocês juntaram duzentos e sessenta e oito reais!",
+   "destaque": [
+    "Vocês",
+    "oito"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "visual": {
+      "cabelo": "ninho"
+     }
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio",
+    "quando": "juntaram"
+   },
+   "grande": {
+    "texto": "R$ 268",
+    "cor": "verde",
+    "quando": "oito"
+   }
+  },
+  {
+   "fala": "Barbeiro do centro, corte completo: cento e cinquenta reais.",
+   "quem": "leo",
+   "destaque": [
+    "Barbeiro",
+    "cento"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "visual": {
+      "cabelo": "ninho"
+     }
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "nota",
+     "lugar": [
+      800,
+      0.5,
+      560
+     ],
+     "texto": "150",
+     "quando": "cento"
+    }
+   ]
+  },
+  {
+   "fala": "Senta, moço. Nunca vi cabelo tão grande.",
+   "quem": "chefe",
+   "destaque": [
+    "Senta",
+    "grande"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A tesoura entrou no ninho e demorou dois minutos.",
+   "destaque": [
+    "tesoura",
+    "minutos"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "visual": {
+      "cabelo": "ninho"
+     }
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "tesoura"
+   }
+  },
+  {
+   "fala": "Tem um pintinho aqui! E outro! E mais dois!",
+   "quem": "chefe",
+   "destaque": [
+    "pintinho",
+    "dois"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "susto"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Eles moram comigo! Chamo de Fio, Gel, Pente e Gilete.",
+   "quem": "leo",
+   "destaque": [
+    "moram",
+    "Gilete"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "visual": {
+      "cabelo": "ninho"
+     }
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "em": "leo",
+     "lugar": [
+      10,
+      -590,
+      0.62
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Sem o ninho, apareceu um rosto limpo e até bonito.",
+   "destaque": [
+    "limpo",
+    "bonito"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "bonito"
+    }
+   ]
+  },
+  {
+   "fala": "Com licença, o Léo mora aqui perto? Ele sumiu hoje.",
+   "quem": "clara",
+   "destaque": [
+    "Léo",
+    "sumiu"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "pensa",
+     "lugar": [
+      780,
+      0.58
+     ],
+     "olha": "esquerda"
+    },
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "para": [
+     540,
+     960,
+     1.25
+    ]
+   }
+  },
+  {
+   "fala": "Léo? Nunca ouvi falar nesse moço!",
+   "quem": "leo",
+   "destaque": [
+    "Nunca",
+    "moço"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "Nunca"
+   }
+  },
+  {
+   "fala": "Que estranho. Ele passa aqui todo dia, fedido e simpático.",
+   "quem": "clara",
+   "destaque": [
+    "estranho",
+    "simpático"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Lembrando: curtida vale um real, comentário meio, seguidor dois.",
+   "destaque": [
+    "curtida",
+    "seguidor"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Sobraram cento e quarenta e três reais e meio.",
+   "destaque": [
+    "Sobraram",
+    "meio"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 143,50",
+     "cor": "amarelo",
+     "quando": "Sobraram"
+    }
+   }
+  },
+  {
+   "fala": "Mas olha o sapato furado, e o sorriso amarelo!",
+   "destaque": [
+    "sapato",
+    "amarelo"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "tudo"
+   }
+  },
+  {
+   "fala": "Sapato no brechó, ou dentista pro sorriso?",
+   "destaque": [
+    "brechó",
+    "dentista"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "em": "leo",
+     "lugar": [
+      10,
+      -590,
+      0.62
+     ],
+     "mudo": true
+    }
+   ]
+  }
+ ]
+}

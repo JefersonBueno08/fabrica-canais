@@ -1,0 +1,260 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "inspirado": "wGa8wQoliBc",
+ "gancho": "grito",
+ "titulo": "Quem trocou o açúcar por sal na pensão?",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Quem trocou o açúcar por sal? Foi o vento, e o inspetor adorou ☕",
+  "descricao": "O Saci trocou o açúcar por sal de pegadinha, e quem provou foi o inspetor. Você tomaria café com sal?\nComenta aqui!\n#desenhoanimado #folclorebrasileiro #saci",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "saci",
+   "pensão",
+   "café",
+   "pegadinha",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "Quem trocou o açúcar por sal? Foi o vento ☕ Você tomaria? #desenhoanimado #folclorebrasileiro #saci"
+ },
+ "cenas": [
+  {
+   "fala": "Quem trocou o açúcar por sal?!",
+   "quem": "lurdes",
+   "destaque": [
+    "trocou",
+    "sal"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "bravo"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "sal",
+     "fundo": "raios:vermelho",
+     "personagens": [
+      {
+       "quem": "lurdes",
+       "pose": "susto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "alerta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Eu tomei o café inteiro, dona. Achei até gostoso.",
+   "quem": "lobisomem",
+   "destaque": [
+    "café",
+    "gostoso"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha"
+    }
+   ]
+  },
+  {
+   "fala": "O inspetor de hospedagem chega em cinco minutos!",
+   "destaque": [
+    "inspetor",
+    "cinco"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso"
+    }
+   ],
+   "grande": {
+    "texto": "5 MIN",
+    "cor": "vermelho",
+    "quando": "cinco"
+   },
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "alto_direita"
+    }
+   ]
+  },
+  {
+   "fala": "Foi o vento mexendo nos potes, dona! Juro!",
+   "quem": "saci",
+   "destaque": [
+    "vento",
+    "potes"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha",
+     "lugar": "direita"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "bravo",
+     "lugar": "esquerda"
+    }
+   ],
+   "tranco": {
+    "quando": "vento"
+   }
+  },
+  {
+   "fala": "Saci, você riu a manhã inteira. Era pegadinha!",
+   "quem": "iara",
+   "destaque": [
+    "riu",
+    "pegadinha"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "bravo"
+    }
+   ]
+  },
+  {
+   "fala": "Era pro Lobisomem! Mas a dona pegou o pote errado!",
+   "quem": "saci",
+   "destaque": [
+    "Lobisomem",
+    "errado"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto"
+    }
+   ]
+  },
+  {
+   "fala": "A campainha tocou. O inspetor entrou, sério, com a prancheta.",
+   "destaque": [
+    "campainha",
+    "prancheta"
+   ],
+   "fundo": "pensao_aberta",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "alto_direita",
+     "quando": "campainha"
+    }
+   ]
+  },
+  {
+   "fala": "Bom dia. Aceito um café, se não for incômodo.",
+   "quem": "chefe",
+   "destaque": [
+    "café",
+    "incômodo"
+   ],
+   "fundo": "pensao_aberta",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "normal"
+    }
+   ]
+  },
+  {
+   "fala": "Ele bebeu um gole. A pensão inteira prendeu a respiração.",
+   "destaque": [
+    "gole",
+    "respiração"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "pensa"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "pausa": 0.5
+  },
+  {
+   "fala": "Curioso! Café com sal. Me lembra o café da minha avó!",
+   "quem": "chefe",
+   "destaque": [
+    "sal",
+    "avó"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "feliz"
+    }
+   ],
+   "tranco": {
+    "quando": "sal"
+   }
+  },
+  {
+   "fala": "Nota máxima pra pensão! Só peço outro, sem pegadinha.",
+   "quem": "chefe",
+   "destaque": [
+    "máxima",
+    "outro"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "Quem trocou o açúcar por sal? Foi o vento. Você tomaria?",
+   "quem": "lurdes",
+   "destaque": [
+    "vento",
+    "tomaria"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

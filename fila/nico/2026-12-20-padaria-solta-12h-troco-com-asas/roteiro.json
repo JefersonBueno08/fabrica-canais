@@ -1,0 +1,672 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Todo troco que ninguém conta cria asas",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, todo troco que ninguém conta cria asas 🪙",
+  "descricao": "Na minha cidade, todo troco que ninguém conta cria asas. Só a minha vó nunca perdeu uma moeda.\nValores ilustrativos, não é recomendação de investimento.\n#naminhacidade #historiasanimadas #desenhoanimado #dinheiro #plottwist",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "dinheiro",
+   "troco",
+   "educação financeira",
+   "plot twist",
+   "padaria"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, todo troco que ninguém conta cria asas.",
+   "quem": "teo",
+   "destaque": [
+    "troco",
+    "asas"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "normal",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade"
+   },
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Você paga, pega o troco e guarda sem olhar.",
+   "quem": "teo",
+   "destaque": [
+    "troco",
+    "olhar"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "normal",
+     "lugar": [
+      400,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     330,
+     1060,
+     1.35
+    ],
+    "para": [
+     660,
+     1060,
+     1.35
+    ]
+   }
+  },
+  {
+   "fala": "Plim! Nascem asinhas na moeda, e ela voa.",
+   "quem": "teo",
+   "destaque": [
+    "asinhas",
+    "voa"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "asinhas"
+   },
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": [
+      700,
+      0.5,
+      700
+     ],
+     "anda": 80,
+     "quando": "asinhas"
+    }
+   ]
+  },
+  {
+   "fala": "Vai direto pro caixa do mercadão, na frente de todos.",
+   "quem": "teo",
+   "destaque": [
+    "caixa",
+    "mercadão"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.9
+    ],
+    "para": [
+     1400,
+     1010,
+     0.98
+    ],
+    "quando": "mercadão"
+   }
+  },
+  {
+   "fala": "A Rosa não conferiu e perdeu um real.",
+   "quem": "teo",
+   "destaque": [
+    "Rosa",
+    "real"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso",
+     "lugar": [
+      -250,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     -250,
+     1060,
+     1.5
+    ],
+    "para": [
+     -590,
+     1010,
+     0.92
+    ],
+    "quando": "real"
+   },
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": [
+      -400,
+      0.4,
+      600
+     ],
+     "anda": 40
+    }
+   ]
+  },
+  {
+   "fala": "O Beto perdeu cinco reais, feito pombo.",
+   "quem": "teo",
+   "destaque": [
+    "Beto",
+    "pombo"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      740,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     760,
+     1010,
+     1.5
+    ],
+    "para": [
+     860,
+     1060,
+     1.6
+    ],
+    "quando": "pombo"
+   },
+   "objetos": [
+    {
+     "tipo": "nota",
+     "lugar": [
+      960,
+      0.5,
+      640
+     ],
+     "texto": "5",
+     "quando": "cinco"
+    }
+   ]
+  },
+  {
+   "fala": "O gerente jura que as moedas só passeiam.",
+   "quem": "teo",
+   "destaque": [
+    "gerente",
+    "passeiam"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante",
+     "lugar": [
+      1180,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.9
+    ],
+    "para": [
+     1420,
+     940,
+     0.82
+    ],
+    "quando": "passeiam"
+   },
+   "tranco": {
+    "quando": "passeiam"
+   }
+  },
+  {
+   "fala": "Troco que voa nunca volta. Vira lucro alheio.",
+   "quem": "teo",
+   "destaque": [
+    "voa",
+    "lucro"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Só a minha vó nunca perdeu um centavo.",
+   "quem": "teo",
+   "destaque": [
+    "vó",
+    "centavo"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Mas, toda noite, ela cochicha sozinha no balcão.",
+   "quem": "teo",
+   "destaque": [
+    "noite",
+    "cochicha"
+   ],
+   "fundo": "cozinha_apagada",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Fui espiar. O que a vó cochicha no escuro?",
+   "quem": "teo",
+   "destaque": [
+    "espiar",
+    "escuro"
+   ],
+   "fundo": "cozinha_apagada",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "lanterna": {
+    "de": [
+     540,
+     300
+    ],
+    "para": [
+     540,
+     700
+    ],
+    "acende": "espiar"
+   }
+  },
+  {
+   "fala": "Uma por uma, dormindo no pote.",
+   "quem": "cida",
+   "destaque": [
+    "dormindo",
+    "pote"
+   ],
+   "fundo": "cozinha_apagada",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.5,
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Vó! Essas moedas são do povo todo?",
+   "quem": "teo",
+   "destaque": [
+    "Vó",
+    "povo"
+   ],
+   "fundo": "cozinha_apagada",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "povo"
+   }
+  },
+  {
+   "fala": "Eu pego as que voam, filho, com uma rede.",
+   "quem": "cida",
+   "destaque": [
+    "voam",
+    "rede"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Todo domingo, devolvo pra quem perdeu.",
+   "quem": "cida",
+   "destaque": [
+    "domingo",
+    "devolvo"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "No domingo, a rua fez fila na padaria.",
+   "quem": "teo",
+   "destaque": [
+    "Domingo",
+    "fila"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "tudo",
+    "quando": "fila"
+   },
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "fila": 8,
+     "passo": 60,
+     "lugar": [
+      600,
+      0.4,
+      700
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "A vó devolveu tudo e só pediu uma coisa.",
+   "quem": "teo",
+   "destaque": [
+    "devolveu",
+    "coisa"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Confere na hora, na frente do caixa.",
+   "quem": "cida",
+   "destaque": [
+    "Confere",
+    "caixa"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A Rosa conferiu. O Beto conferiu. O gerente, duas vezes.",
+   "quem": "teo",
+   "destaque": [
+    "Rosa",
+    "duas"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.9
+    ],
+    "para": [
+     540,
+     1060,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "As moedas pararam de voar, e a rua ficou leve.",
+   "quem": "teo",
+   "destaque": [
+    "pararam",
+    "leve"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto",
+     "quando": "leve"
+    }
+   ]
+  },
+  {
+   "fala": "Troco contado é seu. Troco confiado vira asa.",
+   "quem": "teo",
+   "destaque": [
+    "contado",
+    "asa"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Só o pote da vó ficou com asas, de enfeite.",
+   "quem": "teo",
+   "destaque": [
+    "pote",
+    "enfeite"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "comemora"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "E o seu troco, você conferiu hoje?",
+   "quem": "teo",
+   "destaque": [
+    "troco",
+    "conferiu"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "olha": "frente"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": "rosto",
+    "quando": "troco"
+   }
+  }
+ ]
+}

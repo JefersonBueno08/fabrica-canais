@@ -1,0 +1,322 @@
+{
+ "serie": "padaria",
+ "episodio": 7,
+ "titulo": "O Natal da padaria pagou mais da metade da dívida",
+ "gancho": "pergunta",
+ "musica": "animada",
+ "placar": [
+  [
+   "DIA",
+   "7/7"
+  ],
+  [
+   "NO CAIXA",
+   "R$ 296",
+   "verde"
+  ],
+  [
+   "DÍVIDA",
+   "R$ 2.000",
+   "vermelho"
+  ]
+ ],
+ "votacao": {
+  "quem": "cida",
+  "cor": "verde",
+  "A": {
+   "fala": "guarda uma parte do lucro todo dia, pra pagar as parcelas.",
+   "carta": [
+    "Guardar pra",
+    "as parcelas"
+   ],
+   "icone": "moeda"
+  },
+  "B": {
+   "fala": "inventa um pão novo pra vender mais.",
+   "carta": [
+    "Inventar",
+    "um pão novo"
+   ],
+   "icone": "ideia"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "A padaria vendeu 300 pães de Natal e a dívida de R$ 2.000 caiu 🎄",
+  "descricao": "Padaria da Cida, dia 7 de 7. Vender antes de fazer pagou a farinha, e pagar o que dá pagou a conversa. Quanto sobrou da dívida?\nComenta A ou B: o mais votado decide o próximo episódio! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "dívida",
+   "parcelas",
+   "vender antes",
+   "educação financeira",
+   "padaria",
+   "natal",
+   "animação"
+  ],
+  "tiktok": "A padaria vendeu 300 pães de Natal e a dívida caiu 🎄 Comenta A ou B! Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "avulso": false,
+ "cenas": [
+  {
+   "fala": "Dá pra pagar dois mil reais em um só dia?",
+   "destaque": [
+    "dois",
+    "dia"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 2.000",
+    "cor": "vermelho",
+    "quando": "dois"
+   }
+  },
+  {
+   "fala": "Vocês votaram: a padaria faz a grande venda de Natal.",
+   "destaque": [
+    "votaram",
+    "Natal"
+   ],
+   "fundo": "raios:amarelo",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "carimbo": {
+    "texto": "VOCÊS DECIDIRAM",
+    "cor": "verde",
+    "quando": "votaram"
+   }
+  },
+  {
+   "fala": "Vó, hoje o pão doce de Natal vira o rei da rua!",
+   "quem": "teo",
+   "destaque": [
+    "pão",
+    "rei"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Trezentos pães doces custam quatrocentos e cinquenta.",
+   "quem": "teo",
+   "destaque": [
+    "Trezentos",
+    "cinquenta"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 450",
+    "cor": "vermelho",
+    "quando": "cinquenta"
+   }
+  },
+  {
+   "fala": "Vende antes de fazer, Téo! O adiantado paga a farinha.",
+   "quem": "cida",
+   "destaque": [
+    "vende",
+    "adiantado"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Vale de pão doce! Cinco reais, entrega no Natal!",
+   "quem": "teo",
+   "destaque": [
+    "Vale",
+    "Natal"
+   ],
+   "fundo": "fachada_padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "titulo": "VALE",
+     "texto": "R$ 5",
+     "lugar": "alto",
+     "quando": "Cinco"
+    }
+   ]
+  },
+  {
+   "fala": "Cento e vinte vales! Seiscentos reais antes do forno!",
+   "destaque": [
+    "vales",
+    "Seiscentos"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 600",
+    "cor": "verde",
+    "quando": "Seiscentos"
+   }
+  },
+  {
+   "fala": "No Natal, sobraram mil e cinquenta, e o caixa subiu!",
+   "destaque": [
+    "sobraram",
+    "caixa"
+   ],
+   "fundo": "raios:verde",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "300 pães a 5",
+      "+ 1.500"
+     ],
+     [
+      "Custo",
+      "- 450"
+     ]
+    ],
+    "total": "SOBRARAM R$ 1.050"
+   },
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 1.346",
+     "cor": "verde",
+     "quando": "caixa"
+    }
+   }
+  },
+  {
+   "fala": "Dois mil, Téo. Hoje vence. Quanto você trouxe?",
+   "quem": "gerente",
+   "destaque": [
+    "Dois",
+    "vence"
+   ],
+   "fundo": "escritorio",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "bravo",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Mil trezentos e quarenta e seis agora. O resto, em parcelas.",
+   "quem": "teo",
+   "destaque": [
+    "quarenta",
+    "parcelas"
+   ],
+   "fundo": "escritorio",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "placar": {
+    "DÍVIDA": {
+     "texto": "R$ 654",
+     "cor": "amarelo",
+     "quando": "parcelas"
+    },
+    "NO CAIXA": {
+     "texto": "R$ 0",
+     "cor": "vermelho",
+     "quando": "parcelas"
+    }
+   }
+  },
+  {
+   "fala": "Quem aparece e paga o que pode, eu escuto. Três de duzentos e dezoito.",
+   "quem": "gerente",
+   "destaque": [
+    "aparece",
+    "dezoito"
+   ],
+   "fundo": "escritorio",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "A dívida caiu pra seiscentos e cinquenta e quatro. E agora, o que o Téo faz?",
+   "destaque": [
+    "seiscentos",
+    "agora"
+   ],
+   "fundo": "raios:roxo",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.4,
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ]
+}

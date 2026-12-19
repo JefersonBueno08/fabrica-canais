@@ -1,0 +1,342 @@
+{
+ "serie": "pensao",
+ "episodio": 7,
+ "titulo": "A pensão pagou o dono antes do café",
+ "gancho": "pergunta",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "7/7"
+  ],
+  [
+   "HÓSPEDES",
+   "3"
+  ],
+  [
+   "PAGANDO",
+   "3",
+   "verde"
+  ]
+ ],
+ "votacao": {
+  "quem": "lurdes",
+  "A": {
+   "fala": "faz uma vaquinha com a vizinhança.",
+   "carta": [
+    "Vaquinha",
+    "da vizinhança"
+   ],
+   "icone": "moeda"
+  },
+  "B": {
+   "fala": "deixa o Saci e o Lobisomem consertarem sozinhos.",
+   "carta": [
+    "Conserto",
+    "dos meninos"
+   ],
+   "icone": "ideia"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "A pensão juntou setenta reais antes do café e pagou o dono ☕",
+  "descricao": "A Pensão da Dona Lurdes, dia 7 de 7. Faltavam setenta reais e uma manhã inteira. Só que, depois da festa, apareceu um problema novo no telhado.\nComenta A ou B: o mais votado decide o próximo episódio!\n#desenhoanimado #folclorebrasileiro #saci",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "saci",
+   "iara",
+   "lobisomem",
+   "café da manhã",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "A pensão juntou setenta reais antes do café ☕ Comenta A ou B! #desenhoanimado #folclorebrasileiro #saci"
+ },
+ "cenas": [
+  {
+   "fala": "Dá pra juntar setenta reais antes do café da manhã?",
+   "destaque": [
+    "setenta",
+    "café"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 70",
+    "cor": "vermelho",
+    "quando": "setenta"
+   },
+   "cortes": [
+    {
+     "quando": "café",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "lurdes",
+       "pose": "susto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "relogio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "A pensão decidiu: uma segunda festa, às seis da manhã.",
+   "destaque": [
+    "segunda",
+    "seis"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "titulo": "CAFÉ",
+     "texto": "R$ 5",
+     "lugar": "alto",
+     "quando": "festa"
+    }
+   ]
+  },
+  {
+   "fala": "Hóspedes! Hoje o café da manhã vira festa!",
+   "quem": "lurdes",
+   "destaque": [
+    "café",
+    "festa"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Hoje não tem vento, dona! Eu entrego o pão quentinho!",
+   "quem": "saci",
+   "destaque": [
+    "vento",
+    "pão"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Bom dia, entrem, por favor. A mesa é de vocês.",
+   "quem": "lobisomem",
+   "destaque": [
+    "entrem",
+    "mesa"
+   ],
+   "fundo": "pensao_aberta",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "A Iara cantou no chuveiro, e a vizinhança acordou sorrindo.",
+   "destaque": [
+    "chuveiro",
+    "sorrindo"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica"
+    }
+   ]
+  },
+  {
+   "fala": "Vinte vizinhos, cinco reais cada, e a comida custou trinta.",
+   "destaque": [
+    "Vinte",
+    "trinta"
+   ],
+   "fundo": "raios:verde",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "20 vizinhos a 5",
+      "+ 100"
+     ],
+     [
+      "Comida",
+      "- 30"
+     ]
+    ],
+    "total": "SOBRARAM R$ 70"
+   },
+   "placar": {
+    "PAGANDO": {
+     "texto": "3",
+     "cor": "verde",
+     "quando": "Vinte"
+    }
+   }
+  },
+  {
+   "fala": "Setenta! Com os quatrocentos e trinta, são quinhentos redondos!",
+   "quem": "lurdes",
+   "destaque": [
+    "Setenta",
+    "quinhentos"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 500",
+    "cor": "verde",
+    "quando": "quinhentos"
+   }
+  },
+  {
+   "fala": "Seis e meia. Vim buscar os quinhentos, Dona Lurdes.",
+   "quem": "gerente",
+   "destaque": [
+    "Seis",
+    "quinhentos"
+   ],
+   "fundo": "pensao_aberta",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante",
+     "lugar": "direita"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Aqui estão, contadinhos! Quinhentos reais, e nenhum a menos.",
+   "quem": "lurdes",
+   "destaque": [
+    "Aqui",
+    "contadinhos"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Pagou! E esse café aí... posso repetir?",
+   "quem": "gerente",
+   "destaque": [
+    "Pagou",
+    "repetir"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "A pensão está salva! Mas olha o teto: a goteira chegou.",
+   "destaque": [
+    "salva",
+    "goteira"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "susto"
+    }
+   ],
+   "tranco": {
+    "quando": "goteira"
+   },
+   "objetos": [
+    {
+     "tipo": "alerta"
+    }
+   ],
+   "placar": {
+    "DIA": {
+     "texto": "7/7",
+     "cor": "verde",
+     "quando": "salva"
+    }
+   }
+  },
+  {
+   "fala": "Setenta reais antes do café a gente juntou. E o telhado?",
+   "quem": "lurdes",
+   "destaque": [
+    "Setenta",
+    "telhado"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta"
+    }
+   ]
+  }
+ ],
+ "avulso": false
+}
