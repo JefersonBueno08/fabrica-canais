@@ -1,5 +1,13 @@
 [
  {
+  "id": "WUgTtJIYFyc",
+  "titulo": "Na minha cidade, todo preço grita quantos dias de trabalho custa 📢",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-19T15:00:22Z",
+  "duracao": "PT1M12S"
+ },
+ {
   "id": "moMopGfDl2A",
   "titulo": "O Téo comprou a batedeira em 10x sem juros e ficou sem pão 🛒",
   "privacidade": "private",
@@ -78,14 +86,6 @@
   "publishAt": "2026-12-19T23:00:00Z",
   "enviado": "2026-12-18T09:33:41Z",
   "duracao": "PT44S"
- },
- {
-  "id": "WUgTtJIYFyc",
-  "titulo": "Na minha cidade, todo preço grita quantos dias de trabalho custa 📢",
-  "privacidade": "private",
-  "publishAt": "2026-12-19T15:00:00Z",
-  "enviado": "2026-12-18T06:44:39Z",
-  "duracao": "PT1M12S"
  },
  {
   "id": "XBbnh9O8Ipg",

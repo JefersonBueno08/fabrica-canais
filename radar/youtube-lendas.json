@@ -1,5 +1,13 @@
 [
  {
+  "id": "aC0DoqgDpBU",
+  "titulo": "Na minha cidade, quem deixa a louça suja fica invisível 🍽️",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-19T15:00:25Z",
+  "duracao": "PT1M18S"
+ },
+ {
   "id": "ofVP11MCUEI",
   "titulo": "Quem pôs seis xícaras na mesa da pensão? ☕",
   "privacidade": "public",
@@ -78,14 +86,6 @@
   "publishAt": null,
   "enviado": "2026-12-18T11:00:03Z",
   "duracao": "PT45S"
- },
- {
-  "id": "aC0DoqgDpBU",
-  "titulo": "Na minha cidade, quem deixa a louça suja fica invisível 🍽️",
-  "privacidade": "private",
-  "publishAt": "2026-12-19T15:00:00Z",
-  "enviado": "2026-12-18T06:34:38Z",
-  "duracao": "PT1M18S"
  },
  {
   "id": "2SCxD7FgVW0",
