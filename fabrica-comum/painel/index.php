@@ -29,7 +29,7 @@ $estado = is_file(__DIR__ . '/data/estado.json') ? json_decode(file_get_contents
 $CANAIS = [
   'lendas' => ['nome' => 'Lendas do Brasil', 'h1' => 'LENDAS <em>DO BRASIL</em>', 'yt' => 'https://www.youtube.com/@lendasdobrasilanoite', 'tt' => 'https://www.tiktok.com/@lendas.do.brasill', 'tag' => 'LENDAS', 'cor' => '#e0392b', 'horario' => 'Meta: 4 vídeos por dia, todos os dias (8h, 12h, 18h novela com votação, 20h O Novo Léo com votação). Domingo às 10h: maratona deitada no YouTube', 'tema' => 'formato'],
   'nico' => ['nome' => 'Grana com Nico', 'h1' => 'GRANA <em>COM NICO</em>', 'yt' => 'https://www.youtube.com/@GranacomNico', 'tt' => 'https://www.tiktok.com/@grana.com.nico', 'tag' => 'NICO', 'cor' => '#f5c518', 'horario' => 'Meta: 4 vídeos por dia, todos os dias (8h, 12h, 18h novela com votação, 20h). Seg, qua e sex às 20h: maratona deitada no YouTube', 'tema' => 'formato'],
-  'juca' => ['nome' => 'Vai Que, Juca', 'h1' => 'VAI QUE, <em>JUCA</em>', 'yt' => 'https://www.youtube.com/@vaiquejuca', 'tt' => null, 'tag' => 'JUCA', 'cor' => '#3ecf8e', 'horario' => 'História longa quarta e sábado às 18h, e um corte em pé todo dia ao meio-dia. Domingo às 15h, um corte também sai no Lendas', 'tema' => 'formato'],
+  'juca' => ['nome' => 'Vai Que, Juca', 'h1' => 'VAI QUE, <em>JUCA</em>', 'yt' => 'https://www.youtube.com/@vaiquejuca', 'tt' => 'https://www.tiktok.com/@vaiquejuca', 'tag' => 'JUCA', 'cor' => '#3ecf8e', 'horario' => 'História longa quarta e sábado às 18h, e um corte em pé todo dia ao meio-dia. Domingo às 15h, um corte também sai no Lendas', 'tema' => 'formato'],
 ];
 $cn = isset($CANAIS[$_GET['canal'] ?? '']) ? $_GET['canal'] : 'lendas';
 $C = $CANAIS[$cn];
@@ -235,6 +235,8 @@ $DADOS = ['diario' => array_map(fn($d) => ['dia' => $d['dia'], 'views' => (int)$
   'rede' => array_map(fn($S) => array_map(fn($p) => ['t' => $p['titulo'], 'c' => $p['conta'], 'q' => $p['quando'], 'v' => (int)$p['views'], 'r' => $p['likes'] + $p['comentarios']], array_reverse(array_values(array_filter($S['posts'], fn($p) => $p['conta'] !== 'antes')))), ['tiktok' => $TT, 'instagram' => $IG])];
 $MENU = ['Dia a dia' => ['geral' => ['Início', 'casa'], 'publico' => ['Votos', 'voto'], 'calendario' => ['Agenda', 'agenda'], 'publicados' => ['Publicados', 's-ok']], 'Números' => ['shorts' => ['YouTube', 'youtube'], 'instagram' => ['Instagram', 'instagram'], 'tiktok' => ['TikTok', 'tiktok']], 'Melhorar' => ['funil' => ['Funil e testes', 'funil'], 'radar' => ['Possíveis virais', 'radar'], 'semana' => ['Semana', 'grafico'], 'refs' => ['Mandar ideia', 'ideia']]];
 if ($cn === 'juca') unset($MENU['Dia a dia']['publico']); // sem votação neste canal
+if ($cn === 'juca') $MENU['Números']['shop'] = ['TikTok Shop', 'tiktok']; // vídeos com produto, só na @vaiquejuca
+$SHOP = $estado['tiktokShop'] ?? ['videos' => [], 'vitrine' => []];
 ?><!doctype html>
 <html lang="pt-BR">
 <head>
@@ -501,6 +503,23 @@ input,select,textarea{width:100%;background:var(--noite);color:var(--texto);bord
   <div class="cab"><div><h2 id="t-tt">TikTok</h2><p class="sub">As duas contas juntas: @lendas.do.brasill e @grana.com.nico.</p></div></div>
   <?php $mostraRede('tiktok', $TT, ['lendas' => $CANAIS['lendas']['tt'], 'nico' => $CANAIS['nico']['tt']]); ?>
 </section>
+
+<!-- TIKTOK SHOP (só Juca) -->
+<?php if ($cn === 'juca'): $sv = $SHOP['videos'] ?? []; ?>
+<section class="aba" id="aba-shop" aria-labelledby="t-shop">
+  <div class="cab"><div><h2 id="t-shop">TikTok Shop</h2><p class="sub">Vídeos com produto na <a href="https://www.tiktok.com/@vaiquejuca" target="_blank" rel="noopener">@vaiquejuca</a>. Cada vídeo só é publicado depois que a verificação do TikTok passa.</p></div></div>
+  <div class="numeros">
+    <div class="num"><span class="r"><?= $ico('tiktok') ?>Vídeos com produto</span><b data-conta><?= count(array_filter($sv, fn($v) => ($v['status'] ?? '') === 'publicado')) ?></b><span class="delta"><?= count(array_filter($sv, fn($v) => ($v['status'] ?? '') === 'segurado')) ?> segurados pela verificação</span></div>
+    <div class="num"><span class="r"><?= $ico('curtir') ?>Views somadas</span><b data-conta><?= $n(array_sum(array_map(fn($v) => (int)($v['views'] ?? 0), $sv))) ?></b><span class="delta"><?= !empty($SHOP['medido']) ? 'contado em ' . $h(date('d/m H:i', strtotime($SHOP['medido']))) : 'conta uma vez por dia' ?></span></div>
+    <div class="num"><span class="r"><?= $ico('s-ok') ?>Produtos na vitrine</span><b data-conta><?= count($SHOP['vitrine'] ?? []) ?></b><span class="delta">escolhidos entre os baratos e muito vendidos</span></div>
+  </div>
+  <div class="cartao"><h3>Como cada vídeo sai</h3><ol class="ap" style="margin:0;padding-left:22px;line-height:1.7"><li>Escolho um produto barato e muito vendido da vitrine (sem suplemento e sem promessa de resultado no corpo).</li><li>Faço o vídeo em pé: “Nessa cidade…”, dia 1, 2 e 3, fotos reais do produto, voz, música e efeitos.</li><li>Subo no TikTok Studio e penduro o produto em “Adicionar link → Produtos”.</li><li>Espero a verificação de conteúdo do TikTok. Passou: publico. Deu aviso: não publico, guardo o rascunho e aviso aqui.</li><li>Uma vez por dia o painel conta views, curtidas e comentários. Vendas e comissão só aparecem no app do TikTok.</li></ol></div>
+  <div class="cartao"><h3>Cada vídeo</h3><?php if (!$sv): ?><div class="vazio">O primeiro vídeo com produto aparece aqui.</div><?php else: ?><div class="rolar" tabindex="0" role="region" aria-label="Vídeos do TikTok Shop"><table class="ord"><thead><tr><th scope="col">Vídeo</th><th scope="col" class="esq">Produto</th><th scope="col">Preço</th><th scope="col" class="esq">Situação</th><th scope="col">Views</th><th scope="col">Curtidas</th><th scope="col">Coment.</th></tr></thead><tbody>
+    <?php foreach (array_reverse($sv) as $v): $st = $v['status'] ?? ''; ?><tr><th scope="row"><?= !empty($v['link_video']) ? '<a href="' . $h($v['link_video']) . '" target="_blank" rel="noopener">' . $h($v['titulo'] ?? '') . '</a>' : $h($v['titulo'] ?? '') ?><br><small><?= $h($br(substr($v['quando'] ?? '', 0, 10))) ?></small></th><td class="esq"><a href="<?= $h($v['link_produto'] ?? '') ?>" target="_blank" rel="noopener"><?= $h($v['produto'] ?? '') ?></a></td><td><?= $h($v['preco'] ?? '–') ?></td><td class="esq"><span class="<?= $st === 'publicado' ? 't-ok' : ($st === 'segurado' ? 't-erro' : 't-atencao') ?>"><?= $h(['publicado' => 'No ar', 'segurado' => 'Segurado: ' . ($v['motivo'] ?? 'aviso do TikTok'), 'verificando' => 'Em verificação'][$st] ?? $st) ?></span></td><?php foreach (['views', 'likes', 'comentarios'] as $k): ?><td data-v="<?= (int)($v[$k] ?? -1) ?>"><?= isset($v[$k]) ? $n($v[$k]) : '–' ?></td><?php endforeach; ?></tr><?php endforeach; ?>
+  </tbody></table></div><?php endif; ?></div>
+  <div class="cartao"><h3>Vitrine</h3><?php if (empty($SHOP['vitrine'])): ?><div class="vazio">Sem produtos ainda.</div><?php else: ?><div class="rolar" tabindex="0" role="region" aria-label="Produtos da vitrine"><table class="ord"><thead><tr><th scope="col">Produto</th><th scope="col">Preço</th><th scope="col" class="esq">Vídeo</th></tr></thead><tbody><?php foreach ($SHOP['vitrine'] as $p): ?><tr><th scope="row"><a href="<?= $h($p['link'] ?? '') ?>" target="_blank" rel="noopener"><?= $h($p['nome'] ?? '') ?></a></th><td><?= $h($p['preco'] ?? '–') ?></td><td class="esq"><?= $h($p['uso'] ?? '') ?></td></tr><?php endforeach; ?></tbody></table></div><?php endif; ?></div>
+</section>
+<?php endif; ?>
 
 <!-- FUNIL E TESTES -->
 <section class="aba" id="aba-funil" aria-labelledby="t-fu">

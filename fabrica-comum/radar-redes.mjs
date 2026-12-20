@@ -73,6 +73,9 @@ async function principal() {
     const nossas = lerJ(R("redes-nossas.json"), { posts: {} }); nossas.quando = redes.quando; delete nossas.erro;
     const erros = [];
     for (const u of NOSSOS_TT) try { for (const v of await perfilTikTok(u)) nossas.posts[codigo(v.link)] = { ...nossas.posts[codigo(v.link)], rede: "tiktok", views: v.views, likes: v.likes, comentarios: v.comentarios, compart: v.compart }; } catch { erros.push("TikTok @" + u); }
+    // TikTok Shop do Juca: numeros dos videos com produto (radar/tiktok-shop.json; quem posta acrescenta a linha)
+    const shop = lerJ(R("tiktok-shop.json"), null);
+    if (shop) try { for (const v of await perfilTikTok("vaiquejuca")) { const s = shop.videos.find((x) => codigo(x.link_video) === codigo(v.link)); if (s) Object.assign(s, { status: "publicado", views: v.views, likes: v.likes, comentarios: v.comentarios, compart: v.compart }); } shop.medido = redes.quando; fs.writeFileSync(R("tiktok-shop.json"), JSON.stringify(shop, null, 1)); } catch { erros.push("TikTok @vaiquejuca"); }
     if (env.BUFFER_API_KEY) try {
       for (const p of await postsBuffer(env.BUFFER_API_KEY)) { const c = codigo(p.externalLink), m = Object.fromEntries((p.metrics || []).map((x) => [x.type, x.value])); if (!c || !p.metrics) continue;
         const a = nossas.posts[c] || {}; nossas.posts[c] = { rede: p.channelService, views: Math.max(a.views || 0, m.views || 0), likes: Math.max(a.likes || 0, m.reactions || 0), comentarios: Math.max(a.comentarios || 0, m.comments || 0), compart: Math.max(a.compart || 0, m.shares || 0), salvos: m.saves || 0, alcance: m.reach || 0, tempo_medio_s: m.averageTimeWatched || null }; }

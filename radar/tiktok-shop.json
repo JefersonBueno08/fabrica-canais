@@ -1,0 +1,67 @@
+{
+ "sobre": "Vídeos com produto da @vaiquejuca. Quem posta acrescenta a linha; radar-redes.mjs atualiza views, curtidas e comentários uma vez por dia.",
+ "medido": null,
+ "videos": [
+  {
+   "quando": "2026-12-20 12:45",
+   "titulo": "Nessa cidade, faca cega é proibida",
+   "produto": "Afiador de facas 3 fendas",
+   "produto_id": "1731264608452904624",
+   "preco": "R$ 11,63",
+   "link_produto": "https://shop.tiktok.com/br/pdp/1731264608452904624",
+   "link_video": "https://www.tiktok.com/@vaiquejuca/video/7721410348384849170",
+   "status": "verificando"
+  }
+ ],
+ "vitrine": [
+  {
+   "nome": "Afiador de facas 3 fendas",
+   "id": "1731264608452904624",
+   "preco": "R$ 11,63",
+   "link": "https://shop.tiktok.com/br/pdp/1731264608452904624",
+   "uso": "vídeo de 20/12"
+  },
+  {
+   "nome": "Hand grip 5 a 60 kg",
+   "id": "1736916357128619905",
+   "preco": "R$ 14,99",
+   "link": "https://shop.tiktok.com/br/pdp/1736916357128619905",
+   "uso": "próximo"
+  },
+  {
+   "nome": "Lanterna tática com zoom",
+   "id": "1735512092190672094",
+   "preco": "R$ 33,84",
+   "link": "https://shop.tiktok.com/br/pdp/1735512092190672094",
+   "uso": "na fila"
+  },
+  {
+   "nome": "Sandália ortopédica anti stress",
+   "id": "1733211575996744976",
+   "preco": "R$ 67,90",
+   "link": "https://shop.tiktok.com/br/pdp/1733211575996744976",
+   "uso": "na fila"
+  },
+  {
+   "nome": "Kit baby doll",
+   "id": "1732155078626018531",
+   "preco": "R$ 34,99",
+   "link": "https://shop.tiktok.com/br/pdp/1732155078626018531",
+   "uso": "não combina com o canal"
+  },
+  {
+   "nome": "Body splash 200 ml",
+   "id": "1731898204507964836",
+   "preco": "R$ 44,40",
+   "link": "https://shop.tiktok.com/br/pdp/1731898204507964836",
+   "uso": "na fila"
+  },
+  {
+   "nome": "Caixa de som bluetooth 80 W",
+   "id": "1734730668600297006",
+   "preco": "R$ 359,99",
+   "link": "https://shop.tiktok.com/br/pdp/1734730668600297006",
+   "uso": "caro demais"
+  }
+ ]
+}
