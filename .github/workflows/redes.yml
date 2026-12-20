@@ -34,10 +34,13 @@ jobs:
           ENV_LENDAS: ${{ secrets.ENV_LENDAS }}
           ENV_NICO: ${{ secrets.ENV_NICO }}
           ENV_JUCA: ${{ secrets.ENV_JUCA }}
+          BUFFER_JUCA: ${{ secrets.BUFFER_JUCA }}
         run: |
           echo "$ENV_LENDAS" > fabrica-terror/.env.local
           echo "$ENV_NICO" > fabrica-nico/.env.local
           echo "$ENV_JUCA" > fabrica-juca/.env.local
+          # chave do Buffer da conta do @vaiquejuca (outra conta do Buffer), num Secret próprio
+          [ -n "$BUFFER_JUCA" ] && printf '\nBUFFER_API_KEY=%s\n' "$BUFFER_JUCA" >> fabrica-juca/.env.local || true
           # rascunho: até o TikTok aprovar o app, o vídeo chega na caixa de entrada e o dono toca em Postar
           for f in fabrica-terror/.env.local fabrica-nico/.env.local; do echo "" >> $f; echo "TT_MODO=${{ vars.TT_MODO || 'rascunho' }}" >> $f; done
       - name: Conferir as contas

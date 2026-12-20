@@ -85,7 +85,7 @@ for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico
   }
 }
 // ordem do dono (20/12/2026): cada corte em pé do Juca vai pro TikTok @vaiquejuca pelo Buffer, na mesma hora do Short.
-// Chave: BUFFER_API_KEY em fabrica-juca/.env.local (Secret ENV_JUCA); sem ela, tenta a do Nico (a conta pode estar na mesma organização).
+// Chave: BUFFER_API_KEY em fabrica-juca/.env.local (Secret BUFFER_JUCA); sem ela, tenta a do Nico (a conta pode estar na mesma organização).
 {
   const chave = lerEnv("fabrica-juca").BUFFER_API_KEY || BUFFER_API_KEY;
   let tt = null;
