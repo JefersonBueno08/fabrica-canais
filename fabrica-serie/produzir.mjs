@@ -49,7 +49,7 @@ if (rot.maratona) {
 
 // ---------- regras que barram um episodio ruim antes de gastar voz ----------
 // modelo "Na minha cidade": historia completa com segredo no meio, por isso pode ser mais longa
-const CINE = rot.modelo === "cidade", MAX = CINE ? { cenas: 28, letras: 1200, seg: 88 } : { cenas: 22, letras: 800, seg: 59 };
+const CINE = rot.modelo === "cidade", MAX = CINE ? { cenas: 36, letras: 1550, seg: 120 } : { cenas: 22, letras: 800, seg: 59 };
 const faltam = [];
 if (rot.modelo && !CINE) faltam.push('"modelo" só pode ser "cidade"');
 if (!["pensao", "padaria", "leo"].includes(rot.serie)) faltam.push('"serie" precisa ser "pensao", "padaria" ou "leo"');

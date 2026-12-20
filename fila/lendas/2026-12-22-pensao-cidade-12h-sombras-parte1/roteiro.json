@@ -1,0 +1,1106 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, toda sombra sai à meia-noite (Parte 1)",
+ "musica": "calma",
+ "placar": [
+  [
+   "AZUL",
+   "?",
+   "azul"
+  ],
+  [
+   "ROXA",
+   "?",
+   "roxo"
+  ],
+  [
+   "VERMELHA",
+   "?",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Nessa cidade, toda sombra sai à meia-noite (Parte 1) 🌑",
+  "descricao": "Nessa cidade, a sombra de todo mundo sai pra passear à meia-noite. E a cor dela conta o que você esconde.\nDe que cor a sua ia voltar? Comenta aí!\n#nessacidade #lendasbrasileiras #folclorebrasileiro #desenhoanimado #historiaanimada",
+  "tags": [
+   "nessa cidade",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "desenho animado",
+   "história animada",
+   "saci",
+   "lobisomem",
+   "sombra"
+  ],
+  "tiktok": "Nessa cidade, toda sombra sai sozinha à meia-noite 🌑 De que cor a sua ia voltar? #nessacidade #folclorebrasileiro #desenhoanimado"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, à meia-noite, toda sombra sai pra passear.",
+   "quem": "saci",
+   "destaque": [
+    "sombra",
+    "passear"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade"
+   },
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      300,
+      0.55
+     ],
+     "cor": "#4a7fe0",
+     "sombra": "#2f5fb8",
+     "anda": -60,
+     "mudo": true
+    },
+    {
+     "tipo": "bicho",
+     "lugar": [
+      820,
+      0.5
+     ],
+     "cor": "#8a5ad8",
+     "sombra": "#6a3fb8",
+     "anda": 60,
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "E cada uma volta pra casa com uma cor diferente.",
+   "quem": "saci",
+   "destaque": [
+    "cor"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.4
+    ],
+    "para": [
+     760,
+     1060,
+     1.4
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      260,
+      0.5
+     ],
+     "cor": "#4a7fe0",
+     "sombra": "#2f5fb8",
+     "mudo": true
+    },
+    {
+     "tipo": "bicho",
+     "lugar": [
+      540,
+      0.5
+     ],
+     "cor": "#8a5ad8",
+     "sombra": "#6a3fb8",
+     "mudo": true,
+     "quando": "volta"
+    },
+    {
+     "tipo": "bicho",
+     "lugar": [
+      820,
+      0.5
+     ],
+     "cor": "#e0453a",
+     "sombra": "#b02a22",
+     "mudo": true,
+     "quando": "cor"
+    }
+   ]
+  },
+  {
+   "fala": "Azul é sonho bom.",
+   "quem": "saci",
+   "destaque": [
+    "Azul",
+    "sonho"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     260,
+     1060,
+     1.7
+    ],
+    "para": [
+     260,
+     1040,
+     1.5
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      260,
+      0.6
+     ],
+     "cor": "#4a7fe0",
+     "sombra": "#2f5fb8",
+     "humor": "dorme"
+    }
+   ],
+   "placar": {
+    "AZUL": {
+     "texto": "SONHO",
+     "cor": "azul",
+     "quando": "sonho"
+    }
+   }
+  },
+  {
+   "fala": "Roxa é medo.",
+   "quem": "saci",
+   "destaque": [
+    "Roxa",
+    "medo"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     540,
+     1060,
+     1.7
+    ],
+    "para": [
+     540,
+     1040,
+     1.5
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "cor": "#8a5ad8",
+     "sombra": "#6a3fb8",
+     "humor": "triste"
+    }
+   ],
+   "placar": {
+    "ROXA": {
+     "texto": "MEDO",
+     "cor": "roxo",
+     "quando": "medo"
+    }
+   }
+  },
+  {
+   "fala": "E vermelha é segredo.",
+   "quem": "saci",
+   "destaque": [
+    "vermelha",
+    "segredo"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     820,
+     1060,
+     1.7
+    ],
+    "para": [
+     820,
+     1020,
+     1.3
+    ],
+    "quando": "segredo"
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      820,
+      0.6
+     ],
+     "cor": "#e0453a",
+     "sombra": "#b02a22",
+     "humor": "bravo"
+    }
+   ],
+   "placar": {
+    "VERMELHA": {
+     "texto": "SEGREDO",
+     "cor": "vermelho",
+     "quando": "segredo"
+    }
+   },
+   "tranco": {
+    "quando": "segredo"
+   }
+  },
+  {
+   "fala": "A sombra da Iara voltou azul: sonhou que era sereia de piscina.",
+   "quem": "saci",
+   "destaque": [
+    "azul",
+    "piscina"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     -560,
+     1060,
+     1.5
+    ],
+    "para": [
+     -420,
+     1010,
+     1.1
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": [
+      -560,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      -300,
+      0.5
+     ],
+     "cor": "#4a7fe0",
+     "sombra": "#2f5fb8",
+     "humor": "dorme",
+     "quando": "azul"
+    }
+   ]
+  },
+  {
+   "fala": "A do Lobisomem voltou roxa. Ele morre de medo de pulga.",
+   "quem": "saci",
+   "destaque": [
+    "roxa",
+    "pulga"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     760,
+     1060,
+     1.5
+    ],
+    "para": [
+     860,
+     1010,
+     1.1
+    ],
+    "quando": "medo"
+   },
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha",
+     "lugar": [
+      760,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      960,
+      0.5
+     ],
+     "cor": "#8a5ad8",
+     "sombra": "#6a3fb8",
+     "humor": "triste",
+     "quando": "roxa"
+    }
+   ]
+  },
+  {
+   "fala": "E a do gerente do rádio voltou vermelha. Ninguém pergunta.",
+   "quem": "saci",
+   "destaque": [
+    "vermelha",
+    "Ninguém"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.8
+    ],
+    "para": [
+     1400,
+     1010,
+     1.0
+    ],
+    "quando": "vermelha"
+   },
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso",
+     "lugar": [
+      1230,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      1500,
+      0.75
+     ],
+     "cor": "#e0453a",
+     "sombra": "#b02a22",
+     "humor": "bravo",
+     "quando": "vermelha"
+    }
+   ]
+  },
+  {
+   "fala": "Porque quem tem sombra vermelha não dorme direito.",
+   "quem": "saci",
+   "destaque": [
+    "vermelha",
+    "dorme"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     540,
+     1130,
+     1.9
+    ],
+    "para": [
+     540,
+     960,
+     1.0
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      540,
+      1
+     ],
+     "cor": "#e0453a",
+     "sombra": "#b02a22",
+     "humor": "bravo",
+     "cresce": [
+      0.4,
+      1.5
+     ],
+     "quando": "vermelha"
+    }
+   ]
+  },
+  {
+   "fala": "Só a sombra da Dona Lurdes nunca sai de casa.",
+   "quem": "saci",
+   "destaque": [
+    "Lurdes",
+    "nunca"
+   ],
+   "fundo": "porta",
+   "camera": "aproxima",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "normal",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Mas toda noite, o depósito da pensão faz barulho.",
+   "quem": "saci",
+   "destaque": [
+    "depósito",
+    "barulho"
+   ],
+   "fundo": "deposito",
+   "camera": {
+    "de": "tudo",
+    "para": [
+     540,
+     1040,
+     1.3
+    ]
+   },
+   "onda": {
+    "texto": "TUM!",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "barulho",
+    "som": "ronco"
+   },
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "É o vento, menino. Vai dormir.",
+   "quem": "lurdes",
+   "destaque": [
+    "vento"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "explica",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Vento não arrasta corrente, Dona Lurdes.",
+   "quem": "saci",
+   "destaque": [
+    "corrente"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "aponta",
+     "lugar": "direita"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite, eu peguei a lanterna.",
+   "quem": "saci",
+   "destaque": [
+    "lanterna"
+   ],
+   "fundo": "deposito",
+   "camera": {
+    "de": [
+     540,
+     1060,
+     1.6
+    ],
+    "para": [
+     540,
+     1010,
+     1.1
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      400,
+      0.6
+     ]
+    }
+   ],
+   "lanterna": {
+    "de": [
+     380,
+     900
+    ],
+    "para": [
+     700,
+     800
+    ],
+    "acende": "lanterna"
+   }
+  },
+  {
+   "fala": "E abri a porta do depósito.",
+   "quem": "saci",
+   "destaque": [
+    "porta"
+   ],
+   "fundo": "porta_aberta",
+   "pausa": 0.5,
+   "camera": {
+    "de": [
+     540,
+     1060,
+     1.5
+    ],
+    "para": "tudo",
+    "quando": "abri"
+   },
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      400,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Lá dentro, a sombra dela era vermelha. E do tamanho do teto.",
+   "quem": "saci",
+   "destaque": [
+    "vermelha",
+    "teto"
+   ],
+   "fundo": "deposito",
+   "camera": {
+    "de": [
+     540,
+     1130,
+     1.9
+    ],
+    "para": [
+     540,
+     960,
+     0.8
+    ],
+    "quando": "tamanho"
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      540,
+      1
+     ],
+     "cor": "#e0453a",
+     "sombra": "#b02a22",
+     "humor": "bravo",
+     "cresce": [
+      0.5,
+      1.9
+     ],
+     "quando": "vermelha"
+    }
+   ],
+   "tranco": {
+    "quando": "teto"
+   }
+  },
+  {
+   "fala": "E ela estava abraçada numa caixa velha.",
+   "quem": "saci",
+   "destaque": [
+    "caixa"
+   ],
+   "fundo": "deposito",
+   "camera": {
+    "de": [
+     540,
+     1040,
+     1.3
+    ],
+    "para": [
+     600,
+     1060,
+     1.6
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      480,
+      1.2
+     ],
+     "cor": "#e0453a",
+     "sombra": "#b02a22",
+     "humor": "triste"
+    },
+    {
+     "tipo": "caixa",
+     "lugar": "direita",
+     "quando": "caixa"
+    }
+   ]
+  },
+  {
+   "fala": "Eu guardo ela aí faz trinta anos.",
+   "quem": "lurdes",
+   "destaque": [
+    "trinta"
+   ],
+   "fundo": "sala_noite",
+   "lembranca": true,
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste",
+     "lugar": "centro"
+    }
+   ]
+  },
+  {
+   "fala": "Na caixa estão as cartas que eu nunca mandei pro meu filho.",
+   "quem": "lurdes",
+   "destaque": [
+    "cartas",
+    "filho"
+   ],
+   "fundo": "sala_noite",
+   "lembranca": true,
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": "alto_direita",
+     "quando": "cartas"
+    }
+   ]
+  },
+  {
+   "fala": "E se a senhora mandar agora?",
+   "quem": "saci",
+   "destaque": [
+    "agora"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "explica",
+     "lugar": "direita"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Ela pegou a primeira carta. E saiu na rua.",
+   "quem": "saci",
+   "destaque": [
+    "carta",
+    "rua"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.4
+    ],
+    "para": [
+     700,
+     1060,
+     1.4
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "confiante",
+     "lugar": [
+      300,
+      0.6
+     ],
+     "anda": 120
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      80,
+      1.1
+     ],
+     "cor": "#e0453a",
+     "sombra": "#b02a22",
+     "humor": "triste",
+     "anda": 120,
+     "atras": true
+    }
+   ]
+  },
+  {
+   "fala": "A cidade inteira acordou pra ver.",
+   "quem": "saci",
+   "destaque": [
+    "inteira"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     540,
+     1060,
+     1.3
+    ],
+    "para": [
+     540,
+     1010,
+     0.78
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "susto",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": [
+      920,
+      0.52
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.58
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "E a cada carta, a sombra vermelha encolhia um pouco.",
+   "quem": "saci",
+   "destaque": [
+    "encolhia"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.9
+    ],
+    "para": [
+     540,
+     1060,
+     1.3
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": [
+      380,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      720,
+      1
+     ],
+     "cor": "#e0453a",
+     "sombra": "#b02a22",
+     "humor": "triste",
+     "cresce": [
+      1.7,
+      0.5
+     ]
+    },
+    {
+     "tipo": "carta",
+     "lugar": "alto",
+     "quando": "carta"
+    }
+   ]
+  },
+  {
+   "fala": "Quando chegou no correio, ela ficou azul.",
+   "quem": "saci",
+   "destaque": [
+    "azul"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     1330,
+     1060,
+     1.5
+    ],
+    "para": [
+     1330,
+     1010,
+     1.0
+    ],
+    "quando": "azul"
+   },
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      1200,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      1450,
+      0.6
+     ],
+     "cor": "#4a7fe0",
+     "sombra": "#2f5fb8",
+     "humor": "dorme",
+     "quando": "azul"
+    }
+   ]
+  },
+  {
+   "fala": "Segredo guardado cresce. Segredo contado cabe na mão.",
+   "quem": "saci",
+   "destaque": [
+    "cresce",
+    "mão"
+   ],
+   "fundo": "porta",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "em": "saci",
+     "lugar": [
+      162,
+      -150,
+      0.25
+     ],
+     "cor": "#4a7fe0",
+     "sombra": "#2f5fb8",
+     "humor": "dorme",
+     "quando": "mão",
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Só que, no outro dia, tinha uma sombra a mais na rua.",
+   "quem": "saci",
+   "destaque": [
+    "mais"
+   ],
+   "fundo": "cidade_noite",
+   "pausa": 0.4,
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": [
+     1000,
+     1060,
+     1.5
+    ],
+    "quando": "mais"
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      1000,
+      0.7
+     ],
+     "cor": "#2a2433",
+     "sombra": "#120f18",
+     "humor": "bravo",
+     "quando": "mais"
+    }
+   ],
+   "tranco": {
+    "quando": "mais"
+   }
+  },
+  {
+   "fala": "E ela não era de ninguém.",
+   "quem": "saci",
+   "destaque": [
+    "ninguém"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     1000,
+     1060,
+     1.5
+    ],
+    "para": [
+     1000,
+     1040,
+     1.8
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      1000,
+      0.8
+     ],
+     "cor": "#2a2433",
+     "sombra": "#120f18",
+     "humor": "bravo"
+    }
+   ],
+   "placar": {
+    "AZUL": {
+     "texto": "?",
+     "quando": "ninguém"
+    },
+    "ROXA": {
+     "texto": "?",
+     "quando": "ninguém"
+    },
+    "VERMELHA": {
+     "texto": "?",
+     "quando": "ninguém"
+    }
+   }
+  },
+  {
+   "fala": "Parte dois às seis da tarde. E a sua sombra, de que cor ia voltar?",
+   "quem": "saci",
+   "destaque": [
+    "Parte",
+    "cor"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": "rosto",
+    "quando": "sua"
+   },
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      300,
+      0.55
+     ],
+     "cor": "#4a7fe0",
+     "sombra": "#2f5fb8",
+     "mudo": true
+    },
+    {
+     "tipo": "bicho",
+     "lugar": [
+      820,
+      0.5
+     ],
+     "cor": "#8a5ad8",
+     "sombra": "#6a3fb8",
+     "mudo": true
+    }
+   ]
+  }
+ ]
+}

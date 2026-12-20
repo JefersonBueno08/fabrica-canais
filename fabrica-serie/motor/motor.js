@@ -201,7 +201,7 @@ ROT.cenas.forEach((c, i) => { for(const [rot, val] of Object.entries(c.placar ||
 function PLACAR(t){
   if(!PL.length) return ''; const k = eBack(prog(t, .05, .4)), n = PL.length, L = 880 / n;
   return G(540, lerp(-160, 190, k), 1, 0, `<path d="M-300 -190V-60M300 -190V-60" stroke="${INK}" stroke-width="12"/><rect x="-434" y="-56" width="880" height="128" rx="26" fill="${INK}" opacity=".3"/>` + R(-440, -64, 880, 128, '#ffe9c4', 26, 10)
-    + PL.map((x, j) => { const [a, v, cor] = x.v.filter(q => q[0] <= t).at(-1), cx = -440 + L * (j + .5), pulo = a > 0 ? 1 + Math.max(0, 1 - (t - a) / .3) * .25 : 1; return (j ? `<path d="M${cx - L / 2} -40V44" stroke="#d8b98c" stroke-width="6" stroke-dasharray="10 12"/>` : '') + texto(cx, -20, 30, esc(x.rot), '#8a5a3a') + G(cx, 42, pulo, 0, texto(0, 0, Math.min(62, (L - 30) / largura(62, String(v)) * 62), esc(v), cor === 'vermelho' ? '#d3261d' : cor === 'verde' ? '#1f8f55' : INK)); }).join(''));
+    + PL.map((x, j) => { const [a, v, cor] = x.v.filter(q => q[0] <= t).at(-1), cx = -440 + L * (j + .5), pulo = a > 0 ? 1 + Math.max(0, 1 - (t - a) / .3) * .25 : 1; return (j ? `<path d="M${cx - L / 2} -40V44" stroke="#d8b98c" stroke-width="6" stroke-dasharray="10 12"/>` : '') + texto(cx, -20, 30, esc(x.rot), '#8a5a3a') + G(cx, 42, pulo, 0, texto(0, 0, Math.min(62, (L - 30) / largura(62, String(v)) * 62), esc(v), cor === 'vermelho' ? '#d3261d' : cor === 'verde' ? '#1f8f55' : cor === 'azul' ? '#2f6fd6' : cor === 'roxo' ? '#7a4fd0' : INK)); }).join(''));
 }
 
 // ---------- legenda ----------

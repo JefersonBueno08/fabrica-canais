@@ -11,6 +11,32 @@ Os dois canais agora são novelas em desenho animado, com personagens fixos, em 
 | Lendas do Brasil, às 20:00 | `fila/lendas/` | O Novo Léo (30 dias, seção 1.3) | `leo` |
 | Grana com Nico | `fila/nico/` | Padaria da Cida | `padaria` |
 
+## 0. LENDAS DO BRASIL: MODELO NOVO "NESSA CIDADE" (ordem do dono, 20/12/2026)
+**No Lendas, esta seção vale acima do resto do manual.** O dono aprovou a amostra `fabrica-serie/exemplos/lendas-nessa-cidade-sombras.json` (copie a estrutura, nunca a história) porque as views do Lendas estavam caindo. Nico e Juca não mudam.
+
+| Hora (Lendas) | O que é |
+|---|---|
+| 08:00 | história "Nessa cidade" **completa** (começo, meio e fim no mesmo vídeo) |
+| 12:00 | história "Nessa cidade", **Parte 1**: termina num gancho e na fala "Parte dois às seis da tarde" |
+| 18:00 | **Parte 2** da história das 12:00 do mesmo dia (substitui a novela da pensão) |
+| 20:00 | O Novo Léo até 15/01/2027, sem mudar nada. Depois dessa data, outra história completa |
+| 10:00 de domingo | maratona deitada: junta as Partes 1 e 2 da semana, em ordem (de 2 a 10 pastas) |
+
+Datas: o novo modelo começa em **22/12/2026**. O 12:00 de 22/12 já está na fila (a amostra aprovada); escreva só a Parte 2 dele às 18:00. **Em 21/12 às 18:00 sai o último episódio da novela da pensão, como final de temporada**: feche a história, sem votação nova, e na última fala convide para a Parte 1 do dia seguinte ao meio-dia. Dali em diante não escreva mais `pensao-ep`.
+
+Como escrever cada vídeo do Lendas:
+- Use o `MODELO-CIDADE.md` (`"modelo": "cidade"`, `"avulso": true`, `"instagram": true`, `"gancho": "na_minha_cidade"`), com estas trocas:
+  - **Abertura:** a primeira fala começa com **"Nessa cidade,"** e já diz a regra estranha.
+  - **Clima:** mistério de lenda e folclore, com medo gostoso. Nada de sangue, morte mostrada ou susto pesado: é para todas as idades. A noite é o fundo principal (`cidade_noite`, `sala_noite`, `deposito`, `porta`, `porta_aberta`). Em história de noite, nunca use `cidade` de dia.
+  - **Selo de legenda no topo:** use `placar` com 3 campos que explicam a regra (ex.: `["AZUL","?","azul"]`, `["ROXA","?","roxo"]`, `["VERMELHA","?","vermelho"]`). Comece com "?" e preencha um por um, na palavra em que a fala explica (`"placar": {"AZUL": {"texto": "SONHO", "cor": "azul", "quando": "sonho"}}`). As cores do valor são `azul`, `roxo`, `vermelho` e `verde`. Na virada final, o selo pode voltar para "?".
+  - **Tamanho:** 28 a 34 cenas e 1.150 a 1.500 letras de fala (mais ou menos 1min15 a 1min40). O motor barra acima de 36 cenas, 1.550 letras ou 2 minutos.
+  - **Personagens:** o elenco da pensão (Saci, Iara, Lobisomem, Dona Lurdes e figurantes). Quem conta é um personagem, em primeira pessoa.
+  - **Parte 1:** a regra, 3 exemplos (o último engraçado), a exceção e o segredo começando a aparecer. Termina com **uma pergunta sem resposta** e "Parte dois às seis da tarde". Título: "Nessa cidade, <a regra> (Parte 1)" + 1 emoji.
+  - **Parte 2:** a primeira fala relembra a Parte 1 em uma frase. Depois vem o segredo inteiro, o clímax e a frase humana. A última fala é uma pergunta para comentar e pode abrir uma pontinha para outra história. Pasta `fila/lendas/<data>-pensao-cidade-18h-<assunto>-parte2/`, escrita no próprio dia, de manhã, lendo o `roteiro.json` da Parte 1 do mesmo dia. Nunca contradiga a Parte 1.
+  - **Completa (08:00):** fecha a história no mesmo vídeo, com a pergunta final que devolve para o começo.
+- Pasta: `fila/lendas/<data>-pensao-cidade-<HH>h-<assunto>/` com `roteiro.json` e `agendar.json`. A regra estranha é nova todo dia: leia os títulos do canal que começam com "Nessa cidade" e não repita regra, cor, segredo nem piada. As sombras que saem à meia-noite já foram usadas.
+- Antes de enviar, se o ambiente deixar, rode `node fabrica-serie/produzir.mjs motions/<pasta> --so-fotos` e olhe todas as fotos.
+
 ## 1. O que fazer todo dia
 **Todos os dias, de domingo a domingo, sem folga (ordem do dono). Começou em 13/12/2026.** O episódio 1 de cada novela já está pronto e agendado para 13/12 às 18:00 (pastas `2026-12-12-*-ep1`, data no `agendar.json`), e os outros vídeos do dia 13 são do formato antigo: não escreva nada para o dia 13, só as histórias soltas do dia 14. O episódio 2 sai em 14/12 às 18:00.
 
