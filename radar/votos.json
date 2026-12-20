@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-20T07:32:06.029Z",
+ "quando": "2026-12-20T14:47:09.965Z",
  "lendas": {
   "episodio": 7,
   "A": 0,
@@ -10,7 +10,7 @@
    "comentarios": 0
   },
   "instagram": {
-   "curtidas": 11,
+   "curtidas": 16,
    "comentarios": 0
   },
   "vencedor": null,
@@ -88,7 +88,7 @@
     "primeira_fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
     "assistiu_pct": 67,
     "quando": "2026-12-14",
-    "views_youtube": 1374,
+    "views_youtube": 1375,
     "curtidas_youtube": 18,
     "curtidas_instagram": 73,
     "comentarios_instagram": 140
@@ -100,7 +100,7 @@
     "primeira_fala": "Na minha cidade, promessa quebrada bate na sua porta.",
     "assistiu_pct": null,
     "quando": "2026-12-18",
-    "views_youtube": 1112,
+    "views_youtube": 1123,
     "curtidas_youtube": 24,
     "curtidas_instagram": 86,
     "comentarios_instagram": 0
@@ -112,7 +112,7 @@
     "primeira_fala": "Na minha cidade, a rádio inteira tem um chuveiro dentro.",
     "assistiu_pct": 39,
     "quando": "2026-12-15",
-    "views_youtube": 1243,
+    "views_youtube": 1245,
     "curtidas_youtube": 21,
     "curtidas_instagram": 68,
     "comentarios_instagram": 0
@@ -124,7 +124,7 @@
     "primeira_fala": "O Lobisomem virou babá, e o menino não queria dormir de jeito nenhum!",
     "assistiu_pct": 73,
     "quando": "2026-12-15",
-    "views_youtube": 1775,
+    "views_youtube": 1778,
     "curtidas_youtube": 30,
     "curtidas_instagram": 14,
     "comentarios_instagram": 0
@@ -148,9 +148,21 @@
     "primeira_fala": "Na minha cidade, toda desculpa esfarrapada vira redemoinho.",
     "assistiu_pct": 37,
     "quando": "2026-12-17",
-    "views_youtube": 1085,
+    "views_youtube": 1103,
     "curtidas_youtube": 19,
     "curtidas_instagram": 55,
+    "comentarios_instagram": 0
+   },
+   {
+    "titulo": "Quem deixa a louça suja fica invisível",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Na minha cidade, quem deixa a louça suja fica invisível.",
+    "assistiu_pct": null,
+    "quando": "2026-12-19",
+    "views_youtube": 1548,
+    "curtidas_youtube": 21,
+    "curtidas_instagram": 35,
     "comentarios_instagram": 0
    },
    {
@@ -166,25 +178,13 @@
     "comentarios_instagram": 1
    },
    {
-    "titulo": "Quem deixa a louça suja fica invisível",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Na minha cidade, quem deixa a louça suja fica invisível.",
-    "assistiu_pct": null,
-    "quando": "2026-12-19",
-    "views_youtube": 1553,
-    "curtidas_youtube": 21,
-    "curtidas_instagram": 31,
-    "comentarios_instagram": 0
-   },
-   {
     "titulo": "O Lobisomem uivou música de ninar",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Na minha cidade, o Lobisomem uiva música de ninar.",
     "assistiu_pct": 63,
     "quando": "2026-12-16",
-    "views_youtube": 1680,
+    "views_youtube": 1682,
     "curtidas_youtube": 39
    },
    {
@@ -194,7 +194,7 @@
     "primeira_fala": "Quem comeu o bolo da Dona Lurdes?!",
     "assistiu_pct": 81,
     "quando": "2026-12-16",
-    "views_youtube": 1285,
+    "views_youtube": 1289,
     "curtidas_youtube": 25
    },
    {
@@ -204,7 +204,7 @@
     "primeira_fala": "Saci! Falta um minuto, e cadê a sua voz?!",
     "assistiu_pct": 81,
     "quando": "2026-12-17",
-    "views_youtube": 1027,
+    "views_youtube": 1038,
     "curtidas_youtube": 29,
     "curtidas_instagram": 5,
     "comentarios_instagram": 0
@@ -216,7 +216,7 @@
     "primeira_fala": "A Iara canta lindo, mas só debaixo do chuveiro!",
     "assistiu_pct": 60,
     "quando": "2026-12-14",
-    "views_youtube": 1309,
+    "views_youtube": 1314,
     "curtidas_youtube": 22
    },
    {
@@ -226,7 +226,7 @@
     "primeira_fala": "Você pagaria pra aprender a cantar no chuveiro?",
     "assistiu_pct": 41,
     "quando": "2026-12-16",
-    "views_youtube": 1294,
+    "views_youtube": 1306,
     "curtidas_youtube": 22,
     "curtidas_instagram": 8,
     "comentarios_instagram": 0
@@ -239,8 +239,8 @@
     "primeira_fala": "Cinco minutos pra foto de Natal, e ninguém está pronto!",
     "assistiu_pct": null,
     "quando": "2026-12-18",
-    "views_youtube": 1370,
-    "curtidas_youtube": 25
+    "views_youtube": 1387,
+    "curtidas_youtube": 27
    },
    {
     "titulo": "O Saci chegou cedo demais",
@@ -249,7 +249,7 @@
     "primeira_fala": "O Saci chegou cedo demais. Eram cinco da manhã!",
     "assistiu_pct": 49,
     "quando": "2026-12-15",
-    "views_youtube": 1338,
+    "views_youtube": 1339,
     "curtidas_youtube": 24
    },
    {
@@ -260,7 +260,7 @@
     "primeira_fala": "Quem pôs seis xícaras na mesa da pensão?",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 1156,
+    "views_youtube": 1174,
     "curtidas_youtube": 20
    },
    {
@@ -270,7 +270,7 @@
     "primeira_fala": "A festa foi um desastre, e mesmo assim deu lucro!",
     "assistiu_pct": null,
     "quando": "2026-12-18",
-    "views_youtube": 730,
+    "views_youtube": 787,
     "curtidas_youtube": 9,
     "curtidas_instagram": 8,
     "comentarios_instagram": 0
@@ -283,7 +283,7 @@
     "primeira_fala": "Ninguém contou pra Dona Lurdes o que tem na caixa!",
     "assistiu_pct": 42,
     "quando": "2026-12-17",
-    "views_youtube": 1195,
+    "views_youtube": 1204,
     "curtidas_youtube": 18
    },
    {
@@ -293,10 +293,21 @@
     "primeira_fala": "Dá pra juntar setenta reais antes do café da manhã?",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 96,
+    "views_youtube": 129,
     "curtidas_youtube": 1,
-    "curtidas_instagram": 11,
+    "curtidas_instagram": 16,
     "comentarios_instagram": 0
+   },
+   {
+    "titulo": "Quem trocou o açúcar por sal na pensão?",
+    "tipo": "solta",
+    "gancho": "grito",
+    "inspirado": "wGa8wQoliBc",
+    "primeira_fala": "Quem trocou o açúcar por sal?!",
+    "assistiu_pct": null,
+    "quando": "2026-12-20",
+    "views_youtube": 708,
+    "curtidas_youtube": 15
    },
    {
     "titulo": "O Lobisomem na entrevista de emprego",
@@ -315,7 +326,7 @@
     "primeira_fala": "A chave da pensão sumiu, e a Dona Lurdes já ia chamar o chaveiro!",
     "assistiu_pct": 91,
     "quando": "2026-12-15",
-    "views_youtube": 9,
+    "views_youtube": 10,
     "curtidas_youtube": 1
    }
   ],
@@ -324,42 +335,44 @@
     "gancho": "grito",
     "videos": 2,
     "media_assistiu_pct": 81,
-    "media_views": 1156
+    "media_views": 1164
    },
    {
     "gancho": "na_minha_cidade",
     "videos": 3,
     "media_assistiu_pct": 46,
-    "media_views": 1336
+    "media_views": 1343
    },
    {
     "gancho": "segredo",
     "videos": 1,
     "media_assistiu_pct": 42,
-    "media_views": 1195
+    "media_views": 1204
    },
    {
     "gancho": "pergunta",
     "videos": 1,
     "media_assistiu_pct": 41,
-    "media_views": 1294
+    "media_views": 1306
    }
   ]
  },
  "nico": {
   "episodio": 7,
-  "A": 0,
-  "B": 0,
+  "A": 2,
+  "B": 1,
   "opcaoA": "guarda uma parte do lucro todo dia, pra pagar as parcelas.",
   "opcaoB": "inventa um pão novo pra vender mais.",
   "youtube": {
    "comentarios": 0
   },
   "instagram": {
-   "curtidas": 7,
-   "comentarios": 0
+   "curtidas": 68,
+   "comentarios": 3,
+   "A": 2,
+   "B": 1
   },
-  "vencedor": null,
+  "vencedor": "A",
   "historico": [
    {
     "episodio": 1,
@@ -418,11 +431,11 @@
    {
     "episodio": 7,
     "titulo": "O Natal da padaria pagou mais da metade da dívida",
-    "A": 0,
-    "B": 0,
+    "A": 2,
+    "B": 1,
     "opcaoA": "guarda uma parte do lucro todo dia, pra pagar as parcelas.",
     "opcaoB": "inventa um pão novo pra vender mais.",
-    "vencedor": null
+    "vencedor": "A"
    }
   ],
   "comentarios_destaque": [],
@@ -434,8 +447,8 @@
     "primeira_fala": "Na minha cidade, todo preço grita quantos dias de trabalho custa.",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 948,
-    "curtidas_youtube": 26,
+    "views_youtube": 957,
+    "curtidas_youtube": 25,
     "curtidas_instagram": 107,
     "comentarios_instagram": 0
    },
@@ -506,7 +519,7 @@
     "primeira_fala": "Téo! O restaurante quer pagar menos pelo pão!",
     "assistiu_pct": null,
     "quando": "2026-12-18",
-    "views_youtube": 993,
+    "views_youtube": 994,
     "curtidas_youtube": 27,
     "curtidas_instagram": 71,
     "comentarios_instagram": 2
@@ -560,11 +573,23 @@
     "comentarios_instagram": 0
    },
    {
+    "titulo": "O Natal da padaria pagou mais da metade da dívida",
+    "tipo": "novela",
+    "gancho": "pergunta",
+    "primeira_fala": "Dá pra pagar dois mil reais em um só dia?",
+    "assistiu_pct": null,
+    "quando": "2026-12-19",
+    "views_youtube": 74,
+    "curtidas_youtube": 3,
+    "curtidas_instagram": 68,
+    "comentarios_instagram": 3
+   },
+   {
     "titulo": "A vó gravou a receita com o dedo na câmera",
     "tipo": "novela",
     "gancho": null,
     "primeira_fala": "O Téo tem quinze reais pra salvar a padaria da vó!",
-    "assistiu_pct": 79,
+    "assistiu_pct": 78,
     "quando": "2026-12-14",
     "views_youtube": 940,
     "curtidas_youtube": 16,
@@ -588,7 +613,7 @@
     "primeira_fala": "Na minha cidade, a vó aumentou o pão e lucrou!",
     "assistiu_pct": 63,
     "quando": "2026-12-16",
-    "views_youtube": 1052,
+    "views_youtube": 1061,
     "curtidas_youtube": 32
    },
    {
@@ -629,8 +654,19 @@
     "primeira_fala": "Por que o pão sobe quando o dólar sobe?",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 981,
+    "views_youtube": 988,
     "curtidas_youtube": 21
+   },
+   {
+    "titulo": "Aumento de quarenta reais não é dinheiro novo",
+    "tipo": "solta",
+    "gancho": "numero",
+    "inspirado": "8_jIAXzRXHE",
+    "primeira_fala": "Aumento de quarenta reais, e o Téo comprou menos!",
+    "assistiu_pct": null,
+    "quando": "2026-12-18",
+    "views_youtube": 976,
+    "curtidas_youtube": 16
    },
    {
     "titulo": "Quatro reais por dia compraram o tênis",
@@ -643,25 +679,14 @@
     "curtidas_youtube": 20
    },
    {
-    "titulo": "Aumento de quarenta reais não é dinheiro novo",
-    "tipo": "solta",
-    "gancho": "numero",
-    "inspirado": "8_jIAXzRXHE",
-    "primeira_fala": "Aumento de quarenta reais, e o Téo comprou menos!",
-    "assistiu_pct": null,
-    "quando": "2026-12-18",
-    "views_youtube": 884,
-    "curtidas_youtube": 16
-   },
-   {
     "titulo": "Os envelopes secretos da Dona Cida",
     "tipo": "solta",
     "gancho": "segredo",
     "primeira_fala": "Ninguém sabe o que tem nos envelopes da vó!",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 773,
-    "curtidas_youtube": 27
+    "views_youtube": 860,
+    "curtidas_youtube": 26
    },
    {
     "titulo": "O saco de farinha de vinte e cinco quilos",
@@ -670,20 +695,19 @@
     "primeira_fala": "Você compraria vinte e cinco quilos de farinha?",
     "assistiu_pct": 42,
     "quando": "2026-12-17",
-    "views_youtube": 864,
+    "views_youtube": 863,
     "curtidas_youtube": 14
    },
    {
-    "titulo": "O Natal da padaria pagou mais da metade da dívida",
-    "tipo": "novela",
-    "gancho": "pergunta",
-    "primeira_fala": "Dá pra pagar dois mil reais em um só dia?",
+    "titulo": "Mil seiscentos e vinte e um reais e o fone de oitocentos",
+    "tipo": "solta",
+    "gancho": "numero",
+    "inspirado": "O4maTYAZW9k",
+    "primeira_fala": "Mil seiscentos e vinte e um reais! Acabou de cair!",
     "assistiu_pct": null,
-    "quando": "2026-12-19",
-    "views_youtube": 52,
-    "curtidas_youtube": 2,
-    "curtidas_instagram": 7,
-    "comentarios_instagram": 0
+    "quando": "2026-12-20",
+    "views_youtube": 32,
+    "curtidas_youtube": 2
    }
   ],
   "ganchos": [
@@ -697,7 +721,7 @@
     "gancho": "na_minha_cidade",
     "videos": 4,
     "media_assistiu_pct": 53,
-    "media_views": 783
+    "media_views": 785
    },
    {
     "gancho": "numero",
@@ -709,7 +733,7 @@
     "gancho": "pergunta",
     "videos": 1,
     "media_assistiu_pct": 42,
-    "media_views": 864
+    "media_views": 863
    }
   ]
  },
@@ -720,7 +744,7 @@
   "opcaoA": "compra um sapato no brechó.",
   "opcaoB": "paga um dentista pro sorriso.",
   "youtube": {
-   "comentarios": 17,
+   "comentarios": 18,
    "B": 1
   },
   "instagram": {
@@ -762,26 +786,31 @@
    {
     "rede": "instagram",
     "texto": "B dentista pro sorriso",
+    "curtidas": 2
+   },
+   {
+    "rede": "instagram",
+    "texto": "B dentista pro sorriso",
+    "curtidas": 1
+   },
+   {
+    "rede": "instagram",
+    "texto": "B dentista pro sorriso",
+    "curtidas": 1
+   },
+   {
+    "rede": "instagram",
+    "texto": "B dentista pro sorriso",
     "curtidas": 1
    },
    {
     "rede": "youtube",
+    "texto": "B cara",
+    "curtidas": 0
+   },
+   {
+    "rede": "youtube",
     "texto": "Primeiro fixa b",
-    "curtidas": 0
-   },
-   {
-    "rede": "instagram",
-    "texto": "B dentista pro sorriso",
-    "curtidas": 0
-   },
-   {
-    "rede": "instagram",
-    "texto": "B dentista pro sorriso",
-    "curtidas": 0
-   },
-   {
-    "rede": "instagram",
-    "texto": "B dentista pro sorriso",
     "curtidas": 0
    }
   ],
@@ -793,7 +822,7 @@
     "primeira_fala": "O Léo fede tanto que até a flor murchou!",
     "assistiu_pct": 52,
     "quando": "2026-12-17",
-    "views_youtube": 1249,
+    "views_youtube": 1280,
     "curtidas_youtube": 44,
     "curtidas_instagram": 127,
     "comentarios_instagram": 29
@@ -805,7 +834,7 @@
     "primeira_fala": "Cento e vinte reais: finalmente, o Léo vai se lavar!",
     "assistiu_pct": null,
     "quando": "2026-12-18",
-    "views_youtube": 941,
+    "views_youtube": 950,
     "curtidas_youtube": 27,
     "curtidas_instagram": 92,
     "comentarios_instagram": 16
@@ -817,8 +846,8 @@
     "primeira_fala": "O Léo saiu da barbearia com quatro pintinhos no colo!",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 603,
-    "curtidas_youtube": 4,
+    "views_youtube": 788,
+    "curtidas_youtube": 7,
     "curtidas_instagram": 67,
     "comentarios_instagram": 7
    }
@@ -828,7 +857,7 @@
     "gancho": "fedor",
     "videos": 1,
     "media_assistiu_pct": 52,
-    "media_views": 1249
+    "media_views": 1280
    }
   ],
   "cofre": {
@@ -863,16 +892,16 @@
      "comentarios": 18
     },
     "3": {
-     "yc": 4,
-     "yk": 17,
-     "curtidas": 71,
-     "comentarios": 24,
+     "yc": 8,
+     "yk": 18,
+     "curtidas": 75,
+     "comentarios": 25,
      "ic": 67,
      "ik": 7
     }
    },
    "seguidores_novos": 76,
-   "total": 550.5
+   "total": 555
   }
  }
 }
