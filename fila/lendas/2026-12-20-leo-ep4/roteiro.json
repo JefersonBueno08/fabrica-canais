@@ -1,0 +1,465 @@
+{
+ "serie": "leo",
+ "modelo": "cidade",
+ "episodio": 4,
+ "instagram": true,
+ "gancho": "pergunta",
+ "titulo": "O Novo Léo: dia 4",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "4/30"
+  ],
+  [
+   "COFRE",
+   "R$ 100,50",
+   "verde"
+  ],
+  [
+   "BAILE EM",
+   "27 dias"
+  ]
+ ],
+ "cofre": {
+  "total_contado": 550.5,
+  "entrou": 157,
+  "gastou": 200,
+  "sobrou": 100.5
+ },
+ "leo": {
+  "sujo": false,
+  "cabelo": "cortado",
+  "roupa": "trapo",
+  "mosca": false
+ },
+ "textos": {
+  "shorts_titulo": "Vocês juntaram R$ 157 e o Léo foi ao dentista. Tinha milho lá 🦷",
+  "descricao": "O Léo consertou o sorriso e a Clara notou. Perfume bom ou guardar no cofre? Comenta A ou B.\nO dinheiro do Léo é de mentirinha e só existe no desenho.\n#desenhoanimado #novelaanimada #historiasanimadas",
+  "tags": [
+   "desenho animado",
+   "novela animada",
+   "história animada",
+   "o novo léo",
+   "vocês decidem",
+   "comédia"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "Quanto custa consertar um sorriso amarelo?",
+   "destaque": [
+    "Quanto",
+    "amarelo"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "grande": {
+    "texto": "R$ 200",
+    "cor": "vermelho",
+    "quando": "custa"
+   }
+  },
+  {
+   "fala": "Vocês juntaram cento e cinquenta e sete reais!",
+   "destaque": [
+    "Vocês",
+    "sete"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio",
+    "quando": "juntaram"
+   },
+   "grande": {
+    "texto": "R$ 157",
+    "cor": "verde",
+    "quando": "sete"
+   }
+  },
+  {
+   "fala": "Dentista da esquina, limpeza e conserto: duzentos reais.",
+   "quem": "leo",
+   "destaque": [
+    "Dentista",
+    "duzentos"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "nota",
+     "lugar": [
+      800,
+      0.5,
+      560
+     ],
+     "texto": "200",
+     "quando": "duzentos"
+    }
+   ]
+  },
+  {
+   "fala": "Abre bem a boca, rapaz. Meu Deus do céu...",
+   "quem": "chefe",
+   "destaque": [
+    "Abre",
+    "Meu"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "Meu"
+   }
+  },
+  {
+   "fala": "Achei um grão de milho, uma pena e um parafuso!",
+   "quem": "chefe",
+   "destaque": [
+    "milho",
+    "parafuso"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Doutor, esse parafuso é meu? Eu não lembro de ter comido!",
+   "quem": "leo",
+   "destaque": [
+    "parafuso",
+    "comido"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Os pintinhos beliscam o meu milho todo dia!",
+   "quem": "leo",
+   "destaque": [
+    "pintinhos",
+    "milho"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "em": "leo",
+     "lugar": [
+      10,
+      -590,
+      0.62
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Duas horas de broca depois, o sorriso ficou branquinho.",
+   "destaque": [
+    "broca",
+    "branquinho"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "branquinho"
+    }
+   ]
+  },
+  {
+   "fala": "Ele sorriu pro espelho e levou um susto de tanta felicidade!",
+   "destaque": [
+    "espelho",
+    "susto"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "susto"
+   }
+  },
+  {
+   "fala": "Lembrando: curtida vale um real, comentário meio, seguidor dois.",
+   "destaque": [
+    "curtida",
+    "seguidor"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Com licença, que sorriso bonito! Me lembra alguém...",
+   "quem": "clara",
+   "destaque": [
+    "sorriso",
+    "alguém"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": [
+      780,
+      0.58
+     ]
+    },
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "para": [
+     540,
+     960,
+     1.25
+    ]
+   }
+  },
+  {
+   "fala": "Quem? Eu? Não conheço ninguém, moça!",
+   "quem": "leo",
+   "destaque": [
+    "Quem",
+    "ninguém"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ah, essa flor murcha eu guardo no avental. Nem sei por quê.",
+   "quem": "clara",
+   "destaque": [
+    "flor",
+    "avental"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "flor",
+     "em": "clara",
+     "lugar": [
+      162,
+      -150,
+      0.4
+     ],
+     "murcha": true,
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Sobraram cem reais e meio no cofre do Léo.",
+   "destaque": [
+    "Sobraram",
+    "meio"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 100,50",
+     "cor": "amarelo",
+     "quando": "Sobraram"
+    }
+   }
+  },
+  {
+   "fala": "Mas o sorriso brilha, e a camiseta cheira a ontem.",
+   "destaque": [
+    "sorriso",
+    "ontem"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "tudo"
+   }
+  },
+  {
+   "fala": "Perfume bom, ou guardar o dinheiro no cofre?",
+   "destaque": [
+    "Perfume",
+    "cofre"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "em": "leo",
+     "lugar": [
+      10,
+      -590,
+      0.62
+     ],
+     "mudo": true
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "leo",
+  "A": {
+   "fala": "compra um perfume bom.",
+   "carta": [
+    "Perfume",
+    "bom"
+   ],
+   "icone": "estrela"
+  },
+  "B": {
+   "fala": "guarda o dinheiro no cofre.",
+   "carta": [
+    "Guardar",
+    "no cofre"
+   ],
+   "icone": "moeda"
+  }
+ }
+}

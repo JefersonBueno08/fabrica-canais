@@ -1,0 +1,308 @@
+{
+ "serie": "pensao",
+ "episodio": 8,
+ "titulo": "O Saci e o Lobisomem consertaram o telhado sozinhos",
+ "gancho": "numero",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "1/7"
+  ],
+  [
+   "HÓSPEDES",
+   "3"
+  ],
+  [
+   "PAGANDO",
+   "3",
+   "verde"
+  ]
+ ],
+ "avulso": false,
+ "textos": {
+  "shorts_titulo": "Um Saci, um Lobisomem e quarenta telhas: sem escada, deu certo? 🏠",
+  "descricao": "A Pensão da Dona Lurdes, dia 1 de 7 da nova semana. A chuva forte chega em sete dias, e o Saci e o Lobisomem foram consertar o telhado sem escada. Foi mesmo o vento?\nComenta A ou B: o mais votado decide o próximo episódio!\n#desenhoanimado #folclorebrasileiro #saci",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "saci",
+   "lobisomem",
+   "telhado",
+   "pensão",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "Um Saci, um Lobisomem e quarenta telhas, sem escada 🏠 Comenta A ou B! #desenhoanimado #folclorebrasileiro #saci"
+ },
+ "cenas": [
+  {
+   "fala": "Quarenta telhas, um Saci, um Lobisomem e nenhuma escada!",
+   "destaque": [
+    "Quarenta",
+    "escada"
+   ],
+   "fundo": "pensao_aberta",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "grande": {
+    "texto": "40 TELHAS",
+    "cor": "amarelo",
+    "quando": "Quarenta"
+   }
+  },
+  {
+   "fala": "Meninos, a goteira cresceu! A chuva forte chega em sete dias.",
+   "quem": "lurdes",
+   "destaque": [
+    "goteira",
+    "sete"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "lugar": "alto_direita",
+     "quando": "sete"
+    }
+   ]
+  },
+  {
+   "fala": "Deixa comigo, dona! Eu subo no telhado num pulo só!",
+   "quem": "saci",
+   "destaque": [
+    "comigo",
+    "pulo"
+   ],
+   "fundo": "pensao_aberta",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Eu seguro a escada... que a gente não tem. Desculpe.",
+   "quem": "lobisomem",
+   "destaque": [
+    "escada",
+    "Desculpe"
+   ],
+   "fundo": "pensao_aberta",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha"
+    }
+   ]
+  },
+  {
+   "fala": "Foi o vento, dona! O martelo fugiu sozinho!",
+   "quem": "saci",
+   "destaque": [
+    "vento",
+    "martelo"
+   ],
+   "fundo": "pensao_aberta",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ],
+   "tranco": {
+    "quando": "vento"
+   }
+  },
+  {
+   "fala": "Sobe nas minhas costas, Saci. Mas sem cócegas, por favor!",
+   "quem": "lobisomem",
+   "destaque": [
+    "costas",
+    "cócegas"
+   ],
+   "fundo": "pensao_aberta",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Em uma hora, trinta e oito telhas já estavam no lugar!",
+   "destaque": [
+    "hora",
+    "trinta"
+   ],
+   "fundo": "raios:verde",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "38 / 40",
+    "cor": "verde",
+    "quando": "trinta"
+   }
+  },
+  {
+   "fala": "Eu trouxe baldes! Faltam duas telhas, e o buraco é de pizza.",
+   "quem": "iara",
+   "destaque": [
+    "baldes",
+    "Faltam"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pizza",
+     "lugar": "alto_direita",
+     "quando": "pizza"
+    }
+   ]
+  },
+  {
+   "fala": "Olha, dona! O vento devolveu o martelo e trouxe duas telhas!",
+   "quem": "saci",
+   "destaque": [
+    "devolveu",
+    "telhas"
+   ],
+   "fundo": "pensao_aberta",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "caixa",
+     "lugar": "alto_esquerda",
+     "quando": "telhas"
+    }
+   ]
+  },
+  {
+   "fala": "Dessa vez, Saci, eu agradeço o vento. O telhado está pronto!",
+   "quem": "lurdes",
+   "destaque": [
+    "agradeço",
+    "pronto"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "placar": {
+    "DIA": {
+     "texto": "1/7",
+     "cor": "verde",
+     "quando": "pronto"
+    }
+   }
+  },
+  {
+   "fala": "Mas o dono do prédio chega amanhã, e a pensão está bagunçada.",
+   "quem": "lurdes",
+   "destaque": [
+    "dono",
+    "bagunçada"
+   ],
+   "fundo": "escritorio",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "bravo",
+     "lugar": "direita"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "alto",
+     "quando": "dono"
+    }
+   ]
+  },
+  {
+   "fala": "Hoje a noite é de faxina, ou de conversa com o dono?",
+   "destaque": [
+    "faxina",
+    "conversa"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita"
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "lurdes",
+  "A": {
+   "fala": "faz uma faxina na pensão inteira hoje à noite.",
+   "carta": [
+    "Faxina",
+    "a noite toda"
+   ],
+   "icone": "estrela"
+  },
+  "B": {
+   "fala": "recebe o dono com bolo e uma boa conversa.",
+   "carta": [
+    "Bolo e",
+    "conversa"
+   ],
+   "icone": "coracao"
+  }
+ }
+}

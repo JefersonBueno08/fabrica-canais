@@ -1,0 +1,607 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Toda simpatia funciona só pro vizinho",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, toda simpatia funciona, mas só pro vizinho 🍀",
+  "descricao": "Na minha cidade, toda simpatia funciona, mas só pro vizinho. E a Dona Lurdes fazia simpatia de madrugada.\n#naminhacidade #historiasanimadas #desenhoanimado #folclorebrasileiro #plottwist",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "folclore brasileiro",
+   "saci",
+   "simpatia",
+   "plot twist",
+   "humor"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, toda simpatia funciona, mas só pro vizinho.",
+   "quem": "saci",
+   "destaque": [
+    "simpatia",
+    "vizinho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "normal",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade"
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": [
+      980,
+      0.5,
+      700
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Você joga sal grosso na porta pra atrair sorte.",
+   "quem": "saci",
+   "destaque": [
+    "sal",
+    "sorte"
+   ],
+   "fundo": "porta",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Plim! A sorte entra pela casa ao lado.",
+   "quem": "saci",
+   "destaque": [
+    "Plim",
+    "lado"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": [
+      930,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.9
+    ],
+    "para": [
+     930,
+     1010,
+     1.5
+    ],
+    "quando": "lado"
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": [
+      930,
+      0.6,
+      700
+     ],
+     "quando": "Plim"
+    }
+   ],
+   "tranco": {
+    "quando": "Plim"
+   }
+  },
+  {
+   "fala": "A Iara amarrou fita vermelha pra arrumar emprego.",
+   "quem": "saci",
+   "destaque": [
+    "Iara",
+    "fita"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "confiante",
+     "lugar": [
+      400,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     330,
+     1060,
+     1.35
+    ],
+    "para": [
+     660,
+     1060,
+     1.35
+    ]
+   }
+  },
+  {
+   "fala": "Quem empregou? O padeiro, com cem clientes novos!",
+   "quem": "saci",
+   "destaque": [
+    "padeiro",
+    "cem"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "comemora",
+     "lugar": [
+      740,
+      0.58
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": [
+      900,
+      0.5,
+      600
+     ],
+     "quando": "cem"
+    }
+   ]
+  },
+  {
+   "fala": "Eu fiz simpatia pra achar o meu gorro perdido.",
+   "quem": "saci",
+   "destaque": [
+    "simpatia",
+    "gorro"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "O gorro apareceu na cabeça do Lobisomem. Ficou ótimo nele!",
+   "quem": "saci",
+   "destaque": [
+    "gorro",
+    "Lobisomem"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": [
+      760,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.9
+    ],
+    "para": [
+     760,
+     960,
+     1.6
+    ],
+    "quando": "Lobisomem"
+   },
+   "tranco": {
+    "quando": "ótimo"
+   }
+  },
+  {
+   "fala": "O preço? Você trabalha dobrado, e o outro ganha a sorte.",
+   "quem": "saci",
+   "destaque": [
+    "preço",
+    "dobrado"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Só a Dona Lurdes nunca reclamou da própria sorte.",
+   "quem": "saci",
+   "destaque": [
+    "Dona",
+    "reclamou"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Mas, toda noite, a cozinha cheira a sal grosso e alecrim.",
+   "quem": "saci",
+   "destaque": [
+    "noite",
+    "alecrim"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Fui espiar de longe. Quem faz simpatia a essa hora?",
+   "quem": "saci",
+   "destaque": [
+    "espiar",
+    "hora"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "pausa": 0.5
+  },
+  {
+   "fala": "Três moedas no pote, e que o padeiro venda tudo.",
+   "quem": "lurdes",
+   "destaque": [
+    "moedas",
+    "padeiro"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "explica"
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "quando": "moedas"
+    }
+   ]
+  },
+  {
+   "fala": "Dona, a senhora faz simpatia pra todo mundo, menos pra si?",
+   "quem": "saci",
+   "destaque": [
+    "senhora",
+    "menos"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Faço pro vizinho, Saci. E o vizinho faz pra mim.",
+   "quem": "lurdes",
+   "destaque": [
+    "vizinho",
+    "faz"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "A pensão é vizinha de todo mundo na rua inteira!",
+   "quem": "saci",
+   "destaque": [
+    "pensão",
+    "inteira"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "tudo"
+   },
+   "tranco": {
+    "quando": "inteira"
+   }
+  },
+  {
+   "fala": "Por isso a sorte dos outros cai na porta dela.",
+   "quem": "saci",
+   "destaque": [
+    "sorte",
+    "porta"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": [
+      540,
+      0.8,
+      700
+     ],
+     "cresce": [
+      0.3,
+      1.5
+     ],
+     "quando": "sorte"
+    }
+   ]
+  },
+  {
+   "fala": "O padeiro deixou pão quentinho, e a Iara, um recado.",
+   "quem": "saci",
+   "destaque": [
+    "padeiro",
+    "recado"
+   ],
+   "fundo": "porta_aberta",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": "alto_direita",
+     "quando": "recado"
+    }
+   ]
+  },
+  {
+   "fala": "Cada simpatia dela voltou como um abraço da rua.",
+   "quem": "saci",
+   "destaque": [
+    "simpatia",
+    "abraço"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Quem torce pelo outro também é torcido de volta.",
+   "quem": "lurdes",
+   "destaque": [
+    "torce",
+    "volta"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "explica",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Hoje o Lobisomem devolveu o gorro, mas ainda fica melhor nele.",
+   "quem": "saci",
+   "destaque": [
+    "devolveu",
+    "melhor"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": [
+      760,
+      0.6
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "vergonha",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.9
+    ],
+    "para": [
+     760,
+     990,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "Eu continuo fazendo simpatia, mas agora faço pra rua.",
+   "quem": "saci",
+   "destaque": [
+    "simpatia",
+    "rua"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E você, por quem faria uma simpatia hoje?",
+   "quem": "saci",
+   "destaque": [
+    "quem",
+    "simpatia"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": "rosto",
+    "quando": "simpatia"
+   },
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita"
+    }
+   ]
+  }
+ ]
+}

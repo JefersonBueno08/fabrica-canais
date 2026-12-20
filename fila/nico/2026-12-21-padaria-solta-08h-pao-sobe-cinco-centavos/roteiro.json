@@ -1,0 +1,299 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "inspirado": "_WYzPXo5kFA",
+ "gancho": "grito",
+ "titulo": "Por que o pão subiu cinco centavos",
+ "musica": "animada",
+ "textos": {
+  "shorts_titulo": "Por que o pão subiu cinco centavos? A Dona Cida fez a conta 🥖",
+  "descricao": "Em 12 meses, os preços subiram 4,82% (IPCA, Fonte: Banco Central, 11/2026). Se a farinha sobe e o preço do pão não, o lucro encolhe. E o seu salário, subiu junto com os preços?\nValores ilustrativos, não é recomendação de investimento.\n#inflacao #dinheiro #educacaofinanceira",
+  "tags": [
+   "inflação",
+   "preço do pão",
+   "dinheiro",
+   "lucro",
+   "educação financeira",
+   "desenho animado",
+   "padaria"
+  ],
+  "tiktok": "Por que o pão subiu cinco centavos? A Dona Cida fez a conta 🥖 Valores ilustrativos. #inflacao #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Atenção, freguesia! Hoje o pão custa cinco centavos a mais!",
+   "quem": "teo",
+   "destaque": [
+    "Atenção",
+    "cinco"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "bravo"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "alto",
+     "quando": "Atenção"
+    }
+   ],
+   "grande": {
+    "texto": "+ R$ 0,05",
+    "cor": "vermelho",
+    "quando": "cinco"
+   },
+   "cortes": [
+    {
+     "quando": "pão",
+     "fundo": "raios:vermelho",
+     "personagens": [
+      {
+       "quem": "teo",
+       "pose": "susto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pao"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Cinco centavos?! Isso é um absurdo, Téo!",
+   "quem": "cliente",
+   "destaque": [
+    "Cinco",
+    "absurdo"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "bravo",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ],
+   "balcao": true,
+   "tranco": {
+    "quando": "absurdo"
+   }
+  },
+  {
+   "fala": "Calma, Beto. A vó vai explicar a conta.",
+   "quem": "teo",
+   "destaque": [
+    "Calma",
+    "conta"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "O Banco Central diz: em um ano, os preços subiram quase cinco por cento.",
+   "quem": "cida",
+   "destaque": [
+    "Banco",
+    "cinco"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "lugar": "alto_direita",
+     "quando": "ano"
+    }
+   ]
+  },
+  {
+   "fala": "Um pão custava sessenta centavos pra fazer. Agora, sessenta e três.",
+   "quem": "teo",
+   "destaque": [
+    "sessenta",
+    "três"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Custo antes",
+      "0,60"
+     ],
+     [
+      "Custo hoje",
+      "0,63"
+     ]
+    ],
+    "total": "SUBIU R$ 0,03"
+   }
+  },
+  {
+   "fala": "Vendendo a um real, antes sobravam quarenta. Agora, trinta e sete.",
+   "quem": "cida",
+   "destaque": [
+    "quarenta",
+    "trinta"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "São três centavos a menos em cada pão!",
+   "quem": "teo",
+   "destaque": [
+    "três",
+    "menos"
+   ],
+   "fundo": "raios:amarelo",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "- R$ 0,03",
+    "cor": "vermelho",
+    "quando": "menos"
+   }
+  },
+  {
+   "fala": "Trezentos pães por dia são nove reais a menos por dia.",
+   "quem": "teo",
+   "destaque": [
+    "Trezentos",
+    "nove"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 9 POR DIA",
+    "cor": "vermelho",
+    "quando": "nove"
+   }
+  },
+  {
+   "fala": "Em um mês, duzentos e setenta reais. Preço parado, lucro encolhendo.",
+   "quem": "cida",
+   "destaque": [
+    "duzentos",
+    "encolhendo"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "quando": "duzentos"
+    }
+   ]
+  },
+  {
+   "fala": "Ah, então é conta, não capricho! Cinco centavos eu pago.",
+   "quem": "cliente",
+   "destaque": [
+    "conta",
+    "pago"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "Um real e cinco: sobram quarenta e dois. A conta fechou de novo.",
+   "quem": "cida",
+   "destaque": [
+    "sobram",
+    "fechou"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Preço",
+      "1,05"
+     ],
+     [
+      "Custo",
+      "- 0,63"
+     ]
+    ],
+    "total": "SOBRAM R$ 0,42"
+   }
+  },
+  {
+   "fala": "E o seu salário subiu junto, ou o pão continua na frente?",
+   "quem": "teo",
+   "destaque": [
+    "salário",
+    "pão"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita"
+    }
+   ]
+  }
+ ]
+}

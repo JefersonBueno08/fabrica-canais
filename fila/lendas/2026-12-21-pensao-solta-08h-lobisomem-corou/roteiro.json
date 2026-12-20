@@ -1,0 +1,281 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "inspirado": "7kWLaNJPIjU",
+ "gancho": "segredo",
+ "titulo": "Por que o Lobisomem corou no corredor",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Ninguém sabia por que o Lobisomem corava no corredor da pensão 💗",
+  "descricao": "O Lobisomem corava toda tarde no corredor da pensão, e só a Iara sabia por quê. Qual é o segredo?\nDe que cor você fica quando gosta de alguém? Conta nos comentários!\n#desenhoanimado #folclorebrasileiro #lobisomem",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "lobisomem",
+   "iara",
+   "amor",
+   "pensão",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "Por que o Lobisomem corava no corredor? 💗 #desenhoanimado #folclorebrasileiro #lobisomem"
+ },
+ "cenas": [
+  {
+   "fala": "Ninguém na pensão sabe por que o Lobisomem corou de novo!",
+   "destaque": [
+    "Ninguém",
+    "corou"
+   ],
+   "fundo": "raios:rosa",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto_direita",
+     "quando": "corou"
+    }
+   ],
+   "tranco": {
+    "quando": "corou"
+   }
+  },
+  {
+   "fala": "Ele fica vermelho toda vez que passa pelo corredor!",
+   "quem": "saci",
+   "destaque": [
+    "vermelho",
+    "corredor"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Será febre? Vou fazer um chá de erva-doce!",
+   "quem": "iara",
+   "destaque": [
+    "febre",
+    "chá"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Lobisomem, meu filho, não é lua cheia. O que você tem?",
+   "quem": "lurdes",
+   "destaque": [
+    "lua",
+    "tem"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Já sei! Ele está apaixonado pelo sabonete de lavanda!",
+   "quem": "saci",
+   "destaque": [
+    "apaixonado",
+    "sabonete"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "aponta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "sabonete",
+     "lugar": "alto_direita",
+     "quando": "sabonete"
+    }
+   ]
+  },
+  {
+   "fala": "Não é o sabonete, Saci! É quem canta no chuveiro!",
+   "quem": "lobisomem",
+   "destaque": [
+    "sabonete",
+    "chuveiro"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha"
+    }
+   ],
+   "tranco": {
+    "quando": "chuveiro"
+   },
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "canta"
+    }
+   ]
+  },
+  {
+   "fala": "Eu? Mas eu só canto sozinha, e ninguém ouve!",
+   "quem": "iara",
+   "destaque": [
+    "sozinha",
+    "ouve"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "susto"
+    }
+   ]
+  },
+  {
+   "fala": "Eu escuto toda tarde, encostado na parede do corredor.",
+   "quem": "lobisomem",
+   "destaque": [
+    "escuto",
+    "parede"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha"
+    }
+   ]
+  },
+  {
+   "fala": "Então eu cantava mais alto pra você ouvir, Lobisomem!",
+   "quem": "iara",
+   "destaque": [
+    "cantava",
+    "alto"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto_esquerda",
+     "quando": "ouvir"
+    }
+   ]
+  },
+  {
+   "fala": "Dois corados no corredor, e a pensão sem entender nada!",
+   "destaque": [
+    "corados",
+    "corredor"
+   ],
+   "fundo": "raios:rosa",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Então o chuveiro virou serenata! Quem avisa o chá de erva-doce?",
+   "quem": "saci",
+   "destaque": [
+    "serenata",
+    "chá"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "Na pensão, o maior segredo era um amor feito de música.",
+   "quem": "lurdes",
+   "destaque": [
+    "segredo",
+    "música"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita"
+    }
+   ]
+  },
+  {
+   "fala": "E você, de que cor fica quando gosta de alguém?",
+   "destaque": [
+    "cor",
+    "gosta"
+   ],
+   "fundo": "raios:rosa",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita"
+    }
+   ]
+  }
+ ]
+}

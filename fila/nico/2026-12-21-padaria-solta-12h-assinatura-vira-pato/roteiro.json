@@ -1,0 +1,701 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Toda assinatura esquecida vira um pato faminto",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, toda assinatura esquecida vira um pato faminto 🦆",
+  "descricao": "Na minha cidade, toda assinatura esquecida vira um pato faminto. E o pato do Téo dormia na mochila.\nValores ilustrativos, não é recomendação de investimento.\n#naminhacidade #historiasanimadas #desenhoanimado #dinheiro #plottwist",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "dinheiro",
+   "assinatura",
+   "gastos fixos",
+   "educação financeira",
+   "plot twist"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, toda assinatura esquecida vira um pato faminto.",
+   "quem": "teo",
+   "destaque": [
+    "assinatura",
+    "pato"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "normal",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade"
+   },
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      60,
+      0.42
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "pato",
+     "lugar": [
+      1000,
+      0.42
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Esqueceu de cancelar? Quá! Aparece um pato atrás de você.",
+   "quem": "teo",
+   "destaque": [
+    "cancelar",
+    "Quá"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      760,
+      0.5
+     ],
+     "vira": true
+    }
+   ],
+   "tranco": {
+    "quando": "Quá"
+   }
+  },
+  {
+   "fala": "Ele segue seus passos pela rua, de olho no seu bolso.",
+   "quem": "teo",
+   "destaque": [
+    "segue",
+    "bolso"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso",
+     "lugar": [
+      400,
+      0.58
+     ],
+     "anda": 110
+    }
+   ],
+   "camera": {
+    "de": [
+     330,
+     1060,
+     1.35
+    ],
+    "para": [
+     660,
+     1060,
+     1.35
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      150,
+      0.45
+     ],
+     "anda": 110
+    }
+   ]
+  },
+  {
+   "fala": "A freguesa esqueceu uma revista de crochê: um patinho.",
+   "quem": "teo",
+   "destaque": [
+    "revista",
+    "patinho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "vergonha",
+     "lugar": [
+      700,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     700,
+     1010,
+     1.4
+    ],
+    "para": [
+     760,
+     1040,
+     1.6
+    ],
+    "quando": "patinho"
+   },
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      950,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "O Beto esqueceu três aplicativos: três patos em fila!",
+   "quem": "teo",
+   "destaque": [
+    "Beto",
+    "fila"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1010,
+     1.3
+    ],
+    "para": [
+     760,
+     1010,
+     1.0
+    ],
+    "quando": "fila"
+   },
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      620,
+      0.42
+     ],
+     "fila": 3,
+     "passo": 90,
+     "vira": true
+    }
+   ]
+  },
+  {
+   "fala": "O gerente esqueceu a academia: um pato gigante, ofegante!",
+   "quem": "teo",
+   "destaque": [
+    "gerente",
+    "gigante"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso",
+     "lugar": [
+      1100,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.6
+    ],
+    "para": [
+     1420,
+     940,
+     0.85
+    ],
+    "quando": "gigante"
+   },
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      1500,
+      1.6
+     ]
+    }
+   ],
+   "tranco": {
+    "quando": "gigante"
+   }
+  },
+  {
+   "fala": "E o pato come uma moeda do seu bolso todo mês.",
+   "quem": "teo",
+   "destaque": [
+    "pato",
+    "moeda"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "quando": "moeda"
+    }
+   ]
+  },
+  {
+   "fala": "Quanto mais esquecido, mais gordo o pato fica.",
+   "quem": "teo",
+   "destaque": [
+    "esquecido",
+    "gordo"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "tudo"
+   },
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      900,
+      1.1
+     ],
+     "cresce": [
+      0.4,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Só a minha vó nunca teve um pato. Nenhuminho.",
+   "quem": "teo",
+   "destaque": [
+    "vó",
+    "Nenhuminho"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Mas, toda noite, ouço um quá-quá no meu quarto.",
+   "quem": "teo",
+   "destaque": [
+    "noite",
+    "quarto"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Procurei debaixo da cama. Nada. Atrás da porta. Nada.",
+   "quem": "teo",
+   "destaque": [
+    "cama",
+    "porta"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Fui contar pra vó, que levantou a sobrancelha.",
+   "quem": "teo",
+   "destaque": [
+    "contar",
+    "sobrancelha"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Téo, você assina alguma coisa que nem usa?",
+   "quem": "cida",
+   "destaque": [
+    "assina",
+    "usa"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Eu? Nada, vó! Só o joguinho do celular... e mais um.",
+   "quem": "teo",
+   "destaque": [
+    "Nada",
+    "joguinho"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "O quá-quá vinha da minha mochila. Abri bem devagar.",
+   "quem": "teo",
+   "destaque": [
+    "mochila",
+    "devagar"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "pausa": 0.5,
+   "tranco": {
+    "quando": "devagar"
+   }
+  },
+  {
+   "fala": "Lá dentro, um pato gordo dormia em cima do celular!",
+   "quem": "teo",
+   "destaque": [
+    "gordo",
+    "celular"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "tudo"
+   },
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      760,
+      1.0
+     ]
+    },
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita",
+     "quando": "celular"
+    }
+   ],
+   "tranco": {
+    "quando": "gordo"
+   }
+  },
+  {
+   "fala": "Vinte e nove reais por mês. Trezentos e quarenta e oito por ano.",
+   "quem": "cida",
+   "destaque": [
+    "Vinte",
+    "ano"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "bravo"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Por mês",
+      "29"
+     ],
+     [
+      "Vezes doze",
+      "x 12"
+     ]
+    ],
+    "total": "POR ANO R$ 348"
+   }
+  },
+  {
+   "fala": "Eu nem jogava mais! Pagava e esquecia, vó!",
+   "quem": "teo",
+   "destaque": [
+    "jogava",
+    "esquecia"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "O que você não olha come seu dinheiro quietinho.",
+   "quem": "cida",
+   "destaque": [
+    "olha",
+    "quietinho"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Cancelei na hora. O pato deu um quá triste e se foi.",
+   "quem": "teo",
+   "destaque": [
+    "Cancelei",
+    "triste"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      900,
+      0.5
+     ],
+     "anda": 110
+    }
+   ]
+  },
+  {
+   "fala": "Ela confere o caderno de contas toda primeira do mês.",
+   "quem": "teo",
+   "destaque": [
+    "caderno",
+    "mês"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   },
+   "objetos": [
+    {
+     "tipo": "caixa",
+     "lugar": "alto_direita",
+     "quando": "caderno"
+    }
+   ]
+  },
+  {
+   "fala": "Agora eu também confiro, e durmo sem quá-quá nenhum.",
+   "quem": "teo",
+   "destaque": [
+    "confiro",
+    "durmo"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E você, quantos patos moram no seu celular?",
+   "quem": "teo",
+   "destaque": [
+    "quantos",
+    "patos"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": "rosto",
+    "quando": "patos"
+   },
+   "objetos": [
+    {
+     "tipo": "pato",
+     "em": "teo",
+     "lugar": [
+      10,
+      -590,
+      0.5
+     ],
+     "mudo": true
+    }
+   ]
+  }
+ ]
+}

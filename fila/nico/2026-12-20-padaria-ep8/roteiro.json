@@ -1,0 +1,379 @@
+{
+ "serie": "padaria",
+ "episodio": 8,
+ "titulo": "O pão novo custou um real e vinte e rendeu lucro",
+ "gancho": "pergunta",
+ "musica": "animada",
+ "placar": [
+  [
+   "DIA",
+   "1/7"
+  ],
+  [
+   "NO CAIXA",
+   "R$ 0",
+   "vermelho"
+  ],
+  [
+   "DÍVIDA",
+   "R$ 654",
+   "amarelo"
+  ]
+ ],
+ "avulso": false,
+ "textos": {
+  "shorts_titulo": "A padaria zerou o caixa e o pão novo de goiabada deu lucro 🥖",
+  "descricao": "Padaria da Cida, dia 1 de 7 da nova semana: zero no caixa e uma parcela de R$ 218 para pagar. Um pão de goiabada com queijo, um real e vinte de custo, vai dar conta? Quanto falta pra primeira parcela?\nComenta A ou B: o mais votado decide o próximo episódio! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "preço",
+   "lucro",
+   "custo",
+   "educação financeira",
+   "padaria",
+   "pão de goiabada",
+   "animação"
+  ],
+  "tiktok": "A padaria zerou o caixa e o pão novo deu lucro 🥖 Comenta A ou B! Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Você gastaria suas últimas moedas num pão que ninguém provou?",
+   "destaque": [
+    "últimas",
+    "pão"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 0",
+    "cor": "vermelho",
+    "quando": "últimas"
+   },
+   "cortes": [
+    {
+     "quando": "pão",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "teo",
+       "pose": "susto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pao"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "A padaria está com zero no caixa, e a parcela vence em sete dias.",
+   "destaque": [
+    "zero",
+    "sete"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "lugar": "alto_direita",
+     "quando": "sete"
+    }
+   ]
+  },
+  {
+   "fala": "Vó, eu inventei um pão de goiabada com queijo!",
+   "quem": "teo",
+   "destaque": [
+    "inventei",
+    "goiabada"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "ideia",
+     "lugar": "alto_esquerda",
+     "quando": "inventei"
+    }
+   ]
+  },
+  {
+   "fala": "Bonito, Téo. Mas quanto custa fazer cada um?",
+   "quem": "cida",
+   "destaque": [
+    "quanto",
+    "custa"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Farinha, queijo e goiabada: um real e vinte cada.",
+   "quem": "teo",
+   "destaque": [
+    "queijo",
+    "vinte"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Farinha",
+      "- 0,40"
+     ],
+     [
+      "Queijo",
+      "- 0,50"
+     ],
+     [
+      "Goiabada",
+      "- 0,30"
+     ]
+    ],
+    "total": "CUSTA R$ 1,20"
+   }
+  },
+  {
+   "fala": "Se vender a três reais, sobra um real e oitenta em cada.",
+   "quem": "cida",
+   "destaque": [
+    "três",
+    "oitenta"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 1,80",
+    "cor": "verde",
+    "quando": "oitenta"
+   }
+  },
+  {
+   "fala": "Pra pagar duzentos e dezoito, são cento e vinte e dois pães.",
+   "quem": "teo",
+   "destaque": [
+    "dezoito",
+    "pães"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto_direita",
+     "quando": "pães"
+    }
+   ]
+  },
+  {
+   "fala": "Mas o cofrinho tem só vinte e quatro reais. Vou fazer vinte!",
+   "quem": "teo",
+   "destaque": [
+    "cofrinho",
+    "vinte"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "quando": "cofrinho"
+    }
+   ]
+  },
+  {
+   "fala": "Isso é bom demais! Quero dois, Téo!",
+   "quem": "cliente",
+   "destaque": [
+    "bom",
+    "dois"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ],
+   "balcao": true,
+   "tranco": {
+    "quando": "bom"
+   }
+  },
+  {
+   "fala": "Em uma hora, os vinte pães acabaram. Sessenta reais!",
+   "destaque": [
+    "acabaram",
+    "Sessenta"
+   ],
+   "fundo": "raios:verde",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 60",
+     "cor": "verde",
+     "quando": "Sessenta"
+    }
+   },
+   "grande": {
+    "texto": "R$ 60",
+    "cor": "verde",
+    "quando": "Sessenta"
+   }
+  },
+  {
+   "fala": "Sessenta menos vinte e quatro: sobraram trinta e seis de lucro.",
+   "quem": "cida",
+   "destaque": [
+    "menos",
+    "lucro"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Vendeu",
+      "+ 60"
+     ],
+     [
+      "Custou",
+      "- 24"
+     ]
+    ],
+    "total": "LUCRO R$ 36"
+   },
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 36",
+     "cor": "verde",
+     "quando": "lucro"
+    }
+   }
+  },
+  {
+   "fala": "Preço não é só gosto, Téo. É o custo mais o lucro.",
+   "quem": "cida",
+   "destaque": [
+    "custo",
+    "lucro"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Faltam cento e oitenta e dois pra primeira parcela. E agora?",
+   "destaque": [
+    "Faltam",
+    "parcela"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita"
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "teo",
+  "cor": "verde",
+  "A": {
+   "fala": "faz uma fornada maior do pão novo.",
+   "carta": [
+    "Fornada",
+    "maior"
+   ],
+   "icone": "moeda"
+  },
+  "B": {
+   "fala": "vende o pão novo só por encomenda.",
+   "carta": [
+    "Só por",
+    "encomenda"
+   ],
+   "icone": "ideia"
+  }
+ }
+}
