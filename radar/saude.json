@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-20T12:15:17.948Z",
+ "gerado": "2026-12-20T13:11:39.992Z",
  "status": "atencao",
  "itens": [
   {
@@ -47,7 +47,7 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "5 agendado(s)",
+   "detalhe": "4 agendado(s)",
    "grave": false
   },
   {
@@ -95,7 +95,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 5 h",
+   "detalhe": "atualizado há 6 h",
    "grave": false
   }
  ]
