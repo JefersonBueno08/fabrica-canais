@@ -38,7 +38,12 @@ Escreva 5 ideias em uma linha e fique com a que passa em todas:
 8. **O último giro**: depois que tudo acaba bem, uma cena calma com uma surpresa engraçada que muda o que a gente achava de um personagem.
 
 ## 3. Os capítulos (9 a 13)
-1. **Abertura, 30 a 45 segundos:** o pior momento da prova, sem explicar. Primeira frase já com perigo e alguma coisa errada. Termina na imagem mais estranha da história. A vinheta do canal entra sozinha depois.
+1. **Abertura, 30 a 45 segundos:** o pior momento da prova, sem explicar. Termina na imagem mais estranha da história. A vinheta do canal entra sozinha depois. Ordem do dono (20/12/2026): no vídeo do chinelo, metade das pessoas saiu antes do minuto 3, então a abertura segue estas regras:
+   - **Primeira fala (até 3 segundos):** o impossível já em ação, mais o perigo. Ex.: "Você tem cinco segundos pra parar um ônibus com um chinelo de quinhentos quilos." Nada de "oi", data ou apresentação.
+   - **Até 10 segundos:** quem assiste já sabe o que você pode perder.
+   - **Uma promessa antes da vinheta:** uma frase que só o final responde. Ex.: "E foi a Vó quem pediu pra você fazer isso."
+   - **Na abertura, troque de cena a cada 4 a 6 segundos.**
+   - **Não repita o título com outras palavras.** A abertura mostra o que o título não conta.
 2. "X anos antes": a Vó (ou quem for) entrega o impossível. Diálogo curto e seco.
 3. O preço, com as três piadas.
 4. Crescer com aquilo: escola, apelido, humilhação. Uma pergunta que a Vó não responde.
@@ -71,7 +76,7 @@ Pasta `fila/juca/<AAAA-MM-DD do dia em que sai>-<assunto>/` com:
 
 Campos do topo: `serie` "juca", `formatos` ["16x9"], `titulo`, `vinheta` (o título em 3 pedaços, o do meio é o impossível), `idade` (16), `cortes`, `capa`, `textos`, `desenhos`, `capitulos`.
 - **Título:** "E se você ...?", até 75 letras. `textos.youtube_titulo` é igual.
-- **Cortes em pé (`cortes`):** toda história vira também 3 vídeos em pé, que saem às 12:00 dos 3 dias seguintes e chamam para a história completa. `"cortes": [{ "cap": 1, "titulo": "..." }, { "cap": 3, "titulo": "..." }, { "cap": 6, "titulo": "..." }]`. O primeiro é sempre o capítulo 1 (o perigo); escolha os outros dois entre os mais engraçados ou fortes, que se entendam sozinhos, e nunca depois do segredo (a conferência diz até qual capítulo pode). Títulos diferentes, de 15 a 70 letras, sem contar o final. O título da história (`vinheta`) aparece no alto, a legenda embaixo. Nesses capítulos, deixe quem fala e o objeto entre x 300 e 1620, porque as beiradas são cortadas.
+- **Cortes em pé (`cortes`):** toda história vira também vídeos em pé, um por dia às 12:00 até o próximo vídeo longo: **4 na história de sábado** (domingo a quarta) e **3 na de quarta** (quinta a sábado). O primeiro corte da história de sábado também sai no canal Lendas do Brasil, no domingo às 15:00, chamando para o Juca. Escreva o título dele para quem nunca viu o Juca e chamam para a história completa. `"cortes": [{ "cap": 1, "titulo": "..." }, { "cap": 3, "titulo": "..." }, { "cap": 6, "titulo": "..." }]` (no sábado, mais um). O primeiro é sempre o capítulo 1 (o perigo); escolha os outros entre os mais engraçados ou fortes, que se entendam sozinhos, e nunca depois do segredo (a conferência diz até qual capítulo pode). Títulos diferentes, de 15 a 70 letras, sem contar o final. O título da história (`vinheta`) aparece no alto, a legenda embaixo. Nesses capítulos, deixe quem fala e o objeto entre x 300 e 1620, porque as beiradas são cortadas.
 - **Capa:** `{ "texto": "500 KG", "cara": "susto", "coisa": { "tipo": "...", "tam": 1.2, "gira": 10 } }`. Juca entra sozinho na esquerda. Texto de até 10 letras por linha, que **completa** o título sem repetir. A coisa tem que encher a direita (uns 600 de altura).
 - **Descrição:** duas frases que dão vontade sem contar o segredo, uma linha "História inventada, com personagens inventados.", a pergunta do final. Os capítulos entram sozinhos.
 

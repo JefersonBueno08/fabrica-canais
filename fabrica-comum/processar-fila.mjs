@@ -60,12 +60,15 @@ for (const it of itens.slice(0, MAX)) {
     const dests = [];
     if ((rot.formatos || ["9x16"]).includes("9x16")) dests.push(["--shorts", ag.shorts]);
     if (longo) dests.push(["--longo", ag.longo || ag.shorts]);
-    if (it.canal === "juca" && ag.longo) (rot.cortes || []).forEach((_, i) => dests.push([`--corte=${i + 1}`, new Date(+new Date(ag.longo) + (18 + i * 24) * 36e5).toISOString()])); // em pé: 12:00 dos 3 dias seguintes
+    const sabado = ag.longo && new Date(+new Date(ag.longo) - 3 * 36e5).getUTCDay() === 6;   // dia em Brasília
+    if (it.canal === "juca" && ag.longo) (rot.cortes || []).slice(0, sabado ? 4 : 3).forEach((_, i) => dests.push([`--corte=${i + 1}`, new Date(+new Date(ag.longo) + (18 + i * 24) * 36e5).toISOString()])); // em pé: 12:00 dos dias seguintes, um por dia até o próximo longo
+    // ordem do dono (20/12/2026): uma vez por semana o 1º corte da história de sábado também sai no Lendas (domingo 15:00), chamando pro Juca
+    if (it.canal === "juca" && sabado && rot.cortes?.length) dests.push(["--divulgar", new Date(+new Date(ag.longo) + 21 * 36e5).toISOString(), {}]);
     if (TIKTOK && it.canal !== "juca" && ag.tiktok !== "nao") dests.push(["--tiktok", ag.tiktok || ag.shorts]);
     let alguma = false;
-    for (const [flag, quando] of dests) {
+    for (const [flag, quando, envCanal] of dests) {
       const pa = [path.join(FAB, "publicar.mjs"), pasta, flag, ...(ag.revisao ? ["--privado"] : quando ? ["--agendar", quando] : [])];
-      const r = spawnSync(process.execPath, pa, { cwd: FAB, encoding: "utf8", env: { ...process.env, ...(it.canal === "juca" ? { FAB_CHAVES: path.join(RAIZ, "fabrica-juca"), YT_CANAL: "UCtVO9SWhUqeIQK__onzckDQ" } : {}) } });
+      const r = spawnSync(process.execPath, pa, { cwd: FAB, encoding: "utf8", env: { ...process.env, ...(envCanal || (it.canal === "juca" ? { FAB_CHAVES: path.join(RAIZ, "fabrica-juca"), YT_CANAL: "UCtVO9SWhUqeIQK__onzckDQ" } : {})) } });
       const sp = ((r.stdout || "") + " " + (r.stderr || "")).trim(); console.log(sp.slice(-800)); (feito.saidas ||= []).push(sp.slice(-500));
       if (r.status === 0) alguma = true; else feito.erros = [...(feito.erros || []), flag];
     }

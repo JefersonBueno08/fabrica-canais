@@ -15,7 +15,7 @@ const ENV = path.join(process.env.FAB_CHAVES || AQUI, ".env.local"); // FAB_CHAV
 const args = process.argv.slice(2);
 const pasta = path.resolve(args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--agendar") || ".");
 const tem = (f) => args.includes(f);
-const destinos = ["--shorts", "--longo", "--tiktok", ...args.filter((a) => /^--corte=\d$/.test(a))].filter(tem); // --corte=N: corte em pé de um vídeo longo (canal Juca)
+const destinos = ["--shorts", "--longo", "--tiktok", "--divulgar", ...args.filter((a) => /^--corte=\d$/.test(a))].filter(tem); // --corte=N: corte em pé de um vídeo longo (canal Juca)
 const quer = (d) => destinos.length === 0 || destinos.includes(d);
 const TESTE = tem("--teste");
 
@@ -139,6 +139,7 @@ const tarefas = [];
 if (quer("--shorts")) tarefas.push(["youtube_shorts", vid9, () => subirYT(vid9, tx.shorts_titulo || ep.titulo, false)]);
 if (quer("--longo")) tarefas.push(["youtube_longo", vid16, () => subirYT(vid16, tx.youtube_titulo || ep.titulo, true)]);
 for (const d of destinos.filter((x) => x.startsWith("--corte="))) { const n = +d.slice(8), arq = path.join(RES, `${nome}-corte${n}-9x16.mp4`); tarefas.push([`youtube_corte${n}`, arq, () => { tx.descricao = `${(tx.descricao || "").split("\n\nCapítulos:")[0]}\n\nHistória completa no canal${reg.youtube_longo?.link ? ": " + reg.youtube_longo.link : ""}.`; return subirYT(arq, tx.cortes[n - 1].titulo, false); }]); }
+if (tem("--divulgar")) { const arq = path.join(RES, `${nome}-corte1-9x16.mp4`); tarefas.push(["youtube_divulga_lendas", arq, () => { tx.descricao = `Um pedaço de uma história do nosso canal novo, o Vai Que, Juca.\n\nHistória completa${reg.youtube_longo?.link ? ": " + reg.youtube_longo.link : " no canal"}\nInscreva-se: https://www.youtube.com/@vaiquejuca`; return subirYT(arq, tx.cortes[0].titulo, false); }]); }   // só com --divulgar: chaves do Lendas
 if (quer("--tiktok")) tarefas.push(["tiktok", vid9, () => subirTT(vid9, tx.tiktok || ep.titulo)]);
 
 let falhou = false;

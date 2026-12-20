@@ -29,7 +29,7 @@ $estado = is_file(__DIR__ . '/data/estado.json') ? json_decode(file_get_contents
 $CANAIS = [
   'lendas' => ['nome' => 'Lendas do Brasil', 'h1' => 'LENDAS <em>DO BRASIL</em>', 'yt' => 'https://www.youtube.com/@lendasdobrasilanoite', 'tt' => 'https://www.tiktok.com/@lendas.do.brasill', 'tag' => 'LENDAS', 'cor' => '#e0392b', 'horario' => 'Meta: 4 vídeos por dia, todos os dias (8h, 12h, 18h novela com votação, 20h O Novo Léo com votação). Domingo às 10h: maratona deitada no YouTube', 'tema' => 'formato'],
   'nico' => ['nome' => 'Grana com Nico', 'h1' => 'GRANA <em>COM NICO</em>', 'yt' => 'https://www.youtube.com/@GranacomNico', 'tt' => 'https://www.tiktok.com/@grana.com.nico', 'tag' => 'NICO', 'cor' => '#f5c518', 'horario' => 'Meta: 4 vídeos por dia, todos os dias (8h, 12h, 18h novela com votação, 20h). Seg, qua e sex às 20h: maratona deitada no YouTube', 'tema' => 'formato'],
-  'juca' => ['nome' => 'Vai Que, Juca', 'h1' => 'VAI QUE, <em>JUCA</em>', 'yt' => 'https://www.youtube.com/@vaiquejuca', 'tt' => null, 'tag' => 'JUCA', 'cor' => '#3ecf8e', 'horario' => 'História longa quarta e sábado às 18h, e 3 cortes em pé nos 3 dias seguintes', 'tema' => 'formato'],
+  'juca' => ['nome' => 'Vai Que, Juca', 'h1' => 'VAI QUE, <em>JUCA</em>', 'yt' => 'https://www.youtube.com/@vaiquejuca', 'tt' => null, 'tag' => 'JUCA', 'cor' => '#3ecf8e', 'horario' => 'História longa quarta e sábado às 18h, e um corte em pé todo dia ao meio-dia. Domingo às 15h, um corte também sai no Lendas', 'tema' => 'formato'],
 ];
 $cn = isset($CANAIS[$_GET['canal'] ?? '']) ? $_GET['canal'] : 'lendas';
 $C = $CANAIS[$cn];
