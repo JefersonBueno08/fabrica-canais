@@ -179,7 +179,9 @@
   },
   {
    "data": "2026-12-20",
-   "canal": "juca",
+   "canais": [
+    "juca"
+   ],
    "o_que": "Corte em pé todo dia às 12h (4 na história de sábado), 1º corte de sábado também no Lendas aos domingos 15h, e abertura com perigo nos 3 primeiros segundos",
    "por_que": "Canal novo sem público: o vídeo do chinelo teve 177 views e o de 19/12 ainda 0; metade saiu antes do minuto 3"
   }
