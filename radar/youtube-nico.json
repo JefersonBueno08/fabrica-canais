@@ -1,5 +1,21 @@
 [
  {
+  "id": "moMopGfDl2A",
+  "titulo": "O Téo comprou a batedeira em 10x sem juros e ficou sem pão 🛒",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-20T23:00:38Z",
+  "duracao": "PT48S"
+ },
+ {
+  "id": "ZJZLCMtdYD4",
+  "titulo": "A padaria zerou o caixa e o pão novo de goiabada deu lucro 🥖",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-20T21:00:04Z",
+  "duracao": "PT56S"
+ },
+ {
   "id": "dkN6I7esCE4",
   "titulo": "Na minha cidade, todo troco que ninguém conta cria asas 🪙",
   "privacidade": "public",
@@ -40,14 +56,6 @@
   "duracao": "PT51S"
  },
  {
-  "id": "ZJZLCMtdYD4",
-  "titulo": "A padaria zerou o caixa e o pão novo de goiabada deu lucro 🥖",
-  "privacidade": "private",
-  "publishAt": "2026-12-20T21:00:00Z",
-  "enviado": "2026-12-20T06:34:49Z",
-  "duracao": "PT56S"
- },
- {
   "id": "pAZ_G7F1kFE",
   "titulo": "Ninguém sabe o que tem nos envelopes da vó 💌",
   "privacidade": "public",
@@ -70,14 +78,6 @@
   "publishAt": null,
   "enviado": "2026-12-19T15:00:22Z",
   "duracao": "PT1M12S"
- },
- {
-  "id": "moMopGfDl2A",
-  "titulo": "O Téo comprou a batedeira em 10x sem juros e ficou sem pão 🛒",
-  "privacidade": "private",
-  "publishAt": "2026-12-20T23:00:00Z",
-  "enviado": "2026-12-19T12:01:53Z",
-  "duracao": "PT48S"
  },
  {
   "id": "LzlX2ShGdh4",
