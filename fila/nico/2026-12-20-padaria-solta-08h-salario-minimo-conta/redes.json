@@ -1,8 +1,9 @@
 {
  "tiktok": {
-  "status": "AGENDADO",
+  "status": "PUBLICADO",
   "via": "buffer",
   "post_id": "6b26295cd0c4ec9f2a41879d",
-  "quando": "2026-12-20T11:00:00.000Z"
+  "quando": "2026-12-20T11:03:13.410Z",
+  "link": "https://tiktok.com/@grana.com.nico/video/7721339713759513876"
  }
 }
