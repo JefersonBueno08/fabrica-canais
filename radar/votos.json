@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-20T06:06:56.796Z",
+ "quando": "2026-12-20T07:32:06.029Z",
  "lendas": {
   "episodio": 7,
   "A": 0,
@@ -174,7 +174,7 @@
     "quando": "2026-12-19",
     "views_youtube": 1553,
     "curtidas_youtube": 21,
-    "curtidas_instagram": 30,
+    "curtidas_instagram": 31,
     "comentarios_instagram": 0
    },
    {
@@ -260,7 +260,7 @@
     "primeira_fala": "Quem pôs seis xícaras na mesa da pensão?",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 1139,
+    "views_youtube": 1156,
     "curtidas_youtube": 20
    },
    {
@@ -434,7 +434,7 @@
     "primeira_fala": "Na minha cidade, todo preço grita quantos dias de trabalho custa.",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 941,
+    "views_youtube": 948,
     "curtidas_youtube": 26,
     "curtidas_instagram": 107,
     "comentarios_instagram": 0
@@ -500,6 +500,18 @@
     "comentarios_instagram": 0
    },
    {
+    "titulo": "O restaurante quis pagar menos pelo pão",
+    "tipo": "novela",
+    "gancho": "grito",
+    "primeira_fala": "Téo! O restaurante quer pagar menos pelo pão!",
+    "assistiu_pct": null,
+    "quando": "2026-12-18",
+    "views_youtube": 993,
+    "curtidas_youtube": 27,
+    "curtidas_instagram": 71,
+    "comentarios_instagram": 2
+   },
+   {
     "titulo": "O mercadão baixou o pão pra 50 centavos",
     "tipo": "novela",
     "gancho": "na_minha_cidade",
@@ -510,18 +522,6 @@
     "curtidas_youtube": 20,
     "curtidas_instagram": 70,
     "comentarios_instagram": 6
-   },
-   {
-    "titulo": "O restaurante quis pagar menos pelo pão",
-    "tipo": "novela",
-    "gancho": "grito",
-    "primeira_fala": "Téo! O restaurante quer pagar menos pelo pão!",
-    "assistiu_pct": null,
-    "quando": "2026-12-18",
-    "views_youtube": 942,
-    "curtidas_youtube": 27,
-    "curtidas_instagram": 71,
-    "comentarios_instagram": 2
    },
    {
     "titulo": "O Téo prometeu quinhentos pães e entregou menos",
@@ -654,6 +654,16 @@
     "curtidas_youtube": 16
    },
    {
+    "titulo": "Os envelopes secretos da Dona Cida",
+    "tipo": "solta",
+    "gancho": "segredo",
+    "primeira_fala": "Ninguém sabe o que tem nos envelopes da vó!",
+    "assistiu_pct": null,
+    "quando": "2026-12-19",
+    "views_youtube": 773,
+    "curtidas_youtube": 27
+   },
+   {
     "titulo": "O saco de farinha de vinte e cinco quilos",
     "tipo": "solta",
     "gancho": "pergunta",
@@ -664,23 +674,13 @@
     "curtidas_youtube": 14
    },
    {
-    "titulo": "Os envelopes secretos da Dona Cida",
-    "tipo": "solta",
-    "gancho": "segredo",
-    "primeira_fala": "Ninguém sabe o que tem nos envelopes da vó!",
-    "assistiu_pct": null,
-    "quando": "2026-12-19",
-    "views_youtube": 610,
-    "curtidas_youtube": 27
-   },
-   {
     "titulo": "O Natal da padaria pagou mais da metade da dívida",
     "tipo": "novela",
     "gancho": "pergunta",
     "primeira_fala": "Dá pra pagar dois mil reais em um só dia?",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 50,
+    "views_youtube": 52,
     "curtidas_youtube": 2,
     "curtidas_instagram": 7,
     "comentarios_instagram": 0
@@ -793,7 +793,7 @@
     "primeira_fala": "O Léo fede tanto que até a flor murchou!",
     "assistiu_pct": 52,
     "quando": "2026-12-17",
-    "views_youtube": 1255,
+    "views_youtube": 1249,
     "curtidas_youtube": 44,
     "curtidas_instagram": 127,
     "comentarios_instagram": 29
@@ -805,7 +805,7 @@
     "primeira_fala": "Cento e vinte reais: finalmente, o Léo vai se lavar!",
     "assistiu_pct": null,
     "quando": "2026-12-18",
-    "views_youtube": 943,
+    "views_youtube": 941,
     "curtidas_youtube": 27,
     "curtidas_instagram": 92,
     "comentarios_instagram": 16
@@ -817,7 +817,7 @@
     "primeira_fala": "O Léo saiu da barbearia com quatro pintinhos no colo!",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 478,
+    "views_youtube": 603,
     "curtidas_youtube": 4,
     "curtidas_instagram": 67,
     "comentarios_instagram": 7
@@ -828,7 +828,7 @@
     "gancho": "fedor",
     "videos": 1,
     "media_assistiu_pct": 52,
-    "media_views": 1255
+    "media_views": 1249
    }
   ],
   "cofre": {
