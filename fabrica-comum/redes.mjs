@@ -84,4 +84,38 @@ for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico
     }
   }
 }
+// ordem do dono (20/12/2026): cada corte em pé do Juca vai pro TikTok @vaiquejuca pelo Buffer, na mesma hora do Short.
+// Chave: BUFFER_API_KEY em fabrica-juca/.env.local (Secret ENV_JUCA); sem ela, tenta a do Nico (a conta pode estar na mesma organização).
+{
+  const chave = lerEnv("fabrica-juca").BUFFER_API_KEY || BUFFER_API_KEY;
+  let tt = null;
+  if (chave) try { tt = acharConta(chave === BUFFER_API_KEY ? noBuffer : await contasBuffer(chave), "juca", "tiktok"); } catch (e) { falhas++; console.log("Buffer juca ERRO", e.message); }
+  console.log(`== juca: TikTok ${contaOk(tt) ? "pelo Buffer" : "sem conta no Buffer"}`);
+  if (contaOk(tt)) for (const id of fs.readdirSync(path.join(RAIZ, "fila", "juca"))) {
+    const d = path.join(RAIZ, "fila", "juca", id), rot = lerJ(path.join(d, "roteiro.json")), pub = lerJ(path.join(d, "feito.json"))?.publicado || {};
+    const regF = path.join(d, "redes.json"), reg = lerJ(regF, {}), marcar = (rede, v) => { reg[rede] = v; fs.writeFileSync(regF, JSON.stringify(reg, null, 1)); };
+    for (const [k, v] of Object.entries(pub)) {
+      const n = k.match(/^youtube_corte(\d+)$/)?.[1], rede = "tiktok_corte" + n;
+      if (!n || !v?.id || !rot) continue;
+      if (!TESTE && reg[rede]?.status === "AGENDADO") try {
+        const p = await situacaoBuffer(chave, reg[rede].post_id);
+        if (p.status === "sent") marcar(rede, { ...reg[rede], status: "PUBLICADO", link: p.externalLink, quando: p.sentAt || reg[rede].quando });
+        else if (p.status === "error") { falhas++; marcar(rede, { status: "ERRO", tentativas: (reg[rede].tentativas || 0) + 1, erro: String(p.error?.message || "o Buffer não publicou").slice(0, 300), quando: new Date().toISOString() }); }
+      } catch (e) { falhas++; console.log(`  ${id}: ${rede} não deu pra conferir no Buffer`, e.message); }
+      const quando = new Date(v.agendado || v.quando);
+      if (["PUBLICADO", "PUBLICANDO", "AGENDADO"].includes(reg[rede]?.status) || (reg[rede]?.tentativas || 0) >= 3 || Date.now() - quando > 48 * 3600e3) continue;
+      if (TESTE) { console.log(`  ${id}: faltaria ${rede}`); continue; }
+      const nome = `${id}-corte${n}`, arquivo = path.join(RAIZ, "resultados", `${nome}-9x16.mp4`), antes = reg[rede] || {};
+      const legenda = `${rot.cortes?.[n - 1]?.titulo || rot.titulo} 🎬 História inventada. A história inteira está no YouTube: Vai Que, Juca. #vaiquejuca #historiaanimada #desenhoanimado`;
+      try {
+        if (!fs.existsSync(arquivo)) { const r = await fetch(`https://github.com/${REPO}/releases/download/videos/${nome}-9x16.mp4`); if (!r.ok) throw new Error("corte não está no link público: HTTP " + r.status); fs.mkdirSync(path.dirname(arquivo), { recursive: true }); fs.writeFileSync(arquivo, Buffer.from(await r.arrayBuffer())); }
+        marcar(rede, { ...(await agendarBuffer(chave, tt, "tiktok", arquivo, legenda, quando, (indo = true) => marcar(rede, indo ? { status: "PUBLICANDO", quando: new Date().toISOString() } : antes))), tentativas: antes.tentativas });
+        console.log(`  ${id}: ${rede} ok`);
+      } catch (e) {
+        falhas++; console.log(`  ${id}: ${rede} ERRO`, e.message);
+        if (reg[rede]?.status !== "PUBLICANDO") marcar(rede, { status: "ERRO", tentativas: (antes.tentativas || 0) + 1, erro: e.message.slice(0, 300), quando: new Date().toISOString() });
+      }
+    }
+  }
+}
 process.exit(falhas ? 1 : 0);

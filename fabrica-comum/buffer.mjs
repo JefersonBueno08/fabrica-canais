@@ -6,7 +6,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 // nome da conta em cada rede; as duas séries vão pro mesmo Instagram (ordem do dono, 12/12/2026)
-export const CONTAS = { lendas: { tiktok: "lendas.do.brasill", instagram: "grana.com.nico" }, nico: { tiktok: "grana.com.nico", instagram: "grana.com.nico" } };
+export const CONTAS = { lendas: { tiktok: "lendas.do.brasill", instagram: "grana.com.nico" }, nico: { tiktok: "grana.com.nico", instagram: "grana.com.nico" }, juca: { tiktok: "vaiquejuca" } };
 
 async function gql(chave, query, variables = {}) {
   const r = await fetch("https://api.buffer.com", { method: "POST", headers: { authorization: `Bearer ${chave}`, "content-type": "application/json" }, body: JSON.stringify({ query, variables }), signal: AbortSignal.timeout(60000) });
