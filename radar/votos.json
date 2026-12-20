@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-20T05:34:22.087Z",
+ "quando": "2026-12-20T06:06:56.796Z",
  "lendas": {
   "episodio": 7,
   "A": 0,
@@ -10,7 +10,7 @@
    "comentarios": 0
   },
   "instagram": {
-   "curtidas": 10,
+   "curtidas": 11,
    "comentarios": 0
   },
   "vencedor": null,
@@ -100,7 +100,7 @@
     "primeira_fala": "Na minha cidade, promessa quebrada bate na sua porta.",
     "assistiu_pct": null,
     "quando": "2026-12-18",
-    "views_youtube": 1110,
+    "views_youtube": 1112,
     "curtidas_youtube": 24,
     "curtidas_instagram": 86,
     "comentarios_instagram": 0
@@ -194,7 +194,7 @@
     "primeira_fala": "Quem comeu o bolo da Dona Lurdes?!",
     "assistiu_pct": 81,
     "quando": "2026-12-16",
-    "views_youtube": 1287,
+    "views_youtube": 1285,
     "curtidas_youtube": 25
    },
    {
@@ -204,8 +204,8 @@
     "primeira_fala": "Saci! Falta um minuto, e cadê a sua voz?!",
     "assistiu_pct": 81,
     "quando": "2026-12-17",
-    "views_youtube": 1022,
-    "curtidas_youtube": 30,
+    "views_youtube": 1027,
+    "curtidas_youtube": 29,
     "curtidas_instagram": 5,
     "comentarios_instagram": 0
    },
@@ -226,7 +226,7 @@
     "primeira_fala": "Você pagaria pra aprender a cantar no chuveiro?",
     "assistiu_pct": 41,
     "quando": "2026-12-16",
-    "views_youtube": 1295,
+    "views_youtube": 1294,
     "curtidas_youtube": 22,
     "curtidas_instagram": 8,
     "comentarios_instagram": 0
@@ -239,7 +239,7 @@
     "primeira_fala": "Cinco minutos pra foto de Natal, e ninguém está pronto!",
     "assistiu_pct": null,
     "quando": "2026-12-18",
-    "views_youtube": 1363,
+    "views_youtube": 1370,
     "curtidas_youtube": 25
    },
    {
@@ -260,7 +260,7 @@
     "primeira_fala": "Quem pôs seis xícaras na mesa da pensão?",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 1151,
+    "views_youtube": 1139,
     "curtidas_youtube": 20
    },
    {
@@ -270,7 +270,7 @@
     "primeira_fala": "A festa foi um desastre, e mesmo assim deu lucro!",
     "assistiu_pct": null,
     "quando": "2026-12-18",
-    "views_youtube": 723,
+    "views_youtube": 730,
     "curtidas_youtube": 9,
     "curtidas_instagram": 8,
     "comentarios_instagram": 0
@@ -283,7 +283,7 @@
     "primeira_fala": "Ninguém contou pra Dona Lurdes o que tem na caixa!",
     "assistiu_pct": 42,
     "quando": "2026-12-17",
-    "views_youtube": 1194,
+    "views_youtube": 1195,
     "curtidas_youtube": 18
    },
    {
@@ -293,9 +293,9 @@
     "primeira_fala": "Dá pra juntar setenta reais antes do café da manhã?",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 85,
+    "views_youtube": 96,
     "curtidas_youtube": 1,
-    "curtidas_instagram": 10,
+    "curtidas_instagram": 11,
     "comentarios_instagram": 0
    },
    {
@@ -324,7 +324,7 @@
     "gancho": "grito",
     "videos": 2,
     "media_assistiu_pct": 81,
-    "media_views": 1155
+    "media_views": 1156
    },
    {
     "gancho": "na_minha_cidade",
@@ -336,13 +336,13 @@
     "gancho": "segredo",
     "videos": 1,
     "media_assistiu_pct": 42,
-    "media_views": 1194
+    "media_views": 1195
    },
    {
     "gancho": "pergunta",
     "videos": 1,
     "media_assistiu_pct": 41,
-    "media_views": 1295
+    "media_views": 1294
    }
   ]
  },
@@ -434,7 +434,7 @@
     "primeira_fala": "Na minha cidade, todo preço grita quantos dias de trabalho custa.",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 950,
+    "views_youtube": 941,
     "curtidas_youtube": 26,
     "curtidas_instagram": 107,
     "comentarios_instagram": 0
@@ -629,8 +629,8 @@
     "primeira_fala": "Por que o pão sobe quando o dólar sobe?",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 980,
-    "curtidas_youtube": 22
+    "views_youtube": 981,
+    "curtidas_youtube": 21
    },
    {
     "titulo": "Quatro reais por dia compraram o tênis",
@@ -670,7 +670,7 @@
     "primeira_fala": "Ninguém sabe o que tem nos envelopes da vó!",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 525,
+    "views_youtube": 610,
     "curtidas_youtube": 27
    },
    {
@@ -817,7 +817,7 @@
     "primeira_fala": "O Léo saiu da barbearia com quatro pintinhos no colo!",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 430,
+    "views_youtube": 478,
     "curtidas_youtube": 4,
     "curtidas_instagram": 67,
     "comentarios_instagram": 7
