@@ -1,9 +1,10 @@
 {
  "instagram": {
-  "status": "AGENDADO",
+  "status": "PUBLICADO",
   "via": "buffer",
   "post_id": "6b277911c7a6e541bd16f408",
-  "quando": "2026-12-21T15:00:00.000Z"
+  "quando": "2026-12-21T15:08:52.082Z",
+  "link": "https://www.instagram.com/reel/DhNw1tonJ7S/"
  },
  "tiktok": {
   "status": "PUBLICADO",
