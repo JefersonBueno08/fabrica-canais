@@ -1,6 +1,6 @@
 {
  "sobre": "Vídeos com produto da @vaiquejuca. Quem posta acrescenta a linha; radar-redes.mjs atualiza views, curtidas e comentários uma vez por dia.",
- "medido": "2026-12-20 17:30",
+ "medido": "2026-12-21T06:13:10.339Z",
  "videos": [
   {
    "quando": "2026-12-20 22:29",
@@ -11,9 +11,10 @@
    "link_produto": "https://shop.tiktok.com/br/pdp/1731264608452904624",
    "link_video": "https://www.tiktok.com/@vaiquejuca/video/7721563266400439560",
    "status": "publicado",
-   "views": 0,
-   "likes": 0,
-   "comentarios": 0
+   "views": 101,
+   "likes": 3,
+   "comentarios": 0,
+   "compart": 0
   },
   {
    "quando": "2026-12-20 21:59",
@@ -37,9 +38,10 @@
    "link_produto": "https://shop.tiktok.com/br/pdp/1731264608452904624",
    "link_video": "https://www.tiktok.com/@vaiquejuca/video/7721410348384849170",
    "status": "publicado",
-   "views": 60,
-   "likes": 1,
-   "comentarios": 0
+   "views": 77,
+   "likes": 2,
+   "comentarios": 0,
+   "compart": 0
   }
  ],
  "vitrine": [
