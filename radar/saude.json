@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21T09:46:29.140Z",
+ "gerado": "2026-12-21T10:19:37.561Z",
  "status": "atencao",
  "itens": [
   {
@@ -71,7 +71,7 @@
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "1 na fila de produção, nenhum travado",
+   "detalhe": "0 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -83,7 +83,7 @@
   {
    "nome": "Produção (Vai Que, Juca)",
    "ok": true,
-   "detalhe": "1 na fila de produção, nenhum travado",
+   "detalhe": "0 na fila de produção, nenhum travado",
    "grave": false
   },
   {
