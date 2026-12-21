@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21T02:20:07.656Z",
+ "gerado": "2026-12-21T05:44:38.907Z",
  "status": "atencao",
  "itens": [
   {
@@ -53,7 +53,7 @@
   {
    "nome": "Produção (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "2 na fila de produção, nenhum travado",
+   "detalhe": "0 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -95,7 +95,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 3 h",
+   "detalhe": "atualizado há 6 h",
    "grave": false
   }
  ]
