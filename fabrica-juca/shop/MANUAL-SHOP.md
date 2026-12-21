@@ -24,7 +24,7 @@ Roda **neste computador** (a postagem usa o TikTok Studio logado no navegador do
    11. Pergunta de duas opções para comentar.
    - O Juca desenhado é o personagem. Quem usa um objeto segura o objeto (`COM` na pagina.html).
    - Proibido: foto, nome ou função do produto antes da virada. Não falar preço (ele muda).
-4. **Render.** `python audio.py` (diz em que segundo o produto aparece), `node render.mjs folha` (um quadro de cada legenda em `folha.jpg`; olhe todos) e então `node render.mjs`. Para subir, gere uma cópia com menos de 10 MB: `ffmpeg -i video.mp4 -crf 24 -c:a copy up.mp4`.
+4. **Render.** `python audio.py` (diz em que segundo o produto aparece), `node render.mjs folha` (um quadro de cada legenda em `folha.jpg`; olhe todos) e então `node render.mjs`. Para subir, gere uma cópia com menos de 10 MB: `ffmpeg -i video.mp4 -crf 27 -c:a copy up.mp4` (se ainda passar, suba o crf).
 5. **Postar.** TikTok Studio → Carregar:
    - legenda com "História inventada" e 3 hashtags;
    - Adicionar link → Produtos → marcar o produto → nome curto (até 30 letras);
