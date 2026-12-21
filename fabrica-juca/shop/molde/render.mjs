@@ -1,14 +1,20 @@
-// Renderiza pagina.html quadro a quadro (30 fps) e junta com audio.wav. node render.mjs [segundos de previa...]
-import fs from "node:fs"; import { spawn } from "node:child_process"; import { createRequire } from "node:module";
-const req = createRequire(new URL("../../../package.json", import.meta.url)), puppeteer = req("puppeteer-core");
-const T = JSON.parse(fs.readFileSync("tempos.json", "utf8")), FPS = 30, previas = process.argv.slice(2).map(Number);
-const nav = await puppeteer.launch({ executablePath: "C:/Program Files/Google/Chrome/Application/chrome.exe", args: ["--allow-file-access-from-files"] });
-const p = await nav.newPage(); await p.setViewport({ width: 1080, height: 1920 });
-await p.goto("file:///" + process.cwd().replace(/\\/g, "/") + "/pagina.html"); await p.evaluate((t) => (window.TEMPOS = t), T);
-await p.evaluate(() => Promise.all([...document.images].map((i) => i.decode?.().catch(() => {}))));
-const quadro = async (t) => { await p.evaluate((t) => window.desenha(t), t); await p.evaluate(() => Promise.all([...document.images].map((i) => i.complete ? 0 : new Promise((r) => (i.onload = i.onerror = r))))); return p.screenshot({ type: "jpeg", quality: 92 }); };
-if (previas.length) { for (const s of previas) fs.writeFileSync(`previa-${s}.jpg`, await quadro(s)); await nav.close(); process.exit(0); }
-const ff = spawn("ffmpeg", ["-y", "-v", "error", "-f", "image2pipe", "-framerate", String(FPS), "-i", "-", "-i", "audio.wav", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", "video.mp4"], { stdio: ["pipe", "inherit", "inherit"] });
+// Renderiza pagina.html (30 fps, 4 navegadores ao mesmo tempo) e junta com audio.wav. node render.mjs          -> video.mp4
+// node render.mjs folha   -> folha.jpg: um quadro no meio de cada pedaco de legenda, para conferir
+import fs from "node:fs"; import { spawn, spawnSync } from "node:child_process"; import { createRequire } from "node:module";
+const puppeteer = createRequire(new URL("../../../package.json", import.meta.url))("puppeteer-core");
+const T = JSON.parse(fs.readFileSync("tempos.json", "utf8")), FPS = 30, ABAS = 4;
+const navs = await Promise.all([...Array(ABAS)].map(() => puppeteer.launch({ executablePath: "C:/Program Files/Google/Chrome/Application/chrome.exe", args: ["--allow-file-access-from-files"] })));   // um navegador por aba: aba de fundo trava a foto
+const nav = { close: () => Promise.all(navs.map((n) => n.close())) };
+const abas = await Promise.all([...Array(ABAS)].map(async (_, i) => { const p = await navs[i].newPage(); p.on("pageerror", (e) => { console.error(e.message); process.exit(1); }); await p.setViewport({ width: 1080, height: 1920 });
+  await p.goto("file:///" + process.cwd().replace(/\\/g, "/") + "/pagina.html", { waitUntil: "networkidle0" }); await p.evaluate(async (t) => { window.TEMPOS = t; await document.fonts.load("100px 'Lilita One'"); if (!document.fonts.check("100px 'Lilita One'")) throw new Error("fonte Lilita One nao carregou"); }, T); return p; }));
+const quadro = async (p, t) => { await p.evaluate(async (t) => { window.desenha(t); await Promise.all([...document.querySelectorAll("image")].map((i) => { const m = new Image(); m.src = i.getAttribute("href"); return m.decode(); })); }, t); return p.screenshot({ type: "jpeg", quality: 92, optimizeForSpeed: true }); };
+const emLotes = async (ts, faz) => { for (let i = 0; i < ts.length; i += ABAS) for (const b of await Promise.all(ts.slice(i, i + ABAS).map((t, j) => quadro(abas[j], t)))) await faz(b); };
+if (process.argv[2] === "folha") {
+  const ps = T.cenas.flatMap((c) => c.p.map((p, i) => (p.ini + (c.p[i + 1]?.ini ?? c.fim)) / 2 + .15)); fs.mkdirSync("q", { recursive: true }); let n = 0;
+  await emLotes(ps, (b) => fs.writeFileSync(`q/${String(n++).padStart(3, "0")}.jpg`, b)); await nav.close();
+  spawnSync("ffmpeg", ["-y", "-v", "error", "-i", "q/%03d.jpg", "-vf", `scale=270:-2,tile=8x${Math.ceil(n / 8)}`, "-frames:v", "1", "folha.jpg"], { stdio: "inherit" }); fs.rmSync("q", { recursive: true }); console.log("folha.jpg", n, "quadros"); process.exit(0);
+}
+const ff = spawn("ffmpeg", ["-y", "-v", "error", "-f", "image2pipe", "-framerate", String(FPS), "-i", "-", "-i", "audio.wav", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", "video.mp4"], { stdio: ["pipe", "inherit", "inherit"] });
 const N = Math.ceil(T.D * FPS);
-for (let i = 0; i < N; i++) { const b = await quadro(i / FPS); if (!ff.stdin.write(b)) await new Promise((r) => ff.stdin.once("drain", r)); }
+await emLotes([...Array(N)].map((_, i) => i / FPS), async (b) => { if (!ff.stdin.write(b)) await new Promise((r) => ff.stdin.once("drain", r)); });
 ff.stdin.end(); await new Promise((r) => ff.on("close", r)); await nav.close(); console.log("ok", N, "quadros");

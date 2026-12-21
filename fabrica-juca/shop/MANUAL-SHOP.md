@@ -2,17 +2,29 @@
 
 Roda **neste computador** (a postagem usa o TikTok Studio logado no navegador do app; a nuvem não tem esse login).
 
+> **MODELO AGUARDANDO APROVAÇÃO DO DONO.** Enquanto esta linha existir, faça o vídeo e **salve rascunho, não publique** (`status: "segurado"`, motivo "aguardando aprovação do modelo").
+
 ## Passo a passo
 1. **Produto.** Abra o TikTok Studio → Carregar → Adicionar link → Produtos e leia a vitrine. Escolha o próximo de `radar/tiktok-shop.json` (`uso: "próximo"` ou `"na fila"`).
    - Barato (até uns R$ 70) e muito vendido.
    - **Nunca** suplemento, remédio, nem promessa de resultado no corpo ou na saúde.
    - Nada que não combine com um canal de desenho para todas as idades.
 2. **Fotos.** Abra `https://shop.tiktok.com/br/pdp/<id>` e baixe só as fotos do próprio produto. A galeria mistura outros produtos da loja, então confira pela folha de contato. Salve como `fotos/f1.png`…
-3. **Roteiro.** Copie `molde/` para `shop/<data>-<produto>/` e reescreva:
-   - `CENAS` em `audio.py`: 7 a 8 falas, uns 25 s. Molde: "Nessa cidade…" → Dia 1 (o problema) → Dia 2 (o produto aparece) → o que ele tem (só o que está na descrição) → como usa → Dia 3 (resolvido) → "Tá no carrinho laranja aqui embaixo" → pergunta para comentar.
-   - `CENA` em `pagina.html`: uma cena por fala.
-   - Não falar preço (ele muda).
-4. **Render.** `python audio.py`, depois `node render.mjs 2 6 10 14 18 22` (prévias), olhar as prévias, e então `node render.mjs`. Para subir, gere uma cópia com menos de 10 MB: `ffmpeg -i video.mp4 -crf 23 -c:a copy up.mp4`.
+3. **Roteiro: história primeiro, produto só no fim.** Copie `molde/` para `shop/<data>-<produto>/` e reescreva `CENAS` (audio.py) e `CENA` (pagina.html, uma cena por fala). 60 a 75 s, umas 15 falas. Em ordem:
+   1. Pergunta: "O que acontece se você fizer X por tanto tempo?", com a tela dividida (começo e fim).
+   2. Dia 1: tudo bem.
+   3. O problema começa pequeno, visto por dentro (raio-x).
+   4. O erro que quase todo mundo comete (fundo vermelho).
+   5. Linha do tempo piorando: mês 3, mês 6, 1 ano. Uma cena nova a cada 2 s e uma barra no topo que vai caindo.
+   6. A virada: a culpa não era do que você pensava.
+   7. **O produto aparece pela primeira vez só depois de 60% do vídeo**, como solução: onde apoia, onde segura, como usa. Só o que a página ou a foto do produto mostra.
+   8. "Papo reto": quando não usar ou o que não fazer.
+   9. A cena do começo de novo, agora resolvida.
+   10. "Tá no carrinho laranja aqui embaixo", com seta.
+   11. Pergunta de duas opções para comentar.
+   - O Juca desenhado é o personagem. Quem usa um objeto segura o objeto (`COM` na pagina.html).
+   - Proibido: foto, nome ou função do produto antes da virada. Não falar preço (ele muda).
+4. **Render.** `python audio.py` (diz em que segundo o produto aparece), `node render.mjs folha` (um quadro de cada legenda em `folha.jpg`; olhe todos) e então `node render.mjs`. Para subir, gere uma cópia com menos de 10 MB: `ffmpeg -i video.mp4 -crf 24 -c:a copy up.mp4`.
 5. **Postar.** TikTok Studio → Carregar:
    - legenda com "História inventada" e 3 hashtags;
    - Adicionar link → Produtos → marcar o produto → nome curto (até 30 letras);
