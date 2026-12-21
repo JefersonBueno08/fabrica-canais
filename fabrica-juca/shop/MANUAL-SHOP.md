@@ -16,6 +16,7 @@ Roda **neste computador** (a postagem usa o TikTok Studio logado no navegador do
 5. **Postar.** TikTok Studio → Carregar:
    - legenda com "História inventada" e 3 hashtags;
    - Adicionar link → Produtos → marcar o produto → nome curto (até 30 letras);
+   - **conferir na tela que o nome do produto apareceu em "Adicionar link"**. Sem o produto ligado, não publicar: tentar de novo e, se não der, salvar rascunho e anotar `segurado`;
    - **esperar a "verificação de conteúdo" terminar**.
 6. **Só publica se passar.** "Nenhum problema encontrado" → Publicar. Qualquer aviso → **Salvar rascunho**, não publicar, e anotar `status: "segurado"` com o motivo.
 7. **Painel.** Acrescente a linha em `radar/tiktok-shop.json` → `videos` com os campos `quando, titulo, produto, produto_id, preco, link_produto, link_video, status`. Depois mude o `uso` do produto e faça commit e push. Views, curtidas e comentários são contados sozinhos uma vez por dia (`radar-redes.mjs`).
