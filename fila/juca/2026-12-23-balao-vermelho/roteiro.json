@@ -1,0 +1,7654 @@
+{
+ "serie": "juca",
+ "formatos": [
+  "16x9"
+ ],
+ "titulo": "E se você não pudesse soltar um balão de 3 metros por 8 anos?",
+ "vinheta": [
+  "E SE VOCÊ NÃO SOLTASSE",
+  "UM BALÃO DE 3 METROS",
+  "POR 8 ANOS?"
+ ],
+ "cortes": [
+  {
+   "cap": 1,
+   "titulo": "A Vó está indo para o mar e só um balão pode parar ela"
+  },
+  {
+   "cap": 3,
+   "titulo": "Um balão de 3 metros fez ele voar dois quarteirões 😂"
+  },
+  {
+   "cap": 6,
+   "titulo": "Ele soltou o balão pela primeira vez em 8 anos"
+  }
+ ],
+ "idade": 16,
+ "capa": {
+  "texto": "A VÓ SÓ|VÊ ISSO",
+  "cara": "susto",
+  "coisa": {
+   "tipo": "balao_grande",
+   "tam": 1.05,
+   "gira": 6
+  }
+ },
+ "textos": {
+  "youtube_titulo": "E se você não pudesse soltar um balão de 3 metros por 8 anos?",
+  "descricao": "Aos oito anos, a Vó Dalva amarra no seu pulso um balão vermelho de três metros. A regra é uma só: nunca soltar. Ela nunca explica por quê, e ele nunca murcha.\n\nHistória inventada, com personagens inventados. Não segure balões de gás gigantes e nunca entre no mar com bandeira vermelha.\n\nE você? Se soubesse do segredo da Vó, você teria soltado o balão na final? Conta nos comentários.",
+  "tags": [
+   "e se",
+   "história animada",
+   "desenho animado",
+   "vai que juca",
+   "animação brasileira",
+   "história em segunda pessoa",
+   "balão vermelho",
+   "vó dalva"
+  ]
+ },
+ "desenhos": {
+  "balao_vermelho": {
+   "mao": 0.6,
+   "formas": [
+    [
+     "l",
+     "M0 0C60 -120 300 -200 450 -380",
+     "#22141f",
+     9
+    ],
+    [
+     "c",
+     470,
+     -640,
+     250,
+     "#e8262e",
+     12
+    ],
+    [
+     "e",
+     540,
+     -580,
+     150,
+     170,
+     "#c01822",
+     0
+    ],
+    [
+     "p",
+     "M440 -385L500 -385L470 -350Z",
+     "#c01822",
+     8
+    ],
+    [
+     "e",
+     390,
+     -740,
+     50,
+     80,
+     "#ff9a9a",
+     0
+    ],
+    [
+     "c",
+     420,
+     -800,
+     18,
+     "#ffffff",
+     0
+    ]
+   ]
+  },
+  "balao_grande": {
+   "mao": 0.4,
+   "centro": true,
+   "formas": [
+    [
+     "l",
+     "M0 290C-60 380 60 460 0 560",
+     "#22141f",
+     9
+    ],
+    [
+     "e",
+     0,
+     0,
+     260,
+     290,
+     "#e8262e",
+     13
+    ],
+    [
+     "e",
+     70,
+     60,
+     160,
+     190,
+     "#c01822",
+     0
+    ],
+    [
+     "p",
+     "M-30 285L30 285L0 320Z",
+     "#c01822",
+     8
+    ],
+    [
+     "e",
+     -90,
+     -110,
+     55,
+     90,
+     "#ff9a9a",
+     0
+    ],
+    [
+     "c",
+     -60,
+     -190,
+     20,
+     "#ffffff",
+     0
+    ]
+   ]
+  },
+  "bandeira_vermelha": {
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     0,
+     0,
+     90,
+     18,
+     "#000000",
+     0
+    ],
+    [
+     "l",
+     "M0 0V-520",
+     "#22141f",
+     30
+    ],
+    [
+     "l",
+     "M0 0V-520",
+     "#c9d2e0",
+     16
+    ],
+    [
+     "p",
+     "M10 -510Q130 -550 280 -490Q230 -440 280 -380Q130 -420 10 -380Z",
+     "#e8262e",
+     11
+    ],
+    [
+     "l",
+     "M50 -495Q130 -520 210 -490",
+     "#ff9a9a",
+     9
+    ],
+    [
+     "c",
+     0,
+     -530,
+     20,
+     "#ffc21a",
+     8
+    ]
+   ]
+  },
+  "fogos": {
+   "mao": 0.3,
+   "centro": true,
+   "formas": [
+    [
+     "l",
+     "M0 -60V-230M0 60V230M-60 0H-230M60 0H230M-45 -45L-160 -160M45 45L160 160M45 -45L160 -160M-45 45L-160 160",
+     "#e8262e",
+     22
+    ],
+    [
+     "l",
+     "M0 -90V-170M0 90V170M-90 0H-170M90 0H170",
+     "#ffc21a",
+     10
+    ],
+    [
+     "c",
+     0,
+     0,
+     55,
+     "#ff5d4f",
+     10
+    ],
+    [
+     "c",
+     0,
+     -250,
+     18,
+     "#ffc21a",
+     6
+    ],
+    [
+     "c",
+     250,
+     0,
+     18,
+     "#ffc21a",
+     6
+    ],
+    [
+     "c",
+     -180,
+     180,
+     18,
+     "#ffc21a",
+     6
+    ],
+    [
+     "c",
+     180,
+     -180,
+     18,
+     "#ffc21a",
+     6
+    ],
+    [
+     "c",
+     -15,
+     -15,
+     16,
+     "#ffffff",
+     0
+    ]
+   ]
+  },
+  "extintor": {
+   "mao": 0.4,
+   "formas": [
+    [
+     "e",
+     0,
+     0,
+     110,
+     20,
+     "#000000",
+     0
+    ],
+    [
+     "r",
+     -80,
+     -380,
+     160,
+     380,
+     "#e8262e",
+     50,
+     12
+    ],
+    [
+     "r",
+     -50,
+     -260,
+     100,
+     110,
+     "#fffaf0",
+     10,
+     8
+    ],
+    [
+     "r",
+     -30,
+     -440,
+     60,
+     70,
+     "#7c8aa8",
+     8,
+     10
+    ],
+    [
+     "l",
+     "M30 -420Q120 -420 120 -300T90 -150",
+     "#22141f",
+     16
+    ],
+    [
+     "l",
+     "M-40 -340V-120",
+     "#ff8a8a",
+     10
+    ]
+   ]
+  },
+  "cilindro": {
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     0,
+     0,
+     120,
+     22,
+     "#000000",
+     0
+    ],
+    [
+     "r",
+     -90,
+     -540,
+     180,
+     540,
+     "#3d7bff",
+     60,
+     12
+    ],
+    [
+     "r",
+     -30,
+     -610,
+     60,
+     80,
+     "#7c8aa8",
+     8,
+     10
+    ],
+    [
+     "l",
+     "M30 -590H90",
+     "#22141f",
+     14
+    ],
+    [
+     "r",
+     -70,
+     -360,
+     140,
+     90,
+     "#fffaf0",
+     10,
+     8
+    ],
+    [
+     "t",
+     0,
+     -300,
+     46,
+     "HÉLIO",
+     "#22141f"
+    ],
+    [
+     "l",
+     "M-55 -480V-150",
+     "#8fb3ff",
+     12
+    ]
+   ]
+  }
+ },
+ "capitulos": [
+  {
+   "nome": "A bandeira vermelha",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Você segura um balão de três metros no meio de uma ventania. E a sua Vó está andando para o mar.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 820,
+         "cara": "esforco",
+         "olha": "direita",
+         "treme": true,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "efeitos": [
+        "perigo"
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "vento",
+         0
+        ],
+        [
+         "grave",
+         0.3
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "Vó",
+       "fundo": "praia",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1300,
+         "cara": "preocupado",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 1500
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bandeira_vermelha",
+         "x": 1620,
+         "tam": 0.9
+        }
+       ],
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "É noite de ano novo na praia. Duas mil pessoas correm para longe da água. Só a Vó Dalva vai para o outro lado.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "texto": "susto"
+        },
+        {
+         "tipo": "lua",
+         "x": 1500,
+         "y": 200
+        }
+       ],
+       "selo": {
+        "texto": "2000 PESSOAS",
+        "onde": "cima",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "gritos",
+         0
+        ],
+        [
+         "corrida",
+         0.3
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "correm",
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 600,
+         "cara": "susto",
+         "olha": "esquerda",
+         "faz": "corre",
+         "ate": 380
+        },
+        {
+         "quem": "senhora",
+         "x": 1000,
+         "cara": "susto",
+         "olha": "esquerda",
+         "faz": "corre",
+         "ate": 700
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "noite": true
+      },
+      {
+       "na": "Só",
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "decidido",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 1250
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela não enxerga você. Ela está seguindo outra coisa vermelha.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "preocupado",
+         "olha": "direita"
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "seguindo",
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 800,
+         "cara": "calmo",
+         "olha": "direita",
+         "pose": "oferece"
+        }
+       ],
+       "efeitos": [
+        "perigo"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A bandeira de perigo dos salva-vidas. Bem na beira das ondas.",
+     "cenas": [
+      {
+       "fundo": "raios:vermelho",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "bandeira_vermelha",
+         "x": 960,
+         "tam": 1.2,
+         "faz": "balanca"
+        }
+       ],
+       "selo": {
+        "texto": "PERIGO!",
+        "onde": "esquerda",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "beira",
+       "fundo": "praia",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1300,
+         "cara": "calmo",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 1420
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bandeira_vermelha",
+         "x": 1600,
+         "tam": 0.9
+        }
+       ],
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "vento",
+         0.2
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O vento puxa o seu balão com a força de um saco de cimento. Se você soltar, ela nunca mais te acha.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "esforco",
+         "olha": "esquerda",
+         "pose": "segura",
+         "faz": "treme",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "treme": true,
+       "efeitos": [
+        "linhas"
+       ],
+       "selo": {
+        "texto": "50 KG",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "vento",
+         0
+        ],
+        [
+         "ranger",
+         0.6
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "Se",
+       "fundo": "praia",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "cima",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "noite": true
+      },
+      {
+       "na": "nunca",
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1000,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E foi ela quem amarrou esse balão em você. Oito anos atrás. Por um motivo que ela nunca contou.",
+     "cenas": [
+      {
+       "fundo": "raios:roxo",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 960,
+         "y": 480,
+         "faz": "flutua",
+         "tam": 1.2
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Oito",
+       "fundo": "sala",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 760,
+         "cara": "decidido",
+         "olha": "direita",
+         "novo": true
+        },
+        {
+         "quem": "juca",
+         "x": 1100,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "motivo",
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "move": "mergulho",
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "piano",
+         0.2
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "mudo": 1.6,
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "esforco",
+         "olha": "direita",
+         "treme": true,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bandeira_vermelha",
+         "x": 1550,
+         "tam": 0.9
+        }
+       ],
+       "efeitos": [
+        "chuva",
+        "clarao"
+       ],
+       "selo": {
+        "texto": "NÃO SOLTA!",
+        "onde": "baixo",
+        "cor": "#ffffff"
+       },
+       "sons": [
+        [
+         "silencio",
+         0
+        ],
+        [
+         "grave",
+         0.3
+        ]
+       ],
+       "noite": true
+      }
+     ],
+     "quem": null
+    }
+   ]
+  },
+  {
+   "nome": "Oito anos antes",
+   "musica": "alegre",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Oito anos antes, você tem oito anos. E some o tempo todo.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "feliz",
+         "olha": "direita",
+         "idade": 8
+        },
+        {
+         "quem": "bolacha",
+         "x": 1150
+        }
+       ],
+       "faixa": "8 ANOS ANTES",
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "some",
+       "fundo": "sala",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1200,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "pose": "cintura",
+         "novo": true
+        },
+        {
+         "quem": "bolacha",
+         "x": 500
+        }
+       ],
+       "selo": {
+        "texto": "CADÊ?",
+        "onde": "esquerda",
+        "cor": "#ffe23d"
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Some na feira. Some na padaria. Uma vez, some dentro do sofá.",
+     "cenas": [
+      {
+       "fundo": "feira",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "preocupado",
+         "olha": "esquerda",
+         "novo": true
+        }
+       ],
+       "publico": "olha"
+      },
+      {
+       "na": "padaria",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 800,
+         "cara": "bravo",
+         "olha": "direita",
+         "pose": "cintura",
+         "novo": true
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1300,
+         "texto": "PADARIA"
+        }
+       ]
+      },
+      {
+       "na": "sofá",
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 600,
+         "cara": "susto",
+         "olha": "direita",
+         "pose": "susto",
+         "novo": true
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "sofa",
+         "x": 1100,
+         "faz": "treme"
+        }
+       ],
+       "selo": {
+        "texto": "ACHEI!",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "pop",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Um dia, a Vó Dalva chega da rua com um balão do tamanho da cozinha.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 600,
+         "cara": "feliz",
+         "olha": "direita",
+         "idade": 8
+        },
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "esforco",
+         "olha": "esquerda",
+         "pose": "segura",
+         "novo": true
+        }
+       ]
+      },
+      {
+       "na": "balão",
+       "fundo": "cozinha",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "novo": true
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "surpreso",
+         "olha": "cima",
+         "idade": 8
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 1000,
+         "y": 330,
+         "tam": 1.1,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Dá o braço.",
+     "pausa": 0.3,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1150,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "pose": "aponta",
+         "novo": true
+        }
+       ],
+       "em": "vo"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela amarra a fita no seu pulso. Dá três nós. E um quarto, por garantia.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1080,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "vo",
+         "x": 760,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "segura",
+         "novo": true
+        }
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "três",
+       "fundo": "sala",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1080,
+         "cara": "nervoso",
+         "olha": "baixo",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "vo",
+         "x": 760,
+         "cara": "decidido",
+         "olha": "direita",
+         "novo": true
+        }
+       ],
+       "selo": {
+        "texto": "3 NÓS",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       }
+      },
+      {
+       "na": "quarto",
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1000,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "novo": true
+        }
+       ],
+       "em": "vo",
+       "selo": {
+        "texto": "+1",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "clique",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "jucap",
+     "texto": "É de aniversário? Eu ganho bolo?",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "feliz",
+         "olha": "direita",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "em": "juca"
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Não solta. Nunca.",
+     "pausa": 0.35,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 750,
+         "cara": "bravo",
+         "olha": "direita",
+         "pose": "aponta",
+         "novo": true
+        },
+        {
+         "quem": "juca",
+         "x": 1100,
+         "cara": "susto",
+         "olha": "esquerda",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "em": "vo",
+       "move": "mergulho",
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "jucap",
+     "texto": "Nem para tomar banho?",
+     "pausa": 0.25,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "preocupado",
+         "olha": "direita",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "em": "juca"
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Banho é com a outra mão.",
+     "pausa": 0.3,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 750,
+         "cara": "calmo",
+         "olha": "direita",
+         "pose": "cintura",
+         "novo": true
+        },
+        {
+         "quem": "juca",
+         "x": 1100,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "em": "vo"
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "E quando eu der tchau três vezes, você puxa a fita três vezes.",
+     "pausa": 0.3,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 720,
+         "cara": "calmo",
+         "olha": "direita",
+         "pose": "alto",
+         "novo": true
+        },
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ]
+      },
+      {
+       "na": "puxa",
+       "fundo": "varanda",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 860,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "segura",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "selo": {
+        "texto": "PUXA 3X",
+        "onde": "baixo",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ],
+        [
+         "pop",
+         0.3
+        ],
+        [
+         "pop",
+         0.6
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "jucap",
+     "texto": "Por quê?",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "em": "juca"
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Porque é falta de educação não responder.",
+     "pausa": 0.3,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "orgulhoso",
+         "olha": "esquerda",
+         "novo": true
+        }
+       ],
+       "em": "vo"
+      },
+      {
+       "na": "não",
+       "fundo": "sala",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "susto",
+         "olha": "cima",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "lampada",
+         "x": 1000,
+         "y": 180,
+         "faz": "balanca"
+        }
+       ],
+       "treme": true,
+       "selo": {
+        "texto": "PLOFT",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "batida",
+         0
+        ],
+        [
+         "vidro",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela sai da sala. O balão bate no lustre. O lustre perde.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1300,
+         "cara": "calmo",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 1700,
+         "novo": true
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "nervoso",
+         "olha": "cima",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ]
+      },
+      {
+       "na": "lustre",
+       "fundo": "sala",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "lampada",
+         "x": 960,
+         "y": 380,
+         "faz": "cai",
+         "leve": true
+        },
+        {
+         "tipo": "balao_grande",
+         "x": 1250,
+         "y": 300,
+         "tam": 0.7
+        }
+       ],
+       "sons": [
+        [
+         "vidro",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "perde",
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "nervoso",
+         "olha": "frente",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "em": "juca"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Dez quilos a menos",
+   "musica": "animada",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Um balão desses puxa uns dez quilos para cima. Na balança da farmácia, você pesa quinze.",
+     "cenas": [
+      {
+       "fundo": "raios:amarelo",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 960,
+         "y": 420,
+         "tam": 1.1,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "10 KG PRA CIMA",
+        "onde": "baixo",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "balança",
+       "fundo": "farmacia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "balanca",
+         "x": 1250
+        }
+       ]
+      },
+      {
+       "na": "quinze",
+       "fundo": "farmacia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 860,
+         "cara": "surpreso",
+         "olha": "baixo",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "balanca",
+         "x": 1150
+        }
+       ],
+       "selo": {
+        "texto": "15 KG",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O dono da farmácia troca a balança duas vezes. Depois desiste.",
+     "cenas": [
+      {
+       "fundo": "farmacia",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 700,
+         "cara": "bravo",
+         "olha": "direita",
+         "pose": "segura"
+        },
+        {
+         "quem": "juca",
+         "x": 1250,
+         "cara": "nervoso",
+         "olha": "esquerda",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "balanca",
+         "x": 1000
+        }
+       ]
+      },
+      {
+       "na": "desiste",
+       "fundo": "farmacia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1000,
+         "cara": "cansado",
+         "olha": "frente",
+         "pose": "cintura"
+        }
+       ],
+       "sons": [
+        [
+         "erro",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Balão de três metros não entra em ônibus. Então você vai na janela, e ele vai do lado de fora.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 960
+        },
+        {
+         "tipo": "balao_grande",
+         "x": 1200,
+         "y": 250,
+         "tam": 0.8,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "motor",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "janela",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "feliz",
+         "olha": "direita",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1100
+        }
+       ],
+       "sons": [
+        [
+         "freada",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "fora",
+       "fundo": "rua",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 900
+        },
+        {
+         "tipo": "balao_grande",
+         "x": 1350,
+         "y": 300,
+         "tam": 0.9
+        }
+       ],
+       "move": "direita",
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Todo dia, o ônibus das sete parece uma festa de aniversário. O motorista começa a cobrar duas passagens.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 700,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "alto"
+        },
+        {
+         "quem": "juca",
+         "x": 1100,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "efeitos": [
+        "confete"
+       ],
+       "selo": {
+        "texto": "PARABÉNS!",
+        "onde": "baixo",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "motorista",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 900,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 1250,
+         "cara": "nervoso",
+         "olha": "esquerda",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ]
+      },
+      {
+       "na": "duas",
+       "fundo": "raios:verde",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "dinheiro",
+         "x": 960,
+         "texto": "2X"
+        }
+       ],
+       "sons": [
+        [
+         "moeda",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Para dormir, você deixa o braço para fora da janela. O balão dorme no quintal. Pega sereno.",
+     "cenas": [
+      {
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "calmo",
+         "idade": 8,
+         "faz": "dorme",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "balão",
+       "fundo": "varanda",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 960,
+         "y": 380,
+         "tam": 1,
+         "faz": "flutua"
+        },
+        {
+         "tipo": "lua",
+         "x": 1500,
+         "y": 180
+        }
+       ],
+       "efeitos": [
+        "chuva"
+       ],
+       "noite": true
+      },
+      {
+       "na": "sereno",
+       "fundo": "quarto",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "calmo",
+         "idade": 8,
+         "faz": "dorme",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "selo": {
+        "texto": "ATCHIM",
+        "onde": "direita",
+        "cor": "#ffffff"
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E toda manhã, a Vó abre a janela e dá bom dia. Para o balão.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 800,
+         "cara": "feliz",
+         "olha": "cima",
+         "novo": true
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 1250,
+         "y": 330,
+         "tam": 0.8
+        }
+       ]
+      },
+      {
+       "na": "balão",
+       "fundo": "varanda",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 800,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "alto",
+         "novo": true
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 1200,
+         "y": 340,
+         "tam": 0.7
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Bom dia, meu filho.",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 900,
+         "cara": "feliz",
+         "olha": "direita",
+         "novo": true
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 1300,
+         "y": 300,
+         "tam": 0.6
+        }
+       ],
+       "em": "vo"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O balão não responde. Você responde. Ela já fechou a janela.",
+     "cenas": [
+      {
+       "fundo": "raios:rosa",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 960,
+         "y": 480,
+         "tam": 1.1
+        }
+       ],
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Você",
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "alto",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ]
+      },
+      {
+       "na": "fechou",
+       "fundo": "quarto",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "cansado",
+         "olha": "frente",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "sons": [
+        [
+         "batida",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Mas o pior é o primeiro dia de ventania. Você está na calçada com o Bolacha no colo.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1300,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "susto"
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "calçada",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "calmo",
+         "olha": "direita",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1050
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Uma rajada. Seus pés saem do chão. Você e o Bolacha voam dois quarteirões.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "susto",
+         "olha": "cima",
+         "idade": 8,
+         "faz": "voa",
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1050
+        }
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "vento",
+         0
+        ],
+        [
+         "voo",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "voam",
+       "fundo": "ceu",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "susto",
+         "olha": "direita",
+         "idade": 8,
+         "faz": "voa",
+         "ate": 1200,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "selo": {
+        "texto": "SOCORRO!",
+        "onde": "direita",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E caem na barraca de tomate da feira.",
+     "cenas": [
+      {
+       "fundo": "feira",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "susto",
+         "olha": "frente",
+         "idade": 8,
+         "faz": "cai",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "barraca",
+         "x": 1200,
+         "cor": "#e8262e"
+        }
+       ],
+       "publico": "susto",
+       "treme": true,
+       "sons": [
+        [
+         "quedona",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "tomate",
+       "fundo": "feira",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "nervoso",
+         "olha": "frente",
+         "idade": 8,
+         "faz": "caido",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "barraca",
+         "x": 1300,
+         "cor": "#e8262e"
+        }
+       ],
+       "selo": {
+        "texto": "SPLASH",
+        "onde": "baixo",
+        "cor": "#ff5d4f"
+       }
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Meus tomates! Agora até chove menino?",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "feira",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 900,
+         "cara": "bravo",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 1250,
+         "cara": "nervoso",
+         "olha": "esquerda",
+         "idade": 8,
+         "faz": "chao",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "em": "senhora"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Desde esse dia, a feira inteira pergunta para você se vai ventar. E você nunca erra. O seu pulso avisa antes.",
+     "cenas": [
+      {
+       "fundo": "feira",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "publico": "olha"
+      },
+      {
+       "na": "nunca",
+       "fundo": "feira",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 650,
+         "cara": "desconfiado",
+         "olha": "direita"
+        },
+        {
+         "quem": "juca",
+         "x": 1000,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "balao": {
+        "texto": "Vai ventar?",
+        "em": "moca"
+       }
+      },
+      {
+       "na": "pulso",
+       "fundo": "feira",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "cima",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "selo": {
+        "texto": "100% CERTO",
+        "onde": "direita",
+        "cor": "#36d37b"
+       },
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Juca Balão",
+   "musica": "calma",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Com treze anos, você já tem um apelido. Adivinha quem deu.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "cansado",
+         "olha": "direita",
+         "idade": 13,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "faixa": "CINCO ANOS DEPOIS",
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Adivinha",
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1100,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "idade": 13,
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "caio",
+         "x": 700,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "aponta"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Abre espaço! Lá vem o Juca Balão!",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 700,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "cansado",
+         "olha": "esquerda",
+         "idade": 13,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "em": "caio",
+       "selo": {
+        "texto": "JUCA BALÃO",
+        "onde": "baixo",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "risos",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Esse é o Caio. Ele estoura bexiga atrás de você só para ver você pular.",
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 900,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "pose": "cintura"
+        }
+       ]
+      },
+      {
+       "na": "estoura",
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "susto",
+         "olha": "direita",
+         "idade": 13,
+         "faz": "pula",
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "caio",
+         "x": 800,
+         "cara": "gargalha",
+         "olha": "direita"
+        }
+       ],
+       "selo": {
+        "texto": "POW!",
+        "onde": "direita",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "boom",
+         0
+        ],
+        [
+         "risos",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na foto da turma, você nunca aparece. Aparece o balão. Cinco anos de fotos com uma bola vermelha no meio.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960
+        },
+        {
+         "tipo": "balao_grande",
+         "x": 960,
+         "y": 360,
+         "tam": 1
+        }
+       ],
+       "sons": [
+        [
+         "camera",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "Cinco",
+       "fundo": "raios:bege",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "papel",
+         "x": 700,
+         "texto": "FOTO|5º ANO",
+         "gira": -6
+        },
+        {
+         "tipo": "papel",
+         "x": 1250,
+         "texto": "FOTO|6º ANO",
+         "gira": 6
+        },
+        {
+         "tipo": "balao_grande",
+         "x": 960,
+         "y": 420,
+         "tam": 0.6
+        }
+       ],
+       "sons": [
+        [
+         "papel",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Juca, de novo? Abaixa esse balão que ninguém enxerga o quadro.",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 700,
+         "cara": "bravo",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 1250,
+         "cara": "nervoso",
+         "olha": "esquerda",
+         "idade": 13,
+         "faz": "senta",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "em": "nilton"
+      },
+      {
+       "na": "ninguém",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 900,
+         "cara": "bravo",
+         "olha": "direita",
+         "pose": "cintura"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Professor Nilton reclama todo dia. Principalmente segunda. Na segunda ele chega com cara de quem não dormiu.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "frente",
+         "faz": "anda",
+         "ate": 1100
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "calendario",
+         "x": 1500,
+         "titulo": "SEGUNDA",
+         "texto": "2"
+        }
+       ]
+      },
+      {
+       "na": "cara",
+       "fundo": "sala_de_aula",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "frente",
+         "pose": "cafe"
+        }
+       ],
+       "selo": {
+        "texto": "ZZZ",
+        "onde": "direita",
+        "cor": "#ffffff"
+       },
+       "sons": [
+        [
+         "gole",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na festa da escola, a Vó chega atrasada. Procura você pelo pátio.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 500,
+         "cara": "preocupado",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 800
+        }
+       ],
+       "efeitos": [
+        "confete"
+       ],
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Procura",
+       "fundo": "escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 900,
+         "cara": "preocupado",
+         "olha": "direita"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E conversa dez minutos com o extintor de incêndio. Ele é vermelho e baixinho.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 760,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "oferece"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "extintor",
+         "x": 1100
+        }
+       ]
+      },
+      {
+       "na": "extintor",
+       "fundo": "escola",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "extintor",
+         "x": 960,
+         "tam": 1.3
+        }
+       ],
+       "selo": {
+        "texto": "10 MIN",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "baixinho",
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 760,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "toca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "extintor",
+         "x": 1050
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Você não cresceu nada, hein?",
+     "pausa": 0.25,
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 900,
+         "cara": "feliz",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "extintor",
+         "x": 1250
+        }
+       ],
+       "em": "vo"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Todo mundo ri. A Vó ri junto. Mas ela segura a bolsa com força.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 500,
+         "cara": "gargalha",
+         "olha": "direita"
+        },
+        {
+         "quem": "juca",
+         "x": 1500,
+         "cara": "nervoso",
+         "olha": "esquerda",
+         "idade": 13,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 1000,
+         "texto": "ri"
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Vó",
+       "fundo": "escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente"
+        }
+       ]
+      },
+      {
+       "na": "segura",
+       "fundo": "escola",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "preocupado",
+         "olha": "baixo",
+         "pose": "segura"
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Toda tarde, no portão, ela dá tchau três vezes. E você puxa três vezes. Mesmo com o Caio olhando.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 700,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "alto"
+        },
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "idade": 13,
+         "mao": "balao_vermelho"
+        }
+       ]
+      },
+      {
+       "na": "puxa",
+       "fundo": "escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "cima",
+         "pose": "segura",
+         "idade": 13,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ],
+        [
+         "pop",
+         0.3
+        ],
+        [
+         "pop",
+         0.6
+        ]
+       ]
+      },
+      {
+       "na": "Caio",
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 800,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "pose": "cintura"
+        },
+        {
+         "quem": "juca",
+         "x": 1200,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "idade": 13,
+         "mao": "balao_vermelho"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Vó, por que esse balão nunca murcha?",
+     "pausa": 0.3,
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1200,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "idade": 13,
+         "faz": "senta",
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "vo",
+         "x": 750,
+         "cara": "calmo",
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "mesa",
+         "x": 960,
+         "texto": "prato"
+        }
+       ],
+       "em": "juca"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Cinco anos. Nenhum furo. Nenhum dia mais murcho.",
+     "cenas": [
+      {
+       "fundo": "raios:azul",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 960,
+         "y": 470,
+         "tam": 1.2,
+         "faz": "gira"
+        }
+       ],
+       "selo": {
+        "texto": "0 FUROS",
+        "onde": "baixo",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Nenhum",
+       "fundo": "cozinha",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1000,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Come o seu feijão.",
+     "pausa": 0.4,
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1000,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "pose": "aponta",
+         "faz": "senta"
+        }
+       ],
+       "em": "vo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "A final",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Com dezesseis anos, você só quer uma coisa. Ser goleiro.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "decidido",
+         "olha": "direita",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "gol",
+         "x": 1300
+        }
+       ],
+       "faixa": "AOS 16 ANOS",
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "goleiro",
+       "fundo": "quadra",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "cima",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "selo": {
+        "texto": "GOLEIRO",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Mas goleiro precisa das duas mãos. E uma das suas está ocupada faz oito anos.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "baixo",
+         "pose": "alto",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "gol",
+         "x": 960
+        }
+       ]
+      },
+      {
+       "na": "ocupada",
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "cansado",
+         "olha": "cima",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "selo": {
+        "texto": "8 ANOS",
+        "onde": "direita",
+        "cor": "#ff5d4f"
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na final do campeonato da escola, o goleiro do seu time torce o pé no aquecimento.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "texto": "grita"
+        }
+       ],
+       "publico": "grita",
+       "sons": [
+        [
+         "torcidona",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "torce",
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 960,
+         "cara": "choro",
+         "olha": "frente",
+         "faz": "chao"
+        }
+       ],
+       "selo": {
+        "texto": "AI!",
+        "onde": "direita",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "queda",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Alguém aí sabe agarrar?",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 800,
+         "cara": "preocupado",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 1200,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "em": "nilton",
+       "sons": [
+        [
+         "apito",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O time inteiro olha para você. Do outro lado, o Caio sorri. Ele é o artilheiro.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 600,
+         "cara": "surpreso",
+         "olha": "direita"
+        },
+        {
+         "quem": "juca",
+         "x": 1320,
+         "cara": "nervoso",
+         "olha": "frente",
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "moca",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "direita"
+        }
+       ],
+       "publico": "olha"
+      },
+      {
+       "na": "Caio",
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "esquerda",
+         "pose": "cintura"
+        }
+       ]
+      },
+      {
+       "na": "artilheiro",
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 900,
+         "cara": "decidido",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bola",
+         "x": 1150,
+         "y": 850,
+         "faz": "pula"
+        },
+        {
+         "tipo": "trofeu",
+         "x": 1450
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Pode vir, Juca Balão. Eu chuto no balão.",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 800,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "aponta"
+        }
+       ],
+       "em": "caio",
+       "sons": [
+        [
+         "risos",
+         0.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na arquibancada, a Vó acena três vezes. Você puxa três vezes.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "publico": "olha"
+      },
+      {
+       "na": "Você",
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "cima",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ],
+        [
+         "pop",
+         0.3
+        ],
+        [
+         "pop",
+         0.6
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E depois, pela primeira vez em oito anos, você desfaz os quatro nós.",
+     "pausa": 0.6,
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "baixo",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "desfaz",
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "cima"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 1200,
+         "y": 380,
+         "tam": 0.6,
+         "faz": "vai",
+         "ate": [
+          1400,
+          -300
+         ]
+        }
+       ],
+       "selo": {
+        "texto": "4 NÓS",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "mudo": 1.8,
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 960,
+         "y": 600,
+         "tam": 0.9,
+         "faz": "vai",
+         "ate": [
+          1100,
+          -200
+         ]
+        }
+       ],
+       "publico": "susto",
+       "sons": [
+        [
+         "silencio",
+         0
+        ],
+        [
+         "voo",
+         0.3
+        ]
+       ]
+      }
+     ],
+     "quem": null
+    },
+    {
+     "quem": "narrador",
+     "texto": "O balão sobe devagar. Passa pelo telhado da quadra. E vai embora com o vento.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 900,
+         "y": 600,
+         "tam": 0.8,
+         "faz": "vai",
+         "ate": [
+          1100,
+          300
+         ]
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "vai",
+       "fundo": "ceu",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 1200,
+         "y": 380,
+         "tam": 0.4,
+         "faz": "vai",
+         "ate": [
+          1600,
+          150
+         ]
+        },
+        {
+         "tipo": "sol",
+         "x": 400,
+         "y": 200
+        }
+       ],
+       "sons": [
+        [
+         "lento",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Duas mãos",
+   "musica": "epica",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Sem o balão, você fica pesado. E rápido.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "frente",
+         "pose": "baixa"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "gol",
+         "x": 960
+        }
+       ],
+       "sons": [
+        [
+         "batida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "rápido",
+       "fundo": "quadra",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 600,
+         "cara": "decidido",
+         "olha": "direita",
+         "faz": "corre",
+         "ate": 1300
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "corrida",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Primeiro chute do Caio. Você pega com uma mão. A quadra fica muda.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 700,
+         "cara": "esforco",
+         "olha": "direita",
+         "faz": "corre",
+         "ate": 900
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bola",
+         "x": 1300,
+         "y": 800,
+         "faz": "vai",
+         "ate": [
+          1600,
+          500
+         ]
+        }
+       ],
+       "sons": [
+        [
+         "impacto",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "pega",
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente",
+         "pose": "alto",
+         "mao": "bola"
+        }
+       ],
+       "selo": {
+        "texto": "PEGOU!",
+        "onde": "direita",
+        "cor": "#36d37b"
+       }
+      },
+      {
+       "na": "muda",
+       "fundo": "quadra",
+       "camera": "aberta",
+       "publico": "olha",
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ],
+       "coisas": [
+        {
+         "tipo": "gol",
+         "x": 960
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Foi sorte!",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "bravo",
+         "olha": "direita",
+         "pose": "aponta"
+        }
+       ],
+       "em": "caio"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Segundo chute. Você pega com a outra. Você tinha esquecido que tinha outra.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 900,
+         "cara": "esforco",
+         "olha": "direita",
+         "faz": "pula"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bola",
+         "x": 1300,
+         "y": 700,
+         "faz": "vai",
+         "ate": [
+          1700,
+          400
+         ]
+        }
+       ],
+       "sons": [
+        [
+         "impacto",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "outra",
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "frente",
+         "pose": "alto",
+         "maoE": "bola"
+        }
+       ],
+       "selo": {
+        "texto": "2 MÃOS!",
+        "onde": "direita",
+        "cor": "#36d37b"
+       }
+      },
+      {
+       "na": "esquecido",
+       "fundo": "quadra",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "baixo",
+         "pose": "segura"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Pênalti no último minuto. O Caio corre. Chuta no ângulo.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 1500,
+         "y": 300,
+         "texto": "1 MIN"
+        },
+        {
+         "tipo": "gol",
+         "x": 800
+        }
+       ],
+       "publico": "grita",
+       "sons": [
+        [
+         "apito",
+         0
+        ],
+        [
+         "relogio",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "corre",
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 700,
+         "cara": "decidido",
+         "olha": "direita",
+         "faz": "corre",
+         "ate": 1000
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ]
+      },
+      {
+       "na": "Chuta",
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "empurra"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bola",
+         "x": 1300,
+         "y": 600,
+         "faz": "vai",
+         "ate": [
+          1700,
+          300
+         ]
+        }
+       ],
+       "sons": [
+        [
+         "impacto",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E você voa. Sem balão nenhum.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "alto",
+         "faz": "salta",
+         "ate": 1200
+        }
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Sem",
+       "fundo": "raios:laranja",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "alto",
+         "faz": "voa",
+         "mao": "bola"
+        }
+       ],
+       "selo": {
+        "texto": "VOOU!",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Defesa. Apito. Campeões.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "pose": "segura",
+         "mao": "bola"
+        }
+       ],
+       "sons": [
+        [
+         "impacto",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Apito",
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "sons": [
+        [
+         "apito",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Campeões",
+       "fundo": "quadra",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "publico": "grita",
+       "efeitos": [
+        "confete"
+       ],
+       "selo": {
+        "texto": "CAMPEÕES!",
+        "onde": "baixo",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "torcidona",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A escola invade a quadra. Te levantam nos ombros. Gritam um nome novo.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "texto": "grita"
+        }
+       ],
+       "efeitos": [
+        "confete"
+       ],
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "ombros",
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "alto",
+         "y": 760
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "texto": "grita",
+         "frente": true
+        }
+       ],
+       "efeitos": [
+        "confete"
+       ]
+      },
+      {
+       "na": "nome",
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 700,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "alto"
+        },
+        {
+         "quem": "moca",
+         "x": 1100,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "pose": "alto"
+        }
+       ],
+       "publico": "grita"
+      }
+     ]
+    },
+    {
+     "quem": "moco",
+     "texto": "Juca Paredão! Juca Paredão!",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 900,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "em": "moco",
+       "publico": "grita",
+       "selo": {
+        "texto": "PAREDÃO!",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "torcidona",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você procura a Vó na arquibancada para puxar três vezes. Mas não tem mais o que puxar.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "cima"
+        }
+       ],
+       "publico": "olha"
+      },
+      {
+       "na": "Mas",
+       "fundo": "quadra",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "preocupado",
+         "olha": "baixo",
+         "pose": "segura"
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Debaixo da árvore",
+   "musica": "triste",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "A cadeira da Vó está vazia.",
+     "pausa": 0.6,
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cadeira",
+         "x": 960,
+         "tam": 1.2
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela não está no pátio. Nem no portão. Nem em casa.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "preocupado",
+         "olha": "direita",
+         "faz": "corre",
+         "ate": 1100
+        }
+       ]
+      },
+      {
+       "na": "portão",
+       "fundo": "escola",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "preocupado",
+         "olha": "esquerda"
+        }
+       ]
+      },
+      {
+       "na": "casa",
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "susto",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "sofa",
+         "x": 1250
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Bolacha late para a rua. Já escureceu.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 960
+        }
+       ],
+       "sons": [
+        [
+         "latido",
+         0
+        ],
+        [
+         "latido",
+         0.6
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "escureceu",
+       "fundo": "rua",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "lua",
+         "x": 1500,
+         "y": 200
+        },
+        {
+         "tipo": "arvore",
+         "x": 600
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Quem aparece na sua porta é o Caio. Ainda de uniforme.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "triste",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1150,
+         "cara": "preocupado",
+         "olha": "esquerda"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "uniforme",
+       "fundo": "varanda",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "preocupado",
+         "olha": "esquerda"
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Eu vi. Ela saiu atrás do balão. Atravessou a avenida olhando para cima.",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1100,
+         "cara": "preocupado",
+         "olha": "esquerda",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "susto",
+         "olha": "direita"
+        }
+       ],
+       "em": "caio",
+       "noite": true
+      },
+      {
+       "na": "Atravessou",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 500,
+         "cara": "preocupado",
+         "olha": "cima",
+         "faz": "anda",
+         "ate": 900
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "carro",
+         "x": 1400
+        },
+        {
+         "tipo": "balao_grande",
+         "x": 1300,
+         "y": 200,
+         "tam": 0.4
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "sons": [
+        [
+         "freada",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Vocês procuram juntos. Rua por rua. Até a praça.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "preocupado",
+         "olha": "direita",
+         "faz": "corre",
+         "ate": 900
+        },
+        {
+         "quem": "caio",
+         "x": 1050,
+         "cara": "preocupado",
+         "olha": "direita",
+         "faz": "corre",
+         "ate": 1300
+        }
+       ],
+       "sons": [
+        [
+         "corrida",
+         0
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "Rua",
+       "fundo": "ladeira",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 600,
+         "cara": "preocupado",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 800
+        },
+        {
+         "quem": "juca",
+         "x": 950,
+         "cara": "preocupado",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 1150
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "praça",
+       "fundo": "parque",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "arvore",
+         "x": 1100
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "mudo": 1.8,
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1000,
+         "cara": "triste",
+         "olha": "cima",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "arvore",
+         "x": 1050,
+         "frente": false
+        },
+        {
+         "tipo": "balao_grande",
+         "x": 1180,
+         "y": 220,
+         "tam": 0.45
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ],
+        [
+         "grilo",
+         0.4
+        ]
+       ],
+       "noite": true
+      }
+     ],
+     "quem": null
+    },
+    {
+     "quem": "narrador",
+     "texto": "E lá está ela. Sentada no banco, embaixo de uma árvore. O balão preso nos galhos.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "triste",
+         "olha": "cima",
+         "faz": "senta"
+        }
+       ],
+       "move": "mergulho",
+       "noite": true
+      },
+      {
+       "na": "balão",
+       "fundo": "parque",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "arvore",
+         "x": 960,
+         "tam": 1.1
+        },
+        {
+         "tipo": "balao_grande",
+         "x": 1000,
+         "y": 400,
+         "tam": 0.45,
+         "faz": "balanca"
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O joelho ralado. O sapato sujo de lama. Ela está ali faz quatro horas.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "baixo",
+         "faz": "senta"
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "noite": true
+      },
+      {
+       "na": "quatro",
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "triste",
+         "olha": "cima",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "relogio",
+         "x": 1400,
+         "y": 400,
+         "valor": 120
+        }
+       ],
+       "selo": {
+        "texto": "4 HORAS",
+        "onde": "baixo",
+        "cor": "#ffffff"
+       },
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Conversando com o balão.",
+     "pausa": 0.4,
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "cima",
+         "faz": "senta"
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Pode descer, Juca. Eu não estou brava.",
+     "pausa": 0.3,
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 900,
+         "cara": "feliz",
+         "olha": "cima",
+         "pose": "oferece",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 1250,
+         "y": 200,
+         "tam": 0.4
+        }
+       ],
+       "em": "vo",
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você está bem do lado dela. Ela não vira o rosto para você.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "triste",
+         "olha": "direita"
+        },
+        {
+         "quem": "vo",
+         "x": 1050,
+         "cara": "feliz",
+         "olha": "cima",
+         "faz": "senta"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "vira",
+       "fundo": "parque",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "choro",
+         "olha": "direita"
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Vó. Eu estou aqui.",
+     "pausa": 0.7,
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "choro",
+         "olha": "direita",
+         "pose": "toca"
+        },
+        {
+         "quem": "vo",
+         "x": 1050,
+         "cara": "surpreso",
+         "olha": "cima",
+         "faz": "senta"
+        }
+       ],
+       "em": "juca",
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela leva um susto. E chora. Do jeito que você nunca viu.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "susto",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "chora",
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "triste",
+         "olha": "direita",
+         "pose": "toca"
+        },
+        {
+         "quem": "vo",
+         "x": 980,
+         "cara": "choro",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "junto": true,
+       "efeitos": [
+        "sombra"
+       ],
+       "noite": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Três passos",
+   "musica": "triste",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Em casa, ela senta no sofá. Tira os óculos. E fala para o chão.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1000,
+         "cara": "cansado",
+         "olha": "baixo",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 600,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "fala",
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "triste",
+         "olha": "baixo",
+         "faz": "senta"
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Faz oito anos que eu não vejo o seu rosto, Juca.",
+     "pausa": 0.9,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "triste",
+         "olha": "frente",
+         "faz": "senta"
+        }
+       ],
+       "em": "vo",
+       "move": "mergulho",
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Eu vejo cor. Mancha. Luz. Rosto, não.",
+     "pausa": 0.4,
+     "cenas": [
+      {
+       "fundo": "raios:vermelho",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 960,
+         "y": 500,
+         "tam": 1,
+         "faz": "flutua"
+        }
+       ]
+      },
+      {
+       "na": "Rosto",
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "triste",
+         "olha": "baixo",
+         "faz": "senta"
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela conta da feira. Você tinha oito anos e se perdeu.",
+     "cenas": [
+      {
+       "fundo": "feira",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "choro",
+         "olha": "direita",
+         "idade": 8
+        }
+       ],
+       "publico": "olha",
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "perdeu",
+       "fundo": "feira",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "choro",
+         "olha": "direita",
+         "pose": "alto",
+         "idade": 8
+        },
+        {
+         "quem": "vo",
+         "x": 1150,
+         "cara": "preocupado",
+         "olha": "frente",
+         "novo": true
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Você estava a três passos de mim. Acenando. Gritando Vó.",
+     "pausa": 0.4,
+     "cenas": [
+      {
+       "fundo": "feira",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 750,
+         "cara": "choro",
+         "olha": "direita",
+         "pose": "alto",
+         "idade": 8
+        },
+        {
+         "quem": "vo",
+         "x": 1150,
+         "cara": "preocupado",
+         "olha": "esquerda",
+         "novo": true
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "selo": {
+        "texto": "3 PASSOS",
+        "onde": "baixo",
+        "cor": "#ffffff"
+       }
+      },
+      {
+       "na": "Gritando",
+       "fundo": "feira",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "choro",
+         "olha": "direita",
+         "pose": "alto",
+         "idade": 8
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "Vó",
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "choro",
+         "olha": "baixo",
+         "faz": "senta"
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "E eu passei reto.",
+     "pausa": 0.6,
+     "cenas": [
+      {
+       "fundo": "feira",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "preocupado",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 1450,
+         "novo": true
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "choro",
+         "olha": "direita",
+         "pose": "alto",
+         "idade": 8
+        }
+       ],
+       "efeitos": [
+        "lembranca",
+        "escurece"
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você não lembra disso. Ela lembra de cada segundo.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "Ela",
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "choro",
+         "olha": "baixo",
+         "faz": "senta"
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Tive vergonha. De velha que não enxerga o neto.",
+     "pausa": 0.4,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "choro",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "em": "vo",
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Então eu comprei a maior coisa vermelha que eu achei.",
+     "pausa": 0.3,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "triste",
+         "olha": "frente",
+         "faz": "senta"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "maior",
+       "fundo": "raios:vermelho",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 960,
+         "y": 470,
+         "tam": 1.3,
+         "faz": "cresce"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O bom dia na janela. O extintor da festa. O tchau três vezes.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 900,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "alto",
+         "novo": true
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 1250,
+         "y": 330,
+         "tam": 0.6
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "extintor",
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 760,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "oferece"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "extintor",
+         "x": 1100
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "tchau",
+       "fundo": "escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela nunca estava falando com o balão. Ela estava procurando você.",
+     "pausa": 0.6,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "choro",
+         "olha": "frente"
+        }
+       ],
+       "move": "mergulho",
+       "sons": [
+        [
+         "grave",
+         0.3
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "procurando",
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1050,
+         "cara": "choro",
+         "olha": "esquerda",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "choro",
+         "olha": "direita"
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "mudo": 2.0,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "triste",
+         "olha": "direita",
+         "pose": "toca"
+        },
+        {
+         "quem": "vo",
+         "x": 1000,
+         "cara": "choro",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "junto": true,
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ],
+     "quem": null
+    },
+    {
+     "quem": "juca",
+     "texto": "Por que você não me contou?",
+     "pausa": 0.3,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "choro",
+         "olha": "direita"
+        },
+        {
+         "quem": "vo",
+         "x": 1080,
+         "cara": "triste",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "em": "juca",
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Porque aí você ia ficar do meu lado. E eu queria você correndo por aí.",
+     "pausa": 0.4,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "triste",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "em": "vo",
+       "noite": true
+      },
+      {
+       "na": "correndo",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 600,
+         "cara": "gargalha",
+         "olha": "direita",
+         "idade": 8,
+         "faz": "corre",
+         "ate": 1200,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Ventania",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Uma semana depois, é noite de ano novo. A Vó quer ver os fogos na praia.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 700,
+         "cara": "feliz",
+         "olha": "direita"
+        },
+        {
+         "quem": "juca",
+         "x": 1100,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "lua",
+         "x": 1500,
+         "y": 180
+        }
+       ],
+       "faixa": "UMA SEMANA DEPOIS",
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "fogos",
+       "fundo": "praia",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "texto": "ri"
+        },
+        {
+         "tipo": "fogos",
+         "x": 1500,
+         "y": 220,
+         "faz": "gira",
+         "tam": 0.7
+        }
+       ],
+       "efeitos": [
+        "confete"
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O balão voltou para o seu pulso. Quatro nós. Desta vez, você mesmo amarra.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "Quatro",
+       "fundo": "praia",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "baixo",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "selo": {
+        "texto": "4 NÓS",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Faltam dez minutos para meia-noite. O seu pulso dá um puxão estranho.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1200,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "vo",
+         "x": 800,
+         "cara": "feliz",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "relogio",
+         "x": 1600,
+         "y": 260,
+         "valor": 60
+        }
+       ],
+       "selo": {
+        "texto": "23:50",
+        "onde": "baixo",
+        "cor": "#ffffff"
+       },
+       "noite": true
+      },
+      {
+       "na": "puxão",
+       "fundo": "praia",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "desconfiado",
+         "olha": "cima",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Vó, vai ventar. Muito.",
+     "pausa": 0.3,
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1200,
+         "cara": "preocupado",
+         "olha": "esquerda",
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "vo",
+         "x": 800,
+         "cara": "surpreso",
+         "olha": "direita"
+        }
+       ],
+       "em": "juca",
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Às onze e cinquenta e três, vem a rajada. Do mar.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "bandeira_vermelha",
+         "x": 1300,
+         "faz": "balanca"
+        },
+        {
+         "tipo": "lua",
+         "x": 500,
+         "y": 180
+        }
+       ],
+       "efeitos": [
+        "linhas",
+        "chuva"
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "vento",
+         0
+        ],
+        [
+         "grave",
+         0.3
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "rajada",
+       "fundo": "raios:azul",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 960,
+         "texto": "23:53",
+         "cor": "#ff5d4f"
+        }
+       ],
+       "sons": [
+        [
+         "boom",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "As barracas voam. As cadeiras rolam. Duas mil pessoas correm ao mesmo tempo.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "barraca",
+         "x": 900,
+         "faz": "vai",
+         "ate": [
+          1500,
+          300
+         ]
+        },
+        {
+         "tipo": "cadeira",
+         "x": 1300,
+         "faz": "gira"
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ],
+        [
+         "quebra",
+         0.5
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "Duas",
+       "fundo": "praia",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "texto": "susto"
+        }
+       ],
+       "efeitos": [
+        "perigo"
+       ],
+       "sons": [
+        [
+         "gritos",
+         0
+        ],
+        [
+         "corrida",
+         0.2
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E a mão da Vó escapa da sua.",
+     "pausa": 0.5,
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1300,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "susto",
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "vo",
+         "x": 950,
+         "cara": "susto",
+         "olha": "esquerda",
+         "faz": "anda",
+         "ate": 650
+        }
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "silencio",
+         0
+        ],
+        [
+         "grave",
+         0.2
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Corre! Sai da areia!",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 900,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "susto",
+         "faz": "corre",
+         "ate": 600
+        }
+       ],
+       "em": "senhora",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você procura. Tudo é escuro. E aí os fogos começam. Vermelho para todo lado.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "preocupado",
+         "olha": "esquerda",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "efeitos": [
+        "sombra",
+        "chuva"
+       ],
+       "noite": true
+      },
+      {
+       "na": "fogos",
+       "fundo": "ceu",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "fogos",
+         "x": 600,
+         "y": 300,
+         "faz": "surge"
+        },
+        {
+         "tipo": "fogos",
+         "x": 1300,
+         "y": 250,
+         "faz": "surge",
+         "atraso": 0.3
+        }
+       ],
+       "efeitos": [
+        "clarao"
+       ],
+       "sons": [
+        [
+         "explosao",
+         0
+        ],
+        [
+         "explosao",
+         0.5
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "Vermelho",
+       "fundo": "raios:vermelho",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "cima",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "sons": [
+        [
+         "explosao",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Lá longe, perto da água, a Vó anda devagar. Na direção da bandeira vermelha.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "calmo",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 1300
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bandeira_vermelha",
+         "x": 1600,
+         "tam": 0.8
+        }
+       ],
+       "efeitos": [
+        "chuva"
+       ],
+       "noite": true
+      },
+      {
+       "na": "bandeira",
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1000,
+         "cara": "preocupado",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 1100
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bandeira_vermelha",
+         "x": 1450
+        }
+       ],
+       "efeitos": [
+        "perigo"
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela acha que é você.",
+     "pausa": 0.7,
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "oferece"
+        }
+       ],
+       "move": "mergulho",
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ],
+        [
+         "grave",
+         0.6
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Puxa, puxa, puxa",
+   "musica": "epica",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Você não consegue correr até ela. O vento empurra o balão, e você, para longe da água.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1000,
+         "cara": "esforco",
+         "olha": "direita",
+         "faz": "treme",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "efeitos": [
+        "linhas",
+        "chuva"
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "empurra",
+       "fundo": "praia",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "esforco",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 700,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "areia",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Primeiro, você levanta o balão bem alto e puxa três vezes.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "cima",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ],
+        [
+         "pop",
+         0.3
+        ],
+        [
+         "pop",
+         0.6
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "puxa",
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "selo": {
+        "texto": "1, 2, 3",
+        "onde": "baixo",
+        "cor": "#ffe23d"
+       },
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Uma rajada joga o balão na areia. Ela não vê nada. E dá mais um passo para o mar.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "susto",
+         "olha": "baixo"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 1100,
+         "y": 880,
+         "tam": 0.5,
+         "faz": "cai",
+         "leve": true
+        }
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "vento",
+         0
+        ],
+        [
+         "queda",
+         0.3
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "passo",
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 1100
+        }
+       ],
+       "efeitos": [
+        "perigo"
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Então você lembra da feira. O vento sempre dá uma folga. A cada sete segundos.",
+     "cenas": [
+      {
+       "fundo": "feira",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "cima",
+         "idade": 8,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "publico": "olha",
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "folga",
+       "fundo": "praia",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "cima",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "sete",
+       "fundo": "raios:amarelo",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "7 s"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você conta. Cinco. Seis. Sete.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "cima",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "selo": {
+        "texto": "5",
+        "onde": "direita",
+        "cor": "#ffffff"
+       },
+       "noite": true
+      },
+      {
+       "na": "Seis",
+       "fundo": "praia",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "cima",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "selo": {
+        "texto": "6",
+        "onde": "direita",
+        "cor": "#ffffff"
+       },
+       "noite": true
+      },
+      {
+       "na": "Sete",
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "selo": {
+        "texto": "7!",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na folga, o balão sobe reto. Você puxa três vezes.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 960,
+         "y": 600,
+         "tam": 0.9,
+         "faz": "vai",
+         "ate": [
+          960,
+          400
+         ]
+        }
+       ],
+       "sons": [
+        [
+         "riser",
+         0
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "puxa",
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "cima",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ],
+        [
+         "pop",
+         0.3
+        ],
+        [
+         "pop",
+         0.6
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Eu ajudo! Mais vermelho, mais fácil!",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 800,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "alto"
+        },
+        {
+         "quem": "juca",
+         "x": 1200,
+         "cara": "susto",
+         "olha": "esquerda",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 800,
+         "y": 250,
+         "tam": 0.35,
+         "faz": "vai",
+         "ate": [
+          700,
+          -100
+         ]
+        }
+       ],
+       "em": "caio",
+       "sons": [
+        [
+         "voo",
+         0.3
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Caio soltou os balões de um moço. Vinte manchas vermelhas no céu. A Vó para. Perdida.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 500,
+         "y": 500,
+         "tam": 0.3,
+         "faz": "flutua"
+        },
+        {
+         "tipo": "balao_grande",
+         "x": 800,
+         "y": 300,
+         "tam": 0.3,
+         "faz": "flutua"
+        },
+        {
+         "tipo": "balao_grande",
+         "x": 1100,
+         "y": 450,
+         "tam": 0.3,
+         "faz": "flutua"
+        },
+        {
+         "tipo": "balao_grande",
+         "x": 1400,
+         "y": 280,
+         "tam": 0.3,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "voo",
+         0
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "Vinte",
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 960,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "pose": "aponta"
+        }
+       ],
+       "selo": {
+        "texto": "20 BALÕES",
+        "onde": "baixo",
+        "cor": "#ff5d4f"
+       },
+       "noite": true
+      },
+      {
+       "na": "Perdida",
+       "fundo": "praia",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "preocupado",
+         "olha": "cima"
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Mas só uma mancha faz assim. Puxa. Puxa. Puxa.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "cima",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "Puxa",
+       "fundo": "ceu",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "balao_grande",
+         "x": 960,
+         "y": 520,
+         "tam": 0.8,
+         "faz": "pula"
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ],
+        [
+         "pop",
+         0.4
+        ],
+        [
+         "pop",
+         0.8
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A Vó levanta a mão. Acena três vezes. E vira as costas para o mar.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "alto"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "vira",
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "faz": "anda",
+         "ate": 900
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bandeira_vermelha",
+         "x": 1550,
+         "tam": 0.8
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela vem na sua direção. Devagar. Com o vento contra.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1400,
+         "cara": "esforco",
+         "olha": "esquerda",
+         "faz": "anda",
+         "ate": 1150
+        },
+        {
+         "quem": "juca",
+         "x": 500,
+         "cara": "decidido",
+         "olha": "direita",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "efeitos": [
+        "linhas",
+        "chuva"
+       ],
+       "noite": true
+      },
+      {
+       "na": "vento",
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "esquerda",
+         "faz": "anda",
+         "ate": 860
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Aí vem a maior rajada da noite. A fita corre na sua mão. Queima.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "segura",
+         "faz": "treme",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "treme": true,
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ],
+        [
+         "raspa",
+         0.4
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "Queima",
+       "fundo": "praia",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "cima",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "selo": {
+        "texto": "AI!",
+        "onde": "direita",
+        "cor": "#ff5d4f"
+       },
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você é arrastado pela areia. Podia soltar. Oito anos dizem que não.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1100,
+         "cara": "esforco",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 800,
+         "mao": "balao_vermelho"
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "areia",
+         0
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "Oito",
+       "fundo": "praia",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "selo": {
+        "texto": "NÃO SOLTA",
+        "onde": "baixo",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Segura, Juca! Eu estou aqui!",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 700,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "abraca"
+        },
+        {
+         "quem": "juca",
+         "x": 950,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "junto": true,
+       "em": "caio",
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Caio agarra a sua cintura. Os pés dele afundam na areia.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 750,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "empurra"
+        },
+        {
+         "quem": "juca",
+         "x": 1000,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "junto": true,
+       "treme": true,
+       "sons": [
+        [
+         "areia",
+         0
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "afundam",
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "baixo",
+         "pose": "empurra"
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E a Vó encontra a fita. Segue a fita com as mãos, nó por nó, até a sua mão.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 800,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "toca"
+        },
+        {
+         "quem": "juca",
+         "x": 1250,
+         "cara": "esforco",
+         "olha": "esquerda",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "nó",
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 650,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "segura",
+         "faz": "anda",
+         "ate": 800
+        },
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "pose": "segura",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "em": "vo",
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Achei.",
+     "pausa": 0.8,
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1050,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "toca"
+        }
+       ],
+       "junto": true,
+       "em": "vo",
+       "move": "mergulho",
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Meia-noite. Os fogos estouram. E ninguém ali está olhando para o céu.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "fogos",
+         "x": 500,
+         "y": 300,
+         "faz": "surge"
+        },
+        {
+         "tipo": "fogos",
+         "x": 1000,
+         "y": 220,
+         "faz": "surge",
+         "atraso": 0.3
+        },
+        {
+         "tipo": "fogos",
+         "x": 1450,
+         "y": 320,
+         "faz": "surge",
+         "atraso": 0.6
+        }
+       ],
+       "efeitos": [
+        "clarao",
+        "confete"
+       ],
+       "selo": {
+        "texto": "00:00",
+        "onde": "cima",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "explosao",
+         0
+        ],
+        [
+         "explosao",
+         0.4
+        ],
+        [
+         "explosao",
+         0.8
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "ninguém",
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 560,
+         "cara": "feliz",
+         "olha": "direita"
+        },
+        {
+         "quem": "juca",
+         "x": 1250,
+         "cara": "choro",
+         "olha": "esquerda",
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "vo",
+         "x": 900,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "toca"
+        }
+       ],
+       "junto": true,
+       "em": "vo",
+       "noite": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "O rosto",
+   "musica": "calma",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Vocês sentam na areia, longe da água. O vento cansa e vai embora.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "cansado",
+         "olha": "esquerda",
+         "faz": "chao",
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "vo",
+         "x": 800,
+         "cara": "cansado",
+         "olha": "direita",
+         "faz": "chao"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "vento",
+       "fundo": "praia",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "lua",
+         "x": 960,
+         "y": 250
+        },
+        {
+         "tipo": "bandeira_vermelha",
+         "x": 1500,
+         "tam": 0.7
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A Vó passa a mão no seu rosto. Devagar. Como quem lê.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1080,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "faz": "chao",
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "vo",
+         "x": 800,
+         "cara": "calmo",
+         "olha": "direita",
+         "pose": "toca",
+         "faz": "chao"
+        }
+       ],
+       "junto": true,
+       "noite": true
+      },
+      {
+       "na": "lê",
+       "fundo": "praia",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "toca",
+         "faz": "chao"
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Você ficou com o nariz do seu avô. Coitado.",
+     "pausa": 0.3,
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1050,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "toca",
+         "faz": "chao"
+        }
+       ],
+       "em": "vo",
+       "noite": true
+      },
+      {
+       "na": "Coitado",
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "faz": "chao",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0.1
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você ri. Ela ri. O Caio finge que tem areia no olho.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1100,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "faz": "chao",
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "vo",
+         "x": 750,
+         "cara": "gargalha",
+         "olha": "direita",
+         "faz": "chao"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "Caio",
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "choro",
+         "olha": "frente",
+         "pose": "toca"
+        }
+       ],
+       "selo": {
+        "texto": "AREIA...",
+        "onde": "direita",
+        "cor": "#ffffff"
+       },
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Vó. Agora quem não solta sou eu.",
+     "pausa": 0.4,
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1100,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "pose": "oferece",
+         "faz": "chao",
+         "mao": "balao_vermelho",
+         "vira": false
+        },
+        {
+         "quem": "vo",
+         "x": 780,
+         "cara": "surpreso",
+         "olha": "direita",
+         "faz": "chao"
+        }
+       ],
+       "em": "juca",
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E você dá o braço para ela. Ela não solta até em casa.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1080,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "faz": "anda",
+         "ate": 1260,
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "vo",
+         "x": 820,
+         "cara": "feliz",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 1000
+        }
+       ],
+       "junto": true,
+       "noite": true
+      },
+      {
+       "na": "casa",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "faz": "anda",
+         "ate": 1550,
+         "mao": "balao_vermelho"
+        },
+        {
+         "quem": "vo",
+         "x": 900,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "faz": "anda",
+         "ate": 1300
+        },
+        {
+         "quem": "bolacha",
+         "x": 600
+        }
+       ],
+       "junto": true,
+       "noite": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Segunda, cinco da manhã",
+   "musica": "feliz",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Dois dias depois, é segunda. Cinco da manhã. Um barulho na varanda acorda você. Psssss.",
+     "cenas": [
+      {
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "calmo",
+         "faz": "dorme"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "relogio",
+         "x": 1500,
+         "y": 280,
+         "valor": 30
+        }
+       ],
+       "faixa": "DOIS DIAS DEPOIS",
+       "noite": true
+      },
+      {
+       "na": "barulho",
+       "fundo": "quarto",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "desconfiado",
+         "olha": "direita"
+        }
+       ],
+       "selo": {
+        "texto": "PSSSSS",
+        "onde": "direita",
+        "cor": "#ffffff"
+       },
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você abre a janela. Tem um homem de pijama enchendo o seu balão com um cilindro de gás.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "surpreso",
+         "olha": "direita"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "homem",
+       "fundo": "varanda",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 900,
+         "cara": "cansado",
+         "olha": "direita",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cilindro",
+         "x": 1150
+        },
+        {
+         "tipo": "balao_grande",
+         "x": 1350,
+         "y": 330,
+         "tam": 0.7,
+         "faz": "cresce"
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "É o Professor Nilton.",
+     "pausa": 0.6,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "susto",
+         "olha": "esquerda"
+        }
+       ],
+       "move": "mergulho",
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Oito anos, Juca. Toda segunda. Antes da aula.",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1100,
+         "cara": "cansado",
+         "olha": "esquerda",
+         "pose": "cafe"
+        },
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "susto",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cilindro",
+         "x": 1400
+        }
+       ],
+       "em": "nilton",
+       "noite": true
+      },
+      {
+       "na": "segunda",
+       "fundo": "raios:bege",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "calendario",
+         "x": 960,
+         "titulo": "SEGUNDA",
+         "texto": "400"
+        }
+       ],
+       "selo": {
+        "texto": "400 SEGUNDAS",
+        "onde": "baixo",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "papel",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "O senhor? Mas o senhor odeia esse balão!",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "surpreso",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "cansado",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "juca",
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Odeio. Sua avó me paga em bolo de fubá.",
+     "pausa": 0.3,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1050,
+         "cara": "orgulhoso",
+         "olha": "esquerda",
+         "pose": "cintura"
+        }
+       ],
+       "em": "nilton",
+       "noite": true
+      },
+      {
+       "na": "bolo",
+       "fundo": "cozinha",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "pose": "oferece"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "panela",
+         "x": 1350
+        }
+       ],
+       "selo": {
+        "texto": "BOLO",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele fecha a válvula. Olha o relógio.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "baixo",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cilindro",
+         "x": 1250
+        }
+       ],
+       "sons": [
+        [
+         "clique",
+         0
+        ]
+       ],
+       "noite": true
+      },
+      {
+       "na": "relógio",
+       "fundo": "varanda",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "desconfiado",
+         "olha": "baixo"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "E você? Vai chegar atrasado de novo?",
+     "pausa": 0.2,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1100,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "nervoso",
+         "olha": "direita"
+        }
+       ],
+       "em": "nilton",
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Agora você sabe por que ele chega cansado na segunda. E por que ele nunca deixou ninguém estourar o seu balão.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "frente",
+         "pose": "cafe"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "estourar",
+       "fundo": "varanda",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 700,
+         "cara": "feliz",
+         "olha": "direita"
+        },
+        {
+         "quem": "juca",
+         "x": 1100,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "efeitos": [
+        "confete"
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E você? Se soubesse do segredo da Vó, você teria soltado o balão na final? Conta nos comentários.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 700,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "alto"
+        },
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ],
+        [
+         "pop",
+         0.3
+        ],
+        [
+         "pop",
+         0.6
+        ]
+       ]
+      },
+      {
+       "na": "Conta",
+       "fundo": "raios:vermelho",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "feliz",
+         "olha": "frente",
+         "mao": "balao_vermelho"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "coracao",
+         "x": 1450,
+         "y": 700,
+         "faz": "pula",
+         "tam": 0.6
+        }
+       ],
+       "selo": {
+        "texto": "E VOCÊ?",
+        "onde": "baixo",
+        "cor": "#ffe23d"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
