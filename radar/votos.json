@@ -1,19 +1,20 @@
 {
- "quando": "2026-12-21T06:11:57.205Z",
+ "quando": "2026-12-21T18:10:36.838Z",
  "lendas": {
   "episodio": 8,
-  "A": 0,
+  "A": 1,
   "B": 0,
   "opcaoA": "faz uma faxina na pensão inteira hoje à noite.",
   "opcaoB": "recebe o dono com bolo e uma boa conversa.",
   "youtube": {
-   "comentarios": 0
+   "comentarios": 1,
+   "A": 1
   },
   "instagram": {
-   "curtidas": 4,
+   "curtidas": 8,
    "comentarios": 0
   },
-  "vencedor": null,
+  "vencedor": "A",
   "historico": [
    {
     "episodio": 1,
@@ -81,11 +82,11 @@
    {
     "episodio": 8,
     "titulo": "O Saci e o Lobisomem consertaram o telhado sozinhos",
-    "A": 0,
+    "A": 1,
     "B": 0,
     "opcaoA": "faz uma faxina na pensão inteira hoje à noite.",
     "opcaoB": "recebe o dono com bolo e uma boa conversa.",
-    "vencedor": null
+    "vencedor": "A"
    }
   ],
   "comentarios_destaque": [],
@@ -97,8 +98,8 @@
     "primeira_fala": "Na minha cidade, todo mundo espirra quando falam mal.",
     "assistiu_pct": null,
     "quando": "2026-12-20",
-    "views_youtube": 2241,
-    "curtidas_youtube": 53,
+    "views_youtube": 2353,
+    "curtidas_youtube": 55,
     "curtidas_instagram": 69,
     "comentarios_instagram": 0
    },
@@ -121,7 +122,7 @@
     "primeira_fala": "Na minha cidade, promessa quebrada bate na sua porta.",
     "assistiu_pct": 39,
     "quando": "2026-12-18",
-    "views_youtube": 1149,
+    "views_youtube": 1158,
     "curtidas_youtube": 26,
     "curtidas_instagram": 86,
     "comentarios_instagram": 0
@@ -145,7 +146,7 @@
     "primeira_fala": "O Lobisomem virou babá, e o menino não queria dormir de jeito nenhum!",
     "assistiu_pct": 72,
     "quando": "2026-12-15",
-    "views_youtube": 1784,
+    "views_youtube": 1786,
     "curtidas_youtube": 30,
     "curtidas_instagram": 14,
     "comentarios_instagram": 0
@@ -213,7 +214,7 @@
     "primeira_fala": "Saci! Falta um minuto, e cadê a sua voz?!",
     "assistiu_pct": 76,
     "quando": "2026-12-17",
-    "views_youtube": 1065,
+    "views_youtube": 1073,
     "curtidas_youtube": 31,
     "curtidas_instagram": 5,
     "comentarios_instagram": 0
@@ -226,7 +227,7 @@
     "primeira_fala": "Cinco minutos pra foto de Natal, e ninguém está pronto!",
     "assistiu_pct": 57,
     "quando": "2026-12-18",
-    "views_youtube": 1427,
+    "views_youtube": 1437,
     "curtidas_youtube": 30
    },
    {
@@ -274,6 +275,18 @@
     "curtidas_youtube": 24
    },
    {
+    "titulo": "O Saci e o Lobisomem consertaram o telhado sozinhos",
+    "tipo": "novela",
+    "gancho": "numero",
+    "primeira_fala": "Quarenta telhas, um Saci, um Lobisomem e nenhuma escada!",
+    "assistiu_pct": null,
+    "quando": "2026-12-20",
+    "views_youtube": 933,
+    "curtidas_youtube": 12,
+    "curtidas_instagram": 8,
+    "comentarios_instagram": 0
+   },
+   {
     "titulo": "Quem trocou o açúcar por sal na pensão?",
     "tipo": "solta",
     "gancho": "grito",
@@ -281,7 +294,7 @@
     "primeira_fala": "Quem trocou o açúcar por sal?!",
     "assistiu_pct": null,
     "quando": "2026-12-20",
-    "views_youtube": 1124,
+    "views_youtube": 1139,
     "curtidas_youtube": 19
    },
    {
@@ -291,7 +304,7 @@
     "primeira_fala": "Dá pra juntar setenta reais antes do café da manhã?",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 201,
+    "views_youtube": 203,
     "curtidas_youtube": 1,
     "curtidas_instagram": 23,
     "comentarios_instagram": 0
@@ -304,7 +317,7 @@
     "primeira_fala": "Ninguém contou pra Dona Lurdes o que tem na caixa!",
     "assistiu_pct": 41,
     "quando": "2026-12-17",
-    "views_youtube": 1215,
+    "views_youtube": 1218,
     "curtidas_youtube": 19
    },
    {
@@ -320,16 +333,14 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "O Saci e o Lobisomem consertaram o telhado sozinhos",
-    "tipo": "novela",
-    "gancho": "numero",
-    "primeira_fala": "Quarenta telhas, um Saci, um Lobisomem e nenhuma escada!",
+    "titulo": "Toda simpatia funciona só pro vizinho",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Na minha cidade, toda simpatia funciona, mas só pro vizinho.",
     "assistiu_pct": null,
-    "quando": "2026-12-20",
-    "views_youtube": 495,
-    "curtidas_youtube": 6,
-    "curtidas_instagram": 4,
-    "comentarios_instagram": 0
+    "quando": "2026-12-21",
+    "views_youtube": 794,
+    "curtidas_youtube": 22
    },
    {
     "titulo": "O Lobisomem na entrevista de emprego",
@@ -352,6 +363,17 @@
     "curtidas_youtube": 1
    },
    {
+    "titulo": "Por que o Lobisomem corou no corredor",
+    "tipo": "solta",
+    "gancho": "segredo",
+    "inspirado": "7kWLaNJPIjU",
+    "primeira_fala": "Ninguém na pensão sabe por que o Lobisomem corou de novo!",
+    "assistiu_pct": null,
+    "quando": "2026-12-21",
+    "views_youtube": 3,
+    "curtidas_youtube": 0
+   },
+   {
     "titulo": "Seis xícaras e uma surpresa na pensão",
     "tipo": "solta",
     "gancho": "pergunta",
@@ -359,7 +381,7 @@
     "primeira_fala": "Quem pôs seis xícaras na mesa da pensão?",
     "assistiu_pct": 0,
     "quando": "2026-12-19",
-    "views_youtube": 1197,
+    "views_youtube": 1201,
     "curtidas_youtube": 21
    }
   ],
@@ -368,25 +390,25 @@
     "gancho": "grito",
     "videos": 2,
     "media_assistiu_pct": 79,
-    "media_views": 1178
+    "media_views": 1182
    },
    {
     "gancho": "numero",
     "videos": 1,
     "media_assistiu_pct": 57,
-    "media_views": 1427
+    "media_views": 1437
    },
    {
     "gancho": "segredo",
     "videos": 1,
     "media_assistiu_pct": 41,
-    "media_views": 1215
+    "media_views": 1218
    },
    {
     "gancho": "na_minha_cidade",
     "videos": 5,
     "media_assistiu_pct": 35,
-    "media_views": 1363
+    "media_views": 1365
    },
    {
     "gancho": "fim_primeiro",
@@ -398,24 +420,25 @@
     "gancho": "pergunta",
     "videos": 2,
     "media_assistiu_pct": 21,
-    "media_views": 1256
+    "media_views": 1258
    }
   ]
  },
  "nico": {
   "episodio": 8,
-  "A": 0,
+  "A": 2,
   "B": 0,
   "opcaoA": "faz uma fornada maior do pão novo.",
   "opcaoB": "vende o pão novo só por encomenda.",
   "youtube": {
-   "comentarios": 0
+   "comentarios": 3,
+   "A": 2
   },
   "instagram": {
-   "curtidas": 8,
+   "curtidas": 35,
    "comentarios": 0
   },
-  "vencedor": null,
+  "vencedor": "A",
   "historico": [
    {
     "episodio": 1,
@@ -483,14 +506,20 @@
    {
     "episodio": 8,
     "titulo": "O pão novo custou um real e vinte e rendeu lucro",
-    "A": 0,
+    "A": 2,
     "B": 0,
     "opcaoA": "faz uma fornada maior do pão novo.",
     "opcaoB": "vende o pão novo só por encomenda.",
-    "vencedor": null
+    "vencedor": "A"
    }
   ],
-  "comentarios_destaque": [],
+  "comentarios_destaque": [
+   {
+    "rede": "youtube",
+    "texto": "A pq a B arrisca a qualidade e integridade dos pães",
+    "curtidas": 0
+   }
+  ],
   "ultimos_videos": [
    {
     "titulo": "Todo preço grita quantos dias de trabalho custa",
@@ -511,7 +540,7 @@
     "primeira_fala": "O Téo vendeu vinte bolos em uma hora, e perdeu dinheiro!",
     "assistiu_pct": 73,
     "quando": "2026-12-14",
-    "views_youtube": 1009,
+    "views_youtube": 1010,
     "curtidas_youtube": 17,
     "curtidas_instagram": 89,
     "comentarios_instagram": 0
@@ -541,6 +570,18 @@
     "comentarios_instagram": 24
    },
    {
+    "titulo": "Toda assinatura esquecida vira um pato faminto",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Na minha cidade, toda assinatura esquecida vira um pato faminto.",
+    "assistiu_pct": null,
+    "quando": "2026-12-21",
+    "views_youtube": 546,
+    "curtidas_youtube": 22,
+    "curtidas_instagram": 99,
+    "comentarios_instagram": 0
+   },
+   {
     "titulo": "A chuva derrubou a festa de duzentos pães",
     "tipo": "novela",
     "gancho": "numero",
@@ -559,8 +600,8 @@
     "primeira_fala": "Na minha cidade, todo troco que ninguém conta cria asas.",
     "assistiu_pct": null,
     "quando": "2026-12-20",
-    "views_youtube": 945,
-    "curtidas_youtube": 19,
+    "views_youtube": 962,
+    "curtidas_youtube": 18,
     "curtidas_instagram": 80,
     "comentarios_instagram": 0
    },
@@ -631,7 +672,7 @@
     "primeira_fala": "Na minha cidade, toda compra por impulso gruda na mão.",
     "assistiu_pct": null,
     "quando": "2026-12-18",
-    "views_youtube": 1,
+    "views_youtube": 2,
     "curtidas_youtube": 1,
     "curtidas_instagram": 86,
     "comentarios_instagram": 0
@@ -643,10 +684,22 @@
     "primeira_fala": "Dá pra pagar dois mil reais em um só dia?",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 159,
-    "curtidas_youtube": 5,
+    "views_youtube": 165,
+    "curtidas_youtube": 6,
     "curtidas_instagram": 68,
     "comentarios_instagram": 3
+   },
+   {
+    "titulo": "O pão novo custou um real e vinte e rendeu lucro",
+    "tipo": "novela",
+    "gancho": "pergunta",
+    "primeira_fala": "Você gastaria suas últimas moedas num pão que ninguém provou?",
+    "assistiu_pct": null,
+    "quando": "2026-12-20",
+    "views_youtube": 761,
+    "curtidas_youtube": 30,
+    "curtidas_instagram": 35,
+    "comentarios_instagram": 0
    },
    {
     "titulo": "A vó gravou a receita com o dedo na câmera",
@@ -729,8 +782,18 @@
     "primeira_fala": "Por que o pão sobe quando o dólar sobe?",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 989,
+    "views_youtube": 1004,
     "curtidas_youtube": 21
+   },
+   {
+    "titulo": "Os envelopes secretos da Dona Cida",
+    "tipo": "solta",
+    "gancho": "segredo",
+    "primeira_fala": "Ninguém sabe o que tem nos envelopes da vó!",
+    "assistiu_pct": null,
+    "quando": "2026-12-19",
+    "views_youtube": 978,
+    "curtidas_youtube": 30
    },
    {
     "titulo": "Quatro reais por dia compraram o tênis",
@@ -743,16 +806,6 @@
     "curtidas_youtube": 20
    },
    {
-    "titulo": "Os envelopes secretos da Dona Cida",
-    "tipo": "solta",
-    "gancho": "segredo",
-    "primeira_fala": "Ninguém sabe o que tem nos envelopes da vó!",
-    "assistiu_pct": null,
-    "quando": "2026-12-19",
-    "views_youtube": 887,
-    "curtidas_youtube": 26
-   },
-   {
     "titulo": "O saco de farinha de vinte e cinco quilos",
     "tipo": "solta",
     "gancho": "pergunta",
@@ -763,16 +816,14 @@
     "curtidas_youtube": 14
    },
    {
-    "titulo": "O pão novo custou um real e vinte e rendeu lucro",
-    "tipo": "novela",
-    "gancho": "pergunta",
-    "primeira_fala": "Você gastaria suas últimas moedas num pão que ninguém provou?",
+    "titulo": "Dez parcelas pequenas somaram uma conta grande",
+    "tipo": "solta",
+    "gancho": "fim_primeiro",
+    "primeira_fala": "O Téo comprou a batedeira e ficou sem pão!",
     "assistiu_pct": null,
     "quando": "2026-12-20",
-    "views_youtube": 199,
-    "curtidas_youtube": 4,
-    "curtidas_instagram": 8,
-    "comentarios_instagram": 0
+    "views_youtube": 237,
+    "curtidas_youtube": 2
    },
    {
     "titulo": "Mil seiscentos e vinte e um reais e o fone de oitocentos",
@@ -782,18 +833,19 @@
     "primeira_fala": "Mil seiscentos e vinte e um reais! Acabou de cair!",
     "assistiu_pct": null,
     "quando": "2026-12-20",
-    "views_youtube": 162,
-    "curtidas_youtube": 6
+    "views_youtube": 207,
+    "curtidas_youtube": 7
    },
    {
-    "titulo": "Dez parcelas pequenas somaram uma conta grande",
+    "titulo": "Por que o pão subiu cinco centavos",
     "tipo": "solta",
-    "gancho": "fim_primeiro",
-    "primeira_fala": "O Téo comprou a batedeira e ficou sem pão!",
+    "gancho": "grito",
+    "inspirado": "_WYzPXo5kFA",
+    "primeira_fala": "Atenção, freguesia! Hoje o pão custa cinco centavos a mais!",
     "assistiu_pct": null,
-    "quando": "2026-12-20",
-    "views_youtube": 100,
-    "curtidas_youtube": 1
+    "quando": "2026-12-21",
+    "views_youtube": 81,
+    "curtidas_youtube": 5
    }
   ],
   "ganchos": [
@@ -839,7 +891,7 @@
    "comentarios": 0
   },
   "instagram": {
-   "curtidas": 5,
+   "curtidas": 7,
    "comentarios": 0
   },
   "vencedor": null,
@@ -890,7 +942,7 @@
     "primeira_fala": "O Léo fede tanto que até a flor murchou!",
     "assistiu_pct": 51,
     "quando": "2026-12-17",
-    "views_youtube": 1338,
+    "views_youtube": 1364,
     "curtidas_youtube": 45,
     "curtidas_instagram": 127,
     "comentarios_instagram": 29
@@ -914,7 +966,7 @@
     "primeira_fala": "O Léo saiu da barbearia com quatro pintinhos no colo!",
     "assistiu_pct": null,
     "quando": "2026-12-19",
-    "views_youtube": 994,
+    "views_youtube": 1018,
     "curtidas_youtube": 11,
     "curtidas_instagram": 67,
     "comentarios_instagram": 7
@@ -926,9 +978,9 @@
     "primeira_fala": "Quanto custa consertar um sorriso amarelo?",
     "assistiu_pct": null,
     "quando": "2026-12-20",
-    "views_youtube": 599,
-    "curtidas_youtube": 9,
-    "curtidas_instagram": 5,
+    "views_youtube": 872,
+    "curtidas_youtube": 12,
+    "curtidas_instagram": 7,
     "comentarios_instagram": 0
    }
   ],
@@ -943,7 +995,7 @@
     "gancho": "fedor",
     "videos": 1,
     "media_assistiu_pct": 51,
-    "media_views": 1338
+    "media_views": 1364
    }
   ],
   "cofre": {
@@ -957,8 +1009,8 @@
     "instagram": 17
    },
    "agora": {
-    "youtube": 704,
-    "instagram": 51
+    "youtube": 710,
+    "instagram": 53
    },
    "episodios": {
     "1": {
@@ -986,16 +1038,16 @@
      "ik": 7
     },
     "4": {
-     "yc": 9,
+     "yc": 12,
      "yk": 0,
-     "curtidas": 14,
+     "curtidas": 19,
      "comentarios": 0,
-     "ic": 5,
+     "ic": 7,
      "ik": 0
     }
    },
-   "seguidores_novos": 97,
-   "total": 615
+   "seguidores_novos": 105,
+   "total": 636
   }
  }
 }
