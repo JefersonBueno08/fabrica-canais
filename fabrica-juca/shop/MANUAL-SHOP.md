@@ -7,6 +7,7 @@ Roda **neste computador** (a postagem usa o TikTok Studio logado no navegador do
    - Barato (até uns R$ 70) e muito vendido.
    - **Nunca** suplemento, remédio, nem promessa de resultado no corpo ou na saúde.
    - Nada que não combine com um canal de desenho para todas as idades.
+   - **Produto novo.** Se sobrarem menos de 4 com `uso` `"próximo"` ou `"na fila"`, procure 5 novos: abra vídeos recentes e bem vistos de @achadinhostikkot e outros perfis de achadinhos, recarregue a página e leia o id em `#__UNIVERSAL_DATA_FOR_REHYDRATION__` → `webapp.video-detail.itemInfo.itemStruct.anchors[].extra` (tipo 33). Aplique as regras acima e confira preço, vendidos e nota na página do produto. Só o dono consegue pôr na vitrine (pelo app do celular): mande a ele no fim a lista com nome, preço e link de cada um, e anote-os na `vitrine` com `uso: "esperando o dono adicionar"`. Quando aparecerem na vitrine do Studio, mude para `"na fila"`.
 2. **Fotos.** Abra `https://shop.tiktok.com/br/pdp/<id>` e baixe só as fotos do próprio produto. A galeria mistura outros produtos da loja, então confira pela folha de contato. Salve como `fotos/f1.png`…
 3. **Roteiro: história primeiro, produto só no fim.** Copie `molde/` para `shop/<data>-<produto>/` e reescreva `CENAS` (audio.py) e `CENA` (pagina.html, uma cena por fala). 60 a 75 s, umas 15 falas. Em ordem:
    1. Pergunta: "O que acontece se você fizer X por tanto tempo?", com a tela dividida (começo e fim).
