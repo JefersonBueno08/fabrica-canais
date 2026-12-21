@@ -3,6 +3,19 @@
  "medido": "2026-12-20 17:30",
  "videos": [
   {
+   "quando": "2026-12-20 21:59",
+   "titulo": "Um ano com a mesma faca, sem afiar",
+   "produto": "Afiador de facas 3 fendas",
+   "produto_id": "1731264608452904624",
+   "preco": "R$ 11,63",
+   "link_produto": "https://shop.tiktok.com/br/pdp/1731264608452904624",
+   "link_video": "https://www.tiktok.com/@vaiquejuca/video/7721555539984911624",
+   "status": "publicado",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "quando": "2026-12-20 12:45",
    "titulo": "Nessa cidade, faca cega é proibida",
    "produto": "Afiador de facas 3 fendas",
@@ -22,7 +35,7 @@
    "id": "1731264608452904624",
    "preco": "R$ 11,63",
    "link": "https://shop.tiktok.com/br/pdp/1731264608452904624",
-   "uso": "vídeo de 20/12"
+   "uso": "2 vídeos em 20/12"
   },
   {
    "nome": "Hand grip 5 a 60 kg",
