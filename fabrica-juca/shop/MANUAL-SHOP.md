@@ -2,8 +2,6 @@
 
 Roda **neste computador** (a postagem usa o TikTok Studio logado no navegador do app; a nuvem não tem esse login).
 
-> **MODELO AGUARDANDO APROVAÇÃO DO DONO.** Enquanto esta linha existir, faça o vídeo e **salve rascunho, não publique** (`status: "segurado"`, motivo "aguardando aprovação do modelo").
-
 ## Passo a passo
 1. **Produto.** Abra o TikTok Studio → Carregar → Adicionar link → Produtos e leia a vitrine. Escolha o próximo de `radar/tiktok-shop.json` (`uso: "próximo"` ou `"na fila"`).
    - Barato (até uns R$ 70) e muito vendido.
