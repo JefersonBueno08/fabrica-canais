@@ -13,6 +13,7 @@ Roda **neste computador** (a postagem usa o TikTok Studio logado no navegador do
      3. Sem nenhum desses, repita um produto que já saiu, com **história, gancho e cenas novas** (outro problema que ele resolve). Prefira o de mais views, sem repetir nenhum dos 3 últimos.
    - Produto sem estoque ou inativo na vitrine: pule.
 2. **Fotos.** Abra `https://shop.tiktok.com/br/pdp/<id>` e baixe só as fotos do próprio produto. A galeria mistura outros produtos da loja, então confira pela folha de contato. Salve como `fotos/f1.png`…
+   - **Se a página pedir verificação de segurança (quebra-cabeça), não resolva e não pare.** Pegue a foto principal na janela "Adicionar link → Produtos" do Studio: na linha do id, copie o `src` do `img`, tire tudo depois do `?` e troque `300:300` por `1200:1200`. Baixe com curl (testado em 20/12/2026: vem em 1024 px). Uma foto boa basta: use em recortes e zooms diferentes, e só mostre o que aparece nela.
 3. **Roteiro: história primeiro, produto só no fim.** Copie `molde/` para `shop/<data>-<produto>/` e reescreva `CENAS` (audio.py) e `CENA` (pagina.html, uma cena por fala). 60 a 75 s, umas 15 falas. Em ordem:
    1. Pergunta: "O que acontece se você fizer X por tanto tempo?", com a tela dividida (começo e fim).
    2. Dia 1: tudo bem.
