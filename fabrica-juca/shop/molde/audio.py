@@ -1,4 +1,4 @@
-# Voz (edge, gratis) + trilha + efeitos. Sai audio.wav e tempos.json. Na fala, "|" separa os pedacos da legenda.
+# Voz (edge, gratis) + efeitos, sem musica (pedido do dono, 20/12/2026). Sai audio.wav e tempos.json. Na fala, "|" separa os pedacos da legenda.
 import asyncio, json, pathlib, sys
 import numpy as np
 REPO = pathlib.Path(__file__).resolve().parents[3]   # rode dentro de fabrica-juca/shop/<data>-<produto>/
@@ -39,17 +39,13 @@ async def main():
     D = t + 0.9; n = int(D * SR); voz = np.zeros(n)
     for c, x in zip(cenas, partes): a = int(c['ini'] * SR); voz[a:a + len(x)] += x
     ref = rms(voz); g = lambda db: ref * 10 ** (db / 20)
-    m = ler(REPO / 'sons/trilhas/funk-pop-animado.mp3'); m = np.tile(m, n // len(m) + 1)[:n]
-    fala = np.convolve((np.abs(voz) > .02 * np.abs(voz).max()).astype(float), np.ones(SR // 5) / (SR // 5), 'same') > .05
-    duck = np.convolve(np.where(fala, .7, 1.0), np.ones(SR // 10) / (SR // 10), 'same')
-    mus = m / rms(m) * g(-8) * duck; mus[-SR:] *= np.linspace(1, 0, SR)
     fx = np.zeros(n)
     for c, (_, es) in zip(cenas, CENAS):
         assert len(es) == len(c['p']), c['fala']
         for p, e in zip(c['p'], es):
             if not e: continue
             y = ler(FX / e)[:int(1.2 * SR)]; y = y / max(np.abs(y).max(), 1e-6) * g(-9) * 3; a = int(max(0, p['ini'] - .05) * SR); b = min(n, a + len(y)); fx[a:b] += y[:b - a]
-    y = voz + mus + fx; y = np.tanh(y / np.abs(y).max() * 1.4) * .9
+    y = voz + fx; y = np.tanh(y / np.abs(y).max() * 1.4) * .9
     sf.write(AQUI / 'audio.wav', y, SR); (AQUI / 'tempos.json').write_text(json.dumps({'D': D, 'cenas': cenas}, ensure_ascii=False), 'utf8')
-    print(f'{D:.1f}s; produto aparece aos {cenas[9]["ini"]:.0f}s; musica {20 * np.log10(rms(mus) / ref):.1f} dB vs voz'); print([round(c['ini'], 1) for c in cenas])
+    print(f'{D:.1f}s; produto aparece aos {cenas[9]["ini"]:.0f}s'); print([round(c['ini'], 1) for c in cenas])
 asyncio.run(main())
