@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21T06:14:44.035Z",
+ "gerado": "2026-12-21T06:16:59.057Z",
  "status": "atencao",
  "itens": [
   {
@@ -53,7 +53,7 @@
   {
    "nome": "Produção (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "0 na fila de produção, nenhum travado",
+   "detalhe": "3 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -71,13 +71,13 @@
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "0 na fila de produção, nenhum travado",
+   "detalhe": "4 na fila de produção, nenhum travado",
    "grave": false
   },
   {
    "nome": "Rotina diária de roteiros (Grana com Nico)",
    "ok": true,
-   "detalhe": "último roteiro de 2026-12-21",
+   "detalhe": "último roteiro de 2026-12-22",
    "grave": false
   },
   {
