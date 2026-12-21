@@ -1,0 +1,298 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "segredo",
+ "musica": "alegre",
+ "inspirado": "nP_mU42wOcE",
+ "titulo": "Tem um sócio escondido em cada pão da padaria",
+ "textos": {
+  "shorts_titulo": "Tem um sócio escondido em cada pão de R$ 1. Quem é? 🥖",
+  "descricao": "A Dona Cida abre a conta de um pãozinho de R$ 1: farinha, luz, ajudante, lucro e um sócio que ninguém vê. Os números são só um exemplo pra explicar a ideia.\nVocê sabia que tem imposto dentro do preço do pão?\nValores ilustrativos, não é recomendação de investimento.\n#dinheiro #educacaofinanceira #imposto",
+  "tags": [
+   "dinheiro",
+   "educação financeira",
+   "imposto",
+   "preço do pão",
+   "padaria",
+   "desenho animado",
+   "como funciona",
+   "economia"
+  ],
+  "tiktok": "Tem um sócio escondido em cada pão de R$ 1 🥖 Valores ilustrativos. #dinheiro #educacaofinanceira #imposto"
+ },
+ "cenas": [
+  {
+   "fala": "Tem um sócio escondido em cada pão da padaria.",
+   "destaque": [
+    "sócio",
+    "pão"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "carimbo": {
+    "texto": "SÓCIO?",
+    "cor": "amarelo",
+    "quando": "sócio"
+   },
+   "tranco": {
+    "quando": "sócio"
+   }
+  },
+  {
+   "fala": "Um real num pãozinho? A Cida quer me levar à falência!",
+   "quem": "cliente",
+   "destaque": [
+    "real",
+    "falência"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "bravo",
+     "lugar": "direita"
+    },
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": "esquerda"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "Calma, Beto. Vem ver pra onde vai cada centavo.",
+   "quem": "cida",
+   "destaque": [
+    "Calma",
+    "centavo"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro, farinha e queijo: trinta e cinco centavos.",
+   "quem": "cida",
+   "destaque": [
+    "farinha",
+    "trinta"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 0,35",
+    "cor": "amarelo",
+    "quando": "trinta"
+   }
+  },
+  {
+   "fala": "Depois, luz, gás e aluguel: mais vinte e cinco.",
+   "quem": "cida",
+   "destaque": [
+    "luz",
+    "vinte"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "grande": {
+    "texto": "+ R$ 0,25",
+    "cor": "amarelo",
+    "quando": "vinte"
+   }
+  },
+  {
+   "fala": "O ajudante leva dez. Até aqui, setenta centavos.",
+   "quem": "cida",
+   "destaque": [
+    "ajudante",
+    "setenta"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 0,70",
+    "cor": "verde",
+    "quando": "setenta"
+   }
+  },
+  {
+   "fala": "E aí entra o sócio escondido: o imposto. Quinze centavos.",
+   "quem": "cida",
+   "destaque": [
+    "imposto",
+    "Quinze"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "carimbo": {
+    "texto": "IMPOSTO",
+    "cor": "vermelho",
+    "quando": "imposto"
+   },
+   "tranco": {
+    "quando": "imposto"
+   }
+  },
+  {
+   "fala": "Imposto é sócio do pão? Eu nem sabia!",
+   "quem": "cliente",
+   "destaque": [
+    "Imposto",
+    "sabia"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "susto",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "Está dentro do preço de quase tudo, mesmo sem ninguém falar.",
+   "quem": "cida",
+   "destaque": [
+    "dentro",
+    "tudo"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Sobram quinze centavos de lucro. É o salário da padaria.",
+   "quem": "cida",
+   "destaque": [
+    "quinze",
+    "lucro"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Ingredientes",
+      "0,35"
+     ],
+     [
+      "Luz, gás, aluguel",
+      "0,25"
+     ],
+     [
+      "Ajudante",
+      "0,10"
+     ],
+     [
+      "Imposto",
+      "0,15"
+     ]
+    ],
+    "total": "LUCRO R$ 0,15"
+   }
+  },
+  {
+   "fala": "Os números são exemplo, mas a ideia é real.",
+   "quem": "teo",
+   "destaque": [
+    "exemplo",
+    "ideia"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Antes de reclamar do preço, olhe o que tem dentro dele.",
+   "quem": "cida",
+   "destaque": [
+    "preço",
+    "dentro"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto_direita",
+     "quando": "dentro"
+    }
+   ]
+  },
+  {
+   "fala": "E você, já conhecia o sócio escondido do seu pão?",
+   "destaque": [
+    "conhecia",
+    "sócio"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "sócio"
+    }
+   ]
+  }
+ ]
+}

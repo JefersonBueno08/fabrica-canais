@@ -1,0 +1,468 @@
+{
+ "serie": "leo",
+ "modelo": "cidade",
+ "episodio": 5,
+ "instagram": true,
+ "gancho": "numero",
+ "titulo": "O Novo Léo: dia 5",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "5/30"
+  ],
+  [
+   "COFRE",
+   "R$ 144",
+   "verde"
+  ],
+  [
+   "BAILE EM",
+   "26 dias"
+  ]
+ ],
+ "cofre": {
+  "total_contado": 594,
+  "entrou": 43.5,
+  "gastou": 90,
+  "sobrou": 54
+ },
+ "leo": {
+  "sujo": false,
+  "cabelo": "cortado",
+  "roupa": "trapo",
+  "mosca": false
+ },
+ "textos": {
+  "shorts_titulo": "Vocês juntaram R$ 43,50 e o Léo comprou perfume. Vieram abelhas 🐝",
+  "descricao": "O Léo gastou R$ 90 num perfume de jardim e a rua inteira foi atrás do cheiro. Mais uma flor pra Clara ou guardar pro baile? Comenta A ou B.\nO dinheiro do Léo é de mentirinha e só existe no desenho.\n#desenhoanimado #novelaanimada #historiasanimadas",
+  "tags": [
+   "desenho animado",
+   "novela animada",
+   "história animada",
+   "o novo léo",
+   "vocês decidem",
+   "comédia",
+   "perfume"
+  ],
+  "tiktok": "Perfume de R$ 90 e a rua cheia de abelhas 🐝 Comenta A ou B! #desenhoanimado #novelaanimada"
+ },
+ "votacao": {
+  "quem": "leo",
+  "A": {
+   "fala": "compra uma flor nova pra Clara.",
+   "carta": [
+    "Flor pra",
+    "a Clara"
+   ],
+   "icone": "coracao"
+  },
+  "B": {
+   "fala": "guarda o dinheiro pro baile.",
+   "carta": [
+    "Guardar",
+    "pro baile"
+   ],
+   "icone": "moeda"
+  }
+ },
+ "cenas": [
+  {
+   "fala": "Noventa reais num frasco: o Léo vai cheirar a flor!",
+   "destaque": [
+    "Noventa",
+    "flor"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "grande": {
+    "texto": "R$ 90",
+    "cor": "vermelho",
+    "quando": "Noventa"
+   }
+  },
+  {
+   "fala": "Vocês juntaram quarenta e três reais e meio!",
+   "destaque": [
+    "Vocês",
+    "meio"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio",
+    "quando": "juntaram"
+   },
+   "grande": {
+    "texto": "R$ 43,50",
+    "cor": "verde",
+    "quando": "meio"
+   }
+  },
+  {
+   "fala": "Moça, quero o perfume mais bonito da loja!",
+   "quem": "leo",
+   "destaque": [
+    "perfume",
+    "bonito"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Noventa reais. Mas um borrifo já basta, rapaz.",
+   "quem": "freguesa",
+   "destaque": [
+    "Noventa",
+    "borrifo"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "perfume",
+     "lugar": "alto_direita",
+     "quando": "borrifo"
+    }
+   ],
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 54",
+     "cor": "amarelo",
+     "quando": "Noventa"
+    }
+   }
+  },
+  {
+   "fala": "Paguei caro! Vou usar o frasco todo!",
+   "quem": "leo",
+   "destaque": [
+    "caro",
+    "todo"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "todo"
+   }
+  },
+  {
+   "fala": "Pshh, pshh, pshh! A rua cheirou a jardim inteiro.",
+   "destaque": [
+    "rua",
+    "jardim"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "tudo"
+   },
+   "objetos": [
+    {
+     "tipo": "flor",
+     "lugar": "alto_direita",
+     "quando": "jardim"
+    }
+   ]
+  },
+  {
+   "fala": "Moço, tem abelhas na sua cabeça!",
+   "quem": "menina",
+   "destaque": [
+    "abelhas",
+    "cabeça"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "susto",
+     "lugar": [
+      780,
+      0.58
+     ]
+    },
+    {
+     "quem": "leo",
+     "pose": "nervoso",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "para": [
+     540,
+     960,
+     1.25
+    ]
+   },
+   "onda": {
+    "texto": "BZZZ!",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "abelhas"
+   }
+  },
+  {
+   "fala": "Eu queria cheirar bem, não virar colmeia!",
+   "quem": "leo",
+   "destaque": [
+    "cheirar",
+    "colmeia"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "colmeia"
+   }
+  },
+  {
+   "fala": "Quanto mais corria, mais abelhas vinham atrás.",
+   "destaque": [
+    "corria",
+    "abelhas"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": [
+      400,
+      0.58
+     ],
+     "anda": 110
+    }
+   ],
+   "camera": {
+    "de": [
+     330,
+     1060,
+     1.35
+    ],
+    "para": [
+     660,
+     1060,
+     1.35
+    ]
+   }
+  },
+  {
+   "fala": "Que cheiro é esse? Parece o meu canteiro!",
+   "quem": "clara",
+   "destaque": [
+    "cheiro",
+    "canteiro"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": [
+      780,
+      0.58
+     ]
+    },
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "para": [
+     540,
+     960,
+     1.25
+    ]
+   }
+  },
+  {
+   "fala": "É perfume! Quer dizer... é a lavanda me seguindo!",
+   "quem": "leo",
+   "destaque": [
+    "perfume",
+    "lavanda"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Avisa a lavanda que as abelhas me devem uma visita.",
+   "quem": "clara",
+   "destaque": [
+    "lavanda",
+    "visita"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Gastou noventa. Sobraram cinquenta e quatro no cofre.",
+   "destaque": [
+    "noventa",
+    "cinquenta"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 54",
+     "cor": "amarelo",
+     "quando": "Sobraram"
+    }
+   }
+  },
+  {
+   "fala": "Curtida vale um real, comentário meio, seguidor dois.",
+   "destaque": [
+    "Curtida",
+    "seguidor"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Mais uma flor pra Clara, ou guardar pro baile?",
+   "destaque": [
+    "flor",
+    "baile"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "baile"
+    }
+   ]
+  }
+ ]
+}

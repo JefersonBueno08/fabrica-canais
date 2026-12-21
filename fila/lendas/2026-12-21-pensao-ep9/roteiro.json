@@ -1,0 +1,271 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "instagram": true,
+ "final_de_temporada": true,
+ "titulo": "A pensão passou a noite limpando e o dono chegou de manhã",
+ "gancho": "grito",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "A pensão limpou tudo numa noite e o dono chegou às oito 🏠",
+  "descricao": "Último episódio da primeira temporada da Pensão da Dona Lurdes: uma noite de faxina, um Saci culpando o vento e um dono de prédio na porta. A pensão se salvou?\nAmanhã, ao meio-dia, começa uma história nova. Você vem?\n#desenhoanimado #folclorebrasileiro #saci",
+  "tags": [
+   "desenho animado",
+   "folclore brasileiro",
+   "saci",
+   "lobisomem",
+   "iara",
+   "pensão",
+   "faxina",
+   "animação",
+   "humor"
+  ],
+  "tiktok": "A pensão limpou tudo numa noite e o dono chegou às oito 🏠 Amanhã, meio-dia, história nova! #desenhoanimado #folclorebrasileiro #saci"
+ },
+ "cenas": [
+  {
+   "fala": "Saci! Por que tem vassoura voando na sala?!",
+   "quem": "lurdes",
+   "destaque": [
+    "Saci",
+    "vassoura"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "alto_direita",
+     "quando": "vassoura"
+    }
+   ],
+   "tranco": {
+    "quando": "vassoura"
+   }
+  },
+  {
+   "fala": "Foi o vento, dona! Ele ajuda na faxina de graça!",
+   "quem": "saci",
+   "destaque": [
+    "vento",
+    "faxina"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Era a última noite. De manhã, o dono do prédio chegava.",
+   "destaque": [
+    "última",
+    "dono"
+   ],
+   "fundo": "escritorio_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "alto_direita",
+     "quando": "manhã"
+    }
+   ]
+  },
+  {
+   "fala": "Eu limpo o banheiro cantando. A espuma adora música!",
+   "quem": "iara",
+   "destaque": [
+    "banheiro",
+    "música"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "cantando"
+    }
+   ]
+  },
+  {
+   "fala": "Eu tiro o pó do teto. Que altura boa que eu tenho!",
+   "quem": "lobisomem",
+   "destaque": [
+    "pó",
+    "altura"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "De madrugada, a pensão brilhava mais que sino de igreja.",
+   "destaque": [
+    "madrugada",
+    "brilhava"
+   ],
+   "fundo": "raios:amarelo",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_esquerda",
+     "quando": "brilhava"
+    }
+   ]
+  },
+  {
+   "fala": "Bom dia. Vim ver a pensão que ninguém paga.",
+   "quem": "gerente",
+   "destaque": [
+    "pensão",
+    "paga"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "bravo",
+     "lugar": "direita"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ],
+   "tranco": {
+    "quando": "ninguém"
+   }
+  },
+  {
+   "fala": "Senhor, o telhado caía e o dinheiro faltava. Hoje, três pagam.",
+   "quem": "lurdes",
+   "destaque": [
+    "telhado",
+    "três"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "quando": "pagam"
+    }
+   ]
+  },
+  {
+   "fala": "Casa limpa, telhado novo e gente honesta. Renovo o contrato!",
+   "quem": "gerente",
+   "destaque": [
+    "limpa",
+    "Renovo"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "feliz"
+    }
+   ],
+   "carimbo": {
+    "texto": "RENOVADO",
+    "cor": "verde",
+    "quando": "Renovo"
+   }
+  },
+  {
+   "fala": "Viu, dona? Foi o vento que convenceu ele!",
+   "quem": "saci",
+   "destaque": [
+    "vento",
+    "convenceu"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "Foi o trabalho de vocês. E um pouquinho de vento, tá?",
+   "quem": "lurdes",
+   "destaque": [
+    "trabalho",
+    "vento"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto_direita",
+     "quando": "trabalho"
+    }
+   ]
+  },
+  {
+   "fala": "Amanhã, meio-dia: uma cidade onde toda sombra sai sozinha. Você vem?",
+   "quem": "saci",
+   "destaque": [
+    "Amanhã",
+    "sombra"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto_direita",
+     "quando": "sombra"
+    }
+   ]
+  }
+ ]
+}

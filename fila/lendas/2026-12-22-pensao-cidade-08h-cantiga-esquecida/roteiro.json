@@ -1,0 +1,1084 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, toda cantiga esquecida vira um bichinho de luz",
+ "musica": "calma",
+ "placar": [
+  [
+   "AZUL",
+   "?",
+   "azul"
+  ],
+  [
+   "VERDE",
+   "?",
+   "verde"
+  ],
+  [
+   "ROXA",
+   "?",
+   "roxo"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Nessa cidade, toda cantiga esquecida vira um bichinho de luz ✨",
+  "descricao": "Nessa cidade, toda cantiga que você esquece vira um bichinho de luz e te segue até a janela. E a Iara escondia mil deles no chuveiro.\nQual cantiga a sua janela esqueceu? Comenta aí!\n#nessacidade #lendasbrasileiras #folclorebrasileiro #desenhoanimado #historiaanimada",
+  "tags": [
+   "nessa cidade",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "desenho animado",
+   "história animada",
+   "lobisomem",
+   "iara",
+   "saci",
+   "cantiga"
+  ],
+  "tiktok": "Nessa cidade, toda cantiga esquecida vira um bichinho de luz ✨ Qual a sua? #nessacidade #folclorebrasileiro #desenhoanimado"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, toda cantiga esquecida vira um bichinho de luz.",
+   "quem": "lobisomem",
+   "destaque": [
+    "cantiga",
+    "luz"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade"
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      300,
+      0.5
+     ],
+     "mudo": true,
+     "cor": "#4a7fe0",
+     "sombra": "#2f5fb8",
+     "anda": -60
+    },
+    {
+     "tipo": "bicho",
+     "lugar": [
+      820,
+      0.5
+     ],
+     "mudo": true,
+     "cor": "#3fae6a",
+     "sombra": "#2a8a50",
+     "anda": 60
+    }
+   ]
+  },
+  {
+   "fala": "Ele nasce na hora que você esquece, e te segue pra casa.",
+   "quem": "lobisomem",
+   "destaque": [
+    "esquece",
+    "segue"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "confiante",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.4
+    ],
+    "para": [
+     760,
+     1060,
+     1.4
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      560,
+      0.45
+     ],
+     "mudo": true,
+     "cor": "#3fae6a",
+     "sombra": "#2a8a50",
+     "anda": -80
+    }
+   ]
+  },
+  {
+   "fala": "Azul é cantiga de ninar.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Azul",
+    "ninar"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "explica",
+     "lugar": [
+      760,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     260,
+     1060,
+     1.7
+    ],
+    "para": [
+     260,
+     1040,
+     1.5
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      260,
+      0.6
+     ],
+     "mudo": true,
+     "cor": "#4a7fe0",
+     "sombra": "#2f5fb8",
+     "humor": "dorme"
+    }
+   ],
+   "placar": {
+    "AZUL": {
+     "texto": "NINAR",
+     "cor": "azul",
+     "quando": "ninar"
+    }
+   }
+  },
+  {
+   "fala": "Verde é cantiga de roda.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Verde",
+    "roda"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     540,
+     1060,
+     1.7
+    ],
+    "para": [
+     540,
+     1040,
+     1.5
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "mudo": true,
+     "cor": "#3fae6a",
+     "sombra": "#2a8a50"
+    }
+   ],
+   "placar": {
+    "VERDE": {
+     "texto": "RODA",
+     "cor": "verde",
+     "quando": "roda"
+    }
+   }
+  },
+  {
+   "fala": "E roxa é cantiga de saudade.",
+   "quem": "lobisomem",
+   "destaque": [
+    "roxa",
+    "saudade"
+   ],
+   "fundo": "cidade_noite",
+   "camera": {
+    "de": [
+     820,
+     1060,
+     1.7
+    ],
+    "para": [
+     820,
+     1020,
+     1.3
+    ],
+    "quando": "saudade"
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      820,
+      0.6
+     ],
+     "mudo": true,
+     "cor": "#8a5ad8",
+     "sombra": "#6a3fb8",
+     "humor": "triste"
+    }
+   ],
+   "placar": {
+    "ROXA": {
+     "texto": "SAUDADE",
+     "cor": "roxo",
+     "quando": "saudade"
+    }
+   },
+   "tranco": {
+    "quando": "saudade"
+   }
+  },
+  {
+   "fala": "O Saci esqueceu a roda da festa junina e ganhou um verde.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Saci",
+    "verde"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      400,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     400,
+     1060,
+     1.4
+    ],
+    "para": [
+     640,
+     1030,
+     1.2
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      700,
+      0.45
+     ],
+     "mudo": true,
+     "cor": "#3fae6a",
+     "sombra": "#2a8a50",
+     "anda": -60
+    }
+   ]
+  },
+  {
+   "fala": "Foi o vento que levou a letra, bichinho!",
+   "quem": "saci",
+   "destaque": [
+    "vento",
+    "letra"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A Dona Lurdes esqueceu uma de ninar. O azul dormiu no ombro.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Lurdes",
+    "azul"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      740,
+      0.4
+     ],
+     "mudo": true,
+     "cor": "#4a7fe0",
+     "sombra": "#2f5fb8",
+     "humor": "dorme"
+    }
+   ]
+  },
+  {
+   "fala": "Eu esqueci o parabéns. Ganhei um verde de chapeuzinho.",
+   "quem": "lobisomem",
+   "destaque": [
+    "parabéns",
+    "verde"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "em": "lobisomem",
+     "lugar": [
+      10,
+      -590,
+      0.5
+     ],
+     "mudo": true,
+     "cor": "#3fae6a",
+     "sombra": "#2a8a50"
+    }
+   ]
+  },
+  {
+   "fala": "Mas bichinho de luz não deixa ninguém dormir em paz.",
+   "quem": "lobisomem",
+   "destaque": [
+    "luz",
+    "dormir"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "tudo"
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      260,
+      0.45
+     ],
+     "mudo": true,
+     "cor": "#4a7fe0",
+     "sombra": "#2f5fb8",
+     "anda": 40
+    },
+    {
+     "tipo": "bicho",
+     "lugar": [
+      840,
+      0.45
+     ],
+     "mudo": true,
+     "cor": "#3fae6a",
+     "sombra": "#2a8a50",
+     "anda": -40
+    }
+   ]
+  },
+  {
+   "fala": "Ele zumbe a cantiga errada até você cantar certinho.",
+   "quem": "lobisomem",
+   "destaque": [
+    "zumbe",
+    "errada"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "zumbe"
+   },
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "cantiga"
+    }
+   ]
+  },
+  {
+   "fala": "Só a Iara nunca teve um bichinho na janela. Nenhum.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Iara",
+    "Nenhum"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Mas, toda noite, o rio atrás da pensão brilha roxo.",
+   "quem": "lobisomem",
+   "destaque": [
+    "noite",
+    "roxo"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "tudo",
+    "quando": "brilha"
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      820,
+      0.5
+     ],
+     "mudo": true,
+     "cor": "#8a5ad8",
+     "sombra": "#6a3fb8",
+     "humor": "triste"
+    }
+   ]
+  },
+  {
+   "fala": "Segui a luz até a janela do banheiro da pensão.",
+   "quem": "lobisomem",
+   "destaque": [
+    "luz",
+    "janela"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": [
+      300,
+      0.6
+     ],
+     "anda": 110
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.3
+    ],
+    "para": [
+     700,
+     1040,
+     1.3
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      760,
+      0.4
+     ],
+     "mudo": true,
+     "cor": "#8a5ad8",
+     "sombra": "#6a3fb8",
+     "anda": -60
+    }
+   ]
+  },
+  {
+   "fala": "Lá dentro, uma montanha de bichinhos roxos esperando.",
+   "quem": "lobisomem",
+   "destaque": [
+    "montanha",
+    "roxos"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": [
+      260,
+      0.6
+     ]
+    }
+   ],
+   "pausa": 0.5,
+   "camera": {
+    "de": "rosto",
+    "para": "tudo",
+    "quando": "montanha"
+   },
+   "tranco": {
+    "quando": "montanha"
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      520,
+      0.7
+     ],
+     "mudo": true,
+     "cor": "#8a5ad8",
+     "sombra": "#6a3fb8",
+     "humor": "triste"
+    },
+    {
+     "tipo": "bicho",
+     "lugar": [
+      700,
+      0.55
+     ],
+     "mudo": true,
+     "cor": "#8a5ad8",
+     "sombra": "#6a3fb8"
+    },
+    {
+     "tipo": "bicho",
+     "lugar": [
+      860,
+      0.5
+     ],
+     "mudo": true,
+     "cor": "#8a5ad8",
+     "sombra": "#6a3fb8",
+     "humor": "triste"
+    },
+    {
+     "tipo": "bicho",
+     "lugar": [
+      620,
+      0.45
+     ],
+     "mudo": true,
+     "cor": "#8a5ad8",
+     "sombra": "#6a3fb8",
+     "atras": true
+    }
+   ]
+  },
+  {
+   "fala": "Eu escondi todos aqui. Não quero que ninguém saiba.",
+   "quem": "iara",
+   "destaque": [
+    "escondi",
+    "saiba"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "É a cantiga que a minha mãe, do rio, cantava pra mim.",
+   "quem": "iara",
+   "destaque": [
+    "mãe",
+    "rio"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      820,
+      0.4
+     ],
+     "mudo": true,
+     "cor": "#8a5ad8",
+     "sombra": "#6a3fb8",
+     "humor": "triste"
+    }
+   ]
+  },
+  {
+   "fala": "Eu esqueci o final. Todo dia eu tento, e a voz falha.",
+   "quem": "iara",
+   "destaque": [
+    "final",
+    "falha"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu não sei a letra, mas sei uivar o tom.",
+   "quem": "lobisomem",
+   "destaque": [
+    "letra",
+    "uivar"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "uiva",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto_direita",
+     "quando": "uivar"
+    }
+   ]
+  },
+  {
+   "fala": "A Iara respirou fundo. Eu uivei baixinho pra ela seguir.",
+   "quem": "lobisomem",
+   "destaque": [
+    "respirou",
+    "baixinho"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta",
+     "lugar": [
+      300,
+      0.6
+     ]
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "uiva",
+     "lugar": [
+      800,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "para": [
+     540,
+     960,
+     1.25
+    ]
+   }
+  },
+  {
+   "fala": "Dorme, meu rio, que a lua já vem te buscar.",
+   "quem": "iara",
+   "destaque": [
+    "rio",
+    "lua"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "rio"
+    }
+   ]
+  },
+  {
+   "fala": "E se esqueceres o fim, é só cantar de novo.",
+   "quem": "iara",
+   "destaque": [
+    "fim",
+    "novo"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Cada bichinho roxo subiu, subiu, e virou estrela no céu.",
+   "quem": "lobisomem",
+   "destaque": [
+    "roxo",
+    "estrela"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     980,
+     0.86
+    ],
+    "quando": "subiu"
+   },
+   "tranco": {
+    "quando": "estrela"
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_esquerda",
+     "quando": "subiu"
+    },
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "estrela"
+    },
+    {
+     "tipo": "estrela",
+     "lugar": "alto",
+     "quando": "virou"
+    }
+   ]
+  },
+  {
+   "fala": "A rua toda abriu a janela pra ouvir. E cantou junto.",
+   "quem": "lobisomem",
+   "destaque": [
+    "rua",
+    "junto"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "canta",
+     "lugar": [
+      300,
+      0.55
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "canta",
+     "lugar": [
+      780,
+      0.55
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": [
+     540,
+     1040,
+     1.1
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      540,
+      0.4
+     ],
+     "mudo": true,
+     "cor": "#3fae6a",
+     "sombra": "#2a8a50",
+     "anda": 60
+    }
+   ]
+  },
+  {
+   "fala": "Até o Saci cantou. O vento, dessa vez, ficou quieto.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Saci",
+    "quieto"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "canta",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Cantiga esquecida só quer ser cantada de novo.",
+   "quem": "lobisomem",
+   "destaque": [
+    "esquecida",
+    "cantada"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E o meu verde de chapeuzinho? Cantei o parabéns, e ele sumiu.",
+   "quem": "lobisomem",
+   "destaque": [
+    "verde",
+    "parabéns"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "em": "lobisomem",
+     "lugar": [
+      10,
+      -590,
+      0.5
+     ],
+     "mudo": true,
+     "cor": "#3fae6a",
+     "sombra": "#2a8a50"
+    }
+   ]
+  },
+  {
+   "fala": "Nessa cidade, qual cantiga esquecida está na sua janela?",
+   "quem": "lobisomem",
+   "destaque": [
+    "cantiga",
+    "janela"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": "rosto",
+    "quando": "janela"
+   },
+   "placar": {
+    "AZUL": {
+     "texto": "?",
+     "quando": "cantiga"
+    },
+    "VERDE": {
+     "texto": "?",
+     "quando": "cantiga"
+    },
+    "ROXA": {
+     "texto": "?",
+     "quando": "cantiga"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      300,
+      0.55
+     ],
+     "mudo": true,
+     "cor": "#4a7fe0",
+     "sombra": "#2f5fb8"
+    },
+    {
+     "tipo": "bicho",
+     "lugar": [
+      820,
+      0.5
+     ],
+     "mudo": true,
+     "cor": "#8a5ad8",
+     "sombra": "#6a3fb8"
+    }
+   ]
+  }
+ ]
+}

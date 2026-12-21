@@ -1,0 +1,372 @@
+{
+ "serie": "padaria",
+ "episodio": 9,
+ "titulo": "O Téo recebeu metade antes de assar e o pão deu lucro",
+ "gancho": "fim_primeiro",
+ "musica": "animada",
+ "avulso": false,
+ "placar": [
+  [
+   "DIA",
+   "2/7"
+  ],
+  [
+   "NO CAIXA",
+   "R$ 36",
+   "amarelo"
+  ],
+  [
+   "DÍVIDA",
+   "R$ 654",
+   "amarelo"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "O Téo recebeu metade antes de assar e o pão deu lucro 🥖",
+  "descricao": "Padaria da Cida, dia 2 de 7: quarenta pães de encomenda, sinal pago antes e nenhum pão encalhado. Faltam R$ 110 pra parcela. Você pediria adiantado?\nComenta A ou B: o mais votado decide o próximo episódio! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "encomenda",
+   "sinal",
+   "lucro",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "O Téo recebeu metade antes de assar 🥖 Comenta A ou B! Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "votacao": {
+  "quem": "teo",
+  "A": {
+   "fala": "vende pão quentinho na feira do sábado.",
+   "carta": [
+    "Vender",
+    "na feira"
+   ],
+   "icone": "moeda"
+  },
+  "B": {
+   "fala": "aceita a encomenda grande do restaurante.",
+   "carta": [
+    "Encomenda",
+    "grande"
+   ],
+   "icone": "ideia"
+  }
+ },
+ "cenas": [
+  {
+   "fala": "O Téo recebeu metade do dinheiro antes de assar!",
+   "destaque": [
+    "metade",
+    "antes"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 60",
+    "cor": "verde",
+    "quando": "metade"
+   }
+  },
+  {
+   "fala": "Um dia antes, o caixa tinha só trinta e seis reais.",
+   "destaque": [
+    "caixa",
+    "trinta"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "quando": "trinta"
+    }
+   ]
+  },
+  {
+   "fala": "Quarenta pães pro sábado? Não tenho dinheiro pra tudo!",
+   "quem": "teo",
+   "destaque": [
+    "Quarenta",
+    "dinheiro"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "Peça metade adiantado. Se o cliente some, você não perde.",
+   "quem": "cida",
+   "destaque": [
+    "metade",
+    "adiantado"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Pago sessenta agora e o resto na entrega. Fechado?",
+   "quem": "cliente",
+   "destaque": [
+    "sessenta",
+    "entrega"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ],
+   "balcao": true,
+   "tranco": {
+    "quando": "Fechado"
+   }
+  },
+  {
+   "fala": "Com o sinal, o caixa foi de trinta e seis pra noventa e seis.",
+   "destaque": [
+    "sinal",
+    "noventa"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Caixa",
+      "36"
+     ],
+     [
+      "Sinal",
+      "+ 60"
+     ]
+    ],
+    "total": "CAIXA R$ 96"
+   },
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 96",
+     "cor": "verde",
+     "quando": "sinal"
+    }
+   }
+  },
+  {
+   "fala": "Ingredientes pra quarenta pães: quarenta e oito reais.",
+   "quem": "teo",
+   "destaque": [
+    "Ingredientes",
+    "quarenta"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Caixa",
+      "96"
+     ],
+     [
+      "Ingredientes",
+      "- 48"
+     ]
+    ],
+    "total": "CAIXA R$ 48"
+   },
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 48",
+     "cor": "amarelo",
+     "quando": "Ingredientes"
+    }
+   }
+  },
+  {
+   "fala": "Na sexta, os quarenta pães saíram quentinhos e dourados.",
+   "destaque": [
+    "quentinhos",
+    "dourados"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto_direita",
+     "quando": "dourados"
+    }
+   ]
+  },
+  {
+   "fala": "Entregue! Aqui estão os outros sessenta reais.",
+   "quem": "cliente",
+   "destaque": [
+    "Entregue",
+    "sessenta"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ],
+   "balcao": true,
+   "conta": {
+    "linhas": [
+     [
+      "Tinha",
+      "48"
+     ],
+     [
+      "Resto",
+      "+ 60"
+     ]
+    ],
+    "total": "CAIXA R$ 108"
+   },
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 108",
+     "cor": "verde",
+     "quando": "sessenta"
+    }
+   }
+  },
+  {
+   "fala": "Cento e vinte de venda, menos quarenta e oito: lucro de setenta e dois.",
+   "quem": "cida",
+   "destaque": [
+    "venda",
+    "lucro"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Vendeu",
+      "+ 120"
+     ],
+     [
+      "Custou",
+      "- 48"
+     ]
+    ],
+    "total": "LUCRO R$ 72"
+   }
+  },
+  {
+   "fala": "Com encomenda, o pão já nasce vendido, Téo.",
+   "quem": "cida",
+   "destaque": [
+    "encomenda",
+    "vendido"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Faltam cento e dez pra parcela de duzentos e dezoito.",
+   "destaque": [
+    "Faltam",
+    "parcela"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "lugar": "alto_direita",
+     "quando": "parcela"
+    }
+   ]
+  },
+  {
+   "fala": "E foi assim que o Téo recebeu metade antes de assar.",
+   "destaque": [
+    "assim",
+    "metade"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ]
+  }
+ ]
+}

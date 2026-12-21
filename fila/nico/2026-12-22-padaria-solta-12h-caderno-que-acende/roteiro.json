@@ -1,0 +1,603 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Só enxerga no escuro quem anota os gastos",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, só enxerga no escuro quem anota os gastos 📒",
+  "descricao": "Na minha cidade, toda noite os postes se apagam, e só quem anota os gastos enxerga. A vó do Téo escondia um segredo no balcão.\nE você, anotou o que gastou hoje?\nValores ilustrativos, não é recomendação de investimento.\n#naminhacidade #historiasanimadas #desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "dinheiro",
+   "anotar gastos",
+   "educação financeira",
+   "controle de gastos",
+   "plot twist"
+  ],
+  "tiktok": "Na minha cidade, só enxerga no escuro quem anota os gastos 📒 E você? #naminhacidade #desenhoanimado #dinheiro"
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, só enxerga no escuro quem anota gastos.",
+   "quem": "teo",
+   "destaque": [
+    "escuro",
+    "anota"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "lanterna": {
+    "de": [
+     540,
+     800
+    ],
+    "para": [
+     540,
+     900
+    ],
+    "acende": "anota"
+   }
+  },
+  {
+   "fala": "Toda noite, às nove, os postes da rua se apagam.",
+   "quem": "teo",
+   "destaque": [
+    "nove",
+    "postes"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "normal",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "postes"
+   }
+  },
+  {
+   "fala": "O Beto saiu sem caderno e bateu num poste.",
+   "quem": "teo",
+   "destaque": [
+    "Beto",
+    "poste"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "bateu"
+   }
+  },
+  {
+   "fala": "Ele pediu desculpa pro poste. Duas vezes.",
+   "quem": "teo",
+   "destaque": [
+    "desculpa",
+    "Duas"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A freguesa, que anota tudo, passou com uma luzinha na bolsa.",
+   "quem": "teo",
+   "destaque": [
+    "freguesa",
+    "luzinha"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "anda": 110
+    }
+   ],
+   "camera": {
+    "de": [
+     330,
+     1060,
+     1.35
+    ],
+    "para": [
+     660,
+     1060,
+     1.35
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "ideia",
+     "lugar": "alto_direita",
+     "quando": "luzinha"
+    }
+   ]
+  },
+  {
+   "fala": "E o gerente, que não anota nada, caiu no chafariz.",
+   "quem": "teo",
+   "destaque": [
+    "gerente",
+    "chafariz"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "susto",
+     "lugar": [
+      620,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     400,
+     1010,
+     1.3
+    ],
+    "para": [
+     760,
+     1010,
+     1.3
+    ],
+    "quando": "chafariz"
+   },
+   "tranco": {
+    "quando": "caiu"
+   }
+  },
+  {
+   "fala": "Só a minha vó nunca tropeçou. Nenhuma noite.",
+   "quem": "teo",
+   "destaque": [
+    "vó",
+    "Nenhuma"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Mas, toda noite, ela sai sozinha antes das nove.",
+   "quem": "teo",
+   "destaque": [
+    "noite",
+    "sozinha"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": [
+      300,
+      0.6
+     ],
+     "anda": 110
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.3
+    ],
+    "para": [
+     700,
+     1040,
+     1.3
+    ]
+   }
+  },
+  {
+   "fala": "Eu a segui no escuro. Bati em três latas e um gato.",
+   "quem": "teo",
+   "destaque": [
+    "escuro",
+    "gato"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "gato"
+   },
+   "lanterna": {
+    "de": [
+     540,
+     900
+    ],
+    "para": [
+     540,
+     980
+    ]
+   }
+  },
+  {
+   "fala": "A vó entrou na padaria e acendeu a luz do balcão.",
+   "quem": "teo",
+   "destaque": [
+    "padaria",
+    "balcão"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Sobre o balcão, um caderno velho brilhava amarelo.",
+   "quem": "teo",
+   "destaque": [
+    "caderno",
+    "amarelo"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ],
+   "pausa": 0.5,
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "caixa",
+     "lugar": "centro",
+     "quando": "caderno"
+    },
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "amarelo"
+    }
+   ],
+   "tranco": {
+    "quando": "brilhava"
+   }
+  },
+  {
+   "fala": "A luz da rua nunca foi dos postes. Era o caderno da vó.",
+   "quem": "teo",
+   "destaque": [
+    "postes",
+    "caderno"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Quem sabe pra onde o dinheiro vai nunca anda no escuro.",
+   "quem": "cida",
+   "destaque": [
+    "dinheiro",
+    "escuro"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Eu abri o meu caderno e escrevi o primeiro gasto.",
+   "quem": "teo",
+   "destaque": [
+    "caderno",
+    "gasto"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto",
+   "conta": {
+    "linhas": [
+     [
+      "Pão de goiabada",
+      "- 1,20"
+     ]
+    ],
+    "total": "ANOTADO"
+   }
+  },
+  {
+   "fala": "A página acendeu uma luzinha azul do tamanho de um dedo.",
+   "quem": "teo",
+   "destaque": [
+    "luzinha",
+    "azul"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "azul"
+    }
+   ]
+  },
+  {
+   "fala": "Na outra noite, a rua inteira trouxe os cadernos.",
+   "quem": "teo",
+   "destaque": [
+    "rua",
+    "cadernos"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": [
+      300,
+      0.55
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      780,
+      0.55
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": [
+     540,
+     1040,
+     1.1
+    ]
+   }
+  },
+  {
+   "fala": "Anotei até a bala que comi! Olha como brilha!",
+   "quem": "cliente",
+   "destaque": [
+    "bala",
+    "brilha"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "brilha"
+    }
+   ]
+  },
+  {
+   "fala": "Anotei o cartão molhado. Brilhou pouquinho.",
+   "quem": "gerente",
+   "destaque": [
+    "cartão",
+    "pouquinho"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A rua inteira acendeu, caderno por caderno.",
+   "quem": "teo",
+   "destaque": [
+    "inteira",
+    "caderno"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.8
+    ],
+    "quando": "inteira"
+   },
+   "lanterna": {
+    "de": [
+     540,
+     900
+    ],
+    "para": [
+     540,
+     1000
+    ],
+    "acende": "inteira"
+   },
+   "tranco": {
+    "quando": "acendeu"
+   }
+  },
+  {
+   "fala": "Agora ninguém tropeça. Nem o Beto. Nem o poste.",
+   "quem": "teo",
+   "destaque": [
+    "tropeça",
+    "poste"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E você, anotou o que gastou hoje, ou vai tropeçar de novo?",
+   "quem": "teo",
+   "destaque": [
+    "anotou",
+    "tropeçar"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": "rosto",
+    "quando": "anotou"
+   },
+   "lanterna": {
+    "de": [
+     540,
+     800
+    ],
+    "para": [
+     540,
+     900
+    ],
+    "acende": "tropeçar"
+   }
+  }
+ ]
+}

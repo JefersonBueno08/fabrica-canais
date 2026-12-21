@@ -1,0 +1,265 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "grito",
+ "musica": "animada",
+ "titulo": "O Téo mandou R$ 200 em vez de R$ 20 no Pix",
+ "textos": {
+  "shorts_titulo": "O Téo mandou R$ 200 em vez de R$ 20 no Pix. E agora? 😱",
+  "descricao": "Um zero a mais no Pix quase custou R$ 180 pra padaria. A Dona Cida ensina o hábito de três segundos que evita o susto.\nVocê lê o valor antes de apertar confirmar?\nValores ilustrativos, não é recomendação de investimento.\n#dinheiro #educacaofinanceira #pix",
+  "tags": [
+   "dinheiro",
+   "pix",
+   "educação financeira",
+   "erro no pix",
+   "padaria",
+   "desenho animado",
+   "conferir valor",
+   "hábito"
+  ],
+  "tiktok": "Mandei R$ 200 em vez de R$ 20 no Pix 😱 Valores ilustrativos. #dinheiro #educacaofinanceira #pix"
+ },
+ "cenas": [
+  {
+   "fala": "Vó! Eu mandei duzentos em vez de vinte!",
+   "quem": "teo",
+   "destaque": [
+    "duzentos",
+    "vinte"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 200",
+    "cor": "vermelho",
+    "quando": "duzentos"
+   },
+   "tranco": {
+    "quando": "duzentos"
+   }
+  },
+  {
+   "fala": "Era só a conta da farinha: vinte reais. E um zero a mais.",
+   "destaque": [
+    "farinha",
+    "zero"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita",
+     "quando": "zero"
+    }
+   ]
+  },
+  {
+   "fala": "Respira, Téo. Pra quem o dinheiro foi?",
+   "quem": "cida",
+   "destaque": [
+    "Respira",
+    "dinheiro"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Pro Seu Zé, o moleiro. Já foi, vó! Já foi!",
+   "quem": "teo",
+   "destaque": [
+    "Zé",
+    "foi"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Então liga pra ele agora e conta a verdade.",
+   "quem": "cida",
+   "destaque": [
+    "liga",
+    "verdade"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita",
+     "quando": "liga"
+    }
+   ]
+  },
+  {
+   "fala": "Seu Zé? Eu errei o Pix. Mandei cento e oitenta a mais!",
+   "quem": "teo",
+   "destaque": [
+    "errei",
+    "oitenta"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha"
+    }
+   ]
+  },
+  {
+   "fala": "Calma, rapaz. Vi aqui. Já devolvo os cento e oitenta.",
+   "quem": "chefe",
+   "destaque": [
+    "Calma",
+    "devolvo"
+   ],
+   "fundo": "rua",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Nem todo mundo devolve. O Seu Zé é gente boa.",
+   "quem": "cida",
+   "destaque": [
+    "devolve",
+    "boa"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "alto_direita",
+     "quando": "devolve"
+    }
+   ]
+  },
+  {
+   "fala": "Duas olhadas: três segundos. Um zero errado: cento e oitenta.",
+   "quem": "cida",
+   "destaque": [
+    "olhadas",
+    "zero"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Olhar de novo",
+      "3 segundos"
+     ],
+     [
+      "Um zero a mais",
+      "- 180"
+     ]
+    ],
+    "total": "CONFERIR COMPENSA"
+   }
+  },
+  {
+   "fala": "Agora eu leio o valor em voz alta antes de confirmar.",
+   "quem": "teo",
+   "destaque": [
+    "valor",
+    "confirmar"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita",
+     "quando": "valor"
+    }
+   ]
+  },
+  {
+   "fala": "Os cento e oitenta voltaram, e a lição ficou.",
+   "destaque": [
+    "voltaram",
+    "lição"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "quando": "voltaram"
+    }
+   ]
+  },
+  {
+   "fala": "Vinte ou duzentos? Você leu o valor antes de apertar?",
+   "quem": "teo",
+   "destaque": [
+    "Vinte",
+    "apertar"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "apertar"
+    }
+   ]
+  }
+ ]
+}
