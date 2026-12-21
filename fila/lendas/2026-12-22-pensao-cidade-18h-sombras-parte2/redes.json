@@ -1,14 +1,14 @@
 {
  "instagram": {
   "status": "ERRO",
-  "tentativas": 1,
+  "tentativas": 2,
   "erro": "vídeo não está no link público: HTTP 404",
-  "quando": "2026-12-21T05:43:09.618Z"
+  "quando": "2026-12-21T06:45:05.512Z"
  },
  "tiktok": {
   "status": "ERRO",
-  "tentativas": 1,
+  "tentativas": 2,
   "erro": "vídeo não está no link público: HTTP 404",
-  "quando": "2026-12-21T05:43:09.660Z"
+  "quando": "2026-12-21T06:45:05.527Z"
  }
 }
