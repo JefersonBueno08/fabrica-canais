@@ -1,0 +1,824 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Dinheiro no colchão encolhe de noite",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, dinheiro no colchão encolhe de noite 💵",
+  "descricao": "Na minha cidade, a nota guardada no colchão encolhe um pouquinho toda noite. E a minha vó sabia o que fazer.\nValores ilustrativos, não é recomendação de investimento.\n#naminhacidade #historiasanimadas #desenhoanimado #dinheiro #plottwist",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "dinheiro",
+   "inflação",
+   "educação financeira",
+   "plot twist"
+  ],
+  "tiktok": "Na minha cidade, dinheiro no colchão encolhe de noite 💵 E a sua nota? #naminhacidade #desenhoanimado #dinheiro"
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, dinheiro no colchão encolhe de noite.",
+   "quem": "teo",
+   "destaque": [
+    "cidade",
+    "colchão"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade"
+   },
+   "objetos": [
+    {
+     "tipo": "nota",
+     "em": "teo",
+     "lugar": [
+      10,
+      -590,
+      0.5
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Você deita com uma nota, e acorda com uma menor.",
+   "quem": "teo",
+   "destaque": [
+    "deita",
+    "menor"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "explica",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "A Rosa guardou cem reais por um mês.",
+   "quem": "teo",
+   "destaque": [
+    "Rosa",
+    "cem"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      300,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.5
+    ],
+    "para": [
+     400,
+     1040,
+     1.2
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "nota",
+     "lugar": [
+      520,
+      0.6,
+      560
+     ],
+     "mudo": true,
+     "quando": "cem"
+    }
+   ]
+  },
+  {
+   "fala": "Hoje a nota dela cabe num dedal.",
+   "quem": "teo",
+   "destaque": [
+    "nota",
+    "dedal"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.3
+    ],
+    "para": [
+     560,
+     1060,
+     1.8
+    ],
+    "quando": "dedal"
+   },
+   "objetos": [
+    {
+     "tipo": "nota",
+     "lugar": [
+      560,
+      0.6,
+      560
+     ],
+     "mudo": true,
+     "cresce": [
+      0.7,
+      0.1
+     ],
+     "quando": "dedal"
+    }
+   ]
+  },
+  {
+   "fala": "O Beto guardou tanto que a nota virou confete.",
+   "quem": "teo",
+   "destaque": [
+    "Beto",
+    "confete"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      760,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     760,
+     1010,
+     1.5
+    ],
+    "para": [
+     860,
+     1060,
+     1.5
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "nota",
+     "lugar": [
+      900,
+      0.2,
+      560
+     ],
+     "mudo": true,
+     "quando": "confete"
+    },
+    {
+     "tipo": "nota",
+     "lugar": [
+      960,
+      0.2,
+      560
+     ],
+     "mudo": true,
+     "quando": "confete"
+    }
+   ]
+  },
+  {
+   "fala": "O gerente guarda há anos. Espirrou e perdeu tudo.",
+   "quem": "teo",
+   "destaque": [
+    "gerente",
+    "espirrou"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "susto",
+     "lugar": [
+      1230,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.8
+    ],
+    "para": [
+     1400,
+     1010,
+     1.0
+    ],
+    "quando": "espirrou"
+   },
+   "tranco": {
+    "quando": "espirrou"
+   },
+   "onda": {
+    "texto": "ATCHIM!",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "espirrou"
+   }
+  },
+  {
+   "fala": "Um dia, a nota de dez compra um pão. Depois, meio pão.",
+   "quem": "teo",
+   "destaque": [
+    "dez",
+    "meio"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ],
+   "balcao": true,
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Só a minha vó nunca teve nota pequena.",
+   "quem": "teo",
+   "destaque": [
+    "vó",
+    "nunca"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima",
+   "carimbo": {
+    "texto": "NOTA INTEIRA",
+    "cor": "verde",
+    "quando": "nunca"
+   }
+  },
+  {
+   "fala": "Mas, toda noite, ela sai com uma sacola.",
+   "quem": "teo",
+   "destaque": [
+    "noite",
+    "sacola"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto",
+    "quando": "sacola"
+   },
+   "onda": {
+    "texto": "TOC TOC!",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "sai",
+    "som": "ronco"
+   }
+  },
+  {
+   "fala": "Vó, aonde a senhora vai a essa hora?",
+   "quem": "teo",
+   "destaque": [
+    "aonde",
+    "hora"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Caminhar faz bem pro coração, meu filho.",
+   "quem": "cida",
+   "destaque": [
+    "Caminhar",
+    "coração"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "nervoso",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "Naquela noite, eu segui a vó.",
+   "quem": "teo",
+   "destaque": [
+    "noite",
+    "segui"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      300,
+      0.6
+     ],
+     "anda": 60
+    }
+   ],
+   "camera": {
+    "de": [
+     330,
+     1060,
+     1.4
+    ],
+    "para": [
+     760,
+     1060,
+     1.4
+    ]
+   },
+   "lanterna": {
+    "de": [
+     200,
+     900
+    ],
+    "para": [
+     560,
+     860
+    ],
+    "acende": "segui"
+   }
+  },
+  {
+   "fala": "Ela foi ao moinho do seu Nilo, que abre à meia-noite.",
+   "quem": "teo",
+   "destaque": [
+    "moinho",
+    "meia-noite"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante",
+     "lugar": [
+      1100,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1000,
+     1060,
+     1.3
+    ],
+    "para": [
+     1500,
+     1010,
+     1.1
+    ]
+   }
+  },
+  {
+   "fala": "E lá dentro, a vó trocava a nota por farinha.",
+   "quem": "teo",
+   "destaque": [
+    "trocava",
+    "farinha"
+   ],
+   "fundo": "deposito",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica",
+     "lugar": [
+      130,
+      0.42
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     820,
+     1.9
+    ],
+    "para": [
+     540,
+     900,
+     0.95
+    ],
+    "quando": "farinha"
+   },
+   "objetos": [
+    {
+     "tipo": "saco",
+     "lugar": [
+      540,
+      2.3
+     ],
+     "cresce": [
+      0.5,
+      2.3
+     ],
+     "quando": "farinha"
+    }
+   ],
+   "tranco": {
+    "quando": "farinha"
+   }
+  },
+  {
+   "fala": "Antes que ela encolha, eu faço o dinheiro virar pão.",
+   "quem": "cida",
+   "destaque": [
+    "encolha",
+    "virar"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Meu pai guardou vinte anos. A nota não pagava um pão.",
+   "quem": "cida",
+   "destaque": [
+    "pai",
+    "pão"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "lembranca": true,
+   "camera": "rosto"
+  },
+  {
+   "fala": "Vó, e se a gente avisar a rua inteira?",
+   "quem": "teo",
+   "destaque": [
+    "avisar",
+    "rua"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu bati em todas as portas, gritando o segredo.",
+   "quem": "teo",
+   "destaque": [
+    "portas",
+    "segredo"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta",
+     "lugar": [
+      400,
+      0.6
+     ],
+     "anda": 80
+    }
+   ],
+   "camera": {
+    "de": [
+     330,
+     1060,
+     1.35
+    ],
+    "para": [
+     720,
+     1060,
+     1.35
+    ]
+   }
+  },
+  {
+   "fala": "A rua saiu de casa, abraçada nos colchões.",
+   "quem": "teo",
+   "destaque": [
+    "rua",
+    "colchões"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "comemora",
+     "lugar": [
+      200,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": [
+      880,
+      0.52
+     ]
+    },
+    {
+     "quem": "teo",
+     "pose": "aponta",
+     "lugar": [
+      540,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1060,
+     1.3
+    ],
+    "para": [
+     540,
+     1010,
+     0.78
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "nota",
+     "lugar": [
+      300,
+      0.3,
+      560
+     ],
+     "mudo": true,
+     "cresce": [
+      0.2,
+      1.0
+     ],
+     "quando": "rua"
+    },
+    {
+     "tipo": "nota",
+     "lugar": [
+      780,
+      0.3,
+      560
+     ],
+     "mudo": true,
+     "cresce": [
+      0.2,
+      1.0
+     ],
+     "quando": "rua"
+    }
+   ]
+  },
+  {
+   "fala": "Cada nota que virava farinha voltava inteirinha.",
+   "quem": "teo",
+   "destaque": [
+    "farinha",
+    "inteirinha"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": [
+      400,
+      0.58
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      780,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.9
+    ],
+    "para": [
+     540,
+     1060,
+     1.3
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "nota",
+     "lugar": [
+      540,
+      0.5,
+      560
+     ],
+     "mudo": true,
+     "cresce": [
+      0.2,
+      1.3
+     ],
+     "quando": "voltava"
+    },
+    {
+     "tipo": "pao",
+     "lugar": "alto_direita",
+     "quando": "farinha"
+    }
+   ],
+   "som": {
+    "tipo": "plim",
+    "quando": "inteirinha"
+   }
+  },
+  {
+   "fala": "Dinheiro parado encolhe. Dinheiro com destino fica inteiro.",
+   "quem": "cida",
+   "destaque": [
+    "parado",
+    "inteiro"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Já o gerente continua guardando, e continua espirrando.",
+   "quem": "teo",
+   "destaque": [
+    "gerente",
+    "espirrando"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso",
+     "lugar": [
+      1120,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1230,
+     1000,
+     1.9
+    ],
+    "para": [
+     1420,
+     940,
+     0.82
+    ],
+    "quando": "continua"
+   },
+   "tranco": {
+    "quando": "espirrando"
+   }
+  },
+  {
+   "fala": "E a sua nota, de que tamanho acordou hoje?",
+   "quem": "teo",
+   "destaque": [
+    "nota",
+    "tamanho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.86
+    ],
+    "para": "rosto",
+    "quando": "nota"
+   },
+   "objetos": [
+    {
+     "tipo": "nota",
+     "em": "teo",
+     "lugar": [
+      10,
+      -590,
+      0.5
+     ],
+     "mudo": true
+    }
+   ]
+  }
+ ]
+}

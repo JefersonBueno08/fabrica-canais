@@ -1,0 +1,333 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "inspirado": "wWKlLYjU2h8",
+ "gancho": "pergunta",
+ "titulo": "Dois ônibus pra economizar dez centavos compensa?",
+ "musica": "animada",
+ "textos": {
+  "shorts_titulo": "Dois ônibus pra economizar dez centavos compensa? 🚌",
+  "descricao": "O Téo achou a farinha dez centavos mais barata, mas esqueceu de somar o caminho. Preço de verdade é o preço mais a viagem.\nE você, já pagou caro pra economizar? Comenta aí!\nValores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "economizar",
+   "preço",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "Dois ônibus pra economizar dez centavos 🚌 Compensa? #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Você pegaria dois ônibus pra economizar dez centavos?",
+   "destaque": [
+    "dois",
+    "dez"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 0,10",
+    "cor": "amarelo",
+    "quando": "dez"
+   },
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "economizar"
+    }
+   ]
+  },
+  {
+   "fala": "Vó, achei a farinha dez centavos mais barata!",
+   "quem": "teo",
+   "destaque": [
+    "farinha",
+    "barata"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "Aqui é quatro e cinquenta o quilo. Lá, quatro e quarenta.",
+   "quem": "teo",
+   "destaque": [
+    "quatro",
+    "quilo"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Aqui",
+      "4,50"
+     ],
+     [
+      "Lá",
+      "4,40"
+     ]
+    ],
+    "total": "DIFERENÇA R$ 0,10"
+   }
+  },
+  {
+   "fala": "Em vinte quilos, eu economizo dois reais!",
+   "quem": "teo",
+   "destaque": [
+    "vinte",
+    "dois"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "grande": {
+    "texto": "+ R$ 2",
+    "cor": "verde",
+    "quando": "dois"
+   }
+  },
+  {
+   "fala": "Então ele pegou dois ônibus até o atacado.",
+   "destaque": [
+    "dois",
+    "atacado"
+   ],
+   "fundo": "rua",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "alto_direita",
+     "quando": "atacado"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "atacado",
+     "fundo": "feira",
+     "personagens": [
+      {
+       "quem": "teo",
+       "pose": "feliz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Vinte quilos de farinha, por favor!",
+   "quem": "teo",
+   "destaque": [
+    "Vinte",
+    "farinha"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "gerente",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "São oitenta e oito reais. Dez centavos a menos por quilo.",
+   "quem": "gerente",
+   "destaque": [
+    "oitenta",
+    "menos"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "20 kg",
+      "× 4,40"
+     ]
+    ],
+    "total": "R$ 88"
+   }
+  },
+  {
+   "fala": "Na volta, veio a conta do ônibus: três de ida, três de volta.",
+   "destaque": [
+    "ônibus",
+    "três"
+   ],
+   "fundo": "rua",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Ida",
+      "3"
+     ],
+     [
+      "Volta",
+      "3"
+     ]
+    ],
+    "total": "VIAGEM R$ 6"
+   }
+  },
+  {
+   "fala": "Economizei dois reais e gastei seis. Perdi quatro!",
+   "quem": "teo",
+   "destaque": [
+    "Economizei",
+    "Perdi"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "carimbo": {
+    "texto": "PERDEU R$ 4",
+    "cor": "vermelho",
+    "quando": "Perdi"
+   },
+   "tranco": {
+    "quando": "Perdi"
+   }
+  },
+  {
+   "fala": "Preço de verdade é o preço mais o caminho, Téo.",
+   "quem": "cida",
+   "destaque": [
+    "preço",
+    "caminho"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Se fossem cem quilos de uma vez, a viagem compensava.",
+   "quem": "cida",
+   "destaque": [
+    "cem",
+    "compensava"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Economia",
+      "+ 10"
+     ],
+     [
+      "Viagem",
+      "- 6"
+     ]
+    ],
+    "total": "SOBRA R$ 4"
+   }
+  },
+  {
+   "fala": "Agora eu sempre somo o caminho antes de comprar.",
+   "quem": "teo",
+   "destaque": [
+    "somo",
+    "caminho"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "ideia",
+     "lugar": "alto_direita",
+     "quando": "somo"
+    }
+   ]
+  },
+  {
+   "fala": "E você, pegaria dois ônibus pra economizar dez centavos?",
+   "destaque": [
+    "você",
+    "dez"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 0,10",
+    "cor": "amarelo",
+    "quando": "dez"
+   }
+  }
+ ]
+}
