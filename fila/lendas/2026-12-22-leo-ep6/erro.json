@@ -1,5 +1,5 @@
 {
- "tentativas": 2,
+ "tentativas": 3,
  "erro": "nada foi publicado/agendado: [\"--shorts\"] :: :///home/runner/work/fabrica-canai /fabrica-canai /fabrica-terror/publicar.mj :36:26\n    at ModuleJob.run (node:internal/module /e m/module_job:343:25)\n    at a ync onImport.tracePromi e.__proto__ (node:internal/module /e m/loader:681:26)\n    at a ync a yncRunEntryPointWithESMLoader (node:internal/module /run_main:117:5) {\n  errno: -2,\n  code: 'ENOENT',\n   y call: 'open',\n  path: '/home/runner/work/fabrica-canai /fabrica-canai /motion /lenda -2026-12-22-leo-ep6/epi odio.j on'\n}\n\nNode.j  v22.24.0",
- "quando": "2026-12-22T08:12:35.168Z"
+ "quando": "2026-12-22T08:15:42.648Z"
 }
