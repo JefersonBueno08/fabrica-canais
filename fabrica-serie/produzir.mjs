@@ -49,7 +49,7 @@ if (rot.maratona) {
 
 // ---------- regras que barram um episodio ruim antes de gastar voz ----------
 // modelo "Na minha cidade": historia completa com segredo no meio, por isso pode ser mais longa
-const CINE = ["cidade", "suspense"].includes(rot.modelo), MAX = rot.modelo === "suspense" ? { cenas: 60, letras: 2600, seg: 178 } : CINE ? { cenas: 36, letras: 1550, seg: 120 } : { cenas: 22, letras: 800, seg: 59 };
+const CINE = ["cidade", "suspense"].includes(rot.modelo), MAX = rot.modelo === "suspense" ? { cenas: 60, letras: 2600, seg: 178 } : CINE ? { cenas: 36, letras: 1550, seg: 120 } : { cenas: 22, letras: 800, seg: 70 };
 const faltam = [];
 if (rot.modelo && !CINE) faltam.push('"modelo" só pode ser "cidade" ou "suspense"');
 if (!["pensao", "padaria", "leo"].includes(rot.serie)) faltam.push('"serie" precisa ser "pensao", "padaria" ou "leo"');
@@ -96,6 +96,7 @@ try {
     roda("ffmpeg", ["-y", "-v", "error", "-i", mudo, "-i", path.join(pasta, "audio.wav"), "-af", `${L}:measured_I=${j.input_i}:measured_TP=${j.input_tp}:measured_LRA=${j.input_lra}:measured_thresh=${j.input_thresh}:offset=${j.target_offset}:linear=true,aresample=44100`, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-movflags", "+faststart", parcial]);
     const d = +roda("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", parcial]).stdout; if (Math.abs(d - D) > .3) throw new Error(`vídeo com ${d}s, esperado ${D}s`);
     fs.copyFileSync(parcial, saida);
-    if (process.env.ITEM_FILA) spawnSync("ffmpeg", ["-y", "-v", "error", "-ss", "1", "-i", saida, "-frames:v", "1", "-vf", "scale=360:-2", path.join(process.env.ITEM_FILA, "thumb.png")]);   // capa do painel antes de o vídeo sair fs.writeFileSync(path.join(pasta, "episodio.json"), JSON.stringify({ titulo: rot.titulo || rot.textos.shorts_titulo, textos: rot.textos }, null, 1)); console.log("pronto:", saida);
+    if (process.env.ITEM_FILA) spawnSync("ffmpeg", ["-y", "-v", "error", "-ss", "1", "-i", saida, "-frames:v", "1", "-vf", "scale=360:-2", path.join(process.env.ITEM_FILA, "thumb.png")]);   // capa do painel antes de o vídeo sair
+    fs.writeFileSync(path.join(pasta, "episodio.json"), JSON.stringify({ titulo: rot.titulo || rot.textos.shorts_titulo, textos: rot.textos }, null, 1)); console.log("pronto:", saida);
   }
 } catch (e) { console.error("ERRO:", e.message); process.exitCode = 1; } finally { await nav?.close(); }

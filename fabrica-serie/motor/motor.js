@@ -159,6 +159,7 @@ function votacao(t){
 const CAMERAS = { rosto:{ de:'rosto', para:'rosto' }, aproxima:{ de:'tudo', para:'meio' }, afasta:{ de:'meio', para:'tudo' }, tudo:{ de:'tudo', para:'tudo' } };
 const foco = p => { const ps = p.c.personagens || [], f = p.c.camera?.quem || norm(ROT.cenas[p.i].quem || ''); return ps.find(q => q.quem === f) || ps[0]; };
 function ponto(nome, p, t){
+  nome = { afasta:'tudo', aproxima:'meio' }[nome] || nome; // o roteirista às vezes usa o nome do movimento dentro de de/para
   if(Array.isArray(nome)) return nome; if(nome === 'tudo') return [540, 960, 1];
   const q = foco(p), e = q && elenco(p, t).find(x => x.q === q); if(!e) throw new Error(`cena ${p.i + 1}: a câmera "${nome}" precisa de um personagem na cena`);
   if(nome !== 'rosto' && nome !== 'meio') throw new Error(`câmera desconhecida: "${nome}". Use: rosto, meio, tudo ou [x, y, zoom]`);
