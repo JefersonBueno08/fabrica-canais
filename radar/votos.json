@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-22T07:32:14.655Z",
+ "quando": "2026-12-22T12:00:22.235Z",
  "lendas": {
   "episodio": 8,
   "A": 1,
@@ -110,7 +110,7 @@
     "primeira_fala": "Na minha cidade, todo mundo espirra quando falam mal.",
     "assistiu_pct": null,
     "quando": "2026-12-20",
-    "views_youtube": 2404,
+    "views_youtube": 2410,
     "curtidas_youtube": 55,
     "curtidas_instagram": 69,
     "comentarios_instagram": 0
@@ -251,7 +251,7 @@
     "primeira_fala": "Cinco minutos pra foto de Natal, e ninguém está pronto!",
     "assistiu_pct": 57,
     "quando": "2026-12-18",
-    "views_youtube": 1476,
+    "views_youtube": 1479,
     "curtidas_youtube": 30
    },
    {
@@ -272,7 +272,7 @@
     "primeira_fala": "Quem pôs seis xícaras na mesa da pensão?",
     "assistiu_pct": 60,
     "quando": "2026-12-19",
-    "views_youtube": 1204,
+    "views_youtube": 1205,
     "curtidas_youtube": 21
    },
    {
@@ -294,7 +294,7 @@
     "primeira_fala": "Quarenta telhas, um Saci, um Lobisomem e nenhuma escada!",
     "assistiu_pct": null,
     "quando": "2026-12-20",
-    "views_youtube": 997,
+    "views_youtube": 998,
     "curtidas_youtube": 12,
     "curtidas_instagram": 9,
     "comentarios_instagram": 0
@@ -397,6 +397,16 @@
     "quando": "2026-12-15",
     "views_youtube": 13,
     "curtidas_youtube": 2
+   },
+   {
+    "titulo": "Nessa cidade, toda cantiga esquecida vira um bichinho de luz",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Nessa cidade, toda cantiga esquecida vira um bichinho de luz.",
+    "assistiu_pct": null,
+    "quando": "2026-12-22",
+    "views_youtube": 0,
+    "curtidas_youtube": 0
    }
   ],
   "ganchos": [
@@ -410,7 +420,7 @@
     "gancho": "numero",
     "videos": 1,
     "media_assistiu_pct": 57,
-    "media_views": 1476
+    "media_views": 1479
    },
    {
     "gancho": "na_minha_cidade",
@@ -448,7 +458,7 @@
    "comentarios": 0
   },
   "instagram": {
-   "curtidas": 91,
+   "curtidas": 93,
    "comentarios": 4,
    "B": 1
   },
@@ -603,18 +613,6 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "Padaria da Cida",
-    "tipo": "novela",
-    "gancho": null,
-    "primeira_fala": "O Téo tem doze reais no caixa, e sete dias pra salvar a padaria da vó!",
-    "assistiu_pct": 63,
-    "quando": "2026-12-13",
-    "views_youtube": 1097,
-    "curtidas_youtube": 25,
-    "curtidas_instagram": 84,
-    "comentarios_instagram": 24
-   },
-   {
     "titulo": "A chuva derrubou a festa de duzentos pães",
     "tipo": "novela",
     "gancho": "numero",
@@ -633,7 +631,7 @@
     "primeira_fala": "Na minha cidade, todo troco que ninguém conta cria asas.",
     "assistiu_pct": null,
     "quando": "2026-12-20",
-    "views_youtube": 974,
+    "views_youtube": 976,
     "curtidas_youtube": 18,
     "curtidas_instagram": 80,
     "comentarios_instagram": 0
@@ -645,7 +643,7 @@
     "primeira_fala": "Você gastaria suas últimas moedas num pão que ninguém provou?",
     "assistiu_pct": null,
     "quando": "2026-12-20",
-    "views_youtube": 941,
+    "views_youtube": 944,
     "curtidas_youtube": 29,
     "curtidas_instagram": 79,
     "comentarios_instagram": 1
@@ -659,7 +657,7 @@
     "quando": "2026-12-21",
     "views_youtube": 312,
     "curtidas_youtube": 2,
-    "curtidas_instagram": 91,
+    "curtidas_instagram": 93,
     "comentarios_instagram": 4
    },
    {
@@ -775,7 +773,7 @@
     "primeira_fala": "Na minha cidade, a vó aumentou o pão e lucrou!",
     "assistiu_pct": 64,
     "quando": "2026-12-16",
-    "views_youtube": 1060,
+    "views_youtube": 1063,
     "curtidas_youtube": 32
    },
    {
@@ -816,7 +814,7 @@
     "primeira_fala": "Aumento de quarenta reais, e o Téo comprou menos!",
     "assistiu_pct": 57,
     "quando": "2026-12-18",
-    "views_youtube": 990,
+    "views_youtube": 992,
     "curtidas_youtube": 16
    },
    {
@@ -891,6 +889,17 @@
     "quando": "2026-12-21",
     "views_youtube": 163,
     "curtidas_youtube": 5
+   },
+   {
+    "titulo": "Tem um sócio escondido em cada pão da padaria",
+    "tipo": "solta",
+    "gancho": "segredo",
+    "inspirado": "nP_mU42wOcE",
+    "primeira_fala": "Tem um sócio escondido em cada pão da padaria.",
+    "assistiu_pct": null,
+    "quando": "2026-12-22",
+    "views_youtube": 0,
+    "curtidas_youtube": 0
    }
   ],
   "ganchos": [
@@ -904,7 +913,7 @@
     "gancho": "numero",
     "videos": 3,
     "media_assistiu_pct": 53,
-    "media_views": 985
+    "media_views": 986
    },
    {
     "gancho": "segredo",
@@ -942,7 +951,7 @@
    "comentarios": 1
   },
   "instagram": {
-   "curtidas": 23,
+   "curtidas": 29,
    "comentarios": 0
   },
   "vencedor": null,
@@ -1032,7 +1041,7 @@
     "primeira_fala": "O Léo saiu da barbearia com quatro pintinhos no colo!",
     "assistiu_pct": 92,
     "quando": "2026-12-19",
-    "views_youtube": 1056,
+    "views_youtube": 1059,
     "curtidas_youtube": 11,
     "curtidas_instagram": 67,
     "comentarios_instagram": 7
@@ -1046,7 +1055,7 @@
     "quando": "2026-12-21",
     "views_youtube": 295,
     "curtidas_youtube": 4,
-    "curtidas_instagram": 23,
+    "curtidas_instagram": 29,
     "comentarios_instagram": 0
    },
    {
@@ -1067,7 +1076,7 @@
     "gancho": "fim_primeiro",
     "videos": 1,
     "media_assistiu_pct": 92,
-    "media_views": 1056
+    "media_views": 1059
    },
    {
     "gancho": "numero",
@@ -1132,14 +1141,14 @@
     "5": {
      "yc": 4,
      "yk": 1,
-     "curtidas": 27,
+     "curtidas": 33,
      "comentarios": 1,
-     "ic": 23,
+     "ic": 29,
      "ik": 0
     }
    },
    "seguidores_novos": 106,
-   "total": 666.5
+   "total": 672.5
   }
  }
 }
