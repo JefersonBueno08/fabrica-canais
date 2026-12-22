@@ -1,5 +1,45 @@
 [
  {
+  "id": "SYeC4z1Lc2Y",
+  "titulo": "Na minha cidade, dinheiro no colchão encolhe de noite 💵",
+  "privacidade": "private",
+  "publishAt": "2026-12-23T15:00:00Z",
+  "enviado": "2026-12-22T18:51:04Z",
+  "duracao": "PT1M9S"
+ },
+ {
+  "id": "k2lMIH2ohPs",
+  "titulo": "Dois ônibus pra economizar dez centavos compensa? 🚌",
+  "privacidade": "private",
+  "publishAt": "2026-12-23T11:00:00Z",
+  "enviado": "2026-12-22T18:46:34Z",
+  "duracao": "PT45S"
+ },
+ {
+  "id": "EPA3CNoqwyQ",
+  "titulo": "Padaria da Cida: a nova parcela, do dia 1 ao 3 de uma vez 🥖",
+  "privacidade": "private",
+  "publishAt": "2026-12-23T23:00:00Z",
+  "enviado": "2026-12-22T18:44:05Z",
+  "duracao": "PT2M49S"
+ },
+ {
+  "id": "C0RUTfjfTq8",
+  "titulo": "O Téo aceitou cem pães por dois reais cada. Deu lucro? 🥖",
+  "privacidade": "private",
+  "publishAt": "2026-12-22T21:00:00Z",
+  "enviado": "2026-12-22T18:40:30Z",
+  "duracao": "PT1M"
+ },
+ {
+  "id": "dMsNTK0ozug",
+  "titulo": "Na minha cidade, só enxerga no escuro quem anota os gastos 📒",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-22T15:00:38Z",
+  "duracao": "PT1M12S"
+ },
+ {
   "id": "wvoBaTHWH1A",
   "titulo": "Tem um sócio escondido em cada pão de R$ 1. Quem é? 🥖",
   "privacidade": "public",
@@ -46,14 +86,6 @@
   "publishAt": "2026-12-22T23:00:00Z",
   "enviado": "2026-12-21T09:49:25Z",
   "duracao": "PT48S"
- },
- {
-  "id": "dMsNTK0ozug",
-  "titulo": "Na minha cidade, só enxerga no escuro quem anota os gastos 📒",
-  "privacidade": "private",
-  "publishAt": "2026-12-22T15:00:00Z",
-  "enviado": "2026-12-21T06:44:06Z",
-  "duracao": "PT1M12S"
  },
  {
   "id": "moMopGfDl2A",
@@ -286,37 +318,5 @@
   "publishAt": null,
   "enviado": "2026-12-13T23:00:39Z",
   "duracao": "PT11M38S"
- },
- {
-  "id": "q4ZtbKG4kwk",
-  "titulo": "Ele tem R$ 12 e 7 dias pra salvar a padaria da vó 🥖",
-  "privacidade": "public",
-  "publishAt": null,
-  "enviado": "2026-12-13T21:00:17Z",
-  "duracao": "PT48S"
- },
- {
-  "id": "6k-aTemlFdQ",
-  "titulo": "O patinete custava R$ 49,90. O Lucas gastou quase R$ 400 🛴 #shorts",
-  "privacidade": "public",
-  "publishAt": null,
-  "enviado": "2026-12-13T19:00:08Z",
-  "duracao": "PT29S"
- },
- {
-  "id": "JarUe1aQD8Y",
-  "titulo": "Meu tio me deixou no sítio com R$ 50 pra 7 dias. Quase não deu 🌾 #shorts",
-  "privacidade": "public",
-  "publishAt": null,
-  "enviado": "2026-12-13T17:00:26Z",
-  "duracao": "PT29S"
- },
- {
-  "id": "KwsVLsYCKoc",
-  "titulo": "O entregador cobrou R$ 80 no Pix na porta da minha tia. Era golpe 📦 #shorts",
-  "privacidade": "public",
-  "publishAt": null,
-  "enviado": "2026-12-13T14:00:08Z",
-  "duracao": "PT28S"
  }
 ]
