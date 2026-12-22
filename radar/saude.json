@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T16:39:23.649Z",
+ "gerado": "2026-12-22T18:17:46.916Z",
  "status": "atencao",
  "itens": [
   {
@@ -52,8 +52,8 @@
   },
   {
    "nome": "Produção (Lendas do Brasil)",
-   "ok": false,
-   "detalhe": "3 vídeo(s) falharam 3 vezes e pararam. Veja o erro.json na fila",
+   "ok": true,
+   "detalhe": "3 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -70,8 +70,8 @@
   },
   {
    "nome": "Produção (Grana com Nico)",
-   "ok": false,
-   "detalhe": "4 vídeo(s) falharam 3 vezes e pararam. Veja o erro.json na fila",
+   "ok": true,
+   "detalhe": "4 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -95,7 +95,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 5 h",
+   "detalhe": "atualizado há 6 h",
    "grave": false
   }
  ]
