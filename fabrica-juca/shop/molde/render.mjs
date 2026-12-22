@@ -1,9 +1,9 @@
 // Renderiza pagina.html (30 fps, 4 navegadores ao mesmo tempo) e junta com audio.wav. node render.mjs          -> video.mp4
 // node render.mjs folha   -> folha.jpg: um quadro no meio de cada pedaco de legenda, para conferir
 import fs from "node:fs"; import { spawn, spawnSync } from "node:child_process"; import { createRequire } from "node:module";
-const puppeteer = createRequire(new URL("../../../package.json", import.meta.url))("puppeteer-core");
+const puppeteer = createRequire(new URL("../../../package.json", import.meta.url))("puppeteer-core"), { CHROME, CHROME_ARGS } = await import(new URL("../../../ambiente.mjs", import.meta.url));
 const T = JSON.parse(fs.readFileSync("tempos.json", "utf8")), FPS = 30, ABAS = 4;
-const navs = await Promise.all([...Array(ABAS)].map(() => puppeteer.launch({ executablePath: "C:/Program Files/Google/Chrome/Application/chrome.exe", args: ["--allow-file-access-from-files"] })));   // um navegador por aba: aba de fundo trava a foto
+const navs = await Promise.all([...Array(ABAS)].map(() => puppeteer.launch({ executablePath: CHROME, args: [...CHROME_ARGS, "--allow-file-access-from-files"] })));   // um navegador por aba: aba de fundo trava a foto
 const nav = { close: () => Promise.all(navs.map((n) => n.close())) };
 const abas = await Promise.all([...Array(ABAS)].map(async (_, i) => { const p = await navs[i].newPage(); p.on("pageerror", (e) => { console.error(e.message); process.exit(1); }); await p.setViewport({ width: 1080, height: 1920 });
   await p.goto("file:///" + process.cwd().replace(/\\/g, "/") + "/pagina.html", { waitUntil: "networkidle0" }); await p.evaluate(async (t) => { window.TEMPOS = t; await document.fonts.load("100px 'Lilita One'"); if (!document.fonts.check("100px 'Lilita One'")) throw new Error("fonte Lilita One nao carregou"); }, T); return p; }));

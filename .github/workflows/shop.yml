@@ -1,0 +1,61 @@
+name: TikTok Shop do Juca
+
+on:
+  push:
+    branches: [teste-shop]
+    paths: ["fabrica-juca/shop/2*/**", "fabrica-juca/shop/nuvem.mjs"]
+  schedule:
+    - cron: "25 */3 * * *"   # pega o que falhou ou ficou esperando o Buffer
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shop
+  cancel-in-progress: false
+
+jobs:
+  shop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: teste-shop
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Conferir o programa
+        run: node fabrica-juca/shop/nuvem.mjs --teste
+      - name: Ver se tem algo pendente
+        id: pend
+        run: |
+          n=0
+          for p in fabrica-juca/shop/2*/post.json; do [ -e "$p" ] || continue; grep -q '"aviso"' "$(dirname "$p")/feito.json" 2>/dev/null || n=$((n+1)); done
+          echo "n=$n" >> "$GITHUB_OUTPUT"; echo "pendentes: $n"
+      - name: Instalar ffmpeg e dependências
+        if: steps.pend.outputs.n != '0'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          npm install --no-audit --no-fund --no-package-lock
+          pip install --quiet --break-system-packages soundfile numpy scipy edge-tts
+      - name: Voz, render e aviso no celular
+        env:
+          BUFFER_JUCA: ${{ secrets.BUFFER_JUCA }}
+          ENV_NICO: ${{ secrets.ENV_NICO }}
+          GH_TOKEN: ${{ github.token }}
+          CHROME_PATH: /usr/bin/google-chrome
+        run: |
+          # sem chave própria, tenta a do Nico (a conta pode estar na mesma organização), como no redes.mjs
+          BUFFER_NICO=$(printf '%s\n' "$ENV_NICO" | sed -n 's/^BUFFER_API_KEY=//p' | tr -d '"\r' | head -1); [ -n "$BUFFER_NICO" ] && echo "::add-mask::$BUFFER_NICO"; export BUFFER_NICO
+          node fabrica-juca/shop/nuvem.mjs
+      - name: Guardar o registro
+        if: always()
+        run: |
+          git config user.name "fabrica-bot"
+          git config user.email "fabrica-bot@users.noreply.github.com"
+          git add radar/tiktok-shop.json
+          git add fabrica-juca/shop/2*/feito.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "TikTok Shop: resultado [skip ci]" -q
+          for t in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done

@@ -2,11 +2,13 @@
 import asyncio, json, pathlib, sys
 import numpy as np
 REPO = pathlib.Path(__file__).resolve().parents[3]   # rode dentro de fabrica-juca/shop/<data>-<produto>/
-sys.argv = ['x', 'x', '.']; sys.path.insert(0, str(REPO / 'fabrica-serie'))
+sys.argv = ['x', 'x', '.'] + sys.argv[1:]; sys.path.insert(0, str(REPO / 'fabrica-serie'))
 import soundfile as sf
 from som import edge, ler, rms, apara, SR
 AQUI = pathlib.Path.cwd(); FX = REPO / 'sons/efeitos/biblioteca-sfx'
 W, POP, HIT, ERRO, OK, CUT, SLAP, SHINE = 'Wooshes/Fast Swoosh 3.wav', 'Diversos/Pop.wav', 'Hits - impacts/Impact 01.mp3', 'SFX Memes/errado.mp3', 'SFX Memes/correto.mp3', 'Diversos/Cut_Slice_138.wav', 'SFX Memes/Slap.mp3', 'Ui/Magic Shine.wav'
+PRODUTO = 9   # numero da cena (a primeira e 0) em que o produto aparece pela primeira vez
+ESTIMA = '--estima' in sys.argv   # sem internet de voz: so tempos.json aproximado, para conferir as imagens
 CENAS = [  # (fala, um efeito por pedaco da legenda; None = sem efeito)
     ('O que acontece se você usar|a mesma faca por um ano inteiro,|sem afiar nenhuma vez?', [HIT, W, ERRO]),
     ('No dia um, ela é uma maravilha.|O tomate vira fatia fininha|sem fazer força.', [W, CUT, CUT]),
@@ -29,8 +31,16 @@ def pedacos(fala, ws, t, dur):
     for i, p in enumerate(ps):   # se a voz devolver outro numero de palavras, divide pelo tamanho do texto
         out.append({'txt': p, 'ini': t + (0 if not i else ws[a][1] if sum(n) == len(ws) else dur * sum(ls[:i]) / sum(ls))}); a += n[i]
     return out
+def salva(cenas, D):
+    (AQUI / 'tempos.json').write_text(json.dumps({'D': D, 'produto': cenas[PRODUTO]['ini'], 'cenas': cenas}, ensure_ascii=False), 'utf8')
+    print(f'{D:.1f}s; produto aparece aos {cenas[PRODUTO]["ini"]:.0f}s ({cenas[PRODUTO]["ini"] / D:.0%})')
 async def main():
     partes, cenas, t = [], [], 0.1
+    if ESTIMA:
+        for fala, es in CENAS:
+            assert len(es) == len(fala.split('|')), fala
+            d = len(fala) * .062; cenas.append({'ini': t, 'fim': t + d, 'fala': fala, 'p': pedacos(fala, [], t, d), 'w': []}); t += d + .1
+        return salva(cenas, t + .9)
     for i, (fala, _) in enumerate(CENAS):
         arq = AQUI / f'f{i}.mp3'; ws = await edge(fala.replace('|', ' '), 'pt-BR-AntonioNeural', '+14%', '+2Hz', arq)
         x, ws = apara(ler(arq), ws); d = len(x) / SR
@@ -46,6 +56,5 @@ async def main():
             if not e: continue
             y = ler(FX / e)[:int(1.2 * SR)]; y = y / max(np.abs(y).max(), 1e-6) * g(-9) * 3; a = int(max(0, p['ini'] - .05) * SR); b = min(n, a + len(y)); fx[a:b] += y[:b - a]
     y = voz + fx; y = np.tanh(y / np.abs(y).max() * 1.4) * .9
-    sf.write(AQUI / 'audio.wav', y, SR); (AQUI / 'tempos.json').write_text(json.dumps({'D': D, 'cenas': cenas}, ensure_ascii=False), 'utf8')
-    print(f'{D:.1f}s; produto aparece aos {cenas[9]["ini"]:.0f}s'); print([round(c['ini'], 1) for c in cenas])
+    sf.write(AQUI / 'audio.wav', y, SR); salva(cenas, D)
 asyncio.run(main())
