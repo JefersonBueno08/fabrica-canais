@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T03:46:46.561Z",
+ "gerado": "2026-12-22T07:03:48.832Z",
  "status": "atencao",
  "itens": [
   {
@@ -52,8 +52,8 @@
   },
   {
    "nome": "Produção (Lendas do Brasil)",
-   "ok": true,
-   "detalhe": "1 na fila de produção, nenhum travado",
+   "ok": false,
+   "detalhe": "1 vídeo(s) falharam 3 vezes e pararam. Veja o erro.json na fila",
    "grave": false
   },
   {
@@ -95,7 +95,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 1 h",
+   "detalhe": "atualizado há 5 h",
    "grave": false
   }
  ]
