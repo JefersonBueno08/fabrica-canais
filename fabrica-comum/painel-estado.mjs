@@ -72,7 +72,7 @@ for (const canal of ["lendas", "nico", "juca"]) {
       const deRede = (r) => { const m = nossas.posts?.[codigo(redes[r]?.link)]; return m ? { views: m.views, likes: m.likes, comentarios: m.comentarios, compart: m.compart, alcance: m.alcance || null, tempo: m.tempo_medio_s || null } : {}; };
       dias.push({ ficha,
         data: dh.data, hora: dh.hora, tipo: longo ? "longo" : "curto", lenda: rot.titulo, parte: 0,
-        gancho: novela ? rot.textos?.shorts_titulo || rot.textos?.youtube_titulo || rot.titulo : rot.gancho || rot.textos?.shorts_titulo || rot.titulo, ...(novela ? { abertura: rot.gancho || null, avulso: !!rot.avulso, maratona: !!rot.maratona } : {}), pasta: slug, situacao,
+        gancho: novela ? rot.textos?.shorts_titulo || rot.textos?.youtube_titulo || rot.titulo : rot.gancho || rot.textos?.shorts_titulo || rot.titulo, ...(novela ? { abertura: rot.gancho || null, avulso: !!rot.avulso, maratona: !!rot.maratona } : {}), pasta: slug, situacao, titulo_yt: rot.textos?.shorts_titulo || rot.textos?.youtube_titulo || null, descricao: rot.textos?.descricao || null, cenas: rot.cenas?.length || null, letras: (rot.cenas || []).reduce((s, c) => s + String(c.fala || "").length, 0) || null,
         variante: rot.variante || null, novela, links: { youtube: video?.link || null }, numeros: doYT(video?.id), redes: Object.fromEntries(["tiktok", "instagram"].filter((r) => redes[r]).map((r) => [r, { status: redes[r].status, link: redes[r].link, erro: redes[r].erro, ...deRede(r) }])), ...(thumb ? { thumb } : {}),
       });
     }

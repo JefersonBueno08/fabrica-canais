@@ -95,6 +95,7 @@ try {
     const L = "loudnorm=I=-14:TP=-2:LRA=11", med = spawnSync("ffmpeg", ["-hide_banner", "-i", path.join(pasta, "audio.wav"), "-af", L + ":print_format=json", "-f", "null", "-"], { encoding: "utf8" }).stderr, j = JSON.parse(med.slice(med.lastIndexOf("{"), med.lastIndexOf("}") + 1));
     roda("ffmpeg", ["-y", "-v", "error", "-i", mudo, "-i", path.join(pasta, "audio.wav"), "-af", `${L}:measured_I=${j.input_i}:measured_TP=${j.input_tp}:measured_LRA=${j.input_lra}:measured_thresh=${j.input_thresh}:offset=${j.target_offset}:linear=true,aresample=44100`, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-movflags", "+faststart", parcial]);
     const d = +roda("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", parcial]).stdout; if (Math.abs(d - D) > .3) throw new Error(`vídeo com ${d}s, esperado ${D}s`);
-    fs.copyFileSync(parcial, saida); fs.writeFileSync(path.join(pasta, "episodio.json"), JSON.stringify({ titulo: rot.titulo || rot.textos.shorts_titulo, textos: rot.textos }, null, 1)); console.log("pronto:", saida);
+    fs.copyFileSync(parcial, saida);
+    if (process.env.ITEM_FILA) spawnSync("ffmpeg", ["-y", "-v", "error", "-ss", "1", "-i", saida, "-frames:v", "1", "-vf", "scale=360:-2", path.join(process.env.ITEM_FILA, "thumb.png")]);   // capa do painel antes de o vídeo sair fs.writeFileSync(path.join(pasta, "episodio.json"), JSON.stringify({ titulo: rot.titulo || rot.textos.shorts_titulo, textos: rot.textos }, null, 1)); console.log("pronto:", saida);
   }
 } catch (e) { console.error("ERRO:", e.message); process.exitCode = 1; } finally { await nav?.close(); }

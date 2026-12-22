@@ -8,7 +8,7 @@ const media = (l) => (l.length ? l.reduce((a, b) => a + b, 0) / l.length : null)
 export function formato(rot, longo) {
   if (rot.serie === "juca") return longo ? "História longa" : "Corte em pé";
   if (longo) return rot.maratona ? "Maratona" : "Deitado antigo";
-  if (rot.serie === "leo") return "O Novo Léo"; if (rot.modelo === "cidade") return "Na minha cidade";
+  if (rot.serie === "leo") return "O Novo Léo"; if (rot.modelo === "cidade") return "Nessa cidade"; if (rot.modelo === "suspense") return "Suspense";
   if (["pensao", "padaria"].includes(rot.serie)) return rot.avulso ? "História solta" : "Novela com votação";
   return "Formato antigo";
 }

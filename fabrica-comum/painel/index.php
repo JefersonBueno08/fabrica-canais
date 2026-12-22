@@ -108,8 +108,10 @@ $veredito = function ($l) use ($h, $n) {
   foreach (array_slice($l, 0, 5) as $v) $o .= '<li><b class="vezes">' . number_format($v['x'], 1, ',', '.') . '×</b><span><a href="https://youtu.be/' . rawurlencode($v['id']) . '" target="_blank" rel="noopener">' . $h($v['titulo']) . '</a><small>' . $v['tp'] . ' · ' . $n($v['views']) . ' views' . (isset($v['retencao_pct']) ? ' · assistem ' . number_format(min(100, $v['retencao_pct']), 0) . '%' : '') . '</small></span></li>';
   return $o . '</ul>';
 };
+// erro técnico -> frase que o dono entende
+$explica = fn($e) => preg_match('/link público: HTTP 404/', $e) ? 'O vídeo não chegou ao link público, e a rede não achou o arquivo. Corrigido em 22/12: os próximos vão.' : (preg_match('/Buffer/i', $e) ? 'O Buffer não publicou: ' . $e : $e);
 // uma etiqueta por rede: ícone da rede + símbolo + palavra (nunca só cor)
-$selo = function ($d, $rede) use ($h, $ico) {
+$selo = function ($d, $rede) use ($h, $ico, $explica) {
   $nome = ['youtube' => 'YouTube', 'tiktok' => 'TikTok', 'instagram' => 'Instagram'][$rede]; $l = null; $dica = '';
   if ($rede === 'youtube') { $s = $d['situacao'] ?? '?'; $l = $d['links']['youtube'] ?? null; $t = $s === 'publicado' ? 'ok' : ($s === 'agendado' ? 'hora' : (preg_match('/erro|não saiu|atrasado|apagado/', $s) ? 'erro' : 'pausa')); }
   elseif (empty($d['novela']) || ($d['tipo'] ?? '') === 'longo') { $s = 'só YouTube'; $t = 'nada'; }
@@ -118,7 +120,7 @@ $selo = function ($d, $rede) use ($h, $ico) {
     [$s, $t] = ['PUBLICADO' => ['publicado', 'ok'], 'AGENDADO' => ['agendado', 'hora'], 'NAO_VAI' => ['não vai', 'nada'], 'RASCUNHO' => ['toque em Postar', 'pausa'], 'PUBLICANDO' => ['conferir no app', 'pausa'], 'ERRO' => ['erro', 'erro']][$r['status'] ?? ''] ?? ['ainda não enviado', 'pausa'];
     $dica = $s === 'erro' ? mb_strimwidth($r['erro'] ?? '', 0, 120, '…') : ($s === 'não vai' ? 'O Instagram recebe 4 por dia, somando os dois canais' : '');
   }
-  $x = $ico($rede) . '<span class="so-leitor">' . $nome . ': </span>' . $ico('s-' . $t, 's') . '<span>' . $h($s) . '</span>';
+  $x = $ico($rede) . '<span class="so-leitor">' . $nome . ': </span>' . $ico('s-' . $t, 's') . '<span>' . $h($s) . ($s === 'erro' && $dica ? '<small class="motivo">' . $h($explica($dica)) . '</small>' : '') . '</span>';
   $a = ' class="selo ' . $t . '"' . ($dica ? ' title="' . $h($dica) . '"' : '');
   return $l && str_starts_with($l, 'https://') ? "<a$a href=\"" . $h($l) . "\" target=\"_blank\" rel=\"noopener\">$x</a>" : "<span$a>$x</span>";
 };
@@ -136,7 +138,7 @@ function tabela($l, $h, $n, $comRet = true, $views = true) {
   return $o . '</tbody></table></div>';
 }
 // ---------- capas, chance e cartões de vídeo ----------
-$FORMA = ['O Novo Léo' => 'leo', 'Na minha cidade' => 'cidade', 'Novela com votação' => 'novela', 'História solta' => 'solta', 'Maratona' => 'maratona', 'História longa' => 'longa', 'Corte em pé' => 'corte'];
+$FORMA = ['O Novo Léo' => 'leo', 'Na minha cidade' => 'cidade', 'Nessa cidade' => 'cidade', 'Suspense' => 'suspense', 'Novela com votação' => 'novela', 'História solta' => 'solta', 'Maratona' => 'maratona', 'História longa' => 'longa', 'Corte em pé' => 'corte'];
 $emoji = fn($s) => preg_match('/[\x{1F300}-\x{1FAFF}\x{2600}-\x{27BF}]/u', (string)$s, $m) ? $m[0] : '🎬';
 // antes de sair o vídeo é privado e não tem capa pública: entra o emoji do título; depois entra a capa de verdade, em pé
 $capa = function ($d, $dentro = '') use ($h, $ytId, $emoji, $FORMA) {
@@ -203,16 +205,33 @@ $mostraRede = function ($rede, $S, $perfis) use ($h, $n, $dec, $ico, $capa, $som
 
 // ---------- o que saiu e o que sai ----------
 $hoje = date('Y-m-d'); $amanha = date('Y-m-d', strtotime('+1 day'));
-$grade = function ($dt) use ($dias, $h, $selo, $capa, $abertura, $chance, $cn) {
+// tudo o que se sabe de um vídeo, aberto só quando o dono toca em "Ver detalhes"
+$detalhe = function ($d) use ($h, $n, $explica) {
+  $q = strtotime($d['data'] . ' ' . (($d['hora'] ?? '') === '—' ? '00:00' : $d['hora'])); $nu = $d['numeros'] ?? null; $l = [];
+  $l['Sai'] = date('d/m', $q) . ' às ' . str_replace(':00', 'h', $d['hora'] ?? '');
+  $l['Situação'] = $d['situacao'] ?? '';
+  if (!empty($d['titulo_yt'])) $l['Título'] = $d['titulo_yt'];
+  if (!empty($d['descricao'])) $l['Descrição'] = $d['descricao'];
+  if (!empty($d['cenas'])) $l['Tamanho'] = $d['cenas'] . ' cenas, ' . $n($d['letras'] ?? 0) . ' letras de fala' . (($d['letras'] ?? 0) ? ' (cerca de ' . max(1, round(($d['letras']) / 15)) . ' s)' : '');
+  if ($nu) $l['Números'] = $n($nu['views'] ?? 0) . ' views · ' . $n($nu['likes'] ?? 0) . ' curtidas · ' . $n($nu['comentarios'] ?? 0) . ' comentários' . (isset($nu['retencao']) ? ' · assistem ' . (int)$nu['retencao'] . '%' : '');
+  foreach (['tiktok' => 'TikTok', 'instagram' => 'Instagram'] as $r => $nome) if (!empty($d['redes'][$r])) { $x = $d['redes'][$r]; $l[$nome] = strtolower($x['status'] ?? '') . (!empty($x['erro']) ? ': ' . $explica($x['erro']) : ''); }
+  $l['Pasta'] = $d['pasta'] ?? '';
+  $o = '<details class="detalhe"><summary>Ver detalhes</summary><dl>';
+  foreach ($l as $k => $v) $o .= '<dt>' . $h($k) . '</dt><dd>' . nl2br($h($v)) . '</dd>';
+  return $o . '</dl>' . (!empty($d['links']['youtube']) ? '<p><a href="' . $h($d['links']['youtube']) . '" target="_blank" rel="noopener">Abrir no YouTube</a></p>' : '') . '</details>';
+};
+$grade = function ($dt) use ($dias, $h, $selo, $capa, $abertura, $chance, $cn, $detalhe) {
   $l = $cn === 'juca' ? [] : ['08:00' => null, '12:00' => null, '18:00' => null, '20:00' => null];
   foreach ($dias as $d) if (($d['data'] ?? '') === $dt) $l[$d['hora'] ?? ''] = $d;
   if (!$l) return '<div class="vazio">Nenhum vídeo neste dia. A próxima história está na <a href="#calendario">agenda</a>.</div>';
   ksort($l); $o = '<ol class="slots">';
   foreach ($l as $hr => $d) {
-    $tipo = $d ? $h($d['formato'] ?? '') : ($hr === '18:00' ? 'Novela com votação' : 'História solta');
+    $vazio = $cn === 'lendas' ? ['08:00' => ['Nessa cidade completa', 'A história completa de amanhã é escrita hoje, de manhã cedo.'], '12:00' => ['Nessa cidade, Parte 1', 'A Parte 1 de amanhã é escrita hoje, de manhã cedo.'], '18:00' => ['Nessa cidade, Parte 2', 'A Parte 2 é escrita de manhã, no próprio dia, lendo a Parte 1.'], '20:00' => ['O Novo Léo', 'O episódio do Léo é escrito de manhã, depois de contar os votos.']][$hr] ?? ['História solta', 'Ainda não foi criado.']
+      : [$hr === '18:00' ? 'Novela com votação' : 'História solta', $hr === '18:00' ? 'O episódio é escrito às 4h30 do próprio dia, depois de contar os votos.' : 'Ainda não foi criado. O roteiro é escrito às 4h30 da manhã.'];
+    $tipo = $d ? $h($d['formato'] ?? '') : $h($vazio[0]);
     $o .= '<li class="slot"' . ($d ? ' data-quando="' . $h($dt . 'T' . $hr . ':00-03:00') . '"' : '') . '><div class="horario"><b>' . $h(str_replace(':00', 'h', $hr)) . '</b><span>' . $tipo . '</span></div>';
-    $o .= $d ? $capa($d) . '<h4>' . $h($d['lenda'] ?? '') . '</h4>' . (!empty($d['abertura']) ? '<p class="ap">Abertura: ' . $h($abertura($d['abertura'])) . '</p>' : '') . (($d['situacao'] ?? '') === 'publicado' ? '' : $chance($d)) . '<div class="selos">' . $selo($d, 'youtube') . ($cn === 'juca' ? '' : $selo($d, 'tiktok') . $selo($d, 'instagram')) . '</div>'
-      : '<p class="ap">' . ($hr === '18:00' ? 'O episódio é escrito às 4h30 do próprio dia, depois de contar os votos.' : 'Ainda não foi criado. O roteiro é escrito às 4h30 da manhã.') . '</p>';
+    $o .= $d ? $capa($d) . '<h4>' . $h($d['lenda'] ?? '') . '</h4>' . (!empty($d['abertura']) && !in_array($d['formato'] ?? '', ['Nessa cidade', 'Na minha cidade', 'Suspense']) ? '<p class="ap">Abertura: ' . $h($abertura($d['abertura'])) . '</p>' : '') . (($d['situacao'] ?? '') === 'publicado' ? '' : $chance($d)) . '<div class="selos">' . $selo($d, 'youtube') . ($cn === 'juca' ? '' : $selo($d, 'tiktok') . $selo($d, 'instagram')) . '</div>' . $detalhe($d)
+      : '<p class="ap">' . $h($vazio[1]) . '</p>';
     $o .= '</li>';
   }
   return $o . '</ol>';
@@ -282,9 +301,9 @@ main,.topo{margin-left:var(--lado);padding-inline:clamp(16px,3vw,36px);max-width
 .slot{background:var(--sup);border:1px solid var(--linha);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}.slot.proximo{border-color:var(--azul);box-shadow:0 0 0 1px var(--azul),0 0 34px rgba(91,107,255,.35)}
 .horario{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.horario b{font:900 26px/1 var(--ft)}.horario span{font-size:14px;color:var(--apagado)}.horario em{font-style:normal;font-weight:700;font-size:14px;color:#cdd3ff;width:100%}h4{font-size:16px;font-weight:700}.slot p{margin:0}.slot .capa{aspect-ratio:4/3}
 .capa{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;--c1:#1e2547;--c2:#3b44c8;background:linear-gradient(150deg,var(--c2),var(--c1));display:grid;place-items:center}.capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}.emo{font-size:clamp(44px,5vw,64px);line-height:1;filter:drop-shadow(0 6px 14px #0007)}
-.f-novela{--c1:#4a1230;--c2:#c2417f}.f-leo{--c1:#0c3b34;--c2:#1fa37f}.f-cidade{--c1:#2b1260;--c2:#7c4dea}.f-solta{--c1:#102c5c;--c2:#2f74d0}.f-maratona{--c1:#4b2506;--c2:#c46a1b}.f-longa{--c1:#0c3b34;--c2:#2aa36b}.f-corte{--c1:#173a52;--c2:#2b8ca8}.f-youtube{--c1:#3d0f14;--c2:#a12a30}.f-tiktok{--c1:#0b1420;--c2:#25566b}.f-instagram{--c1:#43155c;--c2:#c04a78}
+.f-novela{--c1:#4a1230;--c2:#c2417f}.f-leo{--c1:#0c3b34;--c2:#1fa37f}.f-cidade{--c1:#2b1260;--c2:#7c4dea}.f-suspense{--c1:#1a0710;--c2:#7a1d2c}.f-solta{--c1:#102c5c;--c2:#2f74d0}.f-maratona{--c1:#4b2506;--c2:#c46a1b}.f-longa{--c1:#0c3b34;--c2:#2aa36b}.f-corte{--c1:#173a52;--c2:#2b8ca8}.f-youtube{--c1:#3d0f14;--c2:#a12a30}.f-tiktok{--c1:#0b1420;--c2:#25566b}.f-instagram{--c1:#43155c;--c2:#c04a78}
 .capa>b{position:absolute;z-index:2;display:flex;align-items:center;gap:6px;background:#07081fe0;color:#fff;border-radius:9px;padding:4px 10px;font-size:14px;line-height:1.4}.capa>b .ico{width:16px;height:16px}.hora{left:8px;bottom:8px}.hora,.pos{font-family:var(--ft)}.pos{left:8px;top:8px}.tot{right:8px;bottom:8px}
-.selos{display:flex;flex-direction:column;gap:6px;margin-top:auto}.selo{display:flex;align-items:center;gap:8px;min-height:38px;padding:0 10px;border-radius:10px;background:var(--sup2);color:var(--texto);font-size:14px;font-weight:600;text-decoration:none}a.selo:hover{background:#242a58}.selo .ico{width:18px;height:18px}.selo.ok .s{color:var(--ok)}.selo.hora .s{color:var(--azul)}.selo.erro .s{color:var(--erro)}.selo.pausa .s{color:var(--alerta)}.selo.nada{color:var(--apagado);background:none}td .selo{display:inline-flex}
+.selos{display:flex;flex-direction:column;gap:6px;margin-top:auto}.selo{display:flex;align-items:center;gap:8px;min-height:38px;padding:0 10px;border-radius:10px;background:var(--sup2);color:var(--texto);font-size:14px;font-weight:600;text-decoration:none}a.selo:hover{background:#242a58}.selo .ico{width:18px;height:18px}.selo.ok .s{color:var(--ok)}.selo .motivo{display:block;font-weight:400;font-size:12px;line-height:1.35;color:var(--apagado);padding:2px 0 6px}.selo.erro{align-items:flex-start;padding-top:8px}.detalhe{margin-top:8px;font-size:13px;color:var(--apagado)}.detalhe summary{cursor:pointer;color:var(--azul);font-weight:600;min-height:32px;display:flex;align-items:center}.detalhe dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:6px 0 0}.detalhe dt{color:var(--apagado)}.detalhe dd{margin:0;color:var(--texto);overflow-wrap:anywhere}.selo.hora .s{color:var(--azul)}.selo.erro .s{color:var(--erro)}.selo.pausa .s{color:var(--alerta)}.selo.nada{color:var(--apagado);background:none}td .selo{display:inline-flex}
 .seg{display:inline-flex;background:var(--noite);border:1px solid var(--linha);border-radius:12px;padding:3px}.seg button{min-height:42px;padding:0 14px;border:0;border-radius:9px;background:none;color:var(--texto);font:600 15px var(--fx);cursor:pointer}.seg button[aria-pressed=true]{background:#3b44c8}
 .duelo .lados{display:grid;grid-template-columns:1fr 1fr;gap:12px}.duelo .lados>div{display:flex;gap:12px;background:var(--sup2);border:1px solid transparent;border-radius:14px;padding:14px;min-width:0}.duelo .lados span{display:block;color:var(--apagado);font-size:15px}.duelo em{display:flex;align-items:center;gap:6px;font-style:normal;font-weight:700;font-size:14px;margin-top:4px}.duelo em .ico{width:16px;height:16px;color:var(--ok)}
 .letra{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font:900 24px var(--ft);color:#07081f;flex:none}.lado-A .letra{background:var(--a)}.lado-B .letra{background:var(--b)}.duelo .lado-A.ganhou{border-color:var(--a);box-shadow:0 0 26px rgba(51,140,237,.3)}.duelo .lado-B.ganhou{border-color:var(--b);box-shadow:0 0 26px rgba(231,102,36,.3)}
@@ -411,7 +430,9 @@ input,select,textarea{width:100%;background:var(--noite);color:var(--texto);bord
   <div id="dia-hoje"><?= $grade($hoje) ?></div><div id="dia-amanha" hidden><?= $grade($amanha) ?></div>
 
   <div class="duas">
-    <?php if ($cn !== 'juca'): ?><div class="cartao"><div class="topo-c"><h3>Votação do episódio <?= (int)($V['episodio'] ?? 0) ?: '' ?></h3><a href="#publico">Ver todos os votos</a></div><?= isset($V['A']) ? $duelo($V) : '<div class="vazio">A votação aparece aqui depois do primeiro episódio.</div>' ?></div><?php endif; ?>
+    <?php $novelaViva = (bool)array_filter($dias, fn($d) => ($d['formato'] ?? '') === 'Novela com votação' && ($d['data'] ?? '') >= date('Y-m-d', strtotime('-1 day'))); ?>
+    <?php if ($cn !== 'juca' && !$novelaViva): ?><div class="cartao"><h3>Votação</h3><div class="vazio">A novela com votação acabou no dia <?= $h(date('d/m', strtotime(max(array_map(fn($d) => ($d['formato'] ?? '') === 'Novela com votação' ? $d['data'] : '2000-01-01', $dias ?: [[]]))))) ?>. Hoje o canal é "Nessa cidade": os votos do Léo ficam na aba Votos.</div></div><?php endif; ?>
+    <?php if ($cn !== 'juca' && $novelaViva): ?><div class="cartao"><div class="topo-c"><h3>Votação do episódio <?= (int)($V['episodio'] ?? 0) ?: '' ?></h3><a href="#publico">Ver todos os votos</a></div><?= isset($V['A']) ? $duelo($V) : '<div class="vazio">A votação aparece aqui depois do primeiro episódio.</div>' ?></div><?php endif; ?>
     <div class="cartao"><h3>Saldo de inscritos por dia</h3><div class="graf baixo" data-graf="saldo"></div></div>
   </div>
   <div class="cartao"><div class="topo-c"><h3>Views por dia no YouTube</h3><div class="seg" role="group" aria-label="Período do gráfico"><?php foreach ([7, 14, 30] as $q): ?><button type="button" data-periodo="<?= $q ?>" aria-pressed="<?= $q === 14 ? 'true' : 'false' ?>"><?= $q ?> dias</button><?php endforeach; ?></div></div>
