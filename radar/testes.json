@@ -69,6 +69,17 @@
    "por": "era",
    "medida": "views",
    "inicio": "2026-12-01"
+  },
+  {
+   "id": "suspense",
+   "canais": [
+    "lendas"
+   ],
+   "nome": "Suspense da Cuca contra o Nessa cidade leve",
+   "pergunta": "Uma história de suspense em 2 partes, com cidade escura, rende mais que o Nessa cidade com placar e piada?",
+   "por": "era",
+   "medida": "views",
+   "inicio": "2026-12-23"
   }
  ],
  "mudancas": [
@@ -232,6 +243,14 @@
    ],
    "o_que": "Mais 20 produtos na vitrine do TikTok Shop: 19 entraram na fila, com preço e estoque conferidos",
    "por_que": "Dá uns 23 dias de vídeo sem depender do dono. O picador elétrico ficou de fora por custar R$ 99."
+  },
+  {
+   "data": "2026-12-22",
+   "canais": [
+    "lendas"
+   ],
+   "o_que": "Teste do modelo suspense: \"A cantiga da Cuca\", Parte 1 em 23/12 às 12h e Parte 2 às 18h",
+   "por_que": "Pedido do dono, com base no perfil @naminhacidade_ (1,2 mi de views em 2 vídeos): só a estrutura, história nossa."
   }
  ]
 }

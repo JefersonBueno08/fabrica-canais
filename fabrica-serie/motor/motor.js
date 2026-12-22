@@ -12,16 +12,17 @@ const gente = (c, cab) => p => { const cfg = { som:'#8a5030', iris:'#4a2d18', ve
 const curto = c => orelhas(c) + chapado(ROSTO, c.pele, c.som, -22, -6) + P('M-126 -20C-140 -150 -70 -186 10 -180C100 -180 142 -130 126 -20Q110 -92 60 -104Q-30 -84 -92 -100Q-114 -70 -126 -20Z', c.cab, 9);
 const comprido = c => P('M0 -186C-170 -190 -160 -20 -158 150H158C160 -20 170 -190 0 -186Z', c.cab, 9) + chapado(ROSTO, c.pele, c.som, -22, -6) + P('M-124 0C-140 -110 -80 -170 0 -168C80 -170 140 -110 124 0Q104 -84 20 -116Q-70 -90 -124 0Z', c.cab, 9);
 const careca = c => orelhas(c) + chapado('M-120 -30C-126 -176 126 -176 120 -30C120 62 66 130 0 130C-66 130 -120 62 -120 -30Z', c.pele, c.som, -22, -6) + P('M-124 10Q-140 -50 -118 -80Q-104 -40 -108 10ZM124 10Q140 -50 118 -80Q104 -40 108 10Z', c.cab, 7);
-const ELENCO = { lurdes:LURDES, saci:SACI, iara:IARA, lobisomem:LOBO, teo:TEO, cida:VO, leo:LEO, clara:CLARA,
+const ELENCO = { lia:p => ELENCO.menina(p), bia:p => ELENCO.miuda(p), lurdes:LURDES, saci:SACI, iara:IARA, lobisomem:LOBO, teo:TEO, cida:VO, leo:LEO, clara:CLARA,
   chefe:gente({ pele:'#e0a27c', som:'#bf7c55', cab:'#5a4a44', roupa:'#3b4a7a', roupaS:'#2b365c', gravata:'#e3262e', longa:true }, careca),
   cliente:gente({ pele:'#8d5a3b', som:'#6d4229', cab:'#22141f', roupa:'#3d7bff', roupaS:'#2c5cc4' }, curto),
   freguesa:gente({ pele:'#c98a5c', som:'#a56a40', cab:'#3d1a0b', roupa:'#b0568a', roupaS:'#8b3f6b' }, comprido),
   menino:gente({ pele:'#e9a877', som:'#cf8656', cab:'#a5572f', roupa:'#ffc21a', roupaS:'#d89a10' }, curto),
+  miuda:gente({ pele:'#a86a44', som:'#87502f', cab:'#2a1a14', roupa:'#8fd3ff', roupaS:'#5fb0e6' }, comprido),
   menina:gente({ pele:'#7b4a2e', som:'#5f3621', cab:'#2f2430', roupa:'#ff5f9a', roupaS:'#d43f78' }, comprido),
   gerente:gente({ pele:'#e9b48c', som:'#cc8d62', cab:'#22141f', roupa:'#e3262e', roupaS:'#b0141c', gravata:'#ffc21a', longa:true }, curto) };
 
 // modelo "Na minha cidade" (MODELO-CIDADE.md): camera de verdade, corpo inteiro, chicote. Sem esse campo, tudo fica como sempre foi.
-const CINE = ROT.modelo === 'cidade';
+const CINE = ['cidade', 'suspense'].includes(ROT.modelo), SUS = ROT.modelo === 'suspense';   // suspense: cenario apagado, garoa, neblina e destaque vermelho
 
 // ---------- poses: cada uma devolve olhos, boca e bracos no instante t ----------
 const ab = (ex, ey, hx, hy, mao = 'aberta') => ({ bE:{ e:[-ex, ey], h:[-hx, hy], mao, ang:-105 }, bD:{ e:[ex, ey], h:[hx, hy], mao, ang:-75 } });
@@ -59,7 +60,7 @@ const FEIRA = t => CASAS(t, false) + P('M60 700H1020L1060 860H20Z', '#f0512d', 1
 const PALCO = t => `<rect width="1080" height="1920" fill="#2b1f52"/><path d="M540 -100L60 1900H1020Z" fill="#ffe9a8" opacity=".25"/>${P('M-100 -100H230Q250 900 60 1960H-100Z', '#c2345c', 12)}${P('M1180 -100H850Q830 900 1020 1960H1180Z', '#c2345c', 12)}`;
 const AZULEJO = t => { let a = '<rect x="-100" y="-100" width="1280" height="2120" fill="#9fd3da"/>'; for(let i = 0; i < 9; i++) for(let j = 0; j < 15; j++) a += `<rect x="${i * 130 - 30}" y="${j * 130 - 20}" width="122" height="122" rx="10" fill="${(i + j) % 2 ? '#bfe9ee' : '#d9f4f5'}"/>`; return a; };
 const FUNDOS = { pensao:t => PENSAO(t), pensao_aberta:t => PENSAO(t, [1, 1, 1]), sala:t => SALA(t, false), sala_noite:t => SALA(t, true), escritorio:t => ESCRITORIO(t, false), escritorio_noite:t => ESCRITORIO(t, true),
-  padaria:t => INTERIOR(t), fachada_padaria:t => FACHADA(t, '7', 1e9, 1e9), cozinha:t => COZINHA(t, false), cozinha_noite:t => COZINHA(t, true), cozinha_apagada:t => COZINHA(t, true, true), rua:t => CASAS(t, false), rua_noite:t => CASAS(t, true), feira:FEIRA, palco:PALCO, cidade:t => CIDADE(t, false), cidade_noite:t => CIDADE(t, true), deposito:DEPOSITO, porta:t => PORTA(t, 0), porta_aberta:t => PORTA(t, 1), banheiro:AZULEJO,
+  padaria:t => INTERIOR(t), fachada_padaria:t => FACHADA(t, '7', 1e9, 1e9), cozinha:t => COZINHA(t, false), cozinha_noite:t => COZINHA(t, true), cozinha_apagada:t => COZINHA(t, true, true), rua:t => CASAS(t, false), rua_noite:t => CASAS(t, true), feira:FEIRA, palco:PALCO, cidade:t => CIDADE(t, false), cidade_noite:t => CIDADE(t, true), vila:t => CIDADE(t, false, true), vila_noite:t => CIDADE(t, true, true), deposito:DEPOSITO, porta:t => PORTA(t, 0), porta_aberta:t => PORTA(t, 1), banheiro:AZULEJO,
   noite:t => `<defs><linearGradient id="noite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141a4a"/><stop offset="1" stop-color="#5a3f94"/></linearGradient></defs><rect x="-100" y="-100" width="1280" height="2120" fill="url(#noite)"/>${ESTRELAS(t)}<path d="M-100 1560V1330h150v-80h120v130h170v-190h130v210h190v-130h150v90h170v-170h200v860H-100z" fill="#1c1538"/>` };
 const fundo = (nome, t) => { const [a, b] = String(nome).split(':');
   if(a === 'raios') return raios(...pega(CORES, b || 'laranja', 'cor de raios'), t);
@@ -176,11 +177,12 @@ function cenaCine(p, t){
   if(c.tranco) treme.push(tremor(t, quando(typeof c.tranco === 'object' ? c.tranco : {}, i, desde + .05), 34, .5));
   if(c.carimbo) treme.push(tremor(t, quando(typeof c.carimbo === 'string' ? {} : c.carimbo, i, desde + .3) + .14, 20));
   const [dx, dy] = treme.reduce((a, b) => [a[0] + b[0], a[1] + b[1]]), q = foco(p), desf = L.foco > .02 && q, W = 1400 / L.z, H = 2300 / L.z;
-  const longe = fundo(c.fundo, t) + coisas(p, t, true) + (desf ? pessoas(p, t, x => x !== q) : ''), perto = (desf ? pessoas(p, t, x => x === q) : pessoas(p, t)) + (c.balcao ? BALCAO(1440) : '') + coisas(p, t);
+  const longe = (SUS && !c.lembranca && /noite|porta/.test(c.fundo) ? `<g style="filter:saturate(.45) brightness(.6) contrast(1.08)">${fundo(c.fundo, t)}</g>` : fundo(c.fundo, t)) + coisas(p, t, true) + (desf ? pessoas(p, t, x => x !== q) : ''), perto = (desf ? pessoas(p, t, x => x === q) : pessoas(p, t)) + (c.balcao ? BALCAO(1440) : '') + coisas(p, t);
   let s = cam(L.z, L.x, L.y, dx, dy, (desf ? `<filter id="lente" filterUnits="userSpaceOnUse" x="${L.x - W / 2}" y="${L.y - H / 2}" width="${W}" height="${H}"><feGaussianBlur stdDeviation="${L.foco * 11 / L.z}"/></filter><g filter="url(#lente)">${longe}</g>` : longe) + perto);
   if(c.lanterna){ const [a, b = a] = c.lanterna.de ? [c.lanterna.de, c.lanterna.para] : [c.lanterna], m = eIO(prog(t, desde, p.fim - desde - .2)), ac = c.lanterna.acende ? prog(t, quando({ quando:c.lanterna.acende }, i, desde), .25) : 0;
     s += `<radialGradient id="lant" gradientUnits="userSpaceOnUse" cx="${lerp(a[0], b[0], m) + Math.sin(t * 3) * 14}" cy="${lerp(a[1], b[1], m) + Math.cos(t * 2.3) * 12}" r="${lerp(400, 2600, ac)}"><stop offset=".72" stop-color="#0b0618" stop-opacity="0"/><stop offset="1" stop-color="#0b0618" stop-opacity="${.88 * (1 - ac)}"/></radialGradient><rect width="1080" height="1920" fill="url(#lant)"/>`; }
-  return (c.lembranca ? `<g style="filter:sepia(.8) saturate(1.1)">${s}</g>` : s) + VINHETA + cima + extras(p, t);
+  if(SUS && c.chuva) s += NEBLINA(t) + GAROA(t);
+  return (c.lembranca ? `<g style="filter:sepia(.8) saturate(1.1)">${s}</g>` : s) + VINHETA + (SUS ? VINHETA : '') + cima + extras(p, t);
 }
 // troca de plano com chicote: borrao horizontal saindo e entrando (so quando muda o lugar; "corte":"seco" desliga)
 function chicote(p, t, s){
@@ -207,7 +209,7 @@ function PLACAR(t){
 // ---------- legenda ----------
 const COR_QUEM = { teo:'#6ff2b4', cida:'#ffb0c4', lurdes:'#ffb0c4', saci:'#ff8f7a', iara:'#7ff0dc', lobisomem:'#b9c8ff', leo:'#ffcf7a', clara:'#ffd95a' };
 const LEG = []; ROT.cenas.forEach((c, i) => { const forte = new Set((c.destaque || []).map(norm)); for(const d of forte) if(!falasDe(i).some(w => norm(w.w) === d)) throw new Error(`cena ${i + 1}: destaque "${d}" não está na fala`);
-  let b = []; const solta = () => { if(b.length) LEG.push([b, COR_QUEM[c.quem] || '#ffd02e', i]); b = []; };
+  let b = []; const solta = () => { if(b.length) LEG.push([b, SUS ? '#ff5a4f' : COR_QUEM[c.quem] || '#ffd02e', i]); b = []; };
   for(const w of falasDe(i)){ b.push({ ...w, forte:forte.has(norm(w.w)) }); if(b.length === 3 || /[.,!?:…]$/.test(w.w) || b.map(x => x.w).join(' ').length > 13) solta(); } solta(); });
 function alturaLegenda(p, t){   // sempre abaixo do queixo de quem esta em cena
   if(CINE && p.i < nVot) return p.c.conta ? 1392 : 1470;

@@ -1,0 +1,885 @@
+{
+ "serie": "pensao",
+ "modelo": "suspense",
+ "avulso": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, a cantiga não espantava a Cuca 🌙 (Parte 2)",
+ "musica": "suspense",
+ "cenas": [
+  {
+   "fala": "Lá de cima, alguém cantava a minha cantiga. Igualzinha. Só que mais grossa.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     830,
+     600,
+     1.2
+    ],
+    "para": [
+     850,
+     400,
+     1.9
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "cuca",
+     "lugar": [
+      830,
+      0.75,
+      650
+     ],
+     "mudo": true,
+     "inclina": 12
+    },
+    {
+     "tipo": "musica",
+     "lugar": "alto_esquerda",
+     "quando": "cantava"
+    }
+   ],
+   "lanterna": {
+    "de": [
+     540,
+     700
+    ],
+    "para": [
+     580,
+     730
+    ]
+   },
+   "destaque": [
+    "grossa"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Aí eu entendi o que a Dona Zefa quis dizer.",
+   "quem": "lia",
+   "fundo": "rua_noite",
+   "lembranca": true,
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "bravo"
+    }
+   ],
+   "destaque": [
+    "entendi"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "A cantiga nunca espantou a Cuca.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto"
+    }
+   ],
+   "destaque": [
+    "nunca"
+   ]
+  },
+  {
+   "fala": "Ela mostrava onde tinha criança.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     540,
+     1000,
+     0.75
+    ],
+    "para": [
+     540,
+     1000,
+     0.9
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_esquerda",
+     "quando": "mostrava"
+    },
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "criança."
+    }
+   ],
+   "destaque": [
+    "criança"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Toda mãe cantando, toda noite, era uma luz acesa pra ela.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     -400,
+     700,
+     0.9
+    ],
+    "para": [
+     300,
+     700,
+     0.9
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "cuca",
+     "lugar": [
+      -500,
+      0.75,
+      540
+     ],
+     "mudo": true,
+     "anda": 120
+    }
+   ],
+   "lanterna": {
+    "de": [
+     560,
+     700
+    ],
+    "para": [
+     600,
+     730
+    ]
+   },
+   "destaque": [
+    "luz"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "E eu, cantando a noite inteira, era a luz mais forte da rua.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste"
+    }
+   ],
+   "destaque": [
+    "forte"
+   ]
+  },
+  {
+   "fala": "Os passos foram andando pelo telhado, até a janela da Bia.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     700,
+     420,
+     1.3
+    ],
+    "para": [
+     900,
+     420,
+     1.3
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "cuca",
+     "lugar": [
+      700,
+      0.75,
+      650
+     ],
+     "mudo": true,
+     "anda": 60
+    }
+   ],
+   "lanterna": {
+    "de": [
+     560,
+     700
+    ],
+    "para": [
+     600,
+     730
+    ]
+   },
+   "destaque": [
+    "janela"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Aí veio, na parede: toc, toc, toc.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto"
+    }
+   ],
+   "onda": {
+    "texto": "TOC TOC TOC",
+    "lugar": [
+     780,
+     600
+    ],
+    "quando": "toc,",
+    "som": "impacto"
+   },
+   "destaque": [
+    "toc"
+   ]
+  },
+  {
+   "fala": "A Bia tinha acordado. Com medo. Esperando eu responder.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "nervoso"
+    }
+   ],
+   "lanterna": {
+    "de": [
+     540,
+     800
+    ],
+    "para": [
+     580,
+     830
+    ]
+   },
+   "destaque": [
+    "responder"
+   ]
+  },
+  {
+   "fala": "Se eu batesse de volta, a Cuca ia saber que tinha criança acordada ali.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "nervoso"
+    }
+   ],
+   "destaque": [
+    "saber"
+   ]
+  },
+  {
+   "fala": "Se eu ficasse quieta, a Bia ia sair do quarto pra me procurar.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "triste"
+    }
+   ],
+   "destaque": [
+    "procurar"
+   ]
+  },
+  {
+   "fala": "Então eu fiz a coisa mais difícil da minha vida.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "pensa"
+    }
+   ],
+   "pausa": 0.3,
+   "destaque": [
+    "difícil"
+   ]
+  },
+  {
+   "fala": "Abri a porta da frente. E saí, cantando, no meio da neblina.",
+   "quem": "lia",
+   "fundo": "porta_aberta",
+   "camera": {
+    "de": [
+     600,
+     900,
+     1.3
+    ],
+    "para": [
+     400,
+     1000,
+     1
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "canta",
+     "lugar": [
+      300,
+      0.6
+     ],
+     "anda": -60
+    }
+   ],
+   "destaque": [
+    "cantando"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Bem alto. Pra rua inteira ouvir.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1000,
+     0.8
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "canta",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "alto."
+    }
+   ],
+   "destaque": [
+    "inteira"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Lá no telhado, a cantiga dela parou.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     830,
+     450,
+     1.3
+    ],
+    "para": [
+     850,
+     400,
+     1.9
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "cuca",
+     "lugar": [
+      830,
+      0.75,
+      650
+     ],
+     "mudo": true,
+     "inclina": -14
+    }
+   ],
+   "lanterna": {
+    "de": [
+     540,
+     700
+    ],
+    "para": [
+     580,
+     730
+    ]
+   },
+   "destaque": [
+    "parou"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "E ela desceu atrás de mim.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     700,
+     800,
+     1.2
+    ],
+    "para": [
+     540,
+     950,
+     1
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cuca",
+     "lugar": [
+      760,
+      1.2,
+      0
+     ],
+     "mudo": true,
+     "atras": true
+    }
+   ],
+   "tranco": {
+    "quando": "desceu"
+   },
+   "lanterna": {
+    "de": [
+     420,
+     800
+    ],
+    "para": [
+     460,
+     830
+    ]
+   },
+   "destaque": [
+    "mim"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Eu andei a noite inteira. Cantando. Sem olhar pra trás.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     -500,
+     1040,
+     1
+    ],
+    "para": [
+     -100,
+     1040,
+     1
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "canta",
+     "lugar": [
+      -420,
+      0.55
+     ],
+     "anda": 100
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cuca",
+     "lugar": [
+      -900,
+      1.2,
+      0
+     ],
+     "mudo": true,
+     "anda": 100,
+     "atras": true
+    }
+   ],
+   "destaque": [
+    "trás"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Eu sentia a respiração dela no meu pescoço.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     560,
+     900,
+     1.6
+    ],
+    "para": [
+     580,
+     820,
+     2
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "nervoso",
+     "lugar": [
+      560,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cuca",
+     "lugar": [
+      700,
+      1.3,
+      0
+     ],
+     "mudo": true,
+     "atras": true,
+     "inclina": 20
+    }
+   ],
+   "lanterna": {
+    "de": [
+     560,
+     760
+    ],
+    "para": [
+     600,
+     790
+    ]
+   },
+   "destaque": [
+    "pescoço"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Até que o céu começou a clarear.",
+   "quem": "lia",
+   "fundo": "vila",
+   "camera": {
+    "de": [
+     540,
+     900,
+     0.8
+    ],
+    "para": [
+     540,
+     1000,
+     1
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "destaque": [
+    "clarear"
+   ],
+   "pausa": 0.3
+  },
+  {
+   "fala": "Quando eu olhei pra trás, a neblina tinha ido embora. E ela também.",
+   "quem": "lia",
+   "fundo": "vila",
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1000,
+     0.8
+    ],
+    "quando": "neblina"
+   },
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "destaque": [
+    "também"
+   ]
+  },
+  {
+   "fala": "Eu voltei correndo pra casa.",
+   "quem": "lia",
+   "fundo": "porta",
+   "camera": {
+    "de": [
+     200,
+     1000,
+     1.2
+    ],
+    "para": [
+     500,
+     1000,
+     1
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": [
+      100,
+      0.6
+     ],
+     "anda": 180
+    }
+   ],
+   "destaque": [
+    "casa"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Encostei a mão na parede do quarto da Bia, e bati três vezes.",
+   "quem": "lia",
+   "fundo": "sala",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "segura"
+    }
+   ],
+   "onda": {
+    "texto": "TOC TOC TOC",
+    "lugar": [
+     780,
+     600
+    ],
+    "quando": "vezes.",
+    "som": "impacto"
+   },
+   "destaque": [
+    "três"
+   ]
+  },
+  {
+   "fala": "Do outro lado, ela bateu três de volta.",
+   "quem": "lia",
+   "fundo": "sala",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "comemora"
+    }
+   ],
+   "onda": {
+    "texto": "TOC TOC TOC",
+    "lugar": [
+     300,
+     600
+    ],
+    "quando": "volta.",
+    "som": "impacto"
+   },
+   "destaque": [
+    "volta"
+   ]
+  },
+  {
+   "fala": "Hoje, ninguém mais canta sozinho nessa cidade.",
+   "quem": "lia",
+   "fundo": "vila",
+   "camera": {
+    "de": [
+     540,
+     1000,
+     0.8
+    ],
+    "para": [
+     540,
+     1050,
+     1
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": [
+      250,
+      0.5
+     ]
+    },
+    {
+     "quem": "lia",
+     "pose": "normal",
+     "lugar": [
+      540,
+      0.55
+     ]
+    },
+    {
+     "quem": "bia",
+     "pose": "feliz",
+     "lugar": [
+      800,
+      0.42
+     ]
+    }
+   ],
+   "destaque": [
+    "sozinho"
+   ]
+  },
+  {
+   "fala": "Toda noite, a gente canta junto, na praça. Assim a Cuca não consegue escolher ninguém.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     540,
+     1050,
+     1.1
+    ],
+    "para": [
+     540,
+     1050,
+     0.8
+    ]
+   },
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "canta",
+     "lugar": [
+      100,
+      0.5
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "canta",
+     "lugar": [
+      330,
+      0.5
+     ]
+    },
+    {
+     "quem": "lia",
+     "pose": "canta",
+     "lugar": [
+      560,
+      0.55
+     ]
+    },
+    {
+     "quem": "cida",
+     "pose": "canta",
+     "lugar": [
+      780,
+      0.5
+     ]
+    },
+    {
+     "quem": "bia",
+     "pose": "canta",
+     "lugar": [
+      980,
+      0.42
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto",
+     "quando": "junto,"
+    }
+   ],
+   "destaque": [
+    "junto",
+    "ninguém"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "E na sua casa? Quem cantava pra você dormir?",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.82
+    ],
+    "para": "rosto"
+   },
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "aponta",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "destaque": [
+    "dormir"
+   ],
+   "chuva": true
+  }
+ ],
+ "textos": {
+  "shorts_titulo": "Nessa cidade, a cantiga não espantava a Cuca 🌙 (Parte 2)",
+  "descricao": "A cantiga nunca espantou a Cuca. Ela mostrava o caminho.\n#nessacidade #lendasbrasileiras #folclorebrasileiro #cuca #historiadeterror",
+  "tags": [
+   "nessa cidade",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "cuca",
+   "história de terror",
+   "desenho animado"
+  ],
+  "tiktok": "Nessa cidade, a cantiga não espantava a Cuca 🌙 (Parte 2) #nessacidade #folclorebrasileiro #cuca"
+ },
+ "instagram": true
+}

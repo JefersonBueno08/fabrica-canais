@@ -1,0 +1,777 @@
+{
+ "serie": "pensao",
+ "modelo": "suspense",
+ "avulso": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, a Cuca só entra onde ninguém está cantando 🌙 (Parte 1)",
+ "musica": "suspense",
+ "cenas": [
+  {
+   "fala": "Nessa cidade, toda mãe canta a mesma cantiga antes de dormir.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.82
+    ],
+    "quando": "cidade,"
+   },
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "canta",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "destaque": [
+    "cantiga"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Porque a Cuca só entra na casa onde ninguém está cantando.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     -300,
+     1000,
+     0.9
+    ],
+    "para": [
+     200,
+     1000,
+     0.9
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "cuca",
+     "lugar": [
+      -420,
+      1.2,
+      0
+     ],
+     "mudo": true,
+     "anda": 50,
+     "atras": true
+    }
+   ],
+   "lanterna": {
+    "de": [
+     560,
+     780
+    ],
+    "para": [
+     600,
+     810
+    ]
+   },
+   "destaque": [
+    "Cuca",
+    "ninguém"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Ela vem com a neblina, depois da meia-noite.",
+   "quem": "lia",
+   "fundo": "noite",
+   "camera": "tudo",
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "texto": "00:00"
+    }
+   ],
+   "destaque": [
+    "neblina"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Alta, magra, chapéu de palha, andando por cima dos telhados.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     830,
+     1150,
+     1.4
+    ],
+    "para": [
+     830,
+     400,
+     1.15
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "cuca",
+     "lugar": [
+      800,
+      0.75,
+      650
+     ],
+     "mudo": true,
+     "anda": 25
+    }
+   ],
+   "lanterna": {
+    "de": [
+     540,
+     640
+    ],
+    "para": [
+     580,
+     670
+    ]
+   },
+   "destaque": [
+    "telhados"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Quando a cantiga para, ela escuta.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     840,
+     420,
+     1.7
+    ],
+    "para": [
+     850,
+     380,
+     2.1
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "cuca",
+     "lugar": [
+      830,
+      0.75,
+      650
+     ],
+     "mudo": true,
+     "inclina": -14
+    }
+   ],
+   "lanterna": {
+    "de": [
+     560,
+     760
+    ],
+    "para": [
+     600,
+     790
+    ]
+   },
+   "destaque": [
+    "escuta"
+   ],
+   "pausa": 0.3,
+   "chuva": true
+  },
+  {
+   "fala": "E desce.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     830,
+     500,
+     1.6
+    ],
+    "para": [
+     830,
+     900,
+     1.2
+    ],
+    "quando": "desce."
+   },
+   "objetos": [
+    {
+     "tipo": "cuca",
+     "lugar": [
+      830,
+      1.15,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "tranco": {
+    "quando": "desce."
+   },
+   "lanterna": {
+    "de": [
+     560,
+     760
+    ],
+    "para": [
+     600,
+     790
+    ]
+   },
+   "destaque": [
+    "desce"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Minha mãe cantou pra mim todas as noites.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "lembranca": true,
+   "camera": "aproxima",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "canta",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "bia",
+     "pose": "feliz",
+     "lugar": "direita",
+     "tamanho": "pequeno"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto",
+     "quando": "noites."
+    }
+   ],
+   "destaque": [
+    "mãe"
+   ]
+  },
+  {
+   "fala": "Até a noite em que ela ficou rouca.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "lembranca": true,
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "triste"
+    }
+   ],
+   "destaque": [
+    "rouca"
+   ]
+  },
+  {
+   "fala": "Ela parou só um minutinho, pra beber água.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "lembranca": true,
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "normal"
+    }
+   ],
+   "destaque": [
+    "minutinho"
+   ]
+  },
+  {
+   "fala": "De manhã, a cadeira dela estava vazia. E a janela, aberta.",
+   "quem": "lia",
+   "fundo": "sala",
+   "camera": {
+    "de": [
+     540,
+     980,
+     1.5
+    ],
+    "para": [
+     540,
+     960,
+     1.05
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"#a8643a\"><path d=\"M-170 140Q0 200 170 140\" fill=\"none\" stroke-width=\"18\"/><path d=\"M-110 150V-20M110 150V-20M-110 -20V-260M110 -20V-260\"/><rect x=\"-130\" y=\"-40\" width=\"260\" height=\"44\" rx=\"10\"/><rect x=\"-120\" y=\"-280\" width=\"240\" height=\"40\" rx=\"10\"/><path d=\"M-70 -240V-40M0 -240V-40M70 -240V-40\" stroke-width=\"10\"/></g>",
+     "lugar": "centro"
+    }
+   ],
+   "tranco": {
+    "quando": "aberta."
+   },
+   "destaque": [
+    "vazia",
+    "aberta"
+   ],
+   "pausa": 0.3
+  },
+  {
+   "fala": "Desde aquele dia, quem canta sou eu.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste"
+    }
+   ],
+   "destaque": [
+    "eu"
+   ]
+  },
+  {
+   "fala": "Pra minha irmãzinha, a Bia. Ela tem cinco anos.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "camera": {
+    "de": "meio",
+    "para": "rosto",
+    "quem": "bia",
+    "quando": "Bia."
+   },
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "feliz"
+    },
+    {
+     "quem": "bia",
+     "pose": "feliz",
+     "tamanho": "pequeno"
+    }
+   ],
+   "destaque": [
+    "Bia"
+   ]
+  },
+  {
+   "fala": "Eu canto até ela dormir. E depois continuo, baixinho, a noite inteira.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "camera": "aproxima",
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "canto"
+    }
+   ],
+   "destaque": [
+    "inteira"
+   ]
+  },
+  {
+   "fala": "A Bia inventou uma regra só nossa.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "explica"
+    }
+   ],
+   "destaque": [
+    "regra"
+   ]
+  },
+  {
+   "fala": "Se ela acordar com medo, bate três vezes na parede.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   },
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "nervoso"
+    }
+   ],
+   "onda": {
+    "texto": "TOC TOC TOC",
+    "lugar": [
+     780,
+     620
+    ],
+    "quando": "três",
+    "som": "impacto"
+   },
+   "destaque": [
+    "três"
+   ]
+  },
+  {
+   "fala": "Se eu bater três de volta, ela sabe que eu tô ali. Acordada.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "confiante"
+    }
+   ],
+   "onda": {
+    "texto": "TOC TOC TOC",
+    "lugar": [
+     300,
+     620
+    ],
+    "quando": "volta,",
+    "som": "impacto"
+   },
+   "destaque": [
+    "Acordada"
+   ]
+  },
+  {
+   "fala": "A única que nunca cantava era a Dona Zefa. Ela mora sozinha.",
+   "quem": "lia",
+   "fundo": "rua_noite",
+   "camera": "aproxima",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "destaque": [
+    "Zefa",
+    "sozinha"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Menina, a Cuca não tem medo de cantiga.",
+   "quem": "cida",
+   "fundo": "rua_noite",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "bravo"
+    }
+   ],
+   "destaque": [
+    "medo"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Ela escuta, pra saber onde tem criança.",
+   "quem": "cida",
+   "fundo": "rua_noite",
+   "camera": {
+    "de": "rosto",
+    "para": "rosto"
+   },
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "bravo"
+    }
+   ],
+   "lanterna": {
+    "de": [
+     540,
+     760
+    ],
+    "para": [
+     580,
+     790
+    ]
+   },
+   "destaque": [
+    "criança"
+   ],
+   "pausa": 0.3,
+   "chuva": true
+  },
+  {
+   "fala": "Eu achei que era coisa de gente velha.",
+   "quem": "lia",
+   "fundo": "rua_noite",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "feliz"
+    }
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Até a noite da maior neblina que essa cidade já teve.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     540,
+     1000,
+     0.72
+    ],
+    "para": [
+     540,
+     1000,
+     0.9
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "cuca",
+     "lugar": [
+      -700,
+      1.1,
+      0
+     ],
+     "mudo": true,
+     "atras": true,
+     "anda": 40
+    }
+   ],
+   "destaque": [
+    "neblina"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Eu cantava, como sempre.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "cantava,"
+    }
+   ]
+  },
+  {
+   "fala": "Aí, no telhado, eu ouvi passos.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "camera": {
+    "de": "rosto",
+    "para": "meio",
+    "quando": "passos."
+   },
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto"
+    }
+   ],
+   "onda": {
+    "texto": "TUM. TUM.",
+    "lugar": [
+     540,
+     420
+    ],
+    "quando": "passos.",
+    "som": "impacto"
+   },
+   "destaque": [
+    "passos"
+   ]
+  },
+  {
+   "fala": "Bem em cima do quarto da Bia.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     830,
+     900,
+     1.1
+    ],
+    "para": [
+     830,
+     420,
+     1.4
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "cuca",
+     "lugar": [
+      830,
+      0.75,
+      650
+     ],
+     "mudo": true
+    }
+   ],
+   "lanterna": {
+    "de": [
+     560,
+     700
+    ],
+    "para": [
+     600,
+     730
+    ]
+   },
+   "destaque": [
+    "Bia"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Eu cantei mais alto, pra ela ir embora.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "camera": "rosto",
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "alto,"
+    }
+   ],
+   "destaque": [
+    "alto"
+   ]
+  },
+  {
+   "fala": "Os passos pararam.",
+   "quem": "lia",
+   "fundo": "noite",
+   "camera": "tudo",
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto"
+    }
+   ],
+   "destaque": [
+    "pararam"
+   ],
+   "pausa": 0.4,
+   "chuva": true
+  },
+  {
+   "fala": "E alguém, lá em cima, começou a cantar junto comigo.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "camera": {
+    "de": [
+     830,
+     560,
+     1.3
+    ],
+    "para": [
+     850,
+     400,
+     2
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "cuca",
+     "lugar": [
+      830,
+      0.75,
+      650
+     ],
+     "mudo": true,
+     "inclina": 12
+    },
+    {
+     "tipo": "musica",
+     "lugar": "alto_esquerda",
+     "quando": "cantar"
+    }
+   ],
+   "lanterna": {
+    "de": [
+     540,
+     700
+    ],
+    "para": [
+     580,
+     730
+    ]
+   },
+   "carimbo": {
+    "texto": "CONTINUA",
+    "quando": "comigo."
+   },
+   "destaque": [
+    "junto"
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Parte dois, às seis da tarde.",
+   "quem": "lia",
+   "fundo": "noite",
+   "camera": "tudo",
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto"
+    }
+   ],
+   "destaque": [
+    "seis"
+   ],
+   "chuva": true
+  }
+ ],
+ "textos": {
+  "shorts_titulo": "Nessa cidade, a Cuca só entra onde ninguém está cantando 🌙 (Parte 1)",
+  "descricao": "Toda mãe canta a mesma cantiga antes de dormir. A Lia descobriu por quê.\n#nessacidade #lendasbrasileiras #folclorebrasileiro #cuca #historiadeterror",
+  "tags": [
+   "nessa cidade",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "cuca",
+   "história de terror",
+   "desenho animado"
+  ],
+  "tiktok": "Nessa cidade, a Cuca só entra onde ninguém está cantando 🌙 (Parte 1) #nessacidade #folclorebrasileiro #cuca"
+ },
+ "instagram": true
+}

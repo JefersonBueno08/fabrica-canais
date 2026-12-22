@@ -1,5 +1,5 @@
 // Modelo "Na minha cidade": cenarios largos, bichos, pernas e efeitos de cinema. A camera e a montagem ficam no motor.js.
-const PISO = { cidade:1290, cidade_noite:1290, deposito:1400, porta:1400 };   // y do chao de cada cenario (pes e bichos apoiam aqui)
+const PISO = { cidade:1290, cidade_noite:1290, vila:1290, vila_noite:1290, deposito:1400, porta:1400 };   // y do chao de cada cenario (pes e bichos apoiam aqui)
 
 const JANELA = (x, y, noite, i) => R(x, y, 96, 120, noite ? (i % 3 ? '#ffe08a' : '#3a3566') : '#9fe0f5', 8, 9) + `<path d="M${x + 48} ${y + 4}v112M${x + 4} ${y + 60}h88" stroke="${INK}" stroke-width="7"/>` + R(x - 10, y + 120, 116, 18, '#fff3dc', 4, 7);
 function CASA(x, w, alt, cor, telha, noite, i){
@@ -15,12 +15,12 @@ function LOJA(x, w, alt, cor, faixa, nome, noite){
 }
 const ARVORE = (x, t, noite) => R(x - 17, 1040, 34, 200, '#8a5a3a', 4, 10) + G(x, 1050, 1, Math.sin(t * 1.3 + x) * 1.5, P('M-120 0C-170 -70 -110 -150 -70 -150C-60 -230 70 -230 76 -150C130 -140 160 -60 110 0Z', noite ? '#2c6b57' : '#4db277', 11));
 const POSTE = (x, noite) => `<path d="M${x} 1260V720q0-50 60-50" stroke="${INK}" stroke-width="30" fill="none"/><path d="M${x} 1256V720q0-50 60-50" stroke="#57506b" stroke-width="13" fill="none"/>` + P(`M${x + 34} 690h70l-14-44h-42z`, '#57506b', 9) + (noite ? `<path d="M${x + 34} 694L${x - 90} 1280H${x + 230}L${x + 104} 694Z" fill="#ffe9a8" opacity=".2"/>` : '');
-function CIDADE(t, noite){
+function CIDADE(t, noite, terror){   // terror: vila escura do modelo suspense, sem bandeirinha nem letreiro da serie
   const bandeira = [...Array(26)].map((_, i) => { const x = -860 + i * 110, y = 400 + Math.sin((i % 9) / 8 * Math.PI) * 60 + Math.sin(t * 3 + i) * 5; return P(`M${x} ${y}h70l-35 62z`, ['#f0512d', '#ffc21a', '#3d7bff', '#36b87b'][i % 4], 7); }).join('') + `<path d="M${[...Array(26)].map((_, i) => `${-860 + i * 110} ${400 + Math.sin((i % 9) / 8 * Math.PI) * 60 + Math.sin(t * 3 + i) * 5}h70`).join('L')}" stroke="${INK}" stroke-width="7" fill="none"/>`;
   return `<defs><linearGradient id="ceuC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${noite ? '#141a4a' : '#5cc3ee'}"/><stop offset="1" stop-color="${noite ? '#5a3f94' : '#d6f3fb'}"/></linearGradient></defs><rect x="-1400" y="-900" width="3900" height="2200" fill="url(#ceuC)"/>`
     + (noite ? ESTRELAS(t) + LUA(840, 260, 90) : nuvens(t) + `<circle cx="900" cy="180" r="90" fill="#ffd95a"/>`) + `<path d="M-1400 1000Q-900 620 -420 820T420 700T1240 790T2500 700V1300H-1400Z" fill="${noite ? '#3a3577' : '#8fd3a6'}"/>`
-    + CASA(-1130, 330, 520, noite ? '#8a5f7c' : '#ffb394', '#d9643a', noite, 0) + CASA(-760, 360, 660, noite ? '#5f6aa0' : '#a9c8f5', '#8a4fb0', noite, 1) + CASA(-350, 300, 500, noite ? '#8d7a6a' : '#ffe08a', '#d9643a', noite, 2) + LOJA(10, 600, 600, noite ? '#b98f6a' : '#ffcf86', '#f0512d', ROT.serie !== 'padaria' ? 'PENSÃO DA LURDES' : 'PADARIA DA CIDA', noite)
-    + CASA(670, 320, 560, noite ? '#6d5b9a' : '#c9b3ee', '#b93518', noite, 3) + LOJA(1050, 560, 680, noite ? '#7f93a8' : '#e6f0f7', '#3d7bff', ROT.serie === 'leo' ? 'FLORES DA CLARA' : ROT.serie === 'pensao' ? 'RÁDIO' : 'MERCADÃO', noite) + CASA(1670, 340, 520, noite ? '#8a5f7c' : '#ffb394', '#8a4fb0', noite, 1) + bandeira
+    + CASA(-1130, 330, 520, noite ? '#8a5f7c' : '#ffb394', '#d9643a', noite, 0) + CASA(-760, 360, 660, noite ? '#5f6aa0' : '#a9c8f5', '#8a4fb0', noite, 1) + CASA(-350, 300, 500, noite ? '#8d7a6a' : '#ffe08a', '#d9643a', noite, 2) + LOJA(10, 600, 600, noite ? '#b98f6a' : '#ffcf86', '#f0512d', terror ? 'MERCEARIA' : ROT.serie !== 'padaria' ? 'PENSÃO DA LURDES' : 'PADARIA DA CIDA', noite)
+    + CASA(670, 320, 560, noite ? '#6d5b9a' : '#c9b3ee', '#b93518', noite, 3) + LOJA(1050, 560, 680, noite ? '#7f93a8' : '#e6f0f7', '#3d7bff', terror ? 'FARMÁCIA' : ROT.serie === 'leo' ? 'FLORES DA CLARA' : ROT.serie === 'pensao' ? 'RÁDIO' : 'MERCADÃO', noite) + CASA(1670, 340, 520, noite ? '#8a5f7c' : '#ffb394', '#8a4fb0', noite, 1) + (terror ? '' : bandeira)
     + [-390, 640, 1640].map(x => ARVORE(x, t, noite)).join('') + [-800, 1020].map(x => POSTE(x, noite)).join('')
     + `<rect x="-1400" y="1200" width="3900" height="150" fill="${noite ? '#8b7fa6' : '#e4d8e0'}" stroke="${INK}" stroke-width="11"/><path d="${[...Array(26)].map((_, i) => `M${-1300 + i * 150} 1206l-34 138`).join('')}" stroke="${noite ? '#74698f' : '#c8b6c6'}" stroke-width="7"/><rect x="-1400" y="1350" width="3900" height="1400" fill="${noite ? '#3a3552' : '#6a627f'}" stroke="${INK}" stroke-width="11"/><path d="${[...Array(13)].map((_, i) => `M${-1300 + i * 300} 1720h170`).join('')}" stroke="#ffc21a" stroke-width="22"/>`;
 }
@@ -61,3 +61,19 @@ function ONDA(t, a, x, y, txt){
   const u = t - a; if(u < 0 || u > 1.1) return '';
   return [0, .13, .26].map(d => { const k = prog(u, d, .6); return k > 0 && k < 1 ? `<circle cx="${x}" cy="${y}" r="${80 + eOut(k) * 420}" fill="none" stroke="#fff" stroke-width="${22 * (1 - k)}" opacity="${1 - k}"/>` : ''; }).join('') + G(x, y, eBack(prog(u, 0, .2)) * (1 - prog(u, .9, .2)), -8 + Math.sin(u * 40) * 3 * (1 - prog(u, 0, .6)), texto(0, 60, Math.min(210, 860 / largura(100, txt) * 100), esc(txt), '#ffd02e', contorno(34)));
 }
+
+// modelo suspense: garoa caindo e neblina passando, desenhadas na tela por cima da cena
+const GAROA = t => `<g stroke="#c9d6ff" stroke-width="4" stroke-linecap="round" opacity=".35">${[...Array(70)].map((_, i) => { const x = (i * 157.3 + t * 260) % 1300 - 110, y = (i * 263.7 + t * 1500) % 2100 - 90; return `<path d="M${x} ${y}l-26 74"/>`; }).join('')}</g>`;
+const NEBLINA = t => `<filter id="nebf" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter><g filter="url(#nebf)">` + [[300, 1350, .18, 40], [800, 1500, .22, -30], [500, 1700, .2, 25], [100, 1100, .12, -20]].map(([x, y, o, v]) => `<ellipse cx="${(x + t * v) % 1500 - 200}" cy="${y}" rx="620" ry="120" fill="#b8c2e0" opacity="${o * 1.6}"/>`).join('') + '</g>';
+// a Cuca: pes em y 150, respira, balanca os bracos e vira a cabeca; inclina: graus extras na cabeca
+function CUCA(o, t){
+  const r = Math.sin(t * 1.7), br = Math.sin(t * 1.1) * 9, cab = Math.sin(t * .8) * 5 + (o.inclina || 0), luz = .7 + .3 * Math.sin(t * 6), C = '#2b2145', ln = `stroke="${INK}" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"`;
+  const braco = (lado) => G(80 * lado, -410, [lado, 1], br * lado, `<path d="M0 0Q-150 150 -120 480" fill="none" stroke="${INK}" stroke-width="40" stroke-linecap="round"/><path d="M0 0Q-150 150 -120 480" fill="none" stroke="${C}" stroke-width="22" stroke-linecap="round"/><path d="M-120 480l-30 50M-120 480l0 62M-120 480l30 50" stroke="#e9e2d0" stroke-width="9" stroke-linecap="round"/>`);
+  return `<g ${ln}><path d="M-40 -170L-70 150M40 -170L70 150" stroke-width="40"/><path d="M-40 -170L-70 146M40 -170L70 146" stroke="${C}" stroke-width="22"/></g>` + braco(-1) + braco(1)
+    + G(0, 0, [1, 1 + r * .015], 0, `<path d="M-95 -150Q-120 -430 0 -470Q120 -430 95 -150Z" fill="${C}" ${ln}/>`)
+    + G(0, -470 - r * 6, 1, cab, `<g ${ln}><path d="M-140 -128q-24 70 -12 150M-108 -122q-18 80 -2 150M150 -126q20 60 8 120" stroke="#6b5a3a" stroke-width="9" fill="none"/>`
+      + `<path d="M-70 0Q-85 -140 0 -150Q90 -142 150 -82L270 -62Q282 -30 250 -18L80 -6Q20 24 -70 0Z" fill="#3d6b47"/><path d="M90 -10l14 22 12-20 14 20 12-20 14 20 12-20 14 18" fill="#fff" stroke-width="5"/>`
+      + `<circle cx="30" cy="-96" r="${46 * luz}" fill="#ffd02e" opacity=".25" stroke="none"/><circle cx="30" cy="-96" r="22" fill="#ffd02e"/><path d="M30 -114v36" stroke-width="8"/>`
+      + `<path d="M-150 -130Q0 -180 160 -130Q70 -142 56 -230Q0 -266 -56 -230Q-70 -142 -150 -130Z" fill="#8a6a2a"/><circle cx="-20" cy="-210" r="9" fill="${INK}"/><circle cx="30" cy="-190" r="7" fill="${INK}"/><circle cx="-90" cy="-142" r="7" fill="${INK}"/></g>`);
+}
+BICHOS.cuca = CUCA;
