@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T18:34:28.607Z",
+ "gerado": "2026-12-22T18:51:55.857Z",
  "status": "atencao",
  "itens": [
   {
@@ -53,7 +53,7 @@
   {
    "nome": "Produção (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "1 na fila de produção, nenhum travado",
+   "detalhe": "0 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -65,13 +65,13 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Grana com Nico)",
    "ok": true,
-   "detalhe": "1 agendado(s)",
+   "detalhe": "4 agendado(s)",
    "grave": false
   },
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "4 na fila de produção, nenhum travado",
+   "detalhe": "0 na fila de produção, nenhum travado",
    "grave": false
   },
   {
