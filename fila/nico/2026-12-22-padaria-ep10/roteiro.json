@@ -1,0 +1,414 @@
+{
+ "serie": "padaria",
+ "episodio": 10,
+ "titulo": "O Téo aceitou cem pães e o lucro foi oitenta reais",
+ "gancho": "numero",
+ "musica": "animada",
+ "avulso": false,
+ "placar": [
+  [
+   "DIA",
+   "3/7"
+  ],
+  [
+   "NO CAIXA",
+   "R$ 108",
+   "amarelo"
+  ],
+  [
+   "DÍVIDA",
+   "R$ 654",
+   "amarelo"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "O Téo aceitou cem pães por dois reais cada. Deu lucro? 🥖",
+  "descricao": "Padaria da Cida, dia 3 de 7: cem pães pro restaurante, sinal pago antes e oitenta reais de lucro. Faltam R$ 30 pra parcela. O que você faria?\nComenta A ou B: o mais votado decide o próximo episódio! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "encomenda",
+   "lucro",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "Cem pães por dois reais cada: deu lucro? 🥖 Comenta A ou B! Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "votacao": {
+  "quem": "teo",
+  "A": {
+   "fala": "vende pão quentinho na feira do sábado.",
+   "carta": [
+    "Vender",
+    "na feira"
+   ],
+   "icone": "moeda"
+  },
+  "B": {
+   "fala": "faz outra encomenda pro restaurante, com sinal.",
+   "carta": [
+    "Outra",
+    "encomenda"
+   ],
+   "icone": "ideia"
+  }
+ },
+ "cenas": [
+  {
+   "fala": "Cem pães de uma vez: o Téo aceitou a encomenda!",
+   "destaque": [
+    "Cem",
+    "encomenda"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "100 PÃES",
+    "cor": "verde",
+    "quando": "Cem"
+   },
+   "cortes": [
+    {
+     "quando": "aceitou",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "teo",
+       "pose": "comemora"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Vocês votaram: o Téo aceita a encomenda grande do restaurante.",
+   "destaque": [
+    "votaram",
+    "restaurante"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "carimbo": {
+    "texto": "VOCÊS DECIDIRAM",
+    "cor": "verde",
+    "quando": "votaram"
+   }
+  },
+  {
+   "fala": "Cem pães por dois reais cada. Fechado, garoto?",
+   "quem": "chefe",
+   "destaque": [
+    "Cem",
+    "dois"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "explica",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "balcao": true,
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto_esquerda",
+     "quando": "pães"
+    }
+   ]
+  },
+  {
+   "fala": "Cem pães custam cento e vinte de ingredientes. Falta!",
+   "quem": "teo",
+   "destaque": [
+    "cento",
+    "Falta"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Caixa",
+      "108"
+     ],
+     [
+      "Ingredientes",
+      "- 120"
+     ]
+    ],
+    "total": "FALTAM R$ 12"
+   }
+  },
+  {
+   "fala": "Peça um sinal, Téo. Quem encomenda ajuda a pagar a farinha.",
+   "quem": "cida",
+   "destaque": [
+    "sinal",
+    "farinha"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Cinquenta agora, e o resto na entrega. Combinado?",
+   "quem": "chefe",
+   "destaque": [
+    "Cinquenta",
+    "entrega"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "confiante",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ],
+   "balcao": true,
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 158",
+     "cor": "verde",
+     "quando": "Cinquenta"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "quando": "Cinquenta"
+    }
+   ]
+  },
+  {
+   "fala": "Farinha paga, caixa em trinta e oito. E forno a noite toda!",
+   "destaque": [
+    "trinta",
+    "forno"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto_direita",
+     "quando": "forno"
+    },
+    {
+     "tipo": "relogio",
+     "lugar": "alto_esquerda",
+     "quando": "noite"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Caixa",
+      "158"
+     ],
+     [
+      "Ingredientes",
+      "- 120"
+     ]
+    ],
+    "total": "CAIXA R$ 38"
+   },
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 38",
+     "cor": "amarelo",
+     "quando": "trinta"
+    }
+   }
+  },
+  {
+   "fala": "Pães lindos! Mas faz por cento e oitenta, vai?",
+   "quem": "chefe",
+   "destaque": [
+    "lindos",
+    "oitenta"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "bravo",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "Combinado é combinado. O custo foi cento e vinte.",
+   "quem": "teo",
+   "destaque": [
+    "Combinado",
+    "custo"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "Justo. Aqui estão os outros cento e cinquenta reais.",
+   "quem": "chefe",
+   "destaque": [
+    "Justo",
+    "cento"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    }
+   ],
+   "balcao": true,
+   "conta": {
+    "linhas": [
+     [
+      "Tinha",
+      "38"
+     ],
+     [
+      "Resto",
+      "+ 150"
+     ]
+    ],
+    "total": "CAIXA R$ 188"
+   },
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 188",
+     "cor": "verde",
+     "quando": "outros"
+    }
+   }
+  },
+  {
+   "fala": "Duzentos menos cento e vinte: oitenta reais de lucro.",
+   "quem": "cida",
+   "destaque": [
+    "Duzentos",
+    "lucro"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Vendeu",
+      "+ 200"
+     ],
+     [
+      "Custou",
+      "- 120"
+     ]
+    ],
+    "total": "LUCRO R$ 80"
+   }
+  },
+  {
+   "fala": "Menos lucro por pão, mais no total. Faltam trinta pra parcela.",
+   "quem": "cida",
+   "destaque": [
+    "total",
+    "Faltam"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "lugar": "alto_direita",
+     "quando": "parcela"
+    }
+   ]
+  },
+  {
+   "fala": "E foi assim que o Téo aceitou cem pães de uma vez.",
+   "destaque": [
+    "assim",
+    "cem"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto_direita",
+     "quando": "pães"
+    }
+   ]
+  }
+ ]
+}

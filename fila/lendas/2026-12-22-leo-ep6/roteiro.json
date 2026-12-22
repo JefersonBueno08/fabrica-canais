@@ -1,0 +1,598 @@
+{
+ "serie": "leo",
+ "modelo": "cidade",
+ "episodio": 6,
+ "instagram": true,
+ "gancho": "grito",
+ "titulo": "O Novo Léo: dia 6",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "6/30"
+  ],
+  [
+   "COFRE",
+   "R$ 126,50",
+   "verde"
+  ],
+  [
+   "BAILE EM",
+   "25 dias"
+  ]
+ ],
+ "cofre": {
+  "total_contado": 666.5,
+  "entrou": 72.5,
+  "gastou": 70,
+  "sobrou": 56.5
+ },
+ "leo": {
+  "sujo": false,
+  "cabelo": "cortado",
+  "roupa": "trapo",
+  "mosca": false
+ },
+ "textos": {
+  "shorts_titulo": "Vocês juntaram R$ 72,50 e o Léo pagou R$ 60 só no laço 🎀",
+  "descricao": "O Léo gastou R$ 70 num buquê com laço dourado e levou pra florista. Gaiola pros pintinhos ou espelho pra treinar a conversa? Comenta A ou B.\nO dinheiro do Léo é de mentirinha e só existe no desenho.\n#desenhoanimado #novelaanimada #historiasanimadas",
+  "tags": [
+   "desenho animado",
+   "novela animada",
+   "história animada",
+   "o novo léo",
+   "vocês decidem",
+   "comédia",
+   "flores"
+  ],
+  "tiktok": "Léo pagou R$ 60 só no laço dourado 🎀 Comenta A ou B! #desenhoanimado #novelaanimada"
+ },
+ "votacao": {
+  "quem": "leo",
+  "A": {
+   "fala": "compra uma gaiola pros pintinhos.",
+   "carta": [
+    "Gaiola pros",
+    "pintinhos"
+   ],
+   "icone": "presente"
+  },
+  "B": {
+   "fala": "compra um espelho pra treinar a conversa.",
+   "carta": [
+    "Espelho",
+    "e conversa"
+   ],
+   "icone": "ideia"
+  }
+ },
+ "cenas": [
+  {
+   "fala": "Clara! Trouxe um buquê novinho pra você!",
+   "quem": "leo",
+   "destaque": [
+    "Clara",
+    "buquê"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "segura": "presente"
+    }
+   ],
+   "camera": "rosto",
+   "cortes": [
+    {
+     "quando": "buquê",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "leo",
+       "pose": "comemora"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Vocês juntaram setenta e dois reais e meio!",
+   "destaque": [
+    "Vocês",
+    "meio"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio",
+    "quando": "juntaram"
+   },
+   "grande": {
+    "texto": "R$ 72,50",
+    "cor": "verde",
+    "quando": "meio"
+   }
+  },
+  {
+   "fala": "Moça, quero o buquê mais bonito da feira!",
+   "quem": "leo",
+   "destaque": [
+    "buquê",
+    "bonito"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Setenta reais, com laço dourado e tudo.",
+   "quem": "freguesa",
+   "destaque": [
+    "Setenta",
+    "laço"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "explica"
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "flor",
+     "lugar": "alto_direita",
+     "quando": "laço"
+    }
+   ],
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 56,50",
+     "cor": "amarelo",
+     "quando": "Setenta"
+    }
+   }
+  },
+  {
+   "fala": "Pago sem chorar! É pra uma moça!",
+   "quem": "leo",
+   "destaque": [
+    "chorar",
+    "moça"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ele atravessou a rua com o buquê no peito.",
+   "destaque": [
+    "atravessou",
+    "peito"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante",
+     "lugar": [
+      400,
+      0.6
+     ],
+     "anda": 110
+    }
+   ],
+   "camera": {
+    "de": [
+     330,
+     1060,
+     1.35
+    ],
+    "para": [
+     660,
+     1060,
+     1.35
+    ]
+   }
+  },
+  {
+   "fala": "Essas margaridas eu vendi por dez reais!",
+   "quem": "clara",
+   "destaque": [
+    "margaridas",
+    "dez"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "susto",
+     "lugar": [
+      780,
+      0.58
+     ]
+    },
+    {
+     "quem": "leo",
+     "pose": "normal",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "para": [
+     540,
+     960,
+     1.25
+    ]
+   }
+  },
+  {
+   "fala": "Dez? Então o laço custou sessenta reais?!",
+   "quem": "leo",
+   "destaque": [
+    "Dez",
+    "sessenta"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "sessenta"
+   }
+  },
+  {
+   "fala": "Aí, os pintinhos viram o laço dourado brilhar.",
+   "destaque": [
+    "pintinhos",
+    "brilhar"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "nervoso",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "para": [
+     760,
+     1060,
+     1.4
+    ],
+    "quando": "brilhar"
+   },
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": [
+      760,
+      0.5
+     ],
+     "anda": 40
+    },
+    {
+     "tipo": "pintinho",
+     "lugar": [
+      900,
+      0.5
+     ],
+     "anda": 40
+    }
+   ],
+   "onda": {
+    "texto": "PIU!",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "laço"
+   }
+  },
+  {
+   "fala": "Fio, Gel, Pente! Soltem o meu laço!",
+   "quem": "leo",
+   "destaque": [
+    "Fio",
+    "laço"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.6
+     ],
+     "anda": -60
+    }
+   ],
+   "camera": {
+    "de": [
+     330,
+     1060,
+     1.35
+    ],
+    "para": [
+     760,
+     1060,
+     1.35
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": [
+      700,
+      0.5
+     ],
+     "anda": 120
+    },
+    {
+     "tipo": "pintinho",
+     "lugar": [
+      820,
+      0.5
+     ],
+     "anda": 120
+    }
+   ]
+  },
+  {
+   "fala": "O laço voou, e os pintinhos correram atrás.",
+   "destaque": [
+    "laço",
+    "correram"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": [
+      300,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.9
+    ],
+    "para": [
+     900,
+     1060,
+     1.3
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": [
+      600,
+      0.5
+     ],
+     "anda": 200
+    },
+    {
+     "tipo": "pintinho",
+     "lugar": [
+      760,
+      0.5
+     ],
+     "anda": 200
+    }
+   ]
+  },
+  {
+   "fala": "Ninguém nunca me trouxe flor na minha loja!",
+   "quem": "clara",
+   "destaque": [
+    "flor",
+    "loja"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ela pôs o buquê num vaso, ao lado de uma flor murcha.",
+   "destaque": [
+    "vaso",
+    "murcha"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": [
+      420,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "para": [
+     700,
+     1060,
+     1.5
+    ],
+    "quando": "murcha"
+   },
+   "objetos": [
+    {
+     "tipo": "flor",
+     "murcha": true,
+     "lugar": "alto_direita",
+     "quando": "murcha"
+    }
+   ]
+  },
+  {
+   "fala": "Gastou setenta. Sobraram cinquenta e seis reais e meio.",
+   "destaque": [
+    "setenta",
+    "cinquenta"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 56,50",
+     "cor": "amarelo",
+     "quando": "Sobraram"
+    }
+   }
+  },
+  {
+   "fala": "Curtida vale um real, e seguidor, dois!",
+   "destaque": [
+    "curtida",
+    "seguidor"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "explica",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Da próxima vez, o buquê vai sem laço!",
+   "quem": "leo",
+   "destaque": [
+    "próxima",
+    "laço"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Gaiola pros pintinhos, ou espelho pra treinar a conversa?",
+   "destaque": [
+    "Gaiola",
+    "espelho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "espelho"
+    }
+   ]
+  }
+ ]
+}
