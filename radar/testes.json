@@ -271,6 +271,16 @@
    ],
    "o_que": "Painel com 4 funções novas: tela 'Hoje em tudo' (todos os canais e o TikTok Shop numa tela só), lista 'O que você precisa fazer' com prazo em dias (arquivo radar/pendentes.json), player para assistir cada vídeo pronto antes de sair, e no TikTok Shop o próximo produto e a fila inteira.",
    "por_que": "O dono pediu mais funções e mais itens no painel."
+  },
+  {
+   "data": "2026-12-22",
+   "canais": [
+    "lendas",
+    "nico",
+    "juca"
+   ],
+   "o_que": "Painel de cara nova: cada canal pinta a tela com a cor dele, os próximos vídeos aparecem em leque no topo, capas grandes com a imagem do vídeo e uma linha do tempo do dia com os três canais. E um conserto: 7 vídeos tinham travado na produção (a linha que finaliza o vídeo ficou desligada sem querer) e foram refeitos.",
+   "por_que": "O dono pediu um visual mais bonito."
   }
  ]
 }
