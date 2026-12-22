@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T08:12:31.575Z",
+ "gerado": "2026-12-22T08:33:06.931Z",
  "status": "atencao",
  "itens": [
   {
@@ -71,7 +71,7 @@
   {
    "nome": "Produção (Grana com Nico)",
    "ok": false,
-   "detalhe": "1 vídeo(s) falharam 3 vezes e pararam. Veja o erro.json na fila",
+   "detalhe": "4 vídeo(s) falharam 3 vezes e pararam. Veja o erro.json na fila",
    "grave": false
   },
   {
