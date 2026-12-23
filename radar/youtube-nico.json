@@ -1,5 +1,21 @@
 [
  {
+  "id": "2gsgKRd5mao",
+  "titulo": "O Téo mandou R$ 200 em vez de R$ 20 no Pix. E agora? 😱",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-22T23:00:13Z",
+  "duracao": "PT48S"
+ },
+ {
+  "id": "C0RUTfjfTq8",
+  "titulo": "O Téo aceitou cem pães por dois reais cada. Deu lucro? 🥖",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-22T21:00:07Z",
+  "duracao": "PT1M"
+ },
+ {
   "id": "SYeC4z1Lc2Y",
   "titulo": "Na minha cidade, dinheiro no colchão encolhe de noite 💵",
   "privacidade": "private",
@@ -22,14 +38,6 @@
   "publishAt": "2026-12-23T23:00:00Z",
   "enviado": "2026-12-22T18:44:05Z",
   "duracao": "PT2M49S"
- },
- {
-  "id": "C0RUTfjfTq8",
-  "titulo": "O Téo aceitou cem pães por dois reais cada. Deu lucro? 🥖",
-  "privacidade": "private",
-  "publishAt": "2026-12-22T21:00:00Z",
-  "enviado": "2026-12-22T18:40:30Z",
-  "duracao": "PT1M"
  },
  {
   "id": "dMsNTK0ozug",
@@ -78,14 +86,6 @@
   "publishAt": null,
   "enviado": "2026-12-21T11:00:36Z",
   "duracao": "PT51S"
- },
- {
-  "id": "2gsgKRd5mao",
-  "titulo": "O Téo mandou R$ 200 em vez de R$ 20 no Pix. E agora? 😱",
-  "privacidade": "private",
-  "publishAt": "2026-12-22T23:00:00Z",
-  "enviado": "2026-12-21T09:49:25Z",
-  "duracao": "PT48S"
  },
  {
   "id": "moMopGfDl2A",
