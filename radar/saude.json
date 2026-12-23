@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T22:32:03.347Z",
+ "gerado": "2026-12-23T22:47:31.302Z",
  "status": "atencao",
  "itens": [
   {
@@ -23,7 +23,7 @@
   {
    "nome": "Autorização do Instagram",
    "ok": true,
-   "detalhe": "funcionando, vence em 51 dias",
+   "detalhe": "funcionando, vence em 50 dias",
    "grave": false
   },
   {
@@ -95,7 +95,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 3 h",
+   "detalhe": "atualizado há 4 h",
    "grave": false
   }
  ]
