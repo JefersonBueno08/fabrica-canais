@@ -105,7 +105,7 @@ for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico
       const quando = new Date(v.agendado || v.quando);
       if (["PUBLICADO", "PUBLICANDO", "AGENDADO"].includes(reg[rede]?.status) || (reg[rede]?.tentativas || 0) >= 3 || Date.now() - quando > 48 * 3600e3) continue;
       if (TESTE) { console.log(`  ${id}: faltaria ${rede}`); continue; }
-      const nome = `${id}-corte${n}`, arquivo = path.join(RAIZ, "resultados", `${nome}-9x16.mp4`), antes = reg[rede] || {};
+      const nome = `juca-${id}-corte${n}`, arquivo = path.join(RAIZ, "resultados", `${nome}-9x16.mp4`), antes = reg[rede] || {};
       const legenda = `${rot.cortes?.[n - 1]?.titulo || rot.titulo} 🎬 História inventada. A história inteira está no YouTube: Vai Que, Juca. #vaiquejuca #historiaanimada #desenhoanimado`;
       try {
         if (!fs.existsSync(arquivo)) { const r = await fetch(`https://github.com/${REPO}/releases/download/videos/${nome}-9x16.mp4`); if (!r.ok) throw new Error("corte não está no link público: HTTP " + r.status); fs.mkdirSync(path.dirname(arquivo), { recursive: true }); fs.writeFileSync(arquivo, Buffer.from(await r.arrayBuffer())); }
