@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T20:51:03.787Z",
+ "gerado": "2026-12-23T20:54:38.706Z",
  "status": "atencao",
  "itens": [
   {
@@ -65,13 +65,13 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Grana com Nico)",
    "ok": true,
-   "detalhe": "3 agendado(s)",
+   "detalhe": "4 agendado(s)",
    "grave": false
   },
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "2 na fila de produção, nenhum travado",
+   "detalhe": "1 na fila de produção, nenhum travado",
    "grave": false
   },
   {
