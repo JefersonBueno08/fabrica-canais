@@ -1,0 +1,702 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Na minha cidade, se o dinheiro acaba, chove na sua cabeça",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, se o dinheiro acaba, chove na sua cabeça ☁️",
+  "descricao": "Na minha cidade, se o dinheiro acaba, chove só na sua cabeça. E a nuvem da minha vó nunca apareceu. Por quê?\nValores ilustrativos, não é recomendação de investimento.\n#naminhacidade #historiasanimadas #desenhoanimado #dinheiro #reservadeemergencia",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "dinheiro",
+   "reserva de emergência",
+   "economizar",
+   "educação financeira",
+   "plot twist"
+  ],
+  "tiktok": "Na minha cidade, se o dinheiro acaba, chove na sua cabeça ☁️ E a sua nuvem, como está? #naminhacidade #desenhoanimado #dinheiro"
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, se o dinheiro acaba, chove na sua cabeça.",
+   "quem": "teo",
+   "destaque": [
+    "dinheiro",
+    "chove"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "normal",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade,"
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#9fb4c8\" stroke=\"#22141f\" stroke-width=\"10\"><ellipse cx=\"0\" cy=\"0\" rx=\"110\" ry=\"60\"/><ellipse cx=\"-80\" cy=\"22\" rx=\"70\" ry=\"46\"/><ellipse cx=\"80\" cy=\"22\" rx=\"70\" ry=\"46\"/></g><g stroke=\"#3d7bff\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M-60 90V120M0 90V130M60 90V120\"/></g>",
+     "mudo": true,
+     "em": "teo",
+     "lugar": [
+      10,
+      -620,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "E a nuvem te segue pela rua, pra todo mundo ver.",
+   "quem": "teo",
+   "destaque": [
+    "nuvem",
+    "segue"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha",
+     "lugar": [
+      400,
+      0.6
+     ],
+     "anda": 110
+    }
+   ],
+   "camera": {
+    "de": [
+     330,
+     1060,
+     1.35
+    ],
+    "para": [
+     660,
+     1060,
+     1.35
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#9fb4c8\" stroke=\"#22141f\" stroke-width=\"10\"><ellipse cx=\"0\" cy=\"0\" rx=\"110\" ry=\"60\"/><ellipse cx=\"-80\" cy=\"22\" rx=\"70\" ry=\"46\"/><ellipse cx=\"80\" cy=\"22\" rx=\"70\" ry=\"46\"/></g><g stroke=\"#3d7bff\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M-60 90V120M0 90V130M60 90V120\"/></g>",
+     "mudo": true,
+     "em": "teo",
+     "lugar": [
+      10,
+      -620,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "A Rosa ficou sem dinheiro no meio do mês: garoa fininha.",
+   "quem": "teo",
+   "destaque": [
+    "Rosa",
+    "garoa"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso",
+     "lugar": [
+      420,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     420,
+     1060,
+     1.5
+    ],
+    "para": [
+     520,
+     1030,
+     1.6
+    ],
+    "quando": "garoa"
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#9fb4c8\" stroke=\"#22141f\" stroke-width=\"10\"><ellipse cx=\"0\" cy=\"0\" rx=\"110\" ry=\"60\"/><ellipse cx=\"-80\" cy=\"22\" rx=\"70\" ry=\"46\"/><ellipse cx=\"80\" cy=\"22\" rx=\"70\" ry=\"46\"/></g><g stroke=\"#3d7bff\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M-60 90V120M0 90V130M60 90V120\"/></g>",
+     "mudo": true,
+     "em": "freguesa",
+     "lugar": [
+      10,
+      -560,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "O Beto quebrou o carro: chuva forte, com trovão!",
+   "quem": "teo",
+   "destaque": [
+    "Beto",
+    "trovão"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "susto",
+     "lugar": [
+      700,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     700,
+     1060,
+     1.4
+    ],
+    "para": [
+     760,
+     1010,
+     1.6
+    ],
+    "quando": "trovão"
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#9fb4c8\" stroke=\"#22141f\" stroke-width=\"10\"><ellipse cx=\"0\" cy=\"0\" rx=\"110\" ry=\"60\"/><ellipse cx=\"-80\" cy=\"22\" rx=\"70\" ry=\"46\"/><ellipse cx=\"80\" cy=\"22\" rx=\"70\" ry=\"46\"/></g><g stroke=\"#3d7bff\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M-60 90V120M0 90V130M60 90V120\"/></g>",
+     "mudo": true,
+     "em": "cliente",
+     "lugar": [
+      10,
+      -600,
+      1.0
+     ]
+    }
+   ],
+   "tranco": {
+    "quando": "trovão"
+   }
+  },
+  {
+   "fala": "O gerente tem uma nuvem tão grande que aluga a sombra.",
+   "quem": "teo",
+   "destaque": [
+    "gerente",
+    "sombra"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante",
+     "lugar": [
+      1250,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     1100,
+     1060,
+     1.1
+    ],
+    "para": [
+     1250,
+     1030,
+     1.3
+    ]
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#9fb4c8\" stroke=\"#22141f\" stroke-width=\"10\"><ellipse cx=\"0\" cy=\"0\" rx=\"110\" ry=\"60\"/><ellipse cx=\"-80\" cy=\"22\" rx=\"70\" ry=\"46\"/><ellipse cx=\"80\" cy=\"22\" rx=\"70\" ry=\"46\"/></g><g stroke=\"#3d7bff\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M-60 90V120M0 90V130M60 90V120\"/></g>",
+     "mudo": true,
+     "em": "gerente",
+     "lugar": [
+      10,
+      -640,
+      1.6
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "E tem uma regra: a nuvem só vai embora quando entra dinheiro.",
+   "quem": "teo",
+   "destaque": [
+    "regra",
+    "dinheiro"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "explica",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#9fb4c8\" stroke=\"#22141f\" stroke-width=\"10\"><ellipse cx=\"0\" cy=\"0\" rx=\"110\" ry=\"60\"/><ellipse cx=\"-80\" cy=\"22\" rx=\"70\" ry=\"46\"/><ellipse cx=\"80\" cy=\"22\" rx=\"70\" ry=\"46\"/></g><g stroke=\"#3d7bff\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M-60 90V120M0 90V130M60 90V120\"/></g>",
+     "mudo": true,
+     "em": "teo",
+     "lugar": [
+      10,
+      -620,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Só a minha vó nunca se molhou. Nem uma gota.",
+   "quem": "teo",
+   "destaque": [
+    "vó",
+    "gota"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Mas, toda noite, eu escuto um tlim-tlim vindo do depósito.",
+   "quem": "teo",
+   "destaque": [
+    "noite",
+    "depósito"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Vó, é goteira?",
+   "quem": "teo",
+   "destaque": [
+    "goteira"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Goteira não faz tlim, meu filho. Vai dormir.",
+   "quem": "cida",
+   "destaque": [
+    "Goteira",
+    "dormir"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Na quinta, o forno quebrou. Conserto: trezentos reais!",
+   "quem": "teo",
+   "destaque": [
+    "forno",
+    "trezentos"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 300",
+    "cor": "vermelho",
+    "quando": "trezentos"
+   },
+   "tranco": {
+    "quando": "quebrou"
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#9fb4c8\" stroke=\"#22141f\" stroke-width=\"10\"><ellipse cx=\"0\" cy=\"0\" rx=\"110\" ry=\"60\"/><ellipse cx=\"-80\" cy=\"22\" rx=\"70\" ry=\"46\"/><ellipse cx=\"80\" cy=\"22\" rx=\"70\" ry=\"46\"/></g><g stroke=\"#3d7bff\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M-60 90V120M0 90V130M60 90V120\"/></g>",
+     "mudo": true,
+     "em": "teo",
+     "lugar": [
+      10,
+      -620,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Aí, a vó me pegou pela mão e me levou ao depósito.",
+   "quem": "teo",
+   "destaque": [
+    "vó",
+    "depósito"
+   ],
+   "fundo": "deposito",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "teo",
+     "pose": "vergonha",
+     "lugar": [
+      300,
+      0.5
+     ]
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": [
+     540,
+     1010,
+     0.9
+    ],
+    "quando": "levou"
+   }
+  },
+  {
+   "fala": "Atrás das farinhas, um pote enorme escrito: CHUVA.",
+   "quem": "teo",
+   "destaque": [
+    "pote",
+    "CHUVA"
+   ],
+   "fundo": "deposito",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.5
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.1
+    ],
+    "para": [
+     820,
+     1010,
+     1.6
+    ],
+    "quando": "CHUVA."
+   },
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "texto": "CHUVA",
+     "lugar": [
+      820,
+      0.7,
+      520
+     ],
+     "quando": "CHUVA."
+    }
+   ]
+  },
+  {
+   "fala": "Todo mês eu guardo um pouquinho, pro dia da chuva.",
+   "quem": "cida",
+   "destaque": [
+    "guardo",
+    "chuva"
+   ],
+   "fundo": "deposito",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Tem três meses de contas aqui dentro, filho.",
+   "quem": "cida",
+   "destaque": [
+    "três",
+    "contas"
+   ],
+   "fundo": "deposito",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "quando": "três"
+    }
+   ]
+  },
+  {
+   "fala": "Reserva é o guarda-chuva que a gente compra antes da chuva.",
+   "quem": "cida",
+   "destaque": [
+    "Reserva",
+    "guarda-chuva"
+   ],
+   "fundo": "deposito",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ela pagou o conserto, e a minha nuvem foi sumindo, sumindo...",
+   "quem": "teo",
+   "destaque": [
+    "conserto",
+    "sumindo"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "nota",
+     "lugar": "alto_direita",
+     "quando": "pagou"
+    }
+   ]
+  },
+  {
+   "fala": "Cada vizinho começou o seu, e as nuvens foram embora.",
+   "quem": "teo",
+   "destaque": [
+    "vizinho",
+    "embora"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "tudo"
+   },
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": [
+      540,
+      0.5,
+      900
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Guarde um pouco todo mês, e a chuva passa longe de você.",
+   "quem": "teo",
+   "destaque": [
+    "Guarde",
+    "chuva"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E na sua cabeça, hoje tem sol ou nuvem?",
+   "quem": "teo",
+   "destaque": [
+    "cabeça",
+    "nuvem"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "normal",
+     "lugar": [
+      930,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cabeça"
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#9fb4c8\" stroke=\"#22141f\" stroke-width=\"10\"><ellipse cx=\"0\" cy=\"0\" rx=\"110\" ry=\"60\"/><ellipse cx=\"-80\" cy=\"22\" rx=\"70\" ry=\"46\"/><ellipse cx=\"80\" cy=\"22\" rx=\"70\" ry=\"46\"/></g><g stroke=\"#3d7bff\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M-60 90V120M0 90V130M60 90V120\"/></g>",
+     "mudo": true,
+     "em": "teo",
+     "lugar": [
+      10,
+      -620,
+      0.8
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,659 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, a música do rio só toca pra quem está sozinho",
+ "musica": "calma",
+ "placar": [
+  [
+   "RIO",
+   "?",
+   "azul"
+  ],
+  [
+   "QUEM",
+   "?",
+   "roxo"
+  ],
+  [
+   "HORA",
+   "?",
+   "verde"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Nessa cidade, a música do rio só toca pra quem está sozinho 🎶",
+  "descricao": "Nessa cidade, a música do rio só toca pra quem está sozinho. O Lobisomem foi atrás dela e descobriu quem estava cantando.\nQuando foi a última vez que você olhou pro lado? Comenta aí!\n#nessacidade #lendasbrasileiras #folclorebrasileiro #iara #desenhoanimado",
+  "tags": [
+   "nessa cidade",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "iara",
+   "lobisomem",
+   "saci",
+   "desenho animado",
+   "história animada"
+  ],
+  "tiktok": "Nessa cidade, a música do rio só toca pra quem está sozinho 🎶 Você já escutou? #nessacidade #folclorebrasileiro #iara"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, a música do rio só toca pra quem está sozinho.",
+   "quem": "lobisomem",
+   "destaque": [
+    "música",
+    "sozinho"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade,"
+   },
+   "placar": {
+    "RIO": {
+     "texto": "TOCA",
+     "cor": "azul",
+     "quando": "música"
+    },
+    "QUEM": {
+     "texto": "SOZINHO",
+     "cor": "roxo",
+     "quando": "sozinho"
+    }
+   }
+  },
+  {
+   "fala": "Começa baixinho, depois da meia-noite, lá perto da ponte.",
+   "quem": "lobisomem",
+   "destaque": [
+    "baixinho",
+    "meia-noite"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto_esquerda",
+     "quando": "meia-noite"
+    },
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "baixinho"
+    }
+   ],
+   "placar": {
+    "HORA": {
+     "texto": "00:00",
+     "cor": "verde",
+     "quando": "meia-noite"
+    }
+   }
+  },
+  {
+   "fala": "É tão bonita que ninguém consegue resistir.",
+   "quem": "lobisomem",
+   "destaque": [
+    "bonita",
+    "resistir"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa"
+    }
+   ]
+  },
+  {
+   "fala": "O Saci escutou e foi de pijama, pulando num pé só.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Saci",
+    "pijama"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": "direita",
+     "anda": 60
+    }
+   ]
+  },
+  {
+   "fala": "O gerente do mercadão foi de chinelo, com a calculadora na mão.",
+   "quem": "lobisomem",
+   "destaque": [
+    "gerente",
+    "calculadora"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Eu, que desafino até no chuveiro, saí uivando afinadíssimo.",
+   "quem": "lobisomem",
+   "destaque": [
+    "desafino",
+    "uivando"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "uiva"
+    }
+   ]
+  },
+  {
+   "fala": "Quem escuta volta de manhã com o pé molhado e saudade.",
+   "quem": "lobisomem",
+   "destaque": [
+    "molhado",
+    "saudade"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste"
+    }
+   ]
+  },
+  {
+   "fala": "Só a Dona Lurdes nunca escutou nada.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Lurdes",
+    "nada"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "A pensão dela vive cheia. Ninguém fica sozinho lá.",
+   "quem": "lobisomem",
+   "destaque": [
+    "pensão",
+    "cheia"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Mas, toda noite, ela deixa a luz da cozinha acesa.",
+   "quem": "lobisomem",
+   "destaque": [
+    "noite",
+    "luz"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "normal"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "ideia",
+     "lugar": "alto_direita",
+     "quando": "luz"
+    }
+   ]
+  },
+  {
+   "fala": "Dona Lurdes, a luz é pra quem?",
+   "quem": "lobisomem",
+   "destaque": [
+    "Lurdes",
+    "luz"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Pra quem volta do rio com fome, meu filho.",
+   "quem": "lurdes",
+   "destaque": [
+    "volta",
+    "fome"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite, eu pus algodão nos ouvidos.",
+   "quem": "lobisomem",
+   "destaque": [
+    "algodão",
+    "ouvidos"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Não adiantou. A música entrou direto pelo coração.",
+   "quem": "lobisomem",
+   "destaque": [
+    "adiantou",
+    "coração"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto"
+    }
+   ],
+   "tranco": {
+    "quando": "coração"
+   }
+  },
+  {
+   "fala": "Então fui, de pijama, atrás da música.",
+   "quem": "lobisomem",
+   "destaque": [
+    "pijama",
+    "música"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "normal",
+     "lugar": "esquerda",
+     "anda": 60
+    }
+   ]
+  },
+  {
+   "fala": "Eu achava que ia sozinho. Mas, perto da ponte, vi uma luz.",
+   "quem": "lobisomem",
+   "destaque": [
+    "sozinho",
+    "luz"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "luz"
+    }
+   ]
+  },
+  {
+   "fala": "Atrás de cada poste, uma pessoa sentada, de costas pra outra.",
+   "quem": "lobisomem",
+   "destaque": [
+    "poste",
+    "costas"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "gerente",
+     "pose": "triste",
+     "lugar": "centro"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"none\" stroke=\"#3d7bff\" stroke-width=\"12\" stroke-linecap=\"round\"><path d=\"M-180 -30Q-135 -70 -90 -30T0 -30T90 -30T180 -30\"/><path d=\"M-180 40Q-135 0 -90 40T0 40T90 40T180 40\"/></g>",
+     "lugar": "alto",
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Cada um escutava a música e pensava: só eu.",
+   "quem": "lobisomem",
+   "destaque": [
+    "escutava",
+    "pensava"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "gerente",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto",
+     "quando": "música"
+    }
+   ]
+  },
+  {
+   "fala": "Você também escuta? Eu achei que era só eu!",
+   "quem": "saci",
+   "destaque": [
+    "também",
+    "só"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "gerente",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ],
+   "placar": {
+    "QUEM": {
+     "texto": "JUNTOS",
+     "cor": "roxo",
+     "quando": "também"
+    }
+   },
+   "tranco": {
+    "quando": "também"
+   }
+  },
+  {
+   "fala": "No meio do rio, uma moça de cabelo comprido sorriu.",
+   "quem": "lobisomem",
+   "destaque": [
+    "rio",
+    "moça"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "sorriu"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Eu canto pra chamar vocês. Faltava só olharem pro lado.",
+   "quem": "iara",
+   "destaque": [
+    "canto",
+    "lado"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "explica"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ela nunca cantou pra quem está sozinho. Cantou pra juntar.",
+   "quem": "lobisomem",
+   "destaque": [
+    "sozinho",
+    "juntar"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "Eu me sentei no banco, no meio de todos.",
+   "quem": "lobisomem",
+   "destaque": [
+    "sentei",
+    "banco"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "centro"
+    },
+    {
+     "quem": "gerente",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "A música parou. O rio ficou em silêncio, de tão satisfeito.",
+   "quem": "lobisomem",
+   "destaque": [
+    "parou",
+    "silêncio"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz"
+    }
+   ],
+   "placar": {
+    "RIO": {
+     "texto": "QUIETO",
+     "cor": "azul",
+     "quando": "silêncio"
+    }
+   }
+  },
+  {
+   "fala": "Foi quando a Dona Lurdes chegou com uma panela de sopa.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Lurdes",
+    "sopa"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Quem volta do rio tem prato quente na minha mesa.",
+   "quem": "lurdes",
+   "destaque": [
+    "prato",
+    "mesa"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A música nunca foi pra quem estava sozinho. Era pra quem estava perto.",
+   "quem": "lobisomem",
+   "destaque": [
+    "música",
+    "perto"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "Por isso a música do rio só toca pra quem está sozinho.",
+   "quem": "lobisomem",
+   "destaque": [
+    "música",
+    "sozinho"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "rio"
+   }
+  },
+  {
+   "fala": "E você, quando foi a última vez que olhou pro lado?",
+   "quem": "lobisomem",
+   "destaque": [
+    "última",
+    "lado"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "placar": {
+    "QUEM": {
+     "texto": "?",
+     "cor": "roxo",
+     "quando": "você"
+    }
+   }
+  }
+ ]
+}

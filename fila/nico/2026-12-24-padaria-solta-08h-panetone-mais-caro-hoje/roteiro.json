@@ -1,0 +1,300 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "inspirado": "2gvAd_sEaNU",
+ "gancho": "pergunta",
+ "titulo": "Por que o panetone custa mais hoje do que ontem?",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Por que o panetone custa mais na véspera de Natal? 🎄",
+  "descricao": "O panetone estava trinta reais ontem e trinta e seis hoje. A Cida explica por que o preço sobe quando todo mundo quer ao mesmo tempo, e o que planejar economiza.\nE você, deixa as compras de Natal pra última hora? Comenta aí! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "panetone",
+   "natal",
+   "preço",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "Por que o panetone custa mais na véspera? 🎄 Você deixa pra última hora? Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Por que o panetone custa mais hoje do que ontem?",
+   "quem": "teo",
+   "destaque": [
+    "panetone",
+    "hoje"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 36",
+    "cor": "vermelho",
+    "quando": "hoje"
+   },
+   "cortes": [
+    {
+     "quando": "ontem",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "teo",
+       "pose": "susto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Vó, ontem era trinta reais. Hoje é trinta e seis!",
+   "quem": "teo",
+   "destaque": [
+    "ontem",
+    "seis"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true,
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "titulo": "PANETONE",
+     "texto": "R$ 36",
+     "lugar": "alto_direita",
+     "quando": "seis"
+    }
+   ]
+  },
+  {
+   "fala": "Hoje é véspera de Natal. Todo mundo quer, e sobra pouco.",
+   "quem": "cida",
+   "destaque": [
+    "véspera",
+    "sobra"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "presente",
+     "lugar": "alto_direita",
+     "quando": "Natal"
+    }
+   ]
+  },
+  {
+   "fala": "Quando muita gente quer e tem pouco, o preço sobe.",
+   "destaque": [
+    "muita",
+    "sobe"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "alto",
+     "quando": "preço"
+    }
+   ]
+  },
+  {
+   "fala": "Seis reais a mais? Eu devia ter vindo semana passada!",
+   "quem": "freguesa",
+   "destaque": [
+    "Seis",
+    "semana"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "bravo",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true,
+   "carimbo": {
+    "texto": "MAIS CARO",
+    "cor": "vermelho",
+    "quando": "mais"
+   }
+  },
+  {
+   "fala": "Quem comprou cedo pagou trinta. Hoje, trinta e seis.",
+   "quem": "cida",
+   "destaque": [
+    "cedo",
+    "trinta"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Semana passada",
+      "30"
+     ],
+     [
+      "Hoje",
+      "36"
+     ]
+    ],
+    "total": "DIFERENÇA R$ 6"
+   }
+  },
+  {
+   "fala": "E se eu tivesse comprado dez panetones cedo?",
+   "quem": "teo",
+   "destaque": [
+    "dez",
+    "cedo"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "ideia",
+     "lugar": "alto_direita",
+     "quando": "dez"
+    }
+   ]
+  },
+  {
+   "fala": "Pagava trezentos. Hoje eles valem trezentos e sessenta.",
+   "quem": "cida",
+   "destaque": [
+    "trezentos",
+    "sessenta"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Comprou cedo",
+      "- 300"
+     ],
+     [
+      "Vale hoje",
+      "+ 360"
+     ]
+    ],
+    "total": "SOBRAVAM R$ 60"
+   }
+  },
+  {
+   "fala": "Mas só dá certo porque o Natal sempre chega. Planejar é isso.",
+   "quem": "cida",
+   "destaque": [
+    "Natal",
+    "Planejar"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "titulo": "NATAL",
+     "texto": "24",
+     "lugar": "alto_direita",
+     "quando": "Natal"
+    }
+   ]
+  },
+  {
+   "fala": "Então a pressa da véspera é a parte mais cara!",
+   "quem": "teo",
+   "destaque": [
+    "pressa",
+    "cara"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "grande": {
+    "texto": "PLANEJE",
+    "cor": "verde",
+    "quando": "cara"
+   }
+  },
+  {
+   "fala": "Por isso o panetone custou mais hoje. E você, deixa tudo pra última hora?",
+   "destaque": [
+    "panetone",
+    "última"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ]
+  }
+ ]
+}

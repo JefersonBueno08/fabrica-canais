@@ -1,0 +1,396 @@
+{
+ "serie": "leo",
+ "modelo": "cidade",
+ "episodio": 7,
+ "instagram": true,
+ "gancho": "segredo",
+ "titulo": "O Novo Léo: dia 7",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "7/30"
+  ],
+  [
+   "COFRE",
+   "R$ 83,50",
+   "verde"
+  ],
+  [
+   "BAILE EM",
+   "24 dias"
+  ]
+ ],
+ "cofre": {
+  "total_contado": 693.5,
+  "entrou": 27,
+  "gastou": 45,
+  "sobrou": 38.5
+ },
+ "leo": {
+  "sujo": false,
+  "cabelo": "cortado",
+  "roupa": "trapo",
+  "mosca": false
+ },
+ "votacao": {
+  "quem": "leo",
+  "A": {
+   "fala": "compra uma camiseta lisa no brechó.",
+   "carta": [
+    "Camiseta",
+    "no brechó"
+   ],
+   "icone": "presente"
+  },
+  "B": {
+   "fala": "compra ração e uma caminha pros pintinhos.",
+   "carta": [
+    "Ração e",
+    "caminha"
+   ],
+   "icone": "coracao"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "Vocês juntaram R$ 27 e o Léo comprou um espelho. A Clara não o reconheceu 🪞",
+  "descricao": "O Léo gastou R$ 45 num espelho pra treinar a conversa, e a Clara passou por ele sem reconhecer. Camiseta no brechó ou ração pros pintinhos? Comenta A ou B.\nO dinheiro do Léo é de mentirinha e só existe no desenho.\n#desenhoanimado #novelaanimada #historiasanimadas",
+  "tags": [
+   "desenho animado",
+   "novela animada",
+   "história animada",
+   "o novo léo",
+   "vocês decidem",
+   "comédia",
+   "espelho"
+  ],
+  "tiktok": "A Clara não reconheceu o Léo limpinho 🪞 Comenta A ou B! #desenhoanimado #novelaanimada"
+ },
+ "cenas": [
+  {
+   "fala": "Com quem o Léo fala sozinho às seis da manhã?",
+   "quem": "leo",
+   "destaque": [
+    "Léo",
+    "sozinho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "sozinho",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "leo",
+       "pose": "susto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Vocês juntaram vinte e sete reais!",
+   "destaque": [
+    "juntaram",
+    "vinte"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 27",
+    "cor": "verde",
+    "quando": "vinte"
+   }
+  },
+  {
+   "fala": "Moça, quero um espelho de corpo inteiro!",
+   "quem": "leo",
+   "destaque": [
+    "espelho",
+    "inteiro"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Esse custa quarenta e cinco reais. Vai levar?",
+   "quem": "freguesa",
+   "destaque": [
+    "quarenta",
+    "levar"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Espelho",
+      "- 45"
+     ]
+    ],
+    "total": "SOBRAM R$ 38,50"
+   }
+  },
+  {
+   "fala": "Pagou, e sobraram trinta e oito reais e meio.",
+   "destaque": [
+    "Pagou",
+    "meio"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ],
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 38,50",
+     "cor": "amarelo",
+     "quando": "sobraram"
+    }
+   }
+  },
+  {
+   "fala": "Pendurou na parede e ensaiou: Clara, seu cabelo parece... uma vassoura!",
+   "quem": "leo",
+   "destaque": [
+    "ensaiou",
+    "vassoura"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"10\"><ellipse cx=\"0\" cy=\"0\" rx=\"95\" ry=\"130\" fill=\"#8a5030\"/><ellipse cx=\"0\" cy=\"0\" rx=\"72\" ry=\"106\" fill=\"#bfe3f2\"/></g><path d=\"M-34 -60Q-14 -84 18 -78\" stroke=\"#fff\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita",
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Os pintinhos acharam que o reflexo era a mãe-galinha.",
+   "destaque": [
+    "pintinhos",
+    "reflexo"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": "esquerda",
+     "quando": "pintinhos"
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"10\"><ellipse cx=\"0\" cy=\"0\" rx=\"95\" ry=\"130\" fill=\"#8a5030\"/><ellipse cx=\"0\" cy=\"0\" rx=\"72\" ry=\"106\" fill=\"#bfe3f2\"/></g><path d=\"M-34 -60Q-14 -84 18 -78\" stroke=\"#fff\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita",
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "Boa tarde, Clara. Boa tarde, Clara. Boa... tarde.",
+   "quem": "leo",
+   "destaque": [
+    "Boa",
+    "tarde"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa"
+    }
+   ]
+  },
+  {
+   "fala": "À tarde, ele cruzou a rua de queixo erguido.",
+   "destaque": [
+    "tarde",
+    "queixo"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "anda": 90
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "tudo",
+    "quando": "rua"
+   }
+  },
+  {
+   "fala": "Com licença, moço. Você viu o Léo, aquele de cabelo de ninho?",
+   "quem": "clara",
+   "destaque": [
+    "Léo",
+    "ninho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "normal",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Mora... longe. Muito longe!",
+   "quem": "leo",
+   "destaque": [
+    "longe"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "nervoso"
+    }
+   ],
+   "tranco": {
+    "quando": "Muito"
+   }
+  },
+  {
+   "fala": "Diz pra ele que a flor murcha ainda está no meu vaso.",
+   "quem": "clara",
+   "destaque": [
+    "flor",
+    "vaso"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "flor"
+    }
+   ]
+  },
+  {
+   "fala": "Ela guardou a minha flor murcha?",
+   "quem": "leo",
+   "destaque": [
+    "guardou",
+    "murcha"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "Curtida vale um real, e seguidor novo, dois reais!",
+   "destaque": [
+    "Curtida",
+    "seguidor"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Eu fui ensaiar com o espelho. Amanhã, com ela!",
+   "quem": "leo",
+   "destaque": [
+    "espelho",
+    "Amanhã"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Camiseta lisa no brechó, ou ração pros pintinhos?",
+   "destaque": [
+    "Camiseta",
+    "ração"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa"
+    }
+   ]
+  }
+ ]
+}

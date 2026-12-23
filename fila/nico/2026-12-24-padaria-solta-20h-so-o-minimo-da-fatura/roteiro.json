@@ -1,0 +1,259 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "numero",
+ "titulo": "Ela pagou só cem reais da fatura de quinhentos",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Fatura de R$ 500, ela pagou R$ 100. Quanto vira depois? 💳",
+  "descricao": "A Rosa pagou só cem reais de uma fatura de quinhentos, na véspera de Natal. A Cida faz a conta de seis meses com juros de dez por cento ao mês, só de exemplo, e mostra quanto custa pagar menos que o total.\nE você, paga a fatura inteira? Comenta aí! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "cartão de crédito",
+   "fatura",
+   "juros",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "Ela pagou só R$ 100 da fatura de R$ 500 💳 Quanto isso custa? Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Quinhentos reais de fatura. Ela pagou só cem!",
+   "destaque": [
+    "Quinhentos",
+    "cem"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 500",
+    "cor": "vermelho",
+    "quando": "Quinhentos"
+   },
+   "tranco": {
+    "quando": "cem!"
+   }
+  },
+  {
+   "fala": "Paguei o mínimo, Téo! Que alívio, né?",
+   "quem": "freguesa",
+   "destaque": [
+    "mínimo",
+    "alívio"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "Mas, dona Rosa, e os outros quatrocentos?",
+   "quem": "teo",
+   "destaque": [
+    "outros",
+    "quatrocentos"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "direita"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "O banco deixa pra depois. Que gentileza!",
+   "quem": "freguesa",
+   "destaque": [
+    "banco",
+    "gentileza"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "Gentileza com juros, Rosa. Dez por cento ao mês, só de exemplo.",
+   "quem": "cida",
+   "destaque": [
+    "juros",
+    "Dez"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Sobrou",
+      "400"
+     ],
+     [
+      "Juros 10%",
+      "+ 40"
+     ]
+    ],
+    "total": "DEVE R$ 440"
+   }
+  },
+  {
+   "fala": "A Rosa pagou cem por mês, todo mês, sem faltar.",
+   "destaque": [
+    "cem",
+    "mês"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "titulo": "MÊS",
+     "texto": "6",
+     "lugar": "alto_direita",
+     "quando": "mês,"
+    }
+   ]
+  },
+  {
+   "fala": "Em seis meses, foram mais de cento e trinta reais só de juros.",
+   "quem": "cida",
+   "destaque": [
+    "seis",
+    "juros"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "carimbo": {
+    "texto": "JUROS R$ 130+",
+    "cor": "vermelho",
+    "quando": "juros"
+   }
+  },
+  {
+   "fala": "Cento e trinta de juros? Dava pra comprar mais um presente!",
+   "quem": "freguesa",
+   "destaque": [
+    "trinta",
+    "presente"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto"
+    }
+   ],
+   "tranco": {
+    "quando": "trinta"
+   }
+  },
+  {
+   "fala": "Pagar o mínimo não é pagar a conta, é alugar a dívida.",
+   "quem": "cida",
+   "destaque": [
+    "mínimo",
+    "alugar"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Então o certo é pagar a fatura inteira, vó?",
+   "quem": "teo",
+   "destaque": [
+    "certo",
+    "inteira"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Sempre que der. Se não der, converse com o banco antes.",
+   "quem": "cida",
+   "destaque": [
+    "Sempre",
+    "converse"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Foi assim que a Rosa pagou só cem. E você, paga a fatura inteira?",
+   "destaque": [
+    "assim",
+    "inteira"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "pensa"
+    }
+   ]
+  }
+ ]
+}

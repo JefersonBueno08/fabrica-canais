@@ -1,0 +1,682 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, na noite de Natal, os bichos falam (Parte 1)",
+ "musica": "calma",
+ "placar": [
+  [
+   "BICHOS",
+   "?",
+   "azul"
+  ],
+  [
+   "NOITE",
+   "?",
+   "roxo"
+  ],
+  [
+   "DIZEM",
+   "?",
+   "verde"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Nessa cidade, na noite de Natal, os bichos falam 🎄 (Parte 1)",
+  "descricao": "Nessa cidade, na noite de Natal, os bichos falam e só dizem a verdade. Só o gato da Dona Lurdes ficou calado. Por quê?\nParte dois às seis da tarde. Quem estava escondido na despensa? Comenta aí!\n#nessacidade #lendasbrasileiras #folclorebrasileiro #natal #desenhoanimado",
+  "tags": [
+   "nessa cidade",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "natal",
+   "saci",
+   "dona lurdes",
+   "desenho animado",
+   "história animada"
+  ],
+  "tiktok": "Nessa cidade, na noite de Natal, os bichos falam 🎄 (Parte 1) Parte 2 às 18h! #nessacidade #folclorebrasileiro #natal"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, na noite de Natal, os bichos falam.",
+   "quem": "saci",
+   "destaque": [
+    "Natal",
+    "falam"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade,"
+   },
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      930,
+      0.45
+     ],
+     "mudo": true
+    }
+   ],
+   "placar": {
+    "BICHOS": {
+     "texto": "FALAM",
+     "cor": "azul",
+     "quando": "falam"
+    },
+    "NOITE": {
+     "texto": "NATAL",
+     "cor": "roxo",
+     "quando": "Natal"
+    }
+   }
+  },
+  {
+   "fala": "E só sabem dizer a verdade. A verdade inteira.",
+   "quem": "saci",
+   "destaque": [
+    "só",
+    "verdade"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "explica",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "placar": {
+    "DIZEM": {
+     "texto": "VERDADE",
+     "cor": "verde",
+     "quando": "verdade"
+    }
+   }
+  },
+  {
+   "fala": "Começa às onze e meia, quando o sino da igrejinha toca.",
+   "quem": "saci",
+   "destaque": [
+    "onze",
+    "sino"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "centro",
+     "quando": "onze"
+    }
+   ]
+  },
+  {
+   "fala": "O pato da Rosa contou: ela jura que faz dieta, e come bolo!",
+   "quem": "saci",
+   "destaque": [
+    "pato",
+    "bolo"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      160,
+      0.45
+     ],
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "O cachorro do gerente falou: ele chora em toda novela.",
+   "quem": "saci",
+   "destaque": [
+    "cachorro",
+    "novela"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": "esquerda",
+     "cor": "#ff8f5a",
+     "sombra": "#d9643a",
+     "texto": "AU",
+     "quando": "cachorro"
+    }
+   ]
+  },
+  {
+   "fala": "E o meu pintinho gritou pra rua toda que eu tenho medo de barata!",
+   "quem": "saci",
+   "destaque": [
+    "pintinho",
+    "barata"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": "esquerda",
+     "texto": "BARATA",
+     "quando": "pintinho"
+    }
+   ],
+   "tranco": {
+    "quando": "barata"
+   }
+  },
+  {
+   "fala": "O pior é que a verdade dita no Natal não dá pra desdizer.",
+   "quem": "saci",
+   "destaque": [
+    "pior",
+    "desdizer"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Todo ano, alguém passa a ceia de cara fechada.",
+   "quem": "saci",
+   "destaque": [
+    "ano",
+    "ceia"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "bravo",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "iara",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Só o gato da Dona Lurdes nunca disse uma palavra.",
+   "quem": "saci",
+   "destaque": [
+    "gato",
+    "palavra"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "normal"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": "esquerda",
+     "cor": "#8a8a99",
+     "sombra": "#5c5c6e",
+     "humor": "dorme",
+     "texto": "BIGODE",
+     "quando": "gato"
+    }
+   ]
+  },
+  {
+   "fala": "O Bigode é o bicho que mais sabe segredo da pensão.",
+   "quem": "saci",
+   "destaque": [
+    "Bigode",
+    "segredo"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "pensa"
+    }
+   ]
+  },
+  {
+   "fala": "Mas, ontem à noite, eu vi o Bigode olhando pra despensa.",
+   "quem": "saci",
+   "destaque": [
+    "Bigode",
+    "despensa"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": "direita",
+     "cor": "#8a8a99",
+     "sombra": "#5c5c6e",
+     "texto": "BIGODE",
+     "quando": "Bigode"
+    }
+   ]
+  },
+  {
+   "fala": "Bigode, fala! O que tem lá dentro?",
+   "quem": "saci",
+   "destaque": [
+    "Bigode",
+    "dentro"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "bravo"
+    }
+   ]
+  },
+  {
+   "fala": "Ele só piscou, devagar, e foi se sentar na porta.",
+   "quem": "saci",
+   "destaque": [
+    "piscou",
+    "porta"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": "direita",
+     "cor": "#8a8a99",
+     "sombra": "#5c5c6e",
+     "humor": "dorme",
+     "texto": "BIGODE",
+     "quando": "piscou"
+    }
+   ]
+  },
+  {
+   "fala": "Deve ser a lasanha da ceia, escondida!",
+   "quem": "lobisomem",
+   "destaque": [
+    "lasanha",
+    "ceia"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Ou algo que a Dona Lurdes não quer que a gente veja.",
+   "quem": "iara",
+   "destaque": [
+    "Lurdes",
+    "veja"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa"
+    }
+   ]
+  },
+  {
+   "fala": "A despensa estava trancada. Só a Dona Lurdes tem a chave.",
+   "quem": "saci",
+   "destaque": [
+    "despensa",
+    "chave"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "aponta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "chave",
+     "lugar": "alto_direita",
+     "quando": "chave"
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite, a Dona Lurdes foi dormir mais cedo.",
+   "quem": "saci",
+   "destaque": [
+    "noite",
+    "cedo"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "normal"
+    }
+   ]
+  },
+  {
+   "fala": "Faltavam dez minutos pra meia-noite quando eu ouvi passos.",
+   "quem": "saci",
+   "destaque": [
+    "dez",
+    "passos"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "centro",
+     "quando": "dez"
+    }
+   ]
+  },
+  {
+   "fala": "Vinham da despensa. Uma luzinha por baixo da porta.",
+   "quem": "saci",
+   "destaque": [
+    "despensa",
+    "luzinha"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto"
+    }
+   ],
+   "tranco": {
+    "quando": "luzinha"
+   }
+  },
+  {
+   "fala": "O Bigode se levantou e ficou na frente da porta.",
+   "quem": "saci",
+   "destaque": [
+    "Bigode",
+    "frente"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": "direita",
+     "cor": "#8a8a99",
+     "sombra": "#5c5c6e",
+     "humor": "bravo",
+     "texto": "BIGODE",
+     "quando": "levantou"
+    }
+   ]
+  },
+  {
+   "fala": "Aí o sino tocou. Meia-noite. O pato começou a rir.",
+   "quem": "saci",
+   "destaque": [
+    "sino",
+    "pato"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      930,
+      0.45
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Todos os bichos da rua falaram ao mesmo tempo!",
+   "quem": "saci",
+   "destaque": [
+    "bichos",
+    "tempo"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "afasta",
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": [
+      160,
+      0.5
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "bicho",
+     "lugar": [
+      900,
+      0.55
+     ],
+     "cor": "#ff8f5a",
+     "sombra": "#d9643a",
+     "mudo": true
+    }
+   ]
+  },
+  {
+   "fala": "A Rosa saiu da cama, o gerente derrubou o café...",
+   "quem": "saci",
+   "destaque": [
+    "Rosa",
+    "café"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "gerente",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "E de repente, todos os bichos olharam pra mesma casa.",
+   "quem": "saci",
+   "destaque": [
+    "bichos",
+    "casa"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "aponta",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A pensão. Ninguém dizia uma palavra, só olhava.",
+   "quem": "saci",
+   "destaque": [
+    "pensão",
+    "olhava"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "susto"
+    }
+   ]
+  },
+  {
+   "fala": "Lá dentro, uma voz respondeu: Não conta pra ninguém.",
+   "quem": "saci",
+   "destaque": [
+    "voz",
+    "ninguém"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto"
+    }
+   ],
+   "tranco": {
+    "quando": "ninguém"
+   }
+  },
+  {
+   "fala": "E não era voz de bicho. Nem da Dona Lurdes.",
+   "quem": "saci",
+   "destaque": [
+    "voz",
+    "Lurdes"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Quem estava escondido na despensa da Dona Lurdes?",
+   "quem": "saci",
+   "destaque": [
+    "escondido",
+    "despensa"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "centro",
+     "quando": "escondido"
+    }
+   ],
+   "placar": {
+    "DIZEM": {
+     "texto": "?",
+     "cor": "verde",
+     "quando": "escondido"
+    }
+   }
+  },
+  {
+   "fala": "Parte dois, às seis da tarde.",
+   "quem": "saci",
+   "destaque": [
+    "Parte",
+    "tarde"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto_direita",
+     "quando": "dois"
+    }
+   ]
+  }
+ ]
+}

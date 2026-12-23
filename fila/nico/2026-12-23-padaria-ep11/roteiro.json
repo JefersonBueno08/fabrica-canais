@@ -1,0 +1,342 @@
+{
+ "serie": "padaria",
+ "episodio": 11,
+ "titulo": "O Téo pagou vinte reais pra ficar parado na feira",
+ "gancho": "grito",
+ "musica": "animada",
+ "avulso": false,
+ "placar": [
+  [
+   "DIA",
+   "4/7"
+  ],
+  [
+   "NO CAIXA",
+   "R$ 188",
+   "amarelo"
+  ],
+  [
+   "DÍVIDA",
+   "R$ 654",
+   "amarelo"
+  ]
+ ],
+ "votacao": {
+  "quem": "teo",
+  "A": {
+   "fala": "abre uma hora mais cedo e vende pão quentinho.",
+   "carta": [
+    "Abrir mais",
+    "cedo"
+   ],
+   "icone": "ideia"
+  },
+  "B": {
+   "fala": "faz uma fornada de pão doce de Natal.",
+   "carta": [
+    "Pão doce",
+    "de Natal"
+   ],
+   "icone": "presente"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "Vinte reais só pra ficar na feira? O Téo fez a conta 🥖",
+  "descricao": "Padaria da Cida, dia 4 de 7: a barraca da feira custa vinte reais e a parcela de duzentos e dezoito vence em três dias. Quantos pães o Téo precisa vender só pra empatar?\nComenta A ou B: o mais votado decide o próximo episódio! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "feira",
+   "lucro",
+   "custo fixo",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "Vinte reais pra ficar parado na feira: compensa? 🥖 Comenta A ou B! Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Vinte reais só pra ficar parado na feira?!",
+   "quem": "teo",
+   "destaque": [
+    "Vinte",
+    "feira"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 20",
+    "cor": "vermelho",
+    "quando": "Vinte"
+   },
+   "tranco": {
+    "quando": "Vinte"
+   }
+  },
+  {
+   "fala": "Barraca de sábado custa vinte reais, garoto. Quer ou não?",
+   "quem": "gerente",
+   "destaque": [
+    "Barraca",
+    "vinte"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "explica",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "A parcela de duzentos e dezoito vence em três dias.",
+   "destaque": [
+    "parcela",
+    "três"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "titulo": "FALTAM",
+     "texto": "3",
+     "lugar": "alto_direita",
+     "quando": "três"
+    }
+   ]
+  },
+  {
+   "fala": "Barraca só se paga vendendo, Téo. Vamos fazer a conta.",
+   "quem": "cida",
+   "destaque": [
+    "paga",
+    "conta"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Cada pão custa setenta centavos e eu vendo por um e cinquenta.",
+   "quem": "teo",
+   "destaque": [
+    "setenta",
+    "cinquenta"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Vende",
+      "+ 1,50"
+     ],
+     [
+      "Custa",
+      "- 0,70"
+     ]
+    ],
+    "total": "LUCRO R$ 0,80"
+   }
+  },
+  {
+   "fala": "Então os primeiros vinte e cinco pães só pagam a barraca.",
+   "quem": "cida",
+   "destaque": [
+    "primeiros",
+    "barraca"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Barraca",
+      "20"
+     ],
+     [
+      "Lucro por pão",
+      "0,80"
+     ]
+    ],
+    "total": "25 PÃES EMPATAM"
+   }
+  },
+  {
+   "fala": "Barraca paga e farinha comprada: sobraram cento e vinte e seis.",
+   "destaque": [
+    "farinha",
+    "cento"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 126",
+     "cor": "amarelo",
+     "quando": "sobraram"
+    }
+   }
+  },
+  {
+   "fala": "Aí chegou gente, e os sessenta pães quentinhos acabaram!",
+   "destaque": [
+    "sessenta",
+    "acabaram"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 216",
+     "cor": "verde",
+     "quando": "acabaram"
+    }
+   },
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "quando": "chegou"
+    }
+   ]
+  },
+  {
+   "fala": "Noventa de venda, menos sessenta e dois: vinte e oito de lucro.",
+   "quem": "teo",
+   "destaque": [
+    "Noventa",
+    "lucro"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Vendeu",
+      "+ 90"
+     ],
+     [
+      "Farinha",
+      "- 42"
+     ],
+     [
+      "Barraca",
+      "- 20"
+     ]
+    ],
+    "total": "LUCRO R$ 28"
+   }
+  },
+  {
+   "fala": "Do pão vinte e seis em diante, o lucro é todo seu.",
+   "quem": "cida",
+   "destaque": [
+    "vinte",
+    "lucro"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "lucro"
+    }
+   ]
+  },
+  {
+   "fala": "Caixa em duzentos e dezesseis. Faltam dois reais pra parcela!",
+   "quem": "teo",
+   "destaque": [
+    "duzentos",
+    "Faltam"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "carimbo": {
+    "texto": "FALTAM R$ 2",
+    "cor": "vermelho",
+    "quando": "Faltam"
+   }
+  },
+  {
+   "fala": "E foi assim que o Téo pagou vinte reais pra ficar parado na feira.",
+   "destaque": [
+    "assim",
+    "vinte"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ]
+  }
+ ]
+}
