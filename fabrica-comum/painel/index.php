@@ -120,6 +120,8 @@ $selo = function ($d, $rede) use ($h, $ico, $explica) {
     [$s, $t] = ['PUBLICADO' => ['publicado', 'ok'], 'AGENDADO' => ['agendado', 'hora'], 'NAO_VAI' => ['não vai', 'nada'], 'RASCUNHO' => ['toque em Postar', 'pausa'], 'PUBLICANDO' => ['conferir no app', 'pausa'], 'ERRO' => ['erro', 'erro']][$r['status'] ?? ''] ?? ['ainda não enviado', 'pausa'];
     $dica = $s === 'erro' ? mb_strimwidth($r['erro'] ?? '', 0, 120, '…') : ($s === 'não vai' ? 'O Instagram recebe 4 por dia, somando os dois canais' : '');
   }
+  // a hora já passou e a conferência ainda não rodou: não dizer que está só agendado
+  if ($s === 'agendado' && strtotime(($d['data'] ?? '') . ' ' . ($d['hora'] ?? '')) < time()) { $s = 'deu a hora, conferindo'; $t = 'pausa'; }
   $x = $ico($rede) . '<span class="so-leitor">' . $nome . ': </span>' . $ico('s-' . $t, 's') . '<span>' . $h($s) . ($s === 'erro' && $dica ? '<small class="motivo">' . $h($explica($dica)) . '</small>' : '') . '</span>';
   $a = ' class="selo ' . $t . '"' . ($dica ? ' title="' . $h($dica) . '"' : '');
   return $l && str_starts_with($l, 'https://') ? "<a$a href=\"" . $h($l) . "\" target=\"_blank\" rel=\"noopener\">$x</a>" : "<span$a>$x</span>";

@@ -2,6 +2,7 @@ name: Levar episódios pro TikTok e Instagram
 
 on:
   schedule:
+    - cron: "22 11,15 * * *"   # 08:22 e 12:22: confere no Buffer o que acabou de sair, pro painel não ficar em "agendado"
     - cron: "12 21-23 * * *"   # 18:12, 19:12 e 20:12 de Brasília (as repetições só pegam o que falhou)
   push:
     branches: [main]
