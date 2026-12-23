@@ -3,6 +3,8 @@
 const { R: ROT, T: TEMPO, D } = window.EP, stage = document.getElementById('stage');
 const pega = (tab, k, o) => { if(!(k in tab)) throw new Error(`${o} desconhecido: "${k}". Use: ${Object.keys(tab).join(', ')}`); return tab[k]; };
 const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
+// video deitado (1920x1080): a mesma cena com o cenario continuando dos lados e as pecas espalhadas na largura. mostra(t) desenha no formato que LARGO mandar
+let LARGO = false; const CINE = ['cidade', 'suspense'].includes(ROT.modelo), NOV = () => LARGO && !CINE, ZL = CINE ? .72 : .74, YL = CINE ? 960 : 1935 - 540 / ZL;   // na cidade quem compoe a cena e a camera; na novela (NOV) as pecas mudam de lugar
 const esc = s => String(s).replace(/[&<>]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;' })[c]);
 const CORES = { laranja:['#ff8a2b', '#ffa04f'], amarelo:['#ffb52e', '#ffc95c'], rosa:['#ff8fb1', '#ffa6c1'], verde:['#2aa36b', '#36b87b'], azul:['#3a7f9c', '#4790ad'], vermelho:['#b93518', '#c8452a'], roxo:['#4b3a8f', '#5947a3'] };
 
@@ -22,7 +24,7 @@ const ELENCO = { lia:p => ELENCO.menina(p), bia:p => ELENCO.miuda(p), lurdes:LUR
   gerente:gente({ pele:'#e9b48c', som:'#cc8d62', cab:'#22141f', roupa:'#e3262e', roupaS:'#b0141c', gravata:'#ffc21a', longa:true }, curto) };
 
 // modelo "Na minha cidade" (MODELO-CIDADE.md): camera de verdade, corpo inteiro, chicote. Sem esse campo, tudo fica como sempre foi.
-const CINE = ['cidade', 'suspense'].includes(ROT.modelo), SUS = ROT.modelo === 'suspense';   // suspense: cenario apagado, garoa, neblina e destaque vermelho
+const SUS = ROT.modelo === 'suspense';   // suspense: cenario apagado, garoa, neblina e destaque vermelho
 
 // ---------- poses: cada uma devolve olhos, boca e bracos no instante t ----------
 const ab = (ex, ey, hx, hy, mao = 'aberta') => ({ bE:{ e:[-ex, ey], h:[-hx, hy], mao, ang:-105 }, bD:{ e:[ex, ey], h:[hx, hy], mao, ang:-75 } });
@@ -67,6 +69,15 @@ const fundo = (nome, t) => { const [a, b] = String(nome).split(':');
   if(a === 'predio' || a === 'predio_noite') return PREDIO(t, b, a === 'predio_noite');
   return pega(FUNDOS, a, 'fundo')(t); };
 
+const estica = s => LARGO ? `<g transform="translate(540 0) scale(2.6 1) translate(-540 0)">${s}</g>` : s;
+function cenario(nome, t){
+  const s = fundo(nome, t), a = String(nome).split(':')[0]; if(!LARGO) return s; if(a === 'raios' || a === 'palco') return estica(s);
+  const lado = (/^(predio|fachada|pensao|feira)/.test(a) ? CASAS(t, /noite/.test(a)).replace('#8fd6ee', a.startsWith('fachada') ? 'url(#ceu)' : a.startsWith('pensao') ? 'url(#ceu2)' : '#8fd6ee') : s.replace(/<text[\s\S]*?<\/text>/g, '')).replace(LUA(820, 480, 100), '');   // espelhado, letreiro sairia ao contrario: rua ganha casas vizinhas
+  if(/^(cidade|vila)/.test(a)) return s; const [e, d] = /^(porta|deposito)/.test(a) ? [-400, 1500] : [0, 1080];   // cidade ja e larga
+  const peca = (x, v, d) => `<g transform="translate(${x} 0) scale(${v} 1)"><g clip-path="url(#peca)">${d}</g></g>`;
+  return `<clipPath id="peca"><rect x="${e}" y="-400" width="${d - e}" height="2700"/></clipPath>` + peca(2 * e + 2, -1, lado) + peca(2 * d - 2, -1, lado) + peca(0, 1, s);
+}
+
 // ---------- objetos: desenhados num quadrado de uns 440 de lado ----------
 const ESTRELA = `<path d="M0 -150L44 -50L150 -40L70 34L94 140L0 84L-94 140L-70 34L-150 -40L-44 -50Z" fill="#ffc21a" stroke="${INK}" stroke-width="12" stroke-linejoin="round"/>`;
 const OBJETOS = { flor:FLOR, sabonete:SABONETE, perfume:PERFUME,
@@ -107,11 +118,20 @@ const VOT = ROT.votacao, nVot = VOT ? ROT.cenas.length - 3 : Infinity;   // as 3
 
 const LUGAR = { 1:{ centro:540, esquerda:330, direita:750 }, 2:{ esquerda:292, direita:792, centro:540 }, 3:{ esquerda:215, centro:540, direita:870 }, 4:{ esquerda:170, centro:420, direita:910, meio_direita:665 } };
 const alto = c => (c.objetos || []).some(o => !o.lugar || o.lugar === 'alto') || c.grande || c.carimbo;
+// deitado: um personagem fica de um lado e o que aparece na cena (texto, conta, objetos) do outro
+const ladoL = c => { const ps = c.personagens || [], cheia = c.grande || c.conta || c.carimbo || c.objetos?.some(o => !o.em); return ps.length !== 1 || !cheia ? { x:540, cx:540 } : ps[0].lugar === 'direita' ? { x:1030, cx:-110 } : { x:50, cx:1190 }; };
+function ondeL(c, o){
+  const l = c.objetos.filter(q => !q.em && !Array.isArray(q.lugar)), j = l.indexOf(o), m = l.length, { x, cx } = ladoL(c), so = (c.personagens || []).length < 2;
+  if(c.conta) return so && x !== cx ? [x + (x < cx ? -600 : 600), 850 + j * 400, .8] : [540 + (j - (m - 1) / 2) * 300, 610, .5];
+  if(!so) return [540 + (j - (m - 1) / 2) * 400, 790, m > 1 ? .8 : .95];
+  return [cx + (j - (m - 1) / 2) * 470, c.grande || c.carimbo ? 1330 : 1130, m > 1 ? 1 : c.grande || c.carimbo ? 1.25 : 1.7];
+}
 const piso = c => PISO[String(c.fundo).split(':')[0].replace('_aberta', '')] || 1560;
 function elenco(p, t){
   const { c, i } = p, ps = c.personagens || [], n = Math.min(4, Math.max(1, ps.length));
   const base = { 1:alto(c) ? (c.balcao ? 1.12 : 1.42) : 1.72, 2:1.34, 3:1.06, 4:.92 }[n];
   return ps.map((q, j) => {
+    if(NOV() && !Array.isArray(q.lugar)){ const s = { 1:c.balcao ? 1.3 : 1.62, 2:c.balcao ? 1.2 : 1.45, 3:c.balcao ? 1.1 : 1.3, 4:1.05 }[n] * ({ grande:1.1, pequeno:.74 }[q.tamanho] ?? 1); return { q, s, x:n === 1 ? ladoL(c).x : 540 + (pega(LUGAR[n], q.lugar || Object.keys(LUGAR[n])[j], 'lugar') - 540) * (n > 2 ? 2.1 : c.conta ? 3.4 : c.objetos?.length ? 2.7 : 1.8), y:1935 - 262 * s - (c.balcao ? 250 : 0), j }; }
     if(Array.isArray(q.lugar)){ const [x, s, sobe = 0] = q.lugar; return { q, s, x:x + (q.anda || 0) * (t - p.desde), y:piso(c) - sobe - 562 * s, j, corpo:true }; }   // corpo inteiro: [x, tamanho, altura do chao]
     const s = base * ({ grande:1.18, normal:1, pequeno:.74 }[q.tamanho || 'normal'] ?? 1), x = pega(LUGAR[n], q.lugar || (n === 1 ? 'centro' : Object.keys(LUGAR[n])[j]), 'lugar');
     return { q, s, x, y:1935 - 262 * s - (c.balcao ? 250 : 0), j };
@@ -137,14 +157,14 @@ function noChao(o, p, t, k){
   return [...Array(o.fila || 1)].map((_, n) => { const pulo = (v || o.fila ? Math.abs(Math.sin(t * 9 + n * 1.1)) * 16 : 0) * s; return G(x + (o.anda || 0) * (t - p.desde) - n * (o.passo || 130) * (o.vira ? -1 : 1), piso(p.c) - sobe - pulo, [s * g * k * (o.vira ? -1 : 1), s * g * k * (1 + Math.sin(t * 5 + n) * .015)], 0, `<ellipse cx="0" cy="4" rx="150" ry="18" fill="${INK}" opacity=".2"/>` + G(0, -150, 1, 0, objeto(o, t + n * .37))); }).join('');
 }
 function coisas(p, t, atras = false){
-  return (p.c.objetos || []).map((o, j) => { if(o.em || !!o.atras !== atras) return ''; const a = quando(o, p.i, p.desde + .12 + j * .18), k = eBack(prog(t, a, .32)); if(k <= 0) return ''; if(Array.isArray(o.lugar)) return noChao(o, p, t, k); const [x, y, s] = pega(ONDE, o.lugar || 'alto', 'lugar do objeto'); return G(x, y, k * s, (j % 2 ? 4 : -4) + Math.sin(t * 2.4 + j) * 2, objeto(o, t)); }).join('');
+  return (p.c.objetos || []).map((o, j) => { if(o.em || !!o.atras !== atras) return ''; const a = quando(o, p.i, p.desde + .12 + j * .18), k = eBack(prog(t, a, .32)); if(k <= 0) return ''; if(Array.isArray(o.lugar)) return noChao(o, p, t, k); const [x, y, s] = NOV() ? ondeL(p.c, o) : pega(ONDE, o.lugar || 'alto', 'lugar do objeto'); return G(x, y, k * s, (j % 2 ? 4 : -4) + Math.sin(t * 2.4 + j) * 2, objeto(o, t)); }).join('');
 }
 function extras(p, t){
-  const { c, i, desde } = p; let s = '';
-  if(c.grande){ const g = typeof c.grande === 'string' ? { texto:c.grande } : c.grande, k = eBack(prog(t, quando(g, i, desde + .1), .28)), tam = Math.min(230, 900 / largura(100, g.texto) * 100); if(k > 0) s += G(540, 560, k, -4, texto(0, 0, tam, esc(g.texto), g.cor === 'verde' ? '#8dffa0' : g.cor === 'vermelho' ? '#ff6b5e' : '#fff', contorno(32))); }
-  if(c.carimbo){ const g = typeof c.carimbo === 'string' ? { texto:c.carimbo } : c.carimbo, tam = Math.min(150, 1250 / g.texto.length); s += CARIMBO(t, quando(g, i, desde + .3), 540, 520, esc(g.texto), g.cor === 'verde' ? '#1f8f55' : '#d3261d', -7, tam); }
+  const { c, i, desde } = p, so = (c.personagens || []).length < 2, X = NOV() ? (so ? ladoL(c).cx : 250) : 540, topo = NOV() ? (!so ? 650 : c.objetos?.length ? 900 : 1130) : 0; let s = '';
+  if(c.grande){ const g = typeof c.grande === 'string' ? { texto:c.grande } : c.grande, k = eBack(prog(t, quando(g, i, desde + .1), .28)), tam = Math.min(230, 900 / largura(100, g.texto) * 100); if(k > 0) s += G(X, topo || 560, k * (!NOV() ? 1 : so ? 1.25 : .72), -4, texto(0, 0, tam, esc(g.texto), g.cor === 'verde' ? '#8dffa0' : g.cor === 'vermelho' ? '#ff6b5e' : '#fff', contorno(32))); }
+  if(c.carimbo){ const g = typeof c.carimbo === 'string' ? { texto:c.carimbo } : c.carimbo, tam = Math.min(150, 1250 / g.texto.length) * (!NOV() ? 1 : so ? 1.3 : .7); s += CARIMBO(t, quando(g, i, desde + .3), X, topo || 520, esc(g.texto), g.cor === 'verde' ? '#1f8f55' : '#d3261d', -7, tam); }
   if(c.conta){ const L = c.conta.linhas, k = eBack(prog(t, desde, .35)), h = 300 + L.length * 100 + 190, passo = Math.min(.45, (p.fim - desde - 1) / (L.length + 1));
-    s += G(540, lerp(2100, 820, k), 1, -2, R(-400, -h / 2, 800, h, '#fffaf0', 10, 12) + texto(0, -h / 2 + 110, 92, esc(c.conta.titulo || 'A CONTA'), INK) + `<path d="M-320 ${-h / 2 + 150}H320" stroke="#d8c3a5" stroke-width="8" stroke-dasharray="16 14"/>`
+    s += G(NOV() && !so ? 540 : X, lerp(2100, NOV() ? 1130 : LARGO ? 900 : 820, k), 1, -2, R(-400, -h / 2, 800, h, '#fffaf0', 10, 12) + texto(0, -h / 2 + 110, 92, esc(c.conta.titulo || 'A CONTA'), INK) + `<path d="M-320 ${-h / 2 + 150}H320" stroke="#d8c3a5" stroke-width="8" stroke-dasharray="16 14"/>`
       + L.map(([n, v], j) => t < desde + .35 + j * passo ? '' : `<text x="-330" y="${-h / 2 + 250 + j * 100}" font-size="${Math.min(74, 410 / largura(74, n) * 74)}" fill="${INK}">${esc(n)}</text><text x="330" y="${-h / 2 + 250 + j * 100}" font-size="74" fill="${/^\s*[-−]/.test(v) ? '#d3261d' : '#1f8f55'}" text-anchor="end">${esc(v)}</text>`).join('')
       + (t > desde + .35 + L.length * passo ? G(0, h / 2 - 110, eBack(prog(t, desde + .35 + L.length * passo, .3)), 0, R(-350, -80, 700, 150, '#ffc21a', 22, 10) + texto(0, 28, Math.min(92, 640 / largura(92, c.conta.total) * 92), esc(c.conta.total), INK)) : '')); }
   return s;
@@ -152,8 +172,9 @@ function extras(p, t){
 function votacao(t){
   const A = TEMPO[nVot].ini - .05, B = TEMPO[nVot + 1].ini - .05, C = TEMPO[nVot + 2].ini - .05, alvo = t < B ? -1 : t < C ? 1 : 0, tab = x => { const o = VOT[x].icone; return G(0, -8, .44, 0, objeto(typeof o === 'string' ? { tipo:o } : o, t)); };
   const l = x => { const [a, b = ''] = VOT[x].carta; if(largura(62, a) > 400 || largura(62, b) > 400) throw new Error(`votacao ${x}: cada linha da carta precisa ser mais curta: "${a}" / "${b}"`); return [esc(a), esc(b)]; };
-  return raios(...CORES[VOT.cor || 'roxo'], t, 540, 1000) + pega(ELENCO, VOT.quem, 'personagem')({ t, abana:6, x:540, y:1730, s:1.45, cr:alvo * 8, olhar:[alvo, alvo ? -.8 : 0], abre:1.15, sobr:[22, alvo ? 12 : 4], boca:alvo ? 'torta' : 'sorri', pisca:pisca(t, 1.4), frente:true, ...ab(250, -20, 222, -150 + Math.sin(t * 5) * 8) })
-    + CARTA(t, 290, A, 'A', '#f0512d', ...l('A'), tab('A'), -4) + CARTA(t, 790, B, 'B', '#3d7bff', ...l('B'), tab('B'), 4) + CTA(t, C, 1700);
+  const [xA, xB, yC, yB] = LARGO ? [-170, 1250, 1020, 1570] : [290, 790, 612, 1700];
+  return estica(raios(...CORES[VOT.cor || 'roxo'], t, 540, 1000)) + pega(ELENCO, VOT.quem, 'personagem')({ t, abana:6, x:540, y:1730, s:1.45, cr:alvo * 8, olhar:[alvo, alvo ? -.8 : 0], abre:1.15, sobr:[22, alvo ? 12 : 4], boca:alvo ? 'torta' : 'sorri', pisca:pisca(t, 1.4), frente:true, ...ab(250, -20, 222, -150 + Math.sin(t * 5) * 8) })
+    + CARTA(t, xA, A, 'A', '#f0512d', ...l('A'), tab('A'), -4, yC) + CARTA(t, xB, B, 'B', '#3d7bff', ...l('B'), tab('B'), 4, yC) + CTA(t, C, yB);
 }
 // camera: 'rosto', 'meio', 'tudo' ou [x, y, zoom]. { de, para, quando }: segura em "de" e, na palavra, vai rapido ate "para"; sem "quando", anda a cena toda.
 const CAMERAS = { rosto:{ de:'rosto', para:'rosto' }, aproxima:{ de:'tudo', para:'meio' }, afasta:{ de:'meio', para:'tudo' }, tudo:{ de:'tudo', para:'tudo' } };
@@ -169,33 +190,34 @@ function lente(p, t){
   const c = p.c.camera || 'tudo', k = typeof c === 'string' ? pega(CAMERAS, c, 'câmera') : Array.isArray(c) ? { de:c, para:c } : c, u = t - p.desde, dur = p.fim - p.desde;
   const m = k.quando ? eOut(prog(t, quando(k, p.i, p.desde), k.tempo || .5)) : eIO(prog(u, 0, dur)), a = ponto(k.de || 'tudo', p, t), b = ponto(k.para || k.de || 'tudo', p, t);
   const z = Math.exp(lerp(Math.log(a[2]), Math.log(b[2]), m)) * (1 + Math.min(u, 6) * .014), w = a[2] === b[2] ? m : (1 / a[2] - 1 / Math.exp(lerp(Math.log(a[2]), Math.log(b[2]), m))) / (1 / a[2] - 1 / b[2]);   // o centro acompanha o zoom em linha reta
-  const largo = String(p.c.fundo).split('_')[0] in PISO, zz = largo ? z : Math.max(1, z), dentro = (v, meio) => largo ? v : clamp(v, meio / zz, 2 * meio - meio / zz);   // cenario comum tem 1080x1920: a camera nunca mostra a borda
-  return { x:dentro(lerp(a[0], b[0], w), 540), y:dentro(lerp(a[1], b[1], w), 960), z:zz, foco:lerp(+(k.de === 'rosto'), +((k.para || k.de) === 'rosto'), m) };
+  const base = String(p.c.fundo).split('_')[0], largo = base in PISO, zz = !largo ? Math.max(1, z) : LARGO ? Math.max(.72, z) : z, dentro = (v, meio) => largo ? v : clamp(v, meio / zz, 2 * meio - meio / zz);   // cenario comum tem 1080x1920: a camera nunca mostra a borda
+  const meia = 960 / ZL / zz, [e, d] = !LARGO || !largo ? [-1e9, 1e9] : /cidade|vila/.test(base) ? [-1390 + meia, 2490 - meia] : [-2200 + meia, 3300 - meia];   // deitado: a camera nao passa do fim do cenario
+  return { x:clamp(dentro(lerp(a[0], b[0], w), 540), e, d), y:dentro(lerp(a[1], b[1], w), 960), z:zz, foco:lerp(+(k.de === 'rosto'), +((k.para || k.de) === 'rosto'), m) };
 }
 function cenaCine(p, t){
   const { c, i, desde } = p, L = lente(p, t), treme = [[0, 0]]; let cima = '';
   if(c.onda){ const a = quando(c.onda, i, desde + .05), [x, y] = c.onda.lugar || [540, 620]; treme.push(tremor(t, a, 26, .5)); cima += ONDA(t, a, x, y, c.onda.texto); }
   if(c.tranco) treme.push(tremor(t, quando(typeof c.tranco === 'object' ? c.tranco : {}, i, desde + .05), 34, .5));
   if(c.carimbo) treme.push(tremor(t, quando(typeof c.carimbo === 'string' ? {} : c.carimbo, i, desde + .3) + .14, 20));
-  const [dx, dy] = treme.reduce((a, b) => [a[0] + b[0], a[1] + b[1]]), q = foco(p), desf = L.foco > .02 && q, W = 1400 / L.z, H = 2300 / L.z;
-  const longe = (SUS && !c.lembranca && /noite|porta/.test(c.fundo) ? `<g style="filter:saturate(.45) brightness(.6) contrast(1.08)">${fundo(c.fundo, t)}</g>` : fundo(c.fundo, t)) + coisas(p, t, true) + (desf ? pessoas(p, t, x => x !== q) : ''), perto = (desf ? pessoas(p, t, x => x === q) : pessoas(p, t)) + (c.balcao ? BALCAO(1440) : '') + coisas(p, t);
+  const [dx, dy] = treme.reduce((a, b) => [a[0] + b[0], a[1] + b[1]]), q = foco(p), desf = L.foco > .02 && q, W = (LARGO ? 3000 : 1400) / L.z, H = 2300 / L.z;
+  const longe = (SUS && !c.lembranca && /noite|porta/.test(c.fundo) ? `<g style="filter:saturate(.45) brightness(.6) contrast(1.08)">${cenario(c.fundo, t)}</g>` : cenario(c.fundo, t)) + coisas(p, t, true) + (desf ? pessoas(p, t, x => x !== q) : ''), perto = (desf ? pessoas(p, t, x => x === q) : pessoas(p, t)) + (c.balcao ? estica(BALCAO(1440)) : '') + coisas(p, t);
   let s = cam(L.z, L.x, L.y, dx, dy, (desf ? `<filter id="lente" filterUnits="userSpaceOnUse" x="${L.x - W / 2}" y="${L.y - H / 2}" width="${W}" height="${H}"><feGaussianBlur stdDeviation="${L.foco * 11 / L.z}"/></filter><g filter="url(#lente)">${longe}</g>` : longe) + perto);
   if(c.lanterna){ const [a, b = a] = c.lanterna.de ? [c.lanterna.de, c.lanterna.para] : [c.lanterna], m = eIO(prog(t, desde, p.fim - desde - .2)), ac = c.lanterna.acende ? prog(t, quando({ quando:c.lanterna.acende }, i, desde), .25) : 0;
-    s += `<radialGradient id="lant" gradientUnits="userSpaceOnUse" cx="${lerp(a[0], b[0], m) + Math.sin(t * 3) * 14}" cy="${lerp(a[1], b[1], m) + Math.cos(t * 2.3) * 12}" r="${lerp(400, 2600, ac)}"><stop offset=".72" stop-color="#0b0618" stop-opacity="0"/><stop offset="1" stop-color="#0b0618" stop-opacity="${.88 * (1 - ac)}"/></radialGradient><rect width="1080" height="1920" fill="url(#lant)"/>`; }
-  if(SUS && c.chuva) s += NEBLINA(t) + GAROA(t);
-  return (c.lembranca ? `<g style="filter:sepia(.8) saturate(1.1)">${s}</g>` : s) + VINHETA + (SUS ? VINHETA : '') + cima + extras(p, t);
+    s += `<radialGradient id="lant" gradientUnits="userSpaceOnUse" cx="${lerp(a[0], b[0], m) + Math.sin(t * 3) * 14}" cy="${lerp(a[1], b[1], m) + Math.cos(t * 2.3) * 12}" r="${lerp(400, 2600, ac)}"><stop offset=".72" stop-color="#0b0618" stop-opacity="0"/><stop offset="1" stop-color="#0b0618" stop-opacity="${.88 * (1 - ac)}"/></radialGradient><rect x="-1200" width="3480" height="1920" fill="url(#lant)"/>`; }
+  if(SUS && c.chuva) s += LARGO ? [-1, 0, 1].map(n => G(n * 1500, 0, 1, 0, NEBLINA(t)) + G(n * 1300, 0, 1, 0, GAROA(t))).join('') : NEBLINA(t) + GAROA(t);
+  return (c.lembranca ? `<g style="filter:sepia(.8) saturate(1.1)">${s}</g>` : s) + estica(VINHETA + (SUS ? VINHETA : '')) + cima + extras(p, t);
 }
 // troca de plano com chicote: borrao horizontal saindo e entrando (so quando muda o lugar; "corte":"seco" desliga)
 function chicote(p, t, s){
   const n = PLANOS.indexOf(p), prox = PLANOS[n + 1], troca = (a, b) => a && b && b.c.corte !== 'seco' && (a.c.fundo !== b.c.fundo || b.i !== a.i);
   const sai = troca(p, prox) ? prog(t, p.fim - .09, .09) : 0, entra = troca(PLANOS[n - 1], p) ? 1 - eOut(prog(t, p.t, .2)) : 0, k = Math.max(sai, entra); if(k < .02) return s;
-  return `<filter id="chic" filterUnits="userSpaceOnUse" x="-100" y="0" width="1280" height="1920"><feGaussianBlur stdDeviation="${k * 70} 0"/></filter><g filter="url(#chic)"><g transform="translate(${sai ? -sai * 90 : entra * 90} 960) scale(${1 + k * .2}) translate(${-540 * (1 - 1 / (1 + k * .2))} -960)">${s}</g></g>`;
+  return `<filter id="chic" filterUnits="userSpaceOnUse" x="${LARGO ? -1200 : -100}" y="0" width="${LARGO ? 3480 : 1280}" height="1920"><feGaussianBlur stdDeviation="${k * 70} 0"/></filter><g filter="url(#chic)"><g transform="translate(${sai ? -sai * 90 : entra * 90} 960) scale(${1 + k * .2}) translate(${-540 * (1 - 1 / (1 + k * .2))} -960)">${s}</g></g>`;
 }
 function cena(p, t){
   if(p.i >= nVot) return votacao(t);
   if(CINE) return chicote(p, t, cenaCine(p, t));
   const { c, desde } = p, u = t - desde, treme = c.carimbo ? tremor(t, quando(typeof c.carimbo === 'string' ? {} : c.carimbo, p.i, desde + .3) + .14, 20) : [0, 0];
-  return cam(1.02 + Math.min(u, 6) * .012, 540, 960, ...treme, fundo(c.fundo, t) + pessoas(p, t) + (c.balcao ? BALCAO(1440) : '') + coisas(p, t)) + extras(p, t);
+  return cam(1.02 + Math.min(u, 6) * .012, 540, 960, ...treme, cenario(c.fundo, t) + pessoas(p, t) + (c.balcao ? estica(BALCAO(1440)) : '') + coisas(p, t)) + extras(p, t);
 }
 
 // ---------- placar do topo ----------
@@ -222,7 +244,7 @@ function LEGENDA(t, p){
   const i = LEG.findIndex(([ws], n) => t >= ws[0].start - .04 && t < Math.min(ws.at(-1).end + .22, LEG[n + 1] ? LEG[n + 1][0][0].start - .04 : D)); if(i < 0) return '';
   const [ws, cor] = LEG[i], s = 112, esp = 28, larg = ws.map(w => largura(s, w.w)), tot = larg.reduce((a, b) => a + b, 0) + esp * (ws.length - 1), f = Math.min(1, 940 / tot), k = eBack(prog(t, ws[0].start - .04, .2));
   let x = -tot / 2, out = ''; ws.forEach((w, n) => { const on = t >= w.start - .03 && t < w.end + .05; out += G(x + larg[n] / 2, 0, on ? 1.07 : 1, 0, texto(0, 0, s, esc(w.w), w.forte ? cor : '#fff', contorno(26))); x += larg[n] + esp; });
-  return G(540, alturaLegenda(p, t), lerp(.7, 1, k) * f, 0, out);
+  return LARGO ? G(960, 1010, lerp(.7, 1, k) * f * .82, 0, out) : G(540, alturaLegenda(p, t), lerp(.7, 1, k) * f, 0, out);
 }
 
 // ---------- sons: saem sozinhos do que aparece na tela ----------
@@ -238,8 +260,10 @@ window.CUES = CUES.filter(c => c.k).sort((a, b) => a.t - b.t).filter((c, n, l) =
 
 function desenha(t){
   UID = 0; const p = PLANOS.findLast(x => t >= x.t - 1e-6), flash = p.t > 0 && !CINE ? (1 - prog(t, p.t, .1)) * .35 : 0;
+  if(LARGO) return `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><g transform="translate(960 540) scale(${ZL}) translate(-540 ${-YL})">${cena(p, t)}</g><rect width="1920" height="1080" fill="#fff" opacity="${flash}"/><g transform="translate(1560 -60) scale(.75) translate(-540 0)">${PLACAR(t)}</g>${LEGENDA(t, p)}</svg>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">${cena(p, t)}<rect width="1080" height="1920" fill="#fff" opacity="${flash}"/>${PLACAR(t)}${LEGENDA(t, p)}</svg>`;
 }
 window.confere = () => { for(let t = 0; t < D; t += .1){ const s = desenha(t), m = s.match(/NaN|undefined|Infinity/); if(m) throw new Error(`desenho quebrado em ${t.toFixed(1)}s: ${m[0]} ${s.slice(Math.max(0, m.index - 80), m.index + 30)}`); } return { planos:PLANOS.length, cues:window.CUES, maior:Math.max(...PLANOS.map(p => p.fim - p.t)) }; };
+window.deita = v => { LARGO = v; Object.assign(stage.style, v ? { width:'1920px', height:'1080px' } : { width:'1080px', height:'1920px' }); };
 window.mostra = t => { stage.innerHTML = desenha(t); };
 document.fonts.load("80px 'Lilita One'").then(f => { if(!f.length) throw new Error('fonte Lilita One não carregou'); mostra(0); window.ready = true; }).catch(e => { window.falha = e.message; });

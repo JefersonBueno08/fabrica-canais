@@ -79,7 +79,7 @@ jobs:
           for i in $(seq 1 ${{ github.event.inputs.max || 14 }}); do
             node fabrica-comum/processar-fila.mjs --max 1 $ARGS | tee /tmp/saida.txt || true
             # link público dos episódios das séries (TikTok e Instagram puxam o vídeo daqui)
-            for f in resultados/*-9x16.mp4; do
+            for f in resultados/*-9x16.mp4 resultados/*-ep*-16x9.mp4 resultados/*-parte?-16x9.mp4; do
               [ -e "$f" ] || continue
               gh release view videos >/dev/null 2>&1 || gh release create videos --title "Vídeos das séries" --notes "Arquivos usados para publicar" || true
               gh release upload videos "$f" --clobber && rm -f "$f" || true

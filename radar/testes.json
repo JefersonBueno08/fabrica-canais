@@ -281,6 +281,15 @@
    ],
    "o_que": "Painel de cara nova: cada canal pinta a tela com a cor dele, os próximos vídeos aparecem em leque no topo, capas grandes com a imagem do vídeo e uma linha do tempo do dia com os três canais. E um conserto: 7 vídeos tinham travado na produção (a linha que finaliza o vídeo ficou desligada sem querer) e foram refeitos.",
    "por_que": "O dono pediu um visual mais bonito."
+  },
+  {
+   "data": "2026-12-23",
+   "canais": [
+    "lendas",
+    "nico"
+   ],
+   "o_que": "Vídeo deitado de verdade: a maratona do YouTube agora é gravada em tela cheia, com o cenário ocupando a largura toda. Antes era o vídeo em pé no meio com as laterais borradas.",
+   "por_que": "O dono viu os vídeos deitados com borrão e pediu o formato certo."
   }
  ]
 }

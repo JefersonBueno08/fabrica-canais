@@ -55,7 +55,7 @@ Todos os em pé vão pro TikTok do canal.
 
 ### Maratona (Nico: segunda, quarta e sexta, 20:00. Lendas: domingo, 10:00)
 No Lendas, a de 16/12/2026 às 20:00 ainda sai; a partir de 17/12 é só no domingo às 10:00, em ordem do dono, e junta só episódios da pensão.
-Os vídeos longos feitos do zero quase não tiveram views, então o vídeo deitado é a novela juntada (ordem do dono, 14/12/2026). Não tem voz nova nem desenho novo: o sistema junta os episódios que já saíram.
+Os vídeos longos feitos do zero quase não tiveram views, então o vídeo deitado é a novela juntada (ordem do dono, 14/12/2026). Desde 23/12/2026 (ordem do dono) é **deitado de verdade**: cada episódio da novela e cada Parte 1 e Parte 2 é gravado duas vezes com a mesma voz, em pé e em tela cheia 16:9, e a maratona junta as versões deitadas. Você não escreve nada a mais. Episódio antigo sem versão deitada é gravado na hora; os dois `ep1` de 12/12 não têm versão deitada, então não ponha na lista. A pasta de uma Parte precisa terminar em `-parte1` ou `-parte2`.
 - Escreva um dia antes, junto com as histórias soltas: `fila/<canal>/<AAAA-MM-DD>-<serie>-maratona/roteiro.json` e `agendar.json` com `{ "longo": "AAAA-MM-DDT20:00:00-03:00" }` (no Lendas, `T10:00:00-03:00`).
 - `roteiro.json`: `{ "serie": "pensao", "formatos": ["16x9"], "titulo": "...", "maratona": ["2026-12-12-pensao-ep1", "2026-12-14-pensao-ep2"], "textos": { "youtube_titulo": "...", "descricao": "...", "tags": [...] } }`.
 - `maratona`: os nomes das pastas dos episódios da temporada atual que saem **até o dia anterior**, em ordem (2 a 10). Se a temporada tiver menos de 3, use os últimos 7 episódios da série.
