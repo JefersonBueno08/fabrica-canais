@@ -23,6 +23,8 @@ const NOSSOS_TT = ["lendas.do.brasill", "grana.com.nico"];
 const limpa = (t) => String(t || "").split("\n")[0].replace(/@[\w.]+/g, "@...").replace(/https?:\/\/\S+/g, "").replace(/\s+/g, " ").trim().slice(0, 140);   // repositório público
 const mediana = (l) => { const s = [...l].sort((a, b) => a - b), m = s.length >> 1; return s.length ? (s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2) : 0; };
 export const codigo = (link) => String(link || "").match(/\/(?:video|reel|p)\/([\w-]+)/)?.[1] || null;   // o mesmo post tem links escritos de jeitos diferentes
+// video agendado no TikTok so ganha link quando sai: ate la, reconhece pelo comeco da legenda
+export const doShop = (videos, v) => videos.find((x) => codigo(x.link_video) && codigo(x.link_video) === codigo(v.link)) || videos.find((x) => x.status === "agendado" && x.legenda && limpa(v.titulo).startsWith(limpa(x.legenda).slice(0, 40)));
 // dos últimos 21 dias, os que fizeram 2x ou mais o normal do próprio perfil (mínimo de 5 mil views; normal nunca menor que 1.000)
 export function destaques(videos, rede, autor, agora = Date.now()) {
   return videos.map((v) => ({ ...v, x: Math.round(v.views / Math.max(1000, mediana(videos.filter((o) => o !== v).map((o) => o.views))) * 10) / 10 }))
@@ -75,7 +77,7 @@ async function principal() {
     for (const u of NOSSOS_TT) try { for (const v of await perfilTikTok(u)) nossas.posts[codigo(v.link)] = { ...nossas.posts[codigo(v.link)], rede: "tiktok", views: v.views, likes: v.likes, comentarios: v.comentarios, compart: v.compart }; } catch { erros.push("TikTok @" + u); }
     // TikTok Shop do Juca: numeros dos videos com produto (radar/tiktok-shop.json; quem posta acrescenta a linha)
     const shop = lerJ(R("tiktok-shop.json"), null);
-    if (shop) try { for (const v of await perfilTikTok("vaiquejuca")) { const s = shop.videos.find((x) => codigo(x.link_video) === codigo(v.link)); if (s) Object.assign(s, { status: "publicado", views: v.views, likes: v.likes, comentarios: v.comentarios, compart: v.compart }); } shop.medido = redes.quando; fs.writeFileSync(R("tiktok-shop.json"), JSON.stringify(shop, null, 1)); } catch { erros.push("TikTok @vaiquejuca"); }
+    if (shop) try { for (const v of await perfilTikTok("vaiquejuca")) { const s = doShop(shop.videos, v); if (s) Object.assign(s, { link_video: s.link_video || v.link, status: "publicado", views: v.views, likes: v.likes, comentarios: v.comentarios, compart: v.compart }); } shop.medido = redes.quando; fs.writeFileSync(R("tiktok-shop.json"), JSON.stringify(shop, null, 1)); } catch { erros.push("TikTok @vaiquejuca"); }
     if (env.BUFFER_API_KEY) try {
       for (const p of await postsBuffer(env.BUFFER_API_KEY)) { const c = codigo(p.externalLink), m = Object.fromEntries((p.metrics || []).map((x) => [x.type, x.value])); if (!c || !p.metrics) continue;
         const a = nossas.posts[c] || {}; nossas.posts[c] = { rede: p.channelService, views: Math.max(a.views || 0, m.views || 0), likes: Math.max(a.likes || 0, m.reactions || 0), comentarios: Math.max(a.comentarios || 0, m.comments || 0), compart: Math.max(a.compart || 0, m.shares || 0), salvos: m.saves || 0, alcance: m.reach || 0, tempo_medio_s: m.averageTimeWatched || null }; }
