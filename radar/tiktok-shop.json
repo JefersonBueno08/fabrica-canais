@@ -3,6 +3,20 @@
  "medido": "2026-12-23T00:43:10.832Z",
  "videos": [
   {
+   "quando": "2026-12-24 11:00",
+   "titulo": "Um ano ignorando a frestinha no pé do vaso",
+   "produto": "Fita de vedação 5 m",
+   "produto_id": "1736030542580909455",
+   "preco": "R$ 7,98",
+   "link_produto": "https://shop.tiktok.com/br/pdp/1736030542580909455",
+   "link_video": "",
+   "status": "agendado",
+   "legenda": "Um ano ignorando a frestinha no pé do vaso 🚽🦠 A sua casa tem essa fresta ou você nunca olhou? História inventada, produto de verdade no carrinho laranja. #achadinhos #banheiro #tiktokshop",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "quando": "2026-12-23 18:48",
    "titulo": "Trinta dias com o pacote de salgadinho aberto",
    "produto": "Mini seladora de embalagens USB",
@@ -161,7 +175,7 @@
    "id": "1736030542580909455",
    "preco": "R$ 7,98",
    "link": "https://shop.tiktok.com/br/pdp/1736030542580909455",
-   "uso": "na fila"
+   "uso": "1 vídeo agendado para 24/12"
   },
   {
    "nome": "Isca de pesca camarão",
@@ -281,6 +295,13 @@
    "preco": "R$ 199,99",
    "link": "https://shop.tiktok.com/br/pdp/1733429596236908324",
    "uso": "caro demais e indisponível"
+  },
+  {
+   "nome": "Testo Hard 120 cápsulas",
+   "id": "1733261338074121880",
+   "preco": "R$ 41,99",
+   "link": "https://shop.tiktok.com/br/pdp/1733261338074121880",
+   "uso": "suplemento: não usar"
   }
  ]
 }
