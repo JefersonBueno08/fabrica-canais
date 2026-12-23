@@ -11,6 +11,7 @@ on:
     types: [completed]
   workflow_dispatch:
 permissions:
+  actions: write
   contents: write
 concurrency:
   group: painel
@@ -55,3 +56,8 @@ jobs:
           git add -f radar/saude.json radar/pedidos.json
           git diff --cached --quiet || git commit -m "saúde do sistema [skip ci]" -q
           for t in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
+      - name: Tentar de outra máquina (algumas do GitHub não alcançam a hospedagem)
+        if: failure() && github.event_name != 'workflow_dispatch'   # só uma vez, pra não ficar em laço
+        run: gh workflow run painel.yml -R ${{ github.repository }}
+        env:
+          GH_TOKEN: ${{ github.token }}
