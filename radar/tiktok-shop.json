@@ -3,6 +3,19 @@
  "medido": "2026-12-23T00:43:10.832Z",
  "videos": [
   {
+   "quando": "2026-12-23 18:48",
+   "titulo": "Trinta dias com o pacote de salgadinho aberto",
+   "produto": "Mini seladora de embalagens USB",
+   "produto_id": "1733418961241015369",
+   "preco": "R$ 29,90",
+   "link_produto": "https://shop.tiktok.com/br/pdp/1733418961241015369",
+   "link_video": "https://www.tiktok.com/@vaiquejuca/video/7722619608959651073",
+   "status": "publicado",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "quando": "2026-12-20 22:29",
    "titulo": "Um ano com a mesma faca, sem afiar (sem música)",
    "produto": "Afiador de facas 3 fendas",
@@ -71,7 +84,7 @@
    "id": "1733418961241015369",
    "preco": "R$ 29,90",
    "link": "https://shop.tiktok.com/br/pdp/1733418961241015369",
-   "uso": "na fila"
+   "uso": "1 vídeo em 23/12"
   },
   {
    "nome": "Rodo mágico 2 em 1",
@@ -233,6 +246,41 @@
    "preco": "R$ 359,99",
    "link": "https://shop.tiktok.com/br/pdp/1734730668600297006",
    "uso": "caro demais"
+  },
+  {
+   "nome": "Kit furadeira e parafusadeira 21 V",
+   "id": "1738204472115627235",
+   "preco": "R$ 106,69",
+   "link": "https://shop.tiktok.com/br/pdp/1738204472115627235",
+   "uso": "caro demais"
+  },
+  {
+   "nome": "Ventosa estética",
+   "id": "1733677255786465250",
+   "preco": "R$ 69,99",
+   "link": "https://shop.tiktok.com/br/pdp/1733677255786465250",
+   "uso": "promessa no corpo: não usar"
+  },
+  {
+   "nome": "Massageador elétrico",
+   "id": "1733953656145479609",
+   "preco": "R$ 109,99",
+   "link": "https://shop.tiktok.com/br/pdp/1733953656145479609",
+   "uso": "caro demais"
+  },
+  {
+   "nome": "Kit 3 gummies de vitamina",
+   "id": "1732445608972092794",
+   "preco": "R$ 159,90",
+   "link": "https://shop.tiktok.com/br/pdp/1732445608972092794",
+   "uso": "suplemento: não usar"
+  },
+  {
+   "nome": "Massageador lombar",
+   "id": "1733429596236908324",
+   "preco": "R$ 199,99",
+   "link": "https://shop.tiktok.com/br/pdp/1733429596236908324",
+   "uso": "caro demais e indisponível"
   }
  ]
 }
