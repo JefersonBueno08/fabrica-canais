@@ -1,20 +1,23 @@
 {
  "tiktok_corte1": {
-  "status": "ERRO",
-  "tentativas": 1,
-  "erro": "corte não está no link público: HTTP 404",
-  "quando": "2026-12-23T22:19:22.486Z"
+  "status": "AGENDADO",
+  "via": "buffer",
+  "post_id": "6b2c49493bd26f9f1300c8c2",
+  "quando": "2026-12-24T15:00:00.000Z",
+  "tentativas": 1
  },
  "tiktok_corte2": {
-  "status": "ERRO",
-  "tentativas": 1,
-  "erro": "corte não está no link público: HTTP 404",
-  "quando": "2026-12-23T22:19:22.622Z"
+  "status": "AGENDADO",
+  "via": "buffer",
+  "post_id": "6b2c494b3503cc1080cfc1fd",
+  "quando": "2026-12-25T15:00:00.000Z",
+  "tentativas": 1
  },
  "tiktok_corte3": {
-  "status": "ERRO",
-  "tentativas": 1,
-  "erro": "corte não está no link público: HTTP 404",
-  "quando": "2026-12-23T22:19:22.738Z"
+  "status": "AGENDADO",
+  "via": "buffer",
+  "post_id": "6b2c494d2880381f1919a65f",
+  "quando": "2026-12-26T15:00:00.000Z",
+  "tentativas": 1
  }
 }

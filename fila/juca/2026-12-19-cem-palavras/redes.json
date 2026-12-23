@@ -1,8 +1,8 @@
 {
  "tiktok_corte3": {
   "status": "ERRO",
-  "tentativas": 1,
+  "tentativas": 2,
   "erro": "corte não está no link público: HTTP 404",
-  "quando": "2026-12-23T22:19:22.304Z"
+  "quando": "2026-12-23T22:20:56.526Z"
  }
 }
