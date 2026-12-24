@@ -1,6 +1,7 @@
 {
  "sobre": "Vídeos com produto da @vaiquejuca. Quem posta acrescenta a linha; radar-redes.mjs atualiza views, curtidas e comentários uma vez por dia.",
  "medido": "2026-12-24T00:45:14.449Z",
+ "agendamento_provado": true,
  "videos": [
   {
    "quando": "2026-12-30 11:00",
@@ -93,8 +94,8 @@
    "produto_id": "1736030542580909455",
    "preco": "R$ 7,98",
    "link_produto": "https://shop.tiktok.com/br/pdp/1736030542580909455",
-   "link_video": "",
-   "status": "agendado",
+   "link_video": "https://www.tiktok.com/@vaiquejuca/video/7722634503109233921",
+   "status": "publicado",
    "legenda": "Um ano ignorando a frestinha no pé do vaso 🚽🦠 A sua casa tem essa fresta ou você nunca olhou? História inventada, produto de verdade no carrinho laranja. #achadinhos #banheiro #tiktokshop",
    "views": 0,
    "likes": 0,
@@ -260,7 +261,7 @@
    "id": "1736030542580909455",
    "preco": "R$ 7,98",
    "link": "https://shop.tiktok.com/br/pdp/1736030542580909455",
-   "uso": "1 vídeo agendado para 24/12"
+   "uso": "1 vídeo em 24/12"
   },
   {
    "nome": "Isca de pesca camarão",
