@@ -3,6 +3,20 @@
  "medido": "2026-12-24T00:45:14.449Z",
  "videos": [
   {
+   "quando": "2026-12-30 11:00",
+   "titulo": "Um ano jogando óleo de fritura na pia",
+   "produto": "Desentupidor manual de pressão",
+   "produto_id": "1735686650479936664",
+   "preco": "R$ 35,90",
+   "link_produto": "https://shop.tiktok.com/br/pdp/1735686650479936664",
+   "link_video": "",
+   "status": "agendado",
+   "legenda": "Um ano jogando óleo de fritura na pia 🍳🚰 O seu vai pra garrafa ou vai pra pia? História inventada, produto de verdade no carrinho laranja. #achadinhos #cozinha #tiktokshop",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "quando": "2026-12-29 11:00",
    "titulo": "Água gelada na garrafinha comum num dia de quarenta graus",
    "produto": "Garrafa térmica 1 L com infusor",
@@ -239,7 +253,7 @@
    "id": "1735686650479936664",
    "preco": "R$ 35,90",
    "link": "https://shop.tiktok.com/br/pdp/1735686650479936664",
-   "uso": "na fila"
+   "uso": "1 vídeo agendado para 30/12"
   },
   {
    "nome": "Fita de vedação 5 m",
