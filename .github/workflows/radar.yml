@@ -49,6 +49,9 @@ jobs:
       - name: Números e comentários do Vai Que, Juca
         continue-on-error: true
         run: node fabrica-juca/numeros.mjs
+      - name: Vídeos deitados (capa, cliques, origem e onde saem)
+        continue-on-error: true
+        run: node fabrica-comum/deitados.mjs
       - name: Listar o que já está no nosso YouTube
         run: node fabrica-comum/listar-yt.mjs
       - name: Guardar
