@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-24T07:32:28.472Z",
+ "quando": "2026-12-24T11:53:44.200Z",
  "lendas": {
   "episodio": 8,
   "A": 1,
@@ -110,22 +110,10 @@
     "primeira_fala": "Nessa cidade, toda mãe canta a mesma cantiga antes de dormir.",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 1157,
+    "views_youtube": 1159,
     "curtidas_youtube": 25,
     "curtidas_instagram": 109,
     "comentarios_instagram": 0
-   },
-   {
-    "titulo": "O Lobisomem contou a verdade na entrevista",
-    "tipo": "novela",
-    "gancho": null,
-    "primeira_fala": "O Lobisomem tem entrevista de emprego, e hoje é lua cheia!",
-    "assistiu_pct": 67,
-    "quando": "2026-12-14",
-    "views_youtube": 1379,
-    "curtidas_youtube": 18,
-    "curtidas_instagram": 73,
-    "comentarios_instagram": 140
    },
    {
     "titulo": "Todo mundo espirra quando falam mal dele",
@@ -209,6 +197,18 @@
     "views_youtube": 1610,
     "curtidas_youtube": 21,
     "curtidas_instagram": 38,
+    "comentarios_instagram": 0
+   },
+   {
+    "titulo": "Nessa cidade, a cantiga não espantava a Cuca 🌙 (Parte 2)",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Lá de cima, alguém cantava a minha cantiga. Igualzinha. Só que mais grossa.",
+    "assistiu_pct": null,
+    "quando": "2026-12-23",
+    "views_youtube": 91,
+    "curtidas_youtube": 0,
+    "curtidas_instagram": 55,
     "comentarios_instagram": 0
    },
    {
@@ -356,15 +356,15 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "Nessa cidade, a cantiga não espantava a Cuca 🌙 (Parte 2)",
+    "titulo": "Nessa cidade, toda pegada aponta pra onde você queria ir",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
-    "primeira_fala": "Lá de cima, alguém cantava a minha cantiga. Igualzinha. Só que mais grossa.",
+    "primeira_fala": "Nessa cidade, toda pegada aponta pra onde você queria ir.",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 91,
-    "curtidas_youtube": 0,
-    "curtidas_instagram": 21,
+    "views_youtube": 186,
+    "curtidas_youtube": 1,
+    "curtidas_instagram": 18,
     "comentarios_instagram": 0
    },
    {
@@ -377,18 +377,6 @@
     "views_youtube": 919,
     "curtidas_youtube": 11,
     "curtidas_instagram": 8,
-    "comentarios_instagram": 0
-   },
-   {
-    "titulo": "Nessa cidade, toda pegada aponta pra onde você queria ir",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Nessa cidade, toda pegada aponta pra onde você queria ir.",
-    "assistiu_pct": null,
-    "quando": "2026-12-23",
-    "views_youtube": 186,
-    "curtidas_youtube": 1,
-    "curtidas_instagram": 16,
     "comentarios_instagram": 0
    },
    {
@@ -435,6 +423,16 @@
     "quando": "2026-12-15",
     "views_youtube": 13,
     "curtidas_youtube": 2
+   },
+   {
+    "titulo": "Nessa cidade, a música do rio só toca pra quem está sozinho",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Nessa cidade, a música do rio só toca pra quem está sozinho.",
+    "assistiu_pct": null,
+    "quando": "2026-12-24",
+    "views_youtube": 0,
+    "curtidas_youtube": 0
    }
   ],
   "ganchos": [
@@ -637,7 +635,7 @@
     "primeira_fala": "Na minha cidade, dinheiro no colchão encolhe de noite.",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 1117,
+    "views_youtube": 1118,
     "curtidas_youtube": 31,
     "curtidas_instagram": 90,
     "comentarios_instagram": 0
@@ -673,7 +671,7 @@
     "primeira_fala": "Na minha cidade, só enxerga no escuro quem anota gastos.",
     "assistiu_pct": null,
     "quando": "2026-12-22",
-    "views_youtube": 110,
+    "views_youtube": 115,
     "curtidas_youtube": 5,
     "curtidas_instagram": 101,
     "comentarios_instagram": 0
@@ -713,18 +711,6 @@
     "curtidas_youtube": 0,
     "curtidas_instagram": 97,
     "comentarios_instagram": 0
-   },
-   {
-    "titulo": "O mercadão baixou o pão pra 50 centavos",
-    "tipo": "novela",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Na minha cidade, o pão custa menos que a farinha!",
-    "assistiu_pct": 50,
-    "quando": "2026-12-15",
-    "views_youtube": 1019,
-    "curtidas_youtube": 20,
-    "curtidas_instagram": 70,
-    "comentarios_instagram": 6
    },
    {
     "titulo": "O restaurante quis pagar menos pelo pão",
@@ -899,7 +885,7 @@
     "primeira_fala": "Vó! Eu mandei duzentos em vez de vinte!",
     "assistiu_pct": null,
     "quando": "2026-12-22",
-    "views_youtube": 445,
+    "views_youtube": 447,
     "curtidas_youtube": 19
    },
    {
@@ -933,6 +919,17 @@
     "quando": "2026-12-21",
     "views_youtube": 168,
     "curtidas_youtube": 5
+   },
+   {
+    "titulo": "Por que o panetone custa mais hoje do que ontem?",
+    "tipo": "solta",
+    "gancho": "pergunta",
+    "inspirado": "2gvAd_sEaNU",
+    "primeira_fala": "Por que o panetone custa mais hoje do que ontem?",
+    "assistiu_pct": null,
+    "quando": "2026-12-24",
+    "views_youtube": 0,
+    "curtidas_youtube": 0
    }
   ],
   "ganchos": [
@@ -950,9 +947,9 @@
    },
    {
     "gancho": "na_minha_cidade",
-    "videos": 8,
+    "videos": 7,
     "media_assistiu_pct": 49,
-    "media_views": 777
+    "media_views": 743
    },
    {
     "gancho": "pergunta",
@@ -1122,7 +1119,7 @@
     "primeira_fala": "Com quem o Léo fala sozinho às seis da manhã?",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 330,
+    "views_youtube": 331,
     "curtidas_youtube": 5,
     "curtidas_instagram": 6,
     "comentarios_instagram": 0
