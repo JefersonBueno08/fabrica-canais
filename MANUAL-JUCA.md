@@ -20,15 +20,18 @@ Leia, nesta ordem:
 - Pedido marcado para outro dia: ao escrever essa história, procure em `radar/respostas.json` o que foi prometido e cumpra. Copie a ideia na resposta em poucas palavras, para dar para cumprir depois.
 - Não mexa em `radar/pedidos.json`: o sistema tira de lá o que já foi respondido. Se o `id` já estiver em `radar/respostas.json`, já foi atendido.
 
+**A ideia tem que ser um DESEJO (ordem do dono, 24/12/2026).** Os números dos deitados: nossa melhor história teve 178 views, e as histórias "e se" que passaram de 500 mil falam de algo que qualquer pessoa queria ter, dito em poucas palavras. As nossas falavam de um peso que precisa ser explicado. A partir de agora, o impossível é uma **habilidade ou vantagem que todo mundo quer** (ou um peso que vira uma), com um preço engraçado. Pergunte: "a pessoa pensa *eu queria isso* só de ler o título?". Se não, troque.
+
 Escreva 5 ideias em uma linha e fique com a que passa em todas:
+- É um desejo: dá para querer aquilo em um segundo, sem explicação.
 - Cabe numa imagem só, com **um objeto ou uma regra impossível** que dá para desenhar.
 - Qualquer criança de dez anos entende na hora, e qualquer adulto fica curioso.
 - Tem um número no título (peso, tempo, quantidade).
-- O motivo escondido é amor, medo de perder, vergonha ou culpa, nunca vingança, arma ou "virar o mais forte".
+- O motivo escondido é amor, medo de perder, vergonha ou culpa, nunca vingança ou arma. O Juca pode ficar forte, rápido ou esperto, mas vence sem bater em ninguém.
 - É brasileira: feira, ônibus, padaria, escola, varanda, rua.
 
 ## 2. As peças da história (escreva antes das cenas, só para você)
-1. **O impossível**: a regra ou o objeto, e quem entregou.
+1. **O desejo**: o que o Juca passa a conseguir fazer, a regra ou o objeto, e quem entregou. Antes disso ele é o último em tudo e riem dele.
 2. **O preço**: três problemas engraçados do dia a dia, cada um maior que o anterior.
 3. **A mentira**: o que você acha que é o motivo.
 4. **A quebra**: o dia em que você desobedece, e ganha o que sempre quis.
@@ -38,15 +41,15 @@ Escreva 5 ideias em uma linha e fique com a que passa em todas:
 8. **O último giro**: depois que tudo acaba bem, uma cena calma com uma surpresa engraçada que muda o que a gente achava de um personagem.
 
 ## 3. Os capítulos (9 a 13)
-1. **Abertura, 30 a 45 segundos:** o pior momento da prova, sem explicar. Termina na imagem mais estranha da história. A vinheta do canal entra sozinha depois. Ordem do dono (20/12/2026): no vídeo do chinelo, metade das pessoas saiu antes do minuto 3, então a abertura segue estas regras:
+1. **Abertura, 20 a 30 segundos:** o momento mais impressionante da prova, com o poder em ação, sem explicar. Termina na imagem mais estranha da história. A vinheta do canal entra sozinha depois. Ordem do dono (20/12/2026): no vídeo do chinelo, metade das pessoas saiu antes do minuto 3, então a abertura segue estas regras:
    - **Primeira fala (até 3 segundos):** o impossível já em ação, mais o perigo. Ex.: "Você tem cinco segundos pra parar um ônibus com um chinelo de quinhentos quilos." Nada de "oi", data ou apresentação.
    - **Até 10 segundos:** quem assiste já sabe o que você pode perder.
    - **Uma promessa antes da vinheta:** uma frase que só o final responde. Ex.: "E foi a Vó quem pediu pra você fazer isso."
    - **Na abertura, troque de cena a cada 4 a 6 segundos.**
    - **Não repita o título com outras palavras.** A abertura mostra o que o título não conta.
-2. "X anos antes": a Vó (ou quem for) entrega o impossível. Diálogo curto e seco.
-3. O preço, com as três piadas.
-4. Crescer com aquilo: escola, apelido, humilhação. Uma pergunta que a Vó não responde.
+2. "X anos antes": o Juca comum, o pior da turma, passando vergonha de um jeito engraçado. A Vó (ou quem for) entrega o impossível no fim deste capítulo. Até 40 segundos, sem conversa parada e sem tristeza.
+3. **A primeira vitória**, antes de 1 minuto e meio: quem riu dele fica de boca aberta. É o capítulo que vai no campo `vitoria`, e a conferência barra se demorar (até 210 palavras antes dele). Metade do público saía antes disso.
+4. O preço, com as três piadas, cada uma maior que a anterior. Uma pergunta que a Vó não responde.
 5. A quebra.
 6. A vitória, alta e rápida.
 7. O estrago. Silêncio.
@@ -55,6 +58,8 @@ Escreva 5 ideias em uma linha e fique com a que passa em todas:
 10. A prova, passo a passo, quase dando errado três vezes.
 11. A paz com quem foi machucado.
 12. A cena calma, o último giro e a pergunta para o público: "E você? Se soubesse disso, você teria...?"
+
+**Até o minuto 3, uma piada que se vê (não só se ouve) a cada 6 a 8 segundos.** A parte triste só depois da metade.
 
 **A cada 40 segundos tem que acontecer uma coisa que ninguém esperava.** Se um capítulo só explica, corte.
 
@@ -74,10 +79,15 @@ Pasta `fila/juca/<AAAA-MM-DD do dia em que sai>-<assunto>/` com:
 - `agendar.json`: `{ "longo": "AAAA-MM-DDT18:00:00-03:00", "ja": true }`
 - `roteiro.json`: copie a **estrutura** de `fabrica-juca/exemplo.json` (a história da porta é só demonstração: não use a ideia dela).
 
-Campos do topo: `serie` "juca", `formatos` ["16x9"], `titulo`, `vinheta` (o título em 3 pedaços, o do meio é o impossível), `idade` (16), `cortes`, `capa`, `textos`, `desenhos`, `capitulos`.
-- **Título:** "E se você ...?", até 75 letras. `textos.youtube_titulo` é igual.
+Campos do topo: `serie` "juca", `formatos` ["16x9"], `titulo`, `vinheta` (o título em 3 pedaços, o do meio é o impossível), `idade` (16), `vitoria` (número do capítulo da primeira vitória, 2 a 4), `cortes`, `capa`, `textos`, `desenhos`, `capitulos`.
+- **Título:** "E se você ...?", até 60 letras. Curto e direto: o desejo e um número, sem explicar a regra inteira. `textos.youtube_titulo` é igual.
 - **Cortes em pé (`cortes`):** toda história vira também vídeos em pé, um por dia às 12:00 até o próximo vídeo longo: **4 na história de sábado** (domingo a quarta) e **3 na de quarta** (quinta a sábado). O primeiro corte da história de sábado também sai no canal Lendas do Brasil, no domingo às 15:00, chamando para o Juca. Escreva o título dele para quem nunca viu o Juca e chamam para a história completa. `"cortes": [{ "cap": 1, "titulo": "..." }, { "cap": 3, "titulo": "..." }, { "cap": 6, "titulo": "..." }]` (no sábado, mais um). O primeiro é sempre o capítulo 1 (o perigo); escolha os outros entre os mais engraçados ou fortes, que se entendam sozinhos, e nunca depois do segredo (a conferência diz até qual capítulo pode). Títulos diferentes, de 15 a 70 letras, sem contar o final. O título da história (`vinheta`) aparece no alto, a legenda embaixo. Nesses capítulos, deixe quem fala e o objeto entre x 300 e 1620, porque as beiradas são cortadas.
-- **Capa:** `{ "texto": "500 KG", "cara": "susto", "coisa": { "tipo": "...", "tam": 1.2, "gira": 10 } }`. Juca entra sozinho na esquerda. Texto de até 10 letras por linha, que **completa** o título sem repetir. A coisa tem que encher a direita (uns 600 de altura).
+- **Capa:** `{ "texto": "9 METROS", "lado": "direita", "coisa": { "tipo": "...", "tam": 1 }, "cena": { ... } }`. As primeiras capas eram todas iguais (Juca parado na esquerda, morro atrás), então agora a capa é uma **cena** da história, no mesmo formato das cenas do vídeo:
+  - O momento mais forte, com alguém reagindo: dá para entender o que está acontecendo **sem ler**. Mude lugar, cor e posição do Juca em relação às duas capas anteriores.
+  - Personagem grande: `tam` 1.5 a 2 e `y` 1200 a 1400 (o rosto enche a tela). Se tiver outro, menor (`tam` 0.75), para dar tamanho. `camera` aberta, 1 a 3 coisas, nada de selo nem balão.
+  - `texto`: um número ou um grito que se entende sozinho, uma linha de até 10 letras. `lado`: esquerda, centro ou direita. `altura`: "baixo" põe embaixo. Nunca em cima de um rosto.
+  - `coisa` continua obrigatória: aparece na vinheta do canal.
+  - Boa: "9 METROS", Juca enorme de susto segurando a escada, e o Caio pequeno no telhado do outro lado da água.
 - **Descrição:** duas frases que dão vontade sem contar o segredo, uma linha "História inventada, com personagens inventados.", a pergunta do final. Os capítulos entram sozinhos.
 
 ### Capítulo e fala

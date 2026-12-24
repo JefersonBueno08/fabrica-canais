@@ -1,0 +1,21 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Capa da maratona</title>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:#000;overflow:hidden}text{font-family:'Lilita One',sans-serif}</style></head>
+<body><div id="stage"></div><script src="personagens.js"></script><script src="elenco-pensao.js"></script><script src="cenarios.js"></script>
+<script>
+const ATOR = { teo:TEO, cida:VO, lurdes:LURDES, saci:SACI, iara:IARA, lobisomem:LOBO }, CORES = [['#5a0f2e', '#d3261d'], ['#1b1464', '#5b3bff'], ['#0b4a3e', '#1fae7a'], ['#6b2a00', '#ff8a1f']];
+const VEM = { x:380, y:1000, s:2.05, r:-4, olhar:[.7, -.1], abre:1.35, sobr:[30, 16], boca:'A', suor:.4, bE:{ e:[-215, -150], h:[-150, -330] }, bD:{ e:[215, -90], h:[190, -300] } };   // susto, mãos na cabeça
+window.capa = ({ serie, texto:tx, quem, n, dia }) => {
+  const [a, b] = quem?.length ? quem : { padaria:[['teo', 'cida'], ['cida', 'teo']], pensao:[['lurdes', 'saci'], ['saci', 'iara'], ['iara', 'lobisomem'], ['lurdes', 'lobisomem']] }[serie][dia % (serie === 'padaria' ? 2 : 4)], [c1, c2] = CORES[dia % CORES.length];
+  for(const q of [a, b]) if(q && !ATOR[q]) throw new Error(`capa: "${q}" não existe. Use: ${Object.keys(ATOR).join(', ')}`);
+  const l = String(tx || `${n} DIAS|SEGUIDOS`).split('|'), s = Math.min(l.length > 1 ? 225 : 330, 1010 / (Math.max(...l.map(q => q.length)) * .56)), solta = i => serie === 'padaria' ? G(0, 0, 1.25, 0, NOTA('100', '#8fd0a0', '#2a6b3c')) : G(0, 0, 1.5, 0, CARTAO);
+  const CARTAO = R(-80, -55, 160, 110, '#fffaf0', 8, 9) + P('M-80 -50L0 12L80 -50', 'none', 8);
+  stage.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><g transform="scale(1.78 1)">${raios(c1, c2, dia, 700, 620)}</g>`
+    + [[820, 850, -20], [1000, 960, 14], [1130, 90, 16], [80, 160, -24], [760, 120, 22], [1840, 110, -14], [1850, 900, 20]].map(([x, y, r], i) => G(x, y, 1, r, solta(i))).join('')
+    + (b ? ATOR[b]({ t:0, x:1500, y:1235, s:1.7, r:4, olhar:[-.8, -.2], abre:1.25, sobr:[-18, -10], boca:'O' }) : '') + ATOR[a]({ t:0, ...VEM })
+    + `<radialGradient id="esc" cx=".5" cy=".5" r=".75"><stop offset=".62" stop-opacity="0"/><stop offset="1" stop-opacity=".6"/></radialGradient><rect width="1920" height="1080" fill="url(#esc)"/>`
+    + l.map((q, i) => G(1330, 40 + s * (.5 + i), 1, -4, texto(0, s * .35, s, q.replace(/[<&]/g, ''), i ? '#fff' : '#ffe23d', contorno(s * .2)))).join('') + '</svg>';
+  if(/NaN|undefined/.test(stage.innerHTML)) throw new Error('capa com desenho quebrado');
+};
+document.fonts.load("80px 'Lilita One'").then(f => { window.ready = f.length > 0; });
+</script></body></html>

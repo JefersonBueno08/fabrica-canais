@@ -5,7 +5,7 @@
   "vinheta": ["E SE VOCÊ CARREGASSE", "UMA PORTA NAS COSTAS", "POR 7 ANOS?"],
   "cortes": [{ "cap": 1, "titulo": "A porta que você nunca pode largar" }],
   "idade": 16,
-  "capa": { "texto": "7 ANOS", "cara": "esforco", "coisa": { "tipo": "porta_com_alca", "tam": 1.25, "gira": 12 } },
+  "capa": { "texto": "7 ANOS", "cara": "esforco", "coisa": { "tipo": "porta_com_alca", "tam": 1.25, "gira": 12 }, "lado": "direita", "cena": { "fundo": "rua", "camera": "aberta", "pessoas": [{ "quem": "juca", "x": 480, "y": 1240, "tam": 1.6, "cara": "esforco", "olha": "direita", "pose": "costas" }, { "quem": "caio", "x": 1560, "tam": 0.8, "cara": "gargalha", "olha": "esquerda", "pose": "cintura" }], "coisas": [{ "tipo": "porta_com_alca", "x": 960, "y": 960, "tam": 1.1, "gira": 12 }] } },
   "textos": {
     "youtube_titulo": "E se você carregasse uma porta nas costas por 7 anos?",
     "descricao": "A Vó Dalva amarrou uma porta nas suas costas quando você tinha nove anos. Ela não disse para onde a porta abria.\n\nHistória inventada, com personagens inventados.\n\nVocê teria aberto a porta no primeiro dia? Conta nos comentários.",

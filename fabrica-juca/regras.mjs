@@ -26,16 +26,18 @@ export function confereRoteiro(r, { curto = false, antigos = [] } = {}) {
   const E = [], caps = r.capitulos || [], falas = caps.flatMap((c) => c.falas || []), cenas = falas.flatMap((f) => f.cenas || []), tx = r.textos || {}, total = falas.reduce((s, f) => s + palavras(f.texto).length, 0);
   if (r.serie !== "juca") E.push('"serie" tem que ser "juca"');
   if (JSON.stringify(r.formatos) !== '["16x9"]') E.push('"formatos" tem que ser ["16x9"]');
-  if (!/^E se você .+\?$/.test(r.titulo || "") || r.titulo.length > 75) E.push('"titulo" começa com "E se você", termina com "?" e tem até 75 letras');
+  if (!/^E se você .+\?$/.test(r.titulo || "") || r.titulo.length > 60) E.push('"titulo" começa com "E se você", termina com "?" e tem até 60 letras');
   if (tx.youtube_titulo !== r.titulo) E.push('"textos.youtube_titulo" tem que ser igual ao titulo');
   if (!(tx.descricao?.length >= 120 && tx.descricao.length <= 1500) || !/inventad/i.test(tx.descricao)) E.push('"textos.descricao" de 120 a 1500 letras, dizendo que a história é inventada');
   if (!(Array.isArray(tx.tags) && tx.tags.length >= 6 && tx.tags.join(",").length <= 400)) E.push('"textos.tags": 6 ou mais, até 400 letras somadas');
   if (!(Array.isArray(r.vinheta) && r.vinheta.length === 3 && r.vinheta.every((v) => v && v.length <= 24))) E.push('"vinheta": 3 pedaços do título, até 24 letras cada');
   const tc = String(r.capa?.texto || "").split("|"); if (!r.capa?.coisa?.tipo || !tc[0] || tc.length > 2 || tc.some((l) => l.length > 10)) E.push('"capa": coisa com tipo e texto de 1 ou 2 linhas (separadas por |), até 10 letras cada');
+  if (!r.capa?.cena?.fundo || !(r.capa.cena.pessoas?.length && r.capa.cena.coisas?.length)) E.push('"capa.cena": o momento mais forte da história, com fundo, pessoas e coisas');
   if (antigos.map(simples).includes(simples(r.titulo))) E.push("título repetido: já existe um vídeo com ele");
   const cs = Array.isArray(r.cortes) ? r.cortes : []; if (!curto || r.cortes) { if (!(curto ? cs.length === 1 : cs.length === 3 || cs.length === 4) || cs[0]?.cap !== 1 || new Set(cs.map((c) => c.cap)).size !== cs.length || cs.some((c) => !Number.isInteger(c.cap) || c.cap < 1 || c.cap > Math.max(1, caps.length - 5) || !(c.titulo?.length >= 15 && c.titulo.length <= 70)) || new Set(cs.map((c) => c.titulo)).size !== cs.length) E.push(`"cortes" (vídeos em pé): 3 itens (4 na história de sábado) { "cap", "titulo" }; o primeiro é o capítulo 1 e os outros são capítulos até o ${Math.max(1, caps.length - 5)} (sem contar o segredo), com títulos diferentes de 15 a 70 letras`); }
   if (!curto) {
     if (total < 1150 || total > 1700) E.push(`o roteiro tem ${total} palavras; o certo é de 1150 a 1700`);
+    const v = r.vitoria, antes = caps.slice(0, v - 1).flatMap((c) => c.falas || []).reduce((s, f) => s + palavras(f.texto).length, 0); if (!(v >= 2 && v <= 4) || antes > 210) E.push(`"vitoria": número do capítulo da primeira vitória do Juca (2 a 4), com até 210 palavras antes dele (tem ${antes}), para chegar antes de 1 minuto e meio`);
     if (caps.length < 9 || caps.length > 13) E.push(`${caps.length} capítulos; o certo é de 9 a 13`);
     if (cenas.length < 120) E.push(`${cenas.length} cenas; o mínimo é 120`);
     const lug = new Set(cenas.map((c) => String(c.fundo).split(":")[0])); if (lug.size < 7) E.push(`só ${lug.size} lugares diferentes; use 7 ou mais`);
@@ -77,6 +79,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     assert.match(muda((r) => { um(r).cenas[0].fundo = "marte"; }), /fundo desconhecido: "marte"/); assert.match(muda((r) => { um(r).cenas[0].pessoas[0].cara = "x"; }), /cara desconhecido/); assert.match(muda((r) => { um(r).cenas[1].na = "abacaxi"; }), /"abacaxi" nao aparece/);
     assert.match(muda((r) => { um(r).cenas[0].sons = [["miau", 0]]; }), /som "miau" não existe/); assert.match(muda((r) => { um(r).texto += " 500"; }), /por extenso/); assert.match(muda((r) => { Object.values(r.desenhos)[0].formas.push(["p", "M0 0<script>", "#fff"]); }), /caminho invalido/);
     assert.match(muda((r) => { const p = um(r).cenas[0].pessoas; p.push({ ...p[0], quem: "caio" }); }), /em cima do outro/); assert.match(confereRoteiro(ex).erros.join(), /palavras; o certo/); assert.match(muda((r) => { r.cortes[0].cap = 3; }), /"cortes"/); assert.match(confereRoteiro(ex, { curto: true, antigos: [ex.titulo] }).erros.join(), /repetido/);
+    assert.match(muda((r) => { delete r.capa.cena; }), /capa\.cena/); assert.match(confereRoteiro(ex).erros.join(), /"vitoria"/); assert.doesNotMatch(confereRoteiro({ ...ex, vitoria: 2 }).erros.join(), /"vitoria"/);
     console.log("regras do Juca ok");
   } else {
     const p = path.resolve(process.argv[2] || "."), r = confereRoteiro(JSON.parse(fs.readFileSync(path.join(p, "roteiro.json"), "utf8")), { antigos: titulosAntigos(path.basename(p)), curto: process.argv.includes("--curto") });

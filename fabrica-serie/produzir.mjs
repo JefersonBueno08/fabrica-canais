@@ -6,7 +6,7 @@ import path from "node:path";
 import { spawn, spawnSync } from "node:child_process";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import puppeteer from "puppeteer-core";
-import { regrasLeo } from "./leo-regras.mjs";
+import { regrasLeo } from "./leo-regras.mjs"; import { capa } from "./capa.mjs";
 import { CHROME, CHROME_ARGS, RAIZ } from "../ambiente.mjs";
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url)), pasta = path.resolve(process.argv[2]), SO_FOTOS = process.argv.includes("--so-fotos"), SO_DEITADO = process.argv.includes("--so-deitado");
@@ -45,7 +45,7 @@ if (rot.maratona) {
       + ";" + eps.map((_, i) => `[v${i}][s${i}]`).join("") + `concat=n=${eps.length}:v=1:a=1[v][s]`;
     const saida = path.join(RAIZ, "resultados", path.basename(pasta) + "-16x9.mp4");
     roda("ffmpeg", ["-y", "-v", "error", ...eps.flatMap((f) => ["-i", f]), "-filter_complex", fil, "-map", "[v]", "-map", "[s]", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", saida]);
-    roda("ffmpeg", ["-y", "-v", "error", "-ss", "2", "-i", saida, "-frames:v", "1", "-vf", "scale=1280:720", path.join(pasta, "thumb-youtube.png")]);
+    await capa(rot, path.basename(process.env.ITEM_FILA || pasta).match(/\d{4}-\d\d-\d\d/)?.[0] || new Date().toISOString().slice(0, 10), path.join(pasta, "thumb-youtube.png"));
     const d = +roda("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", saida]).stdout;
     fs.writeFileSync(path.join(pasta, "episodio.json"), JSON.stringify({ titulo: rot.titulo || rot.textos.youtube_titulo, textos: rot.textos }, null, 1));
     for (const f of eps) fs.rmSync(f, { force: true });

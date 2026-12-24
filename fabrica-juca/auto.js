@@ -164,9 +164,10 @@ ROT.capitulos.forEach((cap, ic) => {
     F(null, '', [(u, t) => RAIOS('#1677c9', '#2fb6ff', t) + CLARAO(u) + [270, 1650].map((x, i) => G(x, ap === 'b' ? 760 : 580, num(o.tam, 1) * .6, (i ? 8 : -8) + Math.sin(t * 3 + i) * 3, fn(o, t, 9))).join('') + LOGO(u, 960, 250, 1.25) + l.map(([x, y, s, c], i) => SELO(u - .25 - i * .15, esc(x), 960, y, Math.min(s, 1080 / (x.length * .56)), c, i === 1 ? -2 : 0)).join('')], { dur:2.3, s:[['batida', '+0'], ['brilho', '+.5']] }); fundoAntes = '';
   }
 });
-// capa: Juca grande na esquerda, a coisa impossivel na direita, ate 2 linhas de texto
+// capa: com "cena", o momento mais forte da historia; sem ela, Juca grande na esquerda e a coisa na direita. Ate 2 linhas de texto
 function CAPA(){
   ONDE_ERRO = 'capa'; const c = ROT.capa, o = c.coisa, [f, ap] = acha(COISAS, o.tipo, 'coisa'), l = String(c.texto).split('|'), x = 1330, s = Math.min(l.length > 1 ? 190 : 290, 1080 / (Math.max(...l.map(q => q.length)) * .58));
+  if(c.cena){ const tx = acha({ esquerda:560, centro:960, direita:1360 }, c.lado || 'centro', 'lado do texto'), z = Math.min(s * 1.15, (2 * Math.min(tx, 1920 - tx) - 80) / (Math.max(...l.map(q => q.length)) * .58)), y0 = c.altura === 'baixo' ? 1040 - z * l.length : 40; return desenhaCena({ ...c.cena, move:'parada', selo:null, balao:null, faixa:null }, 9, .4, 1) + l.map((q, i) => G(tx, y0 + z * (.5 + i), 1, -3, texto(0, z * .35, z, esc(q), i ? '#fff' : '#ffe23d', contorno(z * .2)))).join(''); }
   return fundo('cp', '#ff7a3d', '#ffc45c', '#fff0c9') + MORRO(400, .5) + '<rect x="-100" y="700" width="2200" height="500" fill="#6a627f"/>' + RACHA(x, 960, 2, 1) + PEDRAS(x, 760, 1.2, .42) + POEIRA(x, 1000, 2.2, .35) + G(x, ap === 'b' ? 1010 : 760, num(o.tam, 1), num(o.gira, 0), f(o, 0, 9))
     + JUCA({ t:0, x:360, y:1545, s:1.45, pose:'oferece', ...acha(CARAS, c.cara || 'susto', 'cara')(0), olhar:[.8, .2], semSombra:1 }) + l.map((q, i) => G(1300, 130 + s * (.5 + i), 1, -4, texto(0, s * .35, s, esc(q), '#ffe23d', contorno(s * .18)))).join('');
 }

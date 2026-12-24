@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Vídeos deitados dos 3 canais em radar/deitados.json: quantas vezes a capa apareceu, cliques, de onde vêm as views e em que ponto as pessoas saem. Só lê. Repositório público: nenhum dado de pessoa.
+// Vídeos deitados dos 3 canais em radar/deitados.json: de onde vêm as views e em que ponto as pessoas saem. Só lê. Repositório público: nenhum dado de pessoa.
 import fs from "node:fs"; import path from "node:path"; import { fileURLToPath } from "node:url"; import { lerEnv } from "./metricas.mjs";
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), ".."), saida = { quando: new Date().toISOString(), canais: {} };
 const pega = async (u, tk, o = {}) => { const r = await fetch(u, { ...o, headers: tk ? { authorization: `Bearer ${tk}` } : {}, signal: AbortSignal.timeout(30000) }), j = await r.json(); if (!r.ok) throw new Error(`HTTP ${r.status} ${String(j.error?.message || j.error).slice(0, 160)}`); return j; };
@@ -15,8 +15,7 @@ for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico
   const so = "filters=video==" + L.map((v) => v.id);
   c.origem = Object.fromEntries((await an("origem", `metrics=views&dimensions=insightTrafficSourceType&sort=-views&${so}`)));
   const ret = Object.fromEntries((await an("retencao", `metrics=averageViewPercentage,averageViewDuration&dimensions=video&${so}`)).map(([id, p, s]) => [id, { assistiu_pct: Math.round(p), assistiu_segundos: s }]));
-  const imp = Object.fromEntries((await an("capa", `metrics=videoThumbnailImpressions,videoThumbnailImpressionsClickRate&dimensions=video&${so}`)).map(([id, n, r]) => [id, { capa_apareceu: n, capa_cliques_pct: +(+r).toFixed(2) }]));
-  c.videos = L.map((v) => ({ id: v.id, titulo: v.snippet.title, dia: v.snippet.publishedAt.slice(0, 10), views: +v.statistics.viewCount || 0, ...imp[v.id], ...ret[v.id] }));
+  c.videos = L.map((v) => ({ id: v.id, titulo: v.snippet.title, dia: v.snippet.publishedAt.slice(0, 10), views: +v.statistics.viewCount || 0, ...ret[v.id] }));
   for (const v of c.videos.slice(0, 3)) v.curva = (await an("curva " + v.id, `metrics=audienceWatchRatio&dimensions=elapsedVideoTimeRatio&filters=video==${v.id}`)).filter((_, i) => i % 5 === 0).map(([t, r]) => [Math.round(t * 100), Math.round(r * 100)]);   // [% do vídeo, % ainda assistindo]
 } catch (e) { saida.canais[canal] = { erro: e.message }; }
 fs.writeFileSync(path.join(RAIZ, "radar/deitados.json"), JSON.stringify(saida, null, 1));
