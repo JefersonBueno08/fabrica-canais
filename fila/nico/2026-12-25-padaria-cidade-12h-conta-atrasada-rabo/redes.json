@@ -1,0 +1,14 @@
+{
+ "instagram": {
+  "status": "AGENDADO",
+  "via": "buffer",
+  "post_id": "6b2cd9c1a67e7d5caa7e80d6",
+  "quando": "2026-12-25T15:00:00.000Z"
+ },
+ "tiktok": {
+  "status": "AGENDADO",
+  "via": "buffer",
+  "post_id": "6b2cd9c3a67e7d5caa7e80df",
+  "quando": "2026-12-25T15:00:00.000Z"
+ }
+}
