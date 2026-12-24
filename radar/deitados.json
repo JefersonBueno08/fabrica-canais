@@ -1,0 +1,681 @@
+{
+ "quando": "2026-12-24T21:16:20.086Z",
+ "canais": {
+  "lendas": {
+   "avisos": [
+    "capa: HTTP 400 The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries."
+   ],
+   "origem": {
+    "RELATED_VIDEO": 258,
+    "SUBSCRIBER": 61,
+    "YT_CHANNEL": 18,
+    "YT_OTHER_PAGE": 11,
+    "NO_LINK_OTHER": 9,
+    "YT_SEARCH": 7,
+    "NOTIFICATION": 3
+   },
+   "videos": [
+    {
+     "id": "5j4w1vPqziI",
+     "titulo": "A Pensão da Dona Lurdes: a primeira semana inteira de uma vez 🏠",
+     "dia": "2026-12-20",
+     "views": 71,
+     "assistiu_pct": 18,
+     "assistiu_segundos": 66,
+     "curva": [
+      [
+       1,
+       102
+      ],
+      [
+       6,
+       53
+      ],
+      [
+       11,
+       40
+      ],
+      [
+       16,
+       35
+      ],
+      [
+       21,
+       29
+      ],
+      [
+       26,
+       20
+      ],
+      [
+       31,
+       18
+      ],
+      [
+       36,
+       18
+      ],
+      [
+       41,
+       15
+      ],
+      [
+       46,
+       9
+      ],
+      [
+       51,
+       9
+      ],
+      [
+       56,
+       9
+      ],
+      [
+       61,
+       11
+      ],
+      [
+       66,
+       9
+      ],
+      [
+       71,
+       7
+      ],
+      [
+       76,
+       7
+      ],
+      [
+       81,
+       7
+      ],
+      [
+       86,
+       7
+      ],
+      [
+       91,
+       7
+      ],
+      [
+       96,
+       7
+      ]
+     ]
+    },
+    {
+     "id": "lv8PFnEyDjM",
+     "titulo": "Meu tio incendiou o pasto na noite em que o Boitatá acordou 🔥🐍",
+     "dia": "2026-12-11",
+     "views": 45,
+     "assistiu_pct": 5,
+     "assistiu_segundos": 31,
+     "curva": [
+      [
+       1,
+       119
+      ],
+      [
+       6,
+       30
+      ],
+      [
+       11,
+       15
+      ],
+      [
+       16,
+       7
+      ],
+      [
+       21,
+       7
+      ],
+      [
+       26,
+       7
+      ],
+      [
+       31,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "6ew6-Khg0yo",
+     "titulo": "E se o seu REFLEXO tirasse folga todo dia?",
+     "dia": "2026-12-04",
+     "views": 42,
+     "assistiu_pct": 20,
+     "assistiu_segundos": 179,
+     "curva": [
+      [
+       1,
+       111
+      ],
+      [
+       6,
+       54
+      ],
+      [
+       11,
+       43
+      ],
+      [
+       16,
+       30
+      ],
+      [
+       21,
+       30
+      ],
+      [
+       26,
+       27
+      ],
+      [
+       31,
+       19
+      ],
+      [
+       36,
+       19
+      ],
+      [
+       41,
+       19
+      ],
+      [
+       46,
+       16
+      ],
+      [
+       51,
+       16
+      ],
+      [
+       56,
+       14
+      ],
+      [
+       61,
+       14
+      ],
+      [
+       66,
+       11
+      ],
+      [
+       71,
+       11
+      ],
+      [
+       76,
+       11
+      ],
+      [
+       81,
+       11
+      ],
+      [
+       86,
+       11
+      ],
+      [
+       91,
+       11
+      ],
+      [
+       96,
+       11
+      ]
+     ]
+    },
+    {
+     "id": "bvA8XWdqoIE",
+     "titulo": "E se o atraso da sua SOMBRA dobrasse todo dia?",
+     "dia": "2026-12-05",
+     "views": 39,
+     "assistiu_pct": 33,
+     "assistiu_segundos": 215
+    },
+    {
+     "id": "eoMt7zKL7jM",
+     "titulo": "E se a sua casa GANHASSE um cômodo novo toda noite?",
+     "dia": "2026-12-06",
+     "views": 38,
+     "assistiu_pct": 22,
+     "assistiu_segundos": 181
+    },
+    {
+     "id": "BkBnDhBbTLI",
+     "titulo": "Você tem UMA VELA e até o amanhecer pra achar 40 bois perdidos",
+     "dia": "2026-12-10",
+     "views": 32,
+     "assistiu_pct": 18,
+     "assistiu_segundos": 117
+    },
+    {
+     "id": "Mpvylr3K3T4",
+     "titulo": "Meu tio incendiou o pasto na noite em que o Boitatá acordou 🔥🐍",
+     "dia": "2026-12-11",
+     "views": 31,
+     "assistiu_pct": 16,
+     "assistiu_segundos": 107
+    },
+    {
+     "id": "muznDGJKhX4",
+     "titulo": "E se toda promessa que você fizesse se CUMPRISSE em 24 horas?",
+     "dia": "2026-12-07",
+     "views": 20,
+     "assistiu_pct": 9,
+     "assistiu_segundos": 60
+    },
+    {
+     "id": "w9T5GEutFXs",
+     "titulo": "E se toda mentira que você contasse virasse um BALÃO por 7 dias?",
+     "dia": "2026-12-08",
+     "views": 16,
+     "assistiu_pct": 6,
+     "assistiu_segundos": 36
+    },
+    {
+     "id": "UW2heAZaWgc",
+     "titulo": "E se você acordasse com um SUPER-PODER diferente todo dia?",
+     "dia": "2026-12-07",
+     "views": 14,
+     "assistiu_pct": 19,
+     "assistiu_segundos": 128
+    },
+    {
+     "id": "hslBaowDIdo",
+     "titulo": "O assobio na janela pediu café e eu prometi: se esquecesse, ele voltaria 🐦☕",
+     "dia": "2026-12-13",
+     "views": 10,
+     "assistiu_pct": 18,
+     "assistiu_segundos": 112
+    },
+    {
+     "id": "b_fK7WvxcjE",
+     "titulo": "E se a gravidade mudasse a cada dia da semana?",
+     "dia": "2026-12-04",
+     "views": 5,
+     "assistiu_pct": 5,
+     "assistiu_segundos": 44
+    },
+    {
+     "id": "VV4trB4eKP4",
+     "titulo": "E se você virasse a primeira PALAVRA que disser?",
+     "dia": "2026-12-06",
+     "views": 3,
+     "assistiu_pct": 49,
+     "assistiu_segundos": 370
+    },
+    {
+     "id": "5mmCW8FaCtM",
+     "titulo": "A voz da minha prima chamou de dentro da mata, mas ela estava do meu lado 🌳👁️",
+     "dia": "2026-12-12",
+     "views": 2,
+     "assistiu_pct": 18,
+     "assistiu_segundos": 113
+    },
+    {
+     "id": "zWSYJAjZxjM",
+     "titulo": "E se seu APELIDO virasse sua profissão?",
+     "dia": "2026-12-06",
+     "views": 0
+    }
+   ]
+  },
+  "nico": {
+   "avisos": [
+    "capa: HTTP 400 The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries."
+   ],
+   "origem": {
+    "RELATED_VIDEO": 72,
+    "SUBSCRIBER": 41,
+    "YT_CHANNEL": 6,
+    "YT_SEARCH": 6,
+    "NOTIFICATION": 3,
+    "NO_LINK_OTHER": 2
+   },
+   "videos": [
+    {
+     "id": "XPSD-xYaG_4",
+     "titulo": "E se você guardasse R$ 100 por mês por 40 ANOS?",
+     "dia": "2026-12-07",
+     "views": 30,
+     "assistiu_pct": 56,
+     "assistiu_segundos": 349,
+     "curva": []
+    },
+    {
+     "id": "O4kdT5-k3Ms",
+     "titulo": "E se você herdasse uma barraca de pastel com R$ 3.000 de dívida e 21 DIAS?",
+     "dia": "2026-12-10",
+     "views": 16,
+     "assistiu_pct": 20,
+     "assistiu_segundos": 138,
+     "curva": [
+      [
+       1,
+       100
+      ],
+      [
+       6,
+       55
+      ],
+      [
+       11,
+       45
+      ],
+      [
+       16,
+       27
+      ],
+      [
+       21,
+       27
+      ],
+      [
+       26,
+       27
+      ],
+      [
+       31,
+       18
+      ],
+      [
+       36,
+       18
+      ],
+      [
+       41,
+       18
+      ],
+      [
+       46,
+       18
+      ],
+      [
+       51,
+       18
+      ],
+      [
+       56,
+       18
+      ],
+      [
+       61,
+       18
+      ],
+      [
+       66,
+       18
+      ],
+      [
+       71,
+       18
+      ],
+      [
+       76,
+       18
+      ],
+      [
+       81,
+       18
+      ],
+      [
+       86,
+       18
+      ],
+      [
+       91,
+       18
+      ],
+      [
+       96,
+       18
+      ]
+     ]
+    },
+    {
+     "id": "I8qlR0ZeLDQ",
+     "titulo": "E se o Pix e o cartão saíssem do ar por 7 DIAS e você só tivesse R$ 200 em dinheiro?",
+     "dia": "2026-12-11",
+     "views": 15,
+     "assistiu_pct": 3,
+     "assistiu_segundos": 22,
+     "curva": [
+      [
+       1,
+       100
+      ],
+      [
+       6,
+       23
+      ],
+      [
+       11,
+       8
+      ]
+     ]
+    },
+    {
+     "id": "-JSSpulRdhc",
+     "titulo": "E se o seu saldo aparecesse na testa por 30 DIAS?",
+     "dia": "2026-12-08",
+     "views": 12,
+     "assistiu_pct": 24,
+     "assistiu_segundos": 169
+    },
+    {
+     "id": "j-ZdttEwy0A",
+     "titulo": "E se o seu dinheiro DOBRASSE todo dia?",
+     "dia": "2026-12-02",
+     "views": 12,
+     "assistiu_pct": 4,
+     "assistiu_segundos": 24
+    },
+    {
+     "id": "9bxLq8jZSuE",
+     "titulo": "Padaria da Cida: do dia 2 ao dia 8 de uma vez 🥖",
+     "dia": "2026-12-21",
+     "views": 10,
+     "assistiu_pct": 15,
+     "assistiu_segundos": 58
+    },
+    {
+     "id": "Uc-L_Sza0r4",
+     "titulo": "Tinha 30 dias e R$ 200 pra juntar R$ 3.000 contra o Beto: o balde azul 🚗💧",
+     "dia": "2026-12-13",
+     "views": 8,
+     "assistiu_pct": 3,
+     "assistiu_segundos": 18
+    },
+    {
+     "id": "xPxQ0fPc8dc",
+     "titulo": "E se tudo ficasse mais CARO a cada compra sua?",
+     "dia": "2026-12-03",
+     "views": 7,
+     "assistiu_pct": 1,
+     "assistiu_segundos": 4
+    },
+    {
+     "id": "NuggHjDRhCk",
+     "titulo": "E se você trocasse R$ 1 MILHÃO por 1 CENTAVO que dobra todo dia?",
+     "dia": "2026-12-04",
+     "views": 6,
+     "assistiu_pct": 41,
+     "assistiu_segundos": 359
+    },
+    {
+     "id": "EY1b_KLM7kQ",
+     "titulo": "E se uma dívida de R$ 50 DOBRASSE todo dia?",
+     "dia": "2026-12-05",
+     "views": 4,
+     "assistiu_pct": 26,
+     "assistiu_segundos": 214
+    },
+    {
+     "id": "scQYx-uFbnM",
+     "titulo": "Padaria da Cida: os 5 primeiros dias de uma vez 🥖",
+     "dia": "2026-12-18",
+     "views": 3,
+     "assistiu_pct": 18,
+     "assistiu_segundos": 46
+    },
+    {
+     "id": "FRzVHf2EuLI",
+     "titulo": "E se o preço de tudo SUBISSE 5% por dia?",
+     "dia": "2026-12-06",
+     "views": 3,
+     "assistiu_pct": 16,
+     "assistiu_segundos": 138
+    },
+    {
+     "id": "Psp48I04bKQ",
+     "titulo": "Juros compostos explicados: o dinheiro que trabalha enquanto você dorme",
+     "dia": "2026-12-02",
+     "views": 3,
+     "assistiu_pct": 9,
+     "assistiu_segundos": 24
+    },
+    {
+     "id": "pu3bSoNKUjo",
+     "titulo": "Todo dia às 18h alguém me mandava R$ 50 no Pix: \"guarda\" 💸",
+     "dia": "2026-12-12",
+     "views": 2,
+     "assistiu_pct": 0,
+     "assistiu_segundos": 0
+    },
+    {
+     "id": "3KNMUTFtcYo",
+     "titulo": "E se seu salário subisse 1% por DIA?",
+     "dia": "2026-12-06",
+     "views": 0
+    }
+   ]
+  },
+  "juca": {
+   "avisos": [
+    "capa: HTTP 400 The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries."
+   ],
+   "origem": {
+    "RELATED_VIDEO": 137,
+    "SUBSCRIBER": 37,
+    "YT_SEARCH": 3,
+    "YT_OTHER_PAGE": 1,
+    "NO_LINK_OTHER": 0
+   },
+   "videos": [
+    {
+     "id": "5BzYdgYH3VE",
+     "titulo": "E se você usasse um chinelo de 500 kg por 10 anos?",
+     "dia": "2026-12-16",
+     "views": 178,
+     "assistiu_pct": 32,
+     "assistiu_segundos": 156,
+     "curva": [
+      [
+       1,
+       100
+      ],
+      [
+       6,
+       69
+      ],
+      [
+       11,
+       50
+      ],
+      [
+       16,
+       47
+      ],
+      [
+       21,
+       43
+      ],
+      [
+       26,
+       41
+      ],
+      [
+       31,
+       39
+      ],
+      [
+       36,
+       30
+      ],
+      [
+       41,
+       28
+      ],
+      [
+       46,
+       27
+      ],
+      [
+       51,
+       27
+      ],
+      [
+       56,
+       24
+      ],
+      [
+       61,
+       25
+      ],
+      [
+       66,
+       24
+      ],
+      [
+       71,
+       24
+      ],
+      [
+       76,
+       22
+      ],
+      [
+       81,
+       20
+      ],
+      [
+       86,
+       20
+      ],
+      [
+       91,
+       19
+      ],
+      [
+       96,
+       17
+      ]
+     ]
+    },
+    {
+     "id": "Cxj5qW4la3U",
+     "titulo": "E se você não pudesse soltar um balão de 3 metros por 8 anos?",
+     "dia": "2026-12-23",
+     "views": 33,
+     "curva": []
+    },
+    {
+     "id": "OmxMSZ-s3mE",
+     "titulo": "E se você só pudesse falar 100 palavras por dia por 6 anos?",
+     "dia": "2026-12-19",
+     "views": 5,
+     "curva": []
+    }
+   ]
+  }
+ }
+}

@@ -1,6 +1,6 @@
 {
  "sobre": "Vídeos com produto da @vaiquejuca. Quem posta acrescenta a linha; radar-redes.mjs atualiza views, curtidas e comentários uma vez por dia.",
- "medido": "2026-12-24T00:45:14.449Z",
+ "medido": "2026-12-24T21:15:25.277Z",
  "agendamento_provado": true,
  "videos": [
   {
@@ -111,9 +111,10 @@
    "link_video": "https://www.tiktok.com/@vaiquejuca/video/7722634503109233921",
    "status": "publicado",
    "legenda": "Um ano ignorando a frestinha no pé do vaso 🚽🦠 A sua casa tem essa fresta ou você nunca olhou? História inventada, produto de verdade no carrinho laranja. #achadinhos #banheiro #tiktokshop",
-   "views": 0,
-   "likes": 0,
-   "comentarios": 0
+   "views": 152,
+   "likes": 3,
+   "comentarios": 0,
+   "compart": 0
   },
   {
    "quando": "2026-12-23 18:48",
@@ -124,8 +125,8 @@
    "link_produto": "https://shop.tiktok.com/br/pdp/1733418961241015369",
    "link_video": "https://www.tiktok.com/@vaiquejuca/video/7722619608959651073",
    "status": "publicado",
-   "views": 67,
-   "likes": 3,
+   "views": 173,
+   "likes": 5,
    "comentarios": 0,
    "compart": 0
   },
@@ -165,7 +166,7 @@
    "link_produto": "https://shop.tiktok.com/br/pdp/1731264608452904624",
    "link_video": "https://www.tiktok.com/@vaiquejuca/video/7721410348384849170",
    "status": "publicado",
-   "views": 85,
+   "views": 87,
    "likes": 2,
    "comentarios": 0,
    "compart": 0
