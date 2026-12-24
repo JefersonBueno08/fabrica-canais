@@ -1,0 +1,61 @@
+{
+ "quando": "2026-12-24T10:10:55.801Z",
+ "publicado": {
+  "youtube_longo": {
+   "id": "v1QLi_m60Ow",
+   "link": "https://youtu.be/v1QLi_m60Ow",
+   "status": "uploaded",
+   "privacidade": "private",
+   "agendado": "2026-12-26T21:00:00Z",
+   "quando": "2026-12-24T10:11:08.840Z"
+  },
+  "youtube_corte1": {
+   "id": "k9YHvxkHtvk",
+   "link": "https://youtu.be/k9YHvxkHtvk",
+   "status": "uploaded",
+   "privacidade": "private",
+   "agendado": "2026-12-27T15:00:00Z",
+   "quando": "2026-12-24T10:11:11.249Z"
+  },
+  "youtube_corte2": {
+   "id": "bfpLX0xxffw",
+   "link": "https://youtu.be/bfpLX0xxffw",
+   "status": "uploaded",
+   "privacidade": "private",
+   "agendado": "2026-12-28T15:00:00Z",
+   "quando": "2026-12-24T10:11:14.505Z"
+  },
+  "youtube_corte3": {
+   "id": "Z4HtghmXitA",
+   "link": "https://youtu.be/Z4HtghmXitA",
+   "status": "uploaded",
+   "privacidade": "private",
+   "agendado": "2026-12-29T15:00:00Z",
+   "quando": "2026-12-24T10:11:16.790Z"
+  },
+  "youtube_corte4": {
+   "id": "UYp7y8pTofk",
+   "link": "https://youtu.be/UYp7y8pTofk",
+   "status": "uploaded",
+   "privacidade": "private",
+   "agendado": "2026-12-30T15:00:00Z",
+   "quando": "2026-12-24T10:11:19.593Z"
+  },
+  "youtube_divulga_lendas": {
+   "id": "fWD4Kr4TpuQ",
+   "link": "https://youtu.be/fWD4Kr4TpuQ",
+   "status": "uploaded",
+   "privacidade": "private",
+   "agendado": "2026-12-27T18:00:00Z",
+   "quando": "2026-12-24T10:11:22.289Z"
+  }
+ },
+ "saidas": [
+  "youtube_longo: ok https://youtu.be/v1QLi_m60Ow (private)",
+  "youtube_corte1: ok https://youtu.be/k9YHvxkHtvk (private)",
+  "youtube_corte2: ok https://youtu.be/bfpLX0xxffw (private)",
+  "youtube_corte3: ok https://youtu.be/Z4HtghmXitA (private)",
+  "youtube_corte4: ok https://youtu.be/UYp7y8pTofk (private)",
+  "youtube_divulga_lendas: ok https://youtu.be/fWD4Kr4TpuQ (private)"
+ ]
+}
