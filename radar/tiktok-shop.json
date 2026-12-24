@@ -4,6 +4,20 @@
  "agendamento_provado": true,
  "videos": [
   {
+   "quando": "2026-12-31 11:00",
+   "titulo": "Um ano usando o cinto furado com prego",
+   "produto": "Alicate furador de cinto",
+   "produto_id": "1731942778145244313",
+   "preco": "R$ 27,90",
+   "link_produto": "https://shop.tiktok.com/br/pdp/1731942778145244313",
+   "link_video": "",
+   "status": "agendado",
+   "legenda": "Um ano usando o cinto furado com prego 🔨🎆 Você fura em casa ou compra outro? História inventada, produto de verdade no carrinho laranja. #achadinhos #anonovo #tiktokshop",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "quando": "2026-12-30 11:00",
    "titulo": "Um ano jogando óleo de fritura na pia",
    "produto": "Desentupidor manual de pressão",
@@ -310,7 +324,7 @@
    "id": "1731942778145244313",
    "preco": "R$ 27,90",
    "link": "https://shop.tiktok.com/br/pdp/1731942778145244313",
-   "uso": "na fila"
+   "uso": "1 vídeo agendado para 31/12"
   },
   {
    "nome": "Lanterna tática com zoom",
