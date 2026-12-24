@@ -1,5 +1,21 @@
 [
  {
+  "id": "gYyCR6f0prA",
+  "titulo": "Vocês juntaram R$ 27 e o Léo comprou um espelho. A Clara não o reconheceu 🪞",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-23T23:00:10Z",
+  "duracao": "PT1M1S"
+ },
+ {
+  "id": "k5wGpMQwPzw",
+  "titulo": "Nessa cidade, a cantiga não espantava a Cuca 🌙 (Parte 2)",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-23T21:00:34Z",
+  "duracao": "PT1M23S"
+ },
+ {
   "id": "l2SNGs9YaGQ",
   "titulo": "Nessa cidade, a Cuca só entra onde ninguém está cantando 🌙 (Parte 1)",
   "privacidade": "public",
@@ -32,14 +48,6 @@
   "duracao": "PT1M50S"
  },
  {
-  "id": "gYyCR6f0prA",
-  "titulo": "Vocês juntaram R$ 27 e o Léo comprou um espelho. A Clara não o reconheceu 🪞",
-  "privacidade": "private",
-  "publishAt": "2026-12-23T23:00:00Z",
-  "enviado": "2026-12-23T06:19:58Z",
-  "duracao": "PT1M1S"
- },
- {
   "id": "o1ltXSnN4Zg",
   "titulo": "Vocês juntaram R$ 72,50 e o Léo pagou R$ 60 só no laço 🎀",
   "privacidade": "public",
@@ -54,14 +62,6 @@
   "publishAt": null,
   "enviado": "2026-12-22T21:00:06Z",
   "duracao": "PT1M29S"
- },
- {
-  "id": "k5wGpMQwPzw",
-  "titulo": "Nessa cidade, a cantiga não espantava a Cuca 🌙 (Parte 2)",
-  "privacidade": "private",
-  "publishAt": "2026-12-23T21:00:00Z",
-  "enviado": "2026-12-22T18:37:05Z",
-  "duracao": "PT1M23S"
  },
  {
   "id": "zkQYJh-Fpzs",

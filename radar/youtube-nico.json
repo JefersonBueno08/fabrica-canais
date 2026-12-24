@@ -1,5 +1,21 @@
 [
  {
+  "id": "bt_UkGY-CsY",
+  "titulo": "Padaria da Cida: a nova parcela, do dia 1 ao 3 de uma vez 🥖",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-23T23:00:38Z",
+  "duracao": "PT2M49S"
+ },
+ {
+  "id": "5DKD4fHcQms",
+  "titulo": "Vinte reais só pra ficar na feira? O Téo fez a conta 🥖",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-23T21:00:20Z",
+  "duracao": "PT52S"
+ },
+ {
   "id": "SYeC4z1Lc2Y",
   "titulo": "Na minha cidade, dinheiro no colchão encolhe de noite 💵",
   "privacidade": "public",
@@ -40,14 +56,6 @@
   "duracao": "PT1M7S"
  },
  {
-  "id": "5DKD4fHcQms",
-  "titulo": "Vinte reais só pra ficar na feira? O Téo fez a conta 🥖",
-  "privacidade": "private",
-  "publishAt": "2026-12-23T21:00:00Z",
-  "enviado": "2026-12-23T06:34:40Z",
-  "duracao": "PT52S"
- },
- {
   "id": "2gsgKRd5mao",
   "titulo": "O Téo mandou R$ 200 em vez de R$ 20 no Pix. E agora? 😱",
   "privacidade": "public",
@@ -67,7 +75,7 @@
   "id": "EPA3CNoqwyQ",
   "titulo": "Padaria da Cida: a nova parcela, do dia 1 ao 3 de uma vez 🥖",
   "privacidade": "private",
-  "publishAt": "2026-12-23T23:00:00Z",
+  "publishAt": null,
   "enviado": "2026-12-22T18:44:05Z",
   "duracao": "PT2M49S"
  },
@@ -310,13 +318,5 @@
   "publishAt": null,
   "enviado": "2026-12-15T11:00:17Z",
   "duracao": "PT44S"
- },
- {
-  "id": "DDaxLuz5hrU",
-  "titulo": "Fazer MENOS pão deu mais lucro pra padaria 🥖",
-  "privacidade": "public",
-  "publishAt": null,
-  "enviado": "2026-12-14T23:00:12Z",
-  "duracao": "PT43S"
  }
 ]
