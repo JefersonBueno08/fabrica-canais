@@ -1,10 +1,11 @@
 {
  "tiktok_corte1": {
-  "status": "AGENDADO",
+  "status": "PUBLICADO",
   "via": "buffer",
   "post_id": "6b2c49493bd26f9f1300c8c2",
-  "quando": "2026-12-24T15:00:00.000Z",
-  "tentativas": 1
+  "quando": "2026-12-24T15:04:31.635Z",
+  "tentativas": 1,
+  "link": "https://tiktok.com/@vaiquejuca/video/7722886354602134802"
  },
  "tiktok_corte2": {
   "status": "AGENDADO",
