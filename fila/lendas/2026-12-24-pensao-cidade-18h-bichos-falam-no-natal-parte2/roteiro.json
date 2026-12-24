@@ -1,0 +1,820 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, na noite de Natal, os bichos falam (Parte 2)",
+ "musica": "calma",
+ "placar": [
+  [
+   "QUEM",
+   "?",
+   "azul"
+  ],
+  [
+   "ONDE",
+   "?",
+   "roxo"
+  ],
+  [
+   "PRESENTE",
+   "?",
+   "verde"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Nessa cidade, na noite de Natal, os bichos falam 🎄 (Parte 2)",
+  "descricao": "Quem estava escondido na despensa da Dona Lurdes? A voz pediu segredo, e o pato contou tudo.\nQue verdade boa você ia ouvir do seu bicho? Comenta aí!\n#nessacidade #lendasbrasileiras #folclorebrasileiro #natal #desenhoanimado",
+  "tags": [
+   "nessa cidade",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "natal",
+   "saci",
+   "dona lurdes",
+   "desenho animado",
+   "história animada"
+  ],
+  "tiktok": "Nessa cidade, na noite de Natal, os bichos falam 🎄 (Parte 2) Quem estava na despensa? #nessacidade #folclorebrasileiro #natal"
+ },
+ "cenas": [
+  {
+   "fala": "Na despensa, uma voz pediu segredo. Não era bicho.",
+   "quem": "saci",
+   "destaque": [
+    "despensa",
+    "segredo"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "segredo"
+   },
+   "placar": {
+    "ONDE": {
+     "texto": "DESPENSA",
+     "cor": "roxo",
+     "quando": "despensa"
+    }
+   }
+  },
+  {
+   "fala": "Os bichos da rua inteira estavam na porta da pensão, olhando.",
+   "quem": "saci",
+   "destaque": [
+    "bichos",
+    "olhando"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      930,
+      0.45
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "pintinho",
+     "lugar": [
+      160,
+      0.5
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "bicho",
+     "lugar": [
+      300,
+      0.5
+     ],
+     "cor": "#ff8f5a",
+     "sombra": "#d9643a",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "rua"
+   }
+  },
+  {
+   "fala": "Voltem pra cama, gente. Aqui não tem nada de mais.",
+   "quem": "lurdes",
+   "destaque": [
+    "cama",
+    "nada"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Os bichos todos responderam juntos: Tem sim!",
+   "quem": "saci",
+   "destaque": [
+    "bichos",
+    "Tem"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      930,
+      0.45
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "pintinho",
+     "lugar": [
+      160,
+      0.5
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "bicho",
+     "lugar": [
+      320,
+      0.5
+     ],
+     "cor": "#ff8f5a",
+     "sombra": "#d9643a",
+     "mudo": true
+    }
+   ],
+   "camera": "afasta",
+   "onda": {
+    "texto": "TEM SIM!",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "Tem",
+    "som": "ronco"
+   }
+  },
+  {
+   "fala": "É só um ratinho. Bem pequenininho.",
+   "quem": "lurdes",
+   "destaque": [
+    "ratinho",
+    "pequenininho"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "O pato entregou: Ela mente! O ratinho é enorme e entalou!",
+   "quem": "saci",
+   "destaque": [
+    "pato",
+    "entalou"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "aponta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": "esquerda",
+     "quando": "pato"
+    }
+   ]
+  },
+  {
+   "fala": "A Dona Lurdes parou na frente da porta, de braços abertos.",
+   "quem": "saci",
+   "destaque": [
+    "Lurdes",
+    "porta"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Foi aí que o Bigode, calado a vida inteira, abriu a boca.",
+   "quem": "saci",
+   "destaque": [
+    "Bigode",
+    "boca"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": "direita",
+     "cor": "#8a8a99",
+     "sombra": "#5c5c6e",
+     "texto": "BIGODE",
+     "quando": "Bigode"
+    }
+   ],
+   "tranco": {
+    "quando": "boca"
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "Ele disse: Dona Lurdes nunca escondeu nada. Deixem ela explicar.",
+   "quem": "saci",
+   "destaque": [
+    "nunca",
+    "explicar"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": "direita",
+     "cor": "#8a8a99",
+     "sombra": "#5c5c6e",
+     "texto": "BIGODE",
+     "humor": "dorme"
+    }
+   ]
+  },
+  {
+   "fala": "Todo ano os bichos contam tudo, e a ceia acaba de cara fechada.",
+   "quem": "lurdes",
+   "destaque": [
+    "ano",
+    "ceia"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "bravo",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Este ano eu pedi ajuda. Só dava certo se ninguém soubesse.",
+   "quem": "lurdes",
+   "destaque": [
+    "ajuda",
+    "ninguém"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Ela girou a chave. Entre dois sacos de arroz, uma bota enorme.",
+   "quem": "saci",
+   "destaque": [
+    "arroz",
+    "bota"
+   ],
+   "fundo": "deposito",
+   "objetos": [
+    {
+     "tipo": "saco",
+     "lugar": [
+      260,
+      0.9
+     ]
+    },
+    {
+     "tipo": "saco",
+     "lugar": [
+      820,
+      0.9
+     ]
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-50 -110 L40 -110 L40 10 L120 40 L120 100 L-50 100 Z\" fill=\"#7a3a1a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><rect x=\"-50\" y=\"60\" width=\"170\" height=\"40\" fill=\"#22141f\"/>",
+     "lugar": [
+      540,
+      0.9,
+      0
+     ],
+     "quando": "bota"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": [
+     540,
+     1060,
+     1.5
+    ],
+    "quando": "bota"
+   }
+  },
+  {
+   "fala": "E lá estava ele, entalado até a barriga: o Papai Noel!",
+   "quem": "saci",
+   "destaque": [
+    "entalado",
+    "Papai"
+   ],
+   "fundo": "deposito",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-80 20 Q-60 -90 20 -110 Q70 -60 80 20 Z\" fill=\"#d83a2e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"26\" rx=\"95\" ry=\"26\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"10\"/><circle cx=\"24\" cy=\"-116\" r=\"26\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "em": "chefe",
+     "lugar": [
+      10,
+      -560,
+      0.6
+     ]
+    },
+    {
+     "tipo": "saco",
+     "lugar": [
+      260,
+      0.9
+     ]
+    },
+    {
+     "tipo": "saco",
+     "lugar": [
+      820,
+      0.9
+     ]
+    }
+   ],
+   "grande": {
+    "texto": "PAPAI NOEL!",
+    "cor": "vermelho",
+    "quando": "Papai"
+   },
+   "placar": {
+    "QUEM": {
+     "texto": "NOEL",
+     "cor": "azul",
+     "quando": "Papai"
+    }
+   },
+   "tranco": {
+    "quando": "Papai"
+   }
+  },
+  {
+   "fala": "Ho-ho-ho... Não contem pra ninguém que eu entalei!",
+   "quem": "chefe",
+   "destaque": [
+    "ninguém",
+    "entalei"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-80 20 Q-60 -90 20 -110 Q70 -60 80 20 Z\" fill=\"#d83a2e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"26\" rx=\"95\" ry=\"26\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"10\"/><circle cx=\"24\" cy=\"-116\" r=\"26\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "em": "chefe",
+     "lugar": [
+      10,
+      -560,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "O pato contou na hora: Ele comeu a lasanha da ceia!",
+   "quem": "saci",
+   "destaque": [
+    "pato",
+    "lasanha"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "aponta",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "chefe",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": "alto_esquerda",
+     "quando": "pato"
+    }
+   ]
+  },
+  {
+   "fala": "Foi só um pedacinho!",
+   "quem": "chefe",
+   "destaque": [
+    "pedacinho"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "O pato falou: Foram três bandejas. E o pudim!",
+   "quem": "saci",
+   "destaque": [
+    "três",
+    "pudim"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": "esquerda",
+     "quando": "pato"
+    },
+    {
+     "tipo": "pizza",
+     "lugar": "alto_direita",
+     "quando": "pudim"
+    }
+   ]
+  },
+  {
+   "fala": "A rua inteira pegou na barriga dele. Um, dois, três, já!",
+   "quem": "saci",
+   "destaque": [
+    "barriga",
+    "já"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "iara",
+     "pose": "nervoso",
+     "lugar": "centro"
+    },
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "tranco": {
+    "quando": "já"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "POP! Ele saiu voando e caiu sentado na mesa da ceia.",
+   "quem": "saci",
+   "destaque": [
+    "POP",
+    "mesa"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "presente",
+     "lugar": "alto_direita",
+     "quando": "voando"
+    }
+   ],
+   "onda": {
+    "texto": "POP!",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "POP",
+    "som": "plim"
+   }
+  },
+  {
+   "fala": "Meu pedido de Natal era uma ceia sem cara fechada.",
+   "quem": "lurdes",
+   "destaque": [
+    "pedido",
+    "fechada"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "chefe",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Cara fechada não abre com presente. Abre com verdade boa.",
+   "quem": "chefe",
+   "destaque": [
+    "presente",
+    "verdade"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "explica"
+    }
+   ],
+   "placar": {
+    "PRESENTE": {
+     "texto": "VERDADE",
+     "cor": "verde",
+     "quando": "verdade"
+    }
+   }
+  },
+  {
+   "fala": "Meu pintinho contou: tenho medo de barata, mas guardo a porta.",
+   "quem": "saci",
+   "destaque": [
+    "pintinho",
+    "barata"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": "esquerda",
+     "texto": "BARATA",
+     "quando": "pintinho"
+    }
+   ]
+  },
+  {
+   "fala": "O pato contou que a Rosa come bolo, sim. Mas dá metade pra vizinha.",
+   "quem": "saci",
+   "destaque": [
+    "Rosa",
+    "metade"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": "esquerda",
+     "quando": "pato"
+    }
+   ]
+  },
+  {
+   "fala": "E o Bigode: o Lobisomem e a Iara têm saudade um do outro.",
+   "quem": "saci",
+   "destaque": [
+    "Bigode",
+    "saudade"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "iara",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": "alto_direita",
+     "cor": "#8a8a99",
+     "sombra": "#5c5c6e",
+     "texto": "BIGODE",
+     "quando": "Bigode"
+    }
+   ]
+  },
+  {
+   "fala": "Iara, eu fui bobo. Desculpa a briga do ano passado.",
+   "quem": "lobisomem",
+   "destaque": [
+    "bobo",
+    "Desculpa"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "iara",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Eu também. Senta aqui, que ainda sobrou lasanha.",
+   "quem": "iara",
+   "destaque": [
+    "Senta",
+    "lasanha"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "Senta"
+    }
+   ]
+  },
+  {
+   "fala": "Verdade com carinho vira presente.",
+   "quem": "saci",
+   "destaque": [
+    "Verdade",
+    "presente"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "presente"
+    }
+   ]
+  },
+  {
+   "fala": "E você, que segredo bom está guardando pra alguém?",
+   "quem": "saci",
+   "destaque": [
+    "segredo",
+    "guardando"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "segredo"
+    }
+   ],
+   "camera": "rosto"
+  }
+ ]
+}

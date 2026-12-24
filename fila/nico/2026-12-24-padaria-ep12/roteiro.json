@@ -1,0 +1,345 @@
+{
+ "serie": "padaria",
+ "episodio": 12,
+ "titulo": "Três pães pelo preço de dois e o lucro sumiu",
+ "gancho": "numero",
+ "musica": "animada",
+ "avulso": false,
+ "placar": [
+  [
+   "DIA",
+   "5/7"
+  ],
+  [
+   "NO CAIXA",
+   "R$ 216",
+   "amarelo"
+  ],
+  [
+   "DÍVIDA",
+   "R$ 654",
+   "amarelo"
+  ]
+ ],
+ "votacao": {
+  "quem": "teo",
+  "A": {
+   "fala": "paga a parcela hoje e fica com a conta em dia.",
+   "carta": [
+    "Pagar a",
+    "parcela hoje"
+   ],
+   "icone": "moeda"
+  },
+  "B": {
+   "fala": "usa a sobra pra fazer outra fornada de Natal.",
+   "carta": [
+    "Outra",
+    "fornada"
+   ],
+   "icone": "presente"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "Três pães pelo preço de dois: o lucro sumiu? O Téo fez a conta 🥖",
+  "descricao": "Padaria da Cida, dia 5 de 7: o pão doce de Natal custa três reais e vende por cinco. Se der desconto, quanto sobra de lucro?\nComenta A ou B: o mais votado decide o próximo episódio! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "desconto",
+   "lucro",
+   "educação financeira",
+   "padaria",
+   "natal",
+   "animação"
+  ],
+  "tiktok": "Leve 3, pague 2: o lucro sumiu? 🥖 Comenta A ou B! Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Três pães pelo preço de dois, e o lucro sumiu!",
+   "quem": "teo",
+   "destaque": [
+    "Três",
+    "lucro"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "texto": "LEVE 3 PAGUE 2",
+     "lugar": "alto_direita",
+     "quando": "Três"
+    }
+   ],
+   "tranco": {
+    "quando": "sumiu"
+   }
+  },
+  {
+   "fala": "Vocês votaram: a padaria fez vinte pães doces de Natal.",
+   "destaque": [
+    "votaram",
+    "vinte"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto",
+     "quando": "pães"
+    }
+   ]
+  },
+  {
+   "fala": "Cada pão custou três reais de farinha, açúcar e fruta.",
+   "quem": "cida",
+   "destaque": [
+    "custou",
+    "três"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Venda de cada pão",
+      "+ 5"
+     ],
+     [
+      "Gasto de cada pão",
+      "- 3"
+     ]
+    ],
+    "total": "LUCRO R$ 2"
+   }
+  },
+  {
+   "fala": "Sessenta de gasto, cem de venda: quarenta de lucro!",
+   "quem": "teo",
+   "destaque": [
+    "Sessenta",
+    "quarenta"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "Moço, e se eu levar três pelo preço de dois?",
+   "quem": "freguesa",
+   "destaque": [
+    "três",
+    "dois"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "normal",
+     "lugar": "esquerda"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "Boa! Vendo rápido, e todo mundo vai gostar!",
+   "quem": "teo",
+   "destaque": [
+    "Boa",
+    "rápido"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "Faz a conta, Téo. Três pães custam nove e vendem por dez.",
+   "quem": "cida",
+   "destaque": [
+    "conta",
+    "nove"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "3 pães vendidos",
+      "+ 10"
+     ],
+     [
+      "Gasto dos 3",
+      "- 9"
+     ]
+    ],
+    "total": "LUCRO R$ 1"
+   }
+  },
+  {
+   "fala": "Só um real?! Sem desconto, os três davam seis de lucro!",
+   "quem": "teo",
+   "destaque": [
+    "real",
+    "seis"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "carimbo": {
+    "texto": "LUCRO CAIU",
+    "cor": "vermelho",
+    "quando": "real"
+   }
+  },
+  {
+   "fala": "O desconto não some. Ele sai do seu lucro, Téo.",
+   "quem": "cida",
+   "destaque": [
+    "desconto",
+    "lucro"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "lucro"
+    }
+   ]
+  },
+  {
+   "fala": "O Téo manteve o preço, e os vinte pães acabaram antes da ceia.",
+   "destaque": [
+    "preço",
+    "ceia"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "Caixa: duzentos e dezesseis, menos sessenta, mais cem.",
+   "destaque": [
+    "Caixa",
+    "cem"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Caixa de ontem",
+      "216"
+     ],
+     [
+      "Gasto",
+      "- 60"
+     ],
+     [
+      "Venda",
+      "+ 100"
+     ]
+    ],
+    "total": "CAIXA R$ 256"
+   }
+  },
+  {
+   "fala": "Duzentos e cinquenta e seis! Já dá pra pagar a parcela!",
+   "quem": "teo",
+   "destaque": [
+    "cinquenta",
+    "parcela"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 256",
+     "cor": "verde",
+     "quando": "cinquenta"
+    }
+   }
+  },
+  {
+   "fala": "E o Téo nunca mais deu três pães pelo preço de dois.",
+   "destaque": [
+    "nunca",
+    "três"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ]
+  }
+ ]
+}

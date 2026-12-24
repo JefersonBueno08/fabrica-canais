@@ -1,0 +1,401 @@
+{
+ "serie": "leo",
+ "modelo": "cidade",
+ "episodio": 8,
+ "instagram": true,
+ "gancho": "fim_primeiro",
+ "titulo": "O Novo Léo: dia 8",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "8/30"
+  ],
+  [
+   "COFRE",
+   "R$ 86",
+   "verde"
+  ],
+  [
+   "BAILE EM",
+   "23 dias"
+  ]
+ ],
+ "cofre": {
+  "total_contado": 741,
+  "entrou": 47.5,
+  "gastou": 45,
+  "sobrou": 41
+ },
+ "leo": {
+  "sujo": false,
+  "cabelo": "cortado",
+  "roupa": "camiseta",
+  "mosca": false
+ },
+ "votacao": {
+  "quem": "leo",
+  "A": {
+   "fala": "compra uma calça nova no brechó.",
+   "carta": [
+    "Calça nova",
+    "no brechó"
+   ],
+   "icone": "presente"
+  },
+  "B": {
+   "fala": "paga uma aula de dança pro baile.",
+   "carta": [
+    "Aula de",
+    "dança"
+   ],
+   "icone": "musica"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "Vocês juntaram R$ 47,50 e a camiseta do Léo saiu piando 🐥",
+  "descricao": "O Léo gastou R$ 45 numa camiseta lisa, e os pintinhos foram morar dentro dela. A Clara reparou. Calça nova ou aula de dança? Comenta A ou B.\nO dinheiro do Léo é de mentirinha e só existe no desenho.\n#desenhoanimado #novelaanimada #historiasanimadas",
+  "tags": [
+   "desenho animado",
+   "novela animada",
+   "história animada",
+   "o novo léo",
+   "vocês decidem",
+   "comédia",
+   "camiseta"
+  ],
+  "tiktok": "A camiseta nova do Léo saiu piando 🐥 Comenta A ou B! #desenhoanimado #novelaanimada"
+ },
+ "cenas": [
+  {
+   "fala": "O Léo saiu do brechó com a camiseta piando!",
+   "quem": "leo",
+   "destaque": [
+    "Léo",
+    "piando"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": "esquerda",
+     "quando": "piando"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "piando",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "leo",
+       "pose": "susto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Vocês juntaram quarenta e sete reais e meio!",
+   "destaque": [
+    "juntaram",
+    "quarenta"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora",
+     "visual": {
+      "roupa": "trapo"
+     }
+    }
+   ],
+   "grande": {
+    "texto": "R$ 47,50",
+    "cor": "verde",
+    "quando": "quarenta"
+   }
+  },
+  {
+   "fala": "Moça, uma camiseta lisa e sem remendo, por favor!",
+   "quem": "leo",
+   "destaque": [
+    "camiseta",
+    "remendo"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante",
+     "lugar": "esquerda",
+     "visual": {
+      "roupa": "trapo"
+     }
+    },
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Só tem esta azul, tamanho G. Quarenta e cinco reais.",
+   "quem": "freguesa",
+   "destaque": [
+    "azul",
+    "Quarenta"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Camiseta",
+      "- 45"
+     ]
+    ],
+    "total": "SOBRAM R$ 41"
+   }
+  },
+  {
+   "fala": "Pagou, e sobraram quarenta e um reais.",
+   "destaque": [
+    "Pagou",
+    "quarenta"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ],
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 41",
+     "cor": "amarelo",
+     "quando": "sobraram"
+    }
+   }
+  },
+  {
+   "fala": "A camiseta ia até o joelho, e as mangas, até o chão.",
+   "destaque": [
+    "camiseta",
+    "mangas"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "afasta"
+  },
+  {
+   "fala": "Os pintinhos acharam que era um ninho novo e foram morar nela.",
+   "destaque": [
+    "pintinhos",
+    "ninho"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": "esquerda",
+     "quando": "pintinhos"
+    },
+    {
+     "tipo": "pintinho",
+     "lugar": "direita",
+     "quando": "ninho"
+    }
+   ]
+  },
+  {
+   "fala": "Fio, Gel, Pente, saiam daí! Eu preciso causar boa impressão!",
+   "quem": "leo",
+   "destaque": [
+    "saiam",
+    "impressão"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "nervoso"
+    }
+   ],
+   "tranco": {
+    "quando": "saiam"
+   }
+  },
+  {
+   "fala": "A cada passo, a camiseta fazia: pi, pi, pi!",
+   "destaque": [
+    "passo",
+    "pi"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "anda": 90
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "tudo",
+    "quando": "passo"
+   },
+   "onda": {
+    "texto": "PI PI PI!",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "pi",
+    "som": "plim"
+   }
+  },
+  {
+   "fala": "Bom dia! Eu sou a Clara. Sua camiseta está piando, moço.",
+   "quem": "clara",
+   "destaque": [
+    "Clara",
+    "piando"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "É... é a moda! Eu sou o primo do Léo!",
+   "quem": "leo",
+   "destaque": [
+    "moda",
+    "primo"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "nervoso"
+    }
+   ],
+   "tranco": {
+    "quando": "primo"
+   }
+  },
+  {
+   "fala": "Que mentira ruim, Léo! Pi!",
+   "quem": "leo",
+   "destaque": [
+    "mentira",
+    "Pi"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha"
+    }
+   ]
+  },
+  {
+   "fala": "Então diga ao Léo que sinto falta do jeito dele de olhar pro chão.",
+   "quem": "clara",
+   "destaque": [
+    "Léo",
+    "chão"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "falta"
+    }
+   ]
+  },
+  {
+   "fala": "Ela sente falta de mim? Cada curtida vale um real no meu cofre!",
+   "quem": "leo",
+   "destaque": [
+    "falta",
+    "curtida"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "fala": "Calça nova ou aula de dança? A camiseta segue piando.",
+   "destaque": [
+    "dança",
+    "piando"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "aproxima"
+  }
+ ]
+}
