@@ -3,6 +3,20 @@
  "medido": "2026-12-24T00:45:14.449Z",
  "videos": [
   {
+   "quando": "2026-12-26 11:00",
+   "titulo": "Um ano esquecendo a luz do corredor acesa",
+   "produto": "Kit 6 sensores de lâmpada",
+   "produto_id": "1737554996459177925",
+   "preco": "R$ 16,70",
+   "link_produto": "https://shop.tiktok.com/br/pdp/1737554996459177925",
+   "link_video": "",
+   "status": "agendado",
+   "legenda": "Um ano esquecendo a luz do corredor acesa 💡💸 Quem esquece aí na sua casa, você ou os outros? História inventada, produto de verdade no carrinho laranja. #achadinhos #casa #tiktokshop",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "quando": "2026-12-25 11:00",
    "titulo": "Um ano deixando a porta bater com o vento",
    "produto": "Trava magnética de porta",
@@ -232,7 +246,7 @@
    "id": "1737554996459177925",
    "preco": "R$ 16,70",
    "link": "https://shop.tiktok.com/br/pdp/1737554996459177925",
-   "uso": "na fila"
+   "uso": "1 vídeo agendado para 26/12"
   },
   {
    "nome": "Alicate furador de cinto",
