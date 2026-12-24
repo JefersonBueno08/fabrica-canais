@@ -3,6 +3,20 @@
  "medido": "2026-12-24T00:45:14.449Z",
  "videos": [
   {
+   "quando": "2026-12-27 11:00",
+   "titulo": "Um ano usando o mesmo rodo velho",
+   "produto": "Rodo mágico 2 em 1",
+   "produto_id": "1731423918625752817",
+   "preco": "R$ 40,79",
+   "link_produto": "https://shop.tiktok.com/br/pdp/1731423918625752817",
+   "link_video": "",
+   "status": "agendado",
+   "legenda": "Um ano usando o mesmo rodo velho 💦🐾 O seu seca o chão ou só passeia com a água? História inventada, produto de verdade no carrinho laranja. #achadinhos #limpeza #tiktokshop",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "quando": "2026-12-26 11:00",
    "titulo": "Um ano esquecendo a luz do corredor acesa",
    "produto": "Kit 6 sensores de lâmpada",
@@ -134,7 +148,7 @@
    "id": "1731423918625752817",
    "preco": "R$ 40,79",
    "link": "https://shop.tiktok.com/br/pdp/1731423918625752817",
-   "uso": "na fila"
+   "uso": "1 vídeo agendado para 27/12"
   },
   {
    "nome": "Porta papel higiênico sem furar",
