@@ -1,0 +1,302 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "inspirado": "IXW0nl4N_gs",
+ "gancho": "grito",
+ "titulo": "O décimo terceiro do Seu Beto acabou antes de janeiro",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "O décimo terceiro acabou no Natal, e janeiro chegou. E agora? 🎄",
+  "descricao": "O Seu Beto gastou os mil reais do décimo terceiro no Natal. Em janeiro vieram a escola e a luz. A Dona Cida mostra como dividir em três partes.\nValores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "décimo terceiro",
+   "janeiro",
+   "educação financeira",
+   "padaria",
+   "natal",
+   "animação"
+  ],
+  "tiktok": "O décimo terceiro acabou no Natal… e janeiro chegou 🎄 Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Seu Beto, o décimo terceiro já acabou?!",
+   "quem": "teo",
+   "destaque": [
+    "Beto",
+    "acabou"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true,
+   "tranco": {
+    "quando": "acabou"
+   }
+  },
+  {
+   "fala": "Gastei os mil reais no Natal! Foi uma festa!",
+   "quem": "cliente",
+   "destaque": [
+    "mil",
+    "festa"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "feliz"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 1.000",
+    "cor": "vermelho",
+    "quando": "mil"
+   }
+  },
+  {
+   "fala": "Só que janeiro chega com escola, luz e mercado.",
+   "quem": "teo",
+   "destaque": [
+    "janeiro",
+    "escola"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "titulo": "JANEIRO",
+     "texto": "1",
+     "lugar": "alto_direita",
+     "quando": "janeiro"
+    }
+   ]
+  },
+  {
+   "fala": "Janeiro eu resolvo em janeiro, Téo!",
+   "quem": "cliente",
+   "destaque": [
+    "Janeiro",
+    "resolvo"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Eu divido o meu em três partes, Beto.",
+   "quem": "cida",
+   "destaque": [
+    "divido",
+    "três"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Quatrocentos pro Natal, trezentos pra janeiro, trezentos guardados.",
+   "quem": "cida",
+   "destaque": [
+    "Quatrocentos",
+    "janeiro"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Natal",
+      "400"
+     ],
+     [
+      "Janeiro",
+      "300"
+     ],
+     [
+      "Guardado",
+      "300"
+     ]
+    ],
+    "total": "TOTAL R$ 1.000"
+   }
+  },
+  {
+   "fala": "Pão-duro! A minha ceia foi bem maior que a sua!",
+   "quem": "cliente",
+   "destaque": [
+    "Pão-duro",
+    "ceia"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "bravo"
+    }
+   ]
+  },
+  {
+   "fala": "Dez de janeiro, o Beto voltou à padaria, sem graça.",
+   "destaque": [
+    "janeiro",
+    "Beto"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "titulo": "JANEIRO",
+     "texto": "10",
+     "lugar": "alto_direita",
+     "quando": "janeiro"
+    }
+   ]
+  },
+  {
+   "fala": "A escola custou duzentos, e a luz, cento e vinte.",
+   "quem": "cliente",
+   "destaque": [
+    "escola",
+    "luz"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "triste"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Escola",
+      "200"
+     ],
+     [
+      "Luz",
+      "120"
+     ]
+    ],
+    "total": "CONTA R$ 320"
+   }
+  },
+  {
+   "fala": "Cida, eu esqueci de guardar um pouco. E agora?",
+   "quem": "cliente",
+   "destaque": [
+    "esqueci",
+    "guardar"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Eu pago a minha com a parte de janeiro, tranquila.",
+   "quem": "cida",
+   "destaque": [
+    "pago",
+    "janeiro"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "tranquila"
+    }
+   ]
+  },
+  {
+   "fala": "Guarde um pouco, Beto, e janeiro passa leve.",
+   "quem": "cida",
+   "destaque": [
+    "Guarde",
+    "leve"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Foi assim que o décimo terceiro do Beto acabou. E o seu, já acabou?",
+   "quem": "teo",
+   "destaque": [
+    "décimo",
+    "acabou"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true
+  }
+ ]
+}

@@ -1,0 +1,673 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, todo relógio parado conta um segredo (Parte 1)",
+ "musica": "calma",
+ "placar": [
+  [
+   "RELÓGIO",
+   "?",
+   "azul"
+  ],
+  [
+   "HORA",
+   "?",
+   "roxo"
+  ],
+  [
+   "SEGREDO",
+   "?",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Nessa cidade, todo relógio parado conta um segredo ⏰ (Parte 1)",
+  "descricao": "Nessa cidade, a hora em que o relógio parou é a hora de um segredo. Só o relógio da Dona Lurdes nunca contou nada. Até a noite passada.\nParte dois às seis da tarde. Quem bateu na porta da pensão? Comenta aí!\n#nessacidade #lendasbrasileiras #folclorebrasileiro #desenhoanimado #historiaanimada",
+  "tags": [
+   "nessa cidade",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "relógio",
+   "iara",
+   "dona lurdes",
+   "desenho animado",
+   "história animada"
+  ],
+  "tiktok": "Nessa cidade, todo relógio parado conta um segredo ⏰ (Parte 1) Parte 2 às 18h! #nessacidade #folclorebrasileiro #desenhoanimado"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, todo relógio parado conta um segredo.",
+   "quem": "iara",
+   "destaque": [
+    "relógio",
+    "segredo"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "alto_direita",
+     "quando": "relógio"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "tudo",
+    "quando": "segredo"
+   },
+   "placar": {
+    "RELÓGIO": {
+     "texto": "PARADO",
+     "cor": "azul",
+     "quando": "parado"
+    }
+   },
+   "tranco": {
+    "quando": "segredo"
+   }
+  },
+  {
+   "fala": "A hora em que ele parou é a hora em que você escondeu algo.",
+   "quem": "iara",
+   "destaque": [
+    "hora",
+    "escondeu"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima",
+   "placar": {
+    "SEGREDO": {
+     "texto": "ESCONDIDO",
+     "cor": "vermelho",
+     "quando": "escondeu"
+    }
+   }
+  },
+  {
+   "fala": "O meu parou às seis e cinco: a hora em que eu canto no chuveiro.",
+   "quem": "iara",
+   "destaque": [
+    "seis",
+    "chuveiro"
+   ],
+   "fundo": "banheiro",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "centro",
+     "texto": "6:05",
+     "quando": "seis"
+    }
+   ],
+   "placar": {
+    "HORA": {
+     "texto": "6:05",
+     "cor": "roxo",
+     "quando": "cinco"
+    }
+   }
+  },
+  {
+   "fala": "O do Lobisomem parou às nove e meia: a hora do bolo escondido.",
+   "quem": "iara",
+   "destaque": [
+    "Lobisomem",
+    "bolo"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "centro",
+     "texto": "9:30",
+     "quando": "nove"
+    }
+   ]
+  },
+  {
+   "fala": "E o do Saci parou às quatro: a hora em que ele cochila em pé.",
+   "quem": "iara",
+   "destaque": [
+    "Saci",
+    "cochila"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "normal"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "centro",
+     "texto": "4:00",
+     "quando": "quatro"
+    },
+    {
+     "tipo": "musica",
+     "lugar": "alto_esquerda",
+     "texto": "ZZZ",
+     "quando": "cochila"
+    }
+   ]
+  },
+  {
+   "fala": "O preço: quem mexe no ponteiro faz o sino contar tudo em voz alta.",
+   "quem": "iara",
+   "destaque": [
+    "preço",
+    "sino"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "centro",
+     "quando": "preço"
+    }
+   ]
+  },
+  {
+   "fala": "Ontem o gerente do rádio mexeu no dele. O sino contou pra rua toda!",
+   "quem": "iara",
+   "destaque": [
+    "gerente",
+    "sino"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "texto": "DING DONG",
+     "lugar": "alto",
+     "quando": "sino"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1060,
+     1.4
+    ],
+    "para": [
+     540,
+     1010,
+     0.85
+    ],
+    "quando": "sino"
+   },
+   "tranco": {
+    "quando": "toda"
+   }
+  },
+  {
+   "fala": "Eu ainda durmo com a luz acesa, tá bom?!",
+   "quem": "gerente",
+   "destaque": [
+    "durmo",
+    "luz"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso"
+    }
+   ],
+   "tranco": {
+    "quando": "acesa"
+   }
+  },
+  {
+   "fala": "Só a Dona Lurdes nunca ouviu o sino contar o segredo dela.",
+   "quem": "iara",
+   "destaque": [
+    "Lurdes",
+    "nunca"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "normal"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Por quê? Ninguém sabe. Ela ri e muda de assunto.",
+   "quem": "iara",
+   "destaque": [
+    "Ninguém",
+    "assunto"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa"
+    }
+   ]
+  },
+  {
+   "fala": "O relógio da sala dela parou às oito e quinze, faz muito tempo.",
+   "quem": "iara",
+   "destaque": [
+    "relógio",
+    "oito"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "normal",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "centro",
+     "texto": "8:15",
+     "quando": "oito"
+    }
+   ]
+  },
+  {
+   "fala": "É só enfeite, filha. Esquece isso.",
+   "quem": "lurdes",
+   "destaque": [
+    "enfeite",
+    "Esquece"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite, eu jurei que o relógio suspirou.",
+   "quem": "iara",
+   "destaque": [
+    "jurei",
+    "suspirou"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Mas toda noite, a sala dela faz tique. Só um tique.",
+   "quem": "iara",
+   "destaque": [
+    "noite",
+    "tique"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "texto": "TIQUE",
+     "quando": "tique"
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "Ontem eu fingi que fui dormir e fiquei atrás da porta.",
+   "quem": "iara",
+   "destaque": [
+    "fingi",
+    "atrás"
+   ],
+   "fundo": "porta",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Às onze, o ponteiro do relógio dela mexeu. Sozinho.",
+   "quem": "iara",
+   "destaque": [
+    "onze",
+    "Sozinho"
+   ],
+   "fundo": "sala_noite",
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "centro",
+     "texto": "8:15",
+     "quando": "onze"
+    }
+   ],
+   "tranco": {
+    "quando": "Sozinho"
+   }
+  },
+  {
+   "fala": "Ele tremia, como se alguém segurasse pra ele não andar.",
+   "quem": "iara",
+   "destaque": [
+    "tremia",
+    "segurasse"
+   ],
+   "fundo": "sala_noite",
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "centro",
+     "texto": "8:15",
+     "quando": "tremia"
+    }
+   ]
+  },
+  {
+   "fala": "Parecia que ele queria andar, e ela não deixava.",
+   "quem": "iara",
+   "destaque": [
+    "andar",
+    "deixava"
+   ],
+   "fundo": "sala_noite",
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "centro",
+     "texto": "8:15",
+     "quando": "andar"
+    }
+   ]
+  },
+  {
+   "fala": "Aí a Dona Lurdes entrou de camisola, devagarinho.",
+   "quem": "iara",
+   "destaque": [
+    "Lurdes",
+    "camisola"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Ela abraçou o relógio e sussurrou: ainda não.",
+   "quem": "iara",
+   "destaque": [
+    "abraçou",
+    "ainda"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "centro",
+     "texto": "8:15",
+     "quando": "abraçou"
+    }
+   ]
+  },
+  {
+   "fala": "Uma lágrima caiu no vidro dele, bem devagar.",
+   "quem": "iara",
+   "destaque": [
+    "lágrima",
+    "vidro"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto_direita",
+     "quando": "lágrima"
+    }
+   ]
+  },
+  {
+   "fala": "Ainda não o quê, Dona Lurdes?",
+   "quem": "iara",
+   "destaque": [
+    "Ainda",
+    "quê"
+   ],
+   "fundo": "porta",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Nessa hora, o sino da igreja tocou sozinho. A rua toda acordou.",
+   "quem": "iara",
+   "destaque": [
+    "sino",
+    "acordou"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "texto": "DING DONG",
+     "lugar": "alto",
+     "quando": "sino"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1060,
+     1.4
+    ],
+    "para": [
+     540,
+     1010,
+     0.78
+    ],
+    "quando": "acordou"
+   },
+   "tranco": {
+    "quando": "sino"
+   }
+  },
+  {
+   "fala": "O sino tá tocando oito e quinze! Que hora é essa?!",
+   "quem": "lobisomem",
+   "destaque": [
+    "sino",
+    "quinze"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto"
+    }
+   ],
+   "tranco": {
+    "quando": "quinze!"
+   }
+  },
+  {
+   "fala": "Todo mundo foi pra janela esperar o segredo dela.",
+   "quem": "iara",
+   "destaque": [
+    "janela",
+    "segredo"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Mas, em vez de uma voz, a gente ouviu uma batida na porta da pensão.",
+   "quem": "iara",
+   "destaque": [
+    "voz",
+    "batida"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "texto": "TOC TOC",
+     "lugar": "alto_direita",
+     "quando": "batida"
+    }
+   ],
+   "tranco": {
+    "quando": "batida"
+   }
+  },
+  {
+   "fala": "Quem estava lá fora, às onze da noite?",
+   "quem": "iara",
+   "destaque": [
+    "lá",
+    "noite"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "centro",
+     "quando": "Quem"
+    }
+   ],
+   "placar": {
+    "SEGREDO": {
+     "texto": "?",
+     "cor": "vermelho",
+     "quando": "Quem"
+    }
+   }
+  },
+  {
+   "fala": "Parte dois, às seis da tarde.",
+   "quem": "iara",
+   "destaque": [
+    "Parte",
+    "tarde"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto_direita",
+     "quando": "dois"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,792 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Na minha cidade, toda conta atrasada ganha um rabo",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, toda conta atrasada ganha um rabo 🐾",
+  "descricao": "Na minha cidade, toda conta atrasada ganha um rabo que cresce a cada dia. Só a vó do Téo nunca teve nenhum. Qual é o segredo dela?\nValores ilustrativos, não é recomendação de investimento.\n#nominhacidade #dinheiro #educacaofinanceira #desenhoanimado #historiaanimada",
+  "tags": [
+   "na minha cidade",
+   "dinheiro",
+   "educação financeira",
+   "conta atrasada",
+   "padaria",
+   "desenho animado",
+   "história animada",
+   "organização"
+  ],
+  "tiktok": "Na minha cidade, toda conta atrasada ganha um rabo 🐾 Valores ilustrativos. #nominhacidade #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, toda conta atrasada ganha um rabo.",
+   "quem": "teo",
+   "destaque": [
+    "cidade",
+    "rabo"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"56\" stroke-linecap=\"round\"/><path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#e07a3a\" stroke-width=\"36\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      700,
+      0.9,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade,"
+   },
+   "tranco": {
+    "quando": "rabo"
+   }
+  },
+  {
+   "fala": "E o rabo cresce um palmo por dia, até você pagar.",
+   "quem": "teo",
+   "destaque": [
+    "cresce",
+    "pagar"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "explica",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"56\" stroke-linecap=\"round\"/><path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#e07a3a\" stroke-width=\"36\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      700,
+      0.9,
+      0
+     ],
+     "cresce": [
+      0.4,
+      1.3
+     ],
+     "quando": "cresce"
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.4
+    ],
+    "para": [
+     700,
+     1060,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "A Rosa atrasou a luz três dias: rabinho de coelho.",
+   "quem": "teo",
+   "destaque": [
+    "Rosa",
+    "coelho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "vergonha",
+     "lugar": [
+      -700,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"56\" stroke-linecap=\"round\"/><path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#f0e0d0\" stroke-width=\"36\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      -560,
+      0.5,
+      0
+     ],
+     "quando": "coelho"
+    }
+   ],
+   "camera": {
+    "de": [
+     -700,
+     1060,
+     1.4
+    ],
+    "para": [
+     -560,
+     1060,
+     1.2
+    ]
+   }
+  },
+  {
+   "fala": "O Beto atrasou a escola: rabo de cachorro, balançando!",
+   "quem": "teo",
+   "destaque": [
+    "Beto",
+    "cachorro"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "susto",
+     "lugar": [
+      -300,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"56\" stroke-linecap=\"round\"/><path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#c08040\" stroke-width=\"36\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      -140,
+      0.8,
+      0
+     ],
+     "quando": "cachorro"
+    }
+   ],
+   "camera": {
+    "de": [
+     -300,
+     1060,
+     1.4
+    ],
+    "para": [
+     -140,
+     1060,
+     1.2
+    ]
+   },
+   "tranco": {
+    "quando": "balançando!"
+   }
+  },
+  {
+   "fala": "O gerente atrasou tudo: o rabo derrubou o carteiro.",
+   "quem": "teo",
+   "destaque": [
+    "gerente",
+    "carteiro"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso",
+     "lugar": [
+      900,
+      0.58
+     ]
+    },
+    {
+     "quem": "menino",
+     "pose": "susto",
+     "lugar": [
+      1300,
+      0.5
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"56\" stroke-linecap=\"round\"/><path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#6a8a3a\" stroke-width=\"36\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      1100,
+      1.4,
+      0
+     ],
+     "quando": "derrubou"
+    }
+   ],
+   "camera": {
+    "de": [
+     900,
+     1060,
+     1.3
+    ],
+    "para": [
+     1250,
+     1010,
+     0.9
+    ],
+    "quando": "carteiro"
+   }
+  },
+  {
+   "fala": "O preço: o rabo arrasta moedas do seu bolso a cada passo.",
+   "quem": "teo",
+   "destaque": [
+    "preço",
+    "moedas"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste",
+     "lugar": [
+      300,
+      0.6
+     ],
+     "anda": 80
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"56\" stroke-linecap=\"round\"/><path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#e07a3a\" stroke-width=\"36\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      160,
+      0.8,
+      0
+     ]
+    },
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "quando": "moedas"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Tlim, tlim: a conta de cem reais virou cento e doze.",
+   "quem": "teo",
+   "destaque": [
+    "Tlim",
+    "doze"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_esquerda",
+     "quando": "Tlim"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 112",
+    "cor": "vermelho",
+    "quando": "doze"
+   }
+  },
+  {
+   "fala": "Só a minha vó nunca teve rabo. Nem rabinho.",
+   "quem": "teo",
+   "destaque": [
+    "vó",
+    "rabo"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1010,
+     0.9
+    ],
+    "para": [
+     300,
+     1060,
+     1.5
+    ]
+   }
+  },
+  {
+   "fala": "Mas, toda noite, eu escuto um ziip vindo do depósito.",
+   "quem": "teo",
+   "destaque": [
+    "noite",
+    "ziip"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "texto": "ZIIP",
+     "quando": "ziip"
+    }
+   ]
+  },
+  {
+   "fala": "Vó, é rato?",
+   "quem": "teo",
+   "destaque": [
+    "rato"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Rato não risca, Téo. Vai dormir.",
+   "quem": "cida",
+   "destaque": [
+    "risca",
+    "dormir"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Na sexta, atrasei o celular. Meu rabo nasceu.",
+   "quem": "teo",
+   "destaque": [
+    "sexta",
+    "nasceu"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"56\" stroke-linecap=\"round\"/><path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#e07a3a\" stroke-width=\"36\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      700,
+      0.6,
+      0
+     ],
+     "mudo": true,
+     "quando": "nasceu"
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "nasceu"
+   }
+  },
+  {
+   "fala": "Cortei com a tesoura. Ele cresceu o dobro.",
+   "quem": "teo",
+   "destaque": [
+    "Cortei",
+    "dobro"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "bravo",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"56\" stroke-linecap=\"round\"/><path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#e07a3a\" stroke-width=\"36\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      700,
+      1.1,
+      0
+     ],
+     "cresce": [
+      0.6,
+      1.2
+     ],
+     "quando": "dobro"
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.3
+    ],
+    "para": [
+     700,
+     1060,
+     1.3
+    ]
+   }
+  },
+  {
+   "fala": "Aí a vó me levou pela mão até o depósito.",
+   "quem": "teo",
+   "destaque": [
+    "vó",
+    "depósito"
+   ],
+   "fundo": "deposito",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": [
+      300,
+      0.6
+     ]
+    },
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": [
+      560,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.4
+    ],
+    "para": [
+     540,
+     1060,
+     1.2
+    ]
+   }
+  },
+  {
+   "fala": "Atrás das farinhas, a parede inteira era um calendário.",
+   "quem": "teo",
+   "destaque": [
+    "farinhas",
+    "calendário"
+   ],
+   "fundo": "deposito",
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "titulo": "CONTAS",
+     "texto": "TODAS",
+     "lugar": [
+      540,
+      1.6,
+      0
+     ],
+     "quando": "calendário"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": [
+     540,
+     1060,
+     1.5
+    ],
+    "quando": "calendário"
+   },
+   "pausa": 0.5,
+   "tranco": {
+    "quando": "calendário"
+   }
+  },
+  {
+   "fala": "Toda conta tem a data anotada aqui, e eu pago dois dias antes.",
+   "quem": "cida",
+   "destaque": [
+    "data",
+    "antes"
+   ],
+   "fundo": "deposito",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Conta paga antes do vencimento nunca criou rabo, filho.",
+   "quem": "cida",
+   "destaque": [
+    "vencimento",
+    "rabo"
+   ],
+   "fundo": "deposito",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "O segredo não era sorte. Era um calendário na parede.",
+   "quem": "teo",
+   "destaque": [
+    "segredo",
+    "calendário"
+   ],
+   "fundo": "deposito",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Paguei o celular, e o rabo murchou até virar cadarço.",
+   "quem": "teo",
+   "destaque": [
+    "Paguei",
+    "cadarço"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"56\" stroke-linecap=\"round\"/><path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#e07a3a\" stroke-width=\"36\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      700,
+      0.9,
+      0
+     ],
+     "cresce": [
+      1.2,
+      0.2
+     ],
+     "quando": "murchou"
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.3
+    ],
+    "para": [
+     700,
+     1060,
+     1.3
+    ]
+   }
+  },
+  {
+   "fala": "A rua inteira pregou um calendário na parede da praça.",
+   "quem": "teo",
+   "destaque": [
+    "rua",
+    "calendário"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": [
+      -300,
+      0.55
+     ]
+    },
+    {
+     "quem": "gerente",
+     "pose": "feliz",
+     "lugar": [
+      300,
+      0.55
+     ]
+    },
+    {
+     "quem": "menina",
+     "pose": "comemora",
+     "lugar": [
+      900,
+      0.5
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "titulo": "PAGAR",
+     "texto": "DIA 5",
+     "lugar": "alto_direita",
+     "quando": "calendário"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1060,
+     1.3
+    ],
+    "para": [
+     540,
+     1010,
+     0.75
+    ]
+   }
+  },
+  {
+   "fala": "Conta com data anotada não ganha rabo.",
+   "quem": "teo",
+   "destaque": [
+    "data",
+    "rabo"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E na sua cidade, qual conta já está com rabinho?",
+   "quem": "teo",
+   "destaque": [
+    "sua",
+    "rabinho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"56\" stroke-linecap=\"round\"/><path d=\"M-130 0 Q-70 -110 0 -30 Q70 50 130 -70\" fill=\"none\" stroke=\"#e07a3a\" stroke-width=\"36\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      700,
+      0.9,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade,"
+   }
+  }
+ ]
+}

@@ -410,7 +410,7 @@
      "em": "chefe",
      "lugar": [
       10,
-      -560,
+      -465,
       0.6
      ]
     },
@@ -466,7 +466,7 @@
      "em": "chefe",
      "lugar": [
       10,
-      -560,
+      -465,
       0.6
      ]
     }
@@ -498,6 +498,16 @@
      "tipo": "pato",
      "lugar": "alto_esquerda",
      "quando": "pato"
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-80 20 Q-60 -90 20 -110 Q70 -60 80 20 Z\" fill=\"#d83a2e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"26\" rx=\"95\" ry=\"26\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"10\"/><circle cx=\"24\" cy=\"-116\" r=\"26\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "em": "chefe",
+     "lugar": [
+      10,
+      -465,
+      0.6
+     ]
     }
    ]
   },
@@ -512,6 +522,18 @@
     {
      "quem": "chefe",
      "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-80 20 Q-60 -90 20 -110 Q70 -60 80 20 Z\" fill=\"#d83a2e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"26\" rx=\"95\" ry=\"26\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"10\"/><circle cx=\"24\" cy=\"-116\" r=\"26\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "em": "chefe",
+     "lugar": [
+      10,
+      -465,
+      0.6
+     ]
     }
    ]
   },
@@ -591,6 +613,16 @@
      "tipo": "presente",
      "lugar": "alto_direita",
      "quando": "voando"
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-80 20 Q-60 -90 20 -110 Q70 -60 80 20 Z\" fill=\"#d83a2e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"26\" rx=\"95\" ry=\"26\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"10\"/><circle cx=\"24\" cy=\"-116\" r=\"26\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "em": "chefe",
+     "lugar": [
+      10,
+      -465,
+      0.6
+     ]
     }
    ],
    "onda": {
@@ -622,6 +654,18 @@
      "pose": "normal",
      "lugar": "direita"
     }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-80 20 Q-60 -90 20 -110 Q70 -60 80 20 Z\" fill=\"#d83a2e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"26\" rx=\"95\" ry=\"26\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"10\"/><circle cx=\"24\" cy=\"-116\" r=\"26\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "em": "chefe",
+     "lugar": [
+      10,
+      -465,
+      0.6
+     ]
+    }
    ]
   },
   {
@@ -644,7 +688,19 @@
      "cor": "verde",
      "quando": "verdade"
     }
-   }
+   },
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-80 20 Q-60 -90 20 -110 Q70 -60 80 20 Z\" fill=\"#d83a2e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"26\" rx=\"95\" ry=\"26\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"10\"/><circle cx=\"24\" cy=\"-116\" r=\"26\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "em": "chefe",
+     "lugar": [
+      10,
+      -465,
+      0.6
+     ]
+    }
+   ]
   },
   {
    "fala": "Meu pintinho contou: tenho medo de barata, mas guardo a porta.",

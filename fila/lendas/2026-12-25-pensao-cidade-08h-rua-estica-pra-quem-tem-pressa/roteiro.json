@@ -1,0 +1,886 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, a rua estica pra quem tem pressa",
+ "musica": "calma",
+ "placar": [
+  [
+   "PRESSA",
+   "?",
+   "vermelho"
+  ],
+  [
+   "PASSO",
+   "?",
+   "verde"
+  ],
+  [
+   "RUA",
+   "?",
+   "azul"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Nessa cidade, a rua estica pra quem tem pressa 🐍",
+  "descricao": "Nessa cidade, quanto mais você corre, mais a rua estica. Só a Dona Lurdes sempre chega antes da hora. Qual é o truque dela?\nQuanto a rua esticou pra você hoje? Comenta aí!\n#nessacidade #lendasbrasileiras #folclorebrasileiro #desenhoanimado #historiaanimada",
+  "tags": [
+   "nessa cidade",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "cobra grande",
+   "saci",
+   "dona lurdes",
+   "desenho animado",
+   "história animada"
+  ],
+  "tiktok": "Nessa cidade, a rua estica pra quem tem pressa 🐍 Quanto ela esticou pra você? #nessacidade #folclorebrasileiro #desenhoanimado"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, a rua estica pra quem tem pressa.",
+   "quem": "saci",
+   "destaque": [
+    "rua",
+    "estica"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "alto_direita",
+     "quando": "pressa"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade,"
+   },
+   "placar": {
+    "PRESSA": {
+     "texto": "ESTICA",
+     "cor": "vermelho",
+     "quando": "estica"
+    }
+   }
+  },
+  {
+   "fala": "Quanto mais você corre, mais longe fica a esquina.",
+   "quem": "saci",
+   "destaque": [
+    "corre",
+    "longe"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      300,
+      0.6
+     ],
+     "anda": 110
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.4
+    ],
+    "para": [
+     900,
+     1060,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "O Lobisomem correu pro ponto, e o ponto foi embora.",
+   "quem": "saci",
+   "destaque": [
+    "Lobisomem",
+    "ponto"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": [
+      200,
+      0.58
+     ],
+     "anda": 160
+    }
+   ],
+   "camera": {
+    "de": [
+     200,
+     1060,
+     1.3
+    ],
+    "para": [
+     900,
+     1010,
+     1.0
+    ],
+    "quando": "embora"
+   }
+  },
+  {
+   "fala": "A Iara correu pra aula de canto e chegou na formatura.",
+   "quem": "saci",
+   "destaque": [
+    "Iara",
+    "formatura"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "nervoso",
+     "lugar": [
+      300,
+      0.58
+     ],
+     "anda": -160
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.3
+    ],
+    "para": [
+     -300,
+     1010,
+     1.0
+    ],
+    "quando": "formatura"
+   }
+  },
+  {
+   "fala": "O gerente do rádio deu três passos e já pediu um táxi.",
+   "quem": "saci",
+   "destaque": [
+    "gerente",
+    "táxi"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "alto_direita",
+     "quando": "táxi"
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "táxi"
+   }
+  },
+  {
+   "fala": "O preço: quem vive com pressa nunca chega.",
+   "quem": "saci",
+   "destaque": [
+    "preço",
+    "nunca"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu sei, porque entrego tudo correndo. E culpo o vento.",
+   "quem": "saci",
+   "destaque": [
+    "entrego",
+    "vento"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha"
+    }
+   ]
+  },
+  {
+   "fala": "Só a Dona Lurdes chega a todo lugar antes da hora.",
+   "quem": "saci",
+   "destaque": [
+    "Lurdes",
+    "antes"
+   ],
+   "fundo": "porta",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "normal",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E ela nunca corre. Nem um passinho.",
+   "quem": "saci",
+   "destaque": [
+    "nunca",
+    "passinho"
+   ],
+   "fundo": "porta",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Na véspera de Natal, eu estava atrasado com a entrega.",
+   "quem": "saci",
+   "destaque": [
+    "véspera",
+    "atrasado"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "caixa",
+     "lugar": "alto_direita",
+     "quando": "entrega"
+    }
+   ]
+  },
+  {
+   "fala": "Corri. A rua esticou, esticou, e a pensão virou um botão.",
+   "quem": "saci",
+   "destaque": [
+    "esticou",
+    "botão"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      200,
+      0.6
+     ],
+     "anda": 160
+    }
+   ],
+   "camera": {
+    "de": [
+     200,
+     1060,
+     1.3
+    ],
+    "para": [
+     1400,
+     1010,
+     0.8
+    ],
+    "quando": "esticou"
+   },
+   "tranco": {
+    "quando": "botão"
+   }
+  },
+  {
+   "fala": "Aí passou a Dona Lurdes, de chinelo, bem devagar.",
+   "quem": "saci",
+   "destaque": [
+    "Lurdes",
+    "devagar"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "confiante",
+     "lugar": [
+      300,
+      0.58
+     ],
+     "anda": 80
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.4
+    ],
+    "para": [
+     700,
+     1060,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "E a rua encolheu na frente dela, como um tapete.",
+   "quem": "saci",
+   "destaque": [
+    "encolheu",
+    "tapete"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.58
+     ],
+     "anda": 60
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1010,
+     0.9
+    ],
+    "para": [
+     540,
+     1060,
+     1.4
+    ]
+   },
+   "placar": {
+    "PASSO": {
+     "texto": "DEVAGAR",
+     "cor": "verde",
+     "quando": "encolheu"
+    }
+   }
+  },
+  {
+   "fala": "Eu tentei imitar. Andei de chinelo, bem devagarinho.",
+   "quem": "saci",
+   "destaque": [
+    "imitar",
+    "devagarinho"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "confiante",
+     "lugar": [
+      300,
+      0.6
+     ],
+     "anda": 60
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Mas a rua só esticou mais. Ela sabia que eu estava fingindo.",
+   "quem": "saci",
+   "destaque": [
+    "esticou",
+    "fingindo"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "afasta",
+   "tranco": {
+    "quando": "fingindo"
+   }
+  },
+  {
+   "fala": "Dona Lurdes, qual é o truque?",
+   "quem": "saci",
+   "destaque": [
+    "truque"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "aponta",
+     "lugar": "direita"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "normal",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Não tem truque, menino. Vem comigo.",
+   "quem": "lurdes",
+   "destaque": [
+    "truque",
+    "comigo"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "explica",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Ela me levou ao meio da rua, e se abaixou.",
+   "quem": "saci",
+   "destaque": [
+    "meio",
+    "abaixou"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "normal",
+     "lugar": [
+      540,
+      0.58
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": [
+      760,
+      0.55
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "pausa": 0.4
+  },
+  {
+   "fala": "E fez carinho no chão. O chão respirou.",
+   "quem": "saci",
+   "destaque": [
+    "carinho",
+    "respirou"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": [
+      420,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      540,
+      0.45
+     ],
+     "cor": "#3f9a5a",
+     "sombra": "#2d7a43",
+     "humor": "dorme",
+     "mudo": true,
+     "quando": "respirou"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1050,
+     1.5
+    ],
+    "para": [
+     540,
+     1040,
+     1.8
+    ]
+   },
+   "tranco": {
+    "quando": "respirou"
+   }
+  },
+  {
+   "fala": "A rua era uma Cobra-Grande dormindo, e a gente andava nas costas dela!",
+   "quem": "saci",
+   "destaque": [
+    "rua",
+    "Cobra-Grande"
+   ],
+   "fundo": "cidade_noite",
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      540,
+      1.3
+     ],
+     "cor": "#3f9a5a",
+     "sombra": "#2d7a43",
+     "humor": "dorme",
+     "cresce": [
+      0.5,
+      1.9
+     ],
+     "quando": "Cobra-Grande"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1130,
+     1.9
+    ],
+    "para": [
+     540,
+     960,
+     0.8
+    ],
+    "quando": "costas"
+   },
+   "grande": {
+    "texto": "COBRA-GRANDE",
+    "cor": "verde",
+    "quando": "Cobra-Grande"
+   },
+   "placar": {
+    "RUA": {
+     "texto": "VIVA",
+     "cor": "azul",
+     "quando": "rua"
+    }
+   },
+   "tranco": {
+    "quando": "Cobra-Grande"
+   }
+  },
+  {
+   "fala": "Pressa dá cócega nela. Ela se estica toda de tanto rir.",
+   "quem": "lurdes",
+   "destaque": [
+    "cócega",
+    "rir"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "explica",
+     "lugar": [
+      300,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      800,
+      0.8
+     ],
+     "cor": "#3f9a5a",
+     "sombra": "#2d7a43",
+     "humor": "bravo",
+     "quando": "cócega"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Passo calmo dá carinho. Aí ela se encolhe, de preguiça.",
+   "quem": "lurdes",
+   "destaque": [
+    "calmo",
+    "carinho"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": [
+      300,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      800,
+      0.8
+     ],
+     "cor": "#3f9a5a",
+     "sombra": "#2d7a43",
+     "humor": "dorme",
+     "quando": "carinho"
+    }
+   ],
+   "placar": {
+    "PASSO": {
+     "texto": "CALMO",
+     "cor": "verde",
+     "quando": "calmo"
+    }
+   }
+  },
+  {
+   "fala": "Boa noite, Cobra, eu disse, bem baixinho.",
+   "quem": "saci",
+   "destaque": [
+    "Boa",
+    "baixinho"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      800,
+      0.7
+     ],
+     "cor": "#3f9a5a",
+     "sombra": "#2d7a43",
+     "humor": "dorme",
+     "quando": "Boa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E a rua inteira bocejou, e a pensão apareceu ali na frente.",
+   "quem": "saci",
+   "destaque": [
+    "bocejou",
+    "pensão"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": [
+      300,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.3
+    ],
+    "para": [
+     540,
+     1010,
+     0.8
+    ],
+    "quando": "pensão"
+   }
+  },
+  {
+   "fala": "No outro dia, a cidade toda andava devagar, dando bom dia pro chão.",
+   "quem": "saci",
+   "destaque": [
+    "cidade",
+    "bom"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": [
+      160,
+      0.5
+     ]
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": [
+      920,
+      0.52
+     ]
+    },
+    {
+     "quem": "gerente",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1060,
+     1.3
+    ],
+    "para": [
+     540,
+     1010,
+     0.78
+    ]
+   }
+  },
+  {
+   "fala": "Quem passa devagar chega mais perto.",
+   "quem": "saci",
+   "destaque": [
+    "devagar",
+    "perto"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu ainda entrego rápido. Mas agora a culpa é minha, não do vento.",
+   "quem": "saci",
+   "destaque": [
+    "culpa",
+    "vento"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha"
+    }
+   ]
+  },
+  {
+   "fala": "E na sua cidade, quanto a rua esticou hoje?",
+   "quem": "saci",
+   "destaque": [
+    "sua",
+    "esticou"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "alto_direita",
+     "quando": "esticou"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "cidade,"
+   }
+  }
+ ]
+}
