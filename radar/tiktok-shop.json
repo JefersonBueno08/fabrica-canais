@@ -3,6 +3,20 @@
  "medido": "2026-12-24T00:45:14.449Z",
  "videos": [
   {
+   "quando": "2026-12-25 11:00",
+   "titulo": "Um ano deixando a porta bater com o vento",
+   "produto": "Trava magnética de porta",
+   "produto_id": "1737340598395700617",
+   "preco": "R$ 13,99",
+   "link_produto": "https://shop.tiktok.com/br/pdp/1737340598395700617",
+   "link_video": "",
+   "status": "agendado",
+   "legenda": "Um ano deixando a porta bater com o vento 🚪💨 Na sua casa ela para no chinelo ou bate até hoje? História inventada, produto de verdade no carrinho laranja. #achadinhos #casa #tiktokshop",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "quando": "2026-12-24 11:00",
    "titulo": "Um ano ignorando a frestinha no pé do vaso",
    "produto": "Fita de vedação 5 m",
@@ -190,7 +204,7 @@
    "id": "1737340598395700617",
    "preco": "R$ 13,99",
    "link": "https://shop.tiktok.com/br/pdp/1737340598395700617",
-   "uso": "na fila"
+   "uso": "1 vídeo agendado para 25/12"
   },
   {
    "nome": "Carregador de carro 4 em 1",
