@@ -1,0 +1,26 @@
+{
+ "tiktok_corte1": {
+  "status": "AGENDADO",
+  "via": "buffer",
+  "post_id": "6b2ceffef4651c6202ed99f4",
+  "quando": "2026-12-27T15:00:00.000Z"
+ },
+ "tiktok_corte2": {
+  "status": "AGENDADO",
+  "via": "buffer",
+  "post_id": "6b2cf000cf4001168b6d3eca",
+  "quando": "2026-12-28T15:00:00.000Z"
+ },
+ "tiktok_corte3": {
+  "status": "AGENDADO",
+  "via": "buffer",
+  "post_id": "6b2cf002a67e7d5caa85bcb9",
+  "quando": "2026-12-29T15:00:00.000Z"
+ },
+ "tiktok_corte4": {
+  "status": "AGENDADO",
+  "via": "buffer",
+  "post_id": "6b2cf003f3f624c49fd3df27",
+  "quando": "2026-12-30T15:00:00.000Z"
+ }
+}
