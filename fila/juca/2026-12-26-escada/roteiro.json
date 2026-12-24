@@ -1,0 +1,9416 @@
+{
+ "serie": "juca",
+ "formatos": [
+  "16x9"
+ ],
+ "titulo": "E se você carregasse uma escada de 9 metros por 7 anos?",
+ "vinheta": [
+  "E SE VOCÊ CARREGASSE",
+  "UMA ESCADA DE 9 METROS",
+  "POR 7 ANOS?"
+ ],
+ "cortes": [
+  {
+   "cap": 1,
+   "titulo": "A rua virou rio e só uma escada pode salvar o Caio"
+  },
+  {
+   "cap": 3,
+   "titulo": "Ele carregou uma escada de 9 metros até no ônibus 😂"
+  },
+  {
+   "cap": 4,
+   "titulo": "A Vó guarda uma bacia que ninguém pode usar"
+  },
+  {
+   "cap": 6,
+   "titulo": "Sete anos de escada e ninguém dança como ele"
+  }
+ ],
+ "idade": 16,
+ "capa": {
+  "texto": "TODA|NOITE",
+  "cara": "susto",
+  "coisa": {
+   "tipo": "escada_grande",
+   "tam": 0.62,
+   "gira": 10
+  }
+ },
+ "textos": {
+  "youtube_titulo": "E se você carregasse uma escada de 9 metros por 7 anos?",
+  "descricao": "A Vó Dalva entregou uma escada de nove metros para você aos nove anos, com uma regra estranha: toda noite, subir até o último degrau e olhar uma pedra no rio. Ninguém na rua entende por quê, nem você.\n\nHistória inventada, com personagens inventados. Não suba em escadas altas sem um adulto, e em enchente ligue para os bombeiros no 193.\n\nE você? Se soubesse da bacia, você teria largado a escada no dia do concurso? Conta nos comentários.",
+  "tags": [
+   "e se",
+   "história animada",
+   "desenho animado",
+   "vai que juca",
+   "animação brasileira",
+   "história em segunda pessoa",
+   "vó dalva",
+   "escada"
+  ]
+ },
+ "desenhos": {
+  "escada_grande": {
+   "mao": 0.2,
+   "formas": [
+    [
+     "e",
+     0,
+     0,
+     170,
+     26,
+     "#3a2a40",
+     0
+    ],
+    [
+     "p",
+     "M-66 -70H66V-50H-66ZM-66 -162H66V-142H-66ZM-66 -254H66V-234H-66ZM-66 -346H66V-326H-66ZM-66 -438H66V-418H-66ZM-66 -530H66V-510H-66ZM-66 -622H66V-602H-66ZM-66 -714H66V-694H-66ZM-66 -806H66V-786H-66ZM-66 -898H66V-878H-66ZM-66 -990H66V-970H-66ZM-66 -1082H66V-1062H-66ZM-66 -1174H66V-1154H-66ZM-66 -1266H66V-1246H-66ZM-66 -1358H66V-1338H-66Z",
+     "#aab6c8",
+     8
+    ],
+    [
+     "r",
+     -104,
+     -1420,
+     40,
+     1420,
+     "#c9d2e0",
+     10,
+     11
+    ],
+    [
+     "r",
+     64,
+     -1420,
+     40,
+     1420,
+     "#c9d2e0",
+     10,
+     11
+    ],
+    [
+     "l",
+     "M-92 -1380V-80",
+     "#ffffff",
+     8
+    ],
+    [
+     "r",
+     -112,
+     -40,
+     56,
+     40,
+     "#ff5d4f",
+     8,
+     9
+    ],
+    [
+     "r",
+     56,
+     -40,
+     56,
+     40,
+     "#ff5d4f",
+     8,
+     9
+    ]
+   ]
+  },
+  "escada_ombro": {
+   "mao": 0.3,
+   "centro": true,
+   "formas": [
+    [
+     "p",
+     "M-879 -30H-861V30H-879ZM-819 -30H-801V30H-819ZM-759 -30H-741V30H-759ZM-699 -30H-681V30H-699ZM-639 -30H-621V30H-639ZM-579 -30H-561V30H-579ZM-519 -30H-501V30H-519ZM-459 -30H-441V30H-459ZM-399 -30H-381V30H-399ZM-339 -30H-321V30H-339ZM-279 -30H-261V30H-279ZM-219 -30H-201V30H-219ZM-159 -30H-141V30H-159ZM-99 -30H-81V30H-99ZM-39 -30H-21V30H-39ZM21 -30H39V30H21ZM81 -30H99V30H81ZM141 -30H159V30H141ZM201 -30H219V30H201ZM261 -30H279V30H261ZM321 -30H339V30H321ZM381 -30H399V30H381ZM441 -30H459V30H441ZM501 -30H519V30H501ZM561 -30H579V30H561ZM621 -30H639V30H621ZM681 -30H699V30H681ZM741 -30H759V30H741ZM801 -30H819V30H801ZM861 -30H879V30H861Z",
+     "#aab6c8",
+     7
+    ],
+    [
+     "r",
+     -910,
+     -52,
+     1820,
+     24,
+     "#c9d2e0",
+     10,
+     10
+    ],
+    [
+     "r",
+     -910,
+     28,
+     1820,
+     24,
+     "#c9d2e0",
+     10,
+     10
+    ],
+    [
+     "l",
+     "M-880 -46H880",
+     "#ffffff",
+     6
+    ],
+    [
+     "r",
+     -935,
+     -58,
+     40,
+     116,
+     "#ff5d4f",
+     8,
+     9
+    ],
+    [
+     "r",
+     895,
+     -58,
+     40,
+     116,
+     "#ff5d4f",
+     8,
+     9
+    ]
+   ]
+  },
+  "escada_quebrada": {
+   "mao": 0.3,
+   "centro": true,
+   "formas": [
+    [
+     "p",
+     "M-879 -30H-861V30H-879ZM-819 -30H-801V30H-819ZM-759 -30H-741V30H-759ZM-699 -30H-681V30H-699ZM-639 -30H-621V30H-639ZM-579 -30H-561V30H-579ZM-519 -30H-501V30H-519ZM-459 -30H-441V30H-459ZM-399 -30H-381V30H-399ZM-339 -30H-321V30H-339ZM-279 -30H-261V30H-279ZM-219 -30H-201V30H-219ZM-159 -30H-141V30H-159ZM-99 -30H-81V30H-99Z",
+     "#aab6c8",
+     7
+    ],
+    [
+     "r",
+     -910,
+     -52,
+     860,
+     24,
+     "#c9d2e0",
+     10,
+     10
+    ],
+    [
+     "r",
+     -910,
+     28,
+     860,
+     24,
+     "#c9d2e0",
+     10,
+     10
+    ],
+    [
+     "p",
+     "M60 -52L900 60L896 84L56 -28ZM60 28L900 140L896 164L56 52Z",
+     "#c9d2e0",
+     10
+    ],
+    [
+     "l",
+     "M-50 -60L-20 -20L-60 10L-25 50",
+     "#ffc21a",
+     10
+    ],
+    [
+     "l",
+     "M55 -50L25 -10L60 20L30 60",
+     "#ffc21a",
+     10
+    ],
+    [
+     "r",
+     -935,
+     -58,
+     40,
+     116,
+     "#ff5d4f",
+     8,
+     9
+    ]
+   ]
+  },
+  "agua": {
+   "mao": 0.1,
+   "formas": [
+    [
+     "p",
+     "M-2200 0V-230Q-2145 -285 -2090 -230T-1980 -230Q-1925 -285 -1870 -230T-1760 -230Q-1705 -285 -1650 -230T-1540 -230Q-1485 -285 -1430 -230T-1320 -230Q-1265 -285 -1210 -230T-1100 -230Q-1045 -285 -990 -230T-880 -230Q-825 -285 -770 -230T-660 -230Q-605 -285 -550 -230T-440 -230Q-385 -285 -330 -230T-220 -230Q-165 -285 -110 -230T0 -230Q55 -285 110 -230T220 -230Q275 -285 330 -230T440 -230Q495 -285 550 -230T660 -230Q715 -285 770 -230T880 -230Q935 -285 990 -230T1100 -230Q1155 -285 1210 -230T1320 -230Q1375 -285 1430 -230T1540 -230Q1595 -285 1650 -230T1760 -230Q1815 -285 1870 -230T1980 -230Q2035 -285 2090 -230T2200 -230V0Z",
+     "#8a6a45",
+     12
+    ],
+    [
+     "l",
+     "M-2150 -180Q-2075 -215 -2000 -180T-1850 -180Q-1775 -215 -1700 -180T-1550 -180Q-1475 -215 -1400 -180T-1250 -180Q-1175 -215 -1100 -180T-950 -180Q-875 -215 -800 -180T-650 -180Q-575 -215 -500 -180T-350 -180Q-275 -215 -200 -180T-50 -180Q25 -215 100 -180T250 -180Q325 -215 400 -180T550 -180Q625 -215 700 -180T850 -180Q925 -215 1000 -180T1150 -180Q1225 -215 1300 -180T1450 -180Q1525 -215 1600 -180T1750 -180Q1825 -215 1900 -180T2050 -180Q2125 -215 2200 -180T2350 -180",
+     "#b89463",
+     12
+    ],
+    [
+     "l",
+     "M-1700 -120H-1500M-600 -90H-380M500 -130H700M1400 -100H1640",
+     "#c9a878",
+     10
+    ],
+    [
+     "l",
+     "M-1900 -60H-1800M-200 -50H-60M1000 -40H1160",
+     "#6b5034",
+     10
+    ]
+   ]
+  },
+  "telhado": {
+   "mao": 0.1,
+   "formas": [
+    [
+     "e",
+     0,
+     0,
+     420,
+     30,
+     "#3a2a40",
+     0
+    ],
+    [
+     "r",
+     -380,
+     -420,
+     760,
+     420,
+     "#ef5d60",
+     6,
+     12
+    ],
+    [
+     "r",
+     -250,
+     -330,
+     150,
+     130,
+     "#4a3d66",
+     6,
+     9
+    ],
+    [
+     "r",
+     90,
+     -330,
+     150,
+     130,
+     "#4a3d66",
+     6,
+     9
+    ],
+    [
+     "r",
+     -420,
+     -450,
+     840,
+     56,
+     "#8a4fb0",
+     8,
+     12
+    ],
+    [
+     "l",
+     "M-400 -440H380",
+     "#c59ae0",
+     8
+    ]
+   ]
+  },
+  "bacia": {
+   "mao": 0.45,
+   "formas": [
+    [
+     "e",
+     0,
+     0,
+     200,
+     22,
+     "#3a2a40",
+     0
+    ],
+    [
+     "p",
+     "M-170 -150H170L130 0H-130Z",
+     "#c9d2e0",
+     11
+    ],
+    [
+     "r",
+     -195,
+     -175,
+     390,
+     36,
+     "#aab6c8",
+     16,
+     11
+    ],
+    [
+     "l",
+     "M50 -125L80 -80L55 -45",
+     "#7c8aa8",
+     9
+    ],
+    [
+     "l",
+     "M-120 -110H-50",
+     "#ffffff",
+     10
+    ]
+   ]
+  }
+ },
+ "capitulos": [
+  {
+   "nome": "A rua virou rio",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Você tem uma escada de nove metros nas costas. E a sua rua virou um rio.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "noite": true,
+       "camera": "media",
+       "move": "entra",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "direita",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 575,
+         "tam": 0.62
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.3,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "9 METROS",
+        "onde": "cima",
+        "cor": "#ffc21a",
+        "atraso": 0.4
+       },
+       "sons": [
+        [
+         "grave",
+         0
+        ],
+        [
+         "vento",
+         0.4
+        ]
+       ]
+      },
+      {
+       "na": "rua",
+       "fundo": "rua",
+       "noite": true,
+       "camera": "aberta",
+       "treme": true,
+       "efeitos": [
+        "chuva",
+        "perigo"
+       ],
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 620,
+         "cara": "susto",
+         "faz": "corre",
+         "ate": 200
+        },
+        {
+         "quem": "senhora",
+         "x": 1300,
+         "cara": "susto",
+         "faz": "corre",
+         "ate": 1750
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.9,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "gritos",
+         0
+        ],
+        [
+         "corrida",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A água já passou da janela das casas. E continua subindo. Um palmo a cada dez minutos.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "noite": true,
+       "camera": "perto",
+       "em": "agua",
+       "move": "direita",
+       "efeitos": [
+        "chuva"
+       ],
+       "coisas": [
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 2.4,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "SOBE!",
+        "onde": "direita",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "subindo",
+       "fundo": "raios:azul",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "relogio",
+         "x": 960,
+         "y": 520,
+         "tam": 1.2,
+         "faz": "treme"
+        }
+       ],
+       "selo": {
+        "texto": "10 MIN",
+        "onde": "baixo",
+        "cor": "#ffc21a",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Do outro lado da correnteza, num telhado, está o Caio. Ele não sabe nadar.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "aberta",
+       "em": "caio",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1600,
+         "y": 640,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 1600,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "balao": {
+        "texto": "Juca!",
+        "em": "caio"
+       },
+       "sons": [
+        [
+         "gritos",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "nadar",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "rosto",
+       "em": "caio",
+       "move": "mergulho",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1600,
+         "y": 640,
+         "cara": "choro",
+         "olha": "baixo",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 1600,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Entre o seu telhado e o dele, tem oito metros de água marrom.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "aberta",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 300,
+         "y": 640,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "segura"
+        },
+        {
+         "quem": "caio",
+         "x": 1640,
+         "y": 640,
+         "cara": "susto",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 300,
+         "y": 1080
+        },
+        {
+         "tipo": "telhado",
+         "x": 1640,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "8 METROS",
+        "onde": "cima",
+        "cor": "#ff5d4f",
+        "atraso": 0.6
+       },
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A sua escada tem nove. Sobra meio metro de cada lado. Se ela escorregar, vai embora com o rio.",
+     "cenas": [
+      {
+       "fundo": "raios:laranja",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 540,
+         "tam": 0.95,
+         "faz": "surge"
+        }
+       ],
+       "selo": {
+        "texto": "9 > 8",
+        "onde": "cima",
+        "cor": "#ffc21a"
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Sobra",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "aberta",
+       "em": "juca",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 560,
+         "y": 640,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "empurra"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 560,
+         "y": 1080
+        },
+        {
+         "tipo": "escada_ombro",
+         "x": 1300,
+         "y": 650,
+         "tam": 0.56,
+         "faz": "treme"
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "raspa",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "escorregar",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "em": "escada_ombro",
+       "treme": true,
+       "efeitos": [
+        "chuva",
+        "perigo"
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 1660,
+         "y": 1080
+        },
+        {
+         "tipo": "escada_ombro",
+         "x": 900,
+         "y": 660,
+         "tam": 0.56,
+         "faz": "balanca"
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "ranger",
+         0
+        ],
+        [
+         "grave",
+         0.6
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E a Vó Dalva sabia que esta noite ia chegar. Desde que você tinha dois anos.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "preocupado",
+         "olha": "frente",
+         "faz": "senta",
+         "mao": "panela"
+        }
+       ],
+       "sons": [
+        [
+         "piano",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "Desde",
+       "fundo": "vazio",
+       "camera": "perto",
+       "efeitos": [
+        "lembranca"
+       ],
+       "coisas": [
+        {
+         "tipo": "bacia",
+         "x": 960,
+         "y": 760,
+         "tam": 1.3,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "2 ANOS",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.5
+       },
+       "sons": [
+        [
+         "silencio",
+         0
+        ],
+        [
+         "grave",
+         0.4
+        ]
+       ]
+      }
+     ],
+     "pausa": 0.5
+    },
+    {
+     "quem": null,
+     "mudo": 1.3,
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "rosto",
+       "move": "mergulho",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "y": 640,
+         "cara": "decidido",
+         "olha": "frente",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 960,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "boom",
+         0.3
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Sete anos antes",
+   "musica": "alegre",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Sete anos antes, você tem nove anos. E não para quieto em lugar nenhum.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "faixa": "7 ANOS ANTES",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 800,
+         "cara": "gargalha",
+         "faz": "pula",
+         "olha": "direita"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1200,
+         "gordura": 0.3
+        }
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "quieto",
+       "fundo": "cozinha",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 960,
+         "cara": "feliz",
+         "faz": "salta",
+         "alto": 400,
+         "olha": "cima",
+         "pose": "alto"
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Sobe no muro. Sobe na geladeira. Uma vez, sobe no ônibus errado e vai parar na praia.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 960,
+         "y": 640,
+         "cara": "orgulhoso",
+         "pose": "alto",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "caixa",
+         "x": 960,
+         "tam": 1.4
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "geladeira",
+       "fundo": "cozinha",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 560,
+         "y": 520,
+         "cara": "gargalha",
+         "pose": "cintura"
+        },
+        {
+         "quem": "vo",
+         "x": 1200,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "pose": "aponta"
+        }
+       ],
+       "sons": [
+        [
+         "erro",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "ônibus",
+       "fundo": "rua",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1300,
+         "faz": "vai",
+         "ate": [
+          1900
+         ]
+        }
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 500,
+         "cara": "feliz",
+         "olha": "direita",
+         "faz": "corre",
+         "ate": 900
+        }
+       ],
+       "sons": [
+        [
+         "motor",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "praia",
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "frente",
+         "pose": "solto"
+        }
+       ],
+       "selo": {
+        "texto": "OPA",
+        "onde": "direita",
+        "cor": "#2fb6ff"
+       },
+       "sons": [
+        [
+         "vento",
+         0
+        ],
+        [
+         "pop",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Num domingo, a Vó Dalva chega da rua arrastando uma escada de alumínio. Nove metros.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1500,
+         "cara": "esforco",
+         "faz": "anda",
+         "ate": 1050,
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 1900,
+         "y": 700,
+         "tam": 0.6,
+         "faz": "vai",
+         "ate": [
+          1450,
+          700
+         ]
+        }
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ],
+        [
+         "passo",
+         0.5
+        ]
+       ]
+      },
+      {
+       "na": "Nove",
+       "fundo": "sala",
+       "camera": "media",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "cima",
+         "pose": "susto"
+        }
+       ],
+       "selo": {
+        "texto": "9 METROS",
+        "onde": "cima",
+        "cor": "#ffc21a",
+        "atraso": 0.2
+       },
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela não cabe na casa. A Vó entra com ela pela janela da sala e tira pela da cozinha.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 500,
+         "cara": "susto",
+         "olha": "direita"
+        },
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "esforco",
+         "pose": "empurra",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 1700,
+         "y": 560,
+         "tam": 0.7,
+         "faz": "vai",
+         "ate": [
+          900,
+          560
+         ]
+        }
+       ],
+       "sons": [
+        [
+         "vidro",
+         0.3
+        ],
+        [
+         "raspa",
+         0.6
+        ]
+       ]
+      },
+      {
+       "na": "cozinha",
+       "fundo": "cozinha",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 700,
+         "cara": "calmo",
+         "olha": "direita",
+         "pose": "segura"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1300,
+         "gordura": 0.3
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 1300,
+         "y": 520,
+         "tam": 0.7,
+         "faz": "vai",
+         "ate": [
+          400,
+          520
+         ]
+        }
+       ],
+       "sons": [
+        [
+         "latido",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Ombro.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1150,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 620,
+         "cara": "surpreso",
+         "olha": "direita"
+        }
+       ]
+      }
+     ],
+     "pausa": 0.35
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela apoia a escada no seu ombro. Você quase senta no chão.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 800,
+         "cara": "esforco",
+         "faz": "treme",
+         "pose": "segura"
+        },
+        {
+         "quem": "vo",
+         "x": 1200,
+         "cara": "calmo",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 800,
+         "y": 700,
+         "tam": 0.45
+        }
+       ],
+       "sons": [
+        [
+         "grave",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "quase",
+       "fundo": "sala",
+       "camera": "perto",
+       "treme": true,
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 800,
+         "cara": "esforco",
+         "faz": "chao"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 800,
+         "y": 760,
+         "tam": 0.45
+        }
+       ],
+       "selo": {
+        "texto": "UFF",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "queda",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "jucap",
+     "texto": "É pra pintar a casa?",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 700,
+         "cara": "preocupado",
+         "olha": "direita"
+        },
+        {
+         "quem": "vo",
+         "x": 1150,
+         "cara": "calmo",
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ],
+     "pausa": 0.3
+    },
+    {
+     "quem": "vo",
+     "texto": "É pra você. Aonde você for, ela vai.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1150,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "pose": "cintura"
+        },
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 700,
+         "cara": "susto",
+         "olha": "direita"
+        }
+       ]
+      },
+      {
+       "na": "Aonde",
+       "fundo": "raios:amarelo",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 960,
+         "cara": "susto",
+         "olha": "frente",
+         "faz": "treme"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 700,
+         "tam": 0.45
+        }
+       ],
+       "sons": [
+        [
+         "erro",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "jucap",
+     "texto": "E pra que serve?",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 700,
+         "cara": "desconfiado",
+         "olha": "direita"
+        },
+        {
+         "quem": "vo",
+         "x": 1150,
+         "cara": "calmo",
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Toda noite, às dez, você sobe até o último degrau. E olha a pedra do rio.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1150,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 700,
+         "olha": "direita"
+        }
+       ]
+      },
+      {
+       "na": "olha",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "media",
+       "em": "juca",
+       "efeitos": [
+        "lembranca"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 960,
+         "y": 700,
+         "cara": "surpreso",
+         "olha": "frente",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 960,
+         "tam": 1,
+         "y": 1700
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "jucap",
+     "texto": "Que pedra?",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 700,
+         "cara": "surpreso",
+         "olha": "direita",
+         "pose": "susto"
+        },
+        {
+         "quem": "vo",
+         "x": 1150,
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ],
+     "pausa": 0.25
+    },
+    {
+     "quem": "vo",
+     "texto": "A grande. Se a pedra sumir, você bate a panela. Bem forte.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1150,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "pose": "oferece",
+         "mao": "panela"
+        },
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 700,
+         "olha": "direita"
+        }
+       ]
+      },
+      {
+       "na": "panela",
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 800,
+         "cara": "surpreso",
+         "olha": "frente",
+         "mao": "panela"
+        }
+       ],
+       "selo": {
+        "texto": "BLÉM!",
+        "onde": "direita",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "batida",
+         0.1
+        ],
+        [
+         "batida",
+         0.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela entrega uma panela velha e vai fazer café.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 700,
+         "cara": "cansado",
+         "olha": "frente",
+         "mao": "panela"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1050,
+         "gordura": 0.3
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 700,
+         "y": 700,
+         "tam": 0.45
+        }
+       ],
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "café",
+       "fundo": "cozinha",
+       "camera": "media",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "feliz",
+         "pose": "cafe",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "xicara",
+         "x": 1350,
+         "y": 560
+        }
+       ],
+       "sons": [
+        [
+         "gole",
+         0.5
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Trinta degraus",
+   "musica": "animada",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Uma escada de nove metros tem trinta degraus. Você conta todos. Toda noite.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 820,
+         "y": 760,
+         "cara": "esforco",
+         "pose": "segura",
+         "olha": "cima"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 820,
+         "tam": 1,
+         "y": 1600
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "conta",
+       "fundo": "raios:roxo",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 960,
+         "y": 540,
+         "tam": 1.2,
+         "valor": 30,
+         "texto": "DEGRAUS"
+        }
+       ],
+       "selo": {
+        "texto": "30",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No primeiro mês, você sobe tremendo. No segundo, sobe comendo pão. No terceiro, sobe de olho fechado.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 960,
+         "y": 760,
+         "cara": "nervoso",
+         "faz": "treme",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 960,
+         "tam": 1,
+         "y": 1700
+        }
+       ],
+       "sons": [
+        [
+         "ranger",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "segundo",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 960,
+         "y": 760,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "cafe"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 960,
+         "tam": 1,
+         "y": 1700
+        }
+       ],
+       "sons": [
+        [
+         "gole",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "terceiro",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 960,
+         "y": 760,
+         "cara": "calmo",
+         "olha": "cima",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 960,
+         "tam": 1,
+         "y": 1700
+        }
+       ],
+       "selo": {
+        "texto": "OLHO FECHADO",
+        "onde": "baixo",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Lá de cima, depois dos telhados, você vê o rio. E uma pedra enorme, com uma mancha branca.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "noite": true,
+       "camera": "aberta",
+       "move": "direita",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 500,
+         "y": 600,
+         "cara": "surpreso",
+         "olha": "direita",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 500,
+         "tam": 1,
+         "y": 1500
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "pedra",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "media",
+       "em": "pedra",
+       "coisas": [
+        {
+         "tipo": "pedra",
+         "x": 960,
+         "y": 1010,
+         "tam": 1.3
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1160,
+         "tam": 1.2,
+         "faz": "flutua"
+        }
+       ],
+       "move": "entra",
+       "selo": {
+        "texto": "DE MEIA",
+        "onde": "cima",
+        "cor": "#fffaf0",
+        "atraso": 0.5
+       },
+       "sons": [
+        [
+         "brilho",
+         0.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A Vó pergunta todo dia a mesma coisa.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "media",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 700,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 1250,
+         "cara": "calmo",
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "A pedra está de meia?",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "rosto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 700,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 1250,
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "jucap",
+     "texto": "Está, Vó. Meia branca. Igual ontem.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "perto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 1250,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "aponta"
+        },
+        {
+         "quem": "vo",
+         "x": 700,
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ]
+      },
+      {
+       "na": "Igual",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "em": "pedra",
+       "coisas": [
+        {
+         "tipo": "pedra",
+         "x": 960,
+         "y": 1010,
+         "tam": 1.3
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1160,
+         "tam": 1.2,
+         "faz": "flutua"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Problema um: a escada não vira esquina. Na primeira semana, você derruba onze varais e uma antena.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 700,
+         "cara": "esforco",
+         "faz": "anda",
+         "ate": 1000,
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 700,
+         "y": 700,
+         "tam": 0.45,
+         "faz": "vai",
+         "ate": [
+          1000,
+          700
+         ]
+        }
+       ],
+       "selo": {
+        "texto": "PROBLEMA 1",
+        "onde": "cima",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "derruba",
+       "fundo": "rua",
+       "camera": "aberta",
+       "treme": true,
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 960,
+         "cara": "susto",
+         "pose": "susto"
+        },
+        {
+         "quem": "senhora",
+         "x": 1450,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "pose": "aponta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 700,
+         "tam": 0.45,
+         "faz": "gira"
+        }
+       ],
+       "selo": {
+        "texto": "11 VARAIS",
+        "onde": "esquerda",
+        "cor": "#ff5d4f",
+        "atraso": 0.4
+       },
+       "sons": [
+        [
+         "quebra",
+         0.1
+        ],
+        [
+         "gritos",
+         0.4
+        ]
+       ]
+      },
+      {
+       "na": "antena",
+       "fundo": "rua",
+       "camera": "perto",
+       "em": "senhor",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "bravo",
+         "olha": "cima",
+         "pose": "alto"
+        }
+       ],
+       "sons": [
+        [
+         "vidro",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Então você aprende o giro. Escada em pé, um passo, gira, desce. Sem encostar em nada.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 700,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 760,
+         "tam": 0.5
+        }
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "gira",
+       "fundo": "rua",
+       "camera": "media",
+       "efeitos": [
+        "linhas"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 560,
+         "tam": 0.45,
+         "faz": "gira",
+         "frente": true
+        }
+       ],
+       "selo": {
+        "texto": "O GIRO",
+        "onde": "direita",
+        "cor": "#2fb6ff"
+       },
+       "sons": [
+        [
+         "whoosh",
+         0
+        ],
+        [
+         "plim",
+         0.6
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Problema dois: o ônibus. A escada vai deitada por cima dos bancos, da frente até o fundo.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 960
+        },
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 640,
+         "tam": 0.75,
+         "frente": true
+        }
+       ],
+       "selo": {
+        "texto": "PROBLEMA 2",
+        "onde": "cima",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "motor",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "bancos",
+       "fundo": "rua",
+       "camera": "media",
+       "em": "onibus",
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 960,
+         "faz": "treme"
+        },
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 640,
+         "tam": 0.75,
+         "frente": true
+        }
+       ],
+       "sons": [
+        [
+         "freada",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Os passageiros penduram a sacola nos degraus. Vira o ônibus mais arrumado da cidade.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 700,
+         "cara": "feliz",
+         "pose": "alto",
+         "olha": "cima"
+        },
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "orgulhoso",
+         "olha": "esquerda",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 330,
+         "tam": 0.75
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "arrumado",
+       "fundo": "raios:verde",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 960,
+         "faz": "pula"
+        }
+       ],
+       "selo": {
+        "texto": "NOTA 10",
+        "onde": "cima",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Problema três: a rua inteira descobre que você tem uma escada.",
+     "cenas": [
+      {
+       "fundo": "ladeira",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 700,
+         "cara": "preocupado",
+         "olha": "direita",
+         "pose": "segura"
+        },
+        {
+         "quem": "senhora",
+         "x": 1300,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "faz": "corre",
+         "ate": 1050
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 700,
+         "tam": 0.45
+        }
+       ],
+       "selo": {
+        "texto": "PROBLEMA 3",
+        "onde": "cima",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "corrida",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Juca! O gato subiu na caixa d'água!",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "em": "senhora",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1150,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 650,
+         "cara": "cansado",
+         "olha": "direita"
+        }
+       ],
+       "balao": {
+        "texto": "Miau!",
+        "em": "senhora"
+       }
+      }
+     ]
+    },
+    {
+     "quem": "moco",
+     "texto": "Juca! A pipa do meu filho está no telhado!",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "em": "moco",
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 750,
+         "cara": "preocupado",
+         "olha": "direita",
+         "pose": "alto"
+        },
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 1250,
+         "cara": "cansado",
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Em um ano, você desce quarenta gatos, noventa bolas e um senhor.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 960,
+         "cara": "cansado",
+         "olha": "frente",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bola",
+         "x": 640,
+         "y": 640,
+         "faz": "pula"
+        },
+        {
+         "tipo": "bola",
+         "x": 1300,
+         "y": 600,
+         "faz": "pula"
+        }
+       ],
+       "selo": {
+        "texto": "40 GATOS",
+        "onde": "cima",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ],
+        [
+         "pop",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "senhor",
+       "fundo": "rua",
+       "camera": "aberta",
+       "em": "senhor",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1100,
+         "y": 640,
+         "cara": "nervoso",
+         "olha": "baixo",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 1100,
+         "y": 1080
+        },
+        {
+         "tipo": "escada_grande",
+         "x": 700,
+         "tam": 0.7,
+         "gira": 8
+        }
+       ],
+       "selo": {
+        "texto": "1 SENHOR",
+        "onde": "esquerda",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "risos",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhor",
+     "texto": "Eu subi pra arrumar a antena. Faz três dias. Fiquei com vergonha de pedir ajuda.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "em": "senhor",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1150,
+         "cara": "nervoso",
+         "olha": "esquerda",
+         "pose": "toca"
+        },
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 650,
+         "cara": "surpreso",
+         "olha": "direita"
+        }
+       ]
+      },
+      {
+       "na": "vergonha",
+       "fundo": "rua",
+       "camera": "rosto",
+       "em": "senhor",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1150,
+         "cara": "triste",
+         "olha": "baixo"
+        },
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 650,
+         "cara": "surpreso",
+         "olha": "direita"
+        }
+       ],
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele desce e agradece. A antena continua torta.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 800,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "oferece"
+        },
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 1200,
+         "cara": "cansado",
+         "olha": "esquerda"
+        }
+       ]
+      },
+      {
+       "na": "torta",
+       "fundo": "rua",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 960,
+         "texto": "ANTENA|TORTA",
+         "gira": 18,
+         "faz": "balanca"
+        }
+       ],
+       "sons": [
+        [
+         "erro",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Juca Escada",
+   "musica": "calma",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Com treze anos, a escola inteira já tem um apelido para você.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "idade": 13,
+         "cara": "cansado",
+         "olha": "frente",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 620,
+         "tam": 0.6
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Chegou o Juca Escada! Abaixa a cabeça que lá vem degrau!",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "perto",
+       "em": "caio",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1200,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "pose": "cintura"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "idade": 13,
+         "cara": "bravo",
+         "olha": "direita"
+        }
+       ]
+      },
+      {
+       "na": "Abaixa",
+       "fundo": "escola",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "idade": 13,
+         "cara": "nervoso",
+         "olha": "frente",
+         "pose": "segura"
+        },
+        {
+         "quem": "caio",
+         "x": 1500,
+         "cara": "gargalha",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 620,
+         "tam": 0.6
+        },
+        {
+         "tipo": "turma",
+         "x": 400
+        }
+       ],
+       "selo": {
+        "texto": "JUCA ESCADA",
+        "onde": "cima",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Esse é o Caio. Ele nunca sobe nem no banquinho da cantina. Diz que é por estilo.",
+     "cenas": [
+      {
+       "fundo": "cantina",
+       "camera": "media",
+       "em": "caio",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "pose": "cintura"
+        }
+       ],
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "banquinho",
+       "fundo": "cantina",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "baixo",
+         "pose": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cadeira",
+         "x": 1250
+        }
+       ],
+       "selo": {
+        "texto": "ESTILO",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 1
+       },
+       "sons": [
+        [
+         "grilo",
+         0.8
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A escada não cabe na sala. Metade fica na aula de matemática. A outra metade, na de história.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "idade": 13,
+         "faz": "senta",
+         "cara": "cansado"
+        },
+        {
+         "quem": "nilton",
+         "x": 1400,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "pose": "cintura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 500,
+         "y": 480,
+         "tam": 0.8
+        }
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "história",
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "pose": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 300,
+         "y": 480,
+         "tam": 0.8
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Juca! A sua escada está colando da outra sala!",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "rosto",
+       "em": "nilton",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1200,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "idade": 13,
+         "faz": "senta",
+         "cara": "susto"
+        }
+       ],
+       "balao": {
+        "texto": "Colando!",
+        "em": "nilton"
+       },
+       "sons": [
+        [
+         "apito",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Em casa, tem duas coisas estranhas. A primeira é a bacia.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "idade": 13,
+         "cara": "desconfiado",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bacia",
+         "x": 1250
+        }
+       ],
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "bacia",
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "bacia",
+       "coisas": [
+        {
+         "tipo": "bacia",
+         "x": 960,
+         "tam": 1.3
+        }
+       ],
+       "selo": {
+        "texto": "1",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Uma bacia de lavar roupa, velha e amassada. Ninguém pode usar. Só o Bolacha, que dorme nela.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "idade": 13,
+         "cara": "susto",
+         "olha": "direita",
+         "mao": "bacia"
+        }
+       ],
+       "sons": [
+        [
+         "erro",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Bolacha",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "perto",
+       "em": "bacia",
+       "coisas": [
+        {
+         "tipo": "bacia",
+         "x": 960,
+         "tam": 1.4
+        }
+       ],
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "y": 900,
+         "faz": "dorme",
+         "gordura": 0.4
+        }
+       ],
+       "sons": [
+        [
+         "grilo",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A segunda é a chuva. Quando chove, a Vó não dorme. Senta na varanda com a panela no colo.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "aberta",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "preocupado",
+         "olha": "frente",
+         "faz": "senta",
+         "mao": "panela"
+        }
+       ],
+       "selo": {
+        "texto": "2",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "panela",
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "rosto",
+       "em": "vo",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "preocupado",
+         "olha": "direita",
+         "faz": "senta",
+         "mao": "panela"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "É a novela da chuva. Não pode perder nenhum capítulo.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "perto",
+       "em": "vo",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 700,
+         "cara": "calmo",
+         "olha": "direita",
+         "faz": "senta",
+         "mao": "panela"
+        },
+        {
+         "quem": "juca",
+         "x": 1300,
+         "idade": 13,
+         "cara": "desconfiado",
+         "olha": "esquerda"
+        }
+       ],
+       "balao": {
+        "texto": "Novela!",
+        "em": "vo"
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E todo sábado, a Vó leva um bolo para a avó do Caio. Ninguém sabe por quê.",
+     "cenas": [
+      {
+       "fundo": "ladeira",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 900,
+         "cara": "calmo",
+         "faz": "anda",
+         "ate": 1300,
+         "pose": "oferece",
+         "mao": {
+          "tipo": "caixa",
+          "texto": "BOLO"
+         }
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "avó",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 700,
+         "cara": "calmo",
+         "olha": "direita",
+         "pose": "oferece",
+         "mao": {
+          "tipo": "caixa",
+          "texto": "BOLO"
+         }
+        },
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "segura"
+        }
+       ],
+       "selo": {
+        "texto": "TODO SÁBADO",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Vó, por que eu? Por que não é você que sobe?",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "idade": 13,
+         "cara": "preocupado",
+         "olha": "direita"
+        },
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "calmo",
+         "olha": "frente",
+         "faz": "senta"
+        }
+       ]
+      }
+     ],
+     "pausa": 0.4
+    },
+    {
+     "quem": null,
+     "mudo": 1.4,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "em": "vo",
+       "move": "parada",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "triste",
+         "olha": "baixo",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 700,
+         "idade": 13,
+         "olha": "direita"
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela aumenta o volume do rádio. E o rádio nem está ligado.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "faz": "senta",
+         "pose": "toca"
+        },
+        {
+         "quem": "juca",
+         "x": 700,
+         "idade": 13,
+         "cara": "surpreso",
+         "olha": "direita"
+        }
+       ],
+       "sons": [
+        [
+         "clique",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "ligado",
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "idade": 13,
+         "cara": "desconfiado",
+         "olha": "frente"
+        }
+       ],
+       "selo": {
+        "texto": "DESLIGADO",
+        "onde": "direita",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "O concurso",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Com dezesseis anos, a escola anuncia o concurso de dança. Sábado à noite. O prêmio: um ano de pão de graça.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "surpreso",
+         "olha": "direita",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 700,
+         "y": 575,
+         "tam": 0.62
+        },
+        {
+         "tipo": "placa",
+         "x": 1350,
+         "texto": "CONCURSO|DE DANÇA",
+         "faz": "surge"
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "prêmio",
+       "fundo": "raios:amarelo",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "papel",
+         "x": 960,
+         "y": 520,
+         "tam": 1.3,
+         "texto": "VALE|1 ANO|DE PÃO",
+         "faz": "surge"
+        }
+       ],
+       "selo": {
+        "texto": "1 ANO",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.6
+       },
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na sua casa, pão é contado. A Vó corta o pão francês em três.",
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 900,
+         "cara": "calmo",
+         "olha": "baixo",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "mesa",
+         "x": 1150
+        }
+       ],
+       "sons": [
+        [
+         "papel",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "três",
+       "fundo": "cozinha",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "triste",
+         "olha": "baixo",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "mesa",
+         "x": 1200
+        }
+       ],
+       "selo": {
+        "texto": "1/3",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Vai dançar com a escada, Juca? Vai ser a primeira dança em dupla com um degrau.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "perto",
+       "em": "caio",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1250,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "pose": "cintura"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "bravo",
+         "olha": "direita",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 650,
+         "y": 575,
+         "tam": 0.62
+        }
+       ]
+      },
+      {
+       "na": "dupla",
+       "fundo": "escola",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1350,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "faz": "pula"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "triste",
+         "olha": "baixo",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 650,
+         "y": 575,
+         "tam": 0.62
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Mas o problema não é o Caio. O salão fecha às onze. E a pedra é às dez.",
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "preocupado",
+         "olha": "frente",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 575,
+         "tam": 0.62
+        }
+       ],
+       "sons": [
+        [
+         "grave",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "onze",
+       "fundo": "raios:roxo",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "relogio",
+         "x": 960,
+         "y": 520,
+         "tam": 1.3,
+         "faz": "balanca"
+        }
+       ],
+       "selo": {
+        "texto": "10 OU 11?",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.6
+       },
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No sábado, o céu está fechado. A Vó está na varanda, olhando as nuvens.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "preocupado",
+         "olha": "cima",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "panela",
+         "x": 1400
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "nuvens",
+       "fundo": "varanda",
+       "camera": "rosto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "preocupado",
+         "olha": "cima",
+         "faz": "senta"
+        }
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Vó, hoje eu volto tarde. Posso ver a pedra amanhã cedo?",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "nervoso",
+         "olha": "direita",
+         "pose": "toca"
+        },
+        {
+         "quem": "vo",
+         "x": 1250,
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Leva a escada.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "rosto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "olha": "direita"
+        }
+       ]
+      }
+     ],
+     "pausa": 0.4
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você não leva. Pela primeira vez em sete anos, você encosta a escada no muro. E sai correndo.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente"
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "encosta",
+       "fundo": "rua",
+       "camera": "media",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "nervoso",
+         "olha": "direita",
+         "pose": "empurra"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 1000,
+         "tam": 0.62,
+         "gira": 8
+        }
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "correndo",
+       "fundo": "rua",
+       "camera": "aberta",
+       "efeitos": [
+        "linhas"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "feliz",
+         "faz": "corre",
+         "ate": 300
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 1300,
+         "tam": 0.62,
+         "gira": 8
+        }
+       ],
+       "sons": [
+        [
+         "corrida",
+         0
+        ],
+        [
+         "whoosh",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.6,
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "move": "sai",
+       "em": "escada_grande",
+       "efeitos": [
+        "escurece"
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 960,
+         "tam": 0.62,
+         "gira": 8
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0.2
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Leve como pena",
+   "musica": "epica",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Sem a escada, o seu corpo parece de vento. Você entra no salão quase voando.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "publico": "olha",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "faz": "salta",
+         "alto": 300,
+         "pose": "alto"
+        }
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "salão",
+       "fundo": "quadra",
+       "publico": "olha",
+       "camera": "aberta",
+       "efeitos": [
+        "confete"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "pose": "alto",
+         "olha": "frente"
+        }
+       ],
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Sete anos girando uma escada. Ninguém gira como você.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "publico": "susto",
+       "camera": "media",
+       "efeitos": [
+        "linhas"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "pose": "alto",
+         "faz": "treme"
+        }
+       ],
+       "selo": {
+        "texto": "GIRA!",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "whoosh",
+         0
+        ],
+        [
+         "whoosh",
+         0.4
+        ]
+       ]
+      },
+      {
+       "na": "Ninguém",
+       "fundo": "raios:rosa",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "pose": "cintura"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você roda. Pula. Para num pé só. A música acaba e você ainda está rodando.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "publico": "grita",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "faz": "pula",
+         "pose": "alto"
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Para",
+       "fundo": "quadra",
+       "publico": "olha",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "pose": "frente"
+        }
+       ],
+       "selo": {
+        "texto": "1 PÉ",
+        "onde": "direita",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "rodando",
+       "fundo": "quadra",
+       "publico": "ri",
+       "camera": "aberta",
+       "efeitos": [
+        "linhas"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "pose": "alto",
+         "faz": "treme"
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "moca",
+     "texto": "Mais um! Mais um!",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "publico": "grita",
+       "camera": "perto",
+       "em": "moca",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 960,
+         "cara": "gargalha",
+         "pose": "alto",
+         "faz": "pula"
+        }
+       ],
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Ele tinha uma escada escondendo tudo isso?",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "publico": "olha",
+       "camera": "rosto",
+       "em": "caio",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1100,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "pose": "susto"
+        },
+        {
+         "quem": "moco",
+         "x": 700,
+         "cara": "surpreso",
+         "olha": "direita"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Primeiro lugar. Juca!",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "publico": "grita",
+       "camera": "perto",
+       "em": "nilton",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 700,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "oferece",
+         "mao": {
+          "tipo": "papel",
+          "texto": "1 ANO|DE PÃO"
+         }
+        },
+        {
+         "quem": "juca",
+         "x": 1200,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "pose": "alto"
+        }
+       ],
+       "efeitos": [
+        "confete"
+       ],
+       "sons": [
+        [
+         "torcidona",
+         0
+        ],
+        [
+         "apito",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você ganha. A escola grita o seu nome. Ninguém fala em escada a noite inteira.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "publico": "grita",
+       "camera": "aberta",
+       "efeitos": [
+        "confete"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "pose": "alto",
+         "mao": {
+          "tipo": "papel",
+          "texto": "1 ANO|DE PÃO"
+         }
+        }
+       ],
+       "selo": {
+        "texto": "CAMPEÃO!",
+        "onde": "cima",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "torcidona",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Ninguém",
+       "fundo": "quadra",
+       "publico": "ri",
+       "camera": "rosto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Lá fora, começa a chover. Ninguém ouve. A música está alta demais.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "noite": true,
+       "camera": "aberta",
+       "efeitos": [
+        "chuva"
+       ],
+       "coisas": [
+        {
+         "tipo": "relogio",
+         "x": 1500,
+         "y": 300,
+         "tam": 0.7
+        }
+       ],
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 600,
+         "cara": "feliz",
+         "pose": "alto",
+         "olha": "direita"
+        }
+       ],
+       "selo": {
+        "texto": "22:00",
+        "onde": "esquerda",
+        "cor": "#fffaf0",
+        "atraso": 0.4
+       },
+       "sons": [
+        [
+         "vento",
+         0
+        ],
+        [
+         "grave",
+         0.5
+        ]
+       ]
+      },
+      {
+       "na": "música",
+       "fundo": "quadra",
+       "publico": "grita",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "faz": "pula",
+         "pose": "alto"
+        }
+       ],
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "A noite da chuva",
+   "musica": "triste",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Você volta para casa às duas da manhã. A rua está cheia de lama.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "feliz",
+         "faz": "anda",
+         "ate": 1100,
+         "mao": {
+          "tipo": "papel",
+          "texto": "1 ANO|DE PÃO"
+         }
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ],
+        [
+         "passo",
+         0.5
+        ]
+       ]
+      },
+      {
+       "na": "lama",
+       "fundo": "rua",
+       "noite": true,
+       "camera": "perto",
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "preocupado",
+         "olha": "baixo"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 0.6,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "areia",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na varanda, a Vó está sentada na chuva. Molhada da cabeça aos pés. A panela no colo.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "aberta",
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "cansado",
+         "olha": "frente",
+         "faz": "senta",
+         "mao": "panela"
+        },
+        {
+         "quem": "juca",
+         "x": 500,
+         "cara": "susto",
+         "olha": "direita"
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Molhada",
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "rosto",
+       "em": "vo",
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "choro",
+         "olha": "baixo",
+         "faz": "senta",
+         "mao": "panela"
+        }
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Do lado dela, uma cadeira caída. Ela tentou alcançar a escada. O joelho não deixou.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "perto",
+       "em": "cadeira",
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "coisas": [
+        {
+         "tipo": "cadeira",
+         "x": 960,
+         "gira": 80
+        }
+       ],
+       "sons": [
+        [
+         "queda",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "joelho",
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 700,
+         "cara": "triste",
+         "olha": "direita",
+         "faz": "senta",
+         "pose": "toca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 1300,
+         "tam": 0.62,
+         "gira": 8
+        }
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "A pedra, Juca. Sobe. Vê a pedra.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "rosto",
+       "em": "vo",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1100,
+         "cara": "preocupado",
+         "olha": "esquerda",
+         "faz": "senta",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 500,
+         "cara": "susto",
+         "olha": "direita"
+        }
+       ]
+      }
+     ],
+     "pausa": 0.4
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você sobe os trinta degraus. Lá de cima, não tem pedra. Não tem margem. Só água.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "y": 760,
+         "pose": "segura",
+         "olha": "cima",
+         "cara": "esforco"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 960,
+         "tam": 1,
+         "y": 1700
+        }
+       ],
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ],
+        [
+         "passo",
+         0.3
+        ],
+        [
+         "passo",
+         0.6
+        ]
+       ]
+      },
+      {
+       "na": "pedra",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "chuva"
+       ],
+       "coisas": [
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1160,
+         "tam": 2.4,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "CADÊ?",
+        "onde": "cima",
+        "cor": "#ff5d4f",
+        "atraso": 0.6
+       },
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "água",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "y": 760,
+         "pose": "segura",
+         "olha": "baixo",
+         "cara": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 960,
+         "tam": 1,
+         "y": 1700
+        }
+       ],
+       "move": "mergulho",
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O rio subiu na rua do Caio. Entrou nas casas de baixo. Ninguém bateu panela.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "noite": true,
+       "camera": "aberta",
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "coisas": [
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 2.2,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 700,
+         "cara": "choro",
+         "olha": "direita",
+         "pose": "alto"
+        },
+        {
+         "quem": "caio",
+         "x": 1250,
+         "cara": "susto",
+         "olha": "esquerda"
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "panela",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "panela",
+         "x": 960,
+         "tam": 1.4
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.6,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "aberta",
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "choro",
+         "olha": "baixo",
+         "faz": "chao"
+        },
+        {
+         "quem": "vo",
+         "x": 1250,
+         "cara": "triste",
+         "olha": "esquerda",
+         "faz": "senta",
+         "mao": "panela"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "De manhã, a casa do Caio tem uma linha de lama na parede. Na altura do joelho.",
+     "cenas": [
+      {
+       "fundo": "ladeira",
+       "camera": "aberta",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "triste",
+         "faz": "anda",
+         "ate": 1000
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "linha",
+       "fundo": "rua",
+       "camera": "media",
+       "em": "telhado",
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 960
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "tam": 0.8,
+         "frente": true
+        }
+       ],
+       "selo": {
+        "texto": "LAMA",
+        "onde": "direita",
+        "cor": "#b89463"
+       },
+       "sons": [
+        [
+         "areia",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na calçada, a avó dele seca a máquina de costura. É com ela que paga as contas.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "em": "senhora",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 900,
+         "cara": "triste",
+         "olha": "baixo",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "mesa",
+         "x": 1250
+        },
+        {
+         "tipo": "caixa",
+         "x": 1250,
+         "y": 760,
+         "texto": "COSTURA"
+        }
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "contas",
+       "fundo": "rua",
+       "camera": "rosto",
+       "em": "senhora",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 900,
+         "cara": "choro",
+         "olha": "baixo"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "papel",
+         "x": 1250,
+         "y": 430,
+         "tam": 0.8,
+         "texto": "CONTAS",
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Não começa, Juca. Hoje não.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "em": "caio",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1250,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "pose": "segura"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ]
+      }
+     ],
+     "pausa": 0.4
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele não chama você de Juca Escada. Ele não chama você de nada.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1350,
+         "cara": "triste",
+         "pose": "costas"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "choro",
+         "olha": "direita"
+        }
+       ]
+      },
+      {
+       "na": "nada",
+       "fundo": "rua",
+       "camera": "rosto",
+       "em": "juca",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "choro",
+         "olha": "baixo"
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "A bacia",
+   "musica": "triste",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Em casa, a Vó pega a bacia do Bolacha. E senta no chão da sala com ela.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 900,
+         "cara": "triste",
+         "olha": "baixo",
+         "pose": "segura",
+         "mao": "bacia"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1350,
+         "cara": "triste"
+        }
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "chão",
+       "fundo": "sala",
+       "camera": "perto",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 900,
+         "cara": "triste",
+         "olha": "baixo",
+         "faz": "chao"
+        },
+        {
+         "quem": "juca",
+         "x": 1400,
+         "cara": "preocupado",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bacia",
+         "x": 1120,
+         "tam": 0.8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Quatorze anos atrás, choveu igual a ontem. Você tinha dois anos.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "em": "vo",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 900,
+         "cara": "triste",
+         "olha": "direita",
+         "faz": "chao"
+        },
+        {
+         "quem": "juca",
+         "x": 1400,
+         "olha": "esquerda"
+        }
+       ]
+      },
+      {
+       "na": "dois",
+       "fundo": "rua",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "lembranca",
+        "chuva"
+       ],
+       "faixa": "14 ANOS ANTES",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "novo": true,
+         "cara": "calmo",
+         "olha": "frente"
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      }
+     ],
+     "pausa": 0.6
+    },
+    {
+     "quem": "vo",
+     "texto": "A rua tinha uma combinação. Cada noite, uma pessoa olhava o rio.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "noite": true,
+       "camera": "aberta",
+       "efeitos": [
+        "lembranca"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 700,
+         "novo": true,
+         "cara": "calmo",
+         "olha": "direita"
+        },
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "segura",
+         "mao": {
+          "tipo": "papel",
+          "texto": "SEG|TER|QUA"
+         }
+        }
+       ],
+       "sons": [
+        [
+         "papel",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "olhava",
+       "fundo": "rua",
+       "noite": true,
+       "camera": "aberta",
+       "efeitos": [
+        "lembranca"
+       ],
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "y": 640,
+         "cara": "calmo",
+         "olha": "direita",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 960,
+         "y": 1080
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Aquela noite era a minha. E eu dormi.",
+     "cenas": [
+      {
+       "fundo": "quarto",
+       "noite": true,
+       "camera": "perto",
+       "efeitos": [
+        "lembranca",
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "novo": true,
+         "faz": "dorme"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "dormi",
+       "fundo": "sala",
+       "camera": "rosto",
+       "em": "vo",
+       "move": "mergulho",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 900,
+         "cara": "choro",
+         "olha": "baixo",
+         "faz": "chao"
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ],
+     "pausa": 0.7
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela passa a mão na bacia amassada.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "bacia",
+       "efeitos": [
+        "sombra"
+       ],
+       "coisas": [
+        {
+         "tipo": "bacia",
+         "x": 960,
+         "tam": 1.4
+        }
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 560,
+         "cara": "triste",
+         "olha": "direita",
+         "faz": "chao",
+         "pose": "toca"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Acordei com a água na cama. Te procurei no escuro. Você estava boiando dentro desta bacia.",
+     "cenas": [
+      {
+       "fundo": "quarto",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "lembranca",
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 900,
+         "novo": true,
+         "cara": "susto",
+         "olha": "baixo"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.2,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "escuro",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "lembranca",
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 800,
+         "novo": true,
+         "cara": "choro",
+         "olha": "direita",
+         "pose": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.3,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "bacia",
+       "fundo": "sala",
+       "noite": true,
+       "camera": "perto",
+       "em": "bacia",
+       "efeitos": [
+        "lembranca"
+       ],
+       "coisas": [
+        {
+         "tipo": "bacia",
+         "x": 960,
+         "y": 900,
+         "tam": 1.3,
+         "faz": "flutua"
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.1,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Rindo. Achando que era barco.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "em": "vo",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 900,
+         "cara": "choro",
+         "olha": "frente",
+         "faz": "chao"
+        }
+       ],
+       "sons": [
+        [
+         "piano",
+         0.2
+        ]
+       ]
+      }
+     ],
+     "pausa": 0.5
+    },
+    {
+     "quem": "narrador",
+     "texto": "A rua inteira perdeu tudo. E ninguém nunca soube de quem era a noite.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "efeitos": [
+        "lembranca"
+       ],
+       "coisas": [
+        {
+         "tipo": "sofa",
+         "x": 700
+        },
+        {
+         "tipo": "cama",
+         "x": 1350
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "tam": 0.7,
+         "frente": true
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "ninguém",
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "vo",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 900,
+         "cara": "triste",
+         "olha": "baixo",
+         "faz": "chao"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Eu não consigo mais subir, Juca. E eu nunca mais consegui dormir com chuva.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "em": "vo",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 900,
+         "cara": "choro",
+         "olha": "direita",
+         "faz": "chao",
+         "pose": "toca"
+        },
+        {
+         "quem": "juca",
+         "x": 1400,
+         "olha": "esquerda"
+        }
+       ]
+      },
+      {
+       "na": "dormir",
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "chuva",
+        "lembranca"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "cansado",
+         "faz": "senta",
+         "mao": "panela"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A novela da chuva. O bolo de todo sábado. A bacia que ninguém pode usar.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "perto",
+       "efeitos": [
+        "lembranca",
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "preocupado",
+         "faz": "senta",
+         "mao": "panela",
+         "olha": "direita"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "bolo",
+       "fundo": "rua",
+       "camera": "media",
+       "efeitos": [
+        "lembranca"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 700,
+         "cara": "calmo",
+         "olha": "direita",
+         "pose": "oferece",
+         "mao": {
+          "tipo": "caixa",
+          "texto": "BOLO"
+         }
+        },
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "feliz",
+         "olha": "esquerda"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "bacia",
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "bacia",
+       "move": "mergulho",
+       "coisas": [
+        {
+         "tipo": "bacia",
+         "x": 960,
+         "tam": 1.4
+        }
+       ],
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "y": 900,
+         "faz": "dorme"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Por que você não me contou?",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "em": "juca",
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1100,
+         "cara": "choro",
+         "olha": "esquerda",
+         "faz": "chao"
+        },
+        {
+         "quem": "vo",
+         "x": 600,
+         "olha": "direita",
+         "faz": "chao"
+        }
+       ]
+      }
+     ],
+     "pausa": 0.5
+    },
+    {
+     "quem": "vo",
+     "texto": "Porque aí você ia subir por medo. E eu queria que você subisse por costume.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 700,
+         "cara": "triste",
+         "olha": "direita",
+         "faz": "chao",
+         "pose": "toca"
+        },
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "choro",
+         "olha": "esquerda",
+         "faz": "chao"
+        }
+       ]
+      },
+      {
+       "na": "costume",
+       "fundo": "sala",
+       "camera": "media",
+       "junto": true,
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 820,
+         "cara": "choro",
+         "pose": "abraca",
+         "olha": "direita"
+        },
+        {
+         "quem": "juca",
+         "x": 1100,
+         "cara": "choro",
+         "pose": "abraca",
+         "olha": "esquerda"
+        }
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.8,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "noite": true,
+       "camera": "aberta",
+       "move": "sai",
+       "junto": true,
+       "efeitos": [
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 860,
+         "cara": "triste",
+         "pose": "abraca",
+         "olha": "direita"
+        },
+        {
+         "quem": "juca",
+         "x": 1060,
+         "cara": "triste",
+         "pose": "abraca",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1400,
+         "cara": "triste"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bacia",
+         "x": 1400,
+         "tam": 0.7
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "A chuva volta",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Um mês depois, chove três dias seguidos. A escada voltou para o seu ombro.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "noite": true,
+       "camera": "aberta",
+       "faixa": "1 MÊS DEPOIS",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 575,
+         "tam": 0.62
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "ombro",
+       "fundo": "rua",
+       "noite": true,
+       "camera": "perto",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 575,
+         "tam": 0.62
+        }
+       ],
+       "selo": {
+        "texto": "3 DIAS",
+        "onde": "direita",
+        "cor": "#2fb6ff"
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Às dez da noite, você sobe. A pedra ainda está de meia.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "y": 760,
+         "pose": "segura",
+         "olha": "frente",
+         "cara": "decidido"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 960,
+         "tam": 1,
+         "y": 1700
+        }
+       ],
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ],
+        [
+         "passo",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "pedra",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "media",
+       "em": "pedra",
+       "coisas": [
+        {
+         "tipo": "pedra",
+         "x": 960,
+         "y": 1010,
+         "tam": 1.3
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1160,
+         "tam": 1.2,
+         "faz": "flutua"
+        }
+       ],
+       "efeitos": [
+        "chuva"
+       ],
+       "selo": {
+        "texto": "22:00",
+        "onde": "cima",
+        "cor": "#fffaf0"
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Às onze, só aparece a ponta. À meia-noite, a pedra some.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "em": "pedra",
+       "coisas": [
+        {
+         "tipo": "pedra",
+         "x": 960,
+         "y": 1010,
+         "tam": 1.3
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1160,
+         "tam": 1.9,
+         "faz": "flutua"
+        }
+       ],
+       "efeitos": [
+        "chuva"
+       ],
+       "selo": {
+        "texto": "23:00",
+        "onde": "cima",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "pedra",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "efeitos": [
+        "chuva",
+        "perigo"
+       ],
+       "coisas": [
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1160,
+         "tam": 2.6,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "00:00",
+        "onde": "cima",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "silencio",
+         0
+        ],
+        [
+         "grave",
+         0.5
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você bate a panela com toda a força. Uma janela acende. Depois dez. Depois a rua inteira.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "y": 760,
+         "pose": "alto",
+         "olha": "baixo",
+         "cara": "bravo",
+         "mao": "panela"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 960,
+         "tam": 1,
+         "y": 1700
+        }
+       ],
+       "treme": true,
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "batida",
+         0
+        ],
+        [
+         "batida",
+         0.25
+        ],
+        [
+         "batida",
+         0.5
+        ],
+        [
+         "batida",
+         0.75
+        ]
+       ],
+       "selo": {
+        "texto": "BLÉM BLÉM!",
+        "onde": "direita",
+        "cor": "#ff5d4f"
+       }
+      },
+      {
+       "na": "janela",
+       "fundo": "rua",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "chuva",
+        "clarao"
+       ],
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 700,
+         "cara": "susto",
+         "olha": "cima"
+        }
+       ],
+       "sons": [
+        [
+         "clique",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "inteira",
+       "fundo": "rua",
+       "noite": true,
+       "camera": "aberta",
+       "efeitos": [
+        "chuva",
+        "clarao"
+       ],
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 400,
+         "cara": "susto",
+         "faz": "corre",
+         "ate": 100
+        },
+        {
+         "quem": "senhor",
+         "x": 900,
+         "cara": "susto",
+         "faz": "corre",
+         "ate": 500
+        },
+        {
+         "quem": "moco",
+         "x": 1400,
+         "cara": "susto",
+         "faz": "corre",
+         "ate": 1000
+        }
+       ],
+       "sons": [
+        [
+         "gritos",
+         0
+        ],
+        [
+         "alarme",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "moco",
+     "texto": "O rio! O rio está subindo!",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "noite": true,
+       "camera": "perto",
+       "em": "moco",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 960,
+         "cara": "susto",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "sons": [
+        [
+         "gritos",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Todo mundo sobe a ladeira. Mas uma casa lá embaixo continua apagada. A do Caio.",
+     "cenas": [
+      {
+       "fundo": "ladeira",
+       "camera": "aberta",
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1300,
+         "cara": "susto",
+         "faz": "corre",
+         "ate": 800
+        },
+        {
+         "quem": "moca",
+         "x": 1700,
+         "cara": "susto",
+         "faz": "corre",
+         "ate": 1200
+        }
+       ],
+       "sons": [
+        [
+         "corrida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "apagada",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "media",
+       "em": "telhado",
+       "efeitos": [
+        "chuva"
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 960,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.4,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Caio",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "em": "telhado",
+       "efeitos": [
+        "chuva"
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 960,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.6,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "CAIO?",
+        "onde": "cima",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A rua dele já virou rio. Ele e a avó subiram no telhado. E a água vai atrás.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "aberta",
+       "em": "caio",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 820,
+         "y": 640,
+         "cara": "susto",
+         "olha": "direita",
+         "pose": "segura"
+        },
+        {
+         "quem": "senhora",
+         "x": 1100,
+         "y": 640,
+         "cara": "susto",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 960,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.7,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "água",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "em": "agua",
+       "efeitos": [
+        "chuva",
+        "perigo"
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 960,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.9,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Socorro! Aqui em cima!",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "em": "senhora",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1000,
+         "y": 640,
+         "cara": "choro",
+         "pose": "alto",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "caio",
+         "x": 700,
+         "y": 640,
+         "cara": "susto",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 860,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Um moço liga para os bombeiros. Eles demoram quarenta minutos. A água chega no telhado em vinte.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "noite": true,
+       "camera": "perto",
+       "em": "moco",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "frente",
+         "mao": "celular"
+        }
+       ],
+       "sons": [
+        [
+         "clique",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "quarenta",
+       "fundo": "raios:vermelho",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 700,
+         "y": 540,
+         "texto": "40"
+        },
+        {
+         "tipo": "cronometro",
+         "x": 1250,
+         "y": 540,
+         "texto": "20",
+         "faz": "treme"
+        }
+       ],
+       "selo": {
+        "texto": "40 > 20",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 1.2
+       },
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E a única coisa na rua que tem nove metros está no seu ombro.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "noite": true,
+       "camera": "media",
+       "move": "mergulho",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 575,
+         "tam": 0.62
+        }
+       ],
+       "sons": [
+        [
+         "riser",
+         0
+        ]
+       ]
+      }
+     ],
+     "pausa": 0.4
+    }
+   ]
+  },
+  {
+   "nome": "A ponte",
+   "musica": "epica",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Você desce correndo até o beco que dá na casa do Caio.",
+     "cenas": [
+      {
+       "fundo": "ladeira",
+       "camera": "aberta",
+       "efeitos": [
+        "chuva",
+        "linhas"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 600,
+         "cara": "decidido",
+         "faz": "corre",
+         "ate": 1100
+        }
+       ],
+       "sons": [
+        [
+         "corrida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "beco",
+       "fundo": "rua",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 575,
+         "tam": 0.62
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O beco faz uma curva fechada. A escada não passa. Ela bate. Trava.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "noite": true,
+       "camera": "perto",
+       "treme": true,
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "faz": "treme",
+         "pose": "empurra",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 575,
+         "tam": 0.62,
+         "faz": "treme"
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "TRAVOU",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 1.2
+       },
+       "sons": [
+        [
+         "batida",
+         0.8
+        ],
+        [
+         "erro",
+         1.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Aí você lembra dos onze varais. Escada em pé. Um passo. Gira. Desce. Passa raspando.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "efeitos": [
+        "lembranca"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 8,
+         "x": 960,
+         "cara": "susto",
+         "pose": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 700,
+         "tam": 0.45,
+         "faz": "gira"
+        }
+       ],
+       "sons": [
+        [
+         "quebra",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "pé",
+       "fundo": "rua",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "decidido",
+         "pose": "segura",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 870,
+         "tam": 0.5
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Gira",
+       "fundo": "rua",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "chuva",
+        "linhas"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 560,
+         "tam": 0.45,
+         "faz": "gira"
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "raspando",
+       "fundo": "rua",
+       "noite": true,
+       "camera": "perto",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "direita",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 575,
+         "tam": 0.62
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "PASSOU!",
+        "onde": "esquerda",
+        "cor": "#36b87b"
+       },
+       "sons": [
+        [
+         "raspa",
+         0
+        ],
+        [
+         "plim",
+         0.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você encosta a escada na casa do vizinho. E um raio apaga a rua inteira.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "noite": true,
+       "camera": "aberta",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "empurra"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 1150
+        },
+        {
+         "tipo": "escada_grande",
+         "x": 900,
+         "tam": 0.62,
+         "gira": 6
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "raio",
+       "fundo": "vazio",
+       "camera": "aberta",
+       "treme": true,
+       "efeitos": [
+        "clarao",
+        "escurece"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "cima"
+        }
+       ],
+       "selo": {
+        "texto": "BUM!",
+        "onde": "cima",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "explosao",
+         0
+        ],
+        [
+         "silencio",
+         0.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Escuro total. Você não enxerga o próprio pé. Mas você sobe de olho fechado faz sete anos.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "perto",
+       "efeitos": [
+        "escurece",
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "baixo"
+        }
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "fechado",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "y": 760,
+         "pose": "segura",
+         "olha": "cima",
+         "cara": "calmo"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 960,
+         "tam": 1,
+         "y": 1700
+        }
+       ],
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Um. Dois. Três. Trinta degraus. Você conhece cada um pelo pé.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "y": 760,
+         "pose": "segura",
+         "olha": "cima",
+         "cara": "decidido"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 960,
+         "tam": 1,
+         "y": 1700
+        }
+       ],
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ],
+        [
+         "passo",
+         0.35
+        ],
+        [
+         "passo",
+         0.7
+        ]
+       ],
+       "selo": {
+        "texto": "1, 2, 3...",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       }
+      },
+      {
+       "na": "Trinta",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "aberta",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 300,
+         "y": 640,
+         "cara": "orgulhoso",
+         "olha": "direita",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 300,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "30!",
+        "onde": "direita",
+        "cor": "#36b87b"
+       },
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Lá de cima, você deita a escada por cima da água. Nove metros, até o telhado do Caio.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "aberta",
+       "em": "juca",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 300,
+         "y": 640,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "empurra"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 300,
+         "y": 1080
+        },
+        {
+         "tipo": "escada_ombro",
+         "x": 400,
+         "y": 600,
+         "tam": 0.56,
+         "faz": "vai",
+         "ate": [
+          960,
+          650
+         ]
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Caio",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "aberta",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 260,
+         "y": 640,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "segura"
+        },
+        {
+         "quem": "caio",
+         "x": 1560,
+         "y": 640,
+         "cara": "susto",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "senhora",
+         "x": 1840,
+         "y": 640,
+         "cara": "susto",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 260,
+         "y": 1080
+        },
+        {
+         "tipo": "telhado",
+         "x": 1680,
+         "y": 1080
+        },
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 650,
+         "tam": 0.56
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "batida",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela chega com meio metro sobrando. Mas fica torta. Se alguém pisar, ela gira.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "em": "escada_ombro",
+       "efeitos": [
+        "chuva"
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 1680,
+         "y": 1080
+        },
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 650,
+         "tam": 0.56,
+         "faz": "balanca"
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "50 CM",
+        "onde": "cima",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "ranger",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "gira",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "treme": true,
+       "em": "escada_ombro",
+       "efeitos": [
+        "chuva",
+        "perigo"
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 260,
+         "y": 1080
+        },
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 650,
+         "tam": 0.56,
+         "gira": 6,
+         "faz": "treme"
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Atrás de você, chega a rua inteira. Dez mãos seguram a ponta da escada. A primeira é da Vó.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "aberta",
+       "em": "juca",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 330,
+         "y": 640,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "segura"
+        },
+        {
+         "quem": "senhor",
+         "x": 580,
+         "y": 640,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "segura"
+        },
+        {
+         "quem": "juca",
+         "x": 830,
+         "y": 640,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 580,
+         "y": 1080
+        },
+        {
+         "tipo": "escada_ombro",
+         "x": 1350,
+         "y": 650,
+         "tam": 0.56
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ],
+        [
+         "torcida",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "Vó",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "em": "vo",
+       "move": "mergulho",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 500,
+         "y": 640,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 500,
+         "y": 1080
+        },
+        {
+         "tipo": "escada_ombro",
+         "x": 1300,
+         "y": 650,
+         "tam": 0.56
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "riser",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A avó do Caio passa primeiro. De quatro, degrau por degrau. E chega.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "aberta",
+       "em": "senhora",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "y": 600,
+         "cara": "esforco",
+         "olha": "esquerda",
+         "faz": "chao"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 1700,
+         "y": 1080
+        },
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 650,
+         "tam": 0.56
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ],
+        [
+         "passo",
+         0.5
+        ]
+       ]
+      },
+      {
+       "na": "chega",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "em": "senhora",
+       "efeitos": [
+        "chuva"
+       ],
+       "junto": true,
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 340,
+         "y": 640,
+         "cara": "choro",
+         "olha": "direita",
+         "pose": "abraca"
+        },
+        {
+         "quem": "vo",
+         "x": 620,
+         "y": 640,
+         "cara": "choro",
+         "olha": "esquerda",
+         "pose": "abraca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 480,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "1!",
+        "onde": "cima",
+        "cor": "#36b87b"
+       },
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Agora o Caio. Ele olha para baixo. E não se mexe.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "aberta",
+       "em": "caio",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1640,
+         "y": 640,
+         "cara": "nervoso",
+         "olha": "baixo",
+         "faz": "treme"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 1640,
+         "y": 1080
+        },
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 650,
+         "tam": 0.56
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "mexe",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "rosto",
+       "em": "caio",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1640,
+         "y": 640,
+         "cara": "choro",
+         "olha": "baixo",
+         "faz": "treme"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 1640,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Eu não consigo, Juca. Eu tenho medo de altura. Sempre tive.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "rosto",
+       "em": "caio",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1640,
+         "y": 640,
+         "cara": "choro",
+         "olha": "esquerda",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 1640,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ]
+      },
+      {
+       "na": "Sempre",
+       "fundo": "cantina",
+       "camera": "perto",
+       "efeitos": [
+        "lembranca"
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "baixo",
+         "pose": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cadeira",
+         "x": 1250
+        }
+       ],
+       "selo": {
+        "texto": "ESTILO...",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Não olha pra baixo. Olha pra mim. Conta comigo. Um.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "em": "juca",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 300,
+         "y": 640,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "oferece"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 300,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ]
+      },
+      {
+       "na": "Conta",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "aberta",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 300,
+         "y": 640,
+         "cara": "calmo",
+         "olha": "direita",
+         "pose": "oferece"
+        },
+        {
+         "quem": "caio",
+         "x": 1620,
+         "y": 640,
+         "cara": "nervoso",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 300,
+         "y": 1080
+        },
+        {
+         "tipo": "telhado",
+         "x": 1640,
+         "y": 1080
+        },
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 650,
+         "tam": 0.56
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Um.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "rosto",
+       "em": "caio",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1350,
+         "y": 600,
+         "cara": "esforco",
+         "olha": "esquerda",
+         "faz": "chao"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 650,
+         "tam": 0.56
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ]
+      }
+     ],
+     "pausa": 0.4
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você conta. Ele anda. No degrau vinte, a escada estala.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "media",
+       "em": "caio",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1350,
+         "y": 600,
+         "cara": "esforco",
+         "olha": "esquerda",
+         "faz": "chao"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 650,
+         "tam": 0.56
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "20",
+        "onde": "cima",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "passo",
+         0
+        ],
+        [
+         "passo",
+         0.5
+        ]
+       ]
+      },
+      {
+       "na": "estala",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "treme": true,
+       "em": "escada_ombro",
+       "efeitos": [
+        "chuva",
+        "perigo"
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 650,
+         "tam": 0.56,
+         "faz": "treme"
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "CRAC",
+        "onde": "direita",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "ranger",
+         0
+        ],
+        [
+         "quebra",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No degrau vinte e oito, a um passo de você, ela quebra no meio.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "aberta",
+       "em": "caio",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 760,
+         "y": 600,
+         "cara": "susto",
+         "olha": "esquerda",
+         "faz": "chao"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 260,
+         "y": 1080
+        },
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 650,
+         "tam": 0.56
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "28",
+        "onde": "cima",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "quebra",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "treme": true,
+       "em": "escada_quebrada",
+       "efeitos": [
+        "chuva",
+        "perigo"
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 260,
+         "y": 1080
+        },
+        {
+         "tipo": "escada_quebrada",
+         "x": 960,
+         "y": 650,
+         "tam": 0.56,
+         "faz": "treme"
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "quebra",
+         0
+        ],
+        [
+         "gritos",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.2,
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "rosto",
+       "em": "caio",
+       "move": "mergulho",
+       "efeitos": [
+        "chuva",
+        "perigo"
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 760,
+         "y": 720,
+         "cara": "susto",
+         "olha": "cima",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_quebrada",
+         "x": 960,
+         "y": 700,
+         "tam": 0.56,
+         "gira": 8
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você se joga e agarra o braço dele. A Vó segura o seu pé. A rua inteira segura a Vó.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "junto": true,
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 560,
+         "y": 640,
+         "cara": "esforco",
+         "olha": "direita",
+         "faz": "chao",
+         "pose": "empurra"
+        },
+        {
+         "quem": "caio",
+         "x": 780,
+         "y": 760,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 300,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "impacto",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Vó",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "aberta",
+       "junto": true,
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 300,
+         "y": 640,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "segura"
+        },
+        {
+         "quem": "juca",
+         "x": 520,
+         "y": 640,
+         "cara": "esforco",
+         "olha": "direita",
+         "faz": "chao"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 400,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "inteira",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "aberta",
+       "junto": true,
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 100,
+         "y": 640,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "segura"
+        },
+        {
+         "quem": "senhor",
+         "x": 260,
+         "y": 640,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "segura"
+        },
+        {
+         "quem": "vo",
+         "x": 420,
+         "y": 640,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "segura"
+        },
+        {
+         "quem": "juca",
+         "x": 620,
+         "y": 640,
+         "cara": "esforco",
+         "olha": "direita",
+         "faz": "chao"
+        },
+        {
+         "quem": "caio",
+         "x": 860,
+         "y": 760,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 400,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E vocês puxam. Todos juntos. Até o Caio cair em cima de você, no telhado.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "aberta",
+       "treme": true,
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "y": 640,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 700,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "PUXA!",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "cair",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "junto": true,
+       "efeitos": [
+        "chuva",
+        "clarao"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 860,
+         "y": 640,
+         "cara": "cansado",
+         "faz": "caido"
+        },
+        {
+         "quem": "caio",
+         "x": 1020,
+         "y": 640,
+         "cara": "choro",
+         "faz": "chao",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 940,
+         "y": 1080
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1150,
+         "tam": 1.8,
+         "frente": true,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "quedona",
+         0
+        ],
+        [
+         "torcidona",
+         0.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Trinta. Foram trinta, né?",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "rosto",
+       "em": "caio",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1100,
+         "y": 640,
+         "cara": "choro",
+         "olha": "esquerda",
+         "faz": "chao"
+        },
+        {
+         "quem": "juca",
+         "x": 800,
+         "y": 640,
+         "faz": "caido"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 960,
+         "y": 1080
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Vinte e oito. Mas vale.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "rosto",
+       "em": "juca",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "y": 640,
+         "cara": "gargalha",
+         "olha": "direita",
+         "faz": "chao"
+        },
+        {
+         "quem": "caio",
+         "x": 1100,
+         "y": 640,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "faz": "chao"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "telhado",
+         "x": 960,
+         "y": 1080
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Vinte minutos depois, chegam os bombeiros. A água já cobriu o telhado do Caio.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "noite": true,
+       "camera": "aberta",
+       "efeitos": [
+        "chuva"
+       ],
+       "coisas": [
+        {
+         "tipo": "carro",
+         "x": 960,
+         "faz": "vai",
+         "ate": [
+          1300
+         ]
+        }
+       ],
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 400,
+         "cara": "feliz",
+         "pose": "alto",
+         "olha": "direita"
+        }
+       ],
+       "sons": [
+        [
+         "alarme",
+         0
+        ],
+        [
+         "freada",
+         0.6
+        ]
+       ]
+      },
+      {
+       "na": "cobriu",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "media",
+       "em": "agua",
+       "efeitos": [
+        "chuva"
+       ],
+       "coisas": [
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1160,
+         "tam": 2.6,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "COBRIU",
+        "onde": "cima",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Um ano de pão",
+   "musica": "calma",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Uma semana depois, a rua inteira está na casa do Caio. Tirando lama.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "faixa": "1 SEMANA DEPOIS",
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 500,
+         "cara": "cansado",
+         "pose": "segura",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "cansado",
+         "pose": "empurra",
+         "olha": "direita"
+        },
+        {
+         "quem": "moca",
+         "x": 1450,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "segura"
+        }
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "lama",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "frente",
+         "pose": "segura",
+         "mao": "panela"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "agua",
+         "x": 960,
+         "tam": 0.5,
+         "frente": true
+        }
+       ],
+       "sons": [
+        [
+         "areia",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A escada volta da oficina com um degrau novo de madeira.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "em": "escada_grande",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "orgulhoso",
+         "olha": "direita",
+         "pose": "toca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 1050,
+         "tam": 0.62
+        }
+       ],
+       "selo": {
+        "texto": "DEGRAU NOVO",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.6
+       },
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Caio. Desculpa pela noite da dança.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "triste",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1250,
+         "cara": "cansado",
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ],
+     "pausa": 0.4
+    },
+    {
+     "quem": "caio",
+     "texto": "Segura aqui e para de falar.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "em": "caio",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1250,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "pose": "cintura"
+        },
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "surpreso",
+         "olha": "direita"
+        }
+       ]
+      },
+      {
+       "na": "falar",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "segura"
+        },
+        {
+         "quem": "caio",
+         "x": 1160,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "sofa",
+         "x": 960,
+         "y": 760,
+         "tam": 0.6,
+         "frente": true
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você entrega o vale do pão para a avó dele. Um ano inteiro de pão.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "calmo",
+         "olha": "direita",
+         "pose": "oferece",
+         "mao": {
+          "tipo": "papel",
+          "texto": "1 ANO|DE PÃO"
+         }
+        },
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "surpreso",
+         "olha": "esquerda"
+        }
+       ],
+       "sons": [
+        [
+         "papel",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "inteiro",
+       "fundo": "rua",
+       "camera": "rosto",
+       "em": "senhora",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "choro",
+         "olha": "esquerda",
+         "pose": "segura"
+        },
+        {
+         "quem": "juca",
+         "x": 700,
+         "olha": "direita"
+        }
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Um ano de pão, menino? Eu vou ficar redonda.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "em": "senhora",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "pose": "cintura"
+        },
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "feliz",
+         "olha": "direita"
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No dia seguinte, ela pede pão para a rua inteira. Até para o Bolacha.",
+     "cenas": [
+      {
+       "fundo": "feira",
+       "publico": "ri",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 960,
+         "cara": "feliz",
+         "pose": "oferece",
+         "olha": "frente"
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Bolacha",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "gordura": 0.9
+        }
+       ],
+       "selo": {
+        "texto": "+1 PÃO",
+        "onde": "direita",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "latido",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Naquela noite, chove de novo. Você sobe os trinta degraus. A pedra está de meia.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "y": 760,
+         "pose": "segura",
+         "olha": "frente",
+         "cara": "calmo"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 960,
+         "tam": 1,
+         "y": 1700
+        }
+       ],
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "pedra",
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "media",
+       "em": "pedra",
+       "coisas": [
+        {
+         "tipo": "pedra",
+         "x": 960,
+         "y": 1010,
+         "tam": 1.3
+        },
+        {
+         "tipo": "agua",
+         "x": 960,
+         "y": 1160,
+         "tam": 1.2,
+         "faz": "flutua"
+        }
+       ],
+       "efeitos": [
+        "chuva"
+       ],
+       "selo": {
+        "texto": "DE MEIA",
+        "onde": "cima",
+        "cor": "#fffaf0"
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Lá embaixo, a Vó dorme na cadeira. Roncando mais alto que a chuva.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "media",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "baixo",
+         "faz": "senta"
+        }
+       ],
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Roncando",
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "rosto",
+       "em": "vo",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "baixo",
+         "faz": "senta"
+        }
+       ],
+       "selo": {
+        "texto": "ZZZ",
+        "onde": "direita",
+        "cor": "#fffaf0"
+       },
+       "sons": [
+        [
+         "risos",
+         0.5
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Vó. A pedra está de meia.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "noite": true,
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "y": 760,
+         "pose": "segura",
+         "olha": "baixo",
+         "cara": "feliz"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_grande",
+         "x": 960,
+         "tam": 1,
+         "y": 1700
+        }
+       ],
+       "efeitos": [
+        "chuva"
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Eu sei. Estou dormindo.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "noite": true,
+       "camera": "rosto",
+       "em": "vo",
+       "efeitos": [
+        "chuva"
+       ],
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "baixo",
+         "faz": "senta"
+        }
+       ],
+       "sons": [
+        [
+         "plim",
+         0.3
+        ]
+       ]
+      }
+     ],
+     "pausa": 0.4
+    }
+   ]
+  },
+  {
+   "nome": "Terça ou quarta",
+   "musica": "feliz",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "No sábado, a avó do Caio aparece na varanda com um bolo. E uma cara estranha.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "nervoso",
+         "olha": "esquerda",
+         "pose": "oferece",
+         "mao": {
+          "tipo": "caixa",
+          "texto": "BOLO"
+         }
+        },
+        {
+         "quem": "vo",
+         "x": 650,
+         "cara": "surpreso",
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "estranha",
+       "fundo": "varanda",
+       "camera": "rosto",
+       "em": "senhora",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "nervoso",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "vo",
+         "x": 650,
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ],
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Dalva, o Juca me contou da bacia. Aquela noite não era a sua.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "em": "senhora",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "preocupado",
+         "olha": "esquerda",
+         "pose": "toca"
+        },
+        {
+         "quem": "vo",
+         "x": 650,
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ]
+      },
+      {
+       "na": "sua",
+       "fundo": "varanda",
+       "camera": "rosto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 650,
+         "cara": "surpreso",
+         "olha": "direita",
+         "faz": "senta",
+         "pose": "cafe"
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Era a minha. Terça era minha. Você sempre confundiu terça com quarta.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "em": "senhora",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "nervoso",
+         "olha": "esquerda",
+         "pose": "aponta"
+        },
+        {
+         "quem": "vo",
+         "x": 650,
+         "cara": "surpreso",
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ]
+      },
+      {
+       "na": "confundiu",
+       "fundo": "raios:bege",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "calendario",
+         "x": 960,
+         "y": 520,
+         "tam": 1.2,
+         "faz": "balanca"
+        }
+       ],
+       "selo": {
+        "texto": "TER ≠ QUA",
+        "onde": "cima",
+        "cor": "#ff5d4f"
+       },
+       "sons": [
+        [
+         "erro",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "E você? Estava fazendo o quê?",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "rosto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 650,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "faz": "senta"
+        },
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Dormindo. Achando que era você.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "em": "senhora",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "nervoso",
+         "olha": "baixo",
+         "pose": "toca"
+        },
+        {
+         "quem": "vo",
+         "x": 650,
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ],
+       "sons": [
+        [
+         "grilo",
+         0.4
+        ]
+       ]
+      }
+     ],
+     "pausa": 0.5
+    },
+    {
+     "quem": null,
+     "mudo": 1.5,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "move": "parada",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 650,
+         "cara": "surpreso",
+         "olha": "direita",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 1000,
+         "cara": "surpreso",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "senhora",
+         "x": 1400,
+         "cara": "nervoso",
+         "olha": "esquerda"
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Quatorze anos sem dormir com chuva. Por causa de uma terça-feira?",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "rosto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 650,
+         "cara": "bravo",
+         "olha": "direita",
+         "faz": "senta"
+        },
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "olha": "esquerda"
+        }
+       ],
+       "selo": {
+        "texto": "14 ANOS",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.4
+       }
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "E aquele bolo de todo sábado? Eu achava que era amizade.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "em": "senhora",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "pose": "cintura"
+        },
+        {
+         "quem": "vo",
+         "x": 650,
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Era culpa.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "rosto",
+       "em": "vo",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 650,
+         "cara": "cansado",
+         "olha": "direita",
+         "faz": "senta"
+        },
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ],
+     "pausa": 0.4
+    },
+    {
+     "quem": "senhora",
+     "texto": "Pode continuar com a culpa? O bolo é muito bom.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "em": "senhora",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "oferece"
+        },
+        {
+         "quem": "vo",
+         "x": 650,
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ]
+      },
+      {
+       "na": "bolo",
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 650,
+         "cara": "gargalha",
+         "olha": "direita",
+         "faz": "senta"
+        },
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "gargalha",
+         "olha": "esquerda"
+        }
+       ],
+       "selo": {
+        "texto": "HAHAHA",
+        "onde": "cima",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "risos",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A Vó dá a maior gargalhada da vida. O Bolacha acorda assustado na bacia.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 650,
+         "cara": "gargalha",
+         "olha": "direita",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 1000,
+         "cara": "gargalha",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "senhora",
+         "x": 1400,
+         "cara": "gargalha",
+         "olha": "esquerda"
+        }
+       ],
+       "efeitos": [
+        "confete"
+       ],
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Bolacha",
+       "fundo": "varanda",
+       "camera": "perto",
+       "em": "bacia",
+       "coisas": [
+        {
+         "tipo": "bacia",
+         "x": 960,
+         "tam": 1.3
+        }
+       ],
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "y": 900,
+         "cara": "surpreso",
+         "gordura": 0.6
+        }
+       ],
+       "sons": [
+        [
+         "latido",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Naquela tarde, ela tira um cochilo. Sem chuva nenhuma. Só porque pode.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "calmo",
+         "faz": "senta",
+         "olha": "baixo"
+        }
+       ],
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "pode",
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 800,
+         "cara": "feliz",
+         "faz": "senta",
+         "olha": "baixo"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1250,
+         "faz": "dorme"
+        }
+       ],
+       "selo": {
+        "texto": "ZZZ",
+        "onde": "direita",
+        "cor": "#fffaf0"
+       },
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E você? Se soubesse da bacia, você teria largado a escada no dia do concurso? Conta nos comentários.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "em": "juca",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada_ombro",
+         "x": 960,
+         "y": 575,
+         "tam": 0.62
+        }
+       ]
+      },
+      {
+       "na": "concurso",
+       "fundo": "raios:laranja",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "aponta"
+        }
+       ],
+       "selo": {
+        "texto": "E VOCÊ?",
+        "onde": "cima",
+        "cor": "#ffe23d"
+       },
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
