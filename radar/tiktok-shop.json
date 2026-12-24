@@ -3,6 +3,20 @@
  "medido": "2026-12-24T00:45:14.449Z",
  "videos": [
   {
+   "quando": "2026-12-28 11:00",
+   "titulo": "Seis meses com o papel higiênico em cima do vaso",
+   "produto": "Porta papel higiênico sem furar",
+   "produto_id": "1737357033650226325",
+   "preco": "R$ 19,99",
+   "link_produto": "https://shop.tiktok.com/br/pdp/1737357033650226325",
+   "link_video": "",
+   "status": "agendado",
+   "legenda": "Seis meses com o papel higiênico em cima do vaso 🧻🐱 O seu fica no suporte ou em cima da caixa? História inventada, produto de verdade no carrinho laranja. #achadinhos #banheiro #tiktokshop",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "quando": "2026-12-27 11:00",
    "titulo": "Um ano usando o mesmo rodo velho",
    "produto": "Rodo mágico 2 em 1",
@@ -155,7 +169,7 @@
    "id": "1737357033650226325",
    "preco": "R$ 19,99",
    "link": "https://shop.tiktok.com/br/pdp/1737357033650226325",
-   "uso": "na fila"
+   "uso": "1 vídeo agendado para 28/12"
   },
   {
    "nome": "Picador de alimentos elétrico",
