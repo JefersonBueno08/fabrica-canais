@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-24T00:43:53.568Z",
+ "quando": "2026-12-24T07:32:28.472Z",
  "lendas": {
   "episodio": 8,
   "A": 1,
@@ -100,7 +100,7 @@
     "quando": "2026-12-21",
     "views_youtube": 1335,
     "curtidas_youtube": 32,
-    "curtidas_instagram": 123,
+    "curtidas_instagram": 122,
     "comentarios_instagram": 0
    },
    {
@@ -110,8 +110,8 @@
     "primeira_fala": "Nessa cidade, toda mãe canta a mesma cantiga antes de dormir.",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 1114,
-    "curtidas_youtube": 26,
+    "views_youtube": 1157,
+    "curtidas_youtube": 25,
     "curtidas_instagram": 109,
     "comentarios_instagram": 0
    },
@@ -158,8 +158,8 @@
     "primeira_fala": "Nessa cidade, à meia-noite, toda sombra sai pra passear.",
     "assistiu_pct": null,
     "quando": "2026-12-22",
-    "views_youtube": 31,
-    "curtidas_youtube": 2,
+    "views_youtube": 35,
+    "curtidas_youtube": 1,
     "curtidas_instagram": 96,
     "comentarios_instagram": 0
    },
@@ -218,7 +218,7 @@
     "primeira_fala": "Na minha cidade, o Lobisomem uiva música de ninar.",
     "assistiu_pct": 63,
     "quando": "2026-12-16",
-    "views_youtube": 1692,
+    "views_youtube": 1693,
     "curtidas_youtube": 39
    },
    {
@@ -350,7 +350,19 @@
     "primeira_fala": "Ontem, a sombra da Dona Lurdes ficou azul. Mas apareceu uma sombra sem dono.",
     "assistiu_pct": null,
     "quando": "2026-12-22",
-    "views_youtube": 151,
+    "views_youtube": 155,
+    "curtidas_youtube": 0,
+    "curtidas_instagram": 21,
+    "comentarios_instagram": 0
+   },
+   {
+    "titulo": "Nessa cidade, a cantiga não espantava a Cuca 🌙 (Parte 2)",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Lá de cima, alguém cantava a minha cantiga. Igualzinha. Só que mais grossa.",
+    "assistiu_pct": null,
+    "quando": "2026-12-23",
+    "views_youtube": 91,
     "curtidas_youtube": 0,
     "curtidas_instagram": 21,
     "comentarios_instagram": 0
@@ -368,39 +380,27 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "Nessa cidade, toda cantiga esquecida vira um bichinho de luz",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Nessa cidade, toda cantiga esquecida vira um bichinho de luz.",
-    "assistiu_pct": null,
-    "quando": "2026-12-22",
-    "views_youtube": 33,
-    "curtidas_youtube": 1,
-    "curtidas_instagram": 19,
-    "comentarios_instagram": 0
-   },
-   {
     "titulo": "Nessa cidade, toda pegada aponta pra onde você queria ir",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Nessa cidade, toda pegada aponta pra onde você queria ir.",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 152,
+    "views_youtube": 186,
     "curtidas_youtube": 1,
     "curtidas_instagram": 16,
     "comentarios_instagram": 0
    },
    {
-    "titulo": "Nessa cidade, a cantiga não espantava a Cuca 🌙 (Parte 2)",
+    "titulo": "Nessa cidade, toda cantiga esquecida vira um bichinho de luz",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
-    "primeira_fala": "Lá de cima, alguém cantava a minha cantiga. Igualzinha. Só que mais grossa.",
+    "primeira_fala": "Nessa cidade, toda cantiga esquecida vira um bichinho de luz.",
     "assistiu_pct": null,
-    "quando": "2026-12-23",
-    "views_youtube": 0,
-    "curtidas_youtube": 0,
-    "curtidas_instagram": 15,
+    "quando": "2026-12-22",
+    "views_youtube": 39,
+    "curtidas_youtube": 1,
+    "curtidas_instagram": 19,
     "comentarios_instagram": 0
    },
    {
@@ -486,7 +486,7 @@
    "comentarios": 0
   },
   "instagram": {
-   "curtidas": 7,
+   "curtidas": 12,
    "comentarios": 1,
    "B": 1
   },
@@ -613,7 +613,7 @@
     "primeira_fala": "Na minha cidade, toda assinatura esquecida vira um pato faminto.",
     "assistiu_pct": 45,
     "quando": "2026-12-21",
-    "views_youtube": 1016,
+    "views_youtube": 1017,
     "curtidas_youtube": 26,
     "curtidas_instagram": 99,
     "comentarios_instagram": 0
@@ -637,8 +637,8 @@
     "primeira_fala": "Na minha cidade, dinheiro no colchão encolhe de noite.",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 1101,
-    "curtidas_youtube": 32,
+    "views_youtube": 1117,
+    "curtidas_youtube": 31,
     "curtidas_instagram": 90,
     "comentarios_instagram": 0
    },
@@ -673,8 +673,8 @@
     "primeira_fala": "Na minha cidade, só enxerga no escuro quem anota gastos.",
     "assistiu_pct": null,
     "quando": "2026-12-22",
-    "views_youtube": 83,
-    "curtidas_youtube": 4,
+    "views_youtube": 110,
+    "curtidas_youtube": 5,
     "curtidas_instagram": 101,
     "comentarios_instagram": 0
    },
@@ -825,7 +825,7 @@
     "primeira_fala": "Você pegaria dois ônibus pra economizar dez centavos?",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 1020,
+    "views_youtube": 1030,
     "curtidas_youtube": 27
    },
    {
@@ -870,6 +870,18 @@
     "curtidas_youtube": 14
    },
    {
+    "titulo": "O Téo pagou vinte reais pra ficar parado na feira",
+    "tipo": "novela",
+    "gancho": "grito",
+    "primeira_fala": "Vinte reais só pra ficar parado na feira?!",
+    "assistiu_pct": null,
+    "quando": "2026-12-23",
+    "views_youtube": 6,
+    "curtidas_youtube": 0,
+    "curtidas_instagram": 12,
+    "comentarios_instagram": 1
+   },
+   {
     "titulo": "Mil seiscentos e vinte e um reais e o fone de oitocentos",
     "tipo": "solta",
     "gancho": "numero",
@@ -887,8 +899,8 @@
     "primeira_fala": "Vó! Eu mandei duzentos em vez de vinte!",
     "assistiu_pct": null,
     "quando": "2026-12-22",
-    "views_youtube": 431,
-    "curtidas_youtube": 18
+    "views_youtube": 445,
+    "curtidas_youtube": 19
    },
    {
     "titulo": "Dez parcelas pequenas somaram uma conta grande",
@@ -897,7 +909,7 @@
     "primeira_fala": "O Téo comprou a batedeira e ficou sem pão!",
     "assistiu_pct": 41,
     "quando": "2026-12-20",
-    "views_youtube": 435,
+    "views_youtube": 436,
     "curtidas_youtube": 8
    },
    {
@@ -908,20 +920,8 @@
     "primeira_fala": "Tem um sócio escondido em cada pão da padaria.",
     "assistiu_pct": null,
     "quando": "2026-12-22",
-    "views_youtube": 309,
+    "views_youtube": 329,
     "curtidas_youtube": 10
-   },
-   {
-    "titulo": "O Téo pagou vinte reais pra ficar parado na feira",
-    "tipo": "novela",
-    "gancho": "grito",
-    "primeira_fala": "Vinte reais só pra ficar parado na feira?!",
-    "assistiu_pct": null,
-    "quando": "2026-12-23",
-    "views_youtube": 0,
-    "curtidas_youtube": 0,
-    "curtidas_instagram": 7,
-    "comentarios_instagram": 1
    },
    {
     "titulo": "Por que o pão subiu cinco centavos",
@@ -981,6 +981,10 @@
   "opcaoA": "compra uma camiseta lisa no brechó.",
   "opcaoB": "compra ração e uma caminha pros pintinhos.",
   "youtube": {
+   "comentarios": 0
+  },
+  "instagram": {
+   "curtidas": 6,
    "comentarios": 0
   },
   "vencedor": null,
@@ -1080,7 +1084,7 @@
     "tipo": "novela",
     "gancho": "fim_primeiro",
     "primeira_fala": "O Léo saiu da barbearia com quatro pintinhos no colo!",
-    "assistiu_pct": 76,
+    "assistiu_pct": 75,
     "quando": "2026-12-19",
     "views_youtube": 1075,
     "curtidas_youtube": 11,
@@ -1112,33 +1116,35 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "O Novo Léo: dia 6",
-    "tipo": "novela",
-    "gancho": "grito",
-    "primeira_fala": "Clara! Trouxe um buquê novinho pra você!",
-    "assistiu_pct": null,
-    "quando": "2026-12-22",
-    "views_youtube": 122,
-    "curtidas_youtube": 3,
-    "curtidas_instagram": 8,
-    "comentarios_instagram": 1
-   },
-   {
     "titulo": "O Novo Léo: dia 7",
     "tipo": "novela",
     "gancho": "segredo",
     "primeira_fala": "Com quem o Léo fala sozinho às seis da manhã?",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 167,
-    "curtidas_youtube": 4
+    "views_youtube": 330,
+    "curtidas_youtube": 5,
+    "curtidas_instagram": 6,
+    "comentarios_instagram": 0
+   },
+   {
+    "titulo": "O Novo Léo: dia 6",
+    "tipo": "novela",
+    "gancho": "grito",
+    "primeira_fala": "Clara! Trouxe um buquê novinho pra você!",
+    "assistiu_pct": null,
+    "quando": "2026-12-22",
+    "views_youtube": 124,
+    "curtidas_youtube": 3,
+    "curtidas_instagram": 8,
+    "comentarios_instagram": 1
    }
   ],
   "ganchos": [
    {
     "gancho": "fim_primeiro",
     "videos": 1,
-    "media_assistiu_pct": 76,
+    "media_assistiu_pct": 75,
     "media_views": 1075
    },
    {
@@ -1224,14 +1230,16 @@
      "ik": 1
     },
     "7": {
-     "yc": 4,
+     "yc": 5,
      "yk": 0,
-     "curtidas": 4,
-     "comentarios": 0
+     "curtidas": 11,
+     "comentarios": 0,
+     "ic": 6,
+     "ik": 0
     }
    },
    "seguidores_novos": 121,
-   "total": 734
+   "total": 741
   }
  }
 }
