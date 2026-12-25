@@ -1,0 +1,345 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "fim_primeiro",
+ "titulo": "Ele riu do carro velho da vó. Depois pediu carona",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Ele riu do carro velho da vó. Depois pediu carona 🚗",
+  "descricao": "O gerente comprou carro zero pra impressionar a rua. A Dona Cida continuou com o velhinho dela.\nCarro novo parcelado ou velho pago?\nValores ilustrativos, não é recomendação de investimento.\n#carro #dinheiro #educacaofinanceira #desenhoanimado",
+  "tags": [
+   "carro",
+   "carro velho",
+   "financiamento",
+   "dinheiro",
+   "educação financeira",
+   "desenho animado",
+   "economizar",
+   "animação",
+   "finanças"
+  ],
+  "tiktok": "Ele riu do carro velho da vó. Depois pediu carona 🚗 #carro #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Ele riu do carro velho da minha vó. Depois, pediu carona!",
+   "quem": "teo",
+   "fundo": "rua",
+   "destaque": [
+    "velho"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"><path d=\"M-210 90V10Q-200 -20 -130 -26L-90 -110H80L130 -26Q210 -20 214 20V90Z\" fill=\"#7fb3a2\"/><path d=\"M-76 -90H-10V-28H-108ZM12 -90H70L104 -28H12Z\" fill=\"#d9f4ff\"/><circle cx=\"-120\" cy=\"96\" r=\"46\" fill=\"#3a3344\"/><circle cx=\"126\" cy=\"96\" r=\"46\" fill=\"#3a3344\"/><circle cx=\"-120\" cy=\"96\" r=\"16\" fill=\"#fff\"/><circle cx=\"126\" cy=\"96\" r=\"16\" fill=\"#fff\"/></g><path d=\"M-40 20l34 10-10 26\" stroke=\"#a5572f\" stroke-width=\"12\" fill=\"none\"/>",
+     "lugar": "alto",
+     "quando": "velho",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "tudo",
+    "quando": "Depois"
+   },
+   "tranco": {
+    "quando": "carona"
+   }
+  },
+  {
+   "fala": "Dona Cida, isso aí ainda anda?",
+   "quem": "gerente",
+   "fundo": "rua",
+   "destaque": [
+    "anda"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"><path d=\"M-210 90V10Q-200 -20 -130 -26L-90 -110H80L130 -26Q210 -20 214 20V90Z\" fill=\"#7fb3a2\"/><path d=\"M-76 -90H-10V-28H-108ZM12 -90H70L104 -28H12Z\" fill=\"#d9f4ff\"/><circle cx=\"-120\" cy=\"96\" r=\"46\" fill=\"#3a3344\"/><circle cx=\"126\" cy=\"96\" r=\"46\" fill=\"#3a3344\"/><circle cx=\"-120\" cy=\"96\" r=\"16\" fill=\"#fff\"/><circle cx=\"126\" cy=\"96\" r=\"16\" fill=\"#fff\"/></g><path d=\"M-40 20l34 10-10 26\" stroke=\"#a5572f\" stroke-width=\"12\" fill=\"none\"/>",
+     "lugar": "alto",
+     "quando": "isso",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Anda. E está pago.",
+   "quem": "cida",
+   "fundo": "rua",
+   "destaque": [
+    "pago"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto",
+   "carimbo": {
+    "texto": "PAGO",
+    "cor": "verde",
+    "quando": "pago"
+   }
+  },
+  {
+   "fala": "O meu é zero! Só mil e duzentos por mês.",
+   "quem": "gerente",
+   "fundo": "rua",
+   "destaque": [
+    "zero"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"><path d=\"M-226 86V20Q-210 -20 -120 -30Q-60 -110 20 -110Q100 -106 140 -30Q226 -20 230 30V86Z\" fill=\"#e3262e\"/><path d=\"M-94 -30Q-50 -88 0 -90V-30ZM22 -90Q80 -86 110 -30H22Z\" fill=\"#d9f4ff\"/><circle cx=\"-128\" cy=\"92\" r=\"48\" fill=\"#2b2440\"/><circle cx=\"134\" cy=\"92\" r=\"48\" fill=\"#2b2440\"/><circle cx=\"-128\" cy=\"92\" r=\"24\" fill=\"#ffd02e\"/><circle cx=\"134\" cy=\"92\" r=\"24\" fill=\"#ffd02e\"/></g><path d=\"M170 -120l16 34 34 6-26 24 6 34-30-18-30 18 6-34-26-24 34-6Z\" fill=\"#fff\" opacity=\".9\"/>",
+     "lugar": "alto",
+     "quando": "zero",
+     "mudo": true
+    }
+   ],
+   "tranco": {
+    "quando": "zero"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Mil e duzentos por mês, vó!",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "Mil"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Isso é só a parcela, meu filho. Soma o resto.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "parcela"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Seguro, imposto e gasolina, todo santo mês.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "santo"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "titulo": "CARRO ZERO",
+    "linhas": [
+     [
+      "Parcela",
+      "- 1.200"
+     ],
+     [
+      "Seguro",
+      "- 300"
+     ],
+     [
+      "Imposto",
+      "- 200"
+     ],
+     [
+      "Gasolina",
+      "- 400"
+     ]
+    ],
+    "total": "R$ 2.100 POR MÊS"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "No terceiro mês, o carro zero parou de sair.",
+   "quem": "teo",
+   "fundo": "rua",
+   "destaque": [
+    "sair"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"><path d=\"M-226 86V20Q-210 -20 -120 -30Q-60 -110 20 -110Q100 -106 140 -30Q226 -20 230 30V86Z\" fill=\"#e3262e\"/><path d=\"M-94 -30Q-50 -88 0 -90V-30ZM22 -90Q80 -86 110 -30H22Z\" fill=\"#d9f4ff\"/><circle cx=\"-128\" cy=\"92\" r=\"48\" fill=\"#2b2440\"/><circle cx=\"134\" cy=\"92\" r=\"48\" fill=\"#2b2440\"/><circle cx=\"-128\" cy=\"92\" r=\"24\" fill=\"#ffd02e\"/><circle cx=\"134\" cy=\"92\" r=\"24\" fill=\"#ffd02e\"/></g><path d=\"M170 -120l16 34 34 6-26 24 6 34-30-18-30 18 6-34-26-24 34-6Z\" fill=\"#fff\" opacity=\".9\"/>",
+     "lugar": "alto",
+     "quando": "carro",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "É que eu gosto de caminhar.",
+   "quem": "gerente",
+   "fundo": "rua",
+   "destaque": [
+    "caminhar"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Faltava dinheiro pra gasolina.",
+   "quem": "teo",
+   "fundo": "rua",
+   "destaque": [
+    "gasolina"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"><path d=\"M-226 86V20Q-210 -20 -120 -30Q-60 -110 20 -110Q100 -106 140 -30Q226 -20 230 30V86Z\" fill=\"#e3262e\"/><path d=\"M-94 -30Q-50 -88 0 -90V-30ZM22 -90Q80 -86 110 -30H22Z\" fill=\"#d9f4ff\"/><circle cx=\"-128\" cy=\"92\" r=\"48\" fill=\"#2b2440\"/><circle cx=\"134\" cy=\"92\" r=\"48\" fill=\"#2b2440\"/><circle cx=\"-128\" cy=\"92\" r=\"24\" fill=\"#ffd02e\"/><circle cx=\"134\" cy=\"92\" r=\"24\" fill=\"#ffd02e\"/></g><path d=\"M170 -120l16 34 34 6-26 24 6 34-30-18-30 18 6-34-26-24 34-6Z\" fill=\"#fff\" opacity=\".9\"/>",
+     "lugar": "alto_direita",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "gasolina"
+   }
+  },
+  {
+   "fala": "Dona Cida, a senhora vai pro centro?",
+   "quem": "gerente",
+   "fundo": "rua",
+   "destaque": [
+    "centro"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"><path d=\"M-210 90V10Q-200 -20 -130 -26L-90 -110H80L130 -26Q210 -20 214 20V90Z\" fill=\"#7fb3a2\"/><path d=\"M-76 -90H-10V-28H-108ZM12 -90H70L104 -28H12Z\" fill=\"#d9f4ff\"/><circle cx=\"-120\" cy=\"96\" r=\"46\" fill=\"#3a3344\"/><circle cx=\"126\" cy=\"96\" r=\"46\" fill=\"#3a3344\"/><circle cx=\"-120\" cy=\"96\" r=\"16\" fill=\"#fff\"/><circle cx=\"126\" cy=\"96\" r=\"16\" fill=\"#fff\"/></g><path d=\"M-40 20l34 10-10 26\" stroke=\"#a5572f\" stroke-width=\"12\" fill=\"none\"/>",
+     "lugar": "alto",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Entra, meu filho. Só não bate a porta, que ela cai.",
+   "quem": "cida",
+   "fundo": "rua",
+   "destaque": [
+    "porta"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E você: carro novo parcelado, ou velho pago?",
+   "quem": "teo",
+   "fundo": "rua",
+   "destaque": [
+    "parcelado"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"><path d=\"M-210 90V10Q-200 -20 -130 -26L-90 -110H80L130 -26Q210 -20 214 20V90Z\" fill=\"#7fb3a2\"/><path d=\"M-76 -90H-10V-28H-108ZM12 -90H70L104 -28H12Z\" fill=\"#d9f4ff\"/><circle cx=\"-120\" cy=\"96\" r=\"46\" fill=\"#3a3344\"/><circle cx=\"126\" cy=\"96\" r=\"46\" fill=\"#3a3344\"/><circle cx=\"-120\" cy=\"96\" r=\"16\" fill=\"#fff\"/><circle cx=\"126\" cy=\"96\" r=\"16\" fill=\"#fff\"/></g><path d=\"M-40 20l34 10-10 26\" stroke=\"#a5572f\" stroke-width=\"12\" fill=\"none\"/>",
+     "lugar": "alto_esquerda",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"><path d=\"M-226 86V20Q-210 -20 -120 -30Q-60 -110 20 -110Q100 -106 140 -30Q226 -20 230 30V86Z\" fill=\"#e3262e\"/><path d=\"M-94 -30Q-50 -88 0 -90V-30ZM22 -90Q80 -86 110 -30H22Z\" fill=\"#d9f4ff\"/><circle cx=\"-128\" cy=\"92\" r=\"48\" fill=\"#2b2440\"/><circle cx=\"134\" cy=\"92\" r=\"48\" fill=\"#2b2440\"/><circle cx=\"-128\" cy=\"92\" r=\"24\" fill=\"#ffd02e\"/><circle cx=\"134\" cy=\"92\" r=\"24\" fill=\"#ffd02e\"/></g><path d=\"M170 -120l16 34 34 6-26 24 6 34-30-18-30 18 6-34-26-24 34-6Z\" fill=\"#fff\" opacity=\".9\"/>",
+     "lugar": "alto_direita",
+     "quando": "parcelado",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  }
+ ]
+}

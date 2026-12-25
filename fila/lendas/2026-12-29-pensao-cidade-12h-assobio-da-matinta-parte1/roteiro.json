@@ -1,0 +1,802 @@
+{
+ "serie": "pensao",
+ "modelo": "suspense",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, NUNCA responda um assobio de noite (Parte 1)",
+ "musica": "suspense",
+ "textos": {
+  "shorts_titulo": "Nessa cidade, NUNCA responda um assobio de noite 🌑 (Parte 1)",
+  "descricao": "Todo mundo tranca a janela quando ela assobia. O irmão da Lia assobiou de volta.\nVocê responderia? Comenta aí!\n#nessacidade #folclorebrasileiro #matintapereira #lendasbrasileiras #historiadeterror",
+  "tags": [
+   "nessa cidade",
+   "matinta pereira",
+   "folclore brasileiro",
+   "lendas brasileiras",
+   "história de terror",
+   "desenho animado"
+  ],
+  "tiktok": "Nessa cidade, NUNCA responda um assobio de noite 🌑 (Parte 1) #nessacidade #folclorebrasileiro #matintapereira"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, ninguém responde um assobio de noite.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "ninguém"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "matinta",
+     "lugar": [
+      830,
+      0.75,
+      650
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     835,
+     400,
+     2.2
+    ],
+    "para": [
+     560,
+     860,
+     0.85
+    ],
+    "quando": "assobio"
+   },
+   "lanterna": {
+    "de": [
+     540,
+     820
+    ],
+    "para": [
+     560,
+     900
+    ],
+    "acende": "assobio"
+   },
+   "chuva": true
+  },
+  {
+   "fala": "Ele vem de cima, bem fininho. Uma vez só.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "fininho"
+   ],
+   "objetos": [
+    {
+     "tipo": "matinta",
+     "lugar": [
+      830,
+      0.75,
+      650
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     830,
+     900,
+     1.2
+    ],
+    "para": [
+     840,
+     430,
+     1.7
+    ]
+   },
+   "lanterna": {
+    "de": [
+     540,
+     700
+    ],
+    "para": [
+     570,
+     720
+    ]
+   },
+   "onda": {
+    "texto": "FIIIU",
+    "lugar": [
+     400,
+     1060
+    ],
+    "quando": "fininho",
+    "som": "plim"
+   },
+   "chuva": true
+  },
+  {
+   "fala": "É a Matinta. Metade velha, metade pássaro.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "Matinta"
+   ],
+   "objetos": [
+    {
+     "tipo": "matinta",
+     "lugar": [
+      -300,
+      1.2,
+      0
+     ],
+     "anda": 40,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     -300,
+     900,
+     1.2
+    ],
+    "para": [
+     -260,
+     760,
+     1.7
+    ]
+   },
+   "lanterna": {
+    "de": [
+     540,
+     760
+    ],
+    "para": [
+     580,
+     800
+    ]
+   },
+   "chuva": true
+  },
+  {
+   "fala": "Se ninguém responde, ela vai embora.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "embora"
+   ],
+   "objetos": [
+    {
+     "tipo": "matinta",
+     "lugar": [
+      200,
+      0.8,
+      560
+     ],
+     "anda": -120,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     200,
+     560,
+     1.1
+    ],
+    "para": [
+     0,
+     560,
+     1.1
+    ]
+   },
+   "chuva": true
+  },
+  {
+   "fala": "Mas quem assobia de volta faz uma promessa pra ela.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "promessa"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "explica"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E, de manhã, ela bate na porta pra buscar.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "buscar"
+   ],
+   "objetos": [
+    {
+     "tipo": "matinta",
+     "lugar": [
+      880,
+      0.95,
+      0
+     ],
+     "quando": "buscar",
+     "atras": true,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     560,
+     900,
+     1.3
+    ],
+    "para": [
+     600,
+     860,
+     0.95
+    ]
+   },
+   "onda": {
+    "texto": "TOC TOC",
+    "lugar": [
+     430,
+     560
+    ],
+    "quando": "bate",
+    "som": "impacto"
+   },
+   "tranco": {
+    "quando": "buscar"
+   }
+  },
+  {
+   "fala": "A Dona Zefa respondeu uma vez, quando era nova.",
+   "quem": "lia",
+   "fundo": "rua_noite",
+   "destaque": [
+    "respondeu"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "chuva": true
+  },
+  {
+   "fala": "Eu achei que era o meu namorado, menina.",
+   "quem": "cida",
+   "fundo": "rua_noite",
+   "destaque": [
+    "namorado"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto",
+   "chuva": true
+  },
+  {
+   "fala": "Ela nunca contou o que a Matinta levou.",
+   "quem": "lia",
+   "fundo": "rua_noite",
+   "destaque": [
+    "levou"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "pensa"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   },
+   "lanterna": {
+    "de": [
+     540,
+     800
+    ],
+    "para": [
+     560,
+     820
+    ]
+   },
+   "pausa": 0.3,
+   "chuva": true
+  },
+  {
+   "fala": "Meu irmão, o Davi, ria disso tudo.",
+   "quem": "lia",
+   "fundo": "sala",
+   "destaque": [
+    "ria"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lia",
+     "pose": "bravo",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "É só um passarinho, Lia!",
+   "quem": "menino",
+   "fundo": "sala",
+   "destaque": [
+    "passarinho"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Na segunda, faltou luz na rua inteira.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "luz"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "pensa",
+     "lugar": [
+      250,
+      0.5
+     ]
+    },
+    {
+     "quem": "menino",
+     "pose": "normal",
+     "lugar": [
+      520,
+      0.42
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     400,
+     1040,
+     1.1
+    ],
+    "para": [
+     540,
+     900,
+     0.75
+    ],
+    "quando": "luz"
+   },
+   "tranco": {
+    "quando": "luz"
+   },
+   "chuva": true
+  },
+  {
+   "fala": "E, no escuro, eu ouvi. Fiiiu.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Fiiiu"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto",
+    "quando": "Fiiiu"
+   },
+   "onda": {
+    "texto": "FIIIU",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "Fiiiu",
+    "som": "plim"
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "Fica quieto, Davi.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Fica"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "feliz",
+     "lugar": "esquerda",
+     "tamanho": "pequeno"
+    },
+    {
+     "quem": "lia",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ele olhou pra mim, riu, e encheu a boca de ar.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "riu"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "canta"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   }
+  },
+  {
+   "fala": "Fiiiu!",
+   "quem": "menino",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Fiiiu"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "canta"
+    }
+   ],
+   "camera": "rosto",
+   "onda": {
+    "texto": "FIIIU!",
+    "lugar": [
+     540,
+     320
+    ],
+    "quando": "Fiiiu",
+    "som": "plim"
+   },
+   "tranco": {
+    "quando": "Fiiiu"
+   }
+  },
+  {
+   "fala": "Os grilos pararam. Todos, na mesma hora.",
+   "quem": "lia",
+   "fundo": "noite",
+   "destaque": [
+    "pararam"
+   ],
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto"
+    }
+   ],
+   "camera": "tudo",
+   "pausa": 0.5,
+   "chuva": true
+  },
+  {
+   "fala": "Alguma coisa pousou em cima da nossa casa.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "pousou"
+   ],
+   "objetos": [
+    {
+     "tipo": "matinta",
+     "lugar": [
+      830,
+      0.8,
+      650
+     ],
+     "quando": "pousou",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     830,
+     700,
+     1.1
+    ],
+    "para": [
+     840,
+     440,
+     1.6
+    ]
+   },
+   "onda": {
+    "texto": "TUM",
+    "lugar": [
+     400,
+     1080
+    ],
+    "quando": "pousou",
+    "som": "impacto"
+   },
+   "tranco": {
+    "quando": "pousou"
+   },
+   "lanterna": {
+    "de": [
+     540,
+     720
+    ],
+    "para": [
+     570,
+     740
+    ]
+   },
+   "chuva": true
+  },
+  {
+   "fala": "E uma voz de velha disse, bem devagar:",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "devagar"
+   ],
+   "objetos": [
+    {
+     "tipo": "matinta",
+     "lugar": [
+      830,
+      0.8,
+      650
+     ],
+     "inclina": -14,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     840,
+     380,
+     2
+    ],
+    "para": [
+     845,
+     330,
+     2.6
+    ]
+   },
+   "lanterna": {
+    "de": [
+     540,
+     860
+    ],
+    "para": [
+     550,
+     870
+    ]
+   },
+   "chuva": true
+  },
+  {
+   "fala": "Amanhã eu venho buscar.",
+   "quem": "velha",
+   "fundo": "vila_noite",
+   "destaque": [
+    "Amanhã"
+   ],
+   "objetos": [
+    {
+     "tipo": "matinta",
+     "lugar": [
+      830,
+      0.8,
+      650
+     ],
+     "inclina": 12,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     845,
+     320,
+     2.7
+    ],
+    "para": [
+     845,
+     310,
+     3
+    ]
+   },
+   "pausa": 0.4,
+   "chuva": true
+  },
+  {
+   "fala": "O Davi parou de rir.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "rir"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Buscar o quê, Lia?",
+   "quem": "menino",
+   "fundo": "sala_noite",
+   "destaque": [
+    "quê"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lia",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Eu não dormi. Fiquei olhando pra porta.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "porta"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "nervoso",
+     "lugar": [
+      180,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1000,
+     1.2
+    ],
+    "para": [
+     600,
+     900,
+     1.1
+    ]
+   }
+  },
+  {
+   "fala": "Às seis em ponto: toc, toc, toc.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "toc",
+    "toc",
+    "toc"
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "alto",
+     "texto": "06:00"
+    }
+   ],
+   "camera": {
+    "de": [
+     600,
+     900,
+     1
+    ],
+    "para": [
+     600,
+     850,
+     1.2
+    ]
+   },
+   "onda": {
+    "texto": "TOC TOC TOC",
+    "lugar": [
+     540,
+     1000
+    ],
+    "quando": "toc",
+    "som": "impacto"
+   },
+   "tranco": {
+    "quando": "toc"
+   }
+  },
+  {
+   "fala": "Eu olhei pra trás. A cama do Davi estava vazia.",
+   "quem": "lia",
+   "fundo": "sala",
+   "destaque": [
+    "vazia"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto",
+    "quando": "vazia"
+   },
+   "carimbo": {
+    "texto": "CONTINUA",
+    "cor": "vermelho",
+    "quando": "vazia"
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "Parte dois, às seis da tarde.",
+   "quem": "lia",
+   "fundo": "noite",
+   "destaque": [
+    "seis"
+   ],
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto"
+    }
+   ],
+   "camera": "tudo",
+   "chuva": true
+  }
+ ]
+}

@@ -1,0 +1,1002 @@
+{
+ "serie": "pensao",
+ "modelo": "suspense",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, toda casa deixa um sapato A MAIS na porta (Parte 1)",
+ "musica": "suspense",
+ "textos": {
+  "shorts_titulo": "Nessa cidade, toda casa deixa um sapato A MAIS na porta 👞 (Parte 1)",
+  "descricao": "Ele passa de madrugada, contando os sapatos. Se a conta não bater, ele para.\nQuantos sapatos tem na sua porta?\n#nessacidade #homemdosaco #folclorebrasileiro #lendasbrasileiras #historiadeterror",
+  "tags": [
+   "nessa cidade",
+   "homem do saco",
+   "folclore brasileiro",
+   "lendas brasileiras",
+   "história de terror",
+   "desenho animado"
+  ],
+  "tiktok": "Nessa cidade, toda casa deixa um sapato A MAIS na porta 👞 (Parte 1) #nessacidade #homemdosaco #folclorebrasileiro"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, toda casa deixa um sapato a mais na porta.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "mais"
+   ],
+   "objetos": [
+    {
+     "tipo": "saco_velho",
+     "lugar": [
+      860,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#3d7bff\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      420,
+      0.45,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#ff5f9a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      540,
+      0.45,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#8a4a2a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      660,
+      0.45,
+      0
+     ],
+     "quando": "mais",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     870,
+     880,
+     2
+    ],
+    "para": [
+     600,
+     920,
+     0.95
+    ],
+    "quando": "sapato"
+   },
+   "lanterna": {
+    "de": [
+     540,
+     820
+    ],
+    "para": [
+     540,
+     900
+    ],
+    "acende": "sapato"
+   }
+  },
+  {
+   "fala": "Porque ele passa de madrugada, contando.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "contando"
+   ],
+   "objetos": [
+    {
+     "tipo": "saco_velho",
+     "lugar": [
+      -300,
+      1.15,
+      0
+     ],
+     "anda": 90,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     -300,
+     950,
+     1.2
+    ],
+    "para": [
+     0,
+     950,
+     1
+    ]
+   },
+   "lanterna": {
+    "de": [
+     540,
+     820
+    ],
+    "para": [
+     560,
+     840
+    ]
+   },
+   "chuva": true
+  },
+  {
+   "fala": "O Homem do Saco.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "Homem"
+   ],
+   "objetos": [
+    {
+     "tipo": "saco_velho",
+     "lugar": [
+      400,
+      1.2,
+      0
+     ],
+     "inclina": -8,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     400,
+     900,
+     1.3
+    ],
+    "para": [
+     410,
+     760,
+     2.3
+    ]
+   },
+   "lanterna": {
+    "de": [
+     540,
+     860
+    ],
+    "para": [
+     540,
+     870
+    ]
+   },
+   "tranco": {
+    "quando": "Homem"
+   },
+   "chuva": true
+  },
+  {
+   "fala": "Um sapato, uma pessoa. Ele conta, e escuta.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "pessoa"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#3d7bff\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      420,
+      0.6,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#ff5f9a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      600,
+      0.6,
+      0
+     ],
+     "quando": "pessoa",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#ffc21a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      780,
+      0.6,
+      0
+     ],
+     "quando": "conta",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     600,
+     1250,
+     1.5
+    ],
+    "para": [
+     600,
+     1220,
+     1.2
+    ]
+   }
+  },
+  {
+   "fala": "Se sobra um sapato, tem alguém acordado, de guarda.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "acordado"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#3d7bff\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      400,
+      0.6,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#ff5f9a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      560,
+      0.6,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#ffc21a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      720,
+      0.6,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#8a4a2a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      890,
+      0.6,
+      0
+     ],
+     "quando": "acordado",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     600,
+     1220,
+     1.3
+    ],
+    "para": [
+     760,
+     1230,
+     1.6
+    ]
+   }
+  },
+  {
+   "fala": "E ele vai embora.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "embora"
+   ],
+   "objetos": [
+    {
+     "tipo": "saco_velho",
+     "lugar": [
+      600,
+      1.1,
+      0
+     ],
+     "anda": 120,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     600,
+     1000,
+     1
+    ],
+    "para": [
+     760,
+     1000,
+     0.9
+    ]
+   },
+   "chuva": true
+  },
+  {
+   "fala": "A Dona Zefa é a única que nunca põe sapato nenhum.",
+   "quem": "lia",
+   "fundo": "rua_noite",
+   "destaque": [
+    "nenhum"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "chuva": true
+  },
+  {
+   "fala": "Eu quero que ele pare, menina.",
+   "quem": "cida",
+   "fundo": "rua_noite",
+   "destaque": [
+    "quero"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4,
+   "chuva": true
+  },
+  {
+   "fala": "Eu achei que era coisa da idade.",
+   "quem": "lia",
+   "fundo": "rua_noite",
+   "destaque": [
+    "idade"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto",
+   "chuva": true
+  },
+  {
+   "fala": "Aqui em casa somos três. Eu, o Davi e a Bia.",
+   "quem": "lia",
+   "fundo": "sala",
+   "destaque": [
+    "três"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lia",
+     "pose": "normal",
+     "lugar": "centro"
+    },
+    {
+     "quem": "bia",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima",
+   "grande": {
+    "texto": "3",
+    "cor": "verde",
+    "quando": "três"
+   }
+  },
+  {
+   "fala": "Então na porta são sempre quatro.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "quatro"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#3d7bff\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      400,
+      0.6,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#ff5f9a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      560,
+      0.6,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#ffc21a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      720,
+      0.6,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#8a4a2a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      890,
+      0.6,
+      0
+     ],
+     "quando": "quatro",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     620,
+     1200,
+     1.2
+    ],
+    "para": [
+     640,
+     1220,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "O quarto é uma bota velha, do nosso avô.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "avô"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#8a4a2a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      620,
+      1.1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     620,
+     1200,
+     1.5
+    ],
+    "para": [
+     620,
+     1220,
+     1.8
+    ]
+   },
+   "lembranca": true
+  },
+  {
+   "fala": "Mas, na segunda, o Davi jogou bola com ela.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "ela"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "comemora",
+     "lugar": [
+      350,
+      0.5
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#8a4a2a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      700,
+      0.5,
+      60
+     ],
+     "quando": "bola",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     500,
+     1060,
+     1.4
+    ],
+    "para": [
+     520,
+     1010,
+     1.1
+    ]
+   }
+  },
+  {
+   "fala": "Esqueci lá no campinho, Lia.",
+   "quem": "menino",
+   "fundo": "sala_noite",
+   "destaque": [
+    "campinho"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Já era meia-noite.",
+   "quem": "lia",
+   "fundo": "noite",
+   "destaque": [
+    "meia-noite"
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "alto",
+     "texto": "00:00"
+    }
+   ],
+   "camera": "tudo",
+   "pausa": 0.3,
+   "chuva": true
+  },
+  {
+   "fala": "E eu ouvi o saco, arrastando na calçada.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "arrastando"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "onda": {
+    "texto": "SHHHRR",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "arrastando",
+    "som": "ronco"
+   }
+  },
+  {
+   "fala": "Ele parou na nossa porta.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "porta"
+   ],
+   "objetos": [
+    {
+     "tipo": "saco_velho",
+     "lugar": [
+      620,
+      1.1,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#3d7bff\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      300,
+      0.45,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#ff5f9a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      420,
+      0.45,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#ffc21a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      860,
+      0.45,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     600,
+     960,
+     1
+    ],
+    "para": [
+     620,
+     900,
+     1.4
+    ]
+   },
+   "lanterna": {
+    "de": [
+     540,
+     800
+    ],
+    "para": [
+     540,
+     820
+    ]
+   },
+   "tranco": {
+    "quando": "porta"
+   }
+  },
+  {
+   "fala": "Um. Dois. Três.",
+   "quem": "chefe",
+   "fundo": "porta",
+   "destaque": [
+    "Um"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#3d7bff\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      400,
+      0.7,
+      0
+     ],
+     "quando": "Um",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#ff5f9a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      600,
+      0.7,
+      0
+     ],
+     "quando": "Dois",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#ffc21a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      800,
+      0.7,
+      0
+     ],
+     "quando": "Três",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     600,
+     1200,
+     1.3
+    ],
+    "para": [
+     620,
+     1220,
+     1.5
+    ]
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "Silêncio. Um silêncio enorme.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "enorme"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lia",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Falta um.",
+   "quem": "chefe",
+   "fundo": "porta",
+   "destaque": [
+    "um"
+   ],
+   "objetos": [
+    {
+     "tipo": "saco_velho",
+     "lugar": [
+      620,
+      1.2,
+      0
+     ],
+     "inclina": 14,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     620,
+     800,
+     2
+    ],
+    "para": [
+     625,
+     740,
+     3
+    ]
+   },
+   "lanterna": {
+    "de": [
+     540,
+     860
+    ],
+    "para": [
+     540,
+     870
+    ]
+   },
+   "pausa": 0.6
+  },
+  {
+   "fala": "A maçaneta mexeu. E parou.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "parou"
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "alto",
+     "quando": "mexeu"
+    }
+   ],
+   "camera": {
+    "de": [
+     600,
+     900,
+     1.2
+    ],
+    "para": [
+     780,
+     820,
+     2.4
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "A gente ficou abraçado até o dia clarear.",
+   "quem": "lia",
+   "fundo": "sala",
+   "destaque": [
+    "clarear"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lia",
+     "pose": "nervoso",
+     "lugar": "centro"
+    },
+    {
+     "quem": "bia",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Quando eu abri, tinha quatro sapatos.",
+   "quem": "lia",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "quatro"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto",
+     "lugar": [
+      200,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#3d7bff\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      420,
+      0.5,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#ff5f9a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      560,
+      0.5,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"scale(1)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#ffc21a\" stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-154 150H164\" stroke=\"#fff\" stroke-width=\"16\"/><path d=\"M-60 40l40 -14M-40 66l44 -16\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      700,
+      0.5,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"translate(0 40) scale(.72)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#e3262e\" stroke=\"#140a24\" stroke-width=\"16\" stroke-linejoin=\"round\"/><path d=\"M-110 40Q-60 70 -20 40\" stroke=\"#fff\" stroke-width=\"14\" fill=\"none\"/><circle cx=\"-14\" cy=\"44\" r=\"14\" fill=\"#ffd02e\"/></g>",
+     "lugar": [
+      850,
+      0.7,
+      0
+     ],
+     "quando": "quatro",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     400,
+     1050,
+     1.2
+    ],
+    "para": [
+     640,
+     1180,
+     1.3
+    ]
+   },
+   "pausa": 0.3,
+   "chuva": true
+  },
+  {
+   "fala": "E o quarto não era nosso.",
+   "quem": "lia",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "nosso"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"translate(0 40) scale(.72)\"><path d=\"M-150 150V40Q-150 0 -110 0H-40Q-20 60 60 74Q160 86 160 150Z\" fill=\"#e3262e\" stroke=\"#140a24\" stroke-width=\"16\" stroke-linejoin=\"round\"/><path d=\"M-110 40Q-60 70 -20 40\" stroke=\"#fff\" stroke-width=\"14\" fill=\"none\"/><circle cx=\"-14\" cy=\"44\" r=\"14\" fill=\"#ffd02e\"/></g>",
+     "lugar": [
+      620,
+      1.2,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     620,
+     1180,
+     1.6
+    ],
+    "para": [
+     620,
+     1220,
+     2.2
+    ]
+   },
+   "carimbo": {
+    "texto": "CONTINUA",
+    "cor": "vermelho",
+    "quando": "nosso"
+   },
+   "tranco": {
+    "quando": "nosso"
+   },
+   "pausa": 0.4,
+   "chuva": true
+  },
+  {
+   "fala": "Parte dois, às seis da tarde.",
+   "quem": "lia",
+   "fundo": "noite",
+   "destaque": [
+    "seis"
+   ],
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto"
+    }
+   ],
+   "camera": "tudo",
+   "chuva": true
+  }
+ ]
+}

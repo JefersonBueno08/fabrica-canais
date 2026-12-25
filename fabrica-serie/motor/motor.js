@@ -18,6 +18,7 @@ const ELENCO = { lia:p => ELENCO.menina(p), bia:p => ELENCO.miuda(p), lurdes:LUR
   chefe:gente({ pele:'#e0a27c', som:'#bf7c55', cab:'#5a4a44', roupa:'#3b4a7a', roupaS:'#2b365c', gravata:'#e3262e', longa:true }, careca),
   cliente:gente({ pele:'#8d5a3b', som:'#6d4229', cab:'#22141f', roupa:'#3d7bff', roupaS:'#2c5cc4' }, curto),
   freguesa:gente({ pele:'#c98a5c', som:'#a56a40', cab:'#3d1a0b', roupa:'#b0568a', roupaS:'#8b3f6b' }, comprido),
+  velha:gente({ pele:'#c9a183', som:'#a67f62', cab:'#e6e2ee', roupa:'#3a2d5c', roupaS:'#241a3a' }, c => P('M-158 130L-176 190L-140 168L-122 206L-92 168L-60 200L-40 140H40L60 200L92 168L122 206L140 168L176 190L158 130Z', c.cab, 9) + comprido(c) + `<path d="M-142 -30Q-152 60 -146 142M-120 40Q-128 90 -120 142M142 -30Q152 60 146 142M120 40Q128 90 120 142M-14 -172Q-90 -150 -116 -64M14 -172Q90 -150 116 -64M-6 -160Q-50 -146 -78 -112M8 -160Q50 -146 74 -106" fill="none" stroke="#a79fbd" stroke-width="7" stroke-linecap="round"/><path d="M-92 34q14 10 30 6M92 34q-14 10 -30 6M-40 -92Q0 -100 40 -92" fill="none" stroke="#a67f62" stroke-width="6" stroke-linecap="round"/>`),
   menino:gente({ pele:'#e9a877', som:'#cf8656', cab:'#a5572f', roupa:'#ffc21a', roupaS:'#d89a10' }, curto),
   miuda:gente({ pele:'#a86a44', som:'#87502f', cab:'#2a1a14', roupa:'#8fd3ff', roupaS:'#5fb0e6' }, comprido),
   menina:gente({ pele:'#7b4a2e', som:'#5f3621', cab:'#2f2430', roupa:'#ff5f9a', roupaS:'#d43f78' }, comprido),

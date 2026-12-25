@@ -1,0 +1,694 @@
+{
+ "serie": "pensao",
+ "modelo": "suspense",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Ela não conseguia se mexer, e a Pisadeira foi na irmã (Parte 2)",
+ "musica": "suspense",
+ "textos": {
+  "shorts_titulo": "Ela não conseguia se mexer, e a Pisadeira foi na irmã 😨 (Parte 2)",
+  "descricao": "Paralisada na cama, a Lia só conseguia mexer um dedo. Foi o que bastou.\nDe que lado você dormiu hoje?\n#nessacidade #pisadeira #paralisiadosono #folclorebrasileiro #historiadeterror",
+  "tags": [
+   "nessa cidade",
+   "pisadeira",
+   "paralisia do sono",
+   "folclore brasileiro",
+   "lendas brasileiras",
+   "história de terror",
+   "desenho animado"
+  ],
+  "tiktok": "Ela não conseguia se mexer, e a Pisadeira foi na irmã 😨 (Parte 2) #nessacidade #pisadeira #paralisiadosono"
+ },
+ "cenas": [
+  {
+   "fala": "Eu acordei sem me mexer, e tinha alguém no teto.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "alguém"
+   ],
+   "objetos": [
+    {
+     "tipo": "pisadeira",
+     "lugar": [
+      620,
+      1,
+      560
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     620,
+     330,
+     2
+    ],
+    "para": [
+     620,
+     700,
+     1
+    ],
+    "quando": "alguém"
+   },
+   "lanterna": {
+    "de": [
+     540,
+     860
+    ],
+    "para": [
+     540,
+     900
+    ],
+    "acende": "alguém"
+   },
+   "tranco": {
+    "quando": "alguém"
+   }
+  },
+  {
+   "fala": "Nessa cidade, o nome dela é Pisadeira.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "Pisadeira"
+   ],
+   "objetos": [
+    {
+     "tipo": "pisadeira",
+     "lugar": [
+      830,
+      0.8,
+      650
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     830,
+     700,
+     1.1
+    ],
+    "para": [
+     840,
+     440,
+     1.7
+    ]
+   },
+   "lanterna": {
+    "de": [
+     540,
+     820
+    ],
+    "para": [
+     540,
+     840
+    ]
+   },
+   "chuva": true
+  },
+  {
+   "fala": "Ela senta no peito de quem dorme, e rouba o ar.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "rouba"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E ela estava descendo em cima da minha irmã.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "irmã"
+   ],
+   "objetos": [
+    {
+     "tipo": "pisadeira",
+     "lugar": [
+      620,
+      1.1,
+      420
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     620,
+     650,
+     1.3
+    ],
+    "para": [
+     620,
+     900,
+     1.6
+    ]
+   },
+   "lanterna": {
+    "de": [
+     540,
+     800
+    ],
+    "para": [
+     540,
+     860
+    ]
+   }
+  },
+  {
+   "fala": "Eu tentei gritar. Nada.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Nada"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Tentei o braço. Nada. A mão. Nada.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Nada"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Aí eu senti o dedinho.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "dedinho"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "alto",
+     "quando": "dedinho"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "A gente tem um código, eu e a Bia. Três batidas.",
+   "quem": "lia",
+   "fundo": "sala",
+   "destaque": [
+    "Bia"
+   ],
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ],
+   "camera": "aproxima",
+   "lembranca": true
+  },
+  {
+   "fala": "Eu bati na madeira. Toc.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Toc"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto",
+   "onda": {
+    "texto": "TOC",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "Toc",
+    "som": "impacto"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "A Pisadeira parou.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "parou"
+   ],
+   "objetos": [
+    {
+     "tipo": "pisadeira",
+     "lugar": [
+      620,
+      1.1,
+      150
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     620,
+     900,
+     1.5
+    ],
+    "para": [
+     620,
+     860,
+     1.8
+    ]
+   },
+   "lanterna": {
+    "de": [
+     540,
+     860
+    ],
+    "para": [
+     540,
+     870
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Toc.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Toc"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "onda": {
+    "texto": "TOC",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "Toc",
+    "som": "impacto"
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "Ela virou a cabeça. Bem devagar. Pra mim.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "devagar"
+   ],
+   "objetos": [
+    {
+     "tipo": "pisadeira",
+     "lugar": [
+      620,
+      1.15,
+      150
+     ],
+     "inclina": -26,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     620,
+     860,
+     1.9
+    ],
+    "para": [
+     620,
+     820,
+     3
+    ]
+   },
+   "lanterna": {
+    "de": [
+     540,
+     880
+    ],
+    "para": [
+     540,
+     890
+    ]
+   }
+  },
+  {
+   "fala": "E veio andando pela parede.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "parede"
+   ],
+   "objetos": [
+    {
+     "tipo": "pisadeira",
+     "lugar": [
+      850,
+      1.2,
+      100
+     ],
+     "anda": -90,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     800,
+     900,
+     1.2
+    ],
+    "para": [
+     560,
+     860,
+     1.7
+    ]
+   },
+   "tranco": {
+    "quando": "parede"
+   },
+   "onda": {
+    "texto": "RAAASC",
+    "lugar": [
+     540,
+     560
+    ],
+    "quando": "parede",
+    "som": "ronco"
+   }
+  },
+  {
+   "fala": "Ela sentou no meu peito. Eu não respirava mais.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "peito"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "lanterna": {
+    "de": [
+     540,
+     820
+    ],
+    "para": [
+     540,
+     830
+    ]
+   },
+   "tranco": {
+    "quando": "peito"
+   }
+  },
+  {
+   "fala": "Com o dedinho, eu bati a última vez.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "última"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto",
+   "onda": {
+    "texto": "TOC",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "última",
+    "som": "impacto"
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "Lia?",
+   "quem": "bia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Lia"
+   ],
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.6
+  },
+  {
+   "fala": "E foi só isso. Ela disse o meu nome.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "nome"
+   ],
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "canta"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "E o peso sumiu.",
+   "quem": "lia",
+   "fundo": "sala",
+   "destaque": [
+    "sumiu"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "comemora"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio",
+    "quando": "sumiu"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "A Dona Zefa me explicou no outro dia:",
+   "quem": "lia",
+   "fundo": "cozinha",
+   "destaque": [
+    "dia"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "A Pisadeira só fica com quem está sozinho, menina.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "sozinho"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Se alguém chama o seu nome, ela perde.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "perde"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Hoje a gente dorme de mão dada.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "dada"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "bia",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "mão"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Mas ontem eu vi marca de unha no teto.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "teto"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "pensa",
+     "lugar": [
+      250,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     600,
+     700,
+     1.2
+    ],
+    "quando": "teto"
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "Em cima da cama da vizinha. Que mora sozinha.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "vizinha"
+   ],
+   "objetos": [
+    {
+     "tipo": "pisadeira",
+     "lugar": [
+      830,
+      0.75,
+      650
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     0.85
+    ],
+    "para": [
+     835,
+     440,
+     1.7
+    ]
+   },
+   "lanterna": {
+    "de": [
+     540,
+     860
+    ],
+    "para": [
+     540,
+     860
+    ]
+   },
+   "chuva": true
+  },
+  {
+   "fala": "E você, de que lado dormiu hoje?",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "dormiu"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "aponta"
+    }
+   ],
+   "camera": "rosto"
+  }
+ ]
+}

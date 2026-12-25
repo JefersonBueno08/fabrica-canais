@@ -1,0 +1,696 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, a colher de pau TREME quando alguém mente",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Nessa cidade, a colher de pau TREME quando alguém mente 🥄",
+  "descricao": "Nessa cidade, ninguém mente perto da cozinha. Só a mentira da Dona Lurdes ninguém tinha percebido.\nQual mentira a sua mãe conta? Comenta aí!\n#nessacidade #mae #coisasdemae #historiaanimada #desenhoanimado",
+  "tags": [
+   "nessa cidade",
+   "coisas de mãe",
+   "mãe",
+   "mentira",
+   "desenho animado",
+   "história animada",
+   "lendas brasileiras"
+  ],
+  "tiktok": "Nessa cidade, a colher de pau TREME quando alguém mente 🥄 #nessacidade #mae #coisasdemae"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, a colher de pau treme quando alguém mente.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "treme"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      420,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 150V-40\" stroke=\"#22141f\" stroke-width=\"46\" stroke-linecap=\"round\"/><path d=\"M0 150V-40\" stroke=\"#c98a4b\" stroke-width=\"24\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"66\" ry=\"88\" fill=\"#d99c5a\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-116\" rx=\"38\" ry=\"56\" fill=\"#b87a3c\"/><path d=\"M-120 -150q-24 30 0 60M120 -150q24 30 0 60M-160 -170q-36 50 0 100M160 -170q36 50 0 100\" fill=\"none\" stroke=\"#ffd02e\" stroke-width=\"13\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      700,
+      1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     570,
+     1040,
+     1.3
+    ],
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "quando"
+   },
+   "tranco": {
+    "quando": "treme"
+   }
+  },
+  {
+   "fala": "Toda casa tem uma. E ela não perdoa.",
+   "quem": "saci",
+   "fundo": "cozinha",
+   "destaque": [
+    "uma"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "bravo"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 150V-40\" stroke=\"#22141f\" stroke-width=\"46\" stroke-linecap=\"round\"/><path d=\"M0 150V-40\" stroke=\"#c98a4b\" stroke-width=\"24\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"66\" ry=\"88\" fill=\"#d99c5a\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-116\" rx=\"38\" ry=\"56\" fill=\"#b87a3c\"/><path d=\"M-120 -150q-24 30 0 60M120 -150q24 30 0 60M-160 -170q-36 50 0 100M160 -170q36 50 0 100\" fill=\"none\" stroke=\"#ffd02e\" stroke-width=\"13\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita",
+     "quando": "perdoa",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Já tô chegando, Dona Lurdes!",
+   "quem": "lobisomem",
+   "fundo": "sala",
+   "destaque": [
+    "chegando"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita",
+     "texto": "JÁ TÔ INDO"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Ele estava de pijama. A colher pulou.",
+   "quem": "saci",
+   "fundo": "cozinha",
+   "destaque": [
+    "pulou"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "bravo"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 150V-40\" stroke=\"#22141f\" stroke-width=\"46\" stroke-linecap=\"round\"/><path d=\"M0 150V-40\" stroke=\"#c98a4b\" stroke-width=\"24\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"66\" ry=\"88\" fill=\"#d99c5a\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-116\" rx=\"38\" ry=\"56\" fill=\"#b87a3c\"/><path d=\"M-120 -150q-24 30 0 60M120 -150q24 30 0 60M-160 -170q-36 50 0 100M160 -170q36 50 0 100\" fill=\"none\" stroke=\"#ffd02e\" stroke-width=\"13\" stroke-linecap=\"round\"/>",
+     "lugar": "alto",
+     "quando": "colher",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "pulou"
+   },
+   "onda": {
+    "texto": "TREC TREC",
+    "lugar": [
+     540,
+     960
+    ],
+    "quando": "pulou",
+    "som": "impacto"
+   }
+  },
+  {
+   "fala": "Eu só comi um pedacinho!",
+   "quem": "iara",
+   "fundo": "cozinha",
+   "destaque": [
+    "um"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "doce",
+     "lugar": "alto_direita"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "A colher derrubou a panela.",
+   "quem": "saci",
+   "fundo": "cozinha",
+   "destaque": [
+    "panela"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 150V-40\" stroke=\"#22141f\" stroke-width=\"46\" stroke-linecap=\"round\"/><path d=\"M0 150V-40\" stroke=\"#c98a4b\" stroke-width=\"24\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"66\" ry=\"88\" fill=\"#d99c5a\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-116\" rx=\"38\" ry=\"56\" fill=\"#b87a3c\"/><path d=\"M-120 -150q-24 30 0 60M120 -150q24 30 0 60M-160 -170q-36 50 0 100M160 -170q36 50 0 100\" fill=\"none\" stroke=\"#ffd02e\" stroke-width=\"13\" stroke-linecap=\"round\"/>",
+     "lugar": "alto",
+     "quando": "colher",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima",
+   "onda": {
+    "texto": "BLAM",
+    "lugar": [
+     540,
+     960
+    ],
+    "quando": "panela",
+    "som": "impacto"
+   },
+   "tranco": {
+    "quando": "panela"
+   }
+  },
+  {
+   "fala": "Eu adoro segunda-feira!",
+   "quem": "gerente",
+   "fundo": "cidade",
+   "destaque": [
+    "adoro"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "comemora",
+     "lugar": [
+      1300,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Essa saiu voando pela janela.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "voando"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "susto",
+     "lugar": [
+      1300,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 150V-40\" stroke=\"#22141f\" stroke-width=\"46\" stroke-linecap=\"round\"/><path d=\"M0 150V-40\" stroke=\"#c98a4b\" stroke-width=\"24\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"66\" ry=\"88\" fill=\"#d99c5a\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-116\" rx=\"38\" ry=\"56\" fill=\"#b87a3c\"/><path d=\"M-120 -150q-24 30 0 60M120 -150q24 30 0 60M-160 -170q-36 50 0 100M160 -170q36 50 0 100\" fill=\"none\" stroke=\"#ffd02e\" stroke-width=\"13\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      1000,
+      0.7,
+      420
+     ],
+     "quando": "voando",
+     "anda": 140,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     1300,
+     1000,
+     1.1
+    ],
+    "para": [
+     1200,
+     800,
+     1
+    ]
+   }
+  },
+  {
+   "fala": "Aqui, a gente aprendeu a falar a verdade. Longe da cozinha.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "verdade"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   }
+  },
+  {
+   "fala": "Só a colher da Dona Lurdes nunca tremeu pra ela.",
+   "quem": "saci",
+   "fundo": "cozinha",
+   "destaque": [
+    "ela"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 150V-40\" stroke=\"#22141f\" stroke-width=\"46\" stroke-linecap=\"round\"/><path d=\"M0 150V-40\" stroke=\"#c98a4b\" stroke-width=\"24\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"66\" ry=\"88\" fill=\"#d99c5a\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-116\" rx=\"38\" ry=\"56\" fill=\"#b87a3c\"/>",
+     "lugar": "alto_direita",
+     "quando": "nunca",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "A mulher não mentia. Nunca.",
+   "quem": "saci",
+   "fundo": "cozinha",
+   "destaque": [
+    "mentia"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto",
+     "quando": "Nunca"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Aí veio um mês difícil na pensão.",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "difícil"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.9
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "A janta ficou pequena. E ela servia todo mundo primeiro.",
+   "quem": "saci",
+   "fundo": "sala_noite",
+   "destaque": [
+    "todo"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "centro"
+    },
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<ellipse cx=\"0\" cy=\"60\" rx=\"180\" ry=\"60\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-120 44Q-110 -60 0 -70Q110 -60 120 44Q0 90 -120 44Z\" fill=\"#f0a13c\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"-40\" cy=\"-10\" r=\"16\" fill=\"#36b87b\"/><circle cx=\"36\" cy=\"-24\" r=\"16\" fill=\"#e3262e\"/>",
+     "lugar": "alto",
+     "quando": "janta",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E a senhora, não vai comer?",
+   "quem": "saci",
+   "fundo": "sala_noite",
+   "destaque": [
+    "comer"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Eu já jantei, meu filho.",
+   "quem": "lurdes",
+   "fundo": "sala_noite",
+   "destaque": [
+    "jantei"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Lá na cozinha, alguma coisa tremeu.",
+   "quem": "saci",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "tremeu"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 150V-40\" stroke=\"#22141f\" stroke-width=\"46\" stroke-linecap=\"round\"/><path d=\"M0 150V-40\" stroke=\"#c98a4b\" stroke-width=\"24\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"66\" ry=\"88\" fill=\"#d99c5a\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-116\" rx=\"38\" ry=\"56\" fill=\"#b87a3c\"/><path d=\"M-120 -150q-24 30 0 60M120 -150q24 30 0 60M-160 -170q-36 50 0 100M160 -170q36 50 0 100\" fill=\"none\" stroke=\"#ffd02e\" stroke-width=\"13\" stroke-linecap=\"round\"/>",
+     "lugar": "centro",
+     "quando": "tremeu",
+     "mudo": true
+    }
+   ],
+   "camera": "tudo",
+   "onda": {
+    "texto": "TREC TREC",
+    "lugar": [
+     540,
+     420
+    ],
+    "quando": "tremeu",
+    "som": "impacto"
+   },
+   "tranco": {
+    "quando": "tremeu"
+   },
+   "pausa": 0.5
+  },
+  {
+   "fala": "Eu fui ver. O prato dela estava limpo.",
+   "quem": "saci",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "limpo"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<ellipse cx=\"0\" cy=\"60\" rx=\"180\" ry=\"60\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"50\" rx=\"112\" ry=\"34\" fill=\"#e8dcc8\"/>",
+     "lugar": "alto",
+     "quando": "prato",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Fazia uma semana que ela já tinha jantado.",
+   "quem": "saci",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "semana"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "lugar": "alto_direita",
+     "titulo": "JÁ FAZ",
+     "texto": "7",
+     "quando": "semana"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Mãe só mente pra gente não ficar triste.",
+   "quem": "saci",
+   "fundo": "sala_noite",
+   "destaque": [
+    "triste"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Eu não falei nada. Só dividi o meu.",
+   "quem": "saci",
+   "fundo": "sala_noite",
+   "destaque": [
+    "meu"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "segura",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<ellipse cx=\"0\" cy=\"60\" rx=\"180\" ry=\"60\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-120 44Q-110 -60 0 -70Q110 -60 120 44Q0 90 -120 44Z\" fill=\"#f0a13c\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"-40\" cy=\"-10\" r=\"16\" fill=\"#36b87b\"/><circle cx=\"36\" cy=\"-24\" r=\"16\" fill=\"#e3262e\"/>",
+     "lugar": "alto",
+     "quando": "dividi",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "O Lobisomem dividiu o dele. A Iara, também.",
+   "quem": "saci",
+   "fundo": "sala_noite",
+   "destaque": [
+    "também"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "vergonha",
+     "lugar": "centro"
+    },
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "também"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Gente, eu nem estou com fome.",
+   "quem": "lurdes",
+   "fundo": "sala_noite",
+   "destaque": [
+    "fome"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E a colher tremeu de novo.",
+   "quem": "saci",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "tremeu"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 150V-40\" stroke=\"#22141f\" stroke-width=\"46\" stroke-linecap=\"round\"/><path d=\"M0 150V-40\" stroke=\"#c98a4b\" stroke-width=\"24\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"66\" ry=\"88\" fill=\"#d99c5a\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-116\" rx=\"38\" ry=\"56\" fill=\"#b87a3c\"/><path d=\"M-120 -150q-24 30 0 60M120 -150q24 30 0 60M-160 -170q-36 50 0 100M160 -170q36 50 0 100\" fill=\"none\" stroke=\"#ffd02e\" stroke-width=\"13\" stroke-linecap=\"round\"/>",
+     "lugar": "centro",
+     "quando": "tremeu",
+     "mudo": true
+    }
+   ],
+   "camera": "tudo",
+   "tranco": {
+    "quando": "tremeu"
+   },
+   "onda": {
+    "texto": "TREC",
+    "lugar": [
+     540,
+     420
+    ],
+    "quando": "tremeu",
+    "som": "impacto"
+   }
+  },
+  {
+   "fala": "E a sua mãe? Qual é a mentira que ela conta?",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "conta"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "aponta",
+     "lugar": [
+      420,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 150V-40\" stroke=\"#22141f\" stroke-width=\"46\" stroke-linecap=\"round\"/><path d=\"M0 150V-40\" stroke=\"#c98a4b\" stroke-width=\"24\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-110\" rx=\"66\" ry=\"88\" fill=\"#d99c5a\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-116\" rx=\"38\" ry=\"56\" fill=\"#b87a3c\"/><path d=\"M-120 -150q-24 30 0 60M120 -150q24 30 0 60M-160 -170q-36 50 0 100M160 -170q36 50 0 100\" fill=\"none\" stroke=\"#ffd02e\" stroke-width=\"13\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      700,
+      1,
+      0
+     ],
+     "quando": "mentira",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "mentira"
+   }
+  }
+ ]
+}

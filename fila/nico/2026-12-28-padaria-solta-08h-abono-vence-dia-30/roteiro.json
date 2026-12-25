@@ -1,0 +1,297 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "grito",
+ "titulo": "Tem gente deixando até R$ 1.621 pra trás, e vence dia 3012",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Tem gente deixando até R$ 1.621 pra trás, e vence dia 30/12 ⏰",
+  "descricao": "O abono salarial de 2026 pode ser sacado até 30/12/2026. Cerca de 240 mil pessoas ainda não sacaram, segundo o Ministério do Trabalho (Agência Brasil). Consulte no app Carteira de Trabalho Digital ou ligue 158. Cuidado com golpe: ninguém cobra pra liberar.\nMarca quem precisa ver isso!\nValores ilustrativos, não é recomendação de investimento.\n#abonosalarial #pis #dinheiro #educacaofinanceira #desenhoanimado",
+  "tags": [
+   "abono salarial",
+   "PIS",
+   "PASEP",
+   "abono 2026",
+   "carteira de trabalho digital",
+   "dinheiro",
+   "educação financeira",
+   "desenho animado",
+   "economizar",
+   "animação",
+   "finanças"
+  ],
+  "tiktok": "Tem gente deixando até R$ 1.621 pra trás, e vence dia 30/12 ⏰ #abonosalarial #pis #dinheiro"
+ },
+ "cenas": [
+  {
+   "fala": "Seu Beto! O seu prazo acaba em dois dias!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "Beto"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "tranco": {
+    "quando": "Beto"
+   },
+   "grande": {
+    "texto": "2 DIAS",
+    "cor": "vermelho",
+    "quando": "dois"
+   },
+   "camera": "rosto"
+  },
+  {
+   "fala": "Que dinheiro? Eu não tenho nada pra receber!",
+   "quem": "cliente",
+   "fundo": "padaria",
+   "destaque": [
+    "dinheiro"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true,
+   "camera": "aproxima"
+  },
+  {
+   "fala": "É o que todo mundo fala. O abono salarial vence dia trinta.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "todo"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "lugar": "alto",
+     "texto": "2",
+     "quando": "vence"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Duzentas e quarenta mil pessoas ainda não foram buscar.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "Duzentas"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "grande": {
+    "texto": "240 MIL",
+    "cor": "vermelho",
+    "quando": "Duzentas"
+   },
+   "tranco": {
+    "quando": "Duzentas"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E é quanto?",
+   "quem": "cliente",
+   "fundo": "padaria",
+   "destaque": [
+    "quanto"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "nota",
+     "lugar": "alto_direita",
+     "quando": "quanto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "De cento e trinta e seis até mil seiscentos e vinte e um reais.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "um"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "grande": {
+    "texto": "ATÉ R$ 1.621",
+    "cor": "verde",
+    "quando": "até"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Depende de quantos meses você trabalhou em dois mil e vinte e quatro.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "quatro"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E como eu sei se é meu?",
+   "quem": "cliente",
+   "fundo": "padaria",
+   "destaque": [
+    "meu"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "No aplicativo da Carteira de Trabalho Digital. É de graça.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "Carteira"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita",
+     "texto": "ABONO",
+     "quando": "Carteira"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E ninguém cobra pra liberar. Se cobrar, é golpe.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "cobrar"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "bravo"
+    }
+   ],
+   "carimbo": {
+    "texto": "É GOLPE",
+    "cor": "vermelho",
+    "quando": "golpe"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Dona Cida! O meu nome está aqui!",
+   "quem": "cliente",
+   "fundo": "padaria",
+   "destaque": [
+    "está"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita",
+     "texto": "OK",
+     "quando": "está"
+    }
+   ],
+   "tranco": {
+    "quando": "está"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Manda pra alguém que trabalhou em dois mil e vinte e quatro.",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "trabalhou"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Corre, que é só até dia trinta!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "Corre"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "lugar": "alto",
+     "texto": "2",
+     "quando": "trinta"
+    }
+   ],
+   "camera": "aproxima"
+  }
+ ]
+}

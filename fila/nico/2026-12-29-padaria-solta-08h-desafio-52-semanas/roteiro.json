@@ -1,0 +1,324 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "numero",
+ "titulo": "Comece com R$ 1 e termine o ano com R$ 1.378",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Comece com R$ 1 e termine o ano com R$ 1.378 🐷",
+  "descricao": "O desafio das 52 semanas: R$ 1 na primeira, R$ 2 na segunda, R$ 3 na terceira. A soma dá R$ 1.378.\nSalva esse vídeo e começa na primeira semana do ano!\nValores ilustrativos, não é recomendação de investimento.\n#desafio52semanas #anonovo #dinheiro #educacaofinanceira #desenhoanimado",
+  "tags": [
+   "desafio 52 semanas",
+   "guardar dinheiro",
+   "ano novo",
+   "dinheiro",
+   "educação financeira",
+   "desenho animado",
+   "economizar",
+   "animação",
+   "finanças"
+  ],
+  "tiktok": "Comece com R$ 1 e termine o ano com R$ 1.378 🐷 #desafio52semanas #anonovo #dinheiro"
+ },
+ "cenas": [
+  {
+   "fala": "Um real hoje vira mil trezentos e setenta e oito no Natal!",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "Um"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 1.378",
+    "cor": "verde",
+    "quando": "trezentos"
+   },
+   "tranco": {
+    "quando": "Um"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Mentira, Téo. Com um real?",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "Mentira"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true,
+   "camera": "afasta"
+  },
+  {
+   "fala": "É verdade. O ano tem cinquenta e duas semanas.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "semanas"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "grande": {
+    "texto": "52",
+    "cor": "verde",
+    "quando": "cinquenta"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Na primeira, você guarda um real. Na segunda, dois.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "dois"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "esquerda",
+     "quando": "primeira"
+    },
+    {
+     "tipo": "moeda",
+     "lugar": "direita",
+     "texto": "2",
+     "quando": "segunda"
+    }
+   ],
+   "camera": "afasta"
+  },
+  {
+   "fala": "Na terceira, três. E vai subindo.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "subindo"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto",
+     "texto": "3",
+     "quando": "terceira"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Só isso? Nem dá pra sentir!",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "sentir"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Sente no fim, dona Rosa. Olha dezembro.",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "fim"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "fim"
+   }
+  },
+  {
+   "fala": "Em dezembro, são cinquenta por semana. Duzentos no mês.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "mês"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 202",
+    "cor": "vermelho",
+    "quando": "Duzentos"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Em dezembro? Com presente pra comprar?",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "presente"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "presente",
+     "lugar": "alto",
+     "quando": "presente"
+    }
+   ],
+   "tranco": {
+    "quando": "presente"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Então faz ao contrário. Começa pelo cinquenta e dois.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "contrário"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "ideia",
+     "lugar": "alto",
+     "quando": "contrário"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Cada semana fica mais fácil. E a soma é a mesma.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "fácil"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "conta": {
+    "titulo": "52 SEMANAS",
+    "linhas": [
+     [
+      "Semana 1",
+      "52"
+     ],
+     [
+      "Semana 2",
+      "51"
+     ],
+     [
+      "Semana 52",
+      "1"
+     ]
+    ],
+    "total": "R$ 1.378"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E no Natal, eu guardo só um real!",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "um"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto",
+     "quando": "um"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Salva esse vídeo. Você começa do um ou do cinquenta e dois?",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "cinquenta"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_esquerda",
+     "quando": "um"
+    },
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "texto": "52",
+     "quando": "cinquenta"
+    }
+   ],
+   "camera": "aproxima"
+  }
+ ]
+}

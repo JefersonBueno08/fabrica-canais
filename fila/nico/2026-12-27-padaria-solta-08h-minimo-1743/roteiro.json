@@ -1,0 +1,274 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "numero",
+ "titulo": "Salário mínimo de R$ 1.743: o aumento dá quanto por dia?",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Salário mínimo de R$ 1.743: o aumento dá quanto por dia? 💰",
+  "descricao": "O salário mínimo passa a R$ 1.743 em 1º de janeiro, segundo o decreto publicado em 23/12/2026 (Agência Brasil). A Dona Cida fez a conta por dia.\nO que você faria com a diferença?\nValores ilustrativos, não é recomendação de investimento.\n#salariominimo #dinheiro #educacaofinanceira #desenhoanimado",
+  "tags": [
+   "salário mínimo 2027",
+   "salário mínimo",
+   "dinheiro",
+   "educação financeira",
+   "desenho animado",
+   "economizar",
+   "animação",
+   "finanças"
+  ],
+  "tiktok": "Salário mínimo de R$ 1.743: o aumento dá quanto por dia? 💰 #salariominimo #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Cento e vinte e dois reais a mais todo mês!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "Cento"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "+ R$ 122",
+    "cor": "verde",
+    "quando": "Cento"
+   },
+   "tranco": {
+    "quando": "Cento"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "É sério? O salário mínimo subiu?",
+   "quem": "cliente",
+   "fundo": "padaria",
+   "destaque": [
+    "subiu"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true,
+   "camera": "afasta"
+  },
+  {
+   "fala": "Já saiu no Diário Oficial. Em janeiro, vai a mil setecentos e quarenta e três.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "janeiro"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 1.743",
+    "cor": "verde",
+    "quando": "janeiro"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Então eu já posso pegar aquele celular parcelado!",
+   "quem": "cliente",
+   "fundo": "padaria",
+   "destaque": [
+    "parcelado"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita",
+     "quando": "celular"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Calma, Beto. Divide esse aumento por dia.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "dia"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Dá quatro reais por dia.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "quatro"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "titulo": "O AUMENTO",
+    "linhas": [
+     [
+      "Por mês",
+      "+ 122"
+     ],
+     [
+      "Dias",
+      "30"
+     ]
+    ],
+    "total": "R$ 4 POR DIA"
+   },
+   "tranco": {
+    "quando": "quatro"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Só isso? Eu já tinha gastado na minha cabeça!",
+   "quem": "cliente",
+   "fundo": "padaria",
+   "destaque": [
+    "gastado"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "gastado"
+   }
+  },
+  {
+   "fala": "É assim que o aumento some. Ele é gasto antes de chegar.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "antes"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E se ele guardar só a metade, vó?",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "metade"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto",
+     "quando": "metade"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Sessenta por mês. Em um ano, setecentos e vinte.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "vinte"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 720",
+    "cor": "verde",
+    "quando": "vinte"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E eu ia trocar isso por um celular.",
+   "quem": "cliente",
+   "fundo": "padaria",
+   "destaque": [
+    "celular"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E você? O que ia fazer com cento e vinte e dois a mais?",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "cento"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "grande": {
+    "texto": "+ R$ 122",
+    "cor": "verde",
+    "quando": "cento"
+   },
+   "camera": "aproxima"
+  }
+ ]
+}

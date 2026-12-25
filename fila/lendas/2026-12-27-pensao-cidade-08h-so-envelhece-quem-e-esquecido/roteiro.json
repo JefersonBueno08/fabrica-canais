@@ -1,0 +1,743 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, você só envelhece quando alguém te esquece",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Nessa cidade, você só envelhece quando alguém te esquece 🕰️",
+  "descricao": "Nessa cidade, cada pessoa que esquece de você é um ano a mais na sua cara.\nManda pra alguém que você não esqueceu.\n#nessacidade #amizade #historiaanimada #lendasbrasileiras #desenhoanimado",
+  "tags": [
+   "nessa cidade",
+   "amizade",
+   "lendas brasileiras",
+   "desenho animado",
+   "história animada",
+   "reflexão"
+  ],
+  "tiktok": "Nessa cidade, você só envelhece quando alguém te esquece 🕰️ #nessacidade #amizade #historiaanimada"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, você só envelhece quando alguém te esquece.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "esquece"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-120 -60Q-150 90 0 190Q150 90 120 -60Q60 10 0 0Q-60 10 -120 -60Z\" fill=\"#f2eef8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-50 60v50M0 70v60M50 60v50\" stroke=\"#c9c2d8\" stroke-width=\"10\" stroke-linecap=\"round\"/>",
+     "em": "saci",
+     "lugar": [
+      0,
+      -250,
+      0.62
+     ],
+     "quando": "esquece",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "envelhece"
+   },
+   "tranco": {
+    "quando": "esquece"
+   }
+  },
+  {
+   "fala": "Uma pessoa esqueceu, um ano a mais na sua cara.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "ano"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "explica",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": [
+      800,
+      0.6,
+      0
+     ],
+     "texto": "+1 ANO",
+     "quando": "ano"
+    }
+   ],
+   "camera": {
+    "de": [
+     490,
+     1030,
+     0.88
+    ],
+    "para": [
+     580,
+     1070,
+     1.1
+    ]
+   }
+  },
+  {
+   "fala": "A Iara canta na rádio todo dia. Tem noventa e nenhuma ruga.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "noventa"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta",
+     "lugar": [
+      1300,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "rádio"
+    }
+   ],
+   "grande": {
+    "texto": "90 ANOS",
+    "cor": "verde",
+    "quando": "noventa"
+   },
+   "camera": {
+    "de": [
+     1300,
+     1060,
+     1.51
+    ],
+    "para": [
+     1300,
+     1010,
+     1.24
+    ]
+   }
+  },
+  {
+   "fala": "O gerente parou de responder os amigos. Acordou careca.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "careca"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1
+    ],
+    "para": [
+     540,
+     900,
+     1.8
+    ],
+    "quando": "careca"
+   },
+   "tranco": {
+    "quando": "careca"
+   }
+  },
+  {
+   "fala": "E eu esqueci o meu próprio aniversário!",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "aniversário"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-120 -60Q-150 90 0 190Q150 90 120 -60Q60 10 0 0Q-60 10 -120 -60Z\" fill=\"#f2eef8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-50 60v50M0 70v60M50 60v50\" stroke=\"#c9c2d8\" stroke-width=\"10\" stroke-linecap=\"round\"/>",
+     "em": "saci",
+     "lugar": [
+      0,
+      -250,
+      0.62
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "doce",
+     "lugar": [
+      820,
+      0.6,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   }
+  },
+  {
+   "fala": "Eu mesmo conto, também? Conta. E conta dobrado.",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "também"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-120 -60Q-150 90 0 190Q150 90 120 -60Q60 10 0 0Q-60 10 -120 -60Z\" fill=\"#f2eef8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-50 60v50M0 70v60M50 60v50\" stroke=\"#c9c2d8\" stroke-width=\"10\" stroke-linecap=\"round\"/>",
+     "em": "saci",
+     "lugar": [
+      0,
+      -250,
+      0.8
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Por isso, aqui, ninguém deixa ninguém no vácuo.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "vácuo"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "normal",
+     "lugar": [
+      200,
+      0.55
+     ]
+    },
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.55
+     ]
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": [
+      880,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto",
+     "texto": "OI SUMIDO",
+     "quando": "vácuo"
+    }
+   ],
+   "camera": {
+    "de": [
+     480,
+     1030,
+     0.74
+    ],
+    "para": [
+     570,
+     1070,
+     0.92
+    ]
+   }
+  },
+  {
+   "fala": "Só a Dona Lurdes a gente não entendia.",
+   "quem": "saci",
+   "fundo": "pensao",
+   "destaque": [
+    "entendia"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "normal"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "A rua inteira ama ela. E todo dia nasce mais um fio branco.",
+   "quem": "saci",
+   "fundo": "sala",
+   "destaque": [
+    "branco"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "pensa"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto",
+    "quando": "branco"
+   }
+  },
+  {
+   "fala": "E toda noite, ela põe um prato a mais na mesa.",
+   "quem": "saci",
+   "fundo": "sala_noite",
+   "destaque": [
+    "mais"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "segura"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\"><ellipse cx=\"0\" cy=\"60\" rx=\"180\" ry=\"60\" fill=\"#fffaf0\"/><ellipse cx=\"0\" cy=\"46\" rx=\"110\" ry=\"34\" fill=\"#f0a13c\"/></g><path d=\"M-40 -20q-24 -40 0 -80t0 -80M40 -20q-24 -40 0 -80t0 -80\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\" stroke-linecap=\"round\" opacity=\".7\"/>",
+     "lugar": "alto",
+     "quando": "prato",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Dona Lurdes, esse prato é pra quem?",
+   "quem": "saci",
+   "fundo": "sala_noite",
+   "destaque": [
+    "quem"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Pra Celeste. A minha melhor amiga.",
+   "quem": "lurdes",
+   "fundo": "sala_noite",
+   "destaque": [
+    "amiga"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "A gente brigou por uma bobagem. Faz quarenta anos.",
+   "quem": "lurdes",
+   "fundo": "sala",
+   "destaque": [
+    "bobagem"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "bravo",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "bravo",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "afasta",
+   "lembranca": true
+  },
+  {
+   "fala": "Nunca mais ligou. Ela me esqueceu, menino.",
+   "quem": "lurdes",
+   "fundo": "sala_noite",
+   "destaque": [
+    "esqueceu"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu não aguentei. Peguei o prato e fui atrás da Celeste.",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "Celeste"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "confiante",
+     "lugar": [
+      -300,
+      0.6
+     ],
+     "anda": 120
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\"><ellipse cx=\"0\" cy=\"60\" rx=\"180\" ry=\"60\" fill=\"#fffaf0\"/><ellipse cx=\"0\" cy=\"46\" rx=\"110\" ry=\"34\" fill=\"#f0a13c\"/></g><path d=\"M-40 -20q-24 -40 0 -80t0 -80M40 -20q-24 -40 0 -80t0 -80\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\" stroke-linecap=\"round\" opacity=\".7\"/>",
+     "lugar": [
+      -120,
+      0.4,
+      150
+     ],
+     "anda": 120,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     -250,
+     1040,
+     1.2
+    ],
+    "para": [
+     150,
+     1040,
+     1
+    ]
+   }
+  },
+  {
+   "fala": "No fim da rua, uma casa. Pela janela, eu vi a mesa.",
+   "quem": "saci",
+   "fundo": "porta",
+   "destaque": [
+    "mesa"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": [
+      200,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1000,
+     1.2
+    ],
+    "para": [
+     600,
+     880,
+     1.3
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Tinha um prato a mais. Igualzinho ao dela.",
+   "quem": "saci",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "dela"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\"><ellipse cx=\"0\" cy=\"60\" rx=\"180\" ry=\"60\" fill=\"#fffaf0\"/><ellipse cx=\"0\" cy=\"46\" rx=\"110\" ry=\"34\" fill=\"#f0a13c\"/></g><path d=\"M-40 -20q-24 -40 0 -80t0 -80M40 -20q-24 -40 0 -80t0 -80\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\" stroke-linecap=\"round\" opacity=\".7\"/>",
+     "lugar": "alto",
+     "quando": "prato",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "dela"
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "A Lurdes me esqueceu faz quarenta anos.",
+   "quem": "cida",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "esqueceu"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Nenhuma das duas esqueceu. Então por que envelheceram?",
+   "quem": "saci",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "envelheceram"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto",
+     "quando": "envelheceram"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Porque a gente fingiu que esqueceu. Dói igual.",
+   "quem": "cida",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "fingiu"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Naquela noite, elas jantaram juntas.",
+   "quem": "saci",
+   "fundo": "sala_noite",
+   "destaque": [
+    "juntas"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "juntas"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E eu juro: de manhã, elas pareciam duas meninas.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "meninas"
+   ],
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "comemora",
+     "lugar": [
+      350,
+      0.55
+     ],
+     "anda": 40
+    },
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      680,
+      0.6
+     ],
+     "anda": 40
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "meninas"
+    }
+   ],
+   "camera": {
+    "de": [
+     500,
+     1060,
+     1.3
+    ],
+    "para": [
+     560,
+     1010,
+     0.95
+    ]
+   }
+  },
+  {
+   "fala": "Se você lembrou de alguém agora, chama essa pessoa.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "lembrou"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "aponta",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita",
+     "texto": "OI",
+     "quando": "chama"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ela acabou de ficar um ano mais nova.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "nova"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "nova"
+   },
+   "grande": {
+    "texto": "-1 ANO",
+    "cor": "verde",
+    "quando": "nova"
+   }
+  }
+ ]
+}

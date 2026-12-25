@@ -1,0 +1,324 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "grito",
+ "titulo": "Vó, troquei de número: o golpe que quase levou R$ 800",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "“Vó, troquei de número”: o golpe que quase levou R$ 800 📱",
+  "descricao": "O Téo nunca pediu dinheiro. Mas alguém com a foto dele pediu. O truque da Dona Cida é de graça: uma palavra secreta da família.\nManda pra sua mãe e pra sua vó!\nValores ilustrativos, não é recomendação de investimento.\n#golpe #golpedopix #dinheiro #educacaofinanceira #desenhoanimado",
+  "tags": [
+   "golpe do pix",
+   "golpe do whatsapp",
+   "golpe do número novo",
+   "segurança",
+   "dinheiro",
+   "educação financeira",
+   "desenho animado",
+   "economizar",
+   "animação",
+   "finanças"
+  ],
+  "tiktok": "“Vó, troquei de número”: o golpe que quase levou R$ 800 📱 #golpe #golpedopix #dinheiro"
+ },
+ "cenas": [
+  {
+   "fala": "Vó! Eu não pedi dinheiro nenhum!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "Vó"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "tranco": {
+    "quando": "Vó"
+   },
+   "camera": "rosto",
+   "onda": {
+    "texto": "NÃO!",
+    "lugar": [
+     540,
+     420
+    ],
+    "quando": "não",
+    "som": "impacto"
+   }
+  },
+  {
+   "fala": "Mas a mensagem tem a sua foto, menino.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "foto"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto",
+     "texto": "OI VÓ",
+     "quando": "foto"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Oi, vó, troquei de número. Me manda oitocentos?",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "número"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto",
+     "texto": "PIX R$ 800",
+     "quando": "oitocentos"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Eu já estava com o dedo no botão.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "dedo"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "alto_direita",
+     "quando": "dedo"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Foto qualquer um copia, vó.",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "copia"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "explica"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E o golpe sempre tem pressa. É urgente, é agora.",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "pressa"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "alto",
+     "texto": "AGORA",
+     "quando": "pressa"
+    }
+   ],
+   "tranco": {
+    "quando": "pressa"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Então deixa que eu respondo.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "respondo"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Meu neto, qual é a nossa palavra secreta?",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "secreta"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita",
+     "texto": "PALAVRA?",
+     "quando": "secreta"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Digitando. Parou. Digitando. Parou.",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "Parou"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto",
+     "texto": "...",
+     "quando": "Digitando"
+    }
+   ],
+   "camera": "afasta",
+   "pausa": 0.4
+  },
+  {
+   "fala": "E bloqueou a minha vó!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "bloqueou"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "carimbo": {
+    "texto": "BLOQUEADO",
+    "cor": "verde",
+    "quando": "bloqueou"
+   },
+   "tranco": {
+    "quando": "bloqueou"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Combina uma palavra com a sua família hoje.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "palavra"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "ideia",
+     "lugar": "alto",
+     "quando": "palavra"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Sem palavra, sem Pix. Nem se for eu chorando.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "Pix"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto",
+   "carimbo": {
+    "texto": "SEM PIX",
+    "cor": "vermelho",
+    "quando": "Pix"
+   }
+  },
+  {
+   "fala": "Manda pra sua vó. Antes que alguém mande no seu lugar.",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "alguém"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita",
+     "texto": "OI VÓ",
+     "quando": "alguém"
+    }
+   ],
+   "camera": "aproxima"
+  }
+ ]
+}

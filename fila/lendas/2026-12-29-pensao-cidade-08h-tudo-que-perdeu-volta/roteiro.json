@@ -1,0 +1,915 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, no fim do ano, tudo que você PERDEU volta",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Nessa cidade, no fim do ano, tudo que você PERDEU volta 🧦",
+  "descricao": "Na última semana do ano, o que você perdeu bate na sua porta. Até a tampa do pote. Quer dizer, quase.\nO que ia bater na sua porta hoje?\n#nessacidade #fimdeano #historiaanimada #lendasbrasileiras #desenhoanimado",
+  "tags": [
+   "nessa cidade",
+   "fim de ano",
+   "ano novo",
+   "desenho animado",
+   "história animada",
+   "lendas brasileiras",
+   "humor"
+  ],
+  "tiktok": "Nessa cidade, no fim do ano, tudo que você PERDEU volta 🧦 #nessacidade #fimdeano #historiaanimada"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, no fim do ano, tudo que você perdeu volta.",
+   "quem": "iara",
+   "fundo": "cidade",
+   "destaque": [
+    "volta"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "susto",
+     "lugar": [
+      760,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 -60V120Q0 160 40 150\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M-190 0Q-170 -170 0 -180Q170 -170 190 0Q140 -40 96 0Q50 -40 0 0Q-50 -40 -96 0Q-140 -40 -190 0Z\" fill=\"#8a4fd8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      560,
+      0.5,
+      0
+     ],
+     "anda": 60,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-60 -170H50V40Q60 70 120 80Q160 100 130 140H-20Q-70 130 -60 60Z\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-60 -120H50M-60 -70H50M-58 -20H50\" stroke=\"#fff\" stroke-width=\"16\"/><circle cx=\"-14\" cy=\"70\" r=\"9\" fill=\"#22141f\"/><circle cx=\"30\" cy=\"70\" r=\"9\" fill=\"#22141f\"/>",
+     "lugar": [
+      420,
+      0.5,
+      0
+     ],
+     "anda": 60,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 -40H130L104 150H-104Z\" fill=\"#8fe0d0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-144 -60H144V-20H-144Z\" fill=\"#c8f5ec\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"-36\" cy=\"50\" r=\"13\" fill=\"#22141f\"/><circle cx=\"36\" cy=\"50\" r=\"13\" fill=\"#22141f\"/><path d=\"M-24 90Q0 74 24 90\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      280,
+      0.5,
+      0
+     ],
+     "anda": 60,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     440,
+     1160,
+     2
+    ],
+    "para": [
+     560,
+     1010,
+     0.86
+    ],
+    "quando": "tudo"
+   },
+   "tranco": {
+    "quando": "volta"
+   }
+  },
+  {
+   "fala": "Vem andando pela rua, e bate na sua porta.",
+   "quem": "iara",
+   "fundo": "porta",
+   "destaque": [
+    "porta"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 -60V120Q0 160 40 150\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M-190 0Q-170 -170 0 -180Q170 -170 190 0Q140 -40 96 0Q50 -40 0 0Q-50 -40 -96 0Q-140 -40 -190 0Z\" fill=\"#8a4fd8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      450,
+      0.7,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-60 -170H50V40Q60 70 120 80Q160 100 130 140H-20Q-70 130 -60 60Z\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-60 -120H50M-60 -70H50M-58 -20H50\" stroke=\"#fff\" stroke-width=\"16\"/><circle cx=\"-14\" cy=\"70\" r=\"9\" fill=\"#22141f\"/><circle cx=\"30\" cy=\"70\" r=\"9\" fill=\"#22141f\"/>",
+     "lugar": [
+      650,
+      0.7,
+      0
+     ],
+     "quando": "bate",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     560,
+     1150,
+     1.3
+    ],
+    "para": [
+     600,
+     950,
+     1
+    ]
+   },
+   "onda": {
+    "texto": "TOC TOC",
+    "lugar": [
+     540,
+     480
+    ],
+    "quando": "bate",
+    "som": "impacto"
+   }
+  },
+  {
+   "fala": "O meu guarda-chuva voltou. Com onze amigos.",
+   "quem": "iara",
+   "fundo": "cidade",
+   "destaque": [
+    "onze"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": [
+      250,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 -60V120Q0 160 40 150\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M-190 0Q-170 -170 0 -180Q170 -170 190 0Q140 -40 96 0Q50 -40 0 0Q-50 -40 -96 0Q-140 -40 -190 0Z\" fill=\"#8a4fd8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      560,
+      0.45,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 -60V120Q0 160 40 150\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M-190 0Q-170 -170 0 -180Q170 -170 190 0Q140 -40 96 0Q50 -40 0 0Q-50 -40 -96 0Q-140 -40 -190 0Z\" fill=\"#8a4fd8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      700,
+      0.45,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 -60V120Q0 160 40 150\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M-190 0Q-170 -170 0 -180Q170 -170 190 0Q140 -40 96 0Q50 -40 0 0Q-50 -40 -96 0Q-140 -40 -190 0Z\" fill=\"#8a4fd8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      840,
+      0.45,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 -60V120Q0 160 40 150\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M-190 0Q-170 -170 0 -180Q170 -170 190 0Q140 -40 96 0Q50 -40 0 0Q-50 -40 -96 0Q-140 -40 -190 0Z\" fill=\"#8a4fd8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      980,
+      0.45,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "grande": {
+    "texto": "11",
+    "cor": "verde",
+    "quando": "onze"
+   },
+   "camera": {
+    "de": [
+     606,
+     1030,
+     0.7
+    ],
+    "para": [
+     696,
+     1070,
+     0.88
+    ]
+   }
+  },
+  {
+   "fala": "A meia do Lobisomem voltou casada. E com filhos.",
+   "quem": "iara",
+   "fundo": "cidade",
+   "destaque": [
+    "casada"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": [
+      250,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-60 -170H50V40Q60 70 120 80Q160 100 130 140H-20Q-70 130 -60 60Z\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-60 -120H50M-60 -70H50M-58 -20H50\" stroke=\"#fff\" stroke-width=\"16\"/><circle cx=\"-14\" cy=\"70\" r=\"9\" fill=\"#22141f\"/><circle cx=\"30\" cy=\"70\" r=\"9\" fill=\"#22141f\"/>",
+     "lugar": [
+      560,
+      0.6,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-60 -170H50V40Q60 70 120 80Q160 100 130 140H-20Q-70 130 -60 60Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-60 -120H50M-60 -70H50M-58 -20H50\" stroke=\"#ffd02e\" stroke-width=\"16\"/><circle cx=\"-14\" cy=\"70\" r=\"9\" fill=\"#22141f\"/><circle cx=\"30\" cy=\"70\" r=\"9\" fill=\"#22141f\"/>",
+     "lugar": [
+      700,
+      0.6,
+      0
+     ],
+     "quando": "casada",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-60 -170H50V40Q60 70 120 80Q160 100 130 140H-20Q-70 130 -60 60Z\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-60 -120H50M-60 -70H50M-58 -20H50\" stroke=\"#fff\" stroke-width=\"16\"/><circle cx=\"-14\" cy=\"70\" r=\"9\" fill=\"#22141f\"/><circle cx=\"30\" cy=\"70\" r=\"9\" fill=\"#22141f\"/>",
+     "lugar": [
+      820,
+      0.3,
+      0
+     ],
+     "quando": "filhos",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-60 -170H50V40Q60 70 120 80Q160 100 130 140H-20Q-70 130 -60 60Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-60 -120H50M-60 -70H50M-58 -20H50\" stroke=\"#ffd02e\" stroke-width=\"16\"/><circle cx=\"-14\" cy=\"70\" r=\"9\" fill=\"#22141f\"/><circle cx=\"30\" cy=\"70\" r=\"9\" fill=\"#22141f\"/>",
+     "lugar": [
+      900,
+      0.3,
+      0
+     ],
+     "quando": "filhos",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-60 -170H50V40Q60 70 120 80Q160 100 130 140H-20Q-70 130 -60 60Z\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-60 -120H50M-60 -70H50M-58 -20H50\" stroke=\"#fff\" stroke-width=\"16\"/><circle cx=\"-14\" cy=\"70\" r=\"9\" fill=\"#22141f\"/><circle cx=\"30\" cy=\"70\" r=\"9\" fill=\"#22141f\"/>",
+     "lugar": [
+      980,
+      0.3,
+      0
+     ],
+     "quando": "filhos",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1000,
+     1.4
+    ],
+    "para": [
+     700,
+     1080,
+     1.2
+    ]
+   }
+  },
+  {
+   "fala": "Os potes da Dona Lurdes chegaram em fila.",
+   "quem": "iara",
+   "fundo": "cidade",
+   "destaque": [
+    "fila"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      150,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 -40H130L104 150H-104Z\" fill=\"#8fe0d0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-144 -60H144V-20H-144Z\" fill=\"#c8f5ec\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"-36\" cy=\"50\" r=\"13\" fill=\"#22141f\"/><circle cx=\"36\" cy=\"50\" r=\"13\" fill=\"#22141f\"/><path d=\"M-24 90Q0 74 24 90\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      420,
+      0.45,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 -40H130L104 150H-104Z\" fill=\"#8fe0d0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-144 -60H144V-20H-144Z\" fill=\"#c8f5ec\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"-36\" cy=\"50\" r=\"13\" fill=\"#22141f\"/><circle cx=\"36\" cy=\"50\" r=\"13\" fill=\"#22141f\"/><path d=\"M-24 90Q0 74 24 90\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      560,
+      0.45,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 -40H130L104 150H-104Z\" fill=\"#8fe0d0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-144 -60H144V-20H-144Z\" fill=\"#c8f5ec\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"-36\" cy=\"50\" r=\"13\" fill=\"#22141f\"/><circle cx=\"36\" cy=\"50\" r=\"13\" fill=\"#22141f\"/><path d=\"M-24 90Q0 74 24 90\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      700,
+      0.45,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 -40H130L104 150H-104Z\" fill=\"#8fe0d0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-144 -60H144V-20H-144Z\" fill=\"#c8f5ec\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"-36\" cy=\"50\" r=\"13\" fill=\"#22141f\"/><circle cx=\"36\" cy=\"50\" r=\"13\" fill=\"#22141f\"/><path d=\"M-24 90Q0 74 24 90\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      840,
+      0.45,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 -40H130L104 150H-104Z\" fill=\"#8fe0d0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-144 -60H144V-20H-144Z\" fill=\"#c8f5ec\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"-36\" cy=\"50\" r=\"13\" fill=\"#22141f\"/><circle cx=\"36\" cy=\"50\" r=\"13\" fill=\"#22141f\"/><path d=\"M-24 90Q0 74 24 90\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      980,
+      0.45,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     400,
+     1050,
+     1.3
+    ],
+    "para": [
+     640,
+     1050,
+     1
+    ]
+   }
+  },
+  {
+   "fala": "As tampas, não. As tampas nunca voltam.",
+   "quem": "iara",
+   "fundo": "cidade",
+   "destaque": [
+    "tampas"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "bravo",
+     "lugar": [
+      400,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 -40H130L104 150H-104Z\" fill=\"#8fe0d0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-144 -60H144V-20H-144Z\" fill=\"#c8f5ec\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"-36\" cy=\"50\" r=\"13\" fill=\"#22141f\"/><circle cx=\"36\" cy=\"50\" r=\"13\" fill=\"#22141f\"/><path d=\"M-24 90Q0 74 24 90\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      640,
+      0.6,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "tampas"
+   }
+  },
+  {
+   "fala": "E o Saci perdeu a vergonha em março.",
+   "quem": "iara",
+   "fundo": "cidade",
+   "destaque": [
+    "março"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "canta",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   }
+  },
+  {
+   "fala": "Ela voltou ontem, bem no meio da dança.",
+   "quem": "iara",
+   "fundo": "palco",
+   "destaque": [
+    "dança"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "alto",
+     "quando": "dança"
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "dança"
+   }
+  },
+  {
+   "fala": "Só tem uma regra: abre a porta até meia-noite.",
+   "quem": "iara",
+   "fundo": "porta",
+   "destaque": [
+    "regra"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "explica",
+     "lugar": [
+      220,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "alto",
+     "texto": "00:00",
+     "quando": "meia-noite"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Se não abrir, vai embora pra sempre.",
+   "quem": "iara",
+   "fundo": "porta",
+   "destaque": [
+    "sempre"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 -60V120Q0 160 40 150\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M-190 0Q-170 -170 0 -180Q170 -170 190 0Q140 -40 96 0Q50 -40 0 0Q-50 -40 -96 0Q-140 -40 -190 0Z\" fill=\"#8a4fd8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      620,
+      0.7,
+      0
+     ],
+     "anda": 60,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     600,
+     1000,
+     1
+    ],
+    "para": [
+     760,
+     1100,
+     1.2
+    ]
+   },
+   "pausa": 0.2
+  },
+  {
+   "fala": "Toda noite, batiam no quarto da Dona Lurdes.",
+   "quem": "iara",
+   "fundo": "porta",
+   "destaque": [
+    "Lurdes"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste",
+     "lugar": [
+      250,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1000,
+     1.3
+    ],
+    "para": [
+     500,
+     900,
+     1.1
+    ]
+   },
+   "onda": {
+    "texto": "TOC TOC",
+    "lugar": [
+     560,
+     480
+    ],
+    "quando": "batiam",
+    "som": "impacto"
+   }
+  },
+  {
+   "fala": "E ela não abria.",
+   "quem": "iara",
+   "fundo": "sala_noite",
+   "destaque": [
+    "não"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "O que a senhora perdeu, Dona Lurdes?",
+   "quem": "iara",
+   "fundo": "sala_noite",
+   "destaque": [
+    "perdeu"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Nada que eu precise, filha.",
+   "quem": "lurdes",
+   "fundo": "sala_noite",
+   "destaque": [
+    "precise"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Última noite. Dez pra meia-noite. Eu espiei.",
+   "quem": "iara",
+   "fundo": "porta",
+   "destaque": [
+    "meia-noite"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "nervoso",
+     "lugar": [
+      220,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "alto",
+     "texto": "23:50"
+    }
+   ],
+   "camera": "aproxima",
+   "pausa": 0.3
+  },
+  {
+   "fala": "No degrau, tinha uma luzinha. Tremendo de frio.",
+   "quem": "iara",
+   "fundo": "porta",
+   "destaque": [
+    "Tremendo"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<circle r=\"150\" fill=\"#ffd02e\" opacity=\".3\"/><circle r=\"104\" fill=\"#ffd02e\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-56 -26q18 -26 36 0M20 -26q18 -26 36 0\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M-60 16H60Q50 80 0 80Q-50 80 -60 16Z\" fill=\"#a8242c\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      620,
+      0.6,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     600,
+     1000,
+     1
+    ],
+    "para": [
+     620,
+     1220,
+     2
+    ]
+   },
+   "lanterna": {
+    "de": [
+     560,
+     900
+    ],
+    "para": [
+     540,
+     880
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Era a gargalhada dela.",
+   "quem": "iara",
+   "fundo": "porta",
+   "destaque": [
+    "gargalhada"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "susto",
+     "lugar": [
+      250,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<circle r=\"150\" fill=\"#ffd02e\" opacity=\".3\"/><circle r=\"104\" fill=\"#ffd02e\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-56 -26q18 -26 36 0M20 -26q18 -26 36 0\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M-60 16H60Q50 80 0 80Q-50 80 -60 16Z\" fill=\"#a8242c\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      620,
+      0.9,
+      0
+     ],
+     "cresce": [
+      0.6,
+      1.1
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     500,
+     1100,
+     1.3
+    ],
+    "para": [
+     600,
+     1120,
+     1.6
+    ]
+   }
+  },
+  {
+   "fala": "Eu perdi no dia em que a pensão ficou vazia.",
+   "quem": "lurdes",
+   "fundo": "sala",
+   "destaque": [
+    "vazia"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "camera": "afasta",
+   "lembranca": true
+  },
+  {
+   "fala": "E se eu abrir, e ela for embora de novo?",
+   "quem": "lurdes",
+   "fundo": "sala_noite",
+   "destaque": [
+    "novo"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Olha pra trás, Dona Lurdes.",
+   "quem": "iara",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Lurdes"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": "centro"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima",
+   "pausa": 0.3
+  },
+  {
+   "fala": "A pensão estava cheia.",
+   "quem": "iara",
+   "fundo": "sala",
+   "destaque": [
+    "cheia"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "cheia"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Ela abriu. E a rua inteira ouviu.",
+   "quem": "iara",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "abriu"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      620,
+      0.62
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<circle r=\"150\" fill=\"#ffd02e\" opacity=\".3\"/><circle r=\"104\" fill=\"#ffd02e\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-56 -26q18 -26 36 0M20 -26q18 -26 36 0\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M-60 16H60Q50 80 0 80Q-50 80 -60 16Z\" fill=\"#a8242c\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      820,
+      0.5,
+      300
+     ],
+     "quando": "abriu",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     600,
+     960,
+     0.95
+    ],
+    "quando": "abriu"
+   },
+   "onda": {
+    "texto": "HA HA HA!",
+    "lugar": [
+     540,
+     400
+    ],
+    "quando": "ouviu",
+    "som": "plim"
+   },
+   "tranco": {
+    "quando": "ouviu"
+   }
+  },
+  {
+   "fala": "E você? O que ia bater na sua porta hoje?",
+   "quem": "iara",
+   "fundo": "cidade",
+   "destaque": [
+    "bater"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "aponta",
+     "lugar": [
+      540,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "bater"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "bater"
+   }
+  }
+ ]
+}

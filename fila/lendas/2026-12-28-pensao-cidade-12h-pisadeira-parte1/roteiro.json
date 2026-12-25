@@ -1,0 +1,691 @@
+{
+ "serie": "pensao",
+ "modelo": "suspense",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, ninguém dorme de barriga pra cima (Parte 1)",
+ "musica": "suspense",
+ "textos": {
+  "shorts_titulo": "Nessa cidade, ninguém dorme de barriga pra cima 😨 (Parte 1)",
+  "descricao": "Já acordou sem conseguir se mexer? Nessa cidade, todo mundo sabe o nome dela.\nJá aconteceu com você? Comenta aí!\n#nessacidade #pisadeira #paralisiadosono #folclorebrasileiro #historiadeterror",
+  "tags": [
+   "nessa cidade",
+   "pisadeira",
+   "paralisia do sono",
+   "folclore brasileiro",
+   "lendas brasileiras",
+   "história de terror",
+   "desenho animado"
+  ],
+  "tiktok": "Nessa cidade, ninguém dorme de barriga pra cima 😨 (Parte 1) #nessacidade #pisadeira #paralisiadosono"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, ninguém dorme de barriga pra cima.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "ninguém"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "nervoso",
+     "lugar": [
+      400,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pisadeira",
+     "lugar": [
+      830,
+      0.75,
+      650
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     840,
+     430,
+     2.3
+    ],
+    "para": [
+     560,
+     860,
+     0.85
+    ],
+    "quando": "dorme"
+   },
+   "lanterna": {
+    "de": [
+     540,
+     860
+    ],
+    "para": [
+     560,
+     920
+    ],
+    "acende": "dorme"
+   },
+   "chuva": true
+  },
+  {
+   "fala": "Porque ela anda nos telhados, procurando quem dorme assim.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "telhados"
+   ],
+   "objetos": [
+    {
+     "tipo": "pisadeira",
+     "lugar": [
+      300,
+      0.75,
+      560
+     ],
+     "anda": 110,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     560,
+     1.3
+    ],
+    "para": [
+     640,
+     540,
+     1.2
+    ]
+   },
+   "lanterna": {
+    "de": [
+     540,
+     800
+    ],
+    "para": [
+     580,
+     820
+    ]
+   },
+   "chuva": true
+  },
+  {
+   "fala": "O nome dela é Pisadeira.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "Pisadeira"
+   ],
+   "objetos": [
+    {
+     "tipo": "pisadeira",
+     "lugar": [
+      830,
+      0.8,
+      650
+     ],
+     "inclina": -10,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     830,
+     460,
+     1.8
+    ],
+    "para": [
+     840,
+     420,
+     2.5
+    ]
+   },
+   "lanterna": {
+    "de": [
+     540,
+     860
+    ],
+    "para": [
+     550,
+     870
+    ]
+   },
+   "tranco": {
+    "quando": "Pisadeira"
+   },
+   "chuva": true
+  },
+  {
+   "fala": "Ela entra devagar, e senta no seu peito.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "peito"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"><path d=\"M-230 150V-120H-190V150M190 150V-40H230V150\" fill=\"#7a4526\"/><path d=\"M-196 20H196V110H-196Z\" fill=\"#e9e2f5\"/><path d=\"M-60 0Q80 -60 196 10V96H-60Z\" fill=\"#5f7fd6\"/><ellipse cx=\"-130\" cy=\"6\" rx=\"60\" ry=\"30\" fill=\"#fff\"/></g>",
+     "lugar": "centro",
+     "mudo": true
+    },
+    {
+     "tipo": "relogio",
+     "lugar": "alto",
+     "texto": "03:00"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     960,
+     1
+    ],
+    "para": [
+     540,
+     940,
+     1.12
+    ]
+   }
+  },
+  {
+   "fala": "Você acorda. Mas o corpo não.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "não"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Você tenta gritar. E não sai nada.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "nada"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "lanterna": {
+    "de": [
+     540,
+     800
+    ],
+    "para": [
+     540,
+     820
+    ]
+   },
+   "tranco": {
+    "quando": "nada"
+   }
+  },
+  {
+   "fala": "Já aconteceu com você, né?",
+   "quem": "lia",
+   "fundo": "noite",
+   "destaque": [
+    "você"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "aponta"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3,
+   "chuva": true
+  },
+  {
+   "fala": "Aqui, a regra é simples: dorme de lado, e dorme leve.",
+   "quem": "lia",
+   "fundo": "sala",
+   "destaque": [
+    "leve"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"><path d=\"M-230 150V-120H-190V150M190 150V-40H230V150\" fill=\"#7a4526\"/><path d=\"M-196 20H196V110H-196Z\" fill=\"#e9e2f5\"/><path d=\"M-60 0Q80 -60 196 10V96H-60Z\" fill=\"#5f7fd6\"/><ellipse cx=\"-130\" cy=\"6\" rx=\"60\" ry=\"30\" fill=\"#fff\"/></g>",
+     "lugar": "alto",
+     "quando": "dorme",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Barriga cheia chama ela, menina. Ela sente o peso.",
+   "quem": "cida",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "peso"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu nunca esqueci essa regra. Nem uma noite.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "uma"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "confiante"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Quem esquecia era a Bia. Ela tem cinco anos.",
+   "quem": "lia",
+   "fundo": "sala",
+   "destaque": [
+    "Bia"
+   ],
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "feliz"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   }
+  },
+  {
+   "fala": "Então toda noite eu viro ela de lado.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "viro"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "bia",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Até a noite da festa da rua.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "festa"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "canta",
+     "lugar": [
+      150,
+      0.5
+     ]
+    },
+    {
+     "quem": "bia",
+     "pose": "comemora",
+     "lugar": [
+      480,
+      0.42
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": [
+      820,
+      0.5
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto",
+     "quando": "festa"
+    }
+   ],
+   "camera": {
+    "de": [
+     480,
+     1050,
+     1.2
+    ],
+    "para": [
+     480,
+     1000,
+     0.85
+    ]
+   },
+   "chuva": true
+  },
+  {
+   "fala": "A Bia comeu três pedaços de bolo.",
+   "quem": "lia",
+   "fundo": "cozinha",
+   "destaque": [
+    "bolo"
+   ],
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "doce",
+     "lugar": "alto_direita",
+     "quando": "bolo"
+    }
+   ],
+   "camera": "aproxima",
+   "grande": {
+    "texto": "3x",
+    "cor": "vermelho",
+    "quando": "três"
+   }
+  },
+  {
+   "fala": "E eu, de tão cansada, dormi antes dela.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "antes"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\"><path d=\"M-230 150V-120H-190V150M190 150V-40H230V150\" fill=\"#7a4526\"/><path d=\"M-196 20H196V110H-196Z\" fill=\"#e9e2f5\"/><path d=\"M-60 0Q80 -60 196 10V96H-60Z\" fill=\"#5f7fd6\"/><ellipse cx=\"-130\" cy=\"6\" rx=\"60\" ry=\"30\" fill=\"#fff\"/></g>",
+     "lugar": "centro",
+     "mudo": true
+    }
+   ],
+   "camera": "tudo",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Três da manhã. Eu abri os olhos.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "olhos"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Eu não conseguia mexer nada. Só os olhos.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "nada"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto",
+   "lanterna": {
+    "de": [
+     540,
+     820
+    ],
+    "para": [
+     540,
+     840
+    ]
+   }
+  },
+  {
+   "fala": "Eu escutei unha, raspando a parede. Bem devagar.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "raspando"
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "raspando"
+    }
+   ],
+   "camera": "tudo",
+   "onda": {
+    "texto": "RAAASC",
+    "lugar": [
+     540,
+     900
+    ],
+    "quando": "raspando",
+    "som": "ronco"
+   },
+   "pausa": 0.2
+  },
+  {
+   "fala": "Ela estava no teto.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "teto"
+   ],
+   "objetos": [
+    {
+     "tipo": "pisadeira",
+     "lugar": [
+      620,
+      1,
+      560
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     620,
+     800,
+     1.2
+    ],
+    "para": [
+     620,
+     560,
+     1.9
+    ]
+   },
+   "tranco": {
+    "quando": "teto"
+   },
+   "lanterna": {
+    "de": [
+     540,
+     860
+    ],
+    "para": [
+     540,
+     880
+    ]
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "Eu esperei o peso no meu peito.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "peito"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Mas o peso não veio.",
+   "quem": "lia",
+   "fundo": "noite",
+   "destaque": [
+    "veio"
+   ],
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto"
+    }
+   ],
+   "camera": "tudo",
+   "pausa": 0.5,
+   "chuva": true
+  },
+  {
+   "fala": "Porque ela não estava olhando pra mim.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "mim"
+   ],
+   "objetos": [
+    {
+     "tipo": "pisadeira",
+     "lugar": [
+      620,
+      1.1,
+      300
+     ],
+     "inclina": 24,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     620,
+     760,
+     1.8
+    ],
+    "para": [
+     640,
+     740,
+     2.7
+    ]
+   },
+   "lanterna": {
+    "de": [
+     540,
+     860
+    ],
+    "para": [
+     540,
+     880
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Ela estava olhando pra Bia.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Bia"
+   ],
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "normal"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto",
+    "quando": "Bia"
+   },
+   "carimbo": {
+    "texto": "CONTINUA",
+    "cor": "vermelho",
+    "quando": "Bia"
+   },
+   "tranco": {
+    "quando": "Bia"
+   }
+  },
+  {
+   "fala": "Parte dois, às seis da tarde.",
+   "quem": "lia",
+   "fundo": "noite",
+   "destaque": [
+    "seis"
+   ],
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto"
+    }
+   ],
+   "camera": "tudo",
+   "chuva": true
+  }
+ ]
+}

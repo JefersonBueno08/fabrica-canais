@@ -1,0 +1,801 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Na minha cidade, sonho sem data vira balão e VOA",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, sonho sem data vira balão e VOA 🎈",
+  "descricao": "No fim do ano, o céu da minha cidade fica cheio. Só o balão da minha vó ela nunca soltou.\nQual balão você não vai soltar em 2027?\nValores ilustrativos, não é recomendação de investimento.\n#naminhacidade #historiaanimada #desenhoanimado #dinheiro #anonovo",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "dinheiro",
+   "educação financeira",
+   "plot twist",
+   "ano novo",
+   "metas"
+  ],
+  "tiktok": "Na minha cidade, sonho sem data vira balão e VOA 🎈 #naminhacidade #historiaanimada #desenhoanimado"
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, sonho sem data vira balão e voa.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "voa"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      350,
+      0.6
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "triste",
+     "lugar": [
+      800,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      620,
+      0.7,
+      520
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      960,
+      0.6,
+      900
+     ],
+     "quando": "voa",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      150,
+      0.6,
+      860
+     ],
+     "quando": "voa",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     900,
+     0.8
+    ],
+    "quando": "voa"
+   },
+   "tranco": {
+    "quando": "voa"
+   }
+  },
+  {
+   "fala": "Todo mundo nasce com o seu, amarrado no pulso.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "seu"
+   ],
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-50 -90l50 -40 50 40v66H-50Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"8\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      680,
+      0.55,
+      300
+     ],
+     "quando": "seu",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     560,
+     1050,
+     1.3
+    ],
+    "para": [
+     600,
+     950,
+     1.2
+    ]
+   }
+  },
+  {
+   "fala": "A Rosa sonhava com uma viagem. Um dia eu vou!",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "viagem"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "comemora",
+     "lugar": [
+      400,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      560,
+      0.6,
+      330
+     ],
+     "quando": "viagem",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     460,
+     950,
+     1
+    ]
+   }
+  },
+  {
+   "fala": "Um dia não é data. O balão foi. Sem ela.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "foi"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "triste",
+     "lugar": [
+      400,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      700,
+      0.6,
+      1000
+     ],
+     "quando": "foi",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     480,
+     1000,
+     1.1
+    ],
+    "para": [
+     560,
+     760,
+     0.85
+    ],
+    "quando": "foi"
+   },
+   "tranco": {
+    "quando": "foi"
+   }
+  },
+  {
+   "fala": "O Beto, todo ano: segunda eu começo.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "começo"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#36b87b\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      700,
+      0.6,
+      330
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Já soltou onze balões.",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "onze"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#36b87b\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      150,
+      0.4,
+      900
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      350,
+      0.4,
+      1050
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      560,
+      0.4,
+      950
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      760,
+      0.4,
+      1080
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-50 -90l50 -40 50 40v66H-50Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"8\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      950,
+      0.4,
+      920
+     ],
+     "mudo": true
+    }
+   ],
+   "grande": {
+    "texto": "11",
+    "cor": "vermelho",
+    "quando": "onze"
+   },
+   "camera": "tudo"
+  },
+  {
+   "fala": "E no fim do ano, o céu fica cheio.",
+   "quem": "teo",
+   "fundo": "noite",
+   "destaque": [
+    "cheio"
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto",
+     "quando": "cheio"
+    }
+   ],
+   "camera": "tudo",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Só um balão nunca saiu do lugar. O da minha vó.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "vó"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      690,
+      0.6,
+      330
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     560,
+     1000,
+     1
+    ],
+    "para": [
+     600,
+     1000,
+     1.3
+    ]
+   }
+  },
+  {
+   "fala": "Ela amarra num potinho, com um papel.",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "papel"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": "alto",
+     "quando": "papel"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Vó, qual é o seu sonho?",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "sonho"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Um dia eu conto.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "conto"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Um dia não é data, vó!",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "data"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "data"
+   }
+  },
+  {
+   "fala": "Aí, ontem, deu ventania. O potinho caiu.",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "ventania"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      400,
+      0.6
+     ],
+     "anda": 80
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      620,
+      0.6,
+      400
+     ],
+     "quando": "caiu",
+     "anda": 140,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     480,
+     1000,
+     1.1
+    ],
+    "para": [
+     640,
+     900,
+     1
+    ]
+   },
+   "tranco": {
+    "quando": "caiu"
+   }
+  },
+  {
+   "fala": "Eu segurei o balão, e abri o papel.",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "papel"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "segura",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      680,
+      0.6,
+      330
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Cinco reais por semana. Dez anos.",
+   "quem": "teo",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Dez"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "conta": {
+    "titulo": "O PAPEL",
+    "linhas": [
+     [
+      "Por semana",
+      "5"
+     ],
+     [
+      "Semanas",
+      "520"
+     ]
+    ],
+    "total": "R$ 2.600"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E a data: fevereiro de dois mil e vinte e sete.",
+   "quem": "teo",
+   "fundo": "sala_noite",
+   "destaque": [
+    "vinte"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto",
+     "texto": "FEV 2027",
+     "quando": "data"
+    }
+   ],
+   "camera": "aproxima",
+   "pausa": 0.3
+  },
+  {
+   "fala": "É o mês que eu começo a faculdade.",
+   "quem": "teo",
+   "fundo": "sala_noite",
+   "destaque": [
+    "faculdade"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "faculdade"
+   },
+   "pausa": 0.5
+  },
+  {
+   "fala": "O sonho dela era o meu.",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "meu"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "meu"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Sonho com data e cinco reais não voa, meu filho. Ele chega.",
+   "quem": "cida",
+   "fundo": "cidade",
+   "destaque": [
+    "voa"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      690,
+      0.6,
+      330
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Agora a rua inteira escreveu uma data.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "data"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.58
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      200,
+      0.55
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": [
+      880,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      320,
+      0.5,
+      330
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      660,
+      0.5,
+      330
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#36b87b\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      1000,
+      0.5,
+      330
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     560,
+     1000,
+     1
+    ],
+    "para": [
+     560,
+     980,
+     0.85
+    ]
+   }
+  },
+  {
+   "fala": "E você? Qual sonho não vai voar esse ano?",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "voar"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta",
+     "lugar": [
+      350,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 60Q30 160 -10 260T10 420\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -200C-170 -200 -150 20 -16 50L-30 74H30L16 50C150 20 170 -200 0 -200Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-70 -120Q-60 -160 -26 -168\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      620,
+      0.7,
+      520
+     ],
+     "quando": "voar",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     900,
+     0.8
+    ],
+    "quando": "voar"
+   }
+  }
+ ]
+}

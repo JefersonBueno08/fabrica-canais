@@ -1,0 +1,713 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Na minha cidade, quem te deve fica AMARRADO em você",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, quem te deve fica AMARRADO em você 🧵",
+  "descricao": "Emprestou dinheiro? Aqui, um barbante liga você a quem pegou. E o da minha vó sobe pro céu.\nVocê tem algum barbante por aí?\nValores ilustrativos, não é recomendação de investimento.\n#naminhacidade #historiaanimada #desenhoanimado #dinheiro",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "dinheiro",
+   "educação financeira",
+   "plot twist"
+  ],
+  "tiktok": "Na minha cidade, quem te deve fica AMARRADO em você 🧵 #naminhacidade #historiaanimada #desenhoanimado"
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, quem te deve fica amarrado em você.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "amarrado"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      250,
+      0.6
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      830,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-900 0Q-450 90 0 10T900 0\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"80\" stroke-linecap=\"round\"/><path d=\"M-900 0Q-450 90 0 10T900 0\" fill=\"none\" stroke=\"#e3262e\" stroke-width=\"46\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      540,
+      0.31,
+      300
+     ],
+     "quando": "amarrado",
+     "atras": true,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "deve"
+   },
+   "tranco": {
+    "quando": "amarrado"
+   }
+  },
+  {
+   "fala": "Emprestou dinheiro, nasce um barbante. Vermelho.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "barbante"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "explica",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"none\" stroke-linecap=\"round\"><path d=\"M0 -150C-150 -150 -150 60 0 40S150 -150 0 -150M0 40V160M-20 40L-90 160M20 40L90 160\" stroke=\"#22141f\" stroke-width=\"34\"/><path d=\"M0 -150C-150 -150 -150 60 0 40S150 -150 0 -150M0 40V160M-20 40L-90 160M20 40L90 160\" stroke=\"#e3262e\" stroke-width=\"18\"/></g>",
+     "lugar": [
+      830,
+      0.6,
+      0
+     ],
+     "quando": "barbante",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     560,
+     1060,
+     1.2
+    ],
+    "para": [
+     640,
+     1060,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "O Beto pegou vinte reais comigo em março.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "vinte"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      700,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "nota",
+     "lugar": [
+      900,
+      0.4,
+      430
+     ],
+     "texto": "20",
+     "quando": "vinte"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ele atravessa a rua quando me vê. E o barbante puxa.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "puxa"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "nervoso",
+     "lugar": [
+      800,
+      0.58
+     ],
+     "anda": 70
+    },
+    {
+     "quem": "teo",
+     "pose": "bravo",
+     "lugar": [
+      200,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-900 0Q-450 90 0 10T900 0\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"80\" stroke-linecap=\"round\"/><path d=\"M-900 0Q-450 90 0 10T900 0\" fill=\"none\" stroke=\"#e3262e\" stroke-width=\"46\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      500,
+      0.31,
+      300
+     ],
+     "atras": true,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1050,
+     1
+    ],
+    "para": [
+     600,
+     1030,
+     1.1
+    ]
+   },
+   "tranco": {
+    "quando": "puxa"
+   }
+  },
+  {
+   "fala": "Opa, Téo! Nem tinha te visto!",
+   "quem": "cliente",
+   "fundo": "cidade",
+   "destaque": [
+    "Téo"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      700,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A Rosa emprestou pra cinco. Virou um novelo.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "cinco"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"none\" stroke-linecap=\"round\"><path d=\"M0 -150C-150 -150 -150 60 0 40S150 -150 0 -150M0 40V160M-20 40L-90 160M20 40L90 160\" stroke=\"#22141f\" stroke-width=\"34\"/><path d=\"M0 -150C-150 -150 -150 60 0 40S150 -150 0 -150M0 40V160M-20 40L-90 160M20 40L90 160\" stroke=\"#e3262e\" stroke-width=\"18\"/></g>",
+     "lugar": [
+      350,
+      0.6,
+      0
+     ],
+     "quando": "cinco",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"none\" stroke-linecap=\"round\"><path d=\"M0 -150C-150 -150 -150 60 0 40S150 -150 0 -150M0 40V160M-20 40L-90 160M20 40L90 160\" stroke=\"#22141f\" stroke-width=\"34\"/><path d=\"M0 -150C-150 -150 -150 60 0 40S150 -150 0 -150M0 40V160M-20 40L-90 160M20 40L90 160\" stroke=\"#e3262e\" stroke-width=\"18\"/></g>",
+     "lugar": [
+      730,
+      0.6,
+      0
+     ],
+     "quando": "novelo",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1050,
+     1.2
+    ],
+    "para": [
+     540,
+     1040,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "E quem paga, corta. Na hora.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "paga"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": [
+      700,
+      0.6
+     ]
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": [
+      380,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto",
+     "quando": "corta"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1050,
+     1.3
+    ],
+    "para": [
+     540,
+     1050,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "Só o barbante da minha vó ninguém entende.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "entende"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1000,
+     0.9
+    ]
+   }
+  },
+  {
+   "fala": "Ele não vai pra casa de ninguém. Ele sobe pro céu.",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "céu"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 150Q60 -200 -30 -600T30 -1500\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"24\" stroke-linecap=\"round\"/><path d=\"M0 150Q60 -200 -30 -600T30 -1500\" fill=\"none\" stroke=\"#e3262e\" stroke-width=\"12\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      600,
+      1,
+      300
+     ],
+     "atras": true,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1050,
+     1.2
+    ],
+    "para": [
+     560,
+     700,
+     0.8
+    ],
+    "quando": "sobe"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Vó, quem é que te deve?",
+   "quem": "teo",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "deve"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Ninguém me deve, meu filho. Quem deve sou eu.",
+   "quem": "cida",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "deve"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Quando eu abri a padaria, não tinha dinheiro nem pra farinha.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "farinha"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "saco",
+     "lugar": "alto",
+     "quando": "farinha"
+    }
+   ],
+   "camera": "aproxima",
+   "lembranca": true
+  },
+  {
+   "fala": "A Dona Alzira me emprestou duzentos. Sem papel, sem prazo.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "duzentos"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "nota",
+     "lugar": "alto",
+     "texto": "200",
+     "quando": "duzentos"
+    }
+   ],
+   "camera": "aproxima",
+   "lembranca": true
+  },
+  {
+   "fala": "Quando eu juntei pra pagar, ela já tinha partido.",
+   "quem": "cida",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "partido"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.5
+  },
+  {
+   "fala": "E a senhora anda com esse barbante faz trinta anos?",
+   "quem": "teo",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "trinta"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu pago um pouquinho todo dia.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "dia"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto",
+     "quando": "pago"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Aí eu entendi o menino da porta.",
+   "quem": "teo",
+   "fundo": "fachada_padaria",
+   "destaque": [
+    "menino"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto",
+     "quando": "menino"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Todo dia, um pão fiado, que ela nunca anotou.",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "fiado"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto",
+     "quando": "pão"
+    }
+   ],
+   "camera": "aproxima",
+   "balcao": true
+  },
+  {
+   "fala": "Eu olhei pro céu. O barbante estava virando luz.",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "luz"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": [
+      300,
+      0.58
+     ]
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": [
+      560,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": [
+      600,
+      0.5,
+      900
+     ],
+     "quando": "luz"
+    }
+   ],
+   "camera": {
+    "de": [
+     450,
+     1050,
+     1.2
+    ],
+    "para": [
+     540,
+     820,
+     0.8
+    ],
+    "quando": "luz"
+   }
+  },
+  {
+   "fala": "Dinheiro a gente devolve. Ajuda, a gente passa pra frente.",
+   "quem": "cida",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "Ajuda"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto_direita",
+     "quando": "Ajuda"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E você? Quem está amarrado em você agora?",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "amarrado"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta",
+     "lugar": [
+      250,
+      0.6
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      830,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-900 0Q-450 90 0 10T900 0\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"80\" stroke-linecap=\"round\"/><path d=\"M-900 0Q-450 90 0 10T900 0\" fill=\"none\" stroke=\"#e3262e\" stroke-width=\"46\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      540,
+      0.31,
+      300
+     ],
+     "quando": "amarrado",
+     "atras": true,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.86
+    ],
+    "quando": "amarrado"
+   }
+  }
+ ]
+}
