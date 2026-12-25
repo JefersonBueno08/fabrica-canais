@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-25T05:13:28.240Z",
+ "gerado": "2026-12-25T05:20:28.143Z",
  "status": "atencao",
  "itens": [
   {
@@ -83,13 +83,13 @@
   {
    "nome": "Produção (Vai Que, Juca)",
    "ok": true,
-   "detalhe": "0 na fila de produção, nenhum travado",
+   "detalhe": "1 na fila de produção, nenhum travado",
    "grave": false
   },
   {
    "nome": "Rotina semanal de roteiros (Vai Que, Juca)",
    "ok": true,
-   "detalhe": "último roteiro de 2026-12-26",
+   "detalhe": "último roteiro de 2026-12-30",
    "grave": false
   },
   {
