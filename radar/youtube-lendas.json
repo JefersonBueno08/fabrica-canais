@@ -1,5 +1,13 @@
 [
  {
+  "id": "o-QCSM5Cy7Y",
+  "titulo": "Nessa cidade, todo relógio parado conta um segredo ⏰ (Parte 2)",
+  "privacidade": "public",
+  "publishAt": null,
+  "enviado": "2026-12-25T21:00:15Z",
+  "duracao": "PT1M40S"
+ },
+ {
   "id": "OIsEG3u6zNQ",
   "titulo": "Nessa cidade, todo relógio parado conta um segredo ⏰ (Parte 1)",
   "privacidade": "public",
@@ -30,14 +38,6 @@
   "publishAt": "2026-12-26T11:00:00Z",
   "enviado": "2026-12-25T05:47:00Z",
   "duracao": "PT1M37S"
- },
- {
-  "id": "o-QCSM5Cy7Y",
-  "titulo": "Nessa cidade, todo relógio parado conta um segredo ⏰ (Parte 2)",
-  "privacidade": "private",
-  "publishAt": "2026-12-25T21:00:00Z",
-  "enviado": "2026-12-25T05:39:58Z",
-  "duracao": "PT1M40S"
  },
  {
   "id": "ydmHhfDvAL0",
