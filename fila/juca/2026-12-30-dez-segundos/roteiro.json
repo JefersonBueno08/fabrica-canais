@@ -1,0 +1,6557 @@
+{
+ "serie": "juca",
+ "formatos": [
+  "16x9"
+ ],
+ "titulo": "E se você pudesse parar o tempo por 10 segundos?",
+ "vinheta": [
+  "E SE VOCÊ PUDESSE",
+  "PARAR O TEMPO",
+  "POR 10 SEGUNDOS?"
+ ],
+ "idade": 16,
+ "vitoria": 3,
+ "cortes": [
+  {
+   "cap": 1,
+   "titulo": "Ele parou o tempo a dois metros de um ônibus sem freio"
+  },
+  {
+   "cap": 3,
+   "titulo": "O mais lento da escola pegou o ônibus de um jeito impossível 😂"
+  },
+  {
+   "cap": 4,
+   "titulo": "Dez segundos por dia e mesmo assim ele chega atrasado"
+  }
+ ],
+ "capa": {
+  "texto": "SEM FREIO!",
+  "lado": "esquerda",
+  "coisa": {
+   "tipo": "despertador",
+   "tam": 1.2,
+   "gira": 10
+  },
+  "cena": {
+   "fundo": "ladeira",
+   "camera": "aberta",
+   "pessoas": [
+    {
+     "quem": "juca",
+     "x": 1520,
+     "y": 1320,
+     "tam": 1.8,
+     "cara": "susto",
+     "olha": "esquerda",
+     "pose": "alto",
+     "mao": "despertador"
+    },
+    {
+     "quem": "caio",
+     "x": 660,
+     "tam": 0.75,
+     "faz": "caido",
+     "cara": "susto"
+    }
+   ],
+   "coisas": [
+    {
+     "tipo": "onibus",
+     "x": 640,
+     "y": 900,
+     "tam": 0.6
+    },
+    {
+     "tipo": "laranja",
+     "x": 1010,
+     "y": 420,
+     "tam": 0.8
+    },
+    {
+     "tipo": "pombo",
+     "x": 420,
+     "y": 470,
+     "tam": 0.7
+    }
+   ]
+  }
+ },
+ "textos": {
+  "youtube_titulo": "E se você pudesse parar o tempo por 10 segundos?",
+  "descricao": "Você é o mais lento da escola, até a Vó Dalva te dar um despertador velho que para o tempo por dez segundos. Só dez por dia, nem um a mais. Mas a chave gira muito mais que isso.\n\nHistória inventada, com personagens inventados. Na vida real, ônibus não para: nunca brinque na rua e sempre olhe para os dois lados.\n\nE você? Se soubesse do segredo da Vó, você teria girado a chave inteira na final? Conta nos comentários.",
+  "tags": [
+   "e se",
+   "história animada",
+   "desenho animado",
+   "vai que juca",
+   "animação brasileira",
+   "história em segunda pessoa",
+   "parar o tempo",
+   "vó dalva"
+  ]
+ },
+ "desenhos": {
+  "despertador": {
+   "centro": true,
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     8,
+     214,
+     160,
+     22,
+     "#3a2a40",
+     0
+    ],
+    [
+     "l",
+     "M-110 150L-150 210M110 150L150 210",
+     "#22141f",
+     18
+    ],
+    [
+     "r",
+     168,
+     -40,
+     70,
+     80,
+     "#e09a0c",
+     14,
+     11
+    ],
+    [
+     "l",
+     "M205 -60V-100M205 40V80",
+     "#e09a0c",
+     16
+    ],
+    [
+     "c",
+     -118,
+     -168,
+     62,
+     "#ffc21a",
+     11
+    ],
+    [
+     "c",
+     118,
+     -168,
+     62,
+     "#ffc21a",
+     11
+    ],
+    [
+     "l",
+     "M0 -180V-236",
+     "#22141f",
+     14
+    ],
+    [
+     "c",
+     0,
+     0,
+     182,
+     "#ffc21a",
+     12
+    ],
+    [
+     "c",
+     0,
+     0,
+     140,
+     "#fffaf0",
+     10
+    ],
+    [
+     "l",
+     "M0 -118V-100M118 0H100M0 118V100M-118 0H-100",
+     "#22141f",
+     10
+    ],
+    [
+     "l",
+     "M0 0V-96",
+     "#22141f",
+     14
+    ],
+    [
+     "l",
+     "M0 0L64 36",
+     "#d3261d",
+     12
+    ],
+    [
+     "c",
+     0,
+     0,
+     13,
+     "#22141f",
+     0
+    ],
+    [
+     "l",
+     "M-96 -58L-56 -28L-80 16",
+     "#7c8aa8",
+     7
+    ],
+    [
+     "l",
+     "M-150 -50Q-160 -116 -110 -150",
+     "#fff6c9",
+     12
+    ]
+   ]
+  },
+  "despertador_rachado": {
+   "centro": true,
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     8,
+     214,
+     160,
+     22,
+     "#3a2a40",
+     0
+    ],
+    [
+     "l",
+     "M-110 150L-150 210M110 150L150 210",
+     "#22141f",
+     18
+    ],
+    [
+     "r",
+     168,
+     -40,
+     70,
+     80,
+     "#b07a10",
+     14,
+     11
+    ],
+    [
+     "c",
+     -118,
+     -168,
+     62,
+     "#d9a516",
+     11
+    ],
+    [
+     "c",
+     118,
+     -150,
+     62,
+     "#d9a516",
+     11
+    ],
+    [
+     "c",
+     0,
+     0,
+     182,
+     "#d9a516",
+     12
+    ],
+    [
+     "c",
+     0,
+     0,
+     140,
+     "#efe6d6",
+     10
+    ],
+    [
+     "l",
+     "M0 0L-30 -92",
+     "#22141f",
+     14
+    ],
+    [
+     "l",
+     "M0 0L84 50",
+     "#d3261d",
+     12
+    ],
+    [
+     "c",
+     0,
+     0,
+     13,
+     "#22141f",
+     0
+    ],
+    [
+     "l",
+     "M-96 -58L-56 -28L-80 16",
+     "#5d6680",
+     8
+    ],
+    [
+     "l",
+     "M40 -128L20 -60L70 -20L30 40L60 110",
+     "#5d6680",
+     8
+    ],
+    [
+     "l",
+     "M120 -200Q170 -240 140 -270T170 -320",
+     "#7c8aa8",
+     9
+    ]
+   ]
+  },
+  "pombo": {
+   "centro": true,
+   "mao": 0.4,
+   "formas": [
+    [
+     "e",
+     0,
+     30,
+     150,
+     90,
+     "#8d8798",
+     11
+    ],
+    [
+     "p",
+     "M-40 0Q-20 -110 90 -60Q30 20 -40 0Z",
+     "#6f6a7d",
+     10
+    ],
+    [
+     "p",
+     "M-150 20L-240 -20L-230 60Z",
+     "#6f6a7d",
+     10
+    ],
+    [
+     "c",
+     130,
+     -60,
+     58,
+     "#9aa0b0",
+     11
+    ],
+    [
+     "p",
+     "M180 -70L240 -55L182 -40Z",
+     "#ffc21a",
+     8
+    ],
+    [
+     "c",
+     145,
+     -72,
+     12,
+     "#22141f",
+     0
+    ],
+    [
+     "l",
+     "M100 -20Q130 0 160 -20",
+     "#36b87b",
+     10
+    ],
+    [
+     "l",
+     "M-20 110L-30 160M30 110L40 160",
+     "#ff8a5c",
+     10
+    ],
+    [
+     "l",
+     "M-60 -10Q-20 -40 30 -30",
+     "#ffffff",
+     8
+    ]
+   ]
+  },
+  "salsicha": {
+   "centro": true,
+   "mao": 0.4,
+   "formas": [
+    [
+     "e",
+     0,
+     66,
+     140,
+     16,
+     "#3a2a40",
+     0
+    ],
+    [
+     "l",
+     "M-150 0L-178 -12M150 0L178 -12",
+     "#a8643a",
+     12
+    ],
+    [
+     "p",
+     "M-150 0Q-150 -50 -100 -50H100Q150 -50 150 0Q150 50 100 50H-100Q-150 50 -150 0Z",
+     "#d2563a",
+     11
+    ],
+    [
+     "l",
+     "M-90 -26H70",
+     "#ff9b7a",
+     10
+    ],
+    [
+     "l",
+     "M-40 10L-20 30M10 10L30 30M60 10L80 30",
+     "#9e3a26",
+     7
+    ]
+   ]
+  },
+  "melancia": {
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     0,
+     0,
+     150,
+     20,
+     "#3a2a40",
+     0
+    ],
+    [
+     "e",
+     0,
+     -100,
+     140,
+     100,
+     "#2f9e5b",
+     11
+    ],
+    [
+     "l",
+     "M-80 -180Q-110 -100 -80 -20M0 -195V-5M80 -180Q110 -100 80 -20",
+     "#1f6e3e",
+     10
+    ],
+    [
+     "l",
+     "M-90 -150Q-60 -180 -20 -185",
+     "#9be0b0",
+     10
+    ]
+   ]
+  },
+  "melancia_quebrada": {
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     0,
+     0,
+     190,
+     22,
+     "#3a2a40",
+     0
+    ],
+    [
+     "p",
+     "M-170 0Q-170 -120 -40 -120L-100 0Z",
+     "#2f9e5b",
+     11
+    ],
+    [
+     "p",
+     "M-150 -10Q-140 -100 -50 -105L-95 -10Z",
+     "#ff5d6f",
+     6
+    ],
+    [
+     "p",
+     "M30 0L90 -130Q180 -110 170 0Z",
+     "#2f9e5b",
+     11
+    ],
+    [
+     "p",
+     "M50 -10L95 -110Q160 -95 155 -10Z",
+     "#ff5d6f",
+     6
+    ],
+    [
+     "c",
+     -110,
+     -50,
+     8,
+     "#22141f",
+     0
+    ],
+    [
+     "c",
+     110,
+     -60,
+     8,
+     "#22141f",
+     0
+    ],
+    [
+     "e",
+     0,
+     -10,
+     40,
+     14,
+     "#ff5d6f",
+     6
+    ]
+   ]
+  },
+  "laranja": {
+   "centro": true,
+   "mao": 0.4,
+   "formas": [
+    [
+     "e",
+     0,
+     96,
+     70,
+     12,
+     "#3a2a40",
+     0
+    ],
+    [
+     "c",
+     0,
+     0,
+     80,
+     "#ff8a2b",
+     11
+    ],
+    [
+     "e",
+     26,
+     -84,
+     30,
+     14,
+     "#36b87b",
+     8
+    ],
+    [
+     "l",
+     "M0 -78V-96",
+     "#6b3a24",
+     8
+    ],
+    [
+     "l",
+     "M-48 -30Q-40 -56 -14 -62",
+     "#ffd0a0",
+     10
+    ]
+   ]
+  }
+ },
+ "capitulos": [
+  {
+   "nome": "Dez segundos",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Você parou o tempo. Você tem dez segundos. E um ônibus sem freio está a dois metros do Caio.",
+     "cenas": [
+      {
+       "fundo": "ladeira",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 620,
+         "cara": "susto",
+         "olha": "direita",
+         "mao": "despertador"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1350
+        }
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ],
+        [
+         "relogio",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "dez",
+       "fundo": "raios:azul",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "despertador",
+         "x": 960,
+         "y": 540,
+         "tam": 1.3,
+         "faz": "treme"
+        }
+       ],
+       "selo": {
+        "texto": "10 SEGUNDOS",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "relogio",
+         0
+        ],
+        [
+         "pop",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "ônibus",
+       "fundo": "ladeira",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 620,
+         "faz": "caido",
+         "cara": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1620
+        }
+       ],
+       "efeitos": [
+        "perigo"
+       ],
+       "sons": [
+        [
+         "freada",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na feira, nada se mexe. Uma laranja está parada no ar. Um pombo também.",
+     "cenas": [
+      {
+       "fundo": "feira",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "laranja",
+         "x": 650,
+         "y": 420
+        },
+        {
+         "tipo": "laranja",
+         "x": 1250,
+         "y": 330,
+         "tam": 0.8
+        },
+        {
+         "tipo": "pombo",
+         "x": 1550,
+         "y": 260
+        }
+       ],
+       "publico": "susto",
+       "move": "parada",
+       "sons": [
+        [
+         "silencio",
+         0
+        ],
+        [
+         "relogio",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "laranja",
+       "fundo": "feira",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "laranja",
+         "x": 960,
+         "y": 480,
+         "tam": 1.7
+        }
+       ],
+       "publico": "susto",
+       "em": "laranja",
+       "move": "parada"
+      },
+      {
+       "na": "pombo",
+       "fundo": "ceu",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "pombo",
+         "x": 960,
+         "y": 520,
+         "tam": 1.6
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Caio está caído na frente do ônibus. Ele tropeçou no próprio cadarço.",
+     "cenas": [
+      {
+       "fundo": "ladeira",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 900,
+         "faz": "chao",
+         "cara": "susto",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1450
+        }
+       ],
+       "em": "caio"
+      },
+      {
+       "na": "tropeçou",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "faz": "chao",
+         "cara": "nervoso",
+         "olha": "baixo"
+        }
+       ],
+       "selo": {
+        "texto": "CADARÇO!",
+        "onde": "baixo_direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você não consegue levantar o Caio. Ele pesa o dobro de você.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "pose": "segura",
+         "cara": "esforco",
+         "faz": "treme"
+        },
+        {
+         "quem": "caio",
+         "x": 1080,
+         "faz": "chao",
+         "cara": "susto"
+        }
+       ],
+       "junto": true,
+       "sons": [
+        [
+         "raspa",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "dobro",
+       "fundo": "rua",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "faz": "treme",
+         "olha": "baixo"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Um elefante. Dois elefantes.",
+     "cenas": [
+      {
+       "fundo": "raios:azul",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "1 s"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "dois",
+       "fundo": "rua",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "direita"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E a última pessoa antes de você que parou o tempo com esse relógio nunca mais correu na vida.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "caixa",
+         "x": 960,
+         "texto": "PANELAS"
+        }
+       ],
+       "noite": true,
+       "em": "caixa",
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "relógio",
+       "fundo": "raios:roxo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "despertador",
+         "x": 960,
+         "tam": 1.2,
+         "faz": "balanca"
+        }
+       ]
+      },
+      {
+       "na": "correu",
+       "fundo": "ladeira",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 560,
+         "cara": "decidido",
+         "olha": "direita",
+         "mao": "despertador"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1350
+        }
+       ],
+       "efeitos": [
+        "perigo"
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.8,
+     "cenas": [
+      {
+       "fundo": "ladeira",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 380,
+         "cara": "susto",
+         "olha": "direita",
+         "pose": "alto",
+         "mao": "despertador"
+        },
+        {
+         "quem": "caio",
+         "x": 760,
+         "faz": "caido",
+         "cara": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1660,
+         "gira": -6
+        },
+        {
+         "tipo": "laranja",
+         "x": 700,
+         "y": 300
+        },
+        {
+         "tipo": "laranja",
+         "x": 1100,
+         "y": 220,
+         "tam": 0.7
+        },
+        {
+         "tipo": "pombo",
+         "x": 1650,
+         "y": 180
+        }
+       ],
+       "move": "parada",
+       "sons": [
+        [
+         "silencio",
+         0
+        ],
+        [
+         "relogio",
+         0.4
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Juca Tartaruga",
+   "musica": "alegre",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Três anos antes, você é o mais lento da escola. Em tudo.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 960,
+         "faz": "anda",
+         "cara": "cansado"
+        }
+       ],
+       "faixa": "3 ANOS ANTES"
+      },
+      {
+       "na": "tudo",
+       "fundo": "pista",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 450,
+         "faz": "corre",
+         "ate": 620,
+         "cara": "esforco"
+        },
+        {
+         "quem": "caio",
+         "x": 1450,
+         "pose": "alto",
+         "cara": "feliz"
+        }
+       ],
+       "publico": "ri",
+       "selo": {
+        "texto": "ÚLTIMO",
+        "onde": "esquerda",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "risos",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na cantina, você é o último da fila. Quando chega a sua vez, só sobrou o guardanapo.",
+     "cenas": [
+      {
+       "fundo": "cantina",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 520,
+         "olha": "direita"
+        },
+        {
+         "quem": "moco",
+         "x": 780,
+         "olha": "direita"
+        },
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 1380,
+         "cara": "cansado",
+         "olha": "esquerda"
+        }
+       ],
+       "junto": true
+      },
+      {
+       "na": "guardanapo",
+       "fundo": "cantina",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 960,
+         "cara": "triste",
+         "olha": "baixo",
+         "mao": {
+          "tipo": "papel"
+         }
+        }
+       ],
+       "selo": {
+        "texto": "SÓ ISSO?",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "papel",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No futebol, você é escolhido depois do Bolacha. E o Bolacha nem estuda aqui.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 760,
+         "gordura": 0.8
+        },
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 1300,
+         "cara": "triste",
+         "olha": "esquerda"
+        }
+       ],
+       "publico": "ri"
+      },
+      {
+       "na": "estuda",
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "gordura": 0.8
+        }
+       ],
+       "em": "bolacha",
+       "publico": "ri",
+       "sons": [
+        [
+         "latido",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Tchau, Juca Tartaruga!",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 595,
+         "cara": "triste",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1115,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "pose": "aponta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1450
+        }
+       ],
+       "em": "caio"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Esse é o Caio. O mais rápido da escola. Todo dia, o ônibus vai embora e te deixa no ponto.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "orgulhoso",
+         "pose": "cintura"
+        }
+       ]
+      },
+      {
+       "na": "ônibus",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 420,
+         "cara": "cansado",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1100,
+         "faz": "vai",
+         "ate": [
+          2300,
+          965
+         ]
+        }
+       ],
+       "sons": [
+        [
+         "motor",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "ponto",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 860,
+         "cara": "cansado",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1200,
+         "texto": "PONTO"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Numa noite, a Vó Dalva coloca um despertador dourado na mesa. Velho. Com uma chave atrás e um risco no vidro.",
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 560,
+         "olha": "direita",
+         "cara": "surpreso"
+        },
+        {
+         "quem": "vo",
+         "x": 1350,
+         "olha": "esquerda",
+         "pose": "oferece"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "mesa",
+         "x": 950
+        },
+        {
+         "tipo": "despertador",
+         "x": 950,
+         "y": 640,
+         "tam": 0.45
+        }
+       ]
+      },
+      {
+       "na": "despertador",
+       "fundo": "raios:amarelo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "despertador",
+         "x": 960,
+         "tam": 1.2,
+         "faz": "surge"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "risco",
+       "fundo": "cozinha",
+       "camera": "rosto",
+       "coisas": [
+        {
+         "tipo": "despertador",
+         "x": 960,
+         "tam": 1.4
+        }
+       ],
+       "em": "despertador"
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Gira a chave e o mundo para. Dez segundos.",
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 730,
+         "olha": "direita",
+         "cara": "surpreso"
+        },
+        {
+         "quem": "vo",
+         "x": 1170,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "pose": "aponta"
+        }
+       ],
+       "em": "vo"
+      }
+     ]
+    },
+    {
+     "quem": "jucap",
+     "texto": "Só dez?",
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 780,
+         "olha": "direita",
+         "cara": "desconfiado"
+        },
+        {
+         "quem": "vo",
+         "x": 1120,
+         "olha": "esquerda"
+        }
+       ],
+       "em": "juca"
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Dez por dia. Nem um a mais.",
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 780,
+         "olha": "direita"
+        },
+        {
+         "quem": "vo",
+         "x": 1120,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "pose": "cintura"
+        }
+       ],
+       "em": "vo"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela vai passar café. Você gira a chave. E a Vó para no meio do passo, com o café voando da xícara.",
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 620,
+         "cara": "feliz",
+         "olha": "frente",
+         "mao": "despertador"
+        },
+        {
+         "quem": "vo",
+         "x": 1250,
+         "faz": "anda",
+         "ate": 1400,
+         "pose": "cafe"
+        }
+       ]
+      },
+      {
+       "na": "gira",
+       "fundo": "raios:azul",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "despertador",
+         "x": 960,
+         "tam": 1.3,
+         "faz": "treme"
+        }
+       ],
+       "selo": {
+        "texto": "TIC!",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "vó",
+       "fundo": "cozinha",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1150,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "pose": "cafe"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "xicara",
+         "x": 1330,
+         "y": 470,
+         "gira": 40
+        }
+       ],
+       "move": "parada",
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "voando",
+       "fundo": "cozinha",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 650,
+         "cara": "gargalha",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "xicara",
+         "x": 1050,
+         "y": 470,
+         "tam": 1.3,
+         "gira": 35
+        }
+       ],
+       "em": "xicara",
+       "selo": {
+        "texto": "PAROU!",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "O pombo parado",
+   "musica": "animada",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "No dia seguinte, o ônibus fecha a porta na sua cara. De novo.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 560,
+         "cara": "cansado",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1250
+        }
+       ],
+       "sons": [
+        [
+         "freada",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "cara",
+       "fundo": "rua",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 960,
+         "cara": "bravo",
+         "olha": "direita"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Amanhã você pega, Tartaruga!",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 655,
+         "cara": "bravo",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1095,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "pose": "aponta"
+        }
+       ],
+       "em": "caio",
+       "sons": [
+        [
+         "risos",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você gira a chave. Tic. A rua inteira para.",
+     "cenas": [
+      {
+       "fundo": "raios:azul",
+       "camera": "rosto",
+       "coisas": [
+        {
+         "tipo": "despertador",
+         "x": 960,
+         "tam": 1.3,
+         "faz": "treme"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "rua",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 420,
+         "pose": "cafe",
+         "cara": "surpreso"
+        },
+        {
+         "quem": "caio",
+         "x": 1150,
+         "cara": "gargalha",
+         "pose": "aponta",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1400
+        },
+        {
+         "tipo": "pombo",
+         "x": 800,
+         "y": 300
+        }
+       ],
+       "move": "parada",
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O motorista está parado no meio de um bocejo. Um pombo está parado no meio do ar.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 800,
+         "cara": "surpreso",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1350
+        }
+       ],
+       "em": "senhor",
+       "move": "parada"
+      },
+      {
+       "na": "pombo",
+       "fundo": "ceu",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "pombo",
+         "x": 960,
+         "y": 520,
+         "tam": 1.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você anda até o ônibus. Devagar. Você é lento até com o tempo parado.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 380,
+         "faz": "anda",
+         "ate": 680,
+         "olha": "direita",
+         "cara": "decidido"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1300
+        },
+        {
+         "tipo": "pombo",
+         "x": 900,
+         "y": 300
+        }
+       ]
+      },
+      {
+       "na": "lento",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 900,
+         "faz": "anda",
+         "cara": "cansado"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "pombo",
+         "x": 1300,
+         "y": 330,
+         "tam": 0.8
+        }
+       ],
+       "selo": {
+        "texto": "LENTO",
+        "onde": "esquerda",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Sete elefantes. Você entra pela janela. Nove. Você senta do lado do Caio. Dez.",
+     "cenas": [
+      {
+       "fundo": "raios:roxo",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "7 s"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "janela",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 760,
+         "pose": "empurra",
+         "cara": "esforco",
+         "faz": "treme"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 960
+        }
+       ],
+       "em": "juca"
+      },
+      {
+       "na": "senta",
+       "fundo": "raios:amarelo",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 760,
+         "faz": "senta",
+         "cara": "orgulhoso",
+         "olha": "frente"
+        },
+        {
+         "quem": "caio",
+         "x": 1160,
+         "faz": "senta",
+         "cara": "gargalha",
+         "pose": "aponta",
+         "olha": "frente"
+        }
+       ]
+      },
+      {
+       "na": "dez",
+       "fundo": "raios:azul",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "10 s"
+        }
+       ],
+       "selo": {
+        "texto": "TAC!",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "relogio",
+         0
+        ],
+        [
+         "pop",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Tac. O tempo volta. O Caio vira para o lado.",
+     "cenas": [
+      {
+       "fundo": "raios:amarelo",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 760,
+         "faz": "senta",
+         "cara": "orgulhoso",
+         "olha": "frente"
+        },
+        {
+         "quem": "caio",
+         "x": 1160,
+         "faz": "senta",
+         "cara": "calmo",
+         "olha": "frente"
+        }
+       ]
+      },
+      {
+       "na": "vira",
+       "fundo": "raios:amarelo",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 790,
+         "faz": "senta"
+        },
+        {
+         "quem": "caio",
+         "x": 1130,
+         "faz": "senta",
+         "cara": "susto",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "caio",
+       "sons": [
+        [
+         "impacto",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Como? Como você chegou aqui?",
+     "cenas": [
+      {
+       "fundo": "raios:amarelo",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 740,
+         "faz": "senta",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1180,
+         "faz": "senta",
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "susto"
+        }
+       ],
+       "em": "caio"
+      }
+     ]
+    },
+    {
+     "quem": "jucap",
+     "texto": "Eu corri.",
+     "cenas": [
+      {
+       "fundo": "raios:amarelo",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 790,
+         "faz": "senta",
+         "cara": "orgulhoso",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1130,
+         "faz": "senta",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "juca"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O ônibus inteiro olha para você. O motorista olha para o pombo. E o pombo bate na janela, sem entender nada.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 960
+        }
+       ],
+       "em": "onibus"
+      },
+      {
+       "na": "motorista",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "desconfiado",
+         "olha": "cima"
+        }
+       ],
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "janela",
+       "fundo": "ceu",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "pombo",
+         "x": 960,
+         "y": 520,
+         "tam": 1.4,
+         "faz": "treme",
+         "gira": 70
+        }
+       ],
+       "sons": [
+        [
+         "batida",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Pela primeira vez, alguém fica de boca aberta por sua causa.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 600,
+         "cara": "orgulhoso",
+         "pose": "cintura",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1000,
+         "cara": "surpreso",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "moca",
+         "x": 1350,
+         "cara": "surpreso",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "caio",
+       "sons": [
+        [
+         "torcida",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "causa",
+       "fundo": "escola",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1000,
+         "cara": "surpreso",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "caio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Dez segundos é pouco",
+   "musica": "alegre",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Agora você tem dez segundos por dia. E descobre três problemas.",
+     "cenas": [
+      {
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 900,
+         "cara": "feliz",
+         "olha": "cima",
+         "mao": "despertador"
+        }
+       ]
+      },
+      {
+       "na": "três",
+       "fundo": "raios:laranja",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 960,
+         "valor": 3,
+         "texto": "PROBLEMAS"
+        }
+       ],
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Problema um: dez segundos é pouco. E você continua lento.",
+     "cenas": [
+      {
+       "fundo": "raios:laranja",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "10 s"
+        }
+       ]
+      },
+      {
+       "na": "lento",
+       "fundo": "quadra",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 500,
+         "faz": "anda",
+         "ate": 720,
+         "cara": "esforco"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bola",
+         "x": 1350,
+         "y": 700,
+         "tam": 0.6
+        }
+       ],
+       "publico": "olha"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No futebol, você para o tempo para pegar uma bola. Em dez segundos, você chega no meio do caminho.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 700,
+         "faz": "corre",
+         "ate": 860,
+         "cara": "decidido"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bola",
+         "x": 1400,
+         "y": 620,
+         "tam": 0.6
+        },
+        {
+         "tipo": "gol",
+         "x": 1650
+        }
+       ],
+       "publico": "olha"
+      },
+      {
+       "na": "meio",
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 900,
+         "faz": "anda",
+         "cara": "cansado",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bola",
+         "x": 1300,
+         "y": 600,
+         "tam": 0.5
+        }
+       ],
+       "publico": "olha"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Quando o tempo volta, a bola acerta o seu nariz. Gol contra.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 900,
+         "faz": "treme",
+         "cara": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bola",
+         "x": 1130,
+         "y": 420,
+         "tam": 0.45
+        }
+       ],
+       "publico": "susto",
+       "treme": true,
+       "sons": [
+        [
+         "batida",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "gol",
+       "fundo": "quadra",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 600,
+         "faz": "caido"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "gol",
+         "x": 1100
+        },
+        {
+         "tipo": "bola",
+         "x": 1100,
+         "y": 760,
+         "tam": 0.45
+        }
+       ],
+       "publico": "ri",
+       "selo": {
+        "texto": "GOL CONTRA!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "torcida",
+         0
+        ],
+        [
+         "risos",
+         0.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Problema dois: quando o tempo volta, o relógio toca. Bem alto.",
+     "cenas": [
+      {
+       "fundo": "raios:vermelho",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "despertador",
+         "x": 960,
+         "tam": 1.2
+        }
+       ]
+      },
+      {
+       "na": "toca",
+       "fundo": "raios:vermelho",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "despertador",
+         "x": 960,
+         "tam": 1.4,
+         "faz": "treme"
+        }
+       ],
+       "treme": true,
+       "selo": {
+        "texto": "TRIMMM!",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na prova de matemática, você para o tempo para pensar. E o relógio toca no silêncio da sala.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 760,
+         "faz": "senta",
+         "cara": "nervoso",
+         "olha": "frente"
+        },
+        {
+         "quem": "nilton",
+         "x": 1200,
+         "pose": "cintura",
+         "olha": "esquerda",
+         "cara": "desconfiado"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1080,
+         "texto": "SILÊNCIO"
+        }
+       ]
+      },
+      {
+       "na": "toca",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 760,
+         "faz": "senta",
+         "cara": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "despertador",
+         "x": 1060,
+         "y": 520,
+         "tam": 0.6,
+         "faz": "treme"
+        }
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Juca! Desliga esse galo!",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 740,
+         "faz": "senta",
+         "cara": "susto",
+         "olha": "direita"
+        },
+        {
+         "quem": "nilton",
+         "x": 1180,
+         "cara": "bravo",
+         "pose": "aponta",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "nilton"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Problema três: toda vez que você para o tempo, some uma salsicha do seu prato.",
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 640,
+         "faz": "senta",
+         "cara": "feliz",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "mesa",
+         "x": 1000,
+         "texto": "prato"
+        },
+        {
+         "tipo": "salsicha",
+         "x": 1000,
+         "y": 700,
+         "tam": 0.35
+        }
+       ]
+      },
+      {
+       "na": "some",
+       "fundo": "cozinha",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "mesa",
+         "x": 960,
+         "texto": "prato"
+        }
+       ],
+       "em": "mesa",
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Uma vez, some um frango inteiro. Você acha que o relógio cobra pelo serviço.",
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 960,
+         "faz": "senta",
+         "cara": "susto"
+        }
+       ],
+       "selo": {
+        "texto": "UM FRANGO!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       }
+      },
+      {
+       "na": "cobra",
+       "fundo": "raios:verde",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "despertador",
+         "x": 800,
+         "tam": 1,
+         "faz": "balanca"
+        },
+        {
+         "tipo": "dinheiro",
+         "x": 1300,
+         "tam": 0.8
+        }
+       ],
+       "sons": [
+        [
+         "moeda",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Bolacha é tão preguiçoso que dorme no sofá e acorda na cozinha.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 900,
+         "faz": "dorme",
+         "gordura": 0.8
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "sofa",
+         "x": 900
+        }
+       ],
+       "em": "bolacha"
+      },
+      {
+       "na": "cozinha",
+       "fundo": "cozinha",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "faz": "dorme",
+         "gordura": 0.8
+        }
+       ],
+       "em": "bolacha",
+       "selo": {
+        "texto": "UÉ?",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E a Vó inventa um treino. Todo dia, uma tarefa de dez segundos.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 730,
+         "cara": "preocupado",
+         "olha": "direita"
+        },
+        {
+         "quem": "vo",
+         "x": 1250,
+         "pose": "aponta",
+         "olha": "esquerda",
+         "cara": "decidido"
+        }
+       ],
+       "em": "vo"
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Leva o Bolacha do sofá até a cama. Antes do dez.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 760,
+         "faz": "dorme",
+         "gordura": 0.9
+        },
+        {
+         "quem": "vo",
+         "x": 1250,
+         "pose": "aponta",
+         "olha": "esquerda",
+         "cara": "decidido"
+        }
+       ],
+       "em": "vo"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Bolacha pesa trinta quilos. E não ajuda em nada.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 700,
+         "pose": "segura",
+         "cara": "esforco",
+         "faz": "treme"
+        },
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "faz": "dorme",
+         "gordura": 1
+        }
+       ],
+       "junto": true,
+       "selo": {
+        "texto": "30 KG",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No primeiro mês, você não sai do lugar. No segundo, descobre que não dá para levantar. Dá para rolar.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 760,
+         "faz": "chao",
+         "cara": "cansado"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1100,
+         "faz": "dorme",
+         "gordura": 1
+        }
+       ],
+       "junto": true
+      },
+      {
+       "na": "levantar",
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 820,
+         "pose": "abraca",
+         "cara": "esforco"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1000,
+         "gordura": 1
+        }
+       ],
+       "junto": true
+      },
+      {
+       "na": "rolar",
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 700,
+         "faz": "chao",
+         "cara": "gargalha"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1000,
+         "gordura": 1
+        }
+       ],
+       "junto": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Abraça por baixo, gira o corpo, e rola junto. Em dez segundos, o Bolacha chega na cama. Dormindo.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 860,
+         "pose": "abraca",
+         "cara": "decidido"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1020,
+         "gordura": 1
+        }
+       ],
+       "junto": true
+      },
+      {
+       "na": "cama",
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 500,
+         "cara": "orgulhoso",
+         "pose": "cintura",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cama",
+         "x": 1150
+        }
+       ]
+      },
+      {
+       "na": "dormindo",
+       "fundo": "quarto",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 1000,
+         "faz": "dorme",
+         "gordura": 1
+        }
+       ],
+       "em": "bolacha",
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Tem mais coisa estranha em casa. A Vó nunca corre. Nem para pegar o ônibus.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "faz": "senta",
+         "pose": "cafe",
+         "cara": "calmo"
+        }
+       ],
+       "em": "vo"
+      },
+      {
+       "na": "ônibus",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 520,
+         "faz": "anda",
+         "ate": 640,
+         "cara": "calmo",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1300,
+         "faz": "vai",
+         "ate": [
+          2300,
+          965
+         ]
+        }
+       ],
+       "sons": [
+        [
+         "motor",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Eu tenho tempo.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "orgulhoso",
+         "pose": "cafe",
+         "olha": "frente"
+        }
+       ],
+       "em": "vo"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na estante, tem uma caixa escrito panelas. Ninguém pode abrir. E nunca saiu uma panela de lá.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 650,
+         "cara": "desconfiado",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "caixa",
+         "x": 1150,
+         "texto": "PANELAS"
+        }
+       ]
+      },
+      {
+       "na": "nunca",
+       "fundo": "sala",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "caixa",
+         "x": 960,
+         "texto": "PANELAS",
+         "faz": "treme"
+        }
+       ],
+       "em": "caixa",
+       "selo": {
+        "texto": "NÃO ABRE",
+        "onde": "cima",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E todo dia a Vó compra pão na mesma padaria. E paga o dobro.",
+     "cenas": [
+      {
+       "fundo": "predio:PADARIA",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 700,
+         "olha": "direita",
+         "pose": "oferece",
+         "mao": "dinheiro"
+        },
+        {
+         "quem": "senhora",
+         "x": 1220,
+         "olha": "esquerda",
+         "cara": "calmo"
+        }
+       ]
+      },
+      {
+       "na": "dobro",
+       "fundo": "predio:PADARIA",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 740,
+         "olha": "direita"
+        },
+        {
+         "quem": "senhora",
+         "x": 1180,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "mao": "dinheiro"
+        }
+       ],
+       "em": "senhora",
+       "sons": [
+        [
+         "moeda",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "jucap",
+     "texto": "Vó, você já usou o relógio?",
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 730,
+         "olha": "direita",
+         "cara": "desconfiado",
+         "mao": "despertador"
+        },
+        {
+         "quem": "vo",
+         "x": 1170,
+         "olha": "esquerda",
+         "pose": "cafe"
+        }
+       ],
+       "em": "juca"
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "O café vai esfriar.",
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 780,
+         "olha": "direita"
+        },
+        {
+         "quem": "vo",
+         "x": 1120,
+         "cara": "calmo",
+         "olha": "frente",
+         "pose": "cafe"
+        }
+       ],
+       "em": "vo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "A corrida da cidade",
+   "musica": "animada",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Três anos depois, chega a corrida da cidade. Cem metros. O prêmio é uma vaga na escola de atletismo da capital.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 680,
+         "cara": "surpreso",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1120,
+         "texto": "CORRIDA|DA CIDADE"
+        }
+       ],
+       "faixa": "3 ANOS DEPOIS"
+      },
+      {
+       "na": "prêmio",
+       "fundo": "raios:amarelo",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "trofeu",
+         "x": 960,
+         "faz": "surge"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Caio treina para isso há três anos. Acorda às cinco da manhã. Todo dia.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 700,
+         "faz": "corre",
+         "ate": 1100,
+         "cara": "decidido"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "corrida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "cinco",
+       "fundo": "quarto",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 900,
+         "cara": "cansado",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "relogio",
+         "x": 1250,
+         "y": 420,
+         "tam": 0.6
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "É a única coisa que eu sei fazer, Tartaruga. Correr.",
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 720,
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1160,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "pose": "cintura"
+        }
+       ],
+       "em": "caio"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na escola, o Professor Nilton inscreve a turma inteira. Inclusive você.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 740,
+         "faz": "senta",
+         "olha": "direita"
+        },
+        {
+         "quem": "nilton",
+         "x": 1260,
+         "olha": "esquerda",
+         "pose": "segura",
+         "mao": {
+          "tipo": "papel",
+          "texto": "LISTA"
+         }
+        }
+       ],
+       "em": "nilton"
+      },
+      {
+       "na": "inclusive",
+       "fundo": "sala_de_aula",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "faz": "senta",
+         "cara": "susto"
+        }
+       ],
+       "em": "juca",
+       "selo": {
+        "texto": "EU?",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "impacto",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "O Juca vai chegar na semana que vem!",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 680,
+         "faz": "senta",
+         "cara": "triste",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1120,
+         "cara": "gargalha",
+         "pose": "aponta",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "caio"
+      },
+      {
+       "na": "semana",
+       "fundo": "sala_de_aula",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "texto": "ri"
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A sala inteira ri. Até o Professor Nilton. Escondido atrás do livro.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 500,
+         "faz": "senta",
+         "cara": "triste"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 1150,
+         "texto": "ri",
+         "tam": 0.8
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "livro",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "gargalha",
+         "mao": "livro"
+        }
+       ],
+       "em": "nilton"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Naquela noite, você olha a chave do relógio. Ela não para no dez. Ela gira doze vezes.",
+     "cenas": [
+      {
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "faz": "senta",
+         "cara": "desconfiado",
+         "olha": "baixo",
+         "mao": "despertador"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "sombra"
+       ]
+      },
+      {
+       "na": "dez",
+       "fundo": "raios:roxo",
+       "camera": "rosto",
+       "coisas": [
+        {
+         "tipo": "despertador",
+         "x": 960,
+         "tam": 1.4
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "doze",
+       "fundo": "raios:roxo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "despertador",
+         "x": 960,
+         "tam": 1.2,
+         "faz": "gira"
+        }
+       ],
+       "selo": {
+        "texto": "12 VOLTAS",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "riser",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Cada volta, dez segundos. Doze voltas, dois minutos. Dá para atravessar a pista inteira. Andando.",
+     "cenas": [
+      {
+       "fundo": "raios:azul",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "2 min"
+        }
+       ]
+      },
+      {
+       "na": "andando",
+       "fundo": "pista",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 500,
+         "faz": "anda",
+         "ate": 1250,
+         "cara": "orgulhoso"
+        }
+       ],
+       "publico": "olha"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No dia da corrida, a pista está lotada. O Caio aquece. Você também. Com a mão no bolso.",
+     "cenas": [
+      {
+       "fundo": "pista",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 700,
+         "pose": "alto",
+         "cara": "decidido"
+        },
+        {
+         "quem": "juca",
+         "x": 1200,
+         "cara": "nervoso",
+         "olha": "esquerda"
+        }
+       ],
+       "publico": "grita",
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "bolso",
+       "fundo": "pista",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "baixo",
+         "mao": "despertador"
+        }
+       ],
+       "publico": "grita",
+       "em": "juca"
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Atenção. Preparar.",
+     "cenas": [
+      {
+       "fundo": "pista",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "pose": "alto",
+         "cara": "decidido",
+         "olha": "frente"
+        }
+       ],
+       "publico": "olha",
+       "em": "nilton",
+       "sons": [
+        [
+         "apito",
+         0.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você gira a chave. Uma volta. Duas. Cinco. Doze.",
+     "cenas": [
+      {
+       "fundo": "raios:vermelho",
+       "camera": "rosto",
+       "coisas": [
+        {
+         "tipo": "despertador",
+         "x": 960,
+         "tam": 1.3,
+         "faz": "gira"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ],
+        [
+         "riser",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "doze",
+       "fundo": "pista",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 400,
+         "pose": "alto"
+        },
+        {
+         "quem": "caio",
+         "x": 800,
+         "faz": "corre",
+         "cara": "decidido"
+        },
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "susto",
+         "olha": "esquerda"
+        }
+       ],
+       "publico": "grita",
+       "move": "parada",
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Juca Foguete",
+   "musica": "epica",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "O mundo inteiro para. O Caio está no ar, no primeiro passo. A torcida, de boca aberta.",
+     "cenas": [
+      {
+       "fundo": "pista",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 800,
+         "pose": "empurra",
+         "cara": "decidido"
+        }
+       ],
+       "publico": "grita",
+       "em": "caio",
+       "move": "parada"
+      },
+      {
+       "na": "torcida",
+       "fundo": "pista",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "pombo",
+         "x": 1300,
+         "y": 280
+        }
+       ],
+       "publico": "grita",
+       "move": "parada"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você atravessa os cem metros a pé. Para no caminho, amarra o tênis. Espera na linha de chegada.",
+     "cenas": [
+      {
+       "fundo": "pista",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 300,
+         "pose": "empurra",
+         "cara": "decidido"
+        },
+        {
+         "quem": "juca",
+         "x": 600,
+         "faz": "anda",
+         "ate": 1250,
+         "cara": "calmo"
+        }
+       ],
+       "publico": "grita",
+       "move": "direita"
+      },
+      {
+       "na": "amarra",
+       "fundo": "pista",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "faz": "chao",
+         "cara": "calmo",
+         "olha": "baixo"
+        }
+       ],
+       "publico": "grita"
+      },
+      {
+       "na": "espera",
+       "fundo": "pista",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1250,
+         "pose": "cintura",
+         "cara": "orgulhoso",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1600,
+         "texto": "CHEGADA"
+        }
+       ],
+       "publico": "grita"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Doze voltas depois, o tempo volta. E você já está lá.",
+     "cenas": [
+      {
+       "fundo": "raios:azul",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "TAC!"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "lá",
+       "fundo": "pista",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 500,
+         "faz": "corre",
+         "ate": 700,
+         "cara": "susto"
+        },
+        {
+         "quem": "juca",
+         "x": 1350,
+         "pose": "alto",
+         "cara": "feliz"
+        }
+       ],
+       "publico": "susto",
+       "sons": [
+        [
+         "whoosh",
+         0
+        ],
+        [
+         "gritos",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O placar marca zero vírgula três segundos. Recorde do mundo. Do universo, talvez.",
+     "cenas": [
+      {
+       "fundo": "raios:amarelo",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 960,
+         "texto": "0,3 s"
+        }
+       ],
+       "selo": {
+        "texto": "RECORDE!",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "universo",
+       "fundo": "ceu",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "estrela",
+         "x": 960,
+         "faz": "gira",
+         "tam": 1.3
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Isso não existe. Isso não existe!",
+     "cenas": [
+      {
+       "fundo": "pista",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "susto",
+         "pose": "susto"
+        }
+       ],
+       "publico": "susto",
+       "em": "nilton"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Professor Nilton desmaia em cima do cronômetro. A torcida grita o seu nome.",
+     "cenas": [
+      {
+       "fundo": "pista",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 900,
+         "faz": "cai",
+         "cara": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 1300,
+         "y": 860,
+         "tam": 0.5
+        }
+       ],
+       "publico": "susto",
+       "sons": [
+        [
+         "quedona",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "torcida",
+       "fundo": "pista",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "pose": "alto",
+         "cara": "gargalha"
+        }
+       ],
+       "publico": "grita",
+       "efeitos": [
+        "confete"
+       ],
+       "selo": {
+        "texto": "JUCA!",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "torcidona",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "moca",
+     "texto": "Juca Foguete! Juca Foguete!",
+     "cenas": [
+      {
+       "fundo": "pista",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 705,
+         "pose": "alto",
+         "cara": "feliz",
+         "olha": "direita"
+        },
+        {
+         "quem": "moca",
+         "x": 1145,
+         "pose": "alto",
+         "cara": "feliz",
+         "olha": "esquerda"
+        }
+       ],
+       "publico": "grita",
+       "em": "moca",
+       "efeitos": [
+        "confete"
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No jornal do bairro, a sua foto. Na escola, ninguém mais te chama de Tartaruga.",
+     "cenas": [
+      {
+       "fundo": "raios:laranja",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "papel",
+         "x": 960,
+         "texto": "JUCA|FOGUETE",
+         "faz": "surge"
+        }
+       ],
+       "sons": [
+        [
+         "camera",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "escola",
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "pose": "cintura",
+         "cara": "orgulhoso",
+         "olha": "direita",
+         "mao": "trofeu"
+        },
+        {
+         "quem": "moca",
+         "x": 1200,
+         "cara": "feliz",
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A vaga da capital é sua.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "orgulhoso",
+         "mao": {
+          "tipo": "papel",
+          "texto": "VAGA"
+         }
+        }
+       ],
+       "efeitos": [
+        "confete"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Segundo lugar",
+   "musica": "triste",
+   "falas": [
+    {
+     "quem": null,
+     "mudo": 1.6,
+     "cenas": [
+      {
+       "fundo": "pista",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "faz": "chao",
+         "cara": "triste",
+         "olha": "baixo"
+        }
+       ],
+       "publico": "olha",
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na pista, o Caio fez o melhor tempo da vida dele. E perdeu.",
+     "cenas": [
+      {
+       "fundo": "pista",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "faz": "chao",
+         "cara": "triste"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1350,
+         "texto": "2º"
+        }
+       ],
+       "publico": "olha",
+       "em": "caio"
+      },
+      {
+       "na": "perdeu",
+       "fundo": "pista",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "faz": "chao",
+         "cara": "choro"
+        }
+       ],
+       "publico": "olha",
+       "em": "caio"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No dia seguinte, você acha o tênis dele no lixo da escola.",
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "preocupado",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1120,
+         "texto": "LIXO"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Três anos acordando às cinco. E eu nem vi você passar.",
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 730,
+         "cara": "preocupado",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1170,
+         "cara": "triste",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "caio"
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Pode ficar com a vaga. Eu não corro mais.",
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 780,
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1120,
+         "cara": "choro",
+         "olha": "baixo"
+        }
+       ],
+       "em": "caio"
+      },
+      {
+       "na": "corro",
+       "fundo": "fundos_escola",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 600,
+         "cara": "triste",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1150,
+         "faz": "anda",
+         "ate": 1500,
+         "cara": "triste"
+        }
+       ],
+       "move": "sai"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele vai embora andando. Pela primeira vez, o Caio é o mais lento da rua.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 800,
+         "faz": "anda",
+         "ate": 1100,
+         "cara": "triste"
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ]
+      },
+      {
+       "na": "lento",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "triste",
+         "olha": "baixo"
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Em casa, você coloca o troféu na mesa. A Vó olha para o troféu. Depois para o relógio.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 740,
+         "cara": "triste",
+         "olha": "direita"
+        },
+        {
+         "quem": "vo",
+         "x": 1260,
+         "olha": "esquerda",
+         "cara": "preocupado"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "mesa",
+         "x": 1000
+        },
+        {
+         "tipo": "trofeu",
+         "x": 1000,
+         "y": 735,
+         "tam": 0.7
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "relógio",
+       "fundo": "sala",
+       "camera": "rosto",
+       "coisas": [
+        {
+         "tipo": "despertador_rachado",
+         "x": 960,
+         "tam": 1.4
+        }
+       ],
+       "noite": true,
+       "em": "despertador_rachado"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No vidro, agora tem dois riscos.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "coisas": [
+        {
+         "tipo": "despertador_rachado",
+         "x": 960,
+         "tam": 1.7,
+         "faz": "treme"
+        }
+       ],
+       "noite": true,
+       "em": "despertador_rachado",
+       "move": "parada",
+       "sons": [
+        [
+         "vidro",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Você girou tudo.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 830,
+         "cara": "nervoso",
+         "olha": "direita"
+        },
+        {
+         "quem": "vo",
+         "x": 1270,
+         "cara": "triste",
+         "olha": "esquerda"
+        }
+       ],
+       "noite": true,
+       "em": "vo"
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.4,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1250,
+         "faz": "senta",
+         "cara": "triste",
+         "olha": "baixo"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "A caixa das panelas",
+   "musica": "triste",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "A Vó levanta. Vai até a estante. E abre a caixa das panelas.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 900,
+         "faz": "anda",
+         "ate": 1100,
+         "cara": "triste"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "caixa",
+         "x": 1450,
+         "texto": "PANELAS"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "sombra"
+       ]
+      },
+      {
+       "na": "abre",
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1000,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "caixa",
+         "x": 1350,
+         "texto": "PANELAS",
+         "faz": "treme"
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Lá dentro, não tem panela. Tem quarenta e um troféus de corrida.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "trofeu",
+         "x": 560,
+         "faz": "surge"
+        },
+        {
+         "tipo": "trofeu",
+         "x": 760,
+         "faz": "surge",
+         "atraso": 0.2
+        },
+        {
+         "tipo": "trofeu",
+         "x": 960,
+         "faz": "surge",
+         "atraso": 0.4
+        },
+        {
+         "tipo": "trofeu",
+         "x": 1160,
+         "faz": "surge",
+         "atraso": 0.6
+        },
+        {
+         "tipo": "trofeu",
+         "x": 1360,
+         "faz": "surge",
+         "atraso": 0.8
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "pop",
+         0
+        ],
+        [
+         "pop",
+         0.4
+        ],
+        [
+         "pop",
+         0.8
+        ]
+       ]
+      },
+      {
+       "na": "troféus",
+       "fundo": "sala",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "trofeu",
+         "x": 960,
+         "tam": 1.2
+        }
+       ],
+       "noite": true,
+       "em": "trofeu",
+       "selo": {
+        "texto": "41",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Eu era a mais lenta da escola. Igual a você.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 680,
+         "olha": "direita",
+         "cara": "surpreso"
+        },
+        {
+         "quem": "vo",
+         "x": 1020,
+         "cara": "triste",
+         "olha": "esquerda"
+        }
+       ],
+       "noite": true,
+       "em": "vo"
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Meu pai me deu esse relógio quando eu tinha a sua idade. E eu nunca mais perdi.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 630,
+         "olha": "direita",
+         "cara": "surpreso"
+        },
+        {
+         "quem": "vo",
+         "x": 1070,
+         "cara": "triste",
+         "olha": "esquerda",
+         "mao": "despertador_rachado"
+        }
+       ],
+       "noite": true,
+       "em": "vo"
+      },
+      {
+       "na": "nunca",
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "novo": true,
+         "pose": "segura",
+         "cara": "feliz",
+         "mao": "trofeu"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Na final do estado, eu girei a chave inteira. Do lado da minha melhor amiga.",
+     "cenas": [
+      {
+       "fundo": "pista",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 650,
+         "novo": true,
+         "faz": "anda",
+         "cara": "decidido"
+        },
+        {
+         "quem": "moca",
+         "x": 1200,
+         "faz": "corre",
+         "cara": "esforco"
+        }
+       ],
+       "publico": "olha",
+       "efeitos": [
+        "lembranca"
+       ],
+       "move": "parada"
+      },
+      {
+       "na": "amiga",
+       "fundo": "pista",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 960,
+         "faz": "corre",
+         "cara": "esforco"
+        }
+       ],
+       "publico": "olha",
+       "efeitos": [
+        "lembranca"
+       ],
+       "em": "moca"
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Ela treinou oito anos. Chegou em segundo. E nunca mais correu.",
+     "fora": true,
+     "cenas": [
+      {
+       "fundo": "pista",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 960,
+         "cara": "choro"
+        }
+       ],
+       "publico": "olha",
+       "efeitos": [
+        "lembranca"
+       ],
+       "em": "moca"
+      },
+      {
+       "na": "nunca",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 900,
+         "faz": "anda",
+         "ate": 1400,
+         "cara": "triste"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "move": "sai"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E a Vó nunca mais correu também. Nem para o ônibus.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 560,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1300,
+         "faz": "vai",
+         "ate": [
+          2300,
+          965
+         ]
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "sombra"
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Quem é ela, Vó?",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 780,
+         "cara": "triste",
+         "olha": "direita"
+        },
+        {
+         "quem": "vo",
+         "x": 1120,
+         "olha": "esquerda"
+        }
+       ],
+       "noite": true,
+       "em": "juca"
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "A dona da padaria. Faz cinquenta anos que eu pago o pão em dobro.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 730,
+         "olha": "direita"
+        },
+        {
+         "quem": "vo",
+         "x": 1170,
+         "cara": "choro",
+         "olha": "esquerda"
+        }
+       ],
+       "noite": true,
+       "em": "vo"
+      },
+      {
+       "na": "dobro",
+       "fundo": "predio:PADARIA",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 960,
+         "cara": "calmo",
+         "pose": "cafe"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "sombra"
+       ],
+       "em": "senhora"
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "O primeiro risco no vidro é meu. O segundo é seu.",
+     "fora": true,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "coisas": [
+        {
+         "tipo": "despertador_rachado",
+         "x": 960,
+         "tam": 1.6
+        }
+       ],
+       "noite": true,
+       "em": "despertador_rachado",
+       "move": "parada"
+      },
+      {
+       "na": "segundo",
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "choro",
+         "olha": "frente"
+        }
+       ],
+       "noite": true,
+       "move": "mergulho",
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.8,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 880,
+         "pose": "abraca",
+         "cara": "choro"
+        },
+        {
+         "quem": "vo",
+         "x": 1060,
+         "pose": "abraca",
+         "cara": "triste"
+        }
+       ],
+       "noite": true,
+       "junto": true,
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ],
+        [
+         "piano",
+         0.6
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Sem freio",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Um mês depois, sábado de feira. A Vó compra laranja. Você carrega a sacola.",
+     "cenas": [
+      {
+       "fundo": "feira",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 700,
+         "olha": "direita",
+         "cara": "calmo"
+        },
+        {
+         "quem": "juca",
+         "x": 1050,
+         "olha": "esquerda",
+         "mao": "mochila"
+        }
+       ],
+       "faixa": "UM MÊS DEPOIS",
+       "publico": "olha",
+       "em": "vo"
+      },
+      {
+       "na": "laranja",
+       "fundo": "feira",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "laranja",
+         "x": 960,
+         "y": 520,
+         "tam": 1.4
+        }
+       ],
+       "publico": "olha",
+       "em": "laranja"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Do outro lado da rua, o Caio. Com o cadarço desamarrado. Ele nem liga mais.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 640,
+         "olha": "direita",
+         "cara": "preocupado"
+        },
+        {
+         "quem": "caio",
+         "x": 1160,
+         "cara": "triste",
+         "olha": "baixo"
+        }
+       ],
+       "em": "caio"
+      },
+      {
+       "na": "cadarço",
+       "fundo": "rua",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1200,
+         "cara": "cansado",
+         "olha": "baixo"
+        }
+       ],
+       "em": "caio"
+      }
+     ]
+    },
+    {
+     "quem": "senhor",
+     "texto": "Sem freio! Sai da frente!",
+     "cenas": [
+      {
+       "fundo": "ladeira",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 700,
+         "pose": "alto",
+         "cara": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1250
+        }
+       ],
+       "em": "senhor",
+       "efeitos": [
+        "perigo"
+       ],
+       "sons": [
+        [
+         "gritos",
+         0
+        ],
+        [
+         "freada",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Lá no alto da ladeira, um ônibus vazio desce sozinho. Cada vez mais rápido.",
+     "cenas": [
+      {
+       "fundo": "ladeira",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 500,
+         "faz": "vai",
+         "ate": [
+          1400
+         ]
+        }
+       ],
+       "efeitos": [
+        "perigo",
+        "linhas"
+       ],
+       "sons": [
+        [
+         "motor",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "rápido",
+       "fundo": "ladeira",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1100,
+         "faz": "treme"
+        }
+       ],
+       "em": "onibus",
+       "efeitos": [
+        "linhas"
+       ],
+       "treme": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Todo mundo corre. O Caio também. E tropeça no próprio cadarço. Bem no meio da rua.",
+     "cenas": [
+      {
+       "fundo": "feira",
+       "camera": "aberta",
+       "publico": "medo",
+       "sons": [
+        [
+         "gritos",
+         0
+        ],
+        [
+         "corrida",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "caio",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 700,
+         "faz": "corre",
+         "ate": 950,
+         "cara": "susto"
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ]
+      },
+      {
+       "na": "tropeça",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "faz": "cai",
+         "cara": "susto"
+        }
+       ],
+       "sons": [
+        [
+         "queda",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Juca! O relógio não aguenta mais. Só dez. Nem um a mais.",
+     "cenas": [
+      {
+       "fundo": "feira",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 705,
+         "cara": "susto",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 1145,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "mao": "despertador_rachado"
+        }
+       ],
+       "publico": "medo",
+       "em": "vo"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você gira a chave. Uma vez. O vidro estala. Tic.",
+     "cenas": [
+      {
+       "fundo": "raios:azul",
+       "camera": "rosto",
+       "coisas": [
+        {
+         "tipo": "despertador_rachado",
+         "x": 960,
+         "tam": 1.4,
+         "faz": "treme"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ],
+        [
+         "vidro",
+         0.8
+        ]
+       ]
+      },
+      {
+       "na": "tic",
+       "fundo": "ladeira",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 640,
+         "faz": "caido",
+         "cara": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1650,
+         "gira": -6
+        },
+        {
+         "tipo": "laranja",
+         "x": 620,
+         "y": 380
+        },
+        {
+         "tipo": "pombo",
+         "x": 1550,
+         "y": 230
+        }
+       ],
+       "move": "parada",
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Igual ao começo. Dez segundos. Dois metros. E o Caio pesa o dobro de você.",
+     "cenas": [
+      {
+       "fundo": "ladeira",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 480,
+         "cara": "decidido",
+         "olha": "direita",
+         "mao": "despertador_rachado"
+        },
+        {
+         "quem": "caio",
+         "x": 880,
+         "faz": "chao",
+         "cara": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1350
+        }
+       ]
+      },
+      {
+       "na": "dobro",
+       "fundo": "ladeira",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "faz": "chao",
+         "cara": "susto"
+        }
+       ],
+       "em": "caio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Dez elefantes",
+   "musica": "epica",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Um elefante. Você corre. Lento, como sempre.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 400,
+         "faz": "corre",
+         "ate": 640,
+         "cara": "esforco"
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ],
+        [
+         "corrida",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Dois. Três. Você pisa numa laranja parada no chão. E escorrega.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "faz": "anda",
+         "cara": "esforco"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "laranja",
+         "x": 900,
+         "y": 935,
+         "tam": 0.45
+        }
+       ]
+      },
+      {
+       "na": "escorrega",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "faz": "cai",
+         "cara": "susto"
+        }
+       ],
+       "sons": [
+        [
+         "queda",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Quatro. Você chega no Caio. Puxa o braço dele. Nada.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 820,
+         "pose": "segura",
+         "cara": "esforco",
+         "faz": "treme"
+        },
+        {
+         "quem": "caio",
+         "x": 1080,
+         "faz": "chao",
+         "cara": "susto"
+        }
+       ],
+       "junto": true
+      },
+      {
+       "na": "nada",
+       "fundo": "rua",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 820,
+         "cara": "nervoso",
+         "olha": "baixo"
+        }
+       ],
+       "em": "juca"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Cinco. Aí você lembra do Bolacha. Não levanta. Rola.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 820,
+         "pose": "abraca",
+         "cara": "esforco"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1000,
+         "gordura": 1
+        }
+       ],
+       "junto": true,
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "rola",
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "idade": 13,
+         "x": 700,
+         "faz": "chao",
+         "cara": "gargalha"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1000,
+         "gordura": 1
+        }
+       ],
+       "junto": true,
+       "efeitos": [
+        "lembranca"
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Abraça por baixo. Gira o corpo. E rola junto com ele. Uma vez. Seis. Duas vezes.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 880,
+         "pose": "abraca",
+         "cara": "esforco"
+        },
+        {
+         "quem": "caio",
+         "x": 1040,
+         "faz": "chao",
+         "cara": "susto"
+        }
+       ],
+       "junto": true
+      },
+      {
+       "na": "rola",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 620,
+         "faz": "caido",
+         "cara": "esforco"
+        },
+        {
+         "quem": "caio",
+         "x": 980,
+         "faz": "caido",
+         "cara": "susto"
+        }
+       ],
+       "junto": true,
+       "move": "direita",
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "seis",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 720,
+         "faz": "caido",
+         "cara": "esforco"
+        },
+        {
+         "quem": "caio",
+         "x": 1080,
+         "faz": "caido",
+         "cara": "susto"
+        }
+       ],
+       "junto": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Sete. O tênis do Caio prende no bueiro. Você puxa. O tênis fica. O Caio vem.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1200,
+         "faz": "chao",
+         "cara": "susto"
+        }
+       ],
+       "em": "caio"
+      },
+      {
+       "na": "puxa",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1000,
+         "pose": "segura",
+         "cara": "esforco",
+         "faz": "treme"
+        },
+        {
+         "quem": "caio",
+         "x": 1250,
+         "faz": "chao",
+         "cara": "susto"
+        }
+       ],
+       "junto": true
+      },
+      {
+       "na": "vem",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 820,
+         "faz": "caido",
+         "cara": "gargalha"
+        },
+        {
+         "quem": "caio",
+         "x": 1180,
+         "faz": "caido",
+         "cara": "surpreso"
+        }
+       ],
+       "junto": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Oito. O relógio dá um estalo. O ponteiro pula direto para o dez.",
+     "cenas": [
+      {
+       "fundo": "raios:vermelho",
+       "camera": "rosto",
+       "coisas": [
+        {
+         "tipo": "despertador_rachado",
+         "x": 960,
+         "tam": 1.4,
+         "faz": "treme"
+        }
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "vidro",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "dez",
+       "fundo": "raios:vermelho",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "despertador_rachado",
+         "x": 960,
+         "tam": 1.2,
+         "faz": "treme"
+        }
+       ],
+       "treme": true,
+       "selo": {
+        "texto": "DEZ?!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você rola com tudo. Os dois caem atrás da barraca de melancia.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 920,
+         "faz": "caido",
+         "cara": "esforco"
+        },
+        {
+         "quem": "caio",
+         "x": 1280,
+         "faz": "caido",
+         "cara": "susto"
+        }
+       ],
+       "junto": true,
+       "treme": true,
+       "sons": [
+        [
+         "quedona",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "barraca",
+       "fundo": "feira",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "barraca",
+         "x": 960,
+         "cor": "#36b87b"
+        },
+        {
+         "tipo": "melancia",
+         "x": 700
+        },
+        {
+         "tipo": "melancia",
+         "x": 1250
+        }
+       ],
+       "publico": "medo"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Tac. O tempo volta.",
+     "cenas": [
+      {
+       "fundo": "raios:azul",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "despertador_rachado",
+         "x": 960,
+         "tam": 1.2,
+         "faz": "gira"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.6,
+     "cenas": [
+      {
+       "fundo": "ladeira",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 300,
+         "faz": "vai",
+         "ate": [
+          1700
+         ]
+        },
+        {
+         "tipo": "laranja",
+         "x": 900,
+         "y": 400
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "motor",
+         0
+        ],
+        [
+         "whoosh",
+         0.6
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O ônibus passa raspando no seu pé. E para dentro da barraca de melancia.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 560,
+         "faz": "chao",
+         "cara": "susto",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1300
+        }
+       ],
+       "em": "juca",
+       "treme": true,
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "barraca",
+       "fundo": "feira",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "barraca",
+         "x": 960,
+         "cor": "#36b87b"
+        },
+        {
+         "tipo": "onibus",
+         "x": 1350
+        },
+        {
+         "tipo": "melancia",
+         "x": 520,
+         "faz": "pula"
+        },
+        {
+         "tipo": "melancia",
+         "x": 1700,
+         "faz": "pula"
+        }
+       ],
+       "publico": "susto",
+       "treme": true,
+       "sons": [
+        [
+         "quebra",
+         0
+        ],
+        [
+         "explosao",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ninguém se machuca. Só as melancias. Todas.",
+     "cenas": [
+      {
+       "fundo": "feira",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "melancia_quebrada",
+         "x": 700
+        },
+        {
+         "tipo": "melancia_quebrada",
+         "x": 960
+        },
+        {
+         "tipo": "melancia_quebrada",
+         "x": 1250
+        }
+       ],
+       "publico": "ri",
+       "em": "melancia_quebrada",
+       "selo": {
+        "texto": "TODAS!",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Juca? Como eu vim parar aqui?",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "faz": "chao",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1200,
+         "faz": "chao",
+         "cara": "surpreso",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "caio"
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Rolando.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 810,
+         "faz": "chao",
+         "cara": "gargalha",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1150,
+         "faz": "chao",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "juca"
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "E cadê o meu tênis?",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "faz": "chao",
+         "cara": "feliz",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1200,
+         "faz": "chao",
+         "cara": "desconfiado",
+         "olha": "baixo"
+        }
+       ],
+       "em": "caio",
+       "sons": [
+        [
+         "grilo",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na sua mão, o relógio faz um último tic. E para. Para sempre.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "rosto",
+       "coisas": [
+        {
+         "tipo": "despertador_rachado",
+         "x": 960,
+         "tam": 1.4
+        }
+       ],
+       "em": "despertador_rachado",
+       "move": "parada",
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "sempre",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "faz": "chao",
+         "cara": "calmo",
+         "olha": "baixo",
+         "mao": "despertador_rachado"
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Corrida sem relógio",
+   "musica": "feliz",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Na segunda-feira, você leva a vaga da capital até a casa do Caio.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 715,
+         "olha": "direita",
+         "mao": {
+          "tipo": "papel",
+          "texto": "VAGA"
+         }
+        },
+        {
+         "quem": "caio",
+         "x": 1235,
+         "cara": "desconfiado",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "porta",
+         "x": 1500
+        }
+       ],
+       "em": "juca"
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Eu não ganhei. Eu parei o tempo. Juro.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 755,
+         "cara": "nervoso",
+         "olha": "direita",
+         "pose": "oferece"
+        },
+        {
+         "quem": "caio",
+         "x": 1195,
+         "olha": "esquerda"
+        }
+       ],
+       "em": "juca"
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Você é muito ruim de mentira, Tartaruga.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 755,
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1195,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "pose": "cintura"
+        }
+       ],
+       "em": "caio"
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Então corre comigo. Agora. Sem relógio.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 805,
+         "cara": "decidido",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1145,
+         "olha": "esquerda"
+        }
+       ],
+       "em": "juca"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Vocês correm cem metros na rua do Caio. Ele chega primeiro. Você chega muito, muito depois.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 300,
+         "faz": "corre",
+         "ate": 650,
+         "cara": "esforco"
+        },
+        {
+         "quem": "caio",
+         "x": 650,
+         "faz": "corre",
+         "ate": 1500,
+         "cara": "feliz"
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "corrida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "depois",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "faz": "chao",
+         "cara": "cansado"
+        }
+       ],
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Que horror. Você larga com o pé errado.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "faz": "chao",
+         "olha": "direita",
+         "cara": "cansado"
+        },
+        {
+         "quem": "caio",
+         "x": 1200,
+         "pose": "cintura",
+         "cara": "gargalha",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "caio"
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Amanhã, cinco da manhã. Eu te ensino.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "faz": "chao",
+         "olha": "direita",
+         "cara": "surpreso"
+        },
+        {
+         "quem": "caio",
+         "x": 1200,
+         "pose": "oferece",
+         "cara": "feliz",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "caio"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele aceita a vaga. E calça um tênis novo. Amarrado duas vezes.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "feliz",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1150,
+         "cara": "orgulhoso",
+         "olha": "esquerda",
+         "mao": {
+          "tipo": "papel",
+          "texto": "VAGA"
+         }
+        }
+       ],
+       "em": "caio"
+      },
+      {
+       "na": "amarrado",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "faz": "chao",
+         "cara": "decidido",
+         "olha": "baixo"
+        }
+       ],
+       "em": "caio"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No mesmo dia, a Vó leva a caixa das panelas até a padaria.",
+     "cenas": [
+      {
+       "fundo": "predio:PADARIA",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 650,
+         "pose": "segura",
+         "olha": "direita",
+         "mao": {
+          "tipo": "caixa",
+          "texto": "PANELAS"
+         }
+        },
+        {
+         "quem": "senhora",
+         "x": 1250,
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Eu girei a chave naquela final. Eu te devo cinquenta anos.",
+     "cenas": [
+      {
+       "fundo": "predio:PADARIA",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 755,
+         "cara": "triste",
+         "olha": "direita"
+        },
+        {
+         "quem": "senhora",
+         "x": 1195,
+         "olha": "esquerda",
+         "cara": "calmo"
+        }
+       ],
+       "em": "vo"
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Me deve cinquenta anos de pão. Que você já pagou em dobro.",
+     "cenas": [
+      {
+       "fundo": "predio:PADARIA",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 755,
+         "olha": "direita"
+        },
+        {
+         "quem": "senhora",
+         "x": 1195,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "cintura"
+        }
+       ],
+       "em": "senhora"
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "O ônibus vem vindo, Dalva. Aposta uma corrida até o ponto?",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 700,
+         "olha": "direita",
+         "cara": "surpreso"
+        },
+        {
+         "quem": "senhora",
+         "x": 1150,
+         "pose": "aponta",
+         "olha": "direita",
+         "cara": "desconfiado"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1600,
+         "texto": "PONTO"
+        }
+       ],
+       "em": "senhora"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E pela primeira vez em cinquenta anos, a Vó corre. E chega em segundo. Rindo.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 400,
+         "faz": "corre",
+         "ate": 850,
+         "cara": "gargalha"
+        },
+        {
+         "quem": "senhora",
+         "x": 800,
+         "faz": "corre",
+         "ate": 1300,
+         "cara": "feliz"
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "selo": {
+        "texto": "A VÓ CORRE!",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "corrida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "segundo",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 960,
+         "cara": "gargalha"
+        }
+       ],
+       "em": "vo",
+       "efeitos": [
+        "confete"
+       ],
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "As salsichas",
+   "musica": "calma",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Uma semana depois, você arruma a sala. E levanta a almofada do Bolacha.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 650,
+         "pose": "segura",
+         "cara": "calmo",
+         "olha": "direita"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1000,
+         "faz": "dorme",
+         "gordura": 0.9
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "sofa",
+         "x": 1000
+        }
+       ]
+      },
+      {
+       "na": "almofada",
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 1000,
+         "faz": "dorme",
+         "gordura": 0.9
+        }
+       ],
+       "em": "bolacha"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Debaixo dela, tem um despertador dourado. Igual ao seu. E quarenta palitos de salsicha.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "despertador",
+         "x": 960,
+         "y": 560,
+         "tam": 0.9
+        }
+       ],
+       "em": "despertador",
+       "selo": {
+        "texto": "OUTRO?!",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "salsicha",
+       "fundo": "raios:rosa",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "salsicha",
+         "x": 760,
+         "y": 480,
+         "tam": 0.6,
+         "gira": -20
+        },
+        {
+         "tipo": "salsicha",
+         "x": 960,
+         "y": 620,
+         "tam": 0.6,
+         "gira": 10
+        },
+        {
+         "tipo": "salsicha",
+         "x": 1160,
+         "y": 460,
+         "tam": 0.6,
+         "gira": 25
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.6,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "susto",
+         "olha": "direita"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1050,
+         "gordura": 0.9
+        }
+       ],
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Bolacha abre um olho. Gira a chave com a pata. E some.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "gordura": 0.9
+        }
+       ],
+       "em": "bolacha"
+      },
+      {
+       "na": "gira",
+       "fundo": "sala",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "despertador",
+         "x": 960,
+         "y": 600,
+         "tam": 0.8,
+         "faz": "gira"
+        }
+       ],
+       "em": "despertador",
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "some",
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "susto",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "sofa",
+         "x": 1200
+        }
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Da cozinha, vem um barulho de geladeira abrindo.",
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 1150,
+         "gordura": 1
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "mesa",
+         "x": 750,
+         "texto": "prato"
+        },
+        {
+         "tipo": "salsicha",
+         "x": 1320,
+         "y": 620,
+         "tam": 0.4
+        }
+       ],
+       "em": "bolacha",
+       "sons": [
+        [
+         "ranger",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Por que você acha que ele é tão gordo?",
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 780,
+         "cara": "susto",
+         "olha": "direita"
+        },
+        {
+         "quem": "vo",
+         "x": 1220,
+         "pose": "cafe",
+         "cara": "orgulhoso",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "vo"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E você? Se soubesse do segredo da Vó, você teria girado a chave inteira na final? Conta nos comentários.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "calmo",
+         "olha": "frente"
+        },
+        {
+         "quem": "vo",
+         "x": 1050,
+         "faz": "senta",
+         "pose": "cafe",
+         "cara": "feliz"
+        }
+       ]
+      },
+      {
+       "na": "chave",
+       "fundo": "raios:azul",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "despertador_rachado",
+         "x": 960,
+         "tam": 1.2
+        }
+       ],
+       "selo": {
+        "texto": "E VOCÊ?",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
