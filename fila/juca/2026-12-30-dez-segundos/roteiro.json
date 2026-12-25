@@ -38,39 +38,32 @@
    "camera": "aberta",
    "pessoas": [
     {
+     "quem": "caio",
+     "x": 1040,
+     "tam": 0.56,
+     "faz": "caido",
+     "cara": "susto"
+    },
+    {
      "quem": "juca",
-     "x": 1520,
-     "y": 1320,
-     "tam": 1.8,
+     "x": 1640,
+     "y": 1480,
+     "tam": 1.6,
      "cara": "susto",
      "olha": "esquerda",
      "pose": "alto",
      "mao": "despertador"
-    },
-    {
-     "quem": "caio",
-     "x": 660,
-     "tam": 0.75,
-     "faz": "caido",
-     "cara": "susto"
     }
    ],
    "coisas": [
     {
      "tipo": "onibus",
-     "x": 640,
-     "y": 900,
-     "tam": 0.6
+     "x": 480,
+     "tam": 1.1
     },
     {
      "tipo": "laranja",
-     "x": 1010,
-     "y": 420,
-     "tam": 0.8
-    },
-    {
-     "tipo": "pombo",
-     "x": 420,
+     "x": 1190,
      "y": 470,
      "tam": 0.7
     }
