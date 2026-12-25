@@ -1,20 +1,16 @@
 [
  {
   "canal": "nico",
-  "item": "nico/2026-12-02-dinheiro-dobra-longo",
-  "id": "j-ZdttEwy0A",
-  "regenerar": true,
-  "v": 31,
+  "item": "nico/2026-12-25-padaria-maratona",
+  "id": "e2HxYAlJinM",
   "status": 200,
   "ok": true,
   "resposta": "capa definida"
  },
  {
-  "canal": "lendas",
-  "item": "lendas/2026-12-05-sombra-atrasada-longo",
-  "id": "bvA8XWdqoIE",
-  "regenerar": true,
-  "v": 31,
+  "canal": "juca",
+  "item": "juca/2026-12-26-escada",
+  "id": "v1QLi_m60Ow",
   "status": 200,
   "ok": true,
   "resposta": "capa definida"
