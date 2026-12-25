@@ -1,29 +1,29 @@
-# Análise semanal (2026-12-10 a 2026-12-17)
+# Análise semanal (2026-12-17 a 2026-12-24)
 
 ## lendas
-Melhor até agora: premissa=cuca-cantiga-de-ninar (1633 views em média, retenção 72.3%).
+Melhor até agora: premissa=cuca-cantiga-de-ninar (20 views em média, retenção 48.7%).
 
-- _N9t57MkSTw: 1663 views, retenção 107.6%, +4 inscritos  https://youtu.be/_N9t57MkSTw
-- A Cuca cantou a cantiga de ninar errada e o Léo quase terminou 🐊: 1633 views, retenção 72.3%, +3 inscritos · {"gancho":"cena-de-acao","genero":"lenda-folclore","premissa":"cuca-cantiga-de-ninar","duracao":"30s","legenda":"quadrinho","cta":"pergunta","tom":"tenso"} https://youtu.be/CODkD5W2Ntk
-- O Lobisomem virou babá: 1505 views, retenção 74.2%, +6 inscritos  https://youtu.be/mmu1dEPliKk
-- O Saci entregou a pizza no teto: 1450 views, retenção 67.5%, +4 inscritos  https://youtu.be/lpP-0xvzOZA
-- Apostei com o Saci que ele não roubava meu chapéu. Perdi 🌀🎩: 1414 views, retenção 59.2%, +1 inscritos · {"gancho":"confissao","genero":"aposta-com-a-lenda","premissa":"saci-redemoinho-chapeu","duracao":"30s","legenda":"quadrinho","cta":"pergunta","tom":"tenso"} https://youtu.be/-3h75klIyTA
-- O Lobisomem contou a verdade na entrevista: 1355 views, retenção 67%, +1 inscritos  https://youtu.be/R5130MOXJ_I
-- A Iara cantou no chuveiro e a rua ouviu: 1281 views, retenção 60.3%, +3 inscritos  https://youtu.be/zef5GutKerA
-- A Pensão da Dona Lurdes: 1254 views, retenção 60.4%, +0 inscritos  https://youtu.be/HaQsoOuwXf8
-- O moço de chapéu na festa junina não era gente: 1227 views, retenção 68.4%, +5 inscritos · {"gancho":"cena-de-acao","genero":"festa-junina","premissa":"boto","duracao":"30s","legenda":"padrao","cta":"pergunta","tom":"misterioso"} https://youtu.be/EQCvUwtBg3U
-- A voz no rio chamou o Juca pelo nome e ele entrou na água 😨🌊: 1123 views, retenção 55.8%, +5 inscritos · {"gancho":"dialogo","genero":"pescaria","premissa":"iara","duracao":"30s","legenda":"padrao","cta":"pergunta","tom":"tenso"} https://youtu.be/cIrgJyF-VWU
+- Todo mundo espirra quando falam mal dele: 2422 views, retenção 41.2%, +19 inscritos  https://youtu.be/2KSRMK6MjJU
+- Quem deixa a louça suja fica invisível: 1610 views, retenção 27.6%, +8 inscritos  https://youtu.be/aC0DoqgDpBU
+- Cinco minutos pra foto de Natal na pensão: 1478 views, retenção 56.7%, +3 inscritos  https://youtu.be/fabFtPVSemQ
+- O Novo Léo: dia 1: 1377 views, retenção 49.4%, +18 inscritos  https://youtu.be/2SCxD7FgVW0
+- Toda simpatia funciona só pro vizinho: 1336 views, retenção 39.6%, +3 inscritos  https://youtu.be/Pyl96LngIMw
+- A caixa cheia de vento da Dona Lurdes: 1221 views, retenção 41.1%, +6 inscritos  https://youtu.be/L0BZ9-y7A7E
+- Seis xícaras e uma surpresa na pensão: 1208 views, retenção 61%, +0 inscritos  https://youtu.be/ofVP11MCUEI
+- Quem trocou o açúcar por sal na pensão?: 1165 views, retenção 42.3%, +0 inscritos  https://youtu.be/xWvCuXLRIdM
+- Promessa quebrada bate na porta: 1164 views, retenção 38.2%, +3 inscritos  https://youtu.be/cZfrXTuItgg
+- Toda desculpa vira redemoinho: 1122 views, retenção 35.6%, +5 inscritos  https://youtu.be/wkck_AFxL1Q
 
 ## nico
-Melhor até agora: gancho=pergunta (952 views em média, retenção 43%).
+Melhor até agora: premissa=pague-se-primeiro (11 views em média, retenção 41.4%).
 
-- Padaria da Cida: 1093 views, retenção 62.7%, +2 inscritos  https://youtu.be/q4ZtbKG4kwk
-- O pão que sobra é dinheiro jogado fora: 998 views, retenção 61.5%, +3 inscritos  https://youtu.be/DDaxLuz5hrU
-- O dinheiro que sumia do caixa: 998 views, retenção 65.7%, +2 inscritos  https://youtu.be/wJ_HbeRZfMg
-- Vendeu tudo e perdeu dinheiro: 968 views, retenção 73.4%, +0 inscritos  https://youtu.be/sIO47fknSQE
-- O patinete custava R$ 49,90. O Lucas gastou quase R$ 400 🛴: 952 views, retenção 43%, +0 inscritos · {"gancho":"pergunta","genero":"comedia-de-erro","premissa":"patinete-promocao-extras","duracao":"30s","legenda":"pop","cta":"pergunta","tom":"alegre"} https://youtu.be/6k-aTemlFdQ
-- Quase mandei R$ 800 pro GOLPISTA na rodoviária 😨: 941 views, retenção 55%, +1 inscritos · {"gancho":"confissao","genero":"golpe-frustrado","premissa":"pix-falso","duracao":"30s","legenda":"pop","cta":"pergunta","tom":"tenso"} https://youtu.be/NUHcjhiGxQ0
-- O pote do dia do susto: 938 views, retenção 38.6%, +1 inscritos  https://youtu.be/XA-yRC0498g
-- Fiado não paga a farinha: 934 views, retenção 59.7%, +2 inscritos  https://youtu.be/UZQ9pAm0tj8
-- O mercadão baixou o pão pra 50 centavos: 928 views, retenção 49.4%, +2 inscritos  https://youtu.be/lvoo7XwKZyg
-- Meu tio me deixou no sítio com R$ 50 pra 7 dias. Quase não deu 🌾: 906 views, retenção 65.1%, +2 inscritos · {"gancho":"confissao","genero":"sobrevivencia","premissa":"sitio-50-reais-semana","duracao":"30s","legenda":"pop","cta":"pergunta","tom":"calma"} https://youtu.be/JarUe1aQD8Y
+- Todo preço grita quantos dias de trabalho custa: 1077 views, retenção 62.1%, +2 inscritos  https://youtu.be/WUgTtJIYFyc
+- Moeda guardada acende uma luz: 1056 views, retenção 55.6%, +3 inscritos  https://youtu.be/GhJOtE3U7RM
+- O Téo prometeu quinhentos pães e entregou menos: 1029 views, retenção 54.5%, +1 inscritos  https://youtu.be/H7qfR_VLh-g
+- Toda assinatura esquecida vira um pato faminto: 1017 views, retenção 44.8%, +9 inscritos  https://youtu.be/cv4WxwM8wPE
+- Por que o pão sobe quando o dólar sobe: 1009 views, retenção 45.3%, +4 inscritos  https://youtu.be/LzlX2ShGdh4
+- O restaurante quis pagar menos pelo pão: 997 views, retenção 48%, +0 inscritos  https://youtu.be/akY88g1mBoE
+- Os envelopes secretos da Dona Cida: 995 views, retenção 48.4%, +3 inscritos  https://youtu.be/pAZ_G7F1kFE
+- Aumento de quarenta reais não é dinheiro novo: 992 views, retenção 57.4%, +1 inscritos  https://youtu.be/30baWwVZ1nU
+- Todo troco que ninguém conta cria asas: 980 views, retenção 40.6%, +5 inscritos  https://youtu.be/dkN6I7esCE4
+- Quatro reais por dia compraram o tênis: 976 views, retenção 48.9%, +1 inscritos  https://youtu.be/XBbnh9O8Ipg
