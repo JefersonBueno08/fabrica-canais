@@ -1,14 +1,16 @@
 {
  "instagram": {
-  "status": "AGENDADO",
+  "status": "PUBLICADO",
   "via": "buffer",
   "post_id": "6b2cd9c1a67e7d5caa7e80d6",
-  "quando": "2026-12-25T15:00:00.000Z"
+  "quando": "2026-12-25T15:08:18.293Z",
+  "link": "https://www.instagram.com/reel/DhYD2GNHgnX/"
  },
  "tiktok": {
-  "status": "AGENDADO",
+  "status": "PUBLICADO",
   "via": "buffer",
   "post_id": "6b2cd9c3a67e7d5caa7e80df",
-  "quando": "2026-12-25T15:00:00.000Z"
+  "quando": "2026-12-25T15:05:44.775Z",
+  "link": "https://tiktok.com/@grana.com.nico/video/7723257494637776180"
  }
 }
