@@ -6,7 +6,7 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const FAB = { lendas: "fabrica-terror", nico: "fabrica-nico" };
+const FAB = { lendas: "fabrica-terror", nico: "fabrica-nico", juca: "fabrica-juca" };
 const pedidos = JSON.parse(fs.readFileSync(path.join(RAIZ, "capas/pedido.json"), "utf8"));
 const lerEnv = (f) => Object.fromEntries(fs.readFileSync(f, "utf8").split(/\r?\n/).map((l) => l.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/)).filter(Boolean).map((m) => [m[1], m[2].replace(/^["']|["']$/g, "")]));
 const resultado = [];
