@@ -1,0 +1,329 @@
+{
+ "serie": "padaria",
+ "episodio": 13,
+ "titulo": "A parcela saiu do caixa e a dívida caiu",
+ "gancho": "numero",
+ "musica": "animada",
+ "avulso": false,
+ "placar": [
+  [
+   "DIA",
+   "6/7"
+  ],
+  [
+   "NO CAIXA",
+   "R$ 256",
+   "amarelo"
+  ],
+  [
+   "DÍVIDA",
+   "R$ 654",
+   "amarelo"
+  ]
+ ],
+ "votacao": {
+  "quem": "teo",
+  "A": {
+   "fala": "guarda os trinta e oito reais de reserva.",
+   "carta": [
+    "Guardar a",
+    "reserva"
+   ],
+   "icone": "moeda"
+  },
+  "B": {
+   "fala": "compra farinha pra uma fornada de sábado.",
+   "carta": [
+    "Farinha pra",
+    "sábado"
+   ],
+   "icone": "pao"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "A parcela de R$ 218 saiu do caixa: o Téo pagou um dia antes 🥖",
+  "descricao": "Padaria da Cida, dia 6 de 7: o caixa tinha R$ 256, mas R$ 218 já tinham dono. Pagar a parcela antes da data derruba a dívida de R$ 654 pra R$ 436.\nComenta A ou B: o mais votado decide o próximo episódio! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "parcela",
+   "dívida",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "O caixa tinha 256, mas 218 já tinham dono 🥖 Comenta A ou B! Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Duzentos e dezoito reais saíram do caixa de uma vez!",
+   "quem": "teo",
+   "destaque": [
+    "Duzentos",
+    "caixa"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "- R$ 218",
+    "cor": "vermelho",
+    "quando": "Duzentos"
+   },
+   "tranco": {
+    "quando": "saíram"
+   }
+  },
+  {
+   "fala": "O caixa estava com duzentos e cinquenta e seis reais.",
+   "destaque": [
+    "caixa",
+    "cinquenta"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 256",
+     "cor": "verde",
+     "quando": "cinquenta"
+    }
+   }
+  },
+  {
+   "fala": "Com tudo isso, vou comprar uma batedeira nova!",
+   "quem": "teo",
+   "destaque": [
+    "tudo",
+    "batedeira"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "caixa",
+     "lugar": "alto_direita",
+     "texto": "BATEDEIRA",
+     "quando": "batedeira"
+    }
+   ]
+  },
+  {
+   "fala": "Calma, Téo. Esse dinheiro já tem dono: a parcela vence amanhã.",
+   "quem": "cida",
+   "destaque": [
+    "dono",
+    "parcela"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Dinheiro de conta com data não é dinheiro livre.",
+   "quem": "cida",
+   "destaque": [
+    "conta",
+    "livre"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "lugar": "alto_direita",
+     "quando": "data"
+    }
+   ]
+  },
+  {
+   "fala": "Faz a conta: duzentos e cinquenta e seis, menos duzentos e dezoito.",
+   "quem": "cida",
+   "destaque": [
+    "conta",
+    "dezoito"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "No caixa",
+      "256"
+     ],
+     [
+      "Parcela",
+      "- 218"
+     ]
+    ],
+    "total": "SOBRAM R$ 38"
+   }
+  },
+  {
+   "fala": "Sobram trinta e oito. Dá pra quase nada de batedeira!",
+   "quem": "teo",
+   "destaque": [
+    "trinta",
+    "batedeira"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ]
+  },
+  {
+   "fala": "Seu Tavares, aqui está a parcela, um dia antes!",
+   "quem": "teo",
+   "destaque": [
+    "parcela",
+    "antes"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "chefe",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true,
+   "placar": {
+    "DÍVIDA": {
+     "texto": "R$ 436",
+     "cor": "verde",
+     "quando": "parcela"
+    },
+    "NO CAIXA": {
+     "texto": "R$ 38",
+     "cor": "amarelo",
+     "quando": "antes"
+    }
+   }
+  },
+  {
+   "fala": "Um dia antes? Vou emoldurar esse pagamento!",
+   "quem": "chefe",
+   "destaque": [
+    "antes",
+    "emoldurar"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "feliz"
+    }
+   ],
+   "carimbo": {
+    "texto": "EM DIA",
+    "cor": "verde",
+    "quando": "emoldurar"
+   }
+  },
+  {
+   "fala": "Guarda o recibo, Téo. Recibo é a prova da conta paga.",
+   "quem": "cida",
+   "destaque": [
+    "recibo",
+    "prova"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": "alto_direita",
+     "quando": "recibo"
+    }
+   ]
+  },
+  {
+   "fala": "A dívida caiu pra quatrocentos e trinta e seis reais.",
+   "destaque": [
+    "dívida",
+    "quatrocentos"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Dívida de ontem",
+      "654"
+     ],
+     [
+      "Parcela paga",
+      "- 218"
+     ]
+    ],
+    "total": "DÍVIDA R$ 436"
+   }
+  },
+  {
+   "fala": "E foi assim que duzentos e dezoito reais saíram do caixa de uma vez.",
+   "destaque": [
+    "duzentos",
+    "caixa"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ]
+  }
+ ]
+}

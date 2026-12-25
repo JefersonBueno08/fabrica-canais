@@ -1,0 +1,435 @@
+{
+ "serie": "leo",
+ "modelo": "cidade",
+ "episodio": 9,
+ "instagram": true,
+ "gancho": "numero",
+ "titulo": "O Novo Léo: dia 9",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "9/30"
+  ],
+  [
+   "COFRE",
+   "R$ 85,50",
+   "verde"
+  ],
+  [
+   "BAILE EM",
+   "22 dias"
+  ]
+ ],
+ "cofre": {
+  "total_contado": 785.5,
+  "entrou": 44.5,
+  "gastou": 60,
+  "sobrou": 25.5
+ },
+ "leo": {
+  "sujo": false,
+  "cabelo": "cortado",
+  "roupa": "camiseta",
+  "mosca": false
+ },
+ "votacao": {
+  "quem": "leo",
+  "A": {
+   "fala": "compra a calça nova no brechó.",
+   "carta": [
+    "Calça nova",
+    "no brechó"
+   ],
+   "icone": "presente"
+  },
+  "B": {
+   "fala": "chama a Clara pra dançar, de graça.",
+   "carta": [
+    "Dançar com",
+    "a Clara"
+   ],
+   "icone": "coracao"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "Vocês juntaram R$ 44,50 e o Léo aprendeu a dançar com o Saci 💃",
+  "descricao": "O Léo gastou R$ 60 numa aula de dança, pisou no Saci e esbarrou na Clara. Calça nova ou chamar a Clara pra dançar? Comenta A ou B.\nO dinheiro do Léo é de mentirinha e só existe no desenho.\n#desenhoanimado #novelaanimada #historiasanimadas",
+  "tags": [
+   "desenho animado",
+   "novela animada",
+   "história animada",
+   "o novo léo",
+   "vocês decidem",
+   "comédia",
+   "dança"
+  ],
+  "tiktok": "O Léo pagou aula de dança e pisou no Saci 💃 Comenta A ou B! #desenhoanimado #novelaanimada"
+ },
+ "cenas": [
+  {
+   "fala": "Sessenta reais: o Léo pagou pra aprender a dançar!",
+   "quem": "leo",
+   "destaque": [
+    "Sessenta",
+    "dançar"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "dançar"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "dançar",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "leo",
+       "pose": "comemora"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Vocês juntaram quarenta e quatro reais e meio!",
+   "destaque": [
+    "juntaram",
+    "quarenta"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 44,50",
+    "cor": "verde",
+    "quando": "quarenta"
+   },
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 85,50",
+     "cor": "verde",
+     "quando": "meio"
+    }
+   }
+  },
+  {
+   "fala": "Escolhi a aula! A calça espera, o baile não!",
+   "quem": "leo",
+   "destaque": [
+    "aula",
+    "baile"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Sou o Saci, professor de dança. Uma perna só, muito charme!",
+   "quem": "saci",
+   "destaque": [
+    "professor",
+    "charme"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "confiante",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "normal",
+     "lugar": "esquerda"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Aula de dança",
+      "- 60"
+     ]
+    ],
+    "total": "SOBRAM R$ 25,50"
+   }
+  },
+  {
+   "fala": "Um, dois, três! Não pisa no meu pé!",
+   "quem": "saci",
+   "destaque": [
+    "três",
+    "pé"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "explica"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "O Léo pisou no pé do Saci. No único pé.",
+   "destaque": [
+    "pisou",
+    "único"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    }
+   ],
+   "tranco": {
+    "quando": "pisou"
+   }
+  },
+  {
+   "fala": "Ai! Foi o vento! Foi o vento!",
+   "quem": "saci",
+   "destaque": [
+    "vento"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ],
+   "onda": {
+    "texto": "AI!",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "Ai",
+    "som": "plim"
+   }
+  },
+  {
+   "fala": "A camiseta piava no ritmo, e os pintinhos dançavam.",
+   "destaque": [
+    "camiseta",
+    "pintinhos"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": "esquerda",
+     "quando": "pintinhos"
+    },
+    {
+     "tipo": "pintinho",
+     "lugar": "direita",
+     "quando": "dançavam"
+    }
+   ]
+  },
+  {
+   "fala": "Fio, Gel e Pente dançam melhor!",
+   "quem": "leo",
+   "destaque": [
+    "Fio",
+    "melhor"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha"
+    }
+   ]
+  },
+  {
+   "fala": "Então rodopia, Léo! Cada pintinho é um par!",
+   "quem": "saci",
+   "destaque": [
+    "rodopia",
+    "par"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "O Léo rodopiou pra rua e parou na frente da Clara.",
+   "destaque": [
+    "rodopiou",
+    "Clara"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "susto",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "tudo",
+    "quando": "Clara"
+   },
+   "tranco": {
+    "quando": "Clara"
+   }
+  },
+  {
+   "fala": "Que ritmo bonito! Pi, pi, pi. Quem ensinou?",
+   "quem": "clara",
+   "destaque": [
+    "ritmo",
+    "ensinou"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "flor",
+     "lugar": "alto_direita",
+     "quando": "bonito"
+    }
+   ]
+  },
+  {
+   "fala": "O Léo mandou dizer que aprendeu a valsa!",
+   "quem": "leo",
+   "destaque": [
+    "mandou",
+    "valsa"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "nervoso"
+    }
+   ],
+   "tranco": {
+    "quando": "mandou"
+   }
+  },
+  {
+   "fala": "Então diz que quero ver. O ritmo já está bom.",
+   "quem": "clara",
+   "destaque": [
+    "quero",
+    "ritmo"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "No avental dela, uma florzinha murcha espiou.",
+   "destaque": [
+    "avental",
+    "murcha"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "flor",
+     "lugar": "alto_direita",
+     "quando": "murcha",
+     "murcha": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Curtida vale um real, e seguidor novo, dois!",
+   "quem": "leo",
+   "destaque": [
+    "curtida",
+    "seguidor"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "Sessenta reais de aula, e a calça com o joelho de fora!",
+   "quem": "leo",
+   "destaque": [
+    "Sessenta",
+    "joelho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha"
+    }
+   ],
+   "carimbo": {
+    "texto": "JOELHO DE FORA",
+    "cor": "vermelho",
+    "quando": "joelho"
+   }
+  }
+ ]
+}

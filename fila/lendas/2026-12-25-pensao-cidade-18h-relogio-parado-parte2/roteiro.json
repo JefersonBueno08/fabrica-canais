@@ -1,0 +1,713 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "grito",
+ "titulo": "Nessa cidade, todo relógio parado conta um segredo (Parte 2)",
+ "musica": "calma",
+ "placar": [
+  [
+   "RELÓGIO",
+   "PARADO",
+   "azul"
+  ],
+  [
+   "HORA",
+   "8:15",
+   "roxo"
+  ],
+  [
+   "SEGREDO",
+   "?",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Nessa cidade, todo relógio parado conta um segredo ⏰ (Parte 2)",
+  "descricao": "Quem bateu na porta da pensão às onze da noite? A Dona Lurdes guardou uma xícara por trinta anos, e o sino contou pra rua toda.\nQuem você está esperando bater na sua porta? Comenta aí!\n#nessacidade #lendasbrasileiras #folclorebrasileiro #desenhoanimado #historiaanimada",
+  "tags": [
+   "nessa cidade",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "relógio",
+   "dona lurdes",
+   "saci",
+   "desenho animado",
+   "história animada"
+  ],
+  "tiktok": "Nessa cidade, todo relógio parado conta um segredo ⏰ (Parte 2) Quem bateu na porta? #nessacidade #folclorebrasileiro #desenhoanimado"
+ },
+ "cenas": [
+  {
+   "fala": "Quem está batendo na minha porta a essa hora?!",
+   "quem": "lurdes",
+   "destaque": [
+    "porta",
+    "hora"
+   ],
+   "fundo": "porta",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "porta"
+   },
+   "placar": {
+    "HORA": {
+     "texto": "23:00",
+     "cor": "roxo",
+     "quando": "hora"
+    }
+   }
+  },
+  {
+   "fala": "Parte um: o sino tocou oito e quinze, e alguém bateu.",
+   "quem": "iara",
+   "destaque": [
+    "sino",
+    "bateu"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "lugar": "alto",
+     "texto": "DING DONG",
+     "quando": "sino"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A rua inteira na janela. E a Dona Lurdes, de camisola.",
+   "quem": "iara",
+   "destaque": [
+    "janela",
+    "camisola"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "vergonha"
+    }
+   ]
+  },
+  {
+   "fala": "Deve ser o vento!",
+   "quem": "saci",
+   "destaque": [
+    "vento"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ],
+   "tranco": {
+    "quando": "vento"
+   }
+  },
+  {
+   "fala": "Vento não bate duas vezes, Saci.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Vento",
+    "duas"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa"
+    }
+   ]
+  },
+  {
+   "fala": "A Dona Lurdes girou a maçaneta, bem devagar.",
+   "quem": "iara",
+   "destaque": [
+    "maçaneta",
+    "devagar"
+   ],
+   "fundo": "porta",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Lá fora, de chapéu e mala, um velhinho sorria sem graça.",
+   "quem": "iara",
+   "destaque": [
+    "chapéu",
+    "velhinho"
+   ],
+   "fundo": "porta_aberta",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "mala",
+     "lugar": "esquerda",
+     "quando": "mala"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "rosto",
+    "quando": "velhinho"
+   }
+  },
+  {
+   "fala": "Dona Lurdes, desculpa a demora. Eu voltei pro café.",
+   "quem": "chefe",
+   "destaque": [
+    "demora",
+    "café"
+   ],
+   "fundo": "porta_aberta",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Tonico?! Você demorou trinta anos pra tomar café!",
+   "quem": "lurdes",
+   "destaque": [
+    "Tonico",
+    "trinta"
+   ],
+   "fundo": "porta_aberta",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "grande": {
+    "texto": "30 ANOS",
+    "cor": "vermelho",
+    "quando": "trinta"
+   },
+   "tranco": {
+    "quando": "trinta"
+   }
+  },
+  {
+   "fala": "Trinta anos esperando um cafezinho?!",
+   "quem": "lobisomem",
+   "destaque": [
+    "Trinta",
+    "cafezinho"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto"
+    }
+   ]
+  },
+  {
+   "fala": "Eu entrego pizza em dez minutos e ainda reclamam!",
+   "quem": "saci",
+   "destaque": [
+    "pizza",
+    "reclamam"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "bravo"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pizza",
+     "lugar": "alto_direita",
+     "quando": "pizza"
+    }
+   ]
+  },
+  {
+   "fala": "O Tonico foi o primeiro hóspede da pensão.",
+   "quem": "iara",
+   "destaque": [
+    "Tonico",
+    "primeiro"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "explica"
+    }
+   ],
+   "lembranca": true
+  },
+  {
+   "fala": "Trinta anos atrás, ele saiu às oito e quinze, com a mala.",
+   "quem": "iara",
+   "destaque": [
+    "saiu",
+    "oito"
+   ],
+   "fundo": "pensao_aberta",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "normal"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "alto_direita",
+     "texto": "8:15",
+     "quando": "oito"
+    }
+   ],
+   "lembranca": true
+  },
+  {
+   "fala": "Volto na hora do café, Lurdes. Guarda a minha xícara!",
+   "quem": "chefe",
+   "destaque": [
+    "café",
+    "xícara"
+   ],
+   "fundo": "pensao_aberta",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "feliz"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "lembranca": true
+  },
+  {
+   "fala": "A hora do café passou. E ele não voltou.",
+   "quem": "iara",
+   "destaque": [
+    "passou",
+    "voltou"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "lembranca": true,
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Ela não queria que o relógio dissesse: ele está atrasado.",
+   "quem": "iara",
+   "destaque": [
+    "relógio",
+    "atrasado"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "centro",
+     "texto": "8:15",
+     "quando": "relógio"
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "Então parou o ponteiro nas oito e quinze.",
+   "quem": "iara",
+   "destaque": [
+    "parou",
+    "ponteiro"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "tranco": {
+    "quando": "parou"
+   }
+  },
+  {
+   "fala": "Assim, pra ele, ainda era a hora do café. Pra sempre!",
+   "quem": "iara",
+   "destaque": [
+    "ainda",
+    "sempre"
+   ],
+   "fundo": "sala_noite",
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "centro",
+     "texto": "8:15",
+     "quando": "ainda"
+    },
+    {
+     "tipo": "coracao",
+     "lugar": "alto_direita",
+     "quando": "sempre"
+    }
+   ],
+   "grande": {
+    "texto": "AINDA É HORA",
+    "cor": "amarelo",
+    "quando": "ainda"
+   },
+   "camera": {
+    "de": "tudo",
+    "para": "rosto",
+    "quando": "sempre"
+   },
+   "placar": {
+    "SEGREDO": {
+     "texto": "A ESPERA",
+     "cor": "vermelho",
+     "quando": "ainda"
+    }
+   }
+  },
+  {
+   "fala": "Por isso o ponteiro tremia: ele sentia o Tonico chegar!",
+   "quem": "iara",
+   "destaque": [
+    "ponteiro",
+    "chegar"
+   ],
+   "fundo": "sala_noite",
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "centro",
+     "texto": "8:15",
+     "quando": "ponteiro"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E o ainda não era: ainda não é hora de desistir.",
+   "quem": "lurdes",
+   "destaque": [
+    "ainda",
+    "desistir"
+   ],
+   "fundo": "porta_aberta",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "O Tonico abriu a mala. Dentro, uma xícara e uma chavezinha.",
+   "quem": "iara",
+   "destaque": [
+    "mala",
+    "xícara"
+   ],
+   "fundo": "porta_aberta",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "chave",
+     "lugar": "esquerda",
+     "quando": "chavezinha"
+    }
+   ]
+  },
+  {
+   "fala": "Aprendi a consertar relógio. Mas esse aí eu só destravo.",
+   "quem": "chefe",
+   "destaque": [
+    "consertar",
+    "destravo"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Ele girou a chavezinha, e o relógio fez: tique. Tique. Tique!",
+   "quem": "iara",
+   "destaque": [
+    "girou",
+    "tique"
+   ],
+   "fundo": "sala_noite",
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "centro",
+     "texto": "8:16",
+     "quando": "girou"
+    },
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "texto": "TIQUE",
+     "quando": "tique"
+    }
+   ],
+   "tranco": {
+    "quando": "girou"
+   }
+  },
+  {
+   "fala": "Nessa hora, o sino da igreja contou tudo em voz alta!",
+   "quem": "iara",
+   "destaque": [
+    "sino",
+    "tudo"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "lugar": "alto",
+     "texto": "DING DONG",
+     "quando": "sino"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1060,
+     1.4
+    ],
+    "para": [
+     540,
+     1010,
+     0.8
+    ],
+    "quando": "tudo"
+   },
+   "tranco": {
+    "quando": "sino"
+   }
+  },
+  {
+   "fala": "O sino gritou: a Dona Lurdes guardou a xícara do Tonico por trinta anos!",
+   "destaque": [
+    "guardou",
+    "xícara"
+   ],
+   "fundo": "rua_noite",
+   "objetos": [
+    {
+     "tipo": "balao",
+     "lugar": "alto",
+     "texto": "DING DONG",
+     "quando": "guardou"
+    }
+   ]
+  },
+  {
+   "fala": "A rua inteira suspirou. Até o Saci fungou.",
+   "quem": "iara",
+   "destaque": [
+    "suspirou",
+    "fungou"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Foi o vento! Entrou vento no meu olho!",
+   "quem": "saci",
+   "destaque": [
+    "vento",
+    "olho"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha"
+    }
+   ]
+  },
+  {
+   "fala": "Entra, Tonico. Hora do café!",
+   "quem": "lurdes",
+   "destaque": [
+    "Entra",
+    "café"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "chefe",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "Hora"
+    }
+   ],
+   "camera": "afasta"
+  },
+  {
+   "fala": "Quem espera de coração aberto não está parado. Está guardando lugar.",
+   "quem": "iara",
+   "destaque": [
+    "espera",
+    "guardando"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "E você, quem está esperando bater na sua porta?",
+   "quem": "iara",
+   "destaque": [
+    "quem",
+    "porta"
+   ],
+   "fundo": "porta",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "quem"
+    }
+   ],
+   "camera": "rosto"
+  }
+ ]
+}
