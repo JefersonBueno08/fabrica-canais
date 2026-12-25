@@ -1,0 +1,316 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "numero",
+ "titulo": "A MESMA compra no cartão: 8 dias ou 37 dias pra pagar?",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "A MESMA compra no cartão: 8 dias ou 37 dias pra pagar? 💳",
+  "descricao": "O segredo é a data de fechamento da fatura, que está no aplicativo do seu cartão. Comprar um dia depois joga a conta pro mês seguinte. Prazo não é desconto: a conta chega.\nVocê sabe o dia em que o seu cartão fecha?\nValores ilustrativos, não é recomendação de investimento.\n#cartaodecredito #dinheiro #educacaofinanceira #desenhoanimado",
+  "tags": [
+   "cartão de crédito",
+   "fechamento da fatura",
+   "melhor dia de compra",
+   "dinheiro",
+   "educação financeira",
+   "desenho animado",
+   "economizar",
+   "animação",
+   "finanças"
+  ],
+  "tiktok": "A MESMA compra no cartão: 8 dias ou 37 dias pra pagar? 💳 #cartaodecredito #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Trinta e sete dias pra pagar, e sem juros!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "Trinta"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "37 DIAS",
+    "cor": "verde",
+    "quando": "Trinta"
+   },
+   "tranco": {
+    "quando": "Trinta"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Como assim? Eu comprei o mesmo fogão, e pago em oito!",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "mesmo"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true,
+   "camera": "afasta"
+  },
+  {
+   "fala": "Rosa, em que dia o seu cartão fecha?",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "fecha"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Cartão fecha?",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "fecha"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "fecha"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Fecha. É o dia em que o banco soma tudo.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "soma"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto",
+     "titulo": "FATURA",
+     "texto": "FECHA DIA 5",
+     "quando": "soma"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "O seu fecha dia cinco, e vence dia doze.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "doze"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto",
+     "titulo": "FATURA",
+     "texto": "VENCE DIA 12",
+     "quando": "vence"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu comprei dia quatro.",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "quatro"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso"
+    }
+   ],
+   "grande": {
+    "texto": "DIA 4",
+    "cor": "vermelho",
+    "quando": "quatro"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Entrou na conta deste mês. Oito dias.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "Oito"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal"
+    }
+   ],
+   "conta": {
+    "titulo": "COMPROU DIA 4",
+    "linhas": [
+     [
+      "Fecha",
+      "dia 5"
+     ],
+     [
+      "Vence",
+      "12 de janeiro"
+     ]
+    ],
+    "total": "8 DIAS"
+   },
+   "tranco": {
+    "quando": "Oito"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E eu esperei até o dia seis!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "seis"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "grande": {
+    "texto": "DIA 6",
+    "cor": "verde",
+    "quando": "seis"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Ficou pra fevereiro.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "fevereiro"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "conta": {
+    "titulo": "COMPROU DIA 6",
+    "linhas": [
+     [
+      "Fecha",
+      "5 de fevereiro"
+     ],
+     [
+      "Vence",
+      "12 de fevereiro"
+     ]
+    ],
+    "total": "37 DIAS"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Então eu ganhei dinheiro grátis!",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "grátis"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Não. Você ganhou tempo. A conta chega igual.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "tempo"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "bravo"
+    }
+   ],
+   "carimbo": {
+    "texto": "A CONTA CHEGA",
+    "cor": "vermelho",
+    "quando": "conta"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E você? Sabe em que dia o seu fecha?",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "seu"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto_direita",
+     "titulo": "FATURA",
+     "texto": "FECHA ?",
+     "quando": "fecha"
+    }
+   ],
+   "camera": "aproxima"
+  }
+ ]
+}

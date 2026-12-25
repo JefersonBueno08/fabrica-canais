@@ -149,6 +149,7 @@ Traço grosso (10 a 13), cores vivas, 5 a 15 formas, uma sombra e um brilho. O p
 ## 5. Conferir
 1. `node fabrica-juca/regras.mjs fila/juca/<pasta>` até dizer "roteiro ok". A mensagem diz onde está o erro.
 2. Olhe as imagens (precisa de Chrome e ffmpeg; rode `npm install` se faltar). Copie a pasta para `motions/juca-teste` e rode `node fabrica-juca/produzir.mjs motions/juca-teste --fotos`. Se o Chrome estiver em outro lugar, `CHROME_PATH=/caminho`. Abra cada `folha-NN.jpg` e a `thumb-youtube.png`: rosto cortado ou tampado? objeto impossível reconhecível? conversa com os dois olhando um para o outro? imagem de acordo com a fala? Conserte e repita.
+   Erros que já aconteceram nos outros canais (25/12/2026), confira um por um: nenhum objeto na frente do rosto; a legenda não pode tampar o rosto nem o objeto principal; a imagem tem que bater com a fala (cor da roupa, olho fechado, quantidade, lugar); a roupa nunca pode ter a cor da pele; e o que o título promete aparece já na primeira imagem.
 3. Leia só as falas em voz alta, na ordem. Onde você pularia, corte.
 
 Depois: `git add fila/juca && git commit && git push origin HEAD:main`. O GitHub faz voz, desenho, som, capa, legenda e agenda no YouTube. Se aparecer `erro.json`, leia, conserte o roteiro e apague o `erro.json`.

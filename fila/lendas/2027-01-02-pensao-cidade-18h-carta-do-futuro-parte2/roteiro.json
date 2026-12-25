@@ -1,0 +1,950 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Chegou uma foto do FUTURO, e eu não estava nela (Parte 2)",
+ "musica": "calma",
+ "placar": [
+  [
+   "CARTA",
+   "FOTO",
+   "azul"
+  ],
+  [
+   "QUEM MANDA",
+   "?",
+   "roxo"
+  ],
+  [
+   "LOBISOMEM",
+   "SUMIU",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Chegou uma foto do FUTURO, e eu não estava nela 📷 (Parte 2)",
+  "descricao": "O Lobisomem já estava de mala pronta. Aí a Iara olhou a foto de novo.\nMarca quem sempre tira as fotos na sua casa e nunca aparece!\n#nessacidade #historiaanimada #lendasbrasileiras #desenhoanimado #anonovo",
+  "tags": [
+   "nessa cidade",
+   "história animada",
+   "lendas brasileiras",
+   "desenho animado",
+   "folclore",
+   "saci",
+   "lobisomem",
+   "iara",
+   "carta do futuro",
+   "foto de família"
+  ],
+  "tiktok": "Chegou uma foto do FUTURO, e eu não estava nela 📷 (Parte 2) #nessacidade #historiaanimada #lendasbrasileiras"
+ },
+ "cenas": [
+  {
+   "fala": "Chegou uma foto do futuro, e eu não estava nela.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "nela"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "comemora",
+     "lugar": [
+      230,
+      0.55
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": [
+      420,
+      0.56
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      830,
+      0.57
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-620 -900H620V230H-620ZM-530 -810V60H530V-810Z\" fill=\"#fffdf5\" fill-rule=\"evenodd\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      540,
+      0.92,
+      -40
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     620,
+     980,
+     1.8
+    ],
+    "para": [
+     540,
+     1000,
+     0.95
+    ],
+    "quando": "foto"
+   },
+   "tranco": {
+    "quando": "nela"
+   }
+  },
+  {
+   "fala": "Estava a Iara. O Saci. A Dona Lurdes. Rindo.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "Rindo"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "comemora",
+     "lugar": [
+      230,
+      0.55
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": [
+      420,
+      0.56
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      830,
+      0.57
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-620 -900H620V230H-620ZM-530 -810V60H530V-810Z\" fill=\"#fffdf5\" fill-rule=\"evenodd\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      540,
+      0.92,
+      -40
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     980,
+     1.6
+    ],
+    "para": [
+     760,
+     980,
+     1.6
+    ]
+   }
+  },
+  {
+   "fala": "Atrás, uma data: dois de janeiro do ano que vem.",
+   "quem": "lobisomem",
+   "fundo": "sala_noite",
+   "destaque": [
+    "vem"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto",
+     "texto": "02/01/2028",
+     "quando": "data"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Então é isso. Eu vou embora.",
+   "quem": "lobisomem",
+   "fundo": "sala_noite",
+   "destaque": [
+    "embora"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "pausa": 0.5
+  },
+  {
+   "fala": "Deixei a chave na mesa, e peguei a mala.",
+   "quem": "lobisomem",
+   "fundo": "porta",
+   "destaque": [
+    "mala"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste",
+     "lugar": [
+      400,
+      0.6
+     ],
+     "anda": 60
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "mala",
+     "lugar": [
+      560,
+      0.5,
+      0
+     ],
+     "anda": 60
+    }
+   ],
+   "camera": {
+    "de": [
+     420,
+     1020,
+     1.2
+    ],
+    "para": [
+     500,
+     1000,
+     1.1
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Abri a porta. E estava todo mundo ali.",
+   "quem": "lobisomem",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "ali"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa",
+     "lugar": [
+      520,
+      0.56
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      700,
+      0.56
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "bravo",
+     "lugar": [
+      880,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     600,
+     960,
+     1.6
+    ],
+    "para": [
+     640,
+     1000,
+     1.1
+    ]
+   },
+   "tranco": {
+    "quando": "ali"
+   }
+  },
+  {
+   "fala": "Aonde você vai com essa mala?!",
+   "quem": "saci",
+   "fundo": "sala",
+   "destaque": [
+    "mala"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "mala",
+     "lugar": "alto",
+     "quando": "mala"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Eu não estou na foto, Saci.",
+   "quem": "lobisomem",
+   "fundo": "sala",
+   "destaque": [
+    "foto"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Deixa eu ver isso.",
+   "quem": "iara",
+   "fundo": "sala",
+   "destaque": [
+    "ver"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto",
+     "titulo": "FOTO",
+     "texto": "02/01/2028",
+     "quando": "ver"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Ela virou de um lado. Virou do outro.",
+   "quem": "lobisomem",
+   "fundo": "sala",
+   "destaque": [
+    "outro"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Lobisomem. Olha o vidro da janela.",
+   "quem": "iara",
+   "fundo": "sala",
+   "destaque": [
+    "vidro"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "No reflexo, tinha alguém segurando a câmera.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "segurando"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "normal",
+     "lugar": [
+      540,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-110 -50H-50L-30 -90H30L50 -50H110V80H-110Z\" fill=\"#3a3344\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"14\" r=\"46\" fill=\"#8fd3ff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"-24\" r=\"10\" fill=\"#ffd02e\"/>",
+     "lugar": [
+      540,
+      0.8,
+      190
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1600 -1800H1600V1200H-1600ZM-330 -720V20H330V-720Z\" fill=\"#5c4a86\" fill-rule=\"evenodd\"/><path d=\"M-330 -720H330V20H-330Z\" fill=\"#8fd3ff\" opacity=\".35\"/><path d=\"M-330 -720H330V20H-330Z\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"44\"/><path d=\"M-330 -720H330V20H-330ZM0 -720V20\" fill=\"none\" stroke=\"#a5652f\" stroke-width=\"24\"/><path d=\"M-280 -500L-160 -680M-240 -400L-60 -680\" stroke=\"#fff\" stroke-width=\"14\" opacity=\".7\"/>",
+     "lugar": [
+      540,
+      0.9,
+      -60
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     960,
+     1
+    ],
+    "para": [
+     540,
+     920,
+     1.6
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Alto. Peludo. De gravata.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "gravata"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-110 -50H-50L-30 -90H30L50 -50H110V80H-110Z\" fill=\"#3a3344\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"14\" r=\"46\" fill=\"#8fd3ff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"-24\" r=\"10\" fill=\"#ffd02e\"/>",
+     "lugar": [
+      540,
+      0.8,
+      190
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1600 -1800H1600V1200H-1600ZM-330 -720V20H330V-720Z\" fill=\"#5c4a86\" fill-rule=\"evenodd\"/><path d=\"M-330 -720H330V20H-330Z\" fill=\"#8fd3ff\" opacity=\".35\"/><path d=\"M-330 -720H330V20H-330Z\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"44\"/><path d=\"M-330 -720H330V20H-330ZM0 -720V20\" fill=\"none\" stroke=\"#a5652f\" stroke-width=\"24\"/><path d=\"M-280 -500L-160 -680M-240 -400L-60 -680\" stroke=\"#fff\" stroke-width=\"14\" opacity=\".7\"/>",
+     "lugar": [
+      540,
+      0.9,
+      -60
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     920,
+     1.7
+    ],
+    "para": [
+     540,
+     900,
+     2.1
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Era eu! Eu tirei a foto!",
+   "quem": "lobisomem",
+   "fundo": "sala",
+   "destaque": [
+    "Eu"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-110 -50H-50L-30 -90H30L50 -50H110V80H-110Z\" fill=\"#3a3344\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"14\" r=\"46\" fill=\"#8fd3ff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"-24\" r=\"10\" fill=\"#ffd02e\"/>",
+     "lugar": "alto",
+     "quando": "foto",
+     "mudo": true
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "Eu"
+   },
+   "placar": {
+    "LOBISOMEM": {
+     "texto": "FOTÓGRAFO",
+     "cor": "verde",
+     "quando": "tirei"
+    }
+   }
+  },
+  {
+   "fala": "Por isso que está torta!",
+   "quem": "saci",
+   "fundo": "sala",
+   "destaque": [
+    "torta"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E por que você não mandou carta, menino?",
+   "quem": "lurdes",
+   "fundo": "sala",
+   "destaque": [
+    "carta"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": "alto",
+     "quando": "carta"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "No cantinho da foto, tinha a minha letra.",
+   "quem": "lobisomem",
+   "fundo": "sala",
+   "destaque": [
+    "letra"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto",
+     "texto": "DESCULPA",
+     "quando": "letra"
+    }
+   ],
+   "camera": "aproxima",
+   "placar": {
+    "QUEM MANDA": {
+     "texto": "EU",
+     "cor": "roxo",
+     "quando": "minha"
+    }
+   }
+  },
+  {
+   "fala": "Eu estava feliz demais, e esqueci de escrever.",
+   "quem": "lobisomem",
+   "fundo": "sala",
+   "destaque": [
+    "esqueci"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "pausa": 0.7
+  },
+  {
+   "fala": "O Saci chorou. Disse que foi o vento.",
+   "quem": "lobisomem",
+   "fundo": "sala",
+   "destaque": [
+    "vento"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Eu desfiz a mala. Só tinha meia.",
+   "quem": "lobisomem",
+   "fundo": "sala",
+   "destaque": [
+    "meia"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "iara",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "mala",
+     "lugar": "alto"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E, ali mesmo, a gente tirou a primeira do ano.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "primeira"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "comemora",
+     "lugar": [
+      180,
+      0.55
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      400,
+      0.57
+     ]
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "comemora",
+     "lugar": [
+      640,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-110 -50H-50L-30 -90H30L50 -50H110V80H-110Z\" fill=\"#3a3344\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"14\" r=\"46\" fill=\"#8fd3ff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"-24\" r=\"10\" fill=\"#ffd02e\"/>",
+     "lugar": [
+      900,
+      0.8,
+      250
+     ],
+     "quando": "primeira",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.2
+    ],
+    "para": [
+     540,
+     1000,
+     1
+    ]
+   }
+  },
+  {
+   "fala": "Deixa que eu tiro!",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "tiro"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-110 -50H-50L-30 -90H30L50 -50H110V80H-110Z\" fill=\"#3a3344\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"14\" r=\"46\" fill=\"#8fd3ff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"-24\" r=\"10\" fill=\"#ffd02e\"/>",
+     "lugar": [
+      540,
+      0.7,
+      250
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Saiu todo mundo sem cabeça.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "cabeça"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "comemora",
+     "lugar": [
+      230,
+      0.55
+     ]
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "comemora",
+     "lugar": [
+      500,
+      0.58
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      800,
+      0.57
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-620 -900H620V230H-620ZM-530 -810V60H530V-810Z\" fill=\"#fffdf5\" fill-rule=\"evenodd\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      540,
+      0.92,
+      -420
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1100,
+     1
+    ],
+    "para": [
+     540,
+     1130,
+     1.2
+    ]
+   },
+   "tranco": {
+    "quando": "cabeça"
+   }
+  },
+  {
+   "fala": "Toda família tem alguém que nunca aparece na foto.",
+   "quem": "lobisomem",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "foto"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "normal",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "É quem está segurando a câmera.",
+   "quem": "lobisomem",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "segurando"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": [
+      330,
+      0.58
+     ]
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": [
+      700,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-110 -50H-50L-30 -90H30L50 -50H110V80H-110Z\" fill=\"#3a3344\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"14\" r=\"46\" fill=\"#8fd3ff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"-24\" r=\"10\" fill=\"#ffd02e\"/>",
+     "lugar": [
+      510,
+      0.6,
+      330
+     ],
+     "quando": "câmera",
+     "mudo": true
+    },
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "câmera"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.1
+    ],
+    "para": [
+     540,
+     1000,
+     1.4
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Quem é essa pessoa na sua casa?",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "casa"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "aponta",
+     "lugar": [
+      330,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-110 -50H-50L-30 -90H30L50 -50H110V80H-110Z\" fill=\"#3a3344\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"14\" r=\"46\" fill=\"#8fd3ff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"-24\" r=\"10\" fill=\"#ffd02e\"/>",
+     "lugar": [
+      740,
+      0.9,
+      300
+     ],
+     "quando": "pessoa",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     1000,
+     1
+    ],
+    "quando": "pessoa"
+   }
+  }
+ ]
+}

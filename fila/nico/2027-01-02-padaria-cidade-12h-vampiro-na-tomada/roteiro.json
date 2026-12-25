@@ -1,0 +1,728 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Na minha cidade, aparelho na tomada vira VAMPIRO",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, aparelho na tomada vira VAMPIRO 🧛",
+  "descricao": "Ele não chupa sangue, chupa luz. A minha vó tira tudo da tomada, mas a conta dela subiu. Eu saí pra caçar, e achei o ninho.\nMarca o vampiro da sua casa!\nValores ilustrativos, não é recomendação de investimento.\n#naminhacidade #historiaanimada #desenhoanimado #dinheiro #contadeluz",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "dinheiro",
+   "educação financeira",
+   "plot twist",
+   "conta de luz",
+   "economizar energia",
+   "aparelho na tomada",
+   "stand by"
+  ],
+  "tiktok": "Na minha cidade, aparelho na tomada vira VAMPIRO 🧛 #naminhacidade #historiaanimada #desenhoanimado"
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, aparelho na tomada vira vampiro.",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "vampiro"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      250,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-180 -40Q-290 -150 -350 -70Q-310 -70 -300 -30Q-260 -40 -240 0Q-210 -14 -180 20ZM180 -40Q290 -150 350 -70Q310 -70 300 -30Q260 -40 240 0Q210 -14 180 20Z\" fill=\"#3a2d5c\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-180 -140H180V100H-180Z\" fill=\"#3a3344\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -112H150V72H-150Z\" fill=\"#8fd3ff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-74 -70L-24 -54M74 -70L24 -54\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-44\" cy=\"-36\" r=\"13\" fill=\"#e3262e\"/><circle cx=\"44\" cy=\"-36\" r=\"13\" fill=\"#e3262e\"/><path d=\"M-50 -2Q0 26 50 -2\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 6l10 30 12 -24ZM34 6l-10 30 -12 -24Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-70 100V146M70 100V146\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"86\" r=\"9\" fill=\"#ff2b2b\"/>",
+     "lugar": [
+      700,
+      0.9,
+      150
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     700,
+     900,
+     1.7
+    ],
+    "para": [
+     560,
+     1000,
+     1
+    ],
+    "quando": "vampiro"
+   },
+   "tranco": {
+    "quando": "vampiro"
+   }
+  },
+  {
+   "fala": "Ele não chupa sangue. Chupa luz.",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "luz"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      330,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -40Q-200 -150 -260 -70Q-220 -70 -210 -30Q-170 -40 -150 0Q-120 -14 -90 20ZM90 -40Q200 -150 260 -70Q220 -70 210 -30Q170 -40 150 0Q120 -14 90 20Z\" fill=\"#3a2d5c\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -100H90V90H-90Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -100V-150M40 -100V-150\" stroke=\"#8d8798\" stroke-width=\"18\"/><path d=\"M-74 -58L-24 -42M74 -58L24 -42\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-44\" cy=\"-24\" r=\"13\" fill=\"#e3262e\"/><circle cx=\"44\" cy=\"-24\" r=\"13\" fill=\"#e3262e\"/><path d=\"M-50 10Q0 38 50 10\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 18l10 30 12 -24ZM34 18l-10 30 -12 -24Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0 90Q10 150 70 140T160 150\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\"/>",
+     "lugar": [
+      700,
+      0.8,
+      250
+     ],
+     "quando": "luz",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1000,
+     1.2
+    ],
+    "quando": "luz"
+   }
+  },
+  {
+   "fala": "A televisão do Beto tem até dentinho.",
+   "quem": "teo",
+   "fundo": "sala_noite",
+   "destaque": [
+    "dentinho"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-180 -40Q-290 -150 -350 -70Q-310 -70 -300 -30Q-260 -40 -240 0Q-210 -14 -180 20ZM180 -40Q290 -150 350 -70Q310 -70 300 -30Q260 -40 240 0Q210 -14 180 20Z\" fill=\"#3a2d5c\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-180 -140H180V100H-180Z\" fill=\"#3a3344\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -112H150V72H-150Z\" fill=\"#8fd3ff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-74 -70L-24 -54M74 -70L24 -54\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-44\" cy=\"-36\" r=\"13\" fill=\"#e3262e\"/><circle cx=\"44\" cy=\"-36\" r=\"13\" fill=\"#e3262e\"/><path d=\"M-50 -2Q0 26 50 -2\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 6l10 30 12 -24ZM34 6l-10 30 -12 -24Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-70 100V146M70 100V146\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"86\" r=\"9\" fill=\"#ff2b2b\"/>",
+     "lugar": "alto",
+     "quando": "televisão",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Ela só está dormindo!",
+   "quem": "cliente",
+   "fundo": "sala_noite",
+   "destaque": [
+    "dormindo"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Dormindo com um olho vermelho aceso.",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "vermelho"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-180 -40Q-290 -150 -350 -70Q-310 -70 -300 -30Q-260 -40 -240 0Q-210 -14 -180 20ZM180 -40Q290 -150 350 -70Q310 -70 300 -30Q260 -40 240 0Q210 -14 180 20Z\" fill=\"#3a2d5c\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-180 -140H180V100H-180Z\" fill=\"#3a3344\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -112H150V72H-150Z\" fill=\"#8fd3ff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-74 -70L-24 -54M74 -70L24 -54\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-44\" cy=\"-36\" r=\"13\" fill=\"#e3262e\"/><circle cx=\"44\" cy=\"-36\" r=\"13\" fill=\"#e3262e\"/><path d=\"M-50 -2Q0 26 50 -2\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 6l10 30 12 -24ZM34 6l-10 30 -12 -24Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-70 100V146M70 100V146\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"86\" r=\"9\" fill=\"#ff2b2b\"/>",
+     "lugar": [
+      540,
+      1.4,
+      200
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     960,
+     1.2
+    ],
+    "para": [
+     680,
+     960,
+     1.9
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "A Rosa tem cinco carregadores, e um celular. É um ninho.",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "um"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso",
+     "lugar": [
+      200,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -40Q-200 -150 -260 -70Q-220 -70 -210 -30Q-170 -40 -150 0Q-120 -14 -90 20ZM90 -40Q200 -150 260 -70Q220 -70 210 -30Q170 -40 150 0Q120 -14 90 20Z\" fill=\"#3a2d5c\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -100H90V90H-90Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -100V-150M40 -100V-150\" stroke=\"#8d8798\" stroke-width=\"18\"/><path d=\"M-74 -58L-24 -42M74 -58L24 -42\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-44\" cy=\"-24\" r=\"13\" fill=\"#e3262e\"/><circle cx=\"44\" cy=\"-24\" r=\"13\" fill=\"#e3262e\"/><path d=\"M-50 10Q0 38 50 10\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 18l10 30 12 -24ZM34 18l-10 30 -12 -24Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0 90Q10 150 70 140T160 150\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\"/>",
+     "lugar": [
+      460,
+      0.6,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -40Q-200 -150 -260 -70Q-220 -70 -210 -30Q-170 -40 -150 0Q-120 -14 -90 20ZM90 -40Q200 -150 260 -70Q220 -70 210 -30Q170 -40 150 0Q120 -14 90 20Z\" fill=\"#3a2d5c\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -100H90V90H-90Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -100V-150M40 -100V-150\" stroke=\"#8d8798\" stroke-width=\"18\"/><path d=\"M-74 -58L-24 -42M74 -58L24 -42\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-44\" cy=\"-24\" r=\"13\" fill=\"#e3262e\"/><circle cx=\"44\" cy=\"-24\" r=\"13\" fill=\"#e3262e\"/><path d=\"M-50 10Q0 38 50 10\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 18l10 30 12 -24ZM34 18l-10 30 -12 -24Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0 90Q10 150 70 140T160 150\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\"/>",
+     "lugar": [
+      680,
+      0.6,
+      80
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -40Q-200 -150 -260 -70Q-220 -70 -210 -30Q-170 -40 -150 0Q-120 -14 -90 20ZM90 -40Q200 -150 260 -70Q220 -70 210 -30Q170 -40 150 0Q120 -14 90 20Z\" fill=\"#3a2d5c\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -100H90V90H-90Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -100V-150M40 -100V-150\" stroke=\"#8d8798\" stroke-width=\"18\"/><path d=\"M-74 -58L-24 -42M74 -58L24 -42\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-44\" cy=\"-24\" r=\"13\" fill=\"#e3262e\"/><circle cx=\"44\" cy=\"-24\" r=\"13\" fill=\"#e3262e\"/><path d=\"M-50 10Q0 38 50 10\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 18l10 30 12 -24ZM34 18l-10 30 -12 -24Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0 90Q10 150 70 140T160 150\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\"/>",
+     "lugar": [
+      900,
+      0.6,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -40Q-200 -150 -260 -70Q-220 -70 -210 -30Q-170 -40 -150 0Q-120 -14 -90 20ZM90 -40Q200 -150 260 -70Q220 -70 210 -30Q170 -40 150 0Q120 -14 90 20Z\" fill=\"#3a2d5c\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -100H90V90H-90Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -100V-150M40 -100V-150\" stroke=\"#8d8798\" stroke-width=\"18\"/><path d=\"M-74 -58L-24 -42M74 -58L24 -42\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-44\" cy=\"-24\" r=\"13\" fill=\"#e3262e\"/><circle cx=\"44\" cy=\"-24\" r=\"13\" fill=\"#e3262e\"/><path d=\"M-50 10Q0 38 50 10\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 18l10 30 12 -24ZM34 18l-10 30 -12 -24Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0 90Q10 150 70 140T160 150\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\"/>",
+     "lugar": [
+      560,
+      0.5,
+      330
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -40Q-200 -150 -260 -70Q-220 -70 -210 -30Q-170 -40 -150 0Q-120 -14 -90 20ZM90 -40Q200 -150 260 -70Q220 -70 210 -30Q170 -40 150 0Q120 -14 90 20Z\" fill=\"#3a2d5c\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -100H90V90H-90Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -100V-150M40 -100V-150\" stroke=\"#8d8798\" stroke-width=\"18\"/><path d=\"M-74 -58L-24 -42M74 -58L24 -42\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-44\" cy=\"-24\" r=\"13\" fill=\"#e3262e\"/><circle cx=\"44\" cy=\"-24\" r=\"13\" fill=\"#e3262e\"/><path d=\"M-50 10Q0 38 50 10\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 18l10 30 12 -24ZM34 18l-10 30 -12 -24Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0 90Q10 150 70 140T160 150\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\"/>",
+     "lugar": [
+      820,
+      0.5,
+      360
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     980,
+     0.95
+    ],
+    "quando": "ninho"
+   }
+  },
+  {
+   "fala": "O micro-ondas do gerente só mostra a hora.",
+   "quem": "teo",
+   "fundo": "sala_noite",
+   "destaque": [
+    "hora"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-200 -40Q-310 -150 -370 -70Q-330 -70 -320 -30Q-280 -40 -260 0Q-230 -14 -200 20ZM200 -40Q310 -150 370 -70Q330 -70 320 -30Q280 -40 260 0Q230 -14 200 20Z\" fill=\"#3a2d5c\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-200 -110H200V130H-200Z\" fill=\"#d6d2e4\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-176 -86H100V106H-176Z\" fill=\"#3a3344\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(-38 0)\" stroke=\"#fff\"><path d=\"M-74 -44L-24 -28M74 -44L24 -28\" stroke=\"#fff\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-44\" cy=\"-10\" r=\"13\" fill=\"#e3262e\"/><circle cx=\"44\" cy=\"-10\" r=\"13\" fill=\"#e3262e\"/><path d=\"M-50 24Q0 52 50 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 32l10 30 12 -24ZM34 32l-10 30 -12 -24Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><rect x=\"116\" y=\"-80\" width=\"70\" height=\"40\" fill=\"#1d3a22\"/><path d=\"M126 -60h50\" stroke=\"#6dff8f\" stroke-width=\"12\" stroke-dasharray=\"10 6\"/>",
+     "lugar": "alto",
+     "quando": "hora",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "É um relógio muito caro.",
+   "quem": "gerente",
+   "fundo": "sala_noite",
+   "destaque": [
+    "caro"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "De noite, eles batem asa. No fim do mês, vem a conta.",
+   "quem": "teo",
+   "fundo": "noite",
+   "destaque": [
+    "asa"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-180 -40Q-290 -150 -350 -70Q-310 -70 -300 -30Q-260 -40 -240 0Q-210 -14 -180 20ZM180 -40Q290 -150 350 -70Q310 -70 300 -30Q260 -40 240 0Q210 -14 180 20Z\" fill=\"#3a2d5c\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-180 -140H180V100H-180Z\" fill=\"#3a3344\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -112H150V72H-150Z\" fill=\"#8fd3ff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-74 -70L-24 -54M74 -70L24 -54\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-44\" cy=\"-36\" r=\"13\" fill=\"#e3262e\"/><circle cx=\"44\" cy=\"-36\" r=\"13\" fill=\"#e3262e\"/><path d=\"M-50 -2Q0 26 50 -2\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 6l10 30 12 -24ZM34 6l-10 30 -12 -24Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-70 100V146M70 100V146\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"86\" r=\"9\" fill=\"#ff2b2b\"/>",
+     "lugar": "alto",
+     "quando": "asa",
+     "mudo": true
+    }
+   ],
+   "camera": "tudo"
+  },
+  {
+   "fala": "Só a minha vó tira tudo da tomada.",
+   "quem": "teo",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "tudo"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Mas, este mês, a conta dela subiu.",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "subiu"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "conta": {
+    "titulo": "A LUZ DA VÓ",
+    "linhas": [
+     [
+      "Mês passado",
+      "180"
+     ],
+     [
+      "Este mês",
+      "210"
+     ]
+    ],
+    "total": "+ R$ 30"
+   },
+   "tranco": {
+    "quando": "subiu"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Vó, tem vampiro aqui!",
+   "quem": "teo",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "aqui"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Deve ser o forno, menino.",
+   "quem": "cida",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "forno"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu saí pra caçar. Com alho.",
+   "quem": "teo",
+   "fundo": "sala_noite",
+   "destaque": [
+    "alho"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 -170Q-20 -110 -60 -80Q-150 -20 -110 80Q-60 150 0 140Q60 150 110 80Q150 -20 60 -80Q20 -110 0 -170Z\" fill=\"#f4eefc\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-20 -90Q-70 20 -30 130M20 -90Q70 20 30 130\" fill=\"none\" stroke=\"#c9bfe0\" stroke-width=\"10\"/>",
+     "lugar": "alto",
+     "quando": "alho",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Na cozinha, nada. Na sala, nada.",
+   "quem": "teo",
+   "fundo": "sala_noite",
+   "destaque": [
+    "nada"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "afasta"
+  },
+  {
+   "fala": "Até o rádio dela estava desligado. O da novela.",
+   "quem": "teo",
+   "fundo": "sala_noite",
+   "destaque": [
+    "desligado"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-60 -120L40 -210\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-190 -120H190V140H-190Z\" fill=\"#a5572f\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-90\" cy=\"10\" r=\"72\" fill=\"#f6dfb8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M20 -70H150V-20H20Z\" fill=\"#fff6dc\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"60\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"124\" cy=\"60\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto",
+     "quando": "rádio",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Vó, por que a senhora parou de ouvir?",
+   "quem": "teo",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "ouvir"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Pra compensar, meu filho.",
+   "quem": "cida",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "compensar"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.5
+  },
+  {
+   "fala": "Compensar o quê?",
+   "quem": "teo",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "o",
+    "quê"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ela olhou pro meu quarto.",
+   "quem": "teo",
+   "fundo": "porta",
+   "destaque": [
+    "meu"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": [
+      250,
+      0.6
+     ]
+    },
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      450,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     980,
+     1.1
+    ],
+    "quando": "quarto"
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "Videogame. Carregador. Três luzinhas.",
+   "quem": "teo",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "luzinhas"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      200,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-170 -40Q-280 -150 -340 -70Q-300 -70 -290 -30Q-250 -40 -230 0Q-200 -14 -170 20ZM170 -40Q280 -150 340 -70Q300 -70 290 -30Q250 -40 230 0Q200 -14 170 20Z\" fill=\"#3a2d5c\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-120 -70H120Q200 -60 190 60Q170 130 110 70H-110Q-170 130 -190 60Q-200 -60 -120 -70Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-74 -44L-24 -28M74 -44L24 -28\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-44\" cy=\"-10\" r=\"13\" fill=\"#e3262e\"/><circle cx=\"44\" cy=\"-10\" r=\"13\" fill=\"#e3262e\"/><path d=\"M-50 24Q0 52 50 24\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 32l10 30 12 -24ZM34 32l-10 30 -12 -24Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      600,
+      0.7,
+      350
+     ],
+     "quando": "Videogame",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -40Q-200 -150 -260 -70Q-220 -70 -210 -30Q-170 -40 -150 0Q-120 -14 -90 20ZM90 -40Q200 -150 260 -70Q220 -70 210 -30Q170 -40 150 0Q120 -14 90 20Z\" fill=\"#3a2d5c\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -100H90V90H-90Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -100V-150M40 -100V-150\" stroke=\"#8d8798\" stroke-width=\"18\"/><path d=\"M-74 -58L-24 -42M74 -58L24 -42\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-44\" cy=\"-24\" r=\"13\" fill=\"#e3262e\"/><circle cx=\"44\" cy=\"-24\" r=\"13\" fill=\"#e3262e\"/><path d=\"M-50 10Q0 38 50 10\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 18l10 30 12 -24ZM34 18l-10 30 -12 -24Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0 90Q10 150 70 140T160 150\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\"/>",
+     "lugar": [
+      480,
+      0.5,
+      60
+     ],
+     "quando": "Carregador",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 -40Q-200 -150 -260 -70Q-220 -70 -210 -30Q-170 -40 -150 0Q-120 -14 -90 20ZM90 -40Q200 -150 260 -70Q220 -70 210 -30Q170 -40 150 0Q120 -14 90 20Z\" fill=\"#3a2d5c\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -100H90V90H-90Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -100V-150M40 -100V-150\" stroke=\"#8d8798\" stroke-width=\"18\"/><path d=\"M-74 -58L-24 -42M74 -58L24 -42\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-44\" cy=\"-24\" r=\"13\" fill=\"#e3262e\"/><circle cx=\"44\" cy=\"-24\" r=\"13\" fill=\"#e3262e\"/><path d=\"M-50 10Q0 38 50 10\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 18l10 30 12 -24ZM34 18l-10 30 -12 -24Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0 90Q10 150 70 140T160 150\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\"/>",
+     "lugar": [
+      760,
+      0.5,
+      100
+     ],
+     "quando": "luzinhas",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     600,
+     980,
+     1.1
+    ],
+    "quando": "Videogame"
+   }
+  },
+  {
+   "fala": "O ninho era meu.",
+   "quem": "teo",
+   "fundo": "sala_noite",
+   "destaque": [
+    "meu"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "meu"
+   },
+   "pausa": 0.5
+  },
+  {
+   "fala": "Eu puxei a tomada. E liguei o rádio dela.",
+   "quem": "teo",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "tomada"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-60 -120L40 -210\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-190 -120H190V140H-190Z\" fill=\"#a5572f\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-90\" cy=\"10\" r=\"72\" fill=\"#f6dfb8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M20 -70H150V-20H20Z\" fill=\"#fff6dc\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"60\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"124\" cy=\"60\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto",
+     "quando": "rádio",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Quem esquece a luz acesa nunca é quem paga.",
+   "quem": "cida",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "paga"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "E na sua casa? Quem é o vampiro?",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "vampiro"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta",
+     "lugar": [
+      250,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-180 -40Q-290 -150 -350 -70Q-310 -70 -300 -30Q-260 -40 -240 0Q-210 -14 -180 20ZM180 -40Q290 -150 350 -70Q310 -70 300 -30Q260 -40 240 0Q210 -14 180 20Z\" fill=\"#3a2d5c\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-180 -140H180V100H-180Z\" fill=\"#3a3344\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -112H150V72H-150Z\" fill=\"#8fd3ff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-74 -70L-24 -54M74 -70L24 -54\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-44\" cy=\"-36\" r=\"13\" fill=\"#e3262e\"/><circle cx=\"44\" cy=\"-36\" r=\"13\" fill=\"#e3262e\"/><path d=\"M-50 -2Q0 26 50 -2\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 6l10 30 12 -24ZM34 6l-10 30 -12 -24Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-70 100V146M70 100V146\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"86\" r=\"9\" fill=\"#ff2b2b\"/>",
+     "lugar": [
+      700,
+      0.9,
+      150
+     ],
+     "quando": "vampiro",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     1000,
+     1
+    ],
+    "quando": "vampiro"
+   }
+  }
+ ]
+}

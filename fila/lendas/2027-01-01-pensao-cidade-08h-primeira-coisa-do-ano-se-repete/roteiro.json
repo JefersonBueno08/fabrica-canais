@@ -1,0 +1,852 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, a PRIMEIRA coisa que você faz no ano se repete",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Nessa cidade, a PRIMEIRA coisa que você faz no ano se repete 😳",
+  "descricao": "O Saci tropeçou no dia primeiro e passou o ano caindo. Por isso, hoje, ninguém se mexe. Só a Dona Lurdes.\nQual foi a primeira coisa que você fez hoje?\n#nessacidade #historiaanimada #lendasbrasileiras #desenhoanimado #anonovo",
+  "tags": [
+   "nessa cidade",
+   "história animada",
+   "lendas brasileiras",
+   "desenho animado",
+   "folclore",
+   "saci",
+   "lobisomem",
+   "iara",
+   "ano novo",
+   "primeiro de janeiro"
+  ],
+  "tiktok": "Nessa cidade, a PRIMEIRA coisa que você faz no ano se repete 😳 #nessacidade #historiaanimada #lendasbrasileiras"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, a primeira coisa do ano se repete. O ano inteiro.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "repete"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": [
+      330,
+      0.6
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      780,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "lugar": [
+      540,
+      0.6,
+      430
+     ],
+     "texto": "1",
+     "quando": "repete"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     1000,
+     1
+    ],
+    "quando": "primeira"
+   },
+   "tranco": {
+    "quando": "repete"
+   }
+  },
+  {
+   "fala": "O Saci tropeçou no dia primeiro.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "tropeçou"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      400,
+      0.6
+     ],
+     "anda": 140
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "alto",
+     "quando": "tropeçou"
+    }
+   ],
+   "camera": {
+    "de": [
+     460,
+     1040,
+     1.2
+    ],
+    "para": [
+     600,
+     1040,
+     1.1
+    ]
+   },
+   "tranco": {
+    "quando": "tropeçou"
+   }
+  },
+  {
+   "fala": "Já é dezembro, e eu ainda estou caindo!",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "caindo"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "anda": 60
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "O gerente do rádio espirrou. Ao vivo.",
+   "quem": "lobisomem",
+   "fundo": "palco",
+   "destaque": [
+    "espirrou"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "alto",
+     "quando": "espirrou"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Bom dia, ouvintes... Atchim!",
+   "quem": "gerente",
+   "fundo": "palco",
+   "destaque": [
+    "Atchim"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "onda": {
+    "texto": "ATCHIM!",
+    "lugar": [
+     540,
+     420
+    ],
+    "quando": "Atchim",
+    "som": "impacto"
+   },
+   "tranco": {
+    "quando": "Atchim"
+   }
+  },
+  {
+   "fala": "A Iara acordou cantando. Que sorte!",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "cantando"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "canta",
+     "lugar": [
+      400,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto",
+     "quando": "cantando"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1000,
+     1.1
+    ],
+    "quando": "cantando"
+   }
+  },
+  {
+   "fala": "São seis da manhã, Iara!",
+   "quem": "cliente",
+   "fundo": "cidade",
+   "destaque": [
+    "manhã"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "bravo",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Por isso, dia primeiro, ninguém se mexe.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "mexe"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "vergonha",
+     "lugar": [
+      130,
+      0.56
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      340,
+      0.57
+     ]
+    },
+    {
+     "quem": "gerente",
+     "pose": "vergonha",
+     "lugar": [
+      740,
+      0.57
+     ]
+    },
+    {
+     "quem": "menina",
+     "pose": "vergonha",
+     "lugar": [
+      930,
+      0.46
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1040,
+     1.3
+    ],
+    "para": [
+     540,
+     980,
+     0.85
+    ]
+   }
+  },
+  {
+   "fala": "A rua inteira vira estátua.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "estátua"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.57
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "susto",
+     "lugar": [
+      760,
+      0.57
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.1
+    ],
+    "para": [
+     540,
+     1020,
+     1.3
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Eu fiquei três horas com a pata no nariz.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "nariz"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Só a Dona Lurdes sai andando. Normal.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "andando"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "susto",
+     "lugar": [
+      860,
+      0.57
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": [
+      200,
+      0.6
+     ],
+     "anda": 150
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1040,
+     1.2
+    ],
+    "para": [
+     560,
+     1000,
+     1
+    ]
+   }
+  },
+  {
+   "fala": "De porta em porta. Sozinha.",
+   "quem": "lobisomem",
+   "fundo": "porta",
+   "destaque": [
+    "Sozinha"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "confiante",
+     "lugar": [
+      300,
+      0.6
+     ],
+     "anda": 60
+    }
+   ],
+   "camera": {
+    "de": [
+     350,
+     1000,
+     1.2
+    ],
+    "para": [
+     480,
+     1000,
+     1.1
+    ]
+   },
+   "onda": {
+    "texto": "TOC TOC",
+    "lugar": [
+     620,
+     500
+    ],
+    "quando": "porta",
+    "som": "impacto"
+   }
+  },
+  {
+   "fala": "Um ano, eu fui atrás.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "atrás"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "normal",
+     "lugar": [
+      760,
+      0.6
+     ],
+     "anda": 60
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "pensa",
+     "lugar": [
+      250,
+      0.6
+     ],
+     "anda": 60
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1030,
+     1.1
+    ],
+    "quando": "atrás"
+   }
+  },
+  {
+   "fala": "A senhora não tem medo de começar errado?",
+   "quem": "lobisomem",
+   "fundo": "rua",
+   "destaque": [
+    "medo"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Eu já comecei um ano chorando, filho.",
+   "quem": "lurdes",
+   "fundo": "rua",
+   "destaque": [
+    "chorando"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Foi um ano comprido.",
+   "quem": "lurdes",
+   "fundo": "sala_noite",
+   "destaque": [
+    "comprido"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "camera": "afasta",
+   "lembranca": true,
+   "pausa": 0.5
+  },
+  {
+   "fala": "Aí ela bateu na porta do Saci, e fez uma careta.",
+   "quem": "lobisomem",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "careta"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      300,
+      0.6
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      660,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     480,
+     1000,
+     1.3
+    ],
+    "quando": "careta"
+   }
+  },
+  {
+   "fala": "Que cara é essa?!",
+   "quem": "saci",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "essa"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": [
+      620,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "essa"
+   }
+  },
+  {
+   "fala": "Ele riu. Foi a primeira coisa do ano dele.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "ano"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1000,
+     1.1
+    ],
+    "quando": "ano"
+   }
+  },
+  {
+   "fala": "Depois, a Iara. Depois, o gerente.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "gerente"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "comemora",
+     "lugar": [
+      300,
+      0.58
+     ]
+    },
+    {
+     "quem": "gerente",
+     "pose": "comemora",
+     "lugar": [
+      760,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.1
+    ],
+    "para": [
+     540,
+     1020,
+     1.3
+    ]
+   }
+  },
+  {
+   "fala": "Uma careta em cada casa. É por isso que a gente ri tanto.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "casa"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": [
+      150,
+      0.56
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": [
+      360,
+      0.57
+     ]
+    },
+    {
+     "quem": "gerente",
+     "pose": "feliz",
+     "lugar": [
+      740,
+      0.57
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "comemora",
+     "lugar": [
+      930,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1040,
+     1.2
+    ],
+    "para": [
+     540,
+     980,
+     0.85
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Só que ninguém nunca fez uma pra ela.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "ela"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "anda": 40
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "Então eu fiz a minha melhor.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "melhor"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "uiva",
+     "lugar": [
+      300,
+      0.6
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "susto",
+     "lugar": [
+      760,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     1.2
+    ],
+    "quando": "melhor"
+   },
+   "onda": {
+    "texto": "AUUUU",
+    "lugar": [
+     540,
+     420
+    ],
+    "quando": "melhor",
+    "som": "ronco"
+   }
+  },
+  {
+   "fala": "E a Dona Lurdes riu o ano inteiro.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "riu"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      400,
+      0.6
+     ]
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": [
+      700,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "riu"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.1
+    ],
+    "para": [
+     540,
+     1010,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "E você? Qual foi a primeira coisa que fez hoje?",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "primeira"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "aponta",
+     "lugar": [
+      330,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "lugar": [
+      740,
+      0.8,
+      250
+     ],
+     "texto": "1",
+     "quando": "primeira"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     1000,
+     1
+    ],
+    "quando": "primeira"
+   }
+  }
+ ]
+}

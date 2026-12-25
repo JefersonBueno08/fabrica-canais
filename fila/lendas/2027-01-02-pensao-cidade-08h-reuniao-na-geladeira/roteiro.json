@@ -1,0 +1,1090 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, a comida esquecida na geladeira faz REUNIÃO",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Nessa cidade, a comida esquecida na geladeira faz REUNIÃO 🍇",
+  "descricao": "Três da manhã, a farofa do Natal abriu a votação: quem vai embora primeiro? Todo mundo apontou pra uva-passa.\nVocê tira a uva-passa ou come?\n#nessacidade #historiaanimada #lendasbrasileiras #desenhoanimado #uvapassa",
+  "tags": [
+   "nessa cidade",
+   "história animada",
+   "lendas brasileiras",
+   "desenho animado",
+   "folclore",
+   "saci",
+   "lobisomem",
+   "iara",
+   "uva passa",
+   "ceia",
+   "natal",
+   "sobras de natal"
+  ],
+  "tiktok": "Nessa cidade, a comida esquecida na geladeira faz REUNIÃO 🍇 #nessacidade #historiaanimada #lendasbrasileiras"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, a comida esquecida na geladeira faz reunião.",
+   "quem": "iara",
+   "fundo": "deposito",
+   "destaque": [
+    "reunião"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#cfe6f2\"/><g stroke=\"#8fb5cc\" stroke-width=\"22\"><path d=\"M-1500 164H1500M-1500 -330H1500M-1500 -820H1500\"/></g><g fill=\"#e8f5fb\"><path d=\"M-1500 176H1500V210H-1500ZM-1500 -318H1500V-284H-1500ZM-1500 -808H1500V-774H-1500Z\"/></g><path d=\"M-1500 420H1500V1200H-1500Z\" fill=\"#b5d3e3\"/><path d=\"M-1500 420H1500\" stroke=\"#8fb5cc\" stroke-width=\"16\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -30H150L110 150H-110Z\" fill=\"#ff8a2b\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -30Q-100 -110 -40 -90Q0 -140 50 -96Q110 -110 150 -30Z\" fill=\"#f0c25a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -130L-70 -190L-26 -160L0 -210L26 -160L70 -190L50 -130Z\" fill=\"#ffd02e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 84Q0 64 24 84\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -30H150L110 150H-110Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -30Q-80 -120 0 -110Q90 -120 150 -30Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 -60l60 -110 24 14 -60 110Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 84Q0 88 24 84\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      220,
+      0.8,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-120 0H120L100 150H-100Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 10Q-170 -170 0 -180Q170 -170 150 10Q0 50 -150 10Z\" fill=\"#c98a4a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-70\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"-70\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 -14Q0 -36 24 -14\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/><path d=\"M-54 -52q-14 30 0 40q14 -10 0 -40M54 -52q-14 30 0 40q14 -10 0 -40\" fill=\"#5fc8ff\" stroke=\"#22141f\" stroke-width=\"5\"/>",
+     "lugar": [
+      870,
+      0.8,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 40Q-110 -70 -10 -90Q100 -90 96 30Q90 140 0 144Q-80 140 -90 40Z\" fill=\"#5d2f6e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -30Q-30 -50 -14 -28M26 -50Q56 -40 60 -14M-60 96Q-30 112 -10 98\" fill=\"none\" stroke=\"#3f1d4c\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-26\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><path d=\"M-20 72Q4 54 28 72\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      540,
+      0.5,
+      494
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1210,
+     2
+    ],
+    "para": [
+     540,
+     960,
+     0.9
+    ],
+    "quando": "geladeira"
+   },
+   "tranco": {
+    "quando": "reunião"
+   }
+  },
+  {
+   "fala": "Toda noite, às três da manhã.",
+   "quem": "iara",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "três"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "alto",
+     "texto": "03:00",
+     "quando": "três"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "A farofa do Natal é a presidente.",
+   "quem": "iara",
+   "fundo": "deposito",
+   "destaque": [
+    "presidente"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#cfe6f2\"/><g stroke=\"#8fb5cc\" stroke-width=\"22\"><path d=\"M-1500 164H1500M-1500 -330H1500M-1500 -820H1500\"/></g><g fill=\"#e8f5fb\"><path d=\"M-1500 176H1500V210H-1500ZM-1500 -318H1500V-284H-1500ZM-1500 -808H1500V-774H-1500Z\"/></g><path d=\"M-1500 420H1500V1200H-1500Z\" fill=\"#b5d3e3\"/><path d=\"M-1500 420H1500\" stroke=\"#8fb5cc\" stroke-width=\"16\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -30H150L110 150H-110Z\" fill=\"#ff8a2b\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -30Q-100 -110 -40 -90Q0 -140 50 -96Q110 -110 150 -30Z\" fill=\"#f0c25a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -130L-70 -190L-26 -160L0 -210L26 -160L70 -190L50 -130Z\" fill=\"#ffd02e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 84Q0 64 24 84\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      540,
+      1.3,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1140,
+     1.2
+    ],
+    "para": [
+     540,
+     1160,
+     1.7
+    ]
+   }
+  },
+  {
+   "fala": "O arroz é o secretário. Já está duro de tanto trabalhar.",
+   "quem": "iara",
+   "fundo": "deposito",
+   "destaque": [
+    "duro"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#cfe6f2\"/><g stroke=\"#8fb5cc\" stroke-width=\"22\"><path d=\"M-1500 164H1500M-1500 -330H1500M-1500 -820H1500\"/></g><g fill=\"#e8f5fb\"><path d=\"M-1500 176H1500V210H-1500ZM-1500 -318H1500V-284H-1500ZM-1500 -808H1500V-774H-1500Z\"/></g><path d=\"M-1500 420H1500V1200H-1500Z\" fill=\"#b5d3e3\"/><path d=\"M-1500 420H1500\" stroke=\"#8fb5cc\" stroke-width=\"16\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -30H150L110 150H-110Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -30Q-80 -120 0 -110Q90 -120 150 -30Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 -60l60 -110 24 14 -60 110Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 84Q0 88 24 84\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      540,
+      1.3,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1140,
+     1.7
+    ],
+    "para": [
+     540,
+     1140,
+     1.2
+    ]
+   }
+  },
+  {
+   "fala": "E o panetone só chora.",
+   "quem": "iara",
+   "fundo": "deposito",
+   "destaque": [
+    "chora"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#cfe6f2\"/><g stroke=\"#8fb5cc\" stroke-width=\"22\"><path d=\"M-1500 164H1500M-1500 -330H1500M-1500 -820H1500\"/></g><g fill=\"#e8f5fb\"><path d=\"M-1500 176H1500V210H-1500ZM-1500 -318H1500V-284H-1500ZM-1500 -808H1500V-774H-1500Z\"/></g><path d=\"M-1500 420H1500V1200H-1500Z\" fill=\"#b5d3e3\"/><path d=\"M-1500 420H1500\" stroke=\"#8fb5cc\" stroke-width=\"16\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-120 0H120L100 150H-100Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 10Q-170 -170 0 -180Q170 -170 150 10Q0 50 -150 10Z\" fill=\"#c98a4a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-70\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"-70\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 -14Q0 -36 24 -14\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/><path d=\"M-54 -52q-14 30 0 40q14 -10 0 -40M54 -52q-14 30 0 40q14 -10 0 -40\" fill=\"#5fc8ff\" stroke=\"#22141f\" stroke-width=\"5\"/>",
+     "lugar": [
+      540,
+      1.2,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1130,
+     1.2
+    ],
+    "para": [
+     540,
+     1130,
+     1.7
+    ]
+   }
+  },
+  {
+   "fala": "Quem abre a porta no meio leva bronca.",
+   "quem": "iara",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "bronca"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "alto",
+     "quando": "bronca"
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "bronca"
+   }
+  },
+  {
+   "fala": "Eu só queria água!",
+   "quem": "gerente",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "água"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ontem, a votação era séria.",
+   "quem": "iara",
+   "fundo": "deposito",
+   "destaque": [
+    "séria"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#cfe6f2\"/><g stroke=\"#8fb5cc\" stroke-width=\"22\"><path d=\"M-1500 164H1500M-1500 -330H1500M-1500 -820H1500\"/></g><g fill=\"#e8f5fb\"><path d=\"M-1500 176H1500V210H-1500ZM-1500 -318H1500V-284H-1500ZM-1500 -808H1500V-774H-1500Z\"/></g><path d=\"M-1500 420H1500V1200H-1500Z\" fill=\"#b5d3e3\"/><path d=\"M-1500 420H1500\" stroke=\"#8fb5cc\" stroke-width=\"16\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -30H150L110 150H-110Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -30Q-80 -120 0 -110Q90 -120 150 -30Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 -60l60 -110 24 14 -60 110Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 84Q0 88 24 84\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      250,
+      0.9,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -30H150L110 150H-110Z\" fill=\"#ff8a2b\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -30Q-100 -110 -40 -90Q0 -140 50 -96Q110 -110 150 -30Z\" fill=\"#f0c25a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -130L-70 -190L-26 -160L0 -210L26 -160L70 -190L50 -130Z\" fill=\"#ffd02e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 84Q0 64 24 84\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      540,
+      1.05,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-120 0H120L100 150H-100Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 10Q-170 -170 0 -180Q170 -170 150 10Q0 50 -150 10Z\" fill=\"#c98a4a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-70\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"-70\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 -14Q0 -36 24 -14\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/><path d=\"M-54 -52q-14 30 0 40q14 -10 0 -40M54 -52q-14 30 0 40q14 -10 0 -40\" fill=\"#5fc8ff\" stroke=\"#22141f\" stroke-width=\"5\"/>",
+     "lugar": [
+      840,
+      0.9,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1120,
+     1.2
+    ],
+    "para": [
+     540,
+     1080,
+     1
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Quem vai pro lixo primeiro?",
+   "quem": "chefe",
+   "fundo": "deposito",
+   "destaque": [
+    "primeiro"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#cfe6f2\"/><g stroke=\"#8fb5cc\" stroke-width=\"22\"><path d=\"M-1500 164H1500M-1500 -330H1500M-1500 -820H1500\"/></g><g fill=\"#e8f5fb\"><path d=\"M-1500 176H1500V210H-1500ZM-1500 -318H1500V-284H-1500ZM-1500 -808H1500V-774H-1500Z\"/></g><path d=\"M-1500 420H1500V1200H-1500Z\" fill=\"#b5d3e3\"/><path d=\"M-1500 420H1500\" stroke=\"#8fb5cc\" stroke-width=\"16\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -30H150L110 150H-110Z\" fill=\"#ff8a2b\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -30Q-100 -110 -40 -90Q0 -140 50 -96Q110 -110 150 -30Z\" fill=\"#f0c25a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -130L-70 -190L-26 -160L0 -210L26 -160L70 -190L50 -130Z\" fill=\"#ffd02e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 84Q0 64 24 84\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      540,
+      1.3,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1140,
+     1.6
+    ],
+    "para": [
+     540,
+     1130,
+     2
+    ]
+   }
+  },
+  {
+   "fala": "Todo mundo olhou pra ela.",
+   "quem": "iara",
+   "fundo": "deposito",
+   "destaque": [
+    "ela"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#cfe6f2\"/><g stroke=\"#8fb5cc\" stroke-width=\"22\"><path d=\"M-1500 164H1500M-1500 -330H1500M-1500 -820H1500\"/></g><g fill=\"#e8f5fb\"><path d=\"M-1500 176H1500V210H-1500ZM-1500 -318H1500V-284H-1500ZM-1500 -808H1500V-774H-1500Z\"/></g><path d=\"M-1500 420H1500V1200H-1500Z\" fill=\"#b5d3e3\"/><path d=\"M-1500 420H1500\" stroke=\"#8fb5cc\" stroke-width=\"16\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -30H150L110 150H-110Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -30Q-80 -120 0 -110Q90 -120 150 -30Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 -60l60 -110 24 14 -60 110Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 84Q0 88 24 84\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      200,
+      0.8,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -30H150L110 150H-110Z\" fill=\"#ff8a2b\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -30Q-100 -110 -40 -90Q0 -140 50 -96Q110 -110 150 -30Z\" fill=\"#f0c25a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -130L-70 -190L-26 -160L0 -210L26 -160L70 -190L50 -130Z\" fill=\"#ffd02e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 84Q0 64 24 84\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      420,
+      0.8,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 40Q-110 -70 -10 -90Q100 -90 96 30Q90 140 0 144Q-80 140 -90 40Z\" fill=\"#5d2f6e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -30Q-30 -50 -14 -28M26 -50Q56 -40 60 -14M-60 96Q-30 112 -10 98\" fill=\"none\" stroke=\"#3f1d4c\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-26\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><path d=\"M-20 72Q4 54 28 72\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      850,
+      0.6,
+      0
+     ],
+     "quando": "ela",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     400,
+     1160,
+     1.4
+    ],
+    "para": [
+     800,
+     1180,
+     1.5
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "A uva-passa.",
+   "quem": "iara",
+   "fundo": "deposito",
+   "destaque": [
+    "uva-passa"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#cfe6f2\"/><g stroke=\"#8fb5cc\" stroke-width=\"22\"><path d=\"M-1500 164H1500M-1500 -330H1500M-1500 -820H1500\"/></g><g fill=\"#e8f5fb\"><path d=\"M-1500 176H1500V210H-1500ZM-1500 -318H1500V-284H-1500ZM-1500 -808H1500V-774H-1500Z\"/></g><path d=\"M-1500 420H1500V1200H-1500Z\" fill=\"#b5d3e3\"/><path d=\"M-1500 420H1500\" stroke=\"#8fb5cc\" stroke-width=\"16\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 40Q-110 -70 -10 -90Q100 -90 96 30Q90 140 0 144Q-80 140 -90 40Z\" fill=\"#5d2f6e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -30Q-30 -50 -14 -28M26 -50Q56 -40 60 -14M-60 96Q-30 112 -10 98\" fill=\"none\" stroke=\"#3f1d4c\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-26\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><path d=\"M-20 72Q4 54 28 72\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      540,
+      1.1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1160,
+     1.4
+    ],
+    "para": [
+     540,
+     1160,
+     2
+    ]
+   },
+   "tranco": {
+    "quando": "uva-passa"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Ninguém gosta de você!",
+   "quem": "chefe",
+   "fundo": "deposito",
+   "destaque": [
+    "gosta"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#cfe6f2\"/><g stroke=\"#8fb5cc\" stroke-width=\"22\"><path d=\"M-1500 164H1500M-1500 -330H1500M-1500 -820H1500\"/></g><g fill=\"#e8f5fb\"><path d=\"M-1500 176H1500V210H-1500ZM-1500 -318H1500V-284H-1500ZM-1500 -808H1500V-774H-1500Z\"/></g><path d=\"M-1500 420H1500V1200H-1500Z\" fill=\"#b5d3e3\"/><path d=\"M-1500 420H1500\" stroke=\"#8fb5cc\" stroke-width=\"16\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -30H150L110 150H-110Z\" fill=\"#ff8a2b\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -30Q-100 -110 -40 -90Q0 -140 50 -96Q110 -110 150 -30Z\" fill=\"#f0c25a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -130L-70 -190L-26 -160L0 -210L26 -160L70 -190L50 -130Z\" fill=\"#ffd02e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 84Q0 64 24 84\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      330,
+      1.1,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 40Q-110 -70 -10 -90Q100 -90 96 30Q90 140 0 144Q-80 140 -90 40Z\" fill=\"#5d2f6e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -30Q-30 -50 -14 -28M26 -50Q56 -40 60 -14M-60 96Q-30 112 -10 98\" fill=\"none\" stroke=\"#3f1d4c\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-26\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><path d=\"M-20 72Q4 54 28 72\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      800,
+      0.55,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     400,
+     1140,
+     1.5
+    ],
+    "para": [
+     540,
+     1130,
+     1.2
+    ]
+   }
+  },
+  {
+   "fala": "Mas eu só queria participar.",
+   "quem": "menina",
+   "fundo": "deposito",
+   "destaque": [
+    "participar"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#cfe6f2\"/><g stroke=\"#8fb5cc\" stroke-width=\"22\"><path d=\"M-1500 164H1500M-1500 -330H1500M-1500 -820H1500\"/></g><g fill=\"#e8f5fb\"><path d=\"M-1500 176H1500V210H-1500ZM-1500 -318H1500V-284H-1500ZM-1500 -808H1500V-774H-1500Z\"/></g><path d=\"M-1500 420H1500V1200H-1500Z\" fill=\"#b5d3e3\"/><path d=\"M-1500 420H1500\" stroke=\"#8fb5cc\" stroke-width=\"16\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 40Q-110 -70 -10 -90Q100 -90 96 30Q90 140 0 144Q-80 140 -90 40Z\" fill=\"#5d2f6e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -30Q-30 -50 -14 -28M26 -50Q56 -40 60 -14M-60 96Q-30 112 -10 98\" fill=\"none\" stroke=\"#3f1d4c\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-26\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><path d=\"M-20 72Q4 54 28 72\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      540,
+      1.1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1160,
+     1.7
+    ],
+    "para": [
+     540,
+     1160,
+     2.2
+    ]
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "Tiraram ela do arroz. Tiraram do panetone.",
+   "quem": "iara",
+   "fundo": "deposito",
+   "destaque": [
+    "panetone"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#cfe6f2\"/><g stroke=\"#8fb5cc\" stroke-width=\"22\"><path d=\"M-1500 164H1500M-1500 -330H1500M-1500 -820H1500\"/></g><g fill=\"#e8f5fb\"><path d=\"M-1500 176H1500V210H-1500ZM-1500 -318H1500V-284H-1500ZM-1500 -808H1500V-774H-1500Z\"/></g><path d=\"M-1500 420H1500V1200H-1500Z\" fill=\"#b5d3e3\"/><path d=\"M-1500 420H1500\" stroke=\"#8fb5cc\" stroke-width=\"16\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -30H150L110 150H-110Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -30Q-80 -120 0 -110Q90 -120 150 -30Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 -60l60 -110 24 14 -60 110Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 84Q0 88 24 84\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      250,
+      0.8,
+      0
+     ],
+     "quando": "arroz",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-120 0H120L100 150H-100Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 10Q-170 -170 0 -180Q170 -170 150 10Q0 50 -150 10Z\" fill=\"#c98a4a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-70\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"-70\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 -14Q0 -36 24 -14\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/><path d=\"M-54 -52q-14 30 0 40q14 -10 0 -40M54 -52q-14 30 0 40q14 -10 0 -40\" fill=\"#5fc8ff\" stroke=\"#22141f\" stroke-width=\"5\"/>",
+     "lugar": [
+      830,
+      0.8,
+      0
+     ],
+     "quando": "panetone",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 40Q-110 -70 -10 -90Q100 -90 96 30Q90 140 0 144Q-80 140 -90 40Z\" fill=\"#5d2f6e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -30Q-30 -50 -14 -28M26 -50Q56 -40 60 -14M-60 96Q-30 112 -10 98\" fill=\"none\" stroke=\"#3f1d4c\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-26\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><path d=\"M-20 72Q4 54 28 72\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      540,
+      0.4,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1140,
+     1.2
+    ],
+    "para": [
+     540,
+     1180,
+     1.5
+    ]
+   }
+  },
+  {
+   "fala": "Ela foi andando, sozinha, pra porta.",
+   "quem": "iara",
+   "fundo": "deposito",
+   "destaque": [
+    "porta"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#cfe6f2\"/><g stroke=\"#8fb5cc\" stroke-width=\"22\"><path d=\"M-1500 164H1500M-1500 -330H1500M-1500 -820H1500\"/></g><g fill=\"#e8f5fb\"><path d=\"M-1500 176H1500V210H-1500ZM-1500 -318H1500V-284H-1500ZM-1500 -808H1500V-774H-1500Z\"/></g><path d=\"M-1500 420H1500V1200H-1500Z\" fill=\"#b5d3e3\"/><path d=\"M-1500 420H1500\" stroke=\"#8fb5cc\" stroke-width=\"16\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 40Q-110 -70 -10 -90Q100 -90 96 30Q90 140 0 144Q-80 140 -90 40Z\" fill=\"#5d2f6e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -30Q-30 -50 -14 -28M26 -50Q56 -40 60 -14M-60 96Q-30 112 -10 98\" fill=\"none\" stroke=\"#3f1d4c\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-26\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><path d=\"M-20 72Q4 54 28 72\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      400,
+      0.55,
+      0
+     ],
+     "anda": 120,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     450,
+     1160,
+     1.5
+    ],
+    "para": [
+     600,
+     1120,
+     1.1
+    ]
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "Aí eu ouvi um passo na cozinha.",
+   "quem": "iara",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "cozinha"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto",
+   "onda": {
+    "texto": "TUM TUM",
+    "lugar": [
+     540,
+     420
+    ],
+    "quando": "passo",
+    "som": "impacto"
+   }
+  },
+  {
+   "fala": "Grande. Peludo.",
+   "quem": "iara",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "Peludo"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "afasta",
+   "pausa": 0.3
+  },
+  {
+   "fala": "O Lobisomem abriu a geladeira, e sussurrou:",
+   "quem": "iara",
+   "fundo": "deposito",
+   "destaque": [
+    "sussurrou"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa",
+     "lugar": [
+      330,
+      0.7
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#cfe6f2\"/><g stroke=\"#8fb5cc\" stroke-width=\"22\"><path d=\"M-1500 164H1500M-1500 -330H1500M-1500 -820H1500\"/></g><g fill=\"#e8f5fb\"><path d=\"M-1500 176H1500V210H-1500ZM-1500 -318H1500V-284H-1500ZM-1500 -808H1500V-774H-1500Z\"/></g><path d=\"M-1500 420H1500V1200H-1500Z\" fill=\"#b5d3e3\"/><path d=\"M-1500 420H1500\" stroke=\"#8fb5cc\" stroke-width=\"16\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 40Q-110 -70 -10 -90Q100 -90 96 30Q90 140 0 144Q-80 140 -90 40Z\" fill=\"#5d2f6e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -30Q-30 -50 -14 -28M26 -50Q56 -40 60 -14M-60 96Q-30 112 -10 98\" fill=\"none\" stroke=\"#3f1d4c\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-26\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><path d=\"M-20 72Q4 54 28 72\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      760,
+      0.6,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": [
+     540,
+     1020,
+     1.1
+    ]
+   }
+  },
+  {
+   "fala": "Cadê a minha uvinha?",
+   "quem": "lobisomem",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "uvinha"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 40Q-110 -70 -10 -90Q100 -90 96 30Q90 140 0 144Q-80 140 -90 40Z\" fill=\"#7a3f90\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -30Q-30 -50 -14 -28M26 -50Q56 -40 60 -14\" fill=\"none\" stroke=\"#4c2459\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-26\" cy=\"16\" r=\"14\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"16\" r=\"14\" fill=\"#22141f\"/><path d=\"M-20 56Q4 96 28 56\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": "alto_direita",
+     "quando": "uvinha",
+     "mudo": true
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "uvinha"
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "A geladeira inteira ficou em silêncio.",
+   "quem": "iara",
+   "fundo": "deposito",
+   "destaque": [
+    "silêncio"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#cfe6f2\"/><g stroke=\"#8fb5cc\" stroke-width=\"22\"><path d=\"M-1500 164H1500M-1500 -330H1500M-1500 -820H1500\"/></g><g fill=\"#e8f5fb\"><path d=\"M-1500 176H1500V210H-1500ZM-1500 -318H1500V-284H-1500ZM-1500 -808H1500V-774H-1500Z\"/></g><path d=\"M-1500 420H1500V1200H-1500Z\" fill=\"#b5d3e3\"/><path d=\"M-1500 420H1500\" stroke=\"#8fb5cc\" stroke-width=\"16\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -30H150L110 150H-110Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -30Q-80 -120 0 -110Q90 -120 150 -30Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 -60l60 -110 24 14 -60 110Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 84Q0 88 24 84\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      250,
+      0.9,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -30H150L110 150H-110Z\" fill=\"#ff8a2b\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -30Q-100 -110 -40 -90Q0 -140 50 -96Q110 -110 150 -30Z\" fill=\"#f0c25a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -130L-70 -190L-26 -160L0 -210L26 -160L70 -190L50 -130Z\" fill=\"#ffd02e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"40\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 84Q0 64 24 84\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      540,
+      1.05,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-120 0H120L100 150H-100Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 10Q-170 -170 0 -180Q170 -170 150 10Q0 50 -150 10Z\" fill=\"#c98a4a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-70\" r=\"11\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"-70\" r=\"11\" fill=\"#22141f\"/><path d=\"M-24 -14Q0 -36 24 -14\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/><path d=\"M-54 -52q-14 30 0 40q14 -10 0 -40M54 -52q-14 30 0 40q14 -10 0 -40\" fill=\"#5fc8ff\" stroke=\"#22141f\" stroke-width=\"5\"/>",
+     "lugar": [
+      840,
+      0.9,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1080,
+     1
+    ],
+    "para": [
+     540,
+     1120,
+     1.4
+    ]
+   },
+   "pausa": 0.5
+  },
+  {
+   "fala": "Lobisomem! Você gosta de uva-passa?!",
+   "quem": "iara",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "uva-passa"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Fala baixo! Eu tenho uma reputação!",
+   "quem": "lobisomem",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "baixo"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ele come escondido faz vinte anos.",
+   "quem": "iara",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "vinte"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 40Q-110 -70 -10 -90Q100 -90 96 30Q90 140 0 144Q-80 140 -90 40Z\" fill=\"#7a3f90\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -30Q-30 -50 -14 -28M26 -50Q56 -40 60 -14\" fill=\"none\" stroke=\"#4c2459\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-26\" cy=\"16\" r=\"14\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"16\" r=\"14\" fill=\"#22141f\"/><path d=\"M-20 56Q4 96 28 56\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": "alto",
+     "quando": "vinte",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "A uva-passa chorou de alegria. Murchou mais ainda.",
+   "quem": "iara",
+   "fundo": "deposito",
+   "destaque": [
+    "alegria"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#cfe6f2\"/><g stroke=\"#8fb5cc\" stroke-width=\"22\"><path d=\"M-1500 164H1500M-1500 -330H1500M-1500 -820H1500\"/></g><g fill=\"#e8f5fb\"><path d=\"M-1500 176H1500V210H-1500ZM-1500 -318H1500V-284H-1500ZM-1500 -808H1500V-774H-1500Z\"/></g><path d=\"M-1500 420H1500V1200H-1500Z\" fill=\"#b5d3e3\"/><path d=\"M-1500 420H1500\" stroke=\"#8fb5cc\" stroke-width=\"16\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 40Q-110 -70 -10 -90Q100 -90 96 30Q90 140 0 144Q-80 140 -90 40Z\" fill=\"#7a3f90\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -30Q-30 -50 -14 -28M26 -50Q56 -40 60 -14\" fill=\"none\" stroke=\"#4c2459\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-26\" cy=\"16\" r=\"14\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"16\" r=\"14\" fill=\"#22141f\"/><path d=\"M-20 56Q4 96 28 56\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      540,
+      1.1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1160,
+     2
+    ],
+    "para": [
+     540,
+     1140,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "Sempre tem alguém que gosta de você. Às vezes, escondido.",
+   "quem": "iara",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "gosta"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 40Q-110 -70 -10 -90Q100 -90 96 30Q90 140 0 144Q-80 140 -90 40Z\" fill=\"#7a3f90\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -30Q-30 -50 -14 -28M26 -50Q56 -40 60 -14\" fill=\"none\" stroke=\"#4c2459\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-26\" cy=\"16\" r=\"14\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"16\" r=\"14\" fill=\"#22141f\"/><path d=\"M-20 56Q4 96 28 56\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": "alto",
+     "quando": "gosta",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima",
+   "pausa": 0.3
+  },
+  {
+   "fala": "E você? Tira a uva-passa, ou come?",
+   "quem": "iara",
+   "fundo": "deposito",
+   "destaque": [
+    "Tira"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "aponta",
+     "lugar": [
+      280,
+      0.66
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#cfe6f2\"/><g stroke=\"#8fb5cc\" stroke-width=\"22\"><path d=\"M-1500 164H1500M-1500 -330H1500M-1500 -820H1500\"/></g><g fill=\"#e8f5fb\"><path d=\"M-1500 176H1500V210H-1500ZM-1500 -318H1500V-284H-1500ZM-1500 -808H1500V-774H-1500Z\"/></g><path d=\"M-1500 420H1500V1200H-1500Z\" fill=\"#b5d3e3\"/><path d=\"M-1500 420H1500\" stroke=\"#8fb5cc\" stroke-width=\"16\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-90 40Q-110 -70 -10 -90Q100 -90 96 30Q90 140 0 144Q-80 140 -90 40Z\" fill=\"#5d2f6e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -30Q-30 -50 -14 -28M26 -50Q56 -40 60 -14M-60 96Q-30 112 -10 98\" fill=\"none\" stroke=\"#3f1d4c\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-26\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><circle cx=\"34\" cy=\"20\" r=\"12\" fill=\"#22141f\"/><path d=\"M-20 72Q4 54 28 72\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"9\"/>",
+     "lugar": [
+      740,
+      0.9,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1020,
+     1.1
+    ],
+    "quando": "uva-passa"
+   }
+  }
+ ]
+}

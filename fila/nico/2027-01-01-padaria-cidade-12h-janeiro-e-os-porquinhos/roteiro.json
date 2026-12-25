@@ -1,0 +1,1003 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Na minha cidade, janeiro bate na porta com TODAS as contas",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, janeiro bate na porta com TODAS as contas 🐷",
+  "descricao": "Aqui, todo cofrinho é um porco vivo. Quando janeiro chega, a rua se tranca. Só a minha vó deixa a porta aberta.\nO seu porquinho está gordo ou fugiu?\nValores ilustrativos, não é recomendação de investimento.\n#naminhacidade #historiaanimada #desenhoanimado #dinheiro #janeiro",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "dinheiro",
+   "educação financeira",
+   "plot twist",
+   "janeiro",
+   "IPTU",
+   "material escolar",
+   "cofrinho",
+   "guardar dinheiro"
+  ],
+  "tiktok": "Na minha cidade, janeiro bate na porta com TODAS as contas 🐷 #naminhacidade #historiaanimada #desenhoanimado"
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, janeiro bate na porta com todas as contas.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "todas"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      250,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      740,
+      1.5,
+      0
+     ],
+     "texto": "JANEIRO",
+     "quando": "janeiro",
+     "humor": "bravo",
+     "cor": "#5a78c9",
+     "sombra": "#445a97",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     980,
+     0.9
+    ],
+    "quando": "janeiro"
+   },
+   "tranco": {
+    "quando": "todas"
+   }
+  },
+  {
+   "fala": "E todo cofrinho é um porco vivo.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "vivo"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": [
+      330,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      700,
+      0.9,
+      0
+     ],
+     "quando": "porco",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1040,
+     1.2
+    ],
+    "quando": "porco"
+   }
+  },
+  {
+   "fala": "Você guarda, ele engorda.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "engorda"
+   ],
+   "personagens": [
+    {
+     "quem": "menina",
+     "pose": "comemora",
+     "lugar": [
+      330,
+      0.52
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-96 90V146H-52.8V100M52.8 100V146H96V90\" fill=\"#ff7fa6\"/><path d=\"M-180 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"180\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M48 -70L67.2 -130L115.19999999999999 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"156\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"146.4\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"168\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"91.2\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"96\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      700,
+      1,
+      0
+     ],
+     "cresce": [
+      0.5,
+      1.1
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1050,
+     1.2
+    ],
+    "para": [
+     620,
+     1050,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "O do Beto é magrinho.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "magrinho"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      330,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-49.6 90V146H-27.28V100M27.28 100V146H49.6V90\" fill=\"#ff7fa6\"/><path d=\"M-93 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"93\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M24.8 -70L34.72 -130L59.519999999999996 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"80.6\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"75.64\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"86.8\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"47.12\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"49.6\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      680,
+      0.8,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1050,
+     1.2
+    ],
+    "para": [
+     600,
+     1060,
+     1.5
+    ]
+   }
+  },
+  {
+   "fala": "Ele está de dieta!",
+   "quem": "cliente",
+   "fundo": "cidade",
+   "destaque": [
+    "dieta"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "O da Rosa fugiu em novembro. Foi pra promoção.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "novembro"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": [
+      200,
+      0.6
+     ],
+     "anda": 120
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      520,
+      0.8,
+      0
+     ],
+     "anda": 230,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     350,
+     1050,
+     1.2
+    ],
+    "para": [
+     680,
+     1040,
+     1
+    ]
+   }
+  },
+  {
+   "fala": "Volta aqui!",
+   "quem": "freguesa",
+   "fundo": "cidade",
+   "destaque": [
+    "Volta"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "bravo",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "anda": 90
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "O do gerente é enorme. Mas é emprestado.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "emprestado"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-92 90V146H-50.599999999999994V100M50.599999999999994 100V146H92V90\" fill=\"#c9b6ff\"/><path d=\"M-172.5 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"172.5\" ry=\"104\" fill=\"#c9b6ff\"/><path d=\"M46 -70L64.39999999999999 -130L110.39999999999999 -76Z\" fill=\"#c9b6ff\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"149.5\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"140.29999999999998\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"161\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"87.39999999999999\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"92\" cy=\"-18\" r=\"4\" fill=\"#fff\"/><path d=\"M-60 60L40 20\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+     "lugar": [
+      700,
+      1.2,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "cartaz",
+     "lugar": [
+      700,
+      0.4,
+      260
+     ],
+     "texto": "ALUGADO",
+     "quando": "emprestado"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     1030,
+     1.1
+    ],
+    "quando": "enorme"
+   }
+  },
+  {
+   "fala": "Aí vira o ano, e o chão treme.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "treme"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "treme"
+   },
+   "onda": {
+    "texto": "TUM! TUM!",
+    "lugar": [
+     540,
+     420
+    ],
+    "quando": "treme",
+    "som": "impacto"
+   }
+  },
+  {
+   "fala": "É ele.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "ele"
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      540,
+      2,
+      0
+     ],
+     "texto": "JANEIRO",
+     "humor": "bravo",
+     "cor": "#5a78c9",
+     "sombra": "#445a97",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     0.95
+    ],
+    "para": [
+     540,
+     960,
+     1.4
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "IPTU numa mão. Material escolar na outra.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "outra"
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      540,
+      1.7,
+      0
+     ],
+     "texto": "JANEIRO",
+     "humor": "bravo",
+     "cor": "#5a78c9",
+     "sombra": "#445a97",
+     "mudo": true
+    },
+    {
+     "tipo": "cartaz",
+     "lugar": [
+      230,
+      0.5,
+      350
+     ],
+     "texto": "IPTU",
+     "quando": "IPTU"
+    },
+    {
+     "tipo": "cartaz",
+     "lugar": [
+      850,
+      0.5,
+      350
+     ],
+     "texto": "ESCOLA",
+     "quando": "Material"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     980,
+     1.1
+    ],
+    "para": [
+     540,
+     980,
+     0.9
+    ]
+   }
+  },
+  {
+   "fala": "A rua inteira tranca a porta.",
+   "quem": "teo",
+   "fundo": "porta",
+   "destaque": [
+    "tranca"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "nervoso",
+     "lugar": [
+      220,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "chave",
+     "lugar": "alto",
+     "quando": "tranca"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     980,
+     1
+    ],
+    "quando": "tranca"
+   }
+  },
+  {
+   "fala": "Só a minha vó deixa a dela aberta.",
+   "quem": "teo",
+   "fundo": "fachada_padaria",
+   "destaque": [
+    "aberta"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Vó! O nosso porquinho está magro!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "magro"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-49.6 90V146H-27.28V100M27.28 100V146H49.6V90\" fill=\"#ff7fa6\"/><path d=\"M-93 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"93\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M24.8 -70L34.72 -130L59.519999999999996 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"80.6\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"75.64\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"86.8\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"47.12\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"49.6\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": "alto",
+     "quando": "porquinho",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Esse aí é só o de hoje, menino.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "hoje"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Hoje?",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "Hoje"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Ela abriu o depósito.",
+   "quem": "teo",
+   "fundo": "deposito",
+   "destaque": [
+    "depósito"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante",
+     "lugar": [
+      200,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1000,
+     1
+    ],
+    "quando": "depósito"
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "Era um porquinho pra cada mês.",
+   "quem": "teo",
+   "fundo": "deposito",
+   "destaque": [
+    "mês"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      100,
+      0.6,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      320,
+      0.6,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      540,
+      0.6,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      760,
+      0.6,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      980,
+      0.6,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      210,
+      0.6,
+      180
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      430,
+      0.6,
+      180
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      650,
+      0.6,
+      180
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      870,
+      0.6,
+      180
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      320,
+      0.6,
+      360
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      540,
+      0.6,
+      360
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      760,
+      0.6,
+      360
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1080,
+     1.8
+    ],
+    "para": [
+     560,
+     1010,
+     0.85
+    ],
+    "quando": "mês"
+   },
+   "tranco": {
+    "quando": "mês"
+   }
+  },
+  {
+   "fala": "Cem reais por mês, o ano inteiro.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "inteiro"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "titulo": "OS PORQUINHOS",
+    "linhas": [
+     [
+      "Por mês",
+      "100"
+     ],
+     [
+      "Meses",
+      "12"
+     ]
+    ],
+    "total": "R$ 1.200"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Janeiro olhou os doze, e engoliu seco.",
+   "quem": "teo",
+   "fundo": "deposito",
+   "destaque": [
+    "engoliu"
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      330,
+      1.2,
+      0
+     ],
+     "texto": "JANEIRO",
+     "humor": "triste",
+     "cor": "#5a78c9",
+     "sombra": "#445a97",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-96 90V146H-52.8V100M52.8 100V146H96V90\" fill=\"#ff7fa6\"/><path d=\"M-180 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"180\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M48 -70L67.2 -130L115.19999999999999 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"156\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"146.4\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"168\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"91.2\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"96\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      760,
+      0.8,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      940,
+      0.6,
+      170
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      640,
+      0.6,
+      170
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     360,
+     1040,
+     1.4
+    ],
+    "para": [
+     560,
+     1020,
+     1
+    ]
+   }
+  },
+  {
+   "fala": "Pagou o IPTU. Pagou o material. E sobrou.",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "sobrou"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "conta": {
+    "titulo": "JANEIRO",
+    "linhas": [
+     [
+      "Porquinhos",
+      "1.200"
+     ],
+     [
+      "IPTU",
+      "- 700"
+     ],
+     [
+      "Material",
+      "- 400"
+     ]
+    ],
+    "total": "SOBROU R$ 100"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Janeiro saiu de fininho. E ainda pediu um café.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "café"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": [
+      250,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "bicho",
+     "lugar": [
+      600,
+      1,
+      0
+     ],
+     "texto": "JANEIRO",
+     "anda": 110,
+     "humor": "triste",
+     "cor": "#5a78c9",
+     "sombra": "#445a97",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     450,
+     1040,
+     1.2
+    ],
+    "para": [
+     620,
+     1030,
+     1
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Janeiro não é surpresa, meu filho. Ele vem todo ano.",
+   "quem": "cida",
+   "fundo": "cidade",
+   "destaque": [
+    "ano"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante",
+     "lugar": [
+      400,
+      0.6
+     ]
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": [
+      680,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1000,
+     1.2
+    ],
+    "quando": "ano"
+   }
+  },
+  {
+   "fala": "E o seu porquinho? Está gordo, ou fugiu?",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "gordo"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta",
+     "lugar": [
+      250,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-80 90V146H-44V100M44 100V146H80V90\" fill=\"#ff7fa6\"/><path d=\"M-150 -20q-50 -10 -40 -46q24 -16 26 14\" fill=\"none\"/><ellipse cy=\"20\" rx=\"150\" ry=\"104\" fill=\"#ff7fa6\"/><path d=\"M40 -70L56 -130L96 -76Z\" fill=\"#ff7fa6\"/><path d=\"M-34 -78H34\" stroke-width=\"18\"/><ellipse cx=\"130\" cy=\"26\" rx=\"34\" ry=\"40\" fill=\"#ff9fbd\"/></g><circle cx=\"122\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"140\" cy=\"22\" r=\"6\" fill=\"#22141f\"/><circle cx=\"76\" cy=\"-14\" r=\"13\" fill=\"#22141f\"/><circle cx=\"80\" cy=\"-18\" r=\"4\" fill=\"#fff\"/>",
+     "lugar": [
+      560,
+      0.7,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "bicho",
+     "lugar": [
+      860,
+      1.1,
+      0
+     ],
+     "texto": "JANEIRO",
+     "humor": "bravo",
+     "cor": "#5a78c9",
+     "sombra": "#445a97",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     1000,
+     0.95
+    ],
+    "quando": "porquinho"
+   }
+  }
+ ]
+}

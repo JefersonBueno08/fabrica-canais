@@ -1,0 +1,301 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "grito",
+ "titulo": "Ganhou presente que não serviu? A loja NÃO é obrigada a trocar",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Ganhou presente que não serviu? A loja NÃO é obrigada a trocar 🎁",
+  "descricao": "Loja física: sem defeito, a troca depende da política da loja; se ela prometeu, tem que cumprir. Compra pela internet: quem comprou tem 7 dias pra desistir, contados do recebimento (art. 49 do Código de Defesa do Consumidor). Com defeito é outra regra.\nO que você ganhou e não serviu?\nValores ilustrativos, não é recomendação de investimento.\n#direitodoconsumidor #presente #dinheiro #educacaofinanceira #desenhoanimado",
+  "tags": [
+   "troca de presente",
+   "direito do consumidor",
+   "código de defesa do consumidor",
+   "dinheiro",
+   "educação financeira",
+   "desenho animado",
+   "economizar",
+   "animação",
+   "finanças"
+  ],
+  "tiktok": "Ganhou presente que não serviu? A loja NÃO é obrigada a trocar 🎁 #direitodoconsumidor #presente #dinheiro"
+ },
+ "cenas": [
+  {
+   "fala": "Socorro! A calça não fecha!",
+   "quem": "cliente",
+   "fundo": "padaria",
+   "destaque": [
+    "fecha"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "fecha"
+   },
+   "onda": {
+    "texto": "CREC!",
+    "lugar": [
+     540,
+     420
+    ],
+    "quando": "fecha",
+    "som": "impacto"
+   }
+  },
+  {
+   "fala": "Seu Beto, é só trocar na loja!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "loja"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cliente",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true,
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Calma. A loja não é obrigada.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "obrigada"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal"
+    }
+   ],
+   "carimbo": {
+    "texto": "NÃO É OBRIGADA",
+    "cor": "vermelho",
+    "quando": "obrigada"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Como não?!",
+   "quem": "cliente",
+   "fundo": "padaria",
+   "destaque": [
+    "Como"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Se não tem defeito, a troca é uma gentileza.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "gentileza"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "presente",
+     "lugar": "alto",
+     "quando": "troca"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Só que, se a loja prometeu, tem que cumprir.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "prometeu"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto",
+     "titulo": "LOJA",
+     "texto": "TROCA EM 30 DIAS",
+     "quando": "prometeu"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Então olha a etiqueta, seu Beto!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "etiqueta"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Está aqui! Troca em trinta dias!",
+   "quem": "cliente",
+   "fundo": "padaria",
+   "destaque": [
+    "trinta"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "30 DIAS",
+    "cor": "verde",
+    "quando": "trinta"
+   },
+   "tranco": {
+    "quando": "trinta"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E se for comprado na internet, vó?",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "internet"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto",
+     "quando": "internet"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Aí quem comprou tem sete dias pra desistir. Sem explicar.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "sete"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "grande": {
+    "texto": "7 DIAS",
+    "cor": "verde",
+    "quando": "sete"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Conta do dia em que chegou em casa.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "chegou"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "caixa",
+     "lugar": "alto",
+     "quando": "chegou"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E a barriga, eu troco onde?",
+   "quem": "cliente",
+   "fundo": "padaria",
+   "destaque": [
+    "barriga"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "E você? O que ganhou e não serviu?",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "serviu"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "presente",
+     "lugar": "alto_direita",
+     "quando": "ganhou"
+    }
+   ],
+   "camera": "aproxima"
+  }
+ ]
+}

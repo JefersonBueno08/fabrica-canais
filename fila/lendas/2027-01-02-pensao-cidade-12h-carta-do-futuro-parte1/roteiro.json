@@ -1,0 +1,1039 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, dia 2 de janeiro chega carta do FUTURO (Parte 1)",
+ "musica": "calma",
+ "placar": [
+  [
+   "CARTA",
+   "?",
+   "azul"
+  ],
+  [
+   "QUEM MANDA",
+   "?",
+   "roxo"
+  ],
+  [
+   "LOBISOMEM",
+   "?",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Nessa cidade, dia 2 de janeiro chega carta do FUTURO ✉️ (Parte 1)",
+  "descricao": "Todo mundo recebe a sua. Menos o Lobisomem. E o que passaram por baixo da porta dele era pior.\nO que você escreveria pra você mesmo? Parte 2 às 18h!\n#nessacidade #historiaanimada #lendasbrasileiras #desenhoanimado #anonovo",
+  "tags": [
+   "nessa cidade",
+   "história animada",
+   "lendas brasileiras",
+   "desenho animado",
+   "folclore",
+   "saci",
+   "lobisomem",
+   "iara",
+   "carta do futuro",
+   "ano novo"
+  ],
+  "tiktok": "Nessa cidade, dia 2 de janeiro chega carta do FUTURO ✉️ (Parte 1) #nessacidade #historiaanimada #lendasbrasileiras"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, dia dois de janeiro, chega carta do futuro.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "futuro"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": [
+      330,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": [
+      740,
+      0.8,
+      300
+     ],
+     "quando": "carta"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     1000,
+     1
+    ],
+    "quando": "carta"
+   },
+   "tranco": {
+    "quando": "futuro"
+   },
+   "placar": {
+    "CARTA": {
+     "texto": "DO FUTURO",
+     "cor": "azul",
+     "quando": "futuro"
+    }
+   }
+  },
+  {
+   "fala": "Quem escreveu foi você mesmo. Daqui a um ano.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "você"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.58
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "susto",
+     "lugar": [
+      780,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": [
+      540,
+      0.5,
+      480
+     ],
+     "quando": "escreveu"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.2
+    ],
+    "para": [
+     540,
+     1000,
+     1
+    ]
+   },
+   "placar": {
+    "QUEM MANDA": {
+     "texto": "VOCÊ",
+     "cor": "roxo",
+     "quando": "você"
+    }
+   }
+  },
+  {
+   "fala": "A da Iara, uma vez, dizia: leva guarda-chuva.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "guarda-chuva"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa",
+     "lugar": [
+      400,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": [
+      680,
+      0.45,
+      300
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     520,
+     1020,
+     1.3
+    ]
+   }
+  },
+  {
+   "fala": "Choveu peixe! Só eu fiquei seca!",
+   "quem": "iara",
+   "fundo": "cidade",
+   "destaque": [
+    "peixe"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A do Saci dizia: não corre, seu doido.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "corre"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      250,
+      0.6
+     ],
+     "anda": 200
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": [
+      420,
+      0.4,
+      300
+     ],
+     "anda": 200
+    }
+   ],
+   "camera": {
+    "de": [
+     350,
+     1040,
+     1.2
+    ],
+    "para": [
+     620,
+     1040,
+     1.1
+    ]
+   }
+  },
+  {
+   "fala": "Eu li correndo. Bati no poste.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "correndo"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "poste"
+   }
+  },
+  {
+   "fala": "E a do gerente só tinha uma palavra.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "palavra"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "pensa",
+     "lugar": [
+      400,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": [
+      700,
+      0.6,
+      300
+     ],
+     "quando": "palavra"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1000,
+     1.2
+    ],
+    "quando": "palavra"
+   }
+  },
+  {
+   "fala": "Escada.",
+   "quem": "gerente",
+   "fundo": "cidade",
+   "destaque": [
+    "Escada"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Ele não subiu em nada o ano todo. Tropeçou numa escada deitada.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "deitada"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "susto",
+     "lugar": [
+      350,
+      0.6
+     ],
+     "anda": 120
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke=\"#a5652f\" stroke-width=\"26\"><path d=\"M-260 60H260M-260 140H260M-200 60V140M-100 60V140M0 60V140M100 60V140M200 60V140\"/></g>",
+     "lugar": [
+      700,
+      1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     420,
+     1050,
+     1.2
+    ],
+    "para": [
+     600,
+     1050,
+     1.2
+    ]
+   },
+   "tranco": {
+    "quando": "deitada"
+   }
+  },
+  {
+   "fala": "Este ano, a rua inteira esperava no portão.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "portão"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": [
+      130,
+      0.56
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": [
+      340,
+      0.57
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": [
+      560,
+      0.58
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      900,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1040,
+     1.3
+    ],
+    "para": [
+     540,
+     980,
+     0.88
+    ]
+   }
+  },
+  {
+   "fala": "Iara! Saci! Dona Lurdes!",
+   "quem": "chefe",
+   "fundo": "cidade",
+   "destaque": [
+    "Iara"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "comemora",
+     "lugar": [
+      400,
+      0.62
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": [
+      660,
+      0.4,
+      300
+     ],
+     "quando": "Iara"
+    },
+    {
+     "tipo": "carta",
+     "lugar": [
+      780,
+      0.4,
+      360
+     ],
+     "quando": "Saci"
+    },
+    {
+     "tipo": "carta",
+     "lugar": [
+      900,
+      0.4,
+      300
+     ],
+     "quando": "Lurdes"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     600,
+     1000,
+     1.1
+    ],
+    "quando": "Saci"
+   }
+  },
+  {
+   "fala": "Eu sabia que esse bolo ia crescer!",
+   "quem": "lurdes",
+   "fundo": "cidade",
+   "destaque": [
+    "crescer"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A sacola do carteiro foi esvaziando.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "esvaziando"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "normal",
+     "lugar": [
+      330,
+      0.62
+     ]
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": [
+      760,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.1
+    ],
+    "para": [
+     600,
+     1000,
+     1.3
+    ]
+   }
+  },
+  {
+   "fala": "Eu estiquei a pata.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "pata"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Hoje não tem nada pra você, meu filho.",
+   "quem": "chefe",
+   "fundo": "cidade",
+   "destaque": [
+    "você"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.62
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Nada?",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "Nada"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.5,
+   "placar": {
+    "LOBISOMEM": {
+     "texto": "NADA",
+     "cor": "vermelho",
+     "quando": "Nada"
+    }
+   }
+  },
+  {
+   "fala": "Isso nunca aconteceu. Com ninguém.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "ninguém"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso",
+     "lugar": [
+      200,
+      0.56
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "nervoso",
+     "lugar": [
+      400,
+      0.57
+     ]
+    },
+    {
+     "quem": "gerente",
+     "pose": "nervoso",
+     "lugar": [
+      850,
+      0.57
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.1
+    ],
+    "para": [
+     540,
+     980,
+     0.9
+    ]
+   }
+  },
+  {
+   "fala": "Vai ver você esqueceu de escrever!",
+   "quem": "saci",
+   "fundo": "sala",
+   "destaque": [
+    "esqueceu"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Ou a carta se perdeu.",
+   "quem": "iara",
+   "fundo": "sala",
+   "destaque": [
+    "perdeu"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": "alto_direita",
+     "quando": "carta"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu procurei no correio. No bueiro. Perguntei até pro pato.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "pato"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa",
+     "lugar": [
+      350,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      700,
+      0.7,
+      0
+     ],
+     "quando": "pato"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1040,
+     1.2
+    ],
+    "quando": "pato"
+   }
+  },
+  {
+   "fala": "De noite, a minha caixa de correio continuava vazia.",
+   "quem": "lobisomem",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "vazia"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste",
+     "lugar": [
+      350,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-24 0H24V150H-24Z\" fill=\"#a5652f\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 0V-90Q-130 -160 -60 -160H60Q130 -160 130 -90V0Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -70H60\" stroke=\"#22141f\" stroke-width=\"16\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      700,
+      0.9,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1020,
+     1.1
+    ],
+    "para": [
+     640,
+     1040,
+     1.5
+    ]
+   }
+  },
+  {
+   "fala": "E se eu não escrevi porque eu não estou mais aqui?",
+   "quem": "lobisomem",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "aqui"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto",
+     "quando": "aqui"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "pausa": 0.5
+  },
+  {
+   "fala": "Aí passaram um papel por baixo da porta.",
+   "quem": "lobisomem",
+   "fundo": "porta",
+   "destaque": [
+    "porta"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": [
+      250,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-110 90L90 70L120 140L-90 156Z\" fill=\"#fffdf5\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-84 100L76 84L96 128L-70 142Z\" fill=\"#8fd3ff\"/>",
+     "lugar": [
+      620,
+      0.6,
+      -60
+     ],
+     "quando": "papel",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     1080,
+     1.4
+    ],
+    "quando": "papel"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Não era carta. Era uma foto.",
+   "quem": "lobisomem",
+   "fundo": "sala_noite",
+   "destaque": [
+    "foto"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto",
+     "titulo": "FOTO",
+     "texto": "02/01/2028",
+     "quando": "foto"
+    }
+   ],
+   "camera": "aproxima",
+   "pausa": 0.3
+  },
+  {
+   "fala": "A pensão inteira, rindo.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "rindo"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "comemora",
+     "lugar": [
+      230,
+      0.55
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": [
+      420,
+      0.56
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      830,
+      0.57
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-620 -900H620V230H-620ZM-530 -810V60H530V-810Z\" fill=\"#fffdf5\" fill-rule=\"evenodd\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      540,
+      0.92,
+      -40
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.2
+    ],
+    "para": [
+     540,
+     1000,
+     0.95
+    ]
+   },
+   "placar": {
+    "CARTA": {
+     "texto": "FOTO",
+     "cor": "azul",
+     "quando": "rindo"
+    }
+   }
+  },
+  {
+   "fala": "E, bem no meio, um lugar vazio.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "vazio"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": [
+      230,
+      0.55
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": [
+      420,
+      0.56
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": [
+      830,
+      0.57
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-620 -900H620V230H-620ZM-530 -810V60H530V-810Z\" fill=\"#fffdf5\" fill-rule=\"evenodd\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"/>",
+     "lugar": [
+      540,
+      0.92,
+      -40
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     0.95
+    ],
+    "para": [
+     620,
+     980,
+     1.7
+    ]
+   },
+   "tranco": {
+    "quando": "vazio"
+   },
+   "placar": {
+    "LOBISOMEM": {
+     "texto": "?",
+     "cor": "vermelho",
+     "quando": "vazio"
+    }
+   },
+   "pausa": 0.5
+  },
+  {
+   "fala": "Eu não estava lá.",
+   "quem": "lobisomem",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Eu"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "pausa": 0.5
+  },
+  {
+   "fala": "Parte dois, às seis da tarde.",
+   "quem": "lobisomem",
+   "fundo": "noite",
+   "destaque": [
+    "seis"
+   ],
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto"
+    }
+   ],
+   "camera": "tudo"
+  }
+ ]
+}

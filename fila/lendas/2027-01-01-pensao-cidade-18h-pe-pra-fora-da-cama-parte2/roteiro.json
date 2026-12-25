@@ -1,0 +1,1356 @@
+{
+ "serie": "pensao",
+ "modelo": "suspense",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "O Bicho-Papão me avisou: ele está no seu ARMÁRIO (Parte 2)",
+ "musica": "suspense",
+ "textos": {
+  "shorts_titulo": "O Bicho-Papão me avisou: ele está no seu ARMÁRIO 🛏️ (Parte 2)",
+  "descricao": "A gente passou a vida cobrindo o pé, com medo do monstro errado.\nVocê já sentiu puxarem o seu pé de noite?\n#nessacidade #bichopapao #folclorebrasileiro #lendasbrasileiras #historiadeterror",
+  "tags": [
+   "nessa cidade",
+   "bicho-papão",
+   "embaixo da cama",
+   "folclore brasileiro",
+   "lendas brasileiras",
+   "história de terror",
+   "desenho animado"
+  ],
+  "tiktok": "O Bicho-Papão me avisou: ele está no seu ARMÁRIO 🛏️ (Parte 2) #nessacidade #bichopapao #folclorebrasileiro"
+ },
+ "cenas": [
+  {
+   "fala": "O Bicho-Papão me avisou: tem alguém no seu armário.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "armário"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-230 -640H230V150H-230Z\" fill=\"#4c2f22\"/><path d=\"M-200 -610H200V130H-200Z\" fill=\"#05030c\"/><path d=\"M-200 -610H-6V130H-200Z\" fill=\"#6b4431\"/><path d=\"M200 -610L60 -590V116L200 130Z\" fill=\"#7d5139\"/></g><circle cx=\"24\" cy=\"-300\" r=\"13\" fill=\"#ff4d4f\"/>",
+     "lugar": [
+      820,
+      1,
+      0
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "papao",
+     "lugar": [
+      300,
+      0.85,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     960,
+     1.8
+    ],
+    "para": [
+     560,
+     960,
+     0.95
+    ],
+    "quando": "alguém"
+   },
+   "tranco": {
+    "quando": "armário"
+   }
+  },
+  {
+   "fala": "A porta abriu mais um pouquinho.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "pouquinho"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-230 -640H230V150H-230Z\" fill=\"#4c2f22\"/><path d=\"M-200 -610H200V130H-200Z\" fill=\"#05030c\"/><path d=\"M-200 -610H-6V130H-200Z\" fill=\"#6b4431\"/><path d=\"M200 -610L60 -590V116L200 130Z\" fill=\"#7d5139\"/></g><circle cx=\"24\" cy=\"-300\" r=\"13\" fill=\"#ff4d4f\"/>",
+     "lugar": [
+      540,
+      1.1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     1.4
+    ],
+    "para": [
+     570,
+     790,
+     2.4
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Quem é que está aí?",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "aí"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto",
+     "lugar": [
+      330,
+      0.56,
+      70
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-430 -330H-370V150H-430Z\" fill=\"#5d3a26\"/><path d=\"M-400 -300Q-320 -340 -250 -300V-160H-400Z\" fill=\"#dcd8ee\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-400 10H400V150H-400Z\" fill=\"#05030c\"/><g><ellipse cx=\"60\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"180\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"68\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><ellipse cx=\"172\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><circle cx=\"72\" cy=\"84\" r=\"10\" fill=\"#140a24\"/><circle cx=\"176\" cy=\"84\" r=\"10\" fill=\"#140a24\"/></g><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-380 -190Q-200 -230 0 -195T390 -180V-20H-380Z\" fill=\"#7a4bc9\"/><path d=\"M-430 -30H430V20H-430Z\" fill=\"#5d3a26\"/><path d=\"M-410 20V150M410 20V150\" stroke-width=\"44\"/><path d=\"M-410 20V146M410 20V146\" stroke=\"#5d3a26\" stroke-width=\"22\"/></g><g fill=\"#9b74e0\"><circle cx=\"-280\" cy=\"-110\" r=\"20\"/><circle cx=\"-140\" cy=\"-110\" r=\"20\"/><circle cx=\"0\" cy=\"-110\" r=\"20\"/><circle cx=\"140\" cy=\"-110\" r=\"20\"/><circle cx=\"280\" cy=\"-110\" r=\"20\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "O Pesadelo.",
+   "quem": "chefe",
+   "fundo": "porta",
+   "destaque": [
+    "Pesadelo"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-430 -330H-370V150H-430Z\" fill=\"#5d3a26\"/><path d=\"M-400 -300Q-320 -340 -250 -300V-160H-400Z\" fill=\"#dcd8ee\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-400 10H400V150H-400Z\" fill=\"#05030c\"/><g><ellipse cx=\"60\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"180\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"68\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><ellipse cx=\"172\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><circle cx=\"72\" cy=\"84\" r=\"10\" fill=\"#140a24\"/><circle cx=\"176\" cy=\"84\" r=\"10\" fill=\"#140a24\"/></g><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-380 -190Q-200 -230 0 -195T390 -180V-20H-380Z\" fill=\"#7a4bc9\"/><path d=\"M-430 -30H430V20H-430Z\" fill=\"#5d3a26\"/><path d=\"M-410 20V150M410 20V150\" stroke-width=\"44\"/><path d=\"M-410 20V146M410 20V146\" stroke=\"#5d3a26\" stroke-width=\"22\"/></g><g fill=\"#9b74e0\"><circle cx=\"-280\" cy=\"-110\" r=\"20\"/><circle cx=\"-140\" cy=\"-110\" r=\"20\"/><circle cx=\"0\" cy=\"-110\" r=\"20\"/><circle cx=\"140\" cy=\"-110\" r=\"20\"/><circle cx=\"280\" cy=\"-110\" r=\"20\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     620,
+     1250,
+     1.8
+    ],
+    "para": [
+     640,
+     1250,
+     2.3
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Ele entra quando você dorme. Toda noite.",
+   "quem": "chefe",
+   "fundo": "porta",
+   "destaque": [
+    "dorme"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "vergonha",
+     "lugar": [
+      330,
+      0.56,
+      70
+     ],
+     "fecha": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-330 150Q-420 -300 -230 -620Q-120 -820 60 -780Q260 -760 320 -520Q430 -200 340 150L240 90L140 150L30 90L-80 150L-200 90Z\" fill=\"#07050f\" stroke=\"#5a2f7d\" stroke-width=\"10\"/><path d=\"M-280 -300Q-460 -340 -520 -480M300 -320Q470 -360 530 -500\" stroke=\"#07050f\" stroke-width=\"70\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-120 -560L-20 -520L-110 -480ZM170 -560L70 -520L160 -480Z\" fill=\"#ff4d4f\"/><path d=\"M-110 -360Q20 -300 150 -370Q110 -220 20 -220Q-80 -220 -110 -360Z\" fill=\"#ff4d4f\"/>",
+     "lugar": [
+      820,
+      0.8,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-430 -330H-370V150H-430Z\" fill=\"#5d3a26\"/><path d=\"M-400 -300Q-320 -340 -250 -300V-160H-400Z\" fill=\"#dcd8ee\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-400 10H400V150H-400Z\" fill=\"#05030c\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-380 -190Q-200 -230 0 -195T390 -180V-20H-380Z\" fill=\"#7a4bc9\"/><path d=\"M-430 -30H430V20H-430Z\" fill=\"#5d3a26\"/><path d=\"M-410 20V150M410 20V150\" stroke-width=\"44\"/><path d=\"M-410 20V146M410 20V146\" stroke=\"#5d3a26\" stroke-width=\"22\"/></g><g fill=\"#9b74e0\"><circle cx=\"-280\" cy=\"-110\" r=\"20\"/><circle cx=\"-140\" cy=\"-110\" r=\"20\"/><circle cx=\"0\" cy=\"-110\" r=\"20\"/><circle cx=\"140\" cy=\"-110\" r=\"20\"/><circle cx=\"280\" cy=\"-110\" r=\"20\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     400,
+     1000,
+     1.3
+    ],
+    "para": [
+     600,
+     960,
+     1
+    ]
+   },
+   "lembranca": true
+  },
+  {
+   "fala": "E você faz o quê?",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "quê"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "pensa",
+     "lugar": [
+      330,
+      0.56,
+      70
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-430 -330H-370V150H-430Z\" fill=\"#5d3a26\"/><path d=\"M-400 -300Q-320 -340 -250 -300V-160H-400Z\" fill=\"#dcd8ee\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-400 10H400V150H-400Z\" fill=\"#05030c\"/><g><ellipse cx=\"60\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"180\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"68\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><ellipse cx=\"172\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><circle cx=\"72\" cy=\"84\" r=\"10\" fill=\"#140a24\"/><circle cx=\"176\" cy=\"84\" r=\"10\" fill=\"#140a24\"/></g><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-380 -190Q-200 -230 0 -195T390 -180V-20H-380Z\" fill=\"#7a4bc9\"/><path d=\"M-430 -30H430V20H-430Z\" fill=\"#5d3a26\"/><path d=\"M-410 20V150M410 20V150\" stroke-width=\"44\"/><path d=\"M-410 20V146M410 20V146\" stroke=\"#5d3a26\" stroke-width=\"22\"/></g><g fill=\"#9b74e0\"><circle cx=\"-280\" cy=\"-110\" r=\"20\"/><circle cx=\"-140\" cy=\"-110\" r=\"20\"/><circle cx=\"0\" cy=\"-110\" r=\"20\"/><circle cx=\"140\" cy=\"-110\" r=\"20\"/><circle cx=\"280\" cy=\"-110\" r=\"20\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu papo ele.",
+   "quem": "chefe",
+   "fundo": "porta",
+   "destaque": [
+    "papo"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "papao",
+     "lugar": [
+      540,
+      1.2,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     1.3
+    ],
+    "para": [
+     540,
+     800,
+     1.9
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Bicho-Papão. A gente nunca tinha entendido.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "Bicho-Papão"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto",
+     "lugar": [
+      330,
+      0.56,
+      70
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-430 -330H-370V150H-430Z\" fill=\"#5d3a26\"/><path d=\"M-400 -300Q-320 -340 -250 -300V-160H-400Z\" fill=\"#dcd8ee\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-400 10H400V150H-400Z\" fill=\"#05030c\"/><g><ellipse cx=\"60\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"180\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"68\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><ellipse cx=\"172\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><circle cx=\"72\" cy=\"84\" r=\"10\" fill=\"#140a24\"/><circle cx=\"176\" cy=\"84\" r=\"10\" fill=\"#140a24\"/></g><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-380 -190Q-200 -230 0 -195T390 -180V-20H-380Z\" fill=\"#7a4bc9\"/><path d=\"M-430 -30H430V20H-430Z\" fill=\"#5d3a26\"/><path d=\"M-410 20V150M410 20V150\" stroke-width=\"44\"/><path d=\"M-410 20V146M410 20V146\" stroke=\"#5d3a26\" stroke-width=\"22\"/></g><g fill=\"#9b74e0\"><circle cx=\"-280\" cy=\"-110\" r=\"20\"/><circle cx=\"-140\" cy=\"-110\" r=\"20\"/><circle cx=\"0\" cy=\"-110\" r=\"20\"/><circle cx=\"140\" cy=\"-110\" r=\"20\"/><circle cx=\"280\" cy=\"-110\" r=\"20\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "tranco": {
+    "quando": "Bicho-Papão"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "E eu puxo o seu pé, pra você acordar.",
+   "quem": "chefe",
+   "fundo": "porta",
+   "destaque": [
+    "acordar"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "vergonha",
+     "lugar": [
+      330,
+      0.56,
+      70
+     ],
+     "fecha": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-430 -330H-370V150H-430Z\" fill=\"#5d3a26\"/><path d=\"M-400 -300Q-320 -340 -250 -300V-160H-400Z\" fill=\"#dcd8ee\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-400 10H400V150H-400Z\" fill=\"#05030c\"/><g><ellipse cx=\"140\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"260\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"148\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><ellipse cx=\"252\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><circle cx=\"152\" cy=\"84\" r=\"10\" fill=\"#140a24\"/><circle cx=\"256\" cy=\"84\" r=\"10\" fill=\"#140a24\"/></g><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-380 -190Q-200 -230 0 -195T390 -180V-20H-380Z\" fill=\"#7a4bc9\"/><path d=\"M-430 -30H430V20H-430Z\" fill=\"#5d3a26\"/><path d=\"M-410 20V150M410 20V150\" stroke-width=\"44\"/><path d=\"M-410 20V146M410 20V146\" stroke=\"#5d3a26\" stroke-width=\"22\"/></g><g fill=\"#9b74e0\"><circle cx=\"-280\" cy=\"-110\" r=\"20\"/><circle cx=\"-140\" cy=\"-110\" r=\"20\"/><circle cx=\"0\" cy=\"-110\" r=\"20\"/><circle cx=\"140\" cy=\"-110\" r=\"20\"/><circle cx=\"280\" cy=\"-110\" r=\"20\"/></g><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M360 -110Q470 -120 480 -190Q520 -200 520 -150Q520 -60 440 -56H360Z\" fill=\"#7b4a2e\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     800,
+     1180,
+     1.8
+    ],
+    "para": [
+     860,
+     1190,
+     2.1
+    ]
+   },
+   "lembranca": true
+  },
+  {
+   "fala": "Toda vez que puxaram o meu pé, o sonho era ruim.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "ruim"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste",
+     "lugar": [
+      330,
+      0.56,
+      70
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-430 -330H-370V150H-430Z\" fill=\"#5d3a26\"/><path d=\"M-400 -300Q-320 -340 -250 -300V-160H-400Z\" fill=\"#dcd8ee\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-400 10H400V150H-400Z\" fill=\"#05030c\"/><g><ellipse cx=\"60\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"180\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"68\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><ellipse cx=\"172\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><circle cx=\"72\" cy=\"84\" r=\"10\" fill=\"#140a24\"/><circle cx=\"176\" cy=\"84\" r=\"10\" fill=\"#140a24\"/></g><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-380 -190Q-200 -230 0 -195T390 -180V-20H-380Z\" fill=\"#7a4bc9\"/><path d=\"M-430 -30H430V20H-430Z\" fill=\"#5d3a26\"/><path d=\"M-410 20V150M410 20V150\" stroke-width=\"44\"/><path d=\"M-410 20V146M410 20V146\" stroke=\"#5d3a26\" stroke-width=\"22\"/></g><g fill=\"#9b74e0\"><circle cx=\"-280\" cy=\"-110\" r=\"20\"/><circle cx=\"-140\" cy=\"-110\" r=\"20\"/><circle cx=\"0\" cy=\"-110\" r=\"20\"/><circle cx=\"140\" cy=\"-110\" r=\"20\"/><circle cx=\"280\" cy=\"-110\" r=\"20\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Lia, com quem você está falando?",
+   "quem": "menino",
+   "fundo": "sala_noite",
+   "destaque": [
+    "falando"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E o Davi acendeu a luz.",
+   "quem": "lia",
+   "fundo": "sala",
+   "destaque": [
+    "luz"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "normal",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lia",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "ideia",
+     "lugar": "alto",
+     "quando": "luz"
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "luz"
+   }
+  },
+  {
+   "fala": "O Bicho-Papão sumiu. Ele não aguenta luz.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "sumiu"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-430 -330H-370V150H-430Z\" fill=\"#5d3a26\"/><path d=\"M-400 -300Q-320 -340 -250 -300V-160H-400Z\" fill=\"#dcd8ee\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-400 10H400V150H-400Z\" fill=\"#05030c\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-380 -190Q-200 -230 0 -195T390 -180V-20H-380Z\" fill=\"#7a4bc9\"/><path d=\"M-430 -30H430V20H-430Z\" fill=\"#5d3a26\"/><path d=\"M-410 20V150M410 20V150\" stroke-width=\"44\"/><path d=\"M-410 20V146M410 20V146\" stroke=\"#5d3a26\" stroke-width=\"22\"/></g><g fill=\"#9b74e0\"><circle cx=\"-280\" cy=\"-110\" r=\"20\"/><circle cx=\"-140\" cy=\"-110\" r=\"20\"/><circle cx=\"0\" cy=\"-110\" r=\"20\"/><circle cx=\"140\" cy=\"-110\" r=\"20\"/><circle cx=\"280\" cy=\"-110\" r=\"20\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     560,
+     1040,
+     1.2
+    ],
+    "para": [
+     640,
+     1190,
+     2
+    ]
+   }
+  },
+  {
+   "fala": "E o armário abriu inteiro.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "inteiro"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-230 -640H230V150H-230Z\" fill=\"#4c2f22\"/><path d=\"M-200 -610H200V130H-200Z\" fill=\"#05030c\"/><path d=\"M-200 -610H-150V130H-200Z\" fill=\"#6b4431\"/><path d=\"M200 -610L360 -660V190L200 130Z\" fill=\"#7d5139\"/></g>",
+     "lugar": [
+      540,
+      1.1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     960,
+     1
+    ],
+    "para": [
+     540,
+     880,
+     1.6
+    ]
+   },
+   "tranco": {
+    "quando": "inteiro"
+   },
+   "onda": {
+    "texto": "NHEEEC",
+    "lugar": [
+     540,
+     380
+    ],
+    "quando": "abriu",
+    "som": "ronco"
+   }
+  },
+  {
+   "fala": "Saiu uma sombra do tamanho do teto.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "teto"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "susto",
+     "lugar": [
+      200,
+      0.48
+     ]
+    },
+    {
+     "quem": "lia",
+     "pose": "susto",
+     "lugar": [
+      360,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-330 150Q-420 -300 -230 -620Q-120 -820 60 -780Q260 -760 320 -520Q430 -200 340 150L240 90L140 150L30 90L-80 150L-200 90Z\" fill=\"#07050f\" stroke=\"#5a2f7d\" stroke-width=\"10\"/><path d=\"M-280 -300Q-460 -340 -520 -480M300 -320Q470 -360 530 -500\" stroke=\"#07050f\" stroke-width=\"70\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-120 -560L-20 -520L-110 -480ZM170 -560L70 -520L160 -480Z\" fill=\"#ff4d4f\"/><path d=\"M-110 -360Q20 -300 150 -370Q110 -220 20 -220Q-80 -220 -110 -360Z\" fill=\"#ff4d4f\"/>",
+     "lugar": [
+      720,
+      1.15,
+      0
+     ],
+     "quando": "sombra",
+     "atras": true,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1020,
+     1.4
+    ],
+    "para": [
+     560,
+     900,
+     0.85
+    ],
+    "quando": "sombra"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Davi, apaga a luz!",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "luz"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "bravo",
+     "lugar": [
+      540,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "luz"
+   }
+  },
+  {
+   "fala": "Você enlouqueceu?!",
+   "quem": "menino",
+   "fundo": "porta",
+   "destaque": [
+    "enlouqueceu"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.54
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Apaga! Confia em mim!",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "mim"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto",
+     "lugar": [
+      400,
+      0.58
+     ]
+    },
+    {
+     "quem": "menino",
+     "pose": "nervoso",
+     "lugar": [
+      650,
+      0.5
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-330 150Q-420 -300 -230 -620Q-120 -820 60 -780Q260 -760 320 -520Q430 -200 340 150L240 90L140 150L30 90L-80 150L-200 90Z\" fill=\"#07050f\" stroke=\"#5a2f7d\" stroke-width=\"10\"/><path d=\"M-280 -300Q-460 -340 -520 -480M300 -320Q470 -360 530 -500\" stroke=\"#07050f\" stroke-width=\"70\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-120 -560L-20 -520L-110 -480ZM170 -560L70 -520L160 -480Z\" fill=\"#ff4d4f\"/><path d=\"M-110 -360Q20 -300 150 -370Q110 -220 20 -220Q-80 -220 -110 -360Z\" fill=\"#ff4d4f\"/>",
+     "lugar": [
+      560,
+      1.3,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.1
+    ],
+    "para": [
+     540,
+     1000,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "Ficou tudo escuro. E eu ouvi: nhac.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "nhac"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V1200H-1500Z\" fill=\"#05030c\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-400 10H400V150H-400Z\" fill=\"#05030c\"/><g><ellipse cx=\"60\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"180\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"68\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><ellipse cx=\"172\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><circle cx=\"72\" cy=\"84\" r=\"10\" fill=\"#140a24\"/><circle cx=\"176\" cy=\"84\" r=\"10\" fill=\"#140a24\"/></g><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-380 -190Q-200 -230 0 -195T390 -180V-20H-380Z\" fill=\"#7a4bc9\"/><path d=\"M-430 -30H430V20H-430Z\" fill=\"#5d3a26\"/><path d=\"M-410 20V150M410 20V150\" stroke-width=\"44\"/><path d=\"M-410 20V146M410 20V146\" stroke=\"#5d3a26\" stroke-width=\"22\"/></g><g fill=\"#9b74e0\"><circle cx=\"-280\" cy=\"-110\" r=\"20\"/><circle cx=\"-140\" cy=\"-110\" r=\"20\"/><circle cx=\"0\" cy=\"-110\" r=\"20\"/><circle cx=\"140\" cy=\"-110\" r=\"20\"/><circle cx=\"280\" cy=\"-110\" r=\"20\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     600,
+     1100,
+     1.2
+    ],
+    "para": [
+     640,
+     1180,
+     1.8
+    ]
+   },
+   "onda": {
+    "texto": "NHAC!",
+    "lugar": [
+     540,
+     560
+    ],
+    "quando": "nhac",
+    "som": "impacto"
+   },
+   "pausa": 0.7
+  },
+  {
+   "fala": "Esse estava azedo.",
+   "quem": "chefe",
+   "fundo": "porta",
+   "destaque": [
+    "azedo"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "papao",
+     "lugar": [
+      540,
+      1.2,
+      0
+     ],
+     "inclina": 8,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     860,
+     1.4
+    ],
+    "para": [
+     540,
+     800,
+     1.9
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Hoje, ninguém mais cobre o pé nessa casa.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "casa"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": [
+      330,
+      0.56,
+      70
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-430 -330H-370V150H-430Z\" fill=\"#5d3a26\"/><path d=\"M-400 -300Q-320 -340 -250 -300V-160H-400Z\" fill=\"#dcd8ee\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-400 10H400V150H-400Z\" fill=\"#05030c\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-380 -190Q-200 -230 0 -195T390 -180V-20H-380Z\" fill=\"#7a4bc9\"/><path d=\"M-430 -30H430V20H-430Z\" fill=\"#5d3a26\"/><path d=\"M-410 20V150M410 20V150\" stroke-width=\"44\"/><path d=\"M-410 20V146M410 20V146\" stroke=\"#5d3a26\" stroke-width=\"22\"/></g><g fill=\"#9b74e0\"><circle cx=\"-280\" cy=\"-110\" r=\"20\"/><circle cx=\"-140\" cy=\"-110\" r=\"20\"/><circle cx=\"0\" cy=\"-110\" r=\"20\"/><circle cx=\"140\" cy=\"-110\" r=\"20\"/><circle cx=\"280\" cy=\"-110\" r=\"20\"/></g><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M360 -110Q470 -120 480 -190Q520 -200 520 -150Q520 -60 440 -56H360Z\" fill=\"#7b4a2e\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": [
+     560,
+     1010,
+     1
+    ]
+   }
+  },
+  {
+   "fala": "E tem sempre um biscoito embaixo da cama.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "biscoito"
+   ],
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "feliz",
+     "lugar": [
+      220,
+      0.46
+     ]
+    },
+    {
+     "quem": "menino",
+     "pose": "feliz",
+     "lugar": [
+      380,
+      0.5
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cy=\"110\" rx=\"170\" ry=\"36\" fill=\"#dcd8ee\"/><circle cx=\"-50\" cy=\"70\" r=\"54\" fill=\"#d99a4e\"/><circle cx=\"54\" cy=\"76\" r=\"54\" fill=\"#d99a4e\"/></g><g fill=\"#5d3216\"><circle cx=\"-66\" cy=\"56\" r=\"9\"/><circle cx=\"-34\" cy=\"80\" r=\"9\"/><circle cx=\"40\" cy=\"62\" r=\"9\"/><circle cx=\"70\" cy=\"90\" r=\"9\"/></g>",
+     "lugar": [
+      560,
+      0.8,
+      0
+     ],
+     "quando": "biscoito",
+     "mudo": true
+    },
+    {
+     "tipo": "papao",
+     "lugar": [
+      820,
+      0.75,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     400,
+     1040,
+     1.3
+    ],
+    "para": [
+     580,
+     1010,
+     1.1
+    ]
+   }
+  },
+  {
+   "fala": "Quando ele puxa o meu pé, eu digo obrigada.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "obrigada"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": [
+      330,
+      0.56,
+      70
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-430 -330H-370V150H-430Z\" fill=\"#5d3a26\"/><path d=\"M-400 -300Q-320 -340 -250 -300V-160H-400Z\" fill=\"#dcd8ee\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-400 10H400V150H-400Z\" fill=\"#05030c\"/><g><ellipse cx=\"140\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"260\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"148\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><ellipse cx=\"252\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><circle cx=\"152\" cy=\"84\" r=\"10\" fill=\"#140a24\"/><circle cx=\"256\" cy=\"84\" r=\"10\" fill=\"#140a24\"/></g><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-380 -190Q-200 -230 0 -195T390 -180V-20H-380Z\" fill=\"#7a4bc9\"/><path d=\"M-430 -30H430V20H-430Z\" fill=\"#5d3a26\"/><path d=\"M-410 20V150M410 20V150\" stroke-width=\"44\"/><path d=\"M-410 20V146M410 20V146\" stroke=\"#5d3a26\" stroke-width=\"22\"/></g><g fill=\"#9b74e0\"><circle cx=\"-280\" cy=\"-110\" r=\"20\"/><circle cx=\"-140\" cy=\"-110\" r=\"20\"/><circle cx=\"0\" cy=\"-110\" r=\"20\"/><circle cx=\"140\" cy=\"-110\" r=\"20\"/><circle cx=\"280\" cy=\"-110\" r=\"20\"/></g><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M360 -110Q470 -120 480 -190Q520 -200 520 -150Q520 -60 440 -56H360Z\" fill=\"#7b4a2e\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Só que ontem ele puxou, e eu estava acordada.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "acordada"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto",
+     "lugar": [
+      330,
+      0.56,
+      70
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-430 -330H-370V150H-430Z\" fill=\"#5d3a26\"/><path d=\"M-400 -300Q-320 -340 -250 -300V-160H-400Z\" fill=\"#dcd8ee\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-400 10H400V150H-400Z\" fill=\"#05030c\"/><g><ellipse cx=\"140\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"260\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"148\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><ellipse cx=\"252\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><circle cx=\"152\" cy=\"84\" r=\"10\" fill=\"#140a24\"/><circle cx=\"256\" cy=\"84\" r=\"10\" fill=\"#140a24\"/></g><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-380 -190Q-200 -230 0 -195T390 -180V-20H-380Z\" fill=\"#7a4bc9\"/><path d=\"M-430 -30H430V20H-430Z\" fill=\"#5d3a26\"/><path d=\"M-410 20V150M410 20V150\" stroke-width=\"44\"/><path d=\"M-410 20V146M410 20V146\" stroke=\"#5d3a26\" stroke-width=\"22\"/></g><g fill=\"#9b74e0\"><circle cx=\"-280\" cy=\"-110\" r=\"20\"/><circle cx=\"-140\" cy=\"-110\" r=\"20\"/><circle cx=\"0\" cy=\"-110\" r=\"20\"/><circle cx=\"140\" cy=\"-110\" r=\"20\"/><circle cx=\"280\" cy=\"-110\" r=\"20\"/></g><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M360 -110Q470 -120 480 -190Q520 -200 520 -150Q520 -60 440 -56H360Z\" fill=\"#7b4a2e\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "tranco": {
+    "quando": "acordada"
+   },
+   "pausa": 0.6
+  },
+  {
+   "fala": "E você? Já sentiu puxarem o seu pé?",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "pé"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "nervoso",
+     "lugar": [
+      330,
+      0.56,
+      70
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-1500 -1700H1500V130H-1500Z\" fill=\"#2b2447\"/><path d=\"M-1450 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1240 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1030 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-820 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-610 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-400 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-190 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M20 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M230 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M440 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M650 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M860 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1070 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1280 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M1490 -1700V130\" stroke=\"#332b54\" stroke-width=\"40\"/><path d=\"M-1500 130H1500V1200H-1500Z\" fill=\"#1c1630\"/><path d=\"M-1500 104H1500V138H-1500Z\" fill=\"#3f3560\"/><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-420 -900H-150V-560H-420Z\" fill=\"#141c3d\"/><path d=\"M-285 -900V-560M-420 -730H-150\" fill=\"none\"/></g><circle cx=\"-215\" cy=\"-820\" r=\"34\" fill=\"#f1e9c0\"/>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-430 -330H-370V150H-430Z\" fill=\"#5d3a26\"/><path d=\"M-400 -300Q-320 -340 -250 -300V-160H-400Z\" fill=\"#dcd8ee\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "atras": true,
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-400 10H400V150H-400Z\" fill=\"#05030c\"/><g><ellipse cx=\"140\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"260\" cy=\"84\" rx=\"60\" ry=\"42\" fill=\"#ffd02e\" opacity=\".22\"/><ellipse cx=\"148\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><ellipse cx=\"252\" cy=\"84\" rx=\"30\" ry=\"26\" fill=\"#ffd02e\"/><circle cx=\"152\" cy=\"84\" r=\"10\" fill=\"#140a24\"/><circle cx=\"256\" cy=\"84\" r=\"10\" fill=\"#140a24\"/></g><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-380 -190Q-200 -230 0 -195T390 -180V-20H-380Z\" fill=\"#7a4bc9\"/><path d=\"M-430 -30H430V20H-430Z\" fill=\"#5d3a26\"/><path d=\"M-410 20V150M410 20V150\" stroke-width=\"44\"/><path d=\"M-410 20V146M410 20V146\" stroke=\"#5d3a26\" stroke-width=\"22\"/></g><g fill=\"#9b74e0\"><circle cx=\"-280\" cy=\"-110\" r=\"20\"/><circle cx=\"-140\" cy=\"-110\" r=\"20\"/><circle cx=\"0\" cy=\"-110\" r=\"20\"/><circle cx=\"140\" cy=\"-110\" r=\"20\"/><circle cx=\"280\" cy=\"-110\" r=\"20\"/></g><g stroke=\"#140a24\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M360 -110Q470 -120 480 -190Q520 -200 520 -150Q520 -60 440 -56H360Z\" fill=\"#7b4a2e\"/></g>",
+     "lugar": [
+      540,
+      1,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     0.95
+    ],
+    "para": [
+     900,
+     1200,
+     1.9
+    ],
+    "quando": "pé"
+   },
+   "pausa": 0.3
+  }
+ ]
+}

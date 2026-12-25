@@ -1,0 +1,291 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "pergunta",
+ "titulo": "Ele pediu o NOME da vó emprestado. Ela deu um pão",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Ele pediu o NOME da vó emprestado. Ela deu um pão 🥖",
+  "descricao": "Emprestar o nome é assumir a dívida: se a pessoa não paga, a cobrança vem pra você. A Dona Cida tem um jeito de ajudar sem se enrolar.\nVocê já emprestou o seu nome?\nValores ilustrativos, não é recomendação de investimento.\n#nomelimpo #dinheiro #educacaofinanceira #desenhoanimado",
+  "tags": [
+   "emprestar o nome",
+   "nome sujo",
+   "dívida",
+   "cartão emprestado",
+   "dinheiro",
+   "educação financeira",
+   "desenho animado",
+   "economizar",
+   "animação",
+   "finanças"
+  ],
+  "tiktok": "Ele pediu o NOME da vó emprestado. Ela deu um pão 🥖 #nomelimpo #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Você me empresta o seu nome, Dona Cida?",
+   "quem": "gerente",
+   "fundo": "padaria",
+   "destaque": [
+    "empresta"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true,
+   "tranco": {
+    "quando": "empresta"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E dá pra emprestar nome?!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "nome"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "É só pra comprar uma televisão. Três mil.",
+   "quem": "gerente",
+   "fundo": "padaria",
+   "destaque": [
+    "Três"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 3.000",
+    "cor": "vermelho",
+    "quando": "Três"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Eu pago certinho! Juro!",
+   "quem": "gerente",
+   "fundo": "padaria",
+   "destaque": [
+    "Juro"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Se você não pagar, quem é que o banco procura?",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "procura"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "A senhora.",
+   "quem": "gerente",
+   "fundo": "padaria",
+   "destaque": [
+    "A"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Então não é o nome. É a dívida.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "dívida"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "carimbo": {
+    "texto": "É A DÍVIDA",
+    "cor": "vermelho",
+    "quando": "dívida"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "A dona Rosa emprestou pro primo.",
+   "quem": "teo",
+   "fundo": "rua",
+   "destaque": [
+    "primo"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "triste"
+    }
+   ],
+   "camera": "aproxima",
+   "lembranca": true
+  },
+  {
+   "fala": "A moto é dele. O boleto é meu.",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "boleto"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "bravo"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto",
+     "titulo": "BOLETO",
+     "texto": "R$ 480",
+     "quando": "boleto"
+    }
+   ],
+   "tranco": {
+    "quando": "boleto"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Então a senhora não vai me ajudar?",
+   "quem": "gerente",
+   "fundo": "padaria",
+   "destaque": [
+    "ajudar"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true,
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Vou. Leva esse pão, e senta aqui.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "pão"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto",
+     "quando": "pão"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "A gente vai ver quanto você consegue guardar por mês.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "guardar"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "titulo": "A TELEVISÃO",
+    "linhas": [
+     [
+      "Guarda por mês",
+      "300"
+     ],
+     [
+      "Meses",
+      "10"
+     ]
+    ],
+    "total": "R$ 3.000"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E você? Já emprestou o seu nome?",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "emprestou"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "nome"
+    }
+   ],
+   "camera": "aproxima"
+  }
+ ]
+}
