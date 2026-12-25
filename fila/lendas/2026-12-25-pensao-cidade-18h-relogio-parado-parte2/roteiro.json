@@ -408,6 +408,13 @@
     "sempre"
    ],
    "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste",
+     "lugar": "esquerda"
+    }
+   ],
    "objetos": [
     {
      "tipo": "relogio",
@@ -447,6 +454,13 @@
     "chegar"
    ],
    "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ],
    "objetos": [
     {
      "tipo": "relogio",

@@ -162,14 +162,12 @@
      "lugar": "esquerda"
     }
    ],
-   "conta": {
-    "linhas": [
-     [
-      "Aula de dança",
-      "- 60"
-     ]
-    ],
-    "total": "SOBRAM R$ 25,50"
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 25,50",
+     "cor": "amarelo",
+     "quando": "charme"
+    }
    }
   },
   {

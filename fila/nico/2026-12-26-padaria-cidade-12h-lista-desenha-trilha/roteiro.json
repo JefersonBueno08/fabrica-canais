@@ -1,0 +1,708 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "A lista de compras desenha uma trilha no chão",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Na minha cidade, a lista de compras desenha uma trilha no chão 🛒",
+  "descricao": "Na minha cidade, quem tem lista segue uma trilha de luz. Só a minha vó nunca precisou escrever a dela. O segredo estava na despensa.\nValores ilustrativos, não é recomendação de investimento.\n#naminhacidade #historiasanimadas #desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "na minha cidade",
+   "desenho animado",
+   "história animada",
+   "dinheiro",
+   "lista de compras",
+   "educação financeira",
+   "compra por impulso"
+  ]
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, a lista de compras desenha uma trilha no chão.",
+   "quem": "teo",
+   "destaque": [
+    "lista",
+    "trilha"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": "alto_direita",
+     "texto": "LISTA",
+     "quando": "lista"
+    },
+    {
+     "tipo": "desenho",
+     "lugar": [
+      300,
+      1.0
+     ],
+     "quando": "trilha",
+     "svg": "<ellipse cx=\"-90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1010,
+     0.9
+    ],
+    "quando": "cidade"
+   }
+  },
+  {
+   "fala": "Quem tem lista só segue a trilha de luz até a sacola.",
+   "quem": "teo",
+   "destaque": [
+    "segue",
+    "sacola"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      300,
+      0.55
+     ],
+     "anda": 60
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "lugar": [
+      500,
+      1.0
+     ],
+     "svg": "<ellipse cx=\"-90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "lugar": [
+      800,
+      1.0
+     ],
+     "svg": "<ellipse cx=\"-90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.4
+    ],
+    "para": [
+     640,
+     1060,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "A Dona Rosa anotou arroz. A trilha foi reto até o arroz.",
+   "quem": "teo",
+   "destaque": [
+    "arroz",
+    "reto"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "confiante",
+     "lugar": [
+      300,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "saco",
+     "lugar": [
+      760,
+      0.5
+     ],
+     "texto": "ARROZ",
+     "quando": "arroz"
+    }
+   ]
+  },
+  {
+   "fala": "O gerente do mercadão anotou um clipe. A trilha deu a volta na cidade.",
+   "quem": "teo",
+   "destaque": [
+    "clipe",
+    "volta"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso",
+     "lugar": [
+      1180,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "lugar": [
+      1180,
+      0.6
+     ],
+     "texto": "CLIPE",
+     "quando": "clipe"
+    }
+   ],
+   "camera": {
+    "de": [
+     1180,
+     1010,
+     1.5
+    ],
+    "para": [
+     -300,
+     1010,
+     0.9
+    ],
+    "quando": "volta"
+   }
+  },
+  {
+   "fala": "E voltou pro bolso dele.",
+   "quem": "teo",
+   "destaque": [
+    "bolso",
+    "dele"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "vergonha",
+     "lugar": [
+      1180,
+      0.58
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Sem lista, a trilha some, e o carrinho começa a crescer.",
+   "quem": "teo",
+   "destaque": [
+    "some",
+    "carrinho"
+   ],
+   "fundo": "cidade_noite",
+   "objetos": [
+    {
+     "tipo": "caixa",
+     "lugar": [
+      540,
+      1.3
+     ],
+     "texto": "CARRINHO",
+     "quando": "crescer",
+     "cresce": [
+      0.4,
+      1.8
+     ]
+    }
+   ],
+   "tranco": {
+    "quando": "crescer"
+   }
+  },
+  {
+   "fala": "O Beto esqueceu a lista e voltou com doze sacolas e nenhum arroz.",
+   "quem": "teo",
+   "destaque": [
+    "doze",
+    "arroz"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "saco",
+     "lugar": [
+      160,
+      0.5
+     ],
+     "quando": "sacolas",
+     "fila": 6,
+     "passo": 70
+    },
+    {
+     "tipo": "saco",
+     "lugar": [
+      960,
+      0.5
+     ],
+     "quando": "doze",
+     "fila": 6,
+     "passo": -70
+    }
+   ]
+  },
+  {
+   "fala": "Cento e noventa reais em promoção que ninguém precisava.",
+   "quem": "teo",
+   "destaque": [
+    "Cento",
+    "promoção"
+   ],
+   "fundo": "rua",
+   "conta": {
+    "linhas": [
+     [
+      "Lista: arroz",
+      "20"
+     ],
+     [
+      "Sem lista: sacolas",
+      "190"
+     ]
+    ],
+    "total": "SOBROU R$ 170 DE GASTO"
+   }
+  },
+  {
+   "fala": "Só a minha vó nunca usou lista, e a trilha dela nunca falha.",
+   "quem": "teo",
+   "destaque": [
+    "vó",
+    "nunca"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima",
+   "carimbo": {
+    "texto": "ZERO ERRO",
+    "cor": "verde",
+    "quando": "nunca"
+   }
+  },
+  {
+   "fala": "Mas, toda noite, ela abre a despensa e fica olhando.",
+   "quem": "teo",
+   "destaque": [
+    "noite",
+    "despensa"
+   ],
+   "fundo": "cozinha_apagada",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto",
+    "quando": "despensa"
+   },
+   "onda": {
+    "texto": "RANGE!",
+    "lugar": [
+     540,
+     330
+    ],
+    "quando": "abre",
+    "som": "ronco"
+   }
+  },
+  {
+   "fala": "Vó, cadê a sua lista?",
+   "quem": "teo",
+   "destaque": [
+    "cadê",
+    "lista"
+   ],
+   "fundo": "cozinha_apagada",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Está na cabeça, meu filho!",
+   "quem": "cida",
+   "destaque": [
+    "cabeça"
+   ],
+   "fundo": "cozinha_apagada",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "nervoso"
+    }
+   ],
+   "pausa": 0.5
+  },
+  {
+   "fala": "Aí eu peguei a lanterna e espiei a despensa.",
+   "quem": "teo",
+   "destaque": [
+    "lanterna",
+    "despensa"
+   ],
+   "fundo": "porta",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      250,
+      0.85
+     ]
+    }
+   ],
+   "lanterna": {
+    "de": [
+     160,
+     700
+    ],
+    "para": [
+     640,
+     860
+    ]
+   },
+   "camera": {
+    "de": [
+     540,
+     900,
+     1.05
+    ],
+    "para": [
+     540,
+     900,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "E lá estava: cada prateleira vazia acendia um pedaço da trilha!",
+   "quem": "teo",
+   "destaque": [
+    "vazia",
+    "trilha"
+   ],
+   "fundo": "deposito",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      130,
+      0.42
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "lugar": [
+      540,
+      1.0
+     ],
+     "quando": "trilha",
+     "svg": "<ellipse cx=\"-90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "lugar": [
+      840,
+      1.0
+     ],
+     "svg": "<ellipse cx=\"-90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "mudo": true
+    }
+   ],
+   "pausa": 0.6,
+   "camera": {
+    "de": [
+     540,
+     820,
+     1.9
+    ],
+    "para": [
+     540,
+     900,
+     0.95
+    ],
+    "quando": "vazia"
+   },
+   "lanterna": {
+    "de": [
+     300,
+     760
+    ],
+    "para": [
+     400,
+     1080
+    ],
+    "acende": "vazia"
+   },
+   "tranco": {
+    "quando": "vazia"
+   }
+  },
+  {
+   "fala": "A lista dela é o que falta em casa.",
+   "quem": "teo",
+   "destaque": [
+    "lista",
+    "falta"
+   ],
+   "fundo": "deposito",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": [
+      130,
+      0.42
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu comprava o que dava vontade. A minha vó compra o que falta.",
+   "quem": "teo",
+   "destaque": [
+    "vontade",
+    "falta"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    },
+    {
+     "quem": "teo",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Hoje eu olhei a despensa antes de sair de casa.",
+   "quem": "teo",
+   "destaque": [
+    "despensa",
+    "antes"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "A trilha acendeu no meu chão, reta até o arroz!",
+   "quem": "teo",
+   "destaque": [
+    "trilha",
+    "arroz"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": [
+      300,
+      0.6
+     ],
+     "anda": 70
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "lugar": [
+      550,
+      1.0
+     ],
+     "svg": "<ellipse cx=\"-90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "lugar": [
+      900,
+      1.0
+     ],
+     "svg": "<ellipse cx=\"-90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1060,
+     1.4
+    ],
+    "para": [
+     700,
+     1060,
+     1.4
+    ]
+   }
+  },
+  {
+   "fala": "A rua inteira acendeu: Rosa, Beto, até o gerente!",
+   "quem": "teo",
+   "destaque": [
+    "rua",
+    "gerente"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "comemora",
+     "lugar": [
+      60,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": [
+      320,
+      0.5
+     ]
+    },
+    {
+     "quem": "gerente",
+     "pose": "comemora",
+     "lugar": [
+      700,
+      0.5
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "lugar": [
+      200,
+      1.0
+     ],
+     "svg": "<ellipse cx=\"-90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "lugar": [
+      560,
+      1.0
+     ],
+     "svg": "<ellipse cx=\"-90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "lugar": [
+      900,
+      1.0
+     ],
+     "svg": "<ellipse cx=\"-90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/><ellipse cx=\"90\" cy=\"0\" rx=\"38\" ry=\"20\" fill=\"#ffd23f\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+     "mudo": true
+    }
+   ],
+   "camera": "afasta"
+  },
+  {
+   "fala": "A lista mais honesta é a do que falta em casa.",
+   "quem": "cida",
+   "destaque": [
+    "honesta",
+    "falta"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "E você olhou a despensa antes de sair? Aqui, a lista faz a trilha.",
+   "quem": "teo",
+   "destaque": [
+    "despensa",
+    "trilha"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "despensa"
+    }
+   ],
+   "camera": "rosto"
+  }
+ ]
+}

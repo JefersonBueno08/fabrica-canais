@@ -1,0 +1,250 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "numero",
+ "inspirado": "DncAEACW168",
+ "titulo": "Zero real de extra na conta de luz de janeiro",
+ "musica": "animada",
+ "textos": {
+  "shorts_titulo": "Zero real de extra na conta de luz de janeiro: e o forno da padaria? ⚡",
+  "descricao": "Em janeiro a bandeira tarifária será verde, sem custo extra na conta de luz (Fonte: Agência Brasil, 23/12/2026). Mesmo assim, o forno ligado à toa pesa: desligar uma hora antes economiza R$ 45 por mês na padaria do desenho.\nValores ilustrativos, não é recomendação de investimento.\n#dinheiro #educacaofinanceira #contadeluz #desenhoanimado #economia",
+  "tags": [
+   "conta de luz",
+   "bandeira verde",
+   "educação financeira",
+   "economia",
+   "padaria",
+   "desenho animado",
+   "dinheiro"
+  ],
+  "tiktok": "Zero real de extra na luz de janeiro ⚡ Mas o forno ligado à toa pesa! Valores ilustrativos. #dinheiro #educacaofinanceira #contadeluz"
+ },
+ "cenas": [
+  {
+   "fala": "Zero real de extra na conta de luz de janeiro!",
+   "quem": "teo",
+   "destaque": [
+    "Zero",
+    "extra"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 0 EXTRA",
+    "cor": "verde",
+    "quando": "Zero"
+   },
+   "tranco": {
+    "quando": "extra"
+   }
+  },
+  {
+   "fala": "A conta de luz tem uma bandeira: verde, amarela ou vermelha.",
+   "quem": "cida",
+   "destaque": [
+    "bandeira",
+    "verde"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto_direita",
+     "texto": "VERDE",
+     "quando": "verde"
+    }
+   ]
+  },
+  {
+   "fala": "Verde é sem cobrança extra. Vermelha cobra a mais.",
+   "quem": "cida",
+   "destaque": [
+    "Verde",
+    "Vermelha"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "carimbo": {
+    "texto": "BANDEIRA VERDE",
+    "cor": "verde",
+    "quando": "Verde"
+   }
+  },
+  {
+   "fala": "Então a luz da padaria não sobe em janeiro?",
+   "quem": "teo",
+   "destaque": [
+    "luz",
+    "janeiro"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ]
+  },
+  {
+   "fala": "O extra da bandeira não vem. Mas a conta ainda cresce com o que você usa.",
+   "quem": "cida",
+   "destaque": [
+    "extra",
+    "usa"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "O forno elétrico fica ligado o dia inteiro, vó!",
+   "quem": "teo",
+   "destaque": [
+    "forno",
+    "inteiro"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "alto_direita",
+     "quando": "forno"
+    }
+   ]
+  },
+  {
+   "fala": "Forno ligado custa dez reais por dia: trezentos em trinta dias.",
+   "quem": "cida",
+   "destaque": [
+    "dez",
+    "trezentos"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Forno por dia",
+      "10"
+     ],
+     [
+      "Vezes 30 dias",
+      "x 30"
+     ]
+    ],
+    "total": "R$ 300 POR MÊS"
+   }
+  },
+  {
+   "fala": "Se desligar uma hora antes, o calor guardado termina de assar.",
+   "quem": "cida",
+   "destaque": [
+    "desligar",
+    "calor"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Uma hora a menos economiza um real e meio por dia.",
+   "quem": "cida",
+   "destaque": [
+    "hora",
+    "meio"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Economia por dia",
+      "1,50"
+     ],
+     [
+      "Vezes 30 dias",
+      "x 30"
+     ]
+    ],
+    "total": "ECONOMIA R$ 45"
+   }
+  },
+  {
+   "fala": "Quarenta e cinco reais por mês, só desligando antes!",
+   "quem": "teo",
+   "destaque": [
+    "Quarenta",
+    "desligando"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "Zero extra, quarenta e cinco de economia. E aí, o que fica ligado à toa?",
+   "quem": "cida",
+   "destaque": [
+    "Zero",
+    "ligado"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "ligado"
+    }
+   ]
+  }
+ ]
+}

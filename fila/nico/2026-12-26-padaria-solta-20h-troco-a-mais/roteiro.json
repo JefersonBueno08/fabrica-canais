@@ -1,0 +1,264 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "grito",
+ "titulo": "Dez reais a mais de troco comem o lucro de dez pães",
+ "musica": "animada",
+ "textos": {
+  "shorts_titulo": "Dez reais de troco a mais comem o lucro de dez pães 🥖",
+  "descricao": "A Dona Rosa voltou pra devolver dez reais de troco. A Cida fez a conta: troco errado come o lucro. Conta o troco em voz alta!\nValores ilustrativos, não é recomendação de investimento.\n#dinheiro #educacaofinanceira #troco #desenhoanimado #pequenonegocio",
+  "tags": [
+   "troco",
+   "educação financeira",
+   "pequeno negócio",
+   "padaria",
+   "lucro",
+   "desenho animado",
+   "dinheiro"
+  ],
+  "tiktok": "Dez reais de troco errado comem o lucro de dez pães 🥖 Valores ilustrativos. #dinheiro #educacaofinanceira #troco"
+ },
+ "cenas": [
+  {
+   "fala": "Moço! Você me deu dez reais a mais de troco!",
+   "quem": "freguesa",
+   "destaque": [
+    "dez",
+    "troco"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "normal",
+     "lugar": "esquerda"
+    }
+   ],
+   "balcao": true,
+   "grande": {
+    "texto": "+ R$ 10",
+    "cor": "vermelho",
+    "quando": "dez"
+   },
+   "tranco": {
+    "quando": "dez"
+   }
+  },
+  {
+   "fala": "Dez a mais?! Obrigado por voltar, Dona Rosa!",
+   "quem": "teo",
+   "destaque": [
+    "Dez",
+    "voltar"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ]
+  },
+  {
+   "fala": "Cada pão custa dois reais e vende por três: lucro de um real.",
+   "quem": "cida",
+   "destaque": [
+    "custa",
+    "lucro"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Venda do pão",
+      "+ 3"
+     ],
+     [
+      "Custo do pão",
+      "- 2"
+     ]
+    ],
+    "total": "LUCRO R$ 1"
+   }
+  },
+  {
+   "fala": "Então dez reais de troco errado comem o lucro de dez pães!",
+   "quem": "cida",
+   "destaque": [
+    "dez",
+    "pães"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "bravo"
+    }
+   ],
+   "carimbo": {
+    "texto": "10 PÃES",
+    "cor": "vermelho",
+    "quando": "pães"
+   }
+  },
+  {
+   "fala": "Dez pães?! Eu vendo isso numa manhã inteira de sábado!",
+   "quem": "teo",
+   "destaque": [
+    "pães",
+    "manhã"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ]
+  },
+  {
+   "fala": "A Cida abriu o caderno: o caixa fechou dez reais a menos três vezes.",
+   "quem": "cida",
+   "destaque": [
+    "caderno",
+    "três"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": "alto_direita",
+     "texto": "CAIXA -10",
+     "quando": "caderno"
+    }
+   ]
+  },
+  {
+   "fala": "Três vezes dez são trinta reais. Trinta pães de lucro no ralo!",
+   "quem": "teo",
+   "destaque": [
+    "trinta",
+    "ralo"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Troco errado",
+      "10"
+     ],
+     [
+      "Vezes 3",
+      "x 3"
+     ]
+    ],
+    "total": "R$ 30 PERDIDOS"
+   }
+  },
+  {
+   "fala": "Conte o troco em voz alta, na frente do cliente, nota por nota.",
+   "quem": "cida",
+   "destaque": [
+    "troco",
+    "nota"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Dez, vinte, trinta... e o Téo nunca mais perdeu um real.",
+   "quem": "teo",
+   "destaque": [
+    "Dez",
+    "perdeu"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "O caixa fechou certinho, e a Dona Rosa ganhou um pão de cortesia.",
+   "quem": "teo",
+   "destaque": [
+    "caixa",
+    "cortesia"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto",
+     "quando": "cortesia"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "Dona Rosa, e você já recebeu troco a mais? Me conta aí!",
+   "quem": "teo",
+   "destaque": [
+    "troco",
+    "conta"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "troco"
+    }
+   ]
+  }
+ ]
+}

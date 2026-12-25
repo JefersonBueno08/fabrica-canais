@@ -1,0 +1,652 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "grito",
+ "inspirado": "RQveGM4rre0",
+ "titulo": "Nessa cidade, todo pedido de estrela vai pra casa errada",
+ "musica": "calma",
+ "placar": [
+  [
+   "PEDIDO",
+   "?",
+   "azul"
+  ],
+  [
+   "CHEGA",
+   "?",
+   "roxo"
+  ],
+  [
+   "MOTIVO",
+   "?",
+   "verde"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Nessa cidade, todo pedido de estrela vai pra casa errada ⭐",
+  "descricao": "Nessa cidade, pedido de estrela cadente chega na casa do vizinho. Só a Dona Lurdes nunca errou o endereço. Por quê?\nPra quem você faria seu próximo pedido? Comenta aí!\n#nessacidade #lendasbrasileiras #folclorebrasileiro #desenhoanimado #historiaanimada",
+  "tags": [
+   "nessa cidade",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "estrela cadente",
+   "saci",
+   "dona lurdes",
+   "desenho animado",
+   "história animada"
+  ],
+  "tiktok": "Nessa cidade, todo pedido de estrela vai pra casa errada ⭐ Só a Dona Lurdes acerta. #nessacidade #folclorebrasileiro #desenhoanimado"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, todo pedido de estrela vai pra casa errada!",
+   "quem": "saci",
+   "destaque": [
+    "pedido",
+    "errada"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "estrela"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "tudo",
+    "quando": "casa"
+   },
+   "tranco": {
+    "quando": "errada"
+   },
+   "placar": {
+    "PEDIDO": {
+     "texto": "PRA SI",
+     "cor": "azul",
+     "quando": "pedido"
+    }
+   }
+  },
+  {
+   "fala": "Eu pedi uma bicicleta nova. Chegou uma melancia.",
+   "quem": "saci",
+   "destaque": [
+    "bicicleta",
+    "melancia"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "presente",
+     "lugar": "alto_direita",
+     "texto": "MELANCIA",
+     "quando": "melancia"
+    }
+   ]
+  },
+  {
+   "fala": "A Iara pediu um microfone. O galo ganhou e canta às três da manhã.",
+   "quem": "saci",
+   "destaque": [
+    "microfone",
+    "galo"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "centro",
+     "texto": "CÓ-CÓ-RI-CÓ",
+     "quando": "galo"
+    }
+   ]
+  },
+  {
+   "fala": "A Dona Rosa pediu um marido cozinheiro. Chegou um fogão, e ela casou.",
+   "quem": "saci",
+   "destaque": [
+    "marido",
+    "fogão"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto_direita",
+     "quando": "casou"
+    }
+   ]
+  },
+  {
+   "fala": "E o pedido errado nunca volta pra loja.",
+   "quem": "saci",
+   "destaque": [
+    "errado",
+    "nunca"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "centro",
+     "quando": "nunca"
+    }
+   ],
+   "placar": {
+    "CHEGA": {
+     "texto": "NO VIZINHO",
+     "cor": "roxo",
+     "quando": "errado"
+    }
+   }
+  },
+  {
+   "fala": "O preço é ir buscar o presente na casa do vizinho, com cara de pau.",
+   "quem": "saci",
+   "destaque": [
+    "preço",
+    "vizinho"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1060,
+     1.5
+    ],
+    "para": [
+     540,
+     1010,
+     0.9
+    ],
+    "quando": "vizinho"
+   }
+  },
+  {
+   "fala": "O Lobisomem foi buscar o sono dele. O gerente não quis devolver.",
+   "quem": "saci",
+   "destaque": [
+    "sono",
+    "gerente"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "gerente",
+     "pose": "bravo",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "É meu agora! Eu nunca dormi tão bem!",
+   "quem": "gerente",
+   "destaque": [
+    "meu",
+    "dormi"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Só a Dona Lurdes nunca perdeu um pedido.",
+   "quem": "saci",
+   "destaque": [
+    "Lurdes",
+    "nunca"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima",
+   "carimbo": {
+    "texto": "SEMPRE CHEGA",
+    "cor": "verde",
+    "quando": "nunca"
+   }
+  },
+  {
+   "fala": "A Iara escreveu o endereço no pedido. A estrela leu errado.",
+   "quem": "saci",
+   "destaque": [
+    "endereço",
+    "errado"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": "alto_direita",
+     "quando": "endereço"
+    }
+   ]
+  },
+  {
+   "fala": "O Lobisomem pendurou uma placa: É AQUI! A placa foi pro vizinho.",
+   "quem": "saci",
+   "destaque": [
+    "placa",
+    "vizinho"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto_direita",
+     "texto": "É AQUI!",
+     "quando": "placa"
+    }
+   ]
+  },
+  {
+   "fala": "Então a gente se escondeu atrás do poço pra espiar a Dona Lurdes.",
+   "quem": "saci",
+   "destaque": [
+    "escondeu",
+    "poço"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Duas da manhã. Ela abriu a janela e olhou o céu.",
+   "quem": "saci",
+   "destaque": [
+    "Duas",
+    "janela"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "normal"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto_direita",
+     "quando": "céu"
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "Uma estrela riscou o céu. E ela fechou os olhos.",
+   "quem": "saci",
+   "destaque": [
+    "estrela",
+    "olhos"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "riscou"
+    }
+   ]
+  },
+  {
+   "fala": "Pra Iara, coragem. Pro Lobisomem, um emprego. Pro Saci, juízo.",
+   "quem": "lurdes",
+   "destaque": [
+    "coragem",
+    "juízo"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "pausa": 0.5,
+   "camera": "rosto",
+   "placar": {
+    "MOTIVO": {
+     "texto": "PRO OUTRO",
+     "cor": "verde",
+     "quando": "coragem"
+    }
+   }
+  },
+  {
+   "fala": "Pro Saci, juízo?! Eu esperava uma bicicleta!",
+   "quem": "saci",
+   "destaque": [
+    "juízo",
+    "bicicleta"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto"
+    }
+   ],
+   "tranco": {
+    "quando": "juízo"
+   }
+  },
+  {
+   "fala": "Ela nunca pediu nada pra ela. Só pros outros.",
+   "quem": "saci",
+   "destaque": [
+    "nunca",
+    "outros"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima",
+   "grande": {
+    "texto": "SÓ PROS OUTROS",
+    "cor": "amarelo",
+    "quando": "outros"
+   }
+  },
+  {
+   "fala": "Pedido pra si erra o endereço. Pedido pro outro acerta!",
+   "quem": "iara",
+   "destaque": [
+    "erra",
+    "acerta"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "explica",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "A gente olhou pro céu. E ninguém pediu nada pra si.",
+   "quem": "saci",
+   "destaque": [
+    "céu",
+    "ninguém"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_esquerda",
+     "quando": "ninguém"
+    },
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "céu"
+    }
+   ]
+  },
+  {
+   "fala": "Uma estrela, pra Dona Lurdes: um dia inteiro de descanso.",
+   "quem": "saci",
+   "destaque": [
+    "estrela",
+    "descanso"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto",
+     "quando": "Uma"
+    }
+   ]
+  },
+  {
+   "fala": "A rua inteira pediu junto, pra Dona Lurdes. O céu virou chuva de estrela!",
+   "quem": "saci",
+   "destaque": [
+    "rua",
+    "chuva"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_esquerda",
+     "quando": "chuva"
+    },
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "estrela"
+    },
+    {
+     "tipo": "estrela",
+     "lugar": "alto",
+     "quando": "céu"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1060,
+     1.4
+    ],
+    "para": [
+     540,
+     990,
+     0.75
+    ],
+    "quando": "chuva"
+   },
+   "tranco": {
+    "quando": "chuva"
+   }
+  },
+  {
+   "fala": "Todas caíram no telhado da pensão. Nenhuma errou!",
+   "quem": "saci",
+   "destaque": [
+    "telhado",
+    "errou"
+   ],
+   "fundo": "pensao",
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "telhado"
+    }
+   ]
+  },
+  {
+   "fala": "De manhã, a pensão tinha bolo, flor e uma poltrona nova.",
+   "quem": "saci",
+   "destaque": [
+    "bolo",
+    "poltrona"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "presente",
+     "lugar": "alto_direita",
+     "quando": "bolo"
+    }
+   ]
+  },
+  {
+   "fala": "A Dona Lurdes dormiu até meio-dia. A rua inteira fez o café.",
+   "quem": "saci",
+   "destaque": [
+    "dormiu",
+    "café"
+   ],
+   "fundo": "sala_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto_direita",
+     "quando": "café"
+    }
+   ]
+  },
+  {
+   "fala": "Pedido pro outro sempre chega no endereço certo.",
+   "quem": "iara",
+   "destaque": [
+    "outro",
+    "certo"
+   ],
+   "fundo": "pensao",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "E o seu próximo pedido de estrela vai parar na casa de quem?",
+   "quem": "saci",
+   "destaque": [
+    "pedido",
+    "casa"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "quem"
+    }
+   ],
+   "camera": "rosto"
+  }
+ ]
+}

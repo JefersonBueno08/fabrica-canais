@@ -1,0 +1,619 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, todo assobio de noite ganha uma resposta (Parte 1)",
+ "musica": "calma",
+ "placar": [
+  [
+   "ASSOBIO",
+   "?",
+   "azul"
+  ],
+  [
+   "RESPOSTA",
+   "?",
+   "roxo"
+  ],
+  [
+   "SACI",
+   "?",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Nessa cidade, todo assobio de noite ganha uma resposta 🌙 (Parte 1)",
+  "descricao": "Nessa cidade, todo assobio de noite ganha uma resposta. Só o Saci assobia há cem anos sem ouvir nada. Até que o poço respondeu.\nParte dois às seis da tarde. Quem respondeu? Comenta aí!\n#nessacidade #lendasbrasileiras #folclorebrasileiro #desenhoanimado #historiaanimada",
+  "tags": [
+   "nessa cidade",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "assobio",
+   "saci",
+   "lobisomem",
+   "desenho animado",
+   "história animada"
+  ],
+  "tiktok": "Nessa cidade, todo assobio de noite ganha uma resposta 🌙 (Parte 1) Parte 2 às 18h! #nessacidade #folclorebrasileiro #desenhoanimado"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, todo assobio de noite ganha uma resposta.",
+   "quem": "lobisomem",
+   "destaque": [
+    "assobio",
+    "resposta"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "texto": "FIU",
+     "quando": "assobio"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "tudo",
+    "quando": "noite"
+   },
+   "tranco": {
+    "quando": "resposta"
+   },
+   "placar": {
+    "ASSOBIO": {
+     "texto": "RESPONDE",
+     "cor": "azul",
+     "quando": "resposta"
+    }
+   }
+  },
+  {
+   "fala": "Eu assobiei pra chamar um táxi. A resposta veio da esquina.",
+   "quem": "lobisomem",
+   "destaque": [
+    "táxi",
+    "esquina"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "texto": "FIU",
+     "quando": "resposta"
+    }
+   ]
+  },
+  {
+   "fala": "Igualzinha, só que mais rouca. Quase me matou de susto!",
+   "quem": "lobisomem",
+   "destaque": [
+    "rouca",
+    "susto"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto"
+    }
+   ],
+   "tranco": {
+    "quando": "susto"
+   }
+  },
+  {
+   "fala": "A Iara assobiou. O rio assobiou de volta, mas desafinado.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Iara",
+    "desafinado"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_esquerda",
+     "texto": "FIU",
+     "quando": "rio"
+    }
+   ]
+  },
+  {
+   "fala": "A Dona Lurdes assobiou pro gato. Quem respondeu foi a chaleira.",
+   "quem": "lobisomem",
+   "destaque": [
+    "gato",
+    "chaleira"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "normal"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "alto_direita",
+     "texto": "FIIIU",
+     "quando": "chaleira"
+    }
+   ]
+  },
+  {
+   "fala": "O preço: a cada assobio, a resposta chega mais perto.",
+   "quem": "lobisomem",
+   "destaque": [
+    "preço",
+    "perto"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "centro",
+     "quando": "perto"
+    }
+   ],
+   "pausa": 0.4,
+   "placar": {
+    "RESPOSTA": {
+     "texto": "MAIS PERTO",
+     "cor": "roxo",
+     "quando": "perto"
+    }
+   }
+  },
+  {
+   "fala": "O gerente do rádio assobiou três vezes.",
+   "quem": "lobisomem",
+   "destaque": [
+    "gerente",
+    "três"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "A terceira resposta bateu na janela dele!",
+   "quem": "lobisomem",
+   "destaque": [
+    "terceira",
+    "janela"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "lugar": "alto_direita",
+     "texto": "TOC",
+     "quando": "bateu"
+    }
+   ],
+   "tranco": {
+    "quando": "bateu"
+   }
+  },
+  {
+   "fala": "Era só o meu eco com pressa! Eu juro!",
+   "quem": "gerente",
+   "destaque": [
+    "eco",
+    "juro"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Só o Saci assobia a noite inteira, e nunca ninguém respondeu.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Saci",
+    "nunca"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "normal"
+    }
+   ],
+   "camera": "aproxima",
+   "carimbo": {
+    "texto": "SEM RESPOSTA",
+    "cor": "vermelho",
+    "quando": "nunca"
+   }
+  },
+  {
+   "fala": "Faz cem anos que ele assobia, e só ouve silêncio.",
+   "quem": "lobisomem",
+   "destaque": [
+    "cem",
+    "silêncio"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "triste"
+    }
+   ],
+   "grande": {
+    "texto": "100 ANOS",
+    "cor": "amarelo",
+    "quando": "cem"
+   }
+  },
+  {
+   "fala": "Eu falei: assobia mais grosso! Ele tentou. Nada.",
+   "quem": "lobisomem",
+   "destaque": [
+    "grosso",
+    "Nada"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "explica",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "A Iara falou: assobia mais fino! Ele tentou. Nada.",
+   "quem": "lobisomem",
+   "destaque": [
+    "fino",
+    "Nada"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "explica",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "saci",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Ele tentou com a boca cheia de pão. Só saiu migalha.",
+   "quem": "lobisomem",
+   "destaque": [
+    "pão",
+    "migalha"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto_direita",
+     "quando": "pão"
+    }
+   ]
+  },
+  {
+   "fala": "Será que o meu assobio é errado?",
+   "quem": "saci",
+   "destaque": [
+    "assobio",
+    "errado"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "triste"
+    }
+   ]
+  },
+  {
+   "fala": "Toda noite, ele assobia olhando pro poço da pensão.",
+   "quem": "lobisomem",
+   "destaque": [
+    "noite",
+    "poço"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Sempre a mesma nota. Triste, baixinha.",
+   "quem": "lobisomem",
+   "destaque": [
+    "nota",
+    "baixinha"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "centro",
+     "texto": "FIU...",
+     "quando": "nota"
+    }
+   ]
+  },
+  {
+   "fala": "Ontem eu fiquei escondido atrás do poço pra ouvir.",
+   "quem": "lobisomem",
+   "destaque": [
+    "escondido",
+    "poço"
+   ],
+   "fundo": "porta",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "O Saci chegou à meia-noite, sozinho, de gorro na mão.",
+   "quem": "lobisomem",
+   "destaque": [
+    "meia-noite",
+    "gorro"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Ele olhou o poço e assobiou a nota de sempre.",
+   "quem": "lobisomem",
+   "destaque": [
+    "poço",
+    "sempre"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "normal",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Um. Dois. Três assobios. Silêncio.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Dois",
+    "Silêncio"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "centro",
+     "texto": "FIU",
+     "quando": "Dois"
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "O Saci suspirou e virou as costas pra ir embora.",
+   "quem": "lobisomem",
+   "destaque": [
+    "suspirou",
+    "costas"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.55
+     ],
+     "anda": -60
+    }
+   ]
+  },
+  {
+   "fala": "Foi aí que, do fundo do poço, veio um assobio.",
+   "quem": "lobisomem",
+   "destaque": [
+    "fundo",
+    "assobio"
+   ],
+   "fundo": "cidade_noite",
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "centro",
+     "texto": "FIIIU",
+     "quando": "assobio"
+    }
+   ],
+   "pausa": 0.6,
+   "camera": {
+    "de": [
+     540,
+     900,
+     1.0
+    ],
+    "para": [
+     540,
+     900,
+     1.7
+    ],
+    "quando": "assobio"
+   },
+   "tranco": {
+    "quando": "assobio"
+   }
+  },
+  {
+   "fala": "A mesma nota que ele assobia há cem anos. Só que ao contrário.",
+   "quem": "lobisomem",
+   "destaque": [
+    "mesma",
+    "contrário"
+   ],
+   "fundo": "noite",
+   "grande": {
+    "texto": "AO CONTRÁRIO",
+    "cor": "roxo",
+    "quando": "contrário"
+   }
+  },
+  {
+   "fala": "O Saci congelou. O gorro caiu no chão.",
+   "quem": "lobisomem",
+   "destaque": [
+    "congelou",
+    "gorro"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "tranco": {
+    "quando": "congelou"
+   }
+  },
+  {
+   "fala": "Quem respondeu ao Saci, depois de cem anos, do fundo do poço?",
+   "quem": "lobisomem",
+   "destaque": [
+    "respondeu",
+    "poço"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "centro",
+     "quando": "respondeu"
+    }
+   ],
+   "placar": {
+    "RESPOSTA": {
+     "texto": "?",
+     "cor": "roxo",
+     "quando": "respondeu"
+    }
+   }
+  },
+  {
+   "fala": "Parte dois, às seis da tarde.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Parte",
+    "tarde"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto_direita",
+     "quando": "dois"
+    }
+   ]
+  }
+ ]
+}
