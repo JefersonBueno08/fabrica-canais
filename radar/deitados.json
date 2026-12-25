@@ -1,10 +1,8 @@
 {
- "quando": "2026-12-24T21:16:20.086Z",
+ "quando": "2026-12-25T00:39:03.603Z",
  "canais": {
   "lendas": {
-   "avisos": [
-    "capa: HTTP 400 The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries."
-   ],
+   "avisos": [],
    "origem": {
     "RELATED_VIDEO": 258,
     "SUBSCRIBER": 61,
@@ -250,20 +248,20 @@
      "assistiu_segundos": 181
     },
     {
+     "id": "Mpvylr3K3T4",
+     "titulo": "Meu tio incendiou o pasto na noite em que o Boitatá acordou 🔥🐍",
+     "dia": "2026-12-11",
+     "views": 32,
+     "assistiu_pct": 16,
+     "assistiu_segundos": 107
+    },
+    {
      "id": "BkBnDhBbTLI",
      "titulo": "Você tem UMA VELA e até o amanhecer pra achar 40 bois perdidos",
      "dia": "2026-12-10",
      "views": 32,
      "assistiu_pct": 18,
      "assistiu_segundos": 117
-    },
-    {
-     "id": "Mpvylr3K3T4",
-     "titulo": "Meu tio incendiou o pasto na noite em que o Boitatá acordou 🔥🐍",
-     "dia": "2026-12-11",
-     "views": 31,
-     "assistiu_pct": 16,
-     "assistiu_segundos": 107
     },
     {
      "id": "muznDGJKhX4",
@@ -330,9 +328,7 @@
    ]
   },
   "nico": {
-   "avisos": [
-    "capa: HTTP 400 The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries."
-   ],
+   "avisos": [],
    "origem": {
     "RELATED_VIDEO": 72,
     "SUBSCRIBER": 41,
@@ -560,9 +556,7 @@
    ]
   },
   "juca": {
-   "avisos": [
-    "capa: HTTP 400 The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries."
-   ],
+   "avisos": [],
    "origem": {
     "RELATED_VIDEO": 137,
     "SUBSCRIBER": 37,
@@ -665,7 +659,7 @@
      "id": "Cxj5qW4la3U",
      "titulo": "E se você não pudesse soltar um balão de 3 metros por 8 anos?",
      "dia": "2026-12-23",
-     "views": 33,
+     "views": 42,
      "curva": []
     },
     {
