@@ -1,0 +1,24 @@
+{
+ "quando": "2026-12-25T07:32:41.962Z",
+ "publicado": {
+  "youtube_longo": {
+   "id": "-mdBYEGZfNo",
+   "link": "https://youtu.be/-mdBYEGZfNo",
+   "status": "uploaded",
+   "privacidade": "private",
+   "agendado": "2026-12-30T21:00:00Z",
+   "quando": "2026-12-25T07:32:51.195Z"
+  }
+ },
+ "saidas": [
+  "youtube_longo: ok https://youtu.be/-mdBYEGZfNo (private)",
+  "youtube_corte1: ERRO início do envio YouTube: HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}",
+  "youtube_corte2: ERRO início do envio YouTube: HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}",
+  "youtube_corte3: ERRO início do envio YouTube: HTTP 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}"
+ ],
+ "erros": [
+  "--corte=1",
+  "--corte=2",
+  "--corte=3"
+ ]
+}
