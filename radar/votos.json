@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-25T04:59:47.851Z",
+ "quando": "2026-12-25T06:55:48.620Z",
  "lendas": {
   "episodio": 8,
   "A": 1,
@@ -98,7 +98,7 @@
     "primeira_fala": "Na minha cidade, toda simpatia funciona, mas só pro vizinho.",
     "assistiu_pct": 40,
     "quando": "2026-12-21",
-    "views_youtube": 1335,
+    "views_youtube": 1338,
     "curtidas_youtube": 32,
     "curtidas_instagram": 122,
     "comentarios_instagram": 0
@@ -110,7 +110,7 @@
     "primeira_fala": "Nessa cidade, toda mãe canta a mesma cantiga antes de dormir.",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 1227,
+    "views_youtube": 1230,
     "curtidas_youtube": 27,
     "curtidas_instagram": 109,
     "comentarios_instagram": 0
@@ -122,7 +122,7 @@
     "primeira_fala": "Lá de cima, alguém cantava a minha cantiga. Igualzinha. Só que mais grossa.",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 440,
+    "views_youtube": 443,
     "curtidas_youtube": 3,
     "curtidas_instagram": 110,
     "comentarios_instagram": 0
@@ -251,7 +251,7 @@
     "primeira_fala": "Cinco minutos pra foto de Natal, e ninguém está pronto!",
     "assistiu_pct": 57,
     "quando": "2026-12-18",
-    "views_youtube": 1473,
+    "views_youtube": 1475,
     "curtidas_youtube": 30
    },
    {
@@ -317,7 +317,7 @@
     "primeira_fala": "Nessa cidade, toda pegada aponta pra onde você queria ir.",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 275,
+    "views_youtube": 277,
     "curtidas_youtube": 1,
     "curtidas_instagram": 18,
     "comentarios_instagram": 0
@@ -376,9 +376,21 @@
     "primeira_fala": "Nessa cidade, na noite de Natal, os bichos falam.",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 267,
+    "views_youtube": 266,
     "curtidas_youtube": 3,
-    "curtidas_instagram": 13,
+    "curtidas_instagram": 14,
+    "comentarios_instagram": 0
+   },
+   {
+    "titulo": "Nessa cidade, a música do rio só toca pra quem está sozinho",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Nessa cidade, a música do rio só toca pra quem está sozinho.",
+    "assistiu_pct": null,
+    "quando": "2026-12-24",
+    "views_youtube": 16,
+    "curtidas_youtube": 1,
+    "curtidas_instagram": 20,
     "comentarios_instagram": 0
    },
    {
@@ -394,25 +406,13 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "Nessa cidade, a música do rio só toca pra quem está sozinho",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Nessa cidade, a música do rio só toca pra quem está sozinho.",
-    "assistiu_pct": null,
-    "quando": "2026-12-24",
-    "views_youtube": 16,
-    "curtidas_youtube": 1,
-    "curtidas_instagram": 19,
-    "comentarios_instagram": 0
-   },
-   {
     "titulo": "Nessa cidade, na noite de Natal, os bichos falam (Parte 2)",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Na despensa, uma voz pediu segredo. Não era bicho.",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 210,
+    "views_youtube": 211,
     "curtidas_youtube": 2,
     "curtidas_instagram": 8,
     "comentarios_instagram": 0
@@ -452,7 +452,7 @@
     "gancho": "numero",
     "videos": 2,
     "media_assistiu_pct": 51,
-    "media_views": 1241
+    "media_views": 1242
    },
    {
     "gancho": "pergunta",
@@ -613,8 +613,8 @@
     "primeira_fala": "Na minha cidade, se o dinheiro acaba, chove na sua cabeça.",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 1445,
-    "curtidas_youtube": 26,
+    "views_youtube": 1438,
+    "curtidas_youtube": 25,
     "curtidas_instagram": 115,
     "comentarios_instagram": 0
    },
@@ -794,7 +794,7 @@
     "primeira_fala": "Por que o panetone custa mais hoje do que ontem?",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 1497,
+    "views_youtube": 1505,
     "curtidas_youtube": 31
    },
    {
@@ -867,7 +867,7 @@
     "primeira_fala": "Vinte reais só pra ficar parado na feira?!",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 97,
+    "views_youtube": 103,
     "curtidas_youtube": 4,
     "curtidas_instagram": 17,
     "comentarios_instagram": 1
@@ -883,16 +883,14 @@
     "curtidas_youtube": 14
    },
    {
-    "titulo": "Três pães pelo preço de dois e o lucro sumiu",
-    "tipo": "novela",
+    "titulo": "Ela pagou só cem reais da fatura de quinhentos",
+    "tipo": "solta",
     "gancho": "numero",
-    "primeira_fala": "Três pães pelo preço de dois, e o lucro sumiu!",
+    "primeira_fala": "Quinhentos reais de fatura. Ela pagou só cem!",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 399,
-    "curtidas_youtube": 8,
-    "curtidas_instagram": 2,
-    "comentarios_instagram": 0
+    "views_youtube": 547,
+    "curtidas_youtube": 25
    },
    {
     "titulo": "Mil seiscentos e vinte e um reais e o fone de oitocentos",
@@ -906,14 +904,16 @@
     "curtidas_youtube": 11
    },
    {
-    "titulo": "Ela pagou só cem reais da fatura de quinhentos",
-    "tipo": "solta",
+    "titulo": "Três pães pelo preço de dois e o lucro sumiu",
+    "tipo": "novela",
     "gancho": "numero",
-    "primeira_fala": "Quinhentos reais de fatura. Ela pagou só cem!",
+    "primeira_fala": "Três pães pelo preço de dois, e o lucro sumiu!",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 426,
-    "curtidas_youtube": 23
+    "views_youtube": 390,
+    "curtidas_youtube": 8,
+    "curtidas_instagram": 2,
+    "comentarios_instagram": 0
    },
    {
     "titulo": "Dez parcelas pequenas somaram uma conta grande",
@@ -1132,8 +1132,8 @@
     "primeira_fala": "O Léo saiu do brechó com a camiseta piando!",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 587,
-    "curtidas_youtube": 10,
+    "views_youtube": 740,
+    "curtidas_youtube": 11,
     "curtidas_instagram": 11,
     "comentarios_instagram": 0
    },
@@ -1278,16 +1278,16 @@
      "ik": 0
     },
     "8": {
-     "yc": 10,
+     "yc": 11,
      "yk": 1,
-     "curtidas": 21,
+     "curtidas": 22,
      "comentarios": 1,
      "ic": 11,
      "ik": 0
     }
    },
    "seguidores_novos": 129,
-   "total": 785.5
+   "total": 786.5
   }
  }
 }

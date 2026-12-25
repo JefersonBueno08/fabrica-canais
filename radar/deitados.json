@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-25T04:59:58.211Z",
+ "quando": "2026-12-25T06:55:58.592Z",
  "canais": {
   "lendas": {
    "avisos": [],
@@ -330,9 +330,9 @@
   "nico": {
    "avisos": [],
    "origem": {
-    "RELATED_VIDEO": 72,
+    "RELATED_VIDEO": 77,
     "SUBSCRIBER": 41,
-    "YT_CHANNEL": 6,
+    "YT_CHANNEL": 7,
     "YT_SEARCH": 6,
     "NOTIFICATION": 3,
     "NO_LINK_OTHER": 2
@@ -506,6 +506,14 @@
      "views": 6,
      "assistiu_pct": 41,
      "assistiu_segundos": 359
+    },
+    {
+     "id": "pFJc8-xUmck",
+     "titulo": "E se você pagasse um PEDÁGIO a cada eu quero?",
+     "dia": "2026-12-04",
+     "views": 6,
+     "assistiu_pct": 24,
+     "assistiu_segundos": 218
     },
     {
      "id": "EY1b_KLM7kQ",
