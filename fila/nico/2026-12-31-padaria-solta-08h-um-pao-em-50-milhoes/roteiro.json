@@ -1,0 +1,341 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "numero",
+ "titulo": "A chance de ganhar 1 BILHÃO hoje, explicada com pão",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "A chance de ganhar 1 BILHÃO hoje, explicada com pão 🥖",
+  "descricao": "Escolher 6 números entre 60 dá 50.063.860 combinações. A Dona Cida botou tudo em fila de pão.\nSe jogar, só com o dinheiro do sorvete, e só maiores de 18.\nO que você fazia com 1 bilhão?\nValores ilustrativos, não é recomendação de investimento.\n#anonovo #matematica #dinheiro #educacaofinanceira #desenhoanimado",
+  "tags": [
+   "chance da loteria",
+   "probabilidade",
+   "virada",
+   "ano novo",
+   "dinheiro",
+   "educação financeira",
+   "desenho animado",
+   "economizar",
+   "animação",
+   "finanças"
+  ],
+  "tiktok": "A chance de ganhar 1 BILHÃO hoje, explicada com pão 🥖 #anonovo #matematica #dinheiro"
+ },
+ "cenas": [
+  {
+   "fala": "Cinquenta milhões de pães. Só um tem o prêmio!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "Cinquenta"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto",
+     "quando": "pães"
+    }
+   ],
+   "grande": {
+    "texto": "50 MILHÕES",
+    "cor": "vermelho",
+    "quando": "Cinquenta"
+   },
+   "tranco": {
+    "quando": "Cinquenta"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "É o sorteio da virada, Téo! Um bilhão!",
+   "quem": "cliente",
+   "fundo": "padaria",
+   "destaque": [
+    "bilhão"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true,
+   "camera": "afasta"
+  },
+  {
+   "fala": "Ou eu ganho, ou eu perco. É meio a meio!",
+   "quem": "cliente",
+   "fundo": "padaria",
+   "destaque": [
+    "meio"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "confiante"
+    }
+   ],
+   "grande": {
+    "texto": "50%?",
+    "cor": "verde",
+    "quando": "meio"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Não é meio a meio, Beto.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "meio"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "São seis números, de sessenta. Dá cinquenta milhões de jogos.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "jogos"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "ideia",
+     "lugar": "alto",
+     "quando": "jogos"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Põe em pão, vó. Uma fila de pão!",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "fila"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "esquerda",
+     "quando": "pão"
+    },
+    {
+     "tipo": "pao",
+     "lugar": "centro",
+     "quando": "fila"
+    },
+    {
+     "tipo": "pao",
+     "lugar": "direita",
+     "quando": "fila"
+    }
+   ],
+   "camera": "afasta"
+  },
+  {
+   "fala": "Dez centímetros cada um. Dá cinco mil quilômetros.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "mil"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "titulo": "FILA DE PÃO",
+    "linhas": [
+     [
+      "Pães",
+      "50 milhões"
+     ],
+     [
+      "Cada um",
+      "10 cm"
+     ]
+    ],
+    "total": "5.000 KM"
+   },
+   "tranco": {
+    "quando": "mil"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Do Rio Grande do Sul até Roraima, e ainda sobra pão!",
+   "quem": "teo",
+   "fundo": "rua",
+   "destaque": [
+    "Roraima"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto",
+     "quando": "pão"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Você anda tudo, de olho fechado, e escolhe um.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "um"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto",
+     "quando": "um"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E se eu fizer dez jogos?",
+   "quem": "cliente",
+   "fundo": "padaria",
+   "destaque": [
+    "dez"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "São dez pães. Na mesma fila.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "fila"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "grande": {
+    "texto": "10 PÃES",
+    "cor": "vermelho",
+    "quando": "dez"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Então não pode jogar?",
+   "quem": "cliente",
+   "fundo": "padaria",
+   "destaque": [
+    "não"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true,
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Só com o dinheiro do sorvete. Nunca com o do aluguel.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "sorvete"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto",
+   "carimbo": {
+    "texto": "NUNCA O ALUGUEL",
+    "cor": "vermelho",
+    "quando": "Nunca"
+   }
+  },
+  {
+   "fala": "E você? O que fazia com um bilhão?",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "um"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 1 BILHÃO",
+    "cor": "verde",
+    "quando": "um"
+   },
+   "camera": "aproxima"
+  }
+ ]
+}

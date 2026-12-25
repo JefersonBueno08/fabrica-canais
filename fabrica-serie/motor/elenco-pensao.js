@@ -1,5 +1,6 @@
 // Elenco e cenarios da "Pensao da Dona Lurdes". Mesma anatomia da padaria (personagens.js), reaproveitavel em qualquer episodio.
 function CORPO(p, c, cabeca, extra = ''){
+  if(p.roupa) c = { ...c, roupa:p.roupa, roupaS:p.roupa, manga:p.roupa };   // "roupa": "#cor" no personagem
   const resp = Math.sin((p.t || 0) * (c.vel || 3) + (c.fase || 0)) * 3, bE = p.bE || { e:[-175, 20], h:[-140, 170] }, bD = p.bD || { e:[175, 20], h:[140, 170] };
   const br = braco([-112, -116], bE.e, bE.h, { pele:c.pele, manga:c.manga, longa:c.longa, vira:-1, ...bE }) + braco([112, -116], bD.e, bD.h, { pele:c.pele, manga:c.manga, longa:c.longa, vira:1, ...bD });
   return G(p.x || 0, p.y || 0, p.s || 1, p.r || 0, (p.tras || '') + G(0, resp * .4, 1, 0, `<rect x="-42" y="-232" width="84" height="84" fill="${c.som}" stroke="${INK}" stroke-width="9"/>` + chapado('M-138 262L-128 -90Q-122 -156 -46 -164H46Q122 -156 128 -90L138 262Z', c.roupa, c.roupaS, -26) + extra + (p.frente ? '' : br) + G(p.cx || 0, -318 + resp + (p.cy || 0), 1, p.cr || 0, cabeca) + (p.frente ? br : '')));

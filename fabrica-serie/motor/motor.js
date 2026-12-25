@@ -144,7 +144,7 @@ function pessoas(p, t, filtro = () => true){
     const k = q.entra ? eBack(prog(t, p.desde + .05, .4)) : 1, de = x < 540 ? -700 : 700, olhar = q.olha ? pega(OLHA, q.olha, 'olhar') : pose.olhar || [x < 400 ? .5 : x > 680 ? -.5 : 0, 0];
     const { dy = 0, ...resto } = pose, vira = b => ({ ...b, e:[-b.e[0], b.e[1]], h:[-b.h[0], b.h[1]], ang:-180 - (b.ang ?? -90) });
     if(x > 680 && q.pose === 'aponta') [resto.bE, resto.bD] = [vira(resto.bD), vira(resto.bE)];   // quem esta na direita aponta pra dentro
-    const fig = pega(ELENCO, q.quem, 'personagem')({ t:t + j, pisca:pisca(t, j * .8 + .3), frente:true, ...resto, visual:q.visual, olhar, boca:v || (fala && pose.boca === 'A' ? 'sorri' : pose.boca) });
+    const fig = pega(ELENCO, q.quem, 'personagem')({ t:t + j, pisca:q.fecha ? 1 : pisca(t, j * .8 + .3), frente:true, ...resto, visual:q.visual, roupa:q.roupa, olhar, boca:v || (fala && pose.boca === 'A' ? 'sorri' : pose.boca) });
     const seg = q.segura ? G(0, 20, .8, 0, objeto(typeof q.segura === 'string' ? { tipo:q.segura } : q.segura, t)) : '';
     const colado = (c.objetos || []).filter(o => o.em === q.quem).map((o, n) => { const a = quando(o, i, p.desde - 1), [ox, oy, os] = o.lugar; return G(ox, oy, os * (t < a ? 0 : eBack(prog(t, a, .25))), Math.sin(t * 3 + n) * 4, objeto(o, t)); }).join('');   // objeto grudado no personagem (cabeca, mao)
     return G(lerp(x + de, x, k), y + dy * s - (q.anda ? Math.abs(Math.sin(t * 9)) * 14 * s : 0), s, 0, (corpo ? PERNAS(t + j, q.anda, q.calca || (q.quem === 'clara' ? cCLA.pele : undefined), undefined, q.quem === 'saci') : '') + fig + seg + colado);

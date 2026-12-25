@@ -1,0 +1,1008 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, o ano só vira se NINGUÉM estiver brigado (Parte 1)",
+ "musica": "calma",
+ "placar": [
+  [
+   "ANO",
+   "2025",
+   "azul"
+  ],
+  [
+   "HORA",
+   "?",
+   "roxo"
+  ],
+  [
+   "BRIGA",
+   "?",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Nessa cidade, o ano só vira se NINGUÉM estiver brigado 🎆 (Parte 1)",
+  "descricao": "Dez, nove, oito... e o relógio travou em 23:59. Alguém na cidade ainda estava de mal.\nQuem você acha que era? Parte 2 hoje, às 18h!\n#nessacidade #anonovo #reveillon #historiaanimada #desenhoanimado",
+  "tags": [
+   "nessa cidade",
+   "ano novo",
+   "réveillon",
+   "história animada",
+   "desenho animado",
+   "lendas brasileiras",
+   "saci",
+   "lobisomem",
+   "iara",
+   "perdão",
+   "meia-noite"
+  ],
+  "tiktok": "Nessa cidade, o ano só vira se NINGUÉM estiver brigado 🎆 (Parte 1) #nessacidade #anonovo #reveillon"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, o ano só vira quando ninguém está brigado.",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "brigado"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      330,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#ffd02e\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M60 0L170 0\"/><path d=\"M52 30L147 85\"/><path d=\"M30 52L85 147\"/><path d=\"M0 60L0 170\"/><path d=\"M-30 52L-85 147\"/><path d=\"M-52 30L-147 85\"/><path d=\"M-60 0L-170 0\"/><path d=\"M-52 -30L-147 -85\"/><path d=\"M-30 -52L-85 -147\"/><path d=\"M-0 -60L-0 -170\"/><path d=\"M30 -52L85 -147\"/><path d=\"M52 -30L147 -85\"/></g><circle r=\"22\" fill=\"#fff\"/>",
+     "lugar": [
+      760,
+      0.8,
+      800
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#ff5f9a\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M60 0L170 0\"/><path d=\"M52 30L147 85\"/><path d=\"M30 52L85 147\"/><path d=\"M0 60L0 170\"/><path d=\"M-30 52L-85 147\"/><path d=\"M-52 30L-147 85\"/><path d=\"M-60 0L-170 0\"/><path d=\"M-52 -30L-147 -85\"/><path d=\"M-30 -52L-85 -147\"/><path d=\"M-0 -60L-0 -170\"/><path d=\"M30 -52L85 -147\"/><path d=\"M52 -30L147 -85\"/></g><circle r=\"22\" fill=\"#fff\"/>",
+     "lugar": [
+      980,
+      0.6,
+      1000
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     940,
+     0.85
+    ],
+    "quando": "vira"
+   },
+   "tranco": {
+    "quando": "brigado"
+   }
+  },
+  {
+   "fala": "Se tem briga, o relógio trava. Falta um minuto, pra sempre.",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "trava"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "explica",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": [
+      740,
+      0.8,
+      320
+     ],
+     "texto": "23:59",
+     "quando": "trava"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     980,
+     1.1
+    ],
+    "quando": "trava"
+   },
+   "placar": {
+    "HORA": {
+     "texto": "23:59",
+     "cor": "roxo",
+     "quando": "trava"
+    }
+   }
+  },
+  {
+   "fala": "Uma vez, ele travou até a Páscoa.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "Páscoa"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "triste",
+     "lugar": [
+      300,
+      0.58
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "bravo",
+     "lugar": [
+      760,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": [
+      540,
+      0.6,
+      480
+     ],
+     "texto": "23:59"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.1
+    ],
+    "para": [
+     540,
+     1000,
+     1.3
+    ]
+   }
+  },
+  {
+   "fala": "Por causa de uma vaga de garagem.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "garagem"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "bravo",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Foram três meses de lentilha e roupa branca.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "branca"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso",
+     "lugar": [
+      400,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-70 -150Q0 -100 70 -150L190 -80L140 20L96 -4V150H-96V-4L-140 20L-190 -80Z\" fill=\"#ffffff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      700,
+      0.6,
+      200
+     ],
+     "quando": "branca",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1020,
+     1.2
+    ],
+    "quando": "branca"
+   }
+  },
+  {
+   "fala": "Por isso, dia trinta e um, a cidade inteira pede desculpa.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "desculpa"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "vergonha",
+     "lugar": [
+      200,
+      0.56
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "vergonha",
+     "lugar": [
+      420,
+      0.56
+     ]
+    },
+    {
+     "quem": "gerente",
+     "pose": "vergonha",
+     "lugar": [
+      860,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "desculpa"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     0.95
+    ],
+    "para": [
+     540,
+     1040,
+     1.2
+    ]
+   }
+  },
+  {
+   "fala": "O gerente do rádio pediu até pro microfone.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "microfone"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   }
+  },
+  {
+   "fala": "Eu gritei com você o ano todo!",
+   "quem": "gerente",
+   "fundo": "palco",
+   "destaque": [
+    "todo"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "O Lobisomem pediu desculpa pra lua.",
+   "quem": "saci",
+   "fundo": "noite",
+   "destaque": [
+    "lua"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto",
+     "quando": "lua"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Desculpa o barulho, viu?",
+   "quem": "lobisomem",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "barulho"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E eu pedi pra rua inteira. Levei a tarde toda.",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "toda"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      250,
+      0.6
+     ],
+     "anda": 160
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": [
+      820,
+      0.6,
+      330
+     ],
+     "texto": "FALTAM 212",
+     "quando": "toda"
+    }
+   ],
+   "camera": {
+    "de": [
+     400,
+     1040,
+     1.2
+    ],
+    "para": [
+     560,
+     1020,
+     1.1
+    ]
+   }
+  },
+  {
+   "fala": "Faltou eu, Saci.",
+   "quem": "iara",
+   "fundo": "sala",
+   "destaque": [
+    "eu"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Desculpa pelo xampu! Eu achei que era suco!",
+   "quem": "saci",
+   "fundo": "sala",
+   "destaque": [
+    "xampu"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "iara",
+     "pose": "bravo",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Aí, na virada passada, a praça estava cheia.",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "cheia"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": [
+      130,
+      0.55
+     ]
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": [
+      360,
+      0.57
+     ]
+    },
+    {
+     "quem": "gerente",
+     "pose": "feliz",
+     "lugar": [
+      720,
+      0.57
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      930,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "alto",
+     "texto": "23:59"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1050,
+     1.3
+    ],
+    "para": [
+     540,
+     980,
+     0.85
+    ]
+   }
+  },
+  {
+   "fala": "Três! Dois! Um!",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "Um"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": [
+      400,
+      0.6
+     ]
+    },
+    {
+     "quem": "iara",
+     "pose": "comemora",
+     "lugar": [
+      680,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": "alto",
+     "texto": "23:59"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1
+    ],
+    "para": [
+     540,
+     1030,
+     1.4
+    ]
+   },
+   "grande": {
+    "texto": "1",
+    "cor": "verde",
+    "quando": "Um"
+   }
+  },
+  {
+   "fala": "Nada.",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "Nada"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.8
+  },
+  {
+   "fala": "O relógio travou! Onze e cinquenta e nove!",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "nove"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": [
+      720,
+      1,
+      300
+     ],
+     "texto": "23:59",
+     "quando": "nove"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     600,
+     960,
+     1.2
+    ],
+    "quando": "nove"
+   },
+   "tranco": {
+    "quando": "nove"
+   }
+  },
+  {
+   "fala": "Quem é que está brigado?!",
+   "quem": "gerente",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "brigado"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "bravo",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "brigado"
+   }
+  },
+  {
+   "fala": "Eu não! Eu pedi até pra lua!",
+   "quem": "lobisomem",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "não"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A gente conferiu casa por casa.",
+   "quem": "saci",
+   "fundo": "porta",
+   "destaque": [
+    "casa"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      250,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1040,
+     1.2
+    ],
+    "para": [
+     620,
+     960,
+     1.2
+    ]
+   },
+   "onda": {
+    "texto": "TOC TOC",
+    "lugar": [
+     620,
+     500
+    ],
+    "quando": "casa",
+    "som": "impacto"
+   }
+  },
+  {
+   "fala": "Duas da manhã, e ainda era ano velho.",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "velho"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "triste",
+     "lugar": [
+      300,
+      0.57
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "triste",
+     "lugar": [
+      760,
+      0.57
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": [
+      540,
+      0.7,
+      430
+     ],
+     "texto": "23:59"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.2
+    ],
+    "para": [
+     540,
+     980,
+     0.95
+    ]
+   }
+  },
+  {
+   "fala": "Até os fogos já estavam com sono.",
+   "quem": "saci",
+   "fundo": "noite",
+   "destaque": [
+    "sono"
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto",
+     "quando": "fogos"
+    }
+   ],
+   "camera": "tudo",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Aí a Iara reparou numa coisa na pensão.",
+   "quem": "saci",
+   "fundo": "sala_noite",
+   "destaque": [
+    "pensão"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   }
+  },
+  {
+   "fala": "Dona Lurdes, por que essa cadeira está virada pra parede?",
+   "quem": "iara",
+   "fundo": "deposito",
+   "destaque": [
+    "virada"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa",
+     "lugar": [
+      250,
+      0.58
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "nervoso",
+     "lugar": [
+      860,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#a5652f\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-110 -260H-70V150H-110ZM70 -260H110V150H70Z\"/><path d=\"M-110 -240H110V-170H-110ZM-110 -120H110V-60H-110Z\"/><path d=\"M-130 -20H130V30H-130Z\"/></g>",
+     "lugar": [
+      560,
+      0.8,
+      0
+     ],
+     "quando": "cadeira",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     1030,
+     1.2
+    ],
+    "quando": "cadeira"
+   }
+  },
+  {
+   "fala": "Está quebrada. Só isso.",
+   "quem": "lurdes",
+   "fundo": "sala_noite",
+   "destaque": [
+    "quebrada"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Eu sentei nela. Não estava quebrada nada.",
+   "quem": "saci",
+   "fundo": "deposito",
+   "destaque": [
+    "nada"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": [
+      350,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#a5652f\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-110 -260H-70V150H-110ZM70 -260H110V150H70Z\"/><path d=\"M-110 -240H110V-170H-110ZM-110 -120H110V-60H-110Z\"/><path d=\"M-130 -20H130V30H-130Z\"/></g>",
+     "lugar": [
+      640,
+      0.8,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     500,
+     1040,
+     1.3
+    ],
+    "para": [
+     560,
+     1050,
+     1.5
+    ]
+   }
+  },
+  {
+   "fala": "E, na madeira, tinha um nome riscado.",
+   "quem": "saci",
+   "fundo": "deposito",
+   "destaque": [
+    "riscado"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#a5652f\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-110 -260H-70V150H-110ZM70 -260H110V150H70Z\"/><path d=\"M-110 -240H110V-170H-110ZM-110 -120H110V-60H-110Z\"/><path d=\"M-130 -20H130V30H-130Z\"/></g><path d=\"M-60 -210H60\" stroke=\"#fff6dc\" stroke-width=\"16\"/><path d=\"M-76 -190L76 -226\" stroke=\"#e3262e\" stroke-width=\"12\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      540,
+      1.3,
+      0
+     ],
+     "quando": "riscado",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.1
+    ],
+    "para": [
+     540,
+     860,
+     1.9
+    ]
+   },
+   "tranco": {
+    "quando": "riscado"
+   },
+   "placar": {
+    "BRIGA": {
+     "texto": "RISCADO",
+     "cor": "vermelho",
+     "quando": "riscado"
+    }
+   }
+  },
+  {
+   "fala": "De quem é esse nome, Dona Lurdes?",
+   "quem": "iara",
+   "fundo": "sala_noite",
+   "destaque": [
+    "nome"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima",
+   "placar": {
+    "BRIGA": {
+     "texto": "?",
+     "cor": "vermelho",
+     "quando": "nome"
+    }
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "Ela apagou a luz, e não respondeu.",
+   "quem": "saci",
+   "fundo": "sala_noite",
+   "destaque": [
+    "luz"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "afasta",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Parte dois, às seis da tarde.",
+   "quem": "saci",
+   "fundo": "noite",
+   "destaque": [
+    "seis"
+   ],
+   "objetos": [
+    {
+     "tipo": "lua",
+     "lugar": "alto"
+    }
+   ],
+   "camera": "tudo"
+  }
+ ]
+}

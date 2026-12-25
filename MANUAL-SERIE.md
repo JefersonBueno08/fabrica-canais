@@ -38,10 +38,10 @@ Como escrever cada vídeo do Lendas:
 - Antes de enviar, se o ambiente deixar, rode `node fabrica-serie/produzir.mjs motions/<pasta> --so-fotos` e olhe todas as fotos.
 
 ### 0.1 Modelo suspense: lenda de verdade, com medo e final bonito (25/12/2026)
-- **Quando:** Lendas 12h (Parte 1) e 18h (Parte 2), um dia sim, um dia não a partir de 30/12/2026. Nos outros dias, o "Nessa cidade" normal. Não repetir vulto em menos de 10 dias (Cuca 23/12, Homem do Saco 27/12, Pisadeira 28/12, Matinta 29/12).
+- **Quando:** Lendas 12h (Parte 1) e 18h (Parte 2), um dia sim, um dia não a partir de 30/12/2026. Nos outros dias, o "Nessa cidade" normal. Não repetir vulto em menos de 10 dias (Cuca 23/12, Homem do Saco 27/12, Pisadeira 28/12, Matinta 29/12, Boitatá 30/12).
 - **No JSON:** `"modelo":"suspense","musica":"suspense","avulso":true,"instagram":true,"gancho":"na_minha_cidade"`, sem `placar`. De 24 a 28 cenas, 800 a 1000 letras, frases de no máximo 12 palavras.
 - **Quem conta:** a Lia, em primeira pessoa. Davi = `menino`, Bia = `bia`, Dona Zefa = `cida`, idosa misteriosa = `velha`. Aqui não entra ninguém da pensão.
-- **O vulto aparece no primeiro segundo.** Objetos: `cuca`, `matinta`, `pisadeira`, `saco_velho`, sempre com `"mudo":true`, `lugar` [x, tamanho, altura]; em cima do telhado da vila é [830, 0.75, 650]. `inclina` vira a cabeça.
+- **O vulto aparece no primeiro segundo.** Objetos: `cuca`, `matinta`, `pisadeira`, `saco_velho`, `boitata` (`cor` muda o fogo), sempre com `"mudo":true`, `lugar` [x, tamanho, altura]; em cima do telhado da vila é [830, 0.75, 650]. `inclina` vira a cabeça. No personagem, `"fecha": true` deixa de olho fechado e, no elenco da pensão e nos figurantes, `"roupa": "#cor"` troca a cor da roupa (nunca cor de pele).
 - **Fundos:** vila_noite, sala_noite, rua_noite, noite, porta, porta_aberta. `"chuva":true` só ao ar livre. `lanterna` nos sustos, `onda` no barulho, `lembranca` no passado.
 - **História:** regra que todo mundo segue, alguém quebra, o vulto chega, a Parte 1 para no pior momento. Na Parte 2, a coragem de uma criança mostra que o vulto queria outra coisa (companhia, a filha perdida), final com carinho e uma última frase de arrepio.
 - **Exemplos para copiar o jeito, nunca a história:** `fila/lendas/2026-12-27-pensao-cidade-12h-sapato-a-mais-parte1` e a `-18h-...-parte2`.

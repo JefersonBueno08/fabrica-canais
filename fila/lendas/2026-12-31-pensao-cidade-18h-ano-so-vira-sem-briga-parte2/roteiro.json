@@ -1,0 +1,1046 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "O ano da cidade TRAVOU por causa de um pudim (Parte 2)",
+ "musica": "calma",
+ "placar": [
+  [
+   "ANO",
+   "2025",
+   "azul"
+  ],
+  [
+   "HORA",
+   "23:59",
+   "roxo"
+  ],
+  [
+   "BRIGA",
+   "?",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "O ano da cidade TRAVOU por causa de um pudim 🍮 (Parte 2)",
+  "descricao": "Mais de trinta anos sem se falar, por causa de um furinho no pudim. E faltava um minuto pra meia-noite.\nPra quem você vai ligar hoje?\n#nessacidade #anonovo #reveillon #historiaanimada #desenhoanimado",
+  "tags": [
+   "nessa cidade",
+   "ano novo",
+   "réveillon",
+   "história animada",
+   "desenho animado",
+   "lendas brasileiras",
+   "saci",
+   "lobisomem",
+   "iara",
+   "perdão",
+   "meia-noite",
+   "família"
+  ],
+  "tiktok": "O ano da cidade TRAVOU por causa de um pudim 🍮 (Parte 2) #nessacidade #anonovo #reveillon"
+ },
+ "cenas": [
+  {
+   "fala": "A Dona Lurdes travou o ano da cidade inteira!",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "inteira"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "vergonha",
+     "lugar": [
+      330,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": [
+      720,
+      1,
+      300
+     ],
+     "texto": "23:59",
+     "quando": "travou"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     970,
+     1
+    ],
+    "quando": "travou"
+   },
+   "tranco": {
+    "quando": "travou"
+   }
+  },
+  {
+   "fala": "O relógio parou em onze e cinquenta e nove, porque alguém estava brigado.",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "brigado"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "triste",
+     "lugar": [
+      200,
+      0.56
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "triste",
+     "lugar": [
+      860,
+      0.56
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": [
+      540,
+      0.8,
+      420
+     ],
+     "texto": "23:59"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.2
+    ],
+    "para": [
+     540,
+     980,
+     0.95
+    ]
+   }
+  },
+  {
+   "fala": "E, na cadeira dela, um nome riscado: Neide.",
+   "quem": "saci",
+   "fundo": "deposito",
+   "destaque": [
+    "Neide"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#a5652f\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-110 -260H-70V150H-110ZM70 -260H110V150H70Z\"/><path d=\"M-110 -240H110V-170H-110ZM-110 -120H110V-60H-110Z\"/><path d=\"M-130 -20H130V30H-130Z\"/></g><path d=\"M-60 -210H60\" stroke=\"#fff6dc\" stroke-width=\"16\"/><path d=\"M-76 -190L76 -226\" stroke=\"#e3262e\" stroke-width=\"12\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      540,
+      1.3,
+      0
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.2
+    ],
+    "para": [
+     540,
+     860,
+     1.9
+    ]
+   },
+   "placar": {
+    "BRIGA": {
+     "texto": "NEIDE",
+     "cor": "vermelho",
+     "quando": "Neide"
+    }
+   }
+  },
+  {
+   "fala": "Quem é Neide, Dona Lurdes?",
+   "quem": "iara",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Neide"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "bravo",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Ninguém. É a minha irmã.",
+   "quem": "lurdes",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Ninguém"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "A senhora tem irmã?!",
+   "quem": "lobisomem",
+   "fundo": "sala_noite",
+   "destaque": [
+    "irmã"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "irmã"
+   }
+  },
+  {
+   "fala": "Tinha. Até o pudim.",
+   "quem": "lurdes",
+   "fundo": "sala_noite",
+   "destaque": [
+    "pudim"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<ellipse cy=\"120\" rx=\"190\" ry=\"36\" fill=\"#e8eef8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 110L-90 -60Q0 -96 90 -60L130 110Q0 150 -130 110Z\" fill=\"#ffd36a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-96 -40Q-90 -80 0 -86Q90 -80 96 -40Q70 10 50 -20Q20 30 -10 -14Q-50 40 -96 -40Z\" fill=\"#9a4a14\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#a86a1c\"><circle cx=\"-60\" cy=\"60\" r=\"11\"/><circle cx=\"-10\" cy=\"84\" r=\"9\"/><circle cx=\"50\" cy=\"50\" r=\"12\"/><circle cx=\"80\" cy=\"94\" r=\"8\"/><circle cx=\"10\" cy=\"40\" r=\"7\"/><circle cx=\"-90\" cy=\"96\" r=\"7\"/></g>",
+     "lugar": "alto",
+     "quando": "pudim",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Que pudim?",
+   "quem": "saci",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Que"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Natal de oitenta e nove. Ela disse que o meu pudim tinha furinho.",
+   "quem": "lurdes",
+   "fundo": "sala",
+   "destaque": [
+    "furinho"
+   ],
+   "personagens": [
+    {
+     "quem": "velha",
+     "pose": "aponta",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "bravo",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<ellipse cy=\"120\" rx=\"190\" ry=\"36\" fill=\"#e8eef8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 110L-90 -60Q0 -96 90 -60L130 110Q0 150 -130 110Z\" fill=\"#ffd36a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-96 -40Q-90 -80 0 -86Q90 -80 96 -40Q70 10 50 -20Q20 30 -10 -14Q-50 40 -96 -40Z\" fill=\"#9a4a14\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#a86a1c\"><circle cx=\"-60\" cy=\"60\" r=\"11\"/><circle cx=\"-10\" cy=\"84\" r=\"9\"/><circle cx=\"50\" cy=\"50\" r=\"12\"/><circle cx=\"80\" cy=\"94\" r=\"8\"/><circle cx=\"10\" cy=\"40\" r=\"7\"/><circle cx=\"-90\" cy=\"96\" r=\"7\"/></g>",
+     "lugar": "alto",
+     "quando": "pudim",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima",
+   "lembranca": true
+  },
+  {
+   "fala": "E eu disse que o dela tinha gosto de ovo.",
+   "quem": "lurdes",
+   "fundo": "sala",
+   "destaque": [
+    "ovo"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "bravo",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "velha",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima",
+   "lembranca": true
+  },
+  {
+   "fala": "Mais de trinta anos sem se falar.",
+   "quem": "saci",
+   "fundo": "sala_noite",
+   "destaque": [
+    "trinta"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "+30 ANOS",
+    "cor": "vermelho",
+    "quando": "trinta"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Por causa de um furinho?",
+   "quem": "lobisomem",
+   "fundo": "sala_noite",
+   "destaque": [
+    "furinho"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<ellipse cy=\"120\" rx=\"190\" ry=\"36\" fill=\"#e8eef8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 110L-90 -60Q0 -96 90 -60L130 110Q0 150 -130 110Z\" fill=\"#ffd36a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-96 -40Q-90 -80 0 -86Q90 -80 96 -40Q70 10 50 -20Q20 30 -10 -14Q-50 40 -96 -40Z\" fill=\"#9a4a14\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#a86a1c\"><circle cx=\"-60\" cy=\"60\" r=\"11\"/><circle cx=\"-10\" cy=\"84\" r=\"9\"/><circle cx=\"50\" cy=\"50\" r=\"12\"/><circle cx=\"80\" cy=\"94\" r=\"8\"/><circle cx=\"10\" cy=\"40\" r=\"7\"/><circle cx=\"-90\" cy=\"96\" r=\"7\"/></g>",
+     "lugar": "alto_direita",
+     "quando": "furinho",
+     "mudo": true
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Liga pra ela.",
+   "quem": "iara",
+   "fundo": "sala_noite",
+   "destaque": [
+    "ela"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto",
+     "quando": "ela"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Ela que ligue!",
+   "quem": "lurdes",
+   "fundo": "sala_noite",
+   "destaque": [
+    "ligue"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Aí o relógio andou pra trás.",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "trás"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": [
+      720,
+      1,
+      300
+     ],
+     "texto": "23:58",
+     "quando": "trás"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     600,
+     960,
+     1.2
+    ],
+    "quando": "trás"
+   },
+   "tranco": {
+    "quando": "trás"
+   },
+   "placar": {
+    "HORA": {
+     "texto": "23:58",
+     "cor": "roxo",
+     "quando": "trás"
+    }
+   }
+  },
+  {
+   "fala": "Dona Lurdes, liga! A gente vai voltar pra dois mil e vinte!",
+   "quem": "lobisomem",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "vinte"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "vinte"
+   }
+  },
+  {
+   "fala": "Ela pegou o telefone. A mão tremia.",
+   "quem": "saci",
+   "fundo": "sala_noite",
+   "destaque": [
+    "tremia"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita",
+     "quando": "telefone"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Tocou uma vez. Duas.",
+   "quem": "saci",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Duas"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto",
+     "texto": "NEIDE",
+     "quando": "vez"
+    }
+   ],
+   "camera": "aproxima",
+   "pausa": 0.5
+  },
+  {
+   "fala": "Alô?",
+   "quem": "velha",
+   "fundo": "noite",
+   "destaque": [
+    "Alô"
+   ],
+   "personagens": [
+    {
+     "quem": "velha",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Neide, o seu pudim era bom.",
+   "quem": "lurdes",
+   "fundo": "sala_noite",
+   "destaque": [
+    "bom"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.8
+  },
+  {
+   "fala": "Lurdes, eu estou na sua porta.",
+   "quem": "velha",
+   "fundo": "noite",
+   "destaque": [
+    "porta"
+   ],
+   "personagens": [
+    {
+     "quem": "velha",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Fazia uma hora que ela estava ali, sem coragem de bater.",
+   "quem": "saci",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "bater"
+   ],
+   "personagens": [
+    {
+     "quem": "velha",
+     "pose": "vergonha",
+     "lugar": [
+      620,
+      0.62
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     600,
+     1000,
+     1
+    ],
+    "para": [
+     620,
+     980,
+     1.5
+    ]
+   }
+  },
+  {
+   "fala": "Com um pudim na mão. Cheio de furinho.",
+   "quem": "saci",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "Cheio"
+   ],
+   "personagens": [
+    {
+     "quem": "velha",
+     "pose": "segura",
+     "lugar": [
+      620,
+      0.62
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<ellipse cy=\"120\" rx=\"190\" ry=\"36\" fill=\"#e8eef8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 110L-90 -60Q0 -96 90 -60L130 110Q0 150 -130 110Z\" fill=\"#ffd36a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-96 -40Q-90 -80 0 -86Q90 -80 96 -40Q70 10 50 -20Q20 30 -10 -14Q-50 40 -96 -40Z\" fill=\"#9a4a14\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#a86a1c\"><circle cx=\"-60\" cy=\"60\" r=\"11\"/><circle cx=\"-10\" cy=\"84\" r=\"9\"/><circle cx=\"50\" cy=\"50\" r=\"12\"/><circle cx=\"80\" cy=\"94\" r=\"8\"/><circle cx=\"10\" cy=\"40\" r=\"7\"/><circle cx=\"-90\" cy=\"96\" r=\"7\"/></g>",
+     "lugar": [
+      360,
+      0.7,
+      0
+     ],
+     "quando": "pudim",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     560,
+     1040,
+     1.2
+    ],
+    "para": [
+     440,
+     1120,
+     1.6
+    ]
+   }
+  },
+  {
+   "fala": "Ficou lindo.",
+   "quem": "lurdes",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "lindo"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "vergonha",
+     "lugar": [
+      300,
+      0.62
+     ]
+    },
+    {
+     "quem": "velha",
+     "pose": "triste",
+     "lugar": [
+      660,
+      0.62
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     480,
+     1000,
+     1.3
+    ],
+    "para": [
+     400,
+     980,
+     1.6
+    ]
+   }
+  },
+  {
+   "fala": "Ficou horrível. Igual ao seu!",
+   "quem": "velha",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "horrível"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      300,
+      0.62
+     ]
+    },
+    {
+     "quem": "velha",
+     "pose": "comemora",
+     "lugar": [
+      660,
+      0.62
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     480,
+     1000,
+     1.2
+    ],
+    "para": [
+     600,
+     980,
+     1.5
+    ]
+   }
+  },
+  {
+   "fala": "As duas riram. E o relógio fez: tique.",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "tique"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": [
+      300,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": [
+      720,
+      1,
+      300
+     ],
+     "texto": "00:00",
+     "quando": "tique"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     620,
+     960,
+     1.3
+    ],
+    "quando": "tique"
+   },
+   "onda": {
+    "texto": "TIQUE",
+    "lugar": [
+     540,
+     420
+    ],
+    "quando": "tique",
+    "som": "plim"
+   },
+   "placar": {
+    "HORA": {
+     "texto": "00:00",
+     "cor": "verde",
+     "quando": "tique"
+    }
+   }
+  },
+  {
+   "fala": "Feliz ano novo! Às quatro da manhã!",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "Feliz"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": [
+      200,
+      0.58
+     ]
+    },
+    {
+     "quem": "iara",
+     "pose": "comemora",
+     "lugar": [
+      420,
+      0.56
+     ]
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "comemora",
+     "lugar": [
+      660,
+      0.58
+     ]
+    },
+    {
+     "quem": "gerente",
+     "pose": "comemora",
+     "lugar": [
+      900,
+      0.57
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#ffd02e\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M60 0L170 0\"/><path d=\"M52 30L147 85\"/><path d=\"M30 52L85 147\"/><path d=\"M0 60L0 170\"/><path d=\"M-30 52L-85 147\"/><path d=\"M-52 30L-147 85\"/><path d=\"M-60 0L-170 0\"/><path d=\"M-52 -30L-147 -85\"/><path d=\"M-30 -52L-85 -147\"/><path d=\"M-0 -60L-0 -170\"/><path d=\"M30 -52L85 -147\"/><path d=\"M52 -30L147 -85\"/></g><circle r=\"22\" fill=\"#fff\"/>",
+     "lugar": [
+      250,
+      0.8,
+      900
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#ff5f9a\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M60 0L170 0\"/><path d=\"M52 30L147 85\"/><path d=\"M30 52L85 147\"/><path d=\"M0 60L0 170\"/><path d=\"M-30 52L-85 147\"/><path d=\"M-52 30L-147 85\"/><path d=\"M-60 0L-170 0\"/><path d=\"M-52 -30L-147 -85\"/><path d=\"M-30 -52L-85 -147\"/><path d=\"M-0 -60L-0 -170\"/><path d=\"M30 -52L85 -147\"/><path d=\"M52 -30L147 -85\"/></g><circle r=\"22\" fill=\"#fff\"/>",
+     "lugar": [
+      800,
+      0.9,
+      1000
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#5fd0ff\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M60 0L170 0\"/><path d=\"M52 30L147 85\"/><path d=\"M30 52L85 147\"/><path d=\"M0 60L0 170\"/><path d=\"M-30 52L-85 147\"/><path d=\"M-52 30L-147 85\"/><path d=\"M-60 0L-170 0\"/><path d=\"M-52 -30L-147 -85\"/><path d=\"M-30 -52L-85 -147\"/><path d=\"M-0 -60L-0 -170\"/><path d=\"M30 -52L85 -147\"/><path d=\"M52 -30L147 -85\"/></g><circle r=\"22\" fill=\"#fff\"/>",
+     "lugar": [
+      540,
+      0.7,
+      1150
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#ffd02e\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M60 0L170 0\"/><path d=\"M52 30L147 85\"/><path d=\"M30 52L85 147\"/><path d=\"M0 60L0 170\"/><path d=\"M-30 52L-85 147\"/><path d=\"M-52 30L-147 85\"/><path d=\"M-60 0L-170 0\"/><path d=\"M-52 -30L-147 -85\"/><path d=\"M-30 -52L-85 -147\"/><path d=\"M-0 -60L-0 -170\"/><path d=\"M30 -52L85 -147\"/><path d=\"M52 -30L147 -85\"/></g><circle r=\"22\" fill=\"#fff\"/>",
+     "lugar": [
+      980,
+      0.5,
+      760
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#ff5f9a\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M60 0L170 0\"/><path d=\"M52 30L147 85\"/><path d=\"M30 52L85 147\"/><path d=\"M0 60L0 170\"/><path d=\"M-30 52L-85 147\"/><path d=\"M-52 30L-147 85\"/><path d=\"M-60 0L-170 0\"/><path d=\"M-52 -30L-147 -85\"/><path d=\"M-30 -52L-85 -147\"/><path d=\"M-0 -60L-0 -170\"/><path d=\"M30 -52L85 -147\"/><path d=\"M52 -30L147 -85\"/></g><circle r=\"22\" fill=\"#fff\"/>",
+     "lugar": [
+      80,
+      0.5,
+      700
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.2
+    ],
+    "para": [
+     540,
+     860,
+     0.78
+    ]
+   },
+   "tranco": {
+    "quando": "Feliz"
+   },
+   "placar": {
+    "ANO": {
+     "texto": "2026",
+     "cor": "verde",
+     "quando": "Feliz"
+    }
+   }
+  },
+  {
+   "fala": "E a cadeira voltou pra mesa.",
+   "quem": "saci",
+   "fundo": "sala",
+   "destaque": [
+    "mesa"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "velha",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<ellipse cy=\"120\" rx=\"190\" ry=\"36\" fill=\"#e8eef8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 110L-90 -60Q0 -96 90 -60L130 110Q0 150 -130 110Z\" fill=\"#ffd36a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-96 -40Q-90 -80 0 -86Q90 -80 96 -40Q70 10 50 -20Q20 30 -10 -14Q-50 40 -96 -40Z\" fill=\"#9a4a14\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#a86a1c\"><circle cx=\"-60\" cy=\"60\" r=\"11\"/><circle cx=\"-10\" cy=\"84\" r=\"9\"/><circle cx=\"50\" cy=\"50\" r=\"12\"/><circle cx=\"80\" cy=\"94\" r=\"8\"/><circle cx=\"10\" cy=\"40\" r=\"7\"/><circle cx=\"-90\" cy=\"96\" r=\"7\"/></g>",
+     "lugar": "alto",
+     "quando": "mesa",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima",
+   "placar": {
+    "BRIGA": {
+     "texto": "ACABOU",
+     "cor": "verde",
+     "quando": "mesa"
+    }
+   }
+  },
+  {
+   "fala": "A briga era do tamanho de um furinho. O silêncio é que cresceu.",
+   "quem": "saci",
+   "fundo": "sala",
+   "destaque": [
+    "cresceu"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "normal"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Hoje é dia trinta e um. O seu relógio também está esperando.",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "esperando"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "aponta",
+     "lugar": [
+      330,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "lugar": [
+      740,
+      0.9,
+      300
+     ],
+     "texto": "23:59",
+     "quando": "relógio"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     980,
+     1.1
+    ],
+    "quando": "relógio"
+   },
+   "placar": {
+    "HORA": {
+     "texto": "?",
+     "cor": "roxo",
+     "quando": "esperando"
+    }
+   }
+  },
+  {
+   "fala": "Pra quem você vai ligar, antes que o ano trave?",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "ligar"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "confiante",
+     "lugar": [
+      330,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": [
+      760,
+      0.8,
+      300
+     ],
+     "quando": "ligar"
+    }
+   ],
+   "camera": {
+    "de": [
+     560,
+     980,
+     1.1
+    ],
+    "para": "rosto",
+    "quando": "trave"
+   }
+  }
+ ]
+}

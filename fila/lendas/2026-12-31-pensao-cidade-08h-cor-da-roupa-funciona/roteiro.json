@@ -1,0 +1,1097 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "titulo": "Nessa cidade, a COR da roupa do ano novo funciona mesmo",
+ "musica": "calma",
+ "textos": {
+  "shorts_titulo": "Nessa cidade, a COR da roupa do ano novo funciona mesmo 👕",
+  "descricao": "Amarelo chove moeda. Vermelho apaixona. Mas ninguém sabia o que a roupa cinza da Dona Lurdes atraía.\nQue cor você vai usar hoje?\n#nessacidade #anonovo #reveillon #historiaanimada #desenhoanimado",
+  "tags": [
+   "nessa cidade",
+   "ano novo",
+   "réveillon",
+   "história animada",
+   "desenho animado",
+   "lendas brasileiras",
+   "saci",
+   "lobisomem",
+   "iara",
+   "cor da roupa ano novo",
+   "simpatia ano novo"
+  ],
+  "tiktok": "Nessa cidade, a COR da roupa do ano novo funciona mesmo 👕 #nessacidade #anonovo #reveillon"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, a cor da roupa do ano novo funciona mesmo.",
+   "quem": "iara",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "funciona"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "susto",
+     "lugar": [
+      330,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-70 -150Q0 -100 70 -150L190 -80L140 20L96 -4V150H-96V-4L-140 20L-190 -80Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      620,
+      0.6,
+      180
+     ],
+     "quando": "cor",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-70 -150Q0 -100 70 -150L190 -80L140 20L96 -4V150H-96V-4L-140 20L-190 -80Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      800,
+      0.6,
+      380
+     ],
+     "quando": "roupa",
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-70 -150Q0 -100 70 -150L190 -80L140 20L96 -4V150H-96V-4L-140 20L-190 -80Z\" fill=\"#36b87b\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      980,
+      0.6,
+      180
+     ],
+     "quando": "funciona",
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     600,
+     960,
+     0.95
+    ],
+    "quando": "cor"
+   },
+   "tranco": {
+    "quando": "funciona"
+   }
+  },
+  {
+   "fala": "Amarelo: chove moeda. Só em você.",
+   "quem": "iara",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "moeda"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "comemora",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "roupa": "#ffc21a"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": [
+      420,
+      0.35,
+      700
+     ],
+     "quando": "moeda"
+    },
+    {
+     "tipo": "moeda",
+     "lugar": [
+      560,
+      0.35,
+      860
+     ],
+     "quando": "moeda"
+    },
+    {
+     "tipo": "moeda",
+     "lugar": [
+      680,
+      0.35,
+      640
+     ],
+     "quando": "moeda"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     950,
+     1
+    ],
+    "quando": "moeda"
+   }
+  },
+  {
+   "fala": "O gerente foi de amarelo até na meia.",
+   "quem": "iara",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "meia"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "roupa": "#ffc21a"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": [
+      300,
+      0.4,
+      0
+     ]
+    },
+    {
+     "tipo": "moeda",
+     "lugar": [
+      420,
+      0.5,
+      0
+     ]
+    },
+    {
+     "tipo": "moeda",
+     "lugar": [
+      680,
+      0.5,
+      0
+     ]
+    },
+    {
+     "tipo": "moeda",
+     "lugar": [
+      800,
+      0.4,
+      0
+     ]
+    },
+    {
+     "tipo": "moeda",
+     "lugar": [
+      540,
+      0.4,
+      620
+     ]
+    },
+    {
+     "tipo": "moeda",
+     "lugar": [
+      400,
+      0.4,
+      800
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1050,
+     1.3
+    ],
+    "para": [
+     540,
+     980,
+     1
+    ]
+   },
+   "tranco": {
+    "quando": "meia"
+   }
+  },
+  {
+   "fala": "Ai! Ai! Alguém me dá um capacete!",
+   "quem": "gerente",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "capacete"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "roupa": "#ffc21a"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": [
+      520,
+      0.4,
+      560
+     ]
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Vermelho: quem te olhar primeiro se apaixona.",
+   "quem": "iara",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "apaixona"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "confiante",
+     "lugar": [
+      400,
+      0.6
+     ],
+     "roupa": "#e3262e"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "apaixona"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     540,
+     1000,
+     1.1
+    ],
+    "quando": "apaixona"
+   }
+  },
+  {
+   "fala": "O Lobisomem foi. Quem olhou foi um pato.",
+   "quem": "iara",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "pato"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto",
+     "lugar": [
+      350,
+      0.6
+     ],
+     "roupa": "#e3262e"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      760,
+      0.8,
+      0
+     ],
+     "quando": "pato"
+    },
+    {
+     "tipo": "coracao",
+     "lugar": [
+      760,
+      0.35,
+      360
+     ],
+     "quando": "pato"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     560,
+     1050,
+     1.1
+    ],
+    "quando": "pato"
+   },
+   "tranco": {
+    "quando": "pato"
+   }
+  },
+  {
+   "fala": "Ele me segue até hoje.",
+   "quem": "lobisomem",
+   "fundo": "cidade",
+   "destaque": [
+    "segue"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha",
+     "lugar": [
+      700,
+      0.6
+     ],
+     "anda": 90,
+     "roupa": "#e3262e"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pato",
+     "lugar": [
+      400,
+      0.6,
+      0
+     ],
+     "anda": 90
+    }
+   ],
+   "camera": {
+    "de": [
+     560,
+     1050,
+     1.2
+    ],
+    "para": [
+     640,
+     1050,
+     1.2
+    ]
+   }
+  },
+  {
+   "fala": "Verde é saúde. O Saci correu três dias sem parar.",
+   "quem": "iara",
+   "fundo": "cidade",
+   "destaque": [
+    "três"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      200,
+      0.6
+     ],
+     "anda": 200,
+     "roupa": "#36b87b"
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1040,
+     1.2
+    ],
+    "para": [
+     560,
+     1040,
+     1.1
+    ]
+   }
+  },
+  {
+   "fala": "Alguém me desliga!",
+   "quem": "saci",
+   "fundo": "cidade",
+   "destaque": [
+    "desliga"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "anda": 120,
+     "roupa": "#36b87b"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E branco é paz. Ninguém consegue brigar com você.",
+   "quem": "iara",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "brigar"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      330,
+      0.58
+     ],
+     "roupa": "#ffffff"
+    },
+    {
+     "quem": "cliente",
+     "pose": "bravo",
+     "lugar": [
+      760,
+      0.58
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.1
+    ],
+    "para": [
+     540,
+     1030,
+     1.3
+    ]
+   }
+  },
+  {
+   "fala": "Só a Dona Lurdes ia de cinza. Todo ano.",
+   "quem": "iara",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "cinza"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "normal",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "roupa": "#9a9aa8"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1
+    ],
+    "para": [
+     540,
+     980,
+     1.5
+    ]
+   }
+  },
+  {
+   "fala": "Cinza não está na lista.",
+   "quem": "iara",
+   "fundo": "sala_noite",
+   "destaque": [
+    "lista"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto",
+     "texto": "CINZA = ?",
+     "quando": "lista"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Dona Lurdes, cinza atrai o quê?",
+   "quem": "iara",
+   "fundo": "sala_noite",
+   "destaque": [
+    "o",
+    "quê"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lurdes",
+     "pose": "normal",
+     "lugar": "direita",
+     "roupa": "#9a9aa8"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Nada, filha. É só uma roupa velha.",
+   "quem": "lurdes",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Nada"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "vergonha",
+     "roupa": "#9a9aa8"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Mas ela era a única que passava a noite sorrindo.",
+   "quem": "iara",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "sorrindo"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "roupa": "#9a9aa8"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1
+    ],
+    "para": [
+     540,
+     1000,
+     1.4
+    ]
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Aí eu cheguei perto. Não era cinza. Era remendo.",
+   "quem": "iara",
+   "fundo": "sala_noite",
+   "destaque": [
+    "remendo"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-70 -150Q0 -100 70 -150L190 -80L140 20L96 -4V150H-96V-4L-140 20L-190 -80Z\" fill=\"#9a9aa8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(-44 -30) rotate(-8)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(40 -40) rotate(10)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(-40 60) rotate(6)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(44 50) rotate(-9)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#36b87b\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(0 112) rotate(4)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g>",
+     "lugar": "alto",
+     "quando": "remendo",
+     "mudo": true
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "remendo"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Um retalho do cobertor do Lobisomem. Um do gorro do Saci.",
+   "quem": "iara",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "Lobisomem"
+   ],
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa",
+     "lugar": [
+      250,
+      0.58
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "pensa",
+     "lugar": [
+      850,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-70 -150Q0 -100 70 -150L190 -80L140 20L96 -4V150H-96V-4L-140 20L-190 -80Z\" fill=\"#9a9aa8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(-44 -30) rotate(-8)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(40 -40) rotate(10)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(-40 60) rotate(6)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(44 50) rotate(-9)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#36b87b\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(0 112) rotate(4)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g>",
+     "lugar": [
+      550,
+      1,
+      200
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     550,
+     940,
+     1.2
+    ],
+    "para": [
+     550,
+     930,
+     1.5
+    ]
+   }
+  },
+  {
+   "fala": "E um pedacinho do meu primeiro vestido.",
+   "quem": "iara",
+   "fundo": "sala_noite",
+   "destaque": [
+    "vestido"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-70 -150Q0 -100 70 -150L190 -80L140 20L96 -4V150H-96V-4L-140 20L-190 -80Z\" fill=\"#9a9aa8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(-44 -30) rotate(-8)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(40 -40) rotate(10)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(-40 60) rotate(6)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(44 50) rotate(-9)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#36b87b\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(0 112) rotate(4)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g>",
+     "lugar": "alto_direita",
+     "mudo": true
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Eu não quero atrair nada. Só quero que ninguém vá embora.",
+   "quem": "lurdes",
+   "fundo": "sala_noite",
+   "destaque": [
+    "embora"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "triste",
+     "roupa": "#9a9aa8"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "rosto"
+   },
+   "pausa": 0.5
+  },
+  {
+   "fala": "Meia-noite. Na rua, choveu moeda.",
+   "quem": "iara",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "moeda"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "comemora",
+     "lugar": [
+      300,
+      0.58
+     ],
+     "roupa": "#ffc21a"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "comemora",
+     "lugar": [
+      760,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#ffd02e\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M60 0L170 0\"/><path d=\"M52 30L147 85\"/><path d=\"M30 52L85 147\"/><path d=\"M0 60L0 170\"/><path d=\"M-30 52L-85 147\"/><path d=\"M-52 30L-147 85\"/><path d=\"M-60 0L-170 0\"/><path d=\"M-52 -30L-147 -85\"/><path d=\"M-30 -52L-85 -147\"/><path d=\"M-0 -60L-0 -170\"/><path d=\"M30 -52L85 -147\"/><path d=\"M52 -30L147 -85\"/></g><circle r=\"22\" fill=\"#fff\"/>",
+     "lugar": [
+      250,
+      0.8,
+      900
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#ff5f9a\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M60 0L170 0\"/><path d=\"M52 30L147 85\"/><path d=\"M30 52L85 147\"/><path d=\"M0 60L0 170\"/><path d=\"M-30 52L-85 147\"/><path d=\"M-52 30L-147 85\"/><path d=\"M-60 0L-170 0\"/><path d=\"M-52 -30L-147 -85\"/><path d=\"M-30 -52L-85 -147\"/><path d=\"M-0 -60L-0 -170\"/><path d=\"M30 -52L85 -147\"/><path d=\"M52 -30L147 -85\"/></g><circle r=\"22\" fill=\"#fff\"/>",
+     "lugar": [
+      800,
+      0.9,
+      1000
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#5fd0ff\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M60 0L170 0\"/><path d=\"M52 30L147 85\"/><path d=\"M30 52L85 147\"/><path d=\"M0 60L0 170\"/><path d=\"M-30 52L-85 147\"/><path d=\"M-52 30L-147 85\"/><path d=\"M-60 0L-170 0\"/><path d=\"M-52 -30L-147 -85\"/><path d=\"M-30 -52L-85 -147\"/><path d=\"M-0 -60L-0 -170\"/><path d=\"M30 -52L85 -147\"/><path d=\"M52 -30L147 -85\"/></g><circle r=\"22\" fill=\"#fff\"/>",
+     "lugar": [
+      540,
+      0.7,
+      1150
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#ffd02e\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M60 0L170 0\"/><path d=\"M52 30L147 85\"/><path d=\"M30 52L85 147\"/><path d=\"M0 60L0 170\"/><path d=\"M-30 52L-85 147\"/><path d=\"M-52 30L-147 85\"/><path d=\"M-60 0L-170 0\"/><path d=\"M-52 -30L-147 -85\"/><path d=\"M-30 -52L-85 -147\"/><path d=\"M-0 -60L-0 -170\"/><path d=\"M30 -52L85 -147\"/><path d=\"M52 -30L147 -85\"/></g><circle r=\"22\" fill=\"#fff\"/>",
+     "lugar": [
+      980,
+      0.5,
+      760
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<g stroke=\"#ff5f9a\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M60 0L170 0\"/><path d=\"M52 30L147 85\"/><path d=\"M30 52L85 147\"/><path d=\"M0 60L0 170\"/><path d=\"M-30 52L-85 147\"/><path d=\"M-52 30L-147 85\"/><path d=\"M-60 0L-170 0\"/><path d=\"M-52 -30L-147 -85\"/><path d=\"M-30 -52L-85 -147\"/><path d=\"M-0 -60L-0 -170\"/><path d=\"M30 -52L85 -147\"/><path d=\"M52 -30L147 -85\"/></g><circle r=\"22\" fill=\"#fff\"/>",
+     "lugar": [
+      80,
+      0.5,
+      700
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "moeda",
+     "lugar": [
+      450,
+      0.35,
+      500
+     ],
+     "quando": "moeda"
+    },
+    {
+     "tipo": "moeda",
+     "lugar": [
+      620,
+      0.35,
+      640
+     ],
+     "quando": "moeda"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     0.8
+    ],
+    "para": [
+     540,
+     960,
+     0.95
+    ]
+   }
+  },
+  {
+   "fala": "E nela, choveu a gente.",
+   "quem": "iara",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "gente"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "lugar": [
+      270,
+      0.56
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": [
+      500,
+      0.6
+     ],
+     "roupa": "#9a9aa8"
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": [
+      730,
+      0.58
+     ]
+    },
+    {
+     "quem": "iara",
+     "pose": "feliz",
+     "lugar": [
+      920,
+      0.54
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "gente"
+    }
+   ],
+   "camera": {
+    "de": [
+     560,
+     980,
+     1
+    ],
+    "para": [
+     560,
+     1030,
+     1.25
+    ]
+   },
+   "tranco": {
+    "quando": "gente"
+   }
+  },
+  {
+   "fala": "Cuidado com o meu gorro!",
+   "quem": "saci",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "gorro"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      400,
+      0.6
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "comemora",
+     "lugar": [
+      680,
+      0.6
+     ],
+     "roupa": "#9a9aa8"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Cor chama sorte. Remendo chama família.",
+   "quem": "iara",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "Remendo"
+   ],
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz",
+     "lugar": [
+      540,
+      0.6
+     ],
+     "roupa": "#9a9aa8"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-70 -150Q0 -100 70 -150L190 -80L140 20L96 -4V150H-96V-4L-140 20L-190 -80Z\" fill=\"#9a9aa8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(-44 -30) rotate(-8)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(40 -40) rotate(10)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(-40 60) rotate(6)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(44 50) rotate(-9)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#36b87b\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(0 112) rotate(4)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g>",
+     "lugar": [
+      820,
+      0.45,
+      250
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     560,
+     1020,
+     1.3
+    ],
+    "para": [
+     540,
+     1000,
+     1.1
+    ]
+   }
+  },
+  {
+   "fala": "Este ano, todo mundo pediu um retalho.",
+   "quem": "iara",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "retalho"
+   ],
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": [
+      200,
+      0.56
+     ]
+    },
+    {
+     "quem": "lobisomem",
+     "pose": "feliz",
+     "lugar": [
+      480,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-70 -150Q0 -100 70 -150L190 -80L140 20L96 -4V150H-96V-4L-140 20L-190 -80Z\" fill=\"#9a9aa8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(-44 -30) rotate(-8)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(40 -40) rotate(10)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(-40 60) rotate(6)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(44 50) rotate(-9)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#36b87b\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(0 112) rotate(4)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g>",
+     "lugar": [
+      740,
+      0.4,
+      200
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-70 -150Q0 -100 70 -150L190 -80L140 20L96 -4V150H-96V-4L-140 20L-190 -80Z\" fill=\"#9a9aa8\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(-44 -30) rotate(-8)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(40 -40) rotate(10)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(-40 60) rotate(6)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(44 50) rotate(-9)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#36b87b\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g><g transform=\"translate(0 112) rotate(4)\"><rect x=\"-36\" y=\"-32\" width=\"72\" height=\"64\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"6\" stroke-dasharray=\"14 8\"/></g>",
+     "lugar": [
+      930,
+      0.4,
+      200
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.1
+    ],
+    "para": [
+     560,
+     1020,
+     1.2
+    ]
+   }
+  },
+  {
+   "fala": "E você? Que cor vai usar hoje?",
+   "quem": "iara",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "cor"
+   ],
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "aponta",
+     "lugar": [
+      330,
+      0.58
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-70 -150Q0 -100 70 -150L190 -80L140 20L96 -4V150H-96V-4L-140 20L-190 -80Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      620,
+      0.6,
+      180
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-70 -150Q0 -100 70 -150L190 -80L140 20L96 -4V150H-96V-4L-140 20L-190 -80Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      800,
+      0.6,
+      380
+     ],
+     "mudo": true
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-70 -150Q0 -100 70 -150L190 -80L140 20L96 -4V150H-96V-4L-140 20L-190 -80Z\" fill=\"#36b87b\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      980,
+      0.6,
+      180
+     ],
+     "mudo": true
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": [
+     600,
+     960,
+     0.95
+    ],
+    "quando": "cor"
+   }
+  }
+ ]
+}

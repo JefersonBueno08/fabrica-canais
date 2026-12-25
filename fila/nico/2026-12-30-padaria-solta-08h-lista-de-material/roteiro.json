@@ -1,0 +1,329 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "grito",
+ "titulo": "Papel HIGIÊNICO na lista de material? Você não precisa comprar",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Papel HIGIÊNICO na lista de material? Você não precisa comprar 📚",
+  "descricao": "Material de uso coletivo e de limpeza é por conta da escola, e ela não pode exigir marca nem loja, segundo o Procon-SP. Na dúvida, peça explicação por escrito e procure o Procon do seu estado.\nManda pra uma mãe antes que ela compre!\nValores ilustrativos, não é recomendação de investimento.\n#materialescolar #voltaasaulas #dinheiro #educacaofinanceira #desenhoanimado",
+  "tags": [
+   "lista de material escolar",
+   "volta às aulas",
+   "material escolar 2027",
+   "procon",
+   "dinheiro",
+   "educação financeira",
+   "desenho animado",
+   "economizar",
+   "animação",
+   "finanças"
+  ],
+  "tiktok": "Papel HIGIÊNICO na lista de material? Você não precisa comprar 📚 #materialescolar #voltaasaulas #dinheiro"
+ },
+ "cenas": [
+  {
+   "fala": "Papel higiênico na lista de material?!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "higiênico"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto",
+     "titulo": "LISTA",
+     "texto": "PAPEL HIGIÊNICO",
+     "quando": "higiênico"
+    }
+   ],
+   "tranco": {
+    "quando": "higiênico"
+   },
+   "camera": {
+    "de": "rosto",
+    "para": "tudo",
+    "quando": "higiênico"
+   }
+  },
+  {
+   "fala": "E vinte pacotes de copo descartável!",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "copo"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true,
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Rosa, isso você não precisa comprar.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "comprar"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "carimbo": {
+    "texto": "NÃO PRECISA",
+    "cor": "vermelho",
+    "quando": "comprar"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Como assim? Está na lista!",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "assim"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto_direita",
+     "titulo": "LISTA",
+     "texto": "COPOS",
+     "quando": "lista"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "O que é de todo mundo, a escola paga.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "escola"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "ideia",
+     "lugar": "alto",
+     "quando": "escola"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Papel, copo e produto de limpeza.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "limpeza"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "caixa",
+     "lugar": "alto",
+     "quando": "Papel"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E a escola não pode exigir marca, nem loja.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "marca"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "aproxima",
+   "tranco": {
+    "quando": "marca"
+   }
+  },
+  {
+   "fala": "Então o que fica, vó?",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "fica"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "O que o seu filho usa pra aprender. Caderno, lápis, tinta.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "aprender"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto",
+     "titulo": "FICA",
+     "texto": "CADERNO E LÁPIS",
+     "quando": "Caderno"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "De quatrocentos, caiu pra trezentos!",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "trezentos"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "comemora"
+    }
+   ],
+   "conta": {
+    "titulo": "A LISTA",
+    "linhas": [
+     [
+      "Lista toda",
+      "400"
+     ],
+     [
+      "Papel",
+      "- 45"
+     ],
+     [
+      "Copos",
+      "- 30"
+     ],
+     [
+      "Limpeza",
+      "- 25"
+     ]
+    ],
+    "total": "R$ 300"
+   },
+   "tranco": {
+    "quando": "trezentos"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E antes da loja, abre a gaveta de casa.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "gaveta"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Dona Cida! Achei onze borrachas!",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "onze"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "11",
+    "cor": "verde",
+    "quando": "onze"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Qual foi a coisa mais estranha que já pediram na sua lista?",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "estranha"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto_direita",
+     "titulo": "LISTA",
+     "texto": "?",
+     "quando": "estranha"
+    }
+   ],
+   "camera": "aproxima"
+  }
+ ]
+}

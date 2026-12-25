@@ -1,0 +1,302 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "gancho": "numero",
+ "titulo": "Ela pagou R$ 400 pra suar 40 minutos",
+ "musica": "alegre",
+ "textos": {
+  "shorts_titulo": "Ela pagou R$ 400 pra suar 40 minutos 🏋️",
+  "descricao": "Plano anual de R$ 1.200. Ela foi três vezes. A Dona Cida ensina o teste dos 30 dias antes de assinar qualquer coisa.\nQual promessa você pagou e não usou?\nValores ilustrativos, não é recomendação de investimento.\n#academia #anonovo #dinheiro #educacaofinanceira #desenhoanimado",
+  "tags": [
+   "academia",
+   "plano anual",
+   "promessa de ano novo",
+   "metas",
+   "dinheiro",
+   "educação financeira",
+   "desenho animado",
+   "economizar",
+   "animação",
+   "finanças"
+  ],
+  "tiktok": "Ela pagou R$ 400 pra suar 40 minutos 🏋️ #academia #anonovo #dinheiro"
+ },
+ "cenas": [
+  {
+   "fala": "Quatrocentos reais pra suar quarenta minutos!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "Quatrocentos"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 400",
+    "cor": "vermelho",
+    "quando": "Quatrocentos"
+   },
+   "tranco": {
+    "quando": "Quatrocentos"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Era o plano anual, Téo! Estava em promoção!",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "anual"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true,
+   "camera": "afasta"
+  },
+  {
+   "fala": "E quanto foi, Rosa?",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "foi"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Mil e duzentos.",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "duzentos"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 1.200",
+    "cor": "vermelho",
+    "quando": "duzentos"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E quantas vezes você foi?",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "vezes"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "vezes"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Três. Uma foi pra buscar a garrafinha.",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "Três"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Mil e duzentos, dividido por três.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "três"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "titulo": "ACADEMIA",
+    "linhas": [
+     [
+      "Plano",
+      "1.200"
+     ],
+     [
+      "Idas",
+      "3"
+     ]
+    ],
+    "total": "R$ 400 CADA"
+   },
+   "tranco": {
+    "quando": "três"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Mas este ano eu vou! Já vi outro plano!",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "vou"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "lugar": "alto_direita",
+     "texto": "SÓ HOJE",
+     "quando": "plano"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Calma. Primeiro, o teste dos trinta dias.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "trinta"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "lugar": "alto",
+     "texto": "30",
+     "quando": "trinta"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Caminha na praça, de graça. Foi o mês inteiro? Aí assina.",
+   "quem": "cida",
+   "fundo": "rua",
+   "destaque": [
+    "graça"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "carimbo": {
+    "texto": "DE GRAÇA",
+    "cor": "verde",
+    "quando": "graça"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E se eu não for?",
+   "quem": "freguesa",
+   "fundo": "padaria",
+   "destaque": [
+    "for"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Aí você economizou mil e duzentos!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "economizou"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "+ R$ 1.200",
+    "cor": "verde",
+    "quando": "economizou"
+   },
+   "tranco": {
+    "quando": "economizou"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "E você? Qual promessa você pagou, e não usou?",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "pagou"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "promessa"
+    }
+   ],
+   "camera": "aproxima"
+  }
+ ]
+}
