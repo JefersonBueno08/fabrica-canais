@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-25T06:55:48.620Z",
+ "quando": "2026-12-25T15:56:44.659Z",
  "lendas": {
   "episodio": 8,
   "A": 1,
@@ -110,7 +110,7 @@
     "primeira_fala": "Nessa cidade, toda mãe canta a mesma cantiga antes de dormir.",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 1230,
+    "views_youtube": 1231,
     "curtidas_youtube": 27,
     "curtidas_instagram": 109,
     "comentarios_instagram": 0
@@ -122,8 +122,8 @@
     "primeira_fala": "Lá de cima, alguém cantava a minha cantiga. Igualzinha. Só que mais grossa.",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 443,
-    "curtidas_youtube": 3,
+    "views_youtube": 494,
+    "curtidas_youtube": 5,
     "curtidas_instagram": 110,
     "comentarios_instagram": 0
    },
@@ -164,30 +164,6 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "A Iara levou o chuveiro pra rádio",
-    "tipo": "novela",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Na minha cidade, a rádio inteira tem um chuveiro dentro.",
-    "assistiu_pct": 39,
-    "quando": "2026-12-15",
-    "views_youtube": 1252,
-    "curtidas_youtube": 21,
-    "curtidas_instagram": 68,
-    "comentarios_instagram": 0
-   },
-   {
-    "titulo": "O Lobisomem virou babá",
-    "tipo": "solta",
-    "gancho": null,
-    "primeira_fala": "O Lobisomem virou babá, e o menino não queria dormir de jeito nenhum!",
-    "assistiu_pct": 72,
-    "quando": "2026-12-15",
-    "views_youtube": 1793,
-    "curtidas_youtube": 30,
-    "curtidas_instagram": 14,
-    "comentarios_instagram": 0
-   },
-   {
     "titulo": "Toda desculpa vira redemoinho",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
@@ -209,6 +185,18 @@
     "views_youtube": 1610,
     "curtidas_youtube": 21,
     "curtidas_instagram": 38,
+    "comentarios_instagram": 0
+   },
+   {
+    "titulo": "Nessa cidade, na noite de Natal, os bichos falam (Parte 1)",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Nessa cidade, na noite de Natal, os bichos falam.",
+    "assistiu_pct": null,
+    "quando": "2026-12-24",
+    "views_youtube": 305,
+    "curtidas_youtube": 6,
+    "curtidas_instagram": 51,
     "comentarios_instagram": 0
    },
    {
@@ -300,6 +288,18 @@
     "comentarios_instagram": 0
    },
    {
+    "titulo": "Nessa cidade, a rua estica pra quem tem pressa",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Nessa cidade, a rua estica pra quem tem pressa.",
+    "assistiu_pct": null,
+    "quando": "2026-12-25",
+    "views_youtube": 1179,
+    "curtidas_youtube": 18,
+    "curtidas_instagram": 2,
+    "comentarios_instagram": 0
+   },
+   {
     "titulo": "A caixa cheia de vento da Dona Lurdes",
     "tipo": "solta",
     "gancho": "segredo",
@@ -317,7 +317,7 @@
     "primeira_fala": "Nessa cidade, toda pegada aponta pra onde você queria ir.",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 277,
+    "views_youtube": 279,
     "curtidas_youtube": 1,
     "curtidas_instagram": 18,
     "comentarios_instagram": 0
@@ -370,18 +370,6 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "Nessa cidade, na noite de Natal, os bichos falam (Parte 1)",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Nessa cidade, na noite de Natal, os bichos falam.",
-    "assistiu_pct": null,
-    "quando": "2026-12-24",
-    "views_youtube": 266,
-    "curtidas_youtube": 3,
-    "curtidas_instagram": 14,
-    "comentarios_instagram": 0
-   },
-   {
     "titulo": "Nessa cidade, a música do rio só toca pra quem está sozinho",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
@@ -412,9 +400,9 @@
     "primeira_fala": "Na despensa, uma voz pediu segredo. Não era bicho.",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 211,
+    "views_youtube": 216,
     "curtidas_youtube": 2,
-    "curtidas_instagram": 8,
+    "curtidas_instagram": 9,
     "comentarios_instagram": 0
    },
    {
@@ -424,7 +412,7 @@
     "primeira_fala": "Saci! Por que tem vassoura voando na sala?!",
     "assistiu_pct": null,
     "quando": "2026-12-21",
-    "views_youtube": 3,
+    "views_youtube": 4,
     "curtidas_youtube": 0,
     "curtidas_instagram": 6,
     "comentarios_instagram": 0
@@ -438,6 +426,16 @@
     "assistiu_pct": 33,
     "quando": "2026-12-21",
     "views_youtube": 24,
+    "curtidas_youtube": 0
+   },
+   {
+    "titulo": "Nessa cidade, todo relógio parado conta um segredo (Parte 1)",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Nessa cidade, todo relógio parado conta um segredo.",
+    "assistiu_pct": null,
+    "quando": "2026-12-25",
+    "views_youtube": 0,
     "curtidas_youtube": 0
    }
   ],
@@ -468,9 +466,9 @@
    },
    {
     "gancho": "na_minha_cidade",
-    "videos": 10,
+    "videos": 9,
     "media_assistiu_pct": 35,
-    "media_views": 1085
+    "media_views": 1067
    },
    {
     "gancho": "fim_primeiro",
@@ -490,7 +488,7 @@
    "comentarios": 0
   },
   "instagram": {
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   "vencedor": null,
@@ -613,8 +611,8 @@
     "primeira_fala": "Na minha cidade, se o dinheiro acaba, chove na sua cabeça.",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 1438,
-    "curtidas_youtube": 25,
+    "views_youtube": 1455,
+    "curtidas_youtube": 26,
     "curtidas_instagram": 115,
     "comentarios_instagram": 0
    },
@@ -664,18 +662,6 @@
     "views_youtube": 1124,
     "curtidas_youtube": 31,
     "curtidas_instagram": 90,
-    "comentarios_instagram": 0
-   },
-   {
-    "titulo": "A chuva derrubou a festa de duzentos pães",
-    "tipo": "novela",
-    "gancho": "numero",
-    "primeira_fala": "Duzentos pães pra amanhã, e ela só paga depois!",
-    "assistiu_pct": 54,
-    "quando": "2026-12-16",
-    "views_youtube": 990,
-    "curtidas_youtube": 24,
-    "curtidas_instagram": 84,
     "comentarios_instagram": 0
    },
    {
@@ -867,20 +853,10 @@
     "primeira_fala": "Vinte reais só pra ficar parado na feira?!",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 103,
+    "views_youtube": 125,
     "curtidas_youtube": 4,
     "curtidas_instagram": 17,
     "comentarios_instagram": 1
-   },
-   {
-    "titulo": "O saco de farinha de vinte e cinco quilos",
-    "tipo": "solta",
-    "gancho": "pergunta",
-    "primeira_fala": "Você compraria vinte e cinco quilos de farinha?",
-    "assistiu_pct": 42,
-    "quando": "2026-12-17",
-    "views_youtube": 861,
-    "curtidas_youtube": 14
    },
    {
     "titulo": "Ela pagou só cem reais da fatura de quinhentos",
@@ -889,8 +865,20 @@
     "primeira_fala": "Quinhentos reais de fatura. Ela pagou só cem!",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 547,
-    "curtidas_youtube": 25
+    "views_youtube": 585,
+    "curtidas_youtube": 26
+   },
+   {
+    "titulo": "Três pães pelo preço de dois e o lucro sumiu",
+    "tipo": "novela",
+    "gancho": "numero",
+    "primeira_fala": "Três pães pelo preço de dois, e o lucro sumiu!",
+    "assistiu_pct": null,
+    "quando": "2026-12-24",
+    "views_youtube": 427,
+    "curtidas_youtube": 8,
+    "curtidas_instagram": 3,
+    "comentarios_instagram": 0
    },
    {
     "titulo": "Mil seiscentos e vinte e um reais e o fone de oitocentos",
@@ -902,18 +890,6 @@
     "quando": "2026-12-20",
     "views_youtube": 280,
     "curtidas_youtube": 11
-   },
-   {
-    "titulo": "Três pães pelo preço de dois e o lucro sumiu",
-    "tipo": "novela",
-    "gancho": "numero",
-    "primeira_fala": "Três pães pelo preço de dois, e o lucro sumiu!",
-    "assistiu_pct": null,
-    "quando": "2026-12-24",
-    "views_youtube": 390,
-    "curtidas_youtube": 8,
-    "curtidas_instagram": 2,
-    "comentarios_instagram": 0
    },
    {
     "titulo": "Dez parcelas pequenas somaram uma conta grande",
@@ -933,7 +909,7 @@
     "primeira_fala": "Atenção, freguesia! Hoje o pão custa cinco centavos a mais!",
     "assistiu_pct": 81,
     "quando": "2026-12-21",
-    "views_youtube": 168,
+    "views_youtube": 169,
     "curtidas_youtube": 5
    },
    {
@@ -946,6 +922,27 @@
     "quando": "2026-12-22",
     "views_youtube": 328,
     "curtidas_youtube": 10
+   },
+   {
+    "titulo": "O décimo terceiro do Seu Beto acabou antes de janeiro",
+    "tipo": "solta",
+    "gancho": "grito",
+    "inspirado": "IXW0nl4N_gs",
+    "primeira_fala": "Seu Beto, o décimo terceiro já acabou?!",
+    "assistiu_pct": null,
+    "quando": "2026-12-25",
+    "views_youtube": 20,
+    "curtidas_youtube": 1
+   },
+   {
+    "titulo": "Na minha cidade, toda conta atrasada ganha um rabo",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Na minha cidade, toda conta atrasada ganha um rabo.",
+    "assistiu_pct": null,
+    "quando": "2026-12-25",
+    "views_youtube": 0,
+    "curtidas_youtube": 0
    }
   ],
   "ganchos": [
@@ -957,15 +954,15 @@
    },
    {
     "gancho": "numero",
-    "videos": 4,
-    "media_assistiu_pct": 61,
-    "media_views": 810
+    "videos": 3,
+    "media_assistiu_pct": 64,
+    "media_views": 749
    },
    {
     "gancho": "pergunta",
-    "videos": 4,
-    "media_assistiu_pct": 49,
-    "media_views": 752
+    "videos": 3,
+    "media_assistiu_pct": 51,
+    "media_views": 715
    },
    {
     "gancho": "na_minha_cidade",
@@ -997,7 +994,7 @@
    "comentarios": 1
   },
   "instagram": {
-   "curtidas": 11,
+   "curtidas": 13,
    "comentarios": 0
   },
   "vencedor": null,
@@ -1108,7 +1105,7 @@
     "primeira_fala": "O Léo saiu da barbearia com quatro pintinhos no colo!",
     "assistiu_pct": 75,
     "quando": "2026-12-19",
-    "views_youtube": 1075,
+    "views_youtube": 1076,
     "curtidas_youtube": 11,
     "curtidas_instagram": 67,
     "comentarios_instagram": 7
@@ -1132,9 +1129,9 @@
     "primeira_fala": "O Léo saiu do brechó com a camiseta piando!",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 740,
-    "curtidas_youtube": 11,
-    "curtidas_instagram": 11,
+    "views_youtube": 901,
+    "curtidas_youtube": 13,
+    "curtidas_instagram": 13,
     "comentarios_instagram": 0
    },
    {
@@ -1156,7 +1153,7 @@
     "primeira_fala": "Com quem o Léo fala sozinho às seis da manhã?",
     "assistiu_pct": null,
     "quando": "2026-12-23",
-    "views_youtube": 543,
+    "views_youtube": 550,
     "curtidas_youtube": 13,
     "curtidas_instagram": 6,
     "comentarios_instagram": 0
@@ -1179,7 +1176,7 @@
     "gancho": "fim_primeiro",
     "videos": 1,
     "media_assistiu_pct": 75,
-    "media_views": 1075
+    "media_views": 1076
    },
    {
     "gancho": "fedor",
@@ -1217,8 +1214,8 @@
     "instagram": 17
    },
    "agora": {
-    "youtube": 724,
-    "instagram": 63
+    "youtube": 730,
+    "instagram": 64
    },
    "episodios": {
     "1": {
@@ -1278,16 +1275,16 @@
      "ik": 0
     },
     "8": {
-     "yc": 11,
+     "yc": 13,
      "yk": 1,
-     "curtidas": 22,
+     "curtidas": 26,
      "comentarios": 1,
-     "ic": 11,
+     "ic": 13,
      "ik": 0
     }
    },
-   "seguidores_novos": 129,
-   "total": 786.5
+   "seguidores_novos": 136,
+   "total": 804.5
   }
  }
 }
