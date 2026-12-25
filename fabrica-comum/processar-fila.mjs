@@ -3,7 +3,7 @@
 //   voz → legenda → música → render (auto.mjs) → agenda no YouTube (publicar.mjs --agendar) [+ TikTok se ligado].
 // agendar.json (opcional): { "shorts": "2026-12-01T08:00:00-03:00", "longo": "...", "tiktok": "..." }  (sem ele: publica já)
 // Uso: node processar-fila.mjs [--max 6] [--so <canal/id>]
-import fs from "node:fs";
+import fs from "node:fs"; import assert from "node:assert";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
@@ -18,6 +18,12 @@ const TIKTOK = process.env.TIKTOK_ATIVO === "1";
 const lerJ = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return d; } };
 
 const PAUSA = fs.existsSync(path.join(RAIZ, "PAUSADO.md")); // segura só as séries novas
+// parte dos vídeos barrada pelo limite diário do YouTube: refaz 20 h depois, enquanto a hora do vídeo não passou (publicar.mjs pula o que já subiu)
+const faltou = (f, ag) => !!f.erros?.length && /uploadLimitExceeded/.test(f.saidas) && Date.now() - new Date(f.quando) > 20 * 3600e3 && Date.now() < new Date(ag.longo || ag.shorts);
+if (args.includes("--teste")) {
+  const f = (h, erros = ["--corte=1"]) => ({ erros, saidas: ["uploadLimitExceeded"], quando: new Date(Date.now() - h * 3600e3) }), em = (h) => ({ longo: new Date(Date.now() + h * 3600e3) });
+  assert.deepEqual([faltou(f(21), em(5)), faltou(f(3), em(5)), faltou(f(21), em(-1)), faltou(f(21, []), em(5)), faltou({ quando: 0 }, em(5))], [true, false, false, false, false]); console.log("ok"); process.exit(0);
+}
 const itens = [];
 for (const canal of ["lendas", "nico", "juca"]) {
   const d = path.join(FILA, canal);
@@ -25,7 +31,8 @@ for (const canal of ["lendas", "nico", "juca"]) {
   if (canal === "juca" && !/^YT_REFRESH_TOKEN=\S/m.test(fs.existsSync(path.join(RAIZ, "fabrica-juca/.env.local")) ? fs.readFileSync(path.join(RAIZ, "fabrica-juca/.env.local"), "utf8") : "")) { console.log("juca: esperando a autorização do YouTube"); continue; } // sem chave não gasta tentativa
   for (const id of fs.readdirSync(d).sort()) {
     const p = path.join(d, id);
-    if (!fs.existsSync(path.join(p, "roteiro.json")) || fs.existsSync(path.join(p, "feito.json"))) continue;
+    const f0 = lerJ(path.join(p, "feito.json"));
+    if (!fs.existsSync(path.join(p, "roteiro.json")) || (f0 && !faltou(f0, lerJ(path.join(p, "agendar.json"), {})))) continue;
     if (SO && SO !== `${canal}/${id}`) continue;
     if (PAUSA && ["pensao", "padaria", "leo", "juca"].includes(lerJ(path.join(p, "roteiro.json"))?.serie)) { console.log(`pausado pelo dono: ${canal}/${id}`); continue; }
     const err = lerJ(path.join(p, "erro.json"), { tentativas: 0 });
@@ -45,6 +52,7 @@ for (const it of itens.slice(0, MAX)) {
   try {
     fs.mkdirSync(pasta, { recursive: true });
     fs.copyFileSync(path.join(it.p, "roteiro.json"), path.join(pasta, "roteiro.json"));
+    const antes = lerJ(path.join(it.p, "feito.json")); if (antes) fs.writeFileSync(path.join(pasta, "publicado.json"), JSON.stringify(antes.publicado));
     const rot = lerJ(path.join(pasta, "roteiro.json"));
     rot.canal = it.canal;
     fs.writeFileSync(path.join(pasta, "roteiro.json"), JSON.stringify(rot));

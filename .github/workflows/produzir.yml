@@ -38,7 +38,7 @@ jobs:
         id: pend
         run: |
           n=0
-          for r in fila/*/*/roteiro.json; do [ -e "$r" ] || continue; d=$(dirname "$r"); [ -e "$d/feito.json" ] && continue; n=$((n+1)); done
+          for r in fila/*/*/roteiro.json; do [ -e "$r" ] || continue; d=$(dirname "$r"); [ -e "$d/feito.json" ] && ! grep -q uploadLimitExceeded "$d/feito.json" && continue; n=$((n+1)); done
           echo "n=$n" >> "$GITHUB_OUTPUT"; echo "pendentes: $n"
 
       - name: Instalar ffmpeg e dependências
