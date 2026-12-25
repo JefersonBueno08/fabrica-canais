@@ -4,6 +4,20 @@
  "agendamento_provado": true,
  "videos": [
   {
+   "quando": "2027-01-01 11:00",
+   "titulo": "Um ano com a tela da cerca amarrada com barbante",
+   "produto": "Kit 100 abraçadeiras de nylon",
+   "produto_id": "1734420185980830987",
+   "preco": "R$ 14,90",
+   "link_produto": "https://shop.tiktok.com/br/pdp/1734420185980830987",
+   "link_video": "",
+   "status": "agendado",
+   "legenda": "Um ano com a tela da cerca amarrada com barbante 🐔🪢 Você amarra com barbante ou com arame? História inventada, produto de verdade no carrinho laranja. #achadinhos #quintal #tiktokshop",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "quando": "2026-12-31 11:00",
    "titulo": "Um ano usando o cinto furado com prego",
    "produto": "Alicate furador de cinto",
@@ -192,7 +206,7 @@
    "id": "1734420185980830987",
    "preco": "R$ 14,90",
    "link": "https://shop.tiktok.com/br/pdp/1734420185980830987",
-   "uso": "na fila"
+   "uso": "1 vídeo agendado para 01/01"
   },
   {
    "nome": "Mini seladora de embalagens USB",
