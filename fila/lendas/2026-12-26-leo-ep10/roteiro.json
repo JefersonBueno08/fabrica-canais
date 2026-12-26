@@ -1,0 +1,429 @@
+{
+ "serie": "leo",
+ "modelo": "cidade",
+ "episodio": 10,
+ "instagram": true,
+ "gancho": "numero",
+ "titulo": "O Novo Léo: dia 10",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "10/30"
+  ],
+  [
+   "COFRE",
+   "R$ 68",
+   "verde"
+  ],
+  [
+   "BAILE EM",
+   "21 dias"
+  ]
+ ],
+ "cofre": {
+  "total_contado": 828,
+  "entrou": 42.5,
+  "gastou": 40,
+  "sobrou": 28
+ },
+ "leo": {
+  "sujo": false,
+  "cabelo": "cortado",
+  "roupa": "camiseta",
+  "mosca": false
+ },
+ "votacao": {
+  "quem": "leo",
+  "A": {
+   "fala": "compra um buquê de margaridas por vinte reais.",
+   "carta": [
+    "Buquê de",
+    "margaridas"
+   ],
+   "icone": "coracao"
+  },
+  "B": {
+   "fala": "paga cinco reais pra Dona Lurdes ajustar a calça.",
+   "carta": [
+    "Ajustar a",
+    "calça"
+   ],
+   "icone": "presente"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "Vocês juntaram R$ 42,50 e o Léo comprou uma calça de palhaço gigante 👖",
+  "descricao": "O Léo gastou R$ 40 numa calça enorme, e a Clara convidou o Léo pra música na praça. Buquê ou ajustar a calça? Comenta A ou B.\nO dinheiro do Léo é de mentirinha e só existe no desenho.\n#desenhoanimado #novelaanimada #historiasanimadas",
+  "tags": [
+   "desenho animado",
+   "novela animada",
+   "história animada",
+   "o novo léo",
+   "vocês decidem",
+   "comédia",
+   "calça"
+  ],
+  "tiktok": "O Léo comprou uma calça de palhaço gigante 👖 Comenta A ou B! #desenhoanimado #novelaanimada"
+ },
+ "cenas": [
+  {
+   "fala": "Quarenta reais por uma calça de palhaço gigante!",
+   "quem": "leo",
+   "destaque": [
+    "Quarenta",
+    "gigante"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "gigante",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "leo",
+       "pose": "comemora"
+      }
+     ]
+    }
+   ],
+   "grande": {
+    "texto": "R$ 40",
+    "cor": "amarelo",
+    "quando": "Quarenta"
+   },
+   "camera": "rosto",
+   "tranco": {
+    "quando": "gigante"
+   }
+  },
+  {
+   "fala": "Vocês juntaram quarenta e dois reais e meio!",
+   "destaque": [
+    "juntaram",
+    "meio"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 42,50",
+    "cor": "verde",
+    "quando": "quarenta"
+   },
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 68",
+     "cor": "verde",
+     "quando": "meio"
+    }
+   }
+  },
+  {
+   "fala": "Gente pediu calça e dança. Vou fazer as duas!",
+   "quem": "leo",
+   "destaque": [
+    "calça",
+    "dança"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "presente",
+     "lugar": "alto_direita",
+     "quando": "calça"
+    },
+    {
+     "tipo": "musica",
+     "lugar": "alto_esquerda",
+     "quando": "dança"
+    }
+   ]
+  },
+  {
+   "fala": "Calça G, bem larga, quarenta reais. Vai levar?",
+   "quem": "freguesa",
+   "destaque": [
+    "larga",
+    "quarenta"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "explica"
+    },
+    {
+     "quem": "leo",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Pagou quarenta, e sobraram vinte e oito reais.",
+   "destaque": [
+    "Pagou",
+    "sobraram"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "No cofre",
+      "68"
+     ],
+     [
+      "Calça",
+      "- 40"
+     ]
+    ],
+    "total": "SOBRAM R$ 28"
+   },
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 28",
+     "cor": "amarelo",
+     "quando": "sobraram"
+    }
+   }
+  },
+  {
+   "fala": "A calça subiu até o peito, e a barra virou sanfona.",
+   "destaque": [
+    "peito",
+    "sanfona"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "afasta",
+   "tranco": {
+    "quando": "sanfona"
+   }
+  },
+  {
+   "fala": "Fio, Gel, Pente, saiam do bolso! Vou ver a Clara!",
+   "quem": "leo",
+   "destaque": [
+    "saiam",
+    "Clara"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": "alto_esquerda",
+     "quando": "bolso"
+    },
+    {
+     "tipo": "pintinho",
+     "lugar": "alto_direita",
+     "quando": "saiam"
+    }
+   ]
+  },
+  {
+   "fala": "O Léo foi andando, e a calça fazia: ploft, ploft!",
+   "destaque": [
+    "andando",
+    "ploft"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante",
+     "lugar": [
+      540,
+      0.55
+     ],
+     "anda": -80
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "lugar": "alto_direita",
+     "texto": "PLOFT",
+     "quando": "ploft"
+    }
+   ]
+  },
+  {
+   "fala": "Que calça! Cabe uma família inteira aí dentro.",
+   "quem": "clara",
+   "destaque": [
+    "calça",
+    "família"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "É... é um modelo com bolso pra pintinho!",
+   "quem": "leo",
+   "destaque": [
+    "modelo",
+    "pintinho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Do bolso, um pintinho espiou e piou: pi!",
+   "destaque": [
+    "espiou",
+    "piou"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "lugar": "alto_direita",
+     "texto": "PI!",
+     "quando": "piou"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Gostei do bolso. Sábado tem música na praça, Léo.",
+   "quem": "clara",
+   "destaque": [
+    "bolso",
+    "Sábado"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz"
+    },
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "tudo",
+    "quando": "Sábado"
+   }
+  },
+  {
+   "fala": "Ela falou de mim! Curtida, um real. Seguidor novo, dois!",
+   "quem": "leo",
+   "destaque": [
+    "mim",
+    "seguidor"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "Mas o cofre tem só vinte e oito reais pro sábado.",
+   "destaque": [
+    "cofre",
+    "vinte"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa"
+    }
+   ],
+   "placar": {
+    "BAILE EM": {
+     "texto": "21 dias",
+     "cor": "amarelo",
+     "quando": "cofre"
+    }
+   }
+  },
+  {
+   "fala": "Quarenta reais de calça de palhaço gigante. E agora, Léo?",
+   "destaque": [
+    "Quarenta",
+    "gigante"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": "rosto"
+  }
+ ]
+}

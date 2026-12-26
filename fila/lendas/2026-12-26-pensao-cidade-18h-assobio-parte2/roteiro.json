@@ -1,0 +1,689 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "segredo",
+ "titulo": "Nessa cidade, todo assobio de noite ganha uma resposta (Parte 2)",
+ "musica": "calma",
+ "placar": [
+  [
+   "ASSOBIO",
+   "?",
+   "azul"
+  ],
+  [
+   "RESPOSTA",
+   "?",
+   "roxo"
+  ],
+  [
+   "SACI",
+   "?",
+   "vermelho"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "Nessa cidade, todo assobio de noite ganha uma resposta 🌙 (Parte 2)",
+  "descricao": "Quem respondeu ao Saci do fundo do poço? Depois de cem anos, a resposta subiu a escada, assobiando.\nQuem está esperando uma resposta do seu assobio? Comenta aí!\n#nessacidade #lendasbrasileiras #folclorebrasileiro #desenhoanimado #historiaanimada",
+  "tags": [
+   "nessa cidade",
+   "lendas brasileiras",
+   "folclore brasileiro",
+   "assobio",
+   "saci",
+   "poço",
+   "desenho animado",
+   "história animada"
+  ],
+  "tiktok": "Nessa cidade, todo assobio de noite ganha uma resposta 🌙 (Parte 2) Quem respondeu? #nessacidade #folclorebrasileiro #desenhoanimado"
+ },
+ "cenas": [
+  {
+   "fala": "O poço respondeu ao Saci. Eu descobri quem foi.",
+   "quem": "lobisomem",
+   "destaque": [
+    "poço",
+    "descobri"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "alerta",
+     "lugar": "alto_direita",
+     "quando": "respondeu"
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "tudo",
+    "quando": "quem"
+   },
+   "tranco": {
+    "quando": "respondeu"
+   }
+  },
+  {
+   "fala": "Quem está aí embaixo?! Responde!",
+   "quem": "saci",
+   "destaque": [
+    "embaixo",
+    "Responde"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "O assobio voltou, e mais perto, como quem sobe uma escada.",
+   "quem": "lobisomem",
+   "destaque": [
+    "perto",
+    "escada"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "centro",
+     "texto": "FIU",
+     "quando": "perto"
+    }
+   ],
+   "placar": {
+    "RESPOSTA": {
+     "texto": "SUBINDO",
+     "cor": "roxo",
+     "quando": "escada"
+    }
+   }
+  },
+  {
+   "fala": "Fiu! Fiu de volta. Fiu! Mais perto. O Saci quase desmaiou.",
+   "quem": "lobisomem",
+   "destaque": [
+    "Fiu",
+    "desmaiou"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_esquerda",
+     "texto": "FIU",
+     "quando": "Fiu"
+    }
+   ]
+  },
+  {
+   "fala": "Se for assombração, eu sou neto de assombração!",
+   "quem": "saci",
+   "destaque": [
+    "assombração",
+    "neto"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Eu, escondido atrás do poço, tremia mais que ele.",
+   "quem": "lobisomem",
+   "destaque": [
+    "escondido",
+    "tremia"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Aí eu pisei num graveto. Crec! O Saci me viu.",
+   "quem": "lobisomem",
+   "destaque": [
+    "graveto",
+    "Crec"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "susto"
+    },
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "lugar": "alto_esquerda",
+     "texto": "CREC",
+     "quando": "Crec"
+    }
+   ],
+   "tranco": {
+    "quando": "Crec"
+   }
+  },
+  {
+   "fala": "Lobisomem! Foi você que assobiou?!",
+   "quem": "saci",
+   "destaque": [
+    "Lobisomem",
+    "assobiou"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "bravo"
+    }
+   ]
+  },
+  {
+   "fala": "Eu nem sei assobiar! Tentei uma vez, só saiu cuspe.",
+   "quem": "lobisomem",
+   "destaque": [
+    "assobiar",
+    "cuspe"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "vergonha"
+    }
+   ]
+  },
+  {
+   "fala": "A Iara chegou de toalha na cabeça, e a Dona Lurdes, de bobe.",
+   "quem": "lobisomem",
+   "destaque": [
+    "toalha",
+    "bobe"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "iara",
+     "pose": "susto",
+     "lugar": [
+      400,
+      0.5
+     ]
+    },
+    {
+     "quem": "lurdes",
+     "pose": "susto",
+     "lugar": [
+      700,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Quem assobia a essa hora?! Tenho hóspede dormindo!",
+   "quem": "lurdes",
+   "destaque": [
+    "assobia",
+    "hóspede"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "bravo"
+    }
+   ]
+  },
+  {
+   "fala": "A vila inteira fez roda em volta do poço, de pijama.",
+   "quem": "lobisomem",
+   "destaque": [
+    "roda",
+    "pijama"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "normal",
+     "lugar": [
+      300,
+      0.45
+     ]
+    },
+    {
+     "quem": "iara",
+     "pose": "normal",
+     "lugar": [
+      540,
+      0.5
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "normal",
+     "lugar": [
+      780,
+      0.45
+     ]
+    }
+   ],
+   "camera": "afasta"
+  },
+  {
+   "fala": "Foi aí que duas mãozinhas agarraram a borda do poço.",
+   "quem": "lobisomem",
+   "destaque": [
+    "mãozinhas",
+    "borda"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "lanterna": {
+    "de": [
+     540,
+     200
+    ],
+    "para": [
+     540,
+     1000
+    ],
+    "acende": "mãozinhas"
+   },
+   "pausa": 0.5,
+   "tranco": {
+    "quando": "agarraram"
+   }
+  },
+  {
+   "fala": "Subiu um gorrinho vermelho, pequenininho!",
+   "quem": "lobisomem",
+   "destaque": [
+    "gorrinho",
+    "pequenininho"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "tamanho": "pequeno",
+     "roupa": "#f2c230"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "gorrinho"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Mano! Você parou de assobiar e eu acordei!",
+   "quem": "saci",
+   "destaque": [
+    "parou",
+    "acordei"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora",
+     "tamanho": "pequeno",
+     "roupa": "#f2c230"
+    }
+   ],
+   "placar": {
+    "RESPOSTA": {
+     "texto": "O IRMÃO",
+     "cor": "roxo",
+     "quando": "Mano"
+    }
+   }
+  },
+  {
+   "fala": "O Saci congelou de novo. Agora de emoção.",
+   "quem": "lobisomem",
+   "destaque": [
+    "congelou",
+    "emoção"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "susto"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Cem anos atrás, o irmãozinho dele caiu no poço, atrás de um redemoinho.",
+   "quem": "lobisomem",
+   "destaque": [
+    "redemoinho",
+    "poço"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "triste",
+     "tamanho": "pequeno",
+     "roupa": "#f2c230",
+     "lugar": [
+      540,
+      0.4
+     ]
+    }
+   ],
+   "lembranca": true
+  },
+  {
+   "fala": "Desde então, o Saci assobia a mesma nota, toda noite, chamando por ele.",
+   "quem": "lobisomem",
+   "destaque": [
+    "nota",
+    "chamando"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "centro",
+     "texto": "FIU...",
+     "quando": "nota"
+    }
+   ],
+   "lembranca": true
+  },
+  {
+   "fala": "Eu respondia, mano! Mas era nota de ninar, e eu dormia!",
+   "quem": "saci",
+   "destaque": [
+    "ninar",
+    "dormia"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "explica",
+     "tamanho": "pequeno",
+     "roupa": "#f2c230"
+    }
+   ],
+   "placar": {
+    "ASSOBIO": {
+     "texto": "DE NINAR",
+     "cor": "azul",
+     "quando": "ninar"
+    }
+   }
+  },
+  {
+   "fala": "A resposta vinha ao contrário: ele dormia de cabeça pra baixo!",
+   "quem": "lobisomem",
+   "destaque": [
+    "contrário",
+    "cabeça"
+   ],
+   "fundo": "noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "normal",
+     "tamanho": "pequeno",
+     "roupa": "#f2c230",
+     "lugar": [
+      540,
+      0.45
+     ]
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "Eu ninei meu irmão por cem anos?! Desculpa, mano!",
+   "quem": "saci",
+   "destaque": [
+    "ninei",
+    "Desculpa"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Os dois se abraçaram pulando, cada um com sua perna só.",
+   "quem": "lobisomem",
+   "destaque": [
+    "abraçaram",
+    "perna"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": [
+      430,
+      0.55
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "feliz",
+     "lugar": [
+      660,
+      0.4
+     ],
+     "tamanho": "pequeno",
+     "roupa": "#f2c230"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto_direita",
+     "quando": "abraçaram"
+    }
+   ],
+   "placar": {
+    "SACI": {
+     "texto": "ABRAÇO",
+     "cor": "vermelho",
+     "quando": "abraçaram"
+    }
+   }
+  },
+  {
+   "fala": "A vila aplaudiu. Até a Dona Lurdes fungou.",
+   "quem": "lobisomem",
+   "destaque": [
+    "aplaudiu",
+    "fungou"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lurdes",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "Foi o redemoinho! Ele sempre devolve o que levou!",
+   "quem": "saci",
+   "destaque": [
+    "redemoinho",
+    "devolve"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "Aí o irmãozinho assobiou uma nota nova, alegre e fininha.",
+   "quem": "lobisomem",
+   "destaque": [
+    "nova",
+    "fininha"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "centro",
+     "texto": "FIU!",
+     "quando": "nova"
+    }
+   ]
+  },
+  {
+   "fala": "E o Saci assobiou junto. Pela primeira vez, ninguém dormiu.",
+   "quem": "lobisomem",
+   "destaque": [
+    "junto",
+    "ninguém"
+   ],
+   "fundo": "cidade_noite",
+   "personagens": [
+    {
+     "quem": "saci",
+     "pose": "canta",
+     "lugar": [
+      430,
+      0.55
+     ]
+    },
+    {
+     "quem": "saci",
+     "pose": "canta",
+     "lugar": [
+      660,
+      0.4
+     ],
+     "tamanho": "pequeno",
+     "roupa": "#f2c230"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "alto_esquerda",
+     "quando": "junto"
+    },
+    {
+     "tipo": "estrela",
+     "lugar": "alto_direita",
+     "quando": "ninguém"
+    }
+   ],
+   "tranco": {
+    "quando": "junto"
+   }
+  },
+  {
+   "fala": "Às vezes a resposta demora cem anos. Mas ela sobe até você.",
+   "quem": "lobisomem",
+   "destaque": [
+    "demora",
+    "sobe"
+   ],
+   "fundo": "noite",
+   "objetos": [
+    {
+     "tipo": "estrela",
+     "lugar": "centro",
+     "quando": "sobe"
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "E você, quem está esperando uma resposta sua?",
+   "quem": "lobisomem",
+   "destaque": [
+    "você",
+    "resposta"
+   ],
+   "fundo": "rua_noite",
+   "personagens": [
+    {
+     "quem": "lobisomem",
+     "pose": "pensa",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "rosto",
+    "para": "tudo",
+    "quando": "resposta"
+   }
+  }
+ ]
+}

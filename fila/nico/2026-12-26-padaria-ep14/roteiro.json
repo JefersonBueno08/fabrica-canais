@@ -1,0 +1,328 @@
+{
+ "serie": "padaria",
+ "episodio": 14,
+ "titulo": "O forno quebrou e a reserva de R$ 38 salvou o sábado",
+ "gancho": "pergunta",
+ "musica": "animada",
+ "avulso": false,
+ "placar": [
+  [
+   "DIA",
+   "7/7"
+  ],
+  [
+   "NO CAIXA",
+   "R$ 38",
+   "amarelo"
+  ],
+  [
+   "DÍVIDA",
+   "R$ 436",
+   "amarelo"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "O forno quebrou, e a reserva de R$ 38 salvou o sábado 🥖",
+  "descricao": "Padaria da Cida, dia 7 de 7: o forno quebrou, o conserto custou R$ 30, e a reserva de R$ 38 deixou a padaria abrir. A dívida está em R$ 436.\nComenta A ou B: o mais votado decide o próximo episódio! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "reserva",
+   "imprevisto",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "O forno quebrou e a reserva salvou o sábado 🥖 Comenta A ou B! Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "E se o forno quebrar com só trinta e oito reais?",
+   "quem": "teo",
+   "destaque": [
+    "forno",
+    "trinta"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 38",
+    "cor": "amarelo",
+    "quando": "trinta"
+   },
+   "tranco": {
+    "quando": "quebrar"
+   }
+  },
+  {
+   "fala": "O Téo guardou os trinta e oito reais de reserva.",
+   "destaque": [
+    "guardou",
+    "reserva"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "normal"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "moeda",
+     "lugar": "alto_direita",
+     "quando": "reserva"
+    }
+   ]
+  },
+  {
+   "fala": "Reserva é dinheiro parado pro dia em que dá errado.",
+   "quem": "cida",
+   "destaque": [
+    "Reserva",
+    "errado"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Mas eu queria farinha pra uma fornada nova de sábado!",
+   "quem": "teo",
+   "destaque": [
+    "farinha",
+    "sábado"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ]
+  },
+  {
+   "fala": "No sábado, às seis da manhã, o forno fez tec e apagou.",
+   "destaque": [
+    "forno",
+    "apagou"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "carimbo": {
+    "texto": "FORNO QUEBRADO",
+    "cor": "vermelho",
+    "quando": "apagou"
+   },
+   "tranco": {
+    "quando": "tec"
+   }
+  },
+  {
+   "fala": "Sem forno, sem pão! O que eu faço, vó?!",
+   "quem": "teo",
+   "destaque": [
+    "forno",
+    "faço"
+   ],
+   "fundo": "cozinha_noite",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Troco a resistência do forno. São trinta reais.",
+   "quem": "cliente",
+   "destaque": [
+    "resistência",
+    "trinta"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "explica"
+    },
+    {
+     "quem": "teo",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "chave",
+     "lugar": "alto_direita",
+     "quando": "resistência"
+    }
+   ]
+  },
+  {
+   "fala": "Trinta e oito menos trinta: sobram oito reais.",
+   "quem": "cida",
+   "destaque": [
+    "trinta",
+    "sobram"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Reserva",
+      "38"
+     ],
+     [
+      "Conserto",
+      "- 30"
+     ]
+    ],
+    "total": "SOBRAM R$ 8"
+   },
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 8",
+     "cor": "amarelo",
+     "quando": "sobram"
+    }
+   }
+  },
+  {
+   "fala": "Sem a reserva, eu fechava a padaria o sábado inteiro!",
+   "quem": "teo",
+   "destaque": [
+    "reserva",
+    "sábado"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "O forno voltou a funcionar, e a fornada saiu quentinha.",
+   "destaque": [
+    "forno",
+    "quentinha"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto_direita",
+     "quando": "quentinha"
+    }
+   ]
+  },
+  {
+   "fala": "Reserva não é gasto, Téo. É um guarda-chuva pro dia ruim.",
+   "quem": "cida",
+   "destaque": [
+    "Reserva",
+    "guarda-chuva"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "A dívida está em quatrocentos e trinta e seis, e a próxima parcela vem aí.",
+   "destaque": [
+    "dívida",
+    "parcela"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "placar": {
+    "DÍVIDA": {
+     "texto": "R$ 436",
+     "cor": "amarelo",
+     "quando": "dívida"
+    }
+   }
+  },
+  {
+   "fala": "E se o forno quebrar de novo? Agora o Téo guarda mais.",
+   "destaque": [
+    "forno",
+    "guarda"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ]
+  }
+ ],
+ "votacao": {
+  "quem": "teo",
+  "A": {
+   "fala": "vende pão de queijo quentinho no fim da tarde.",
+   "carta": [
+    "Pão de queijo",
+    "no fim da tarde"
+   ],
+   "icone": "pao"
+  },
+  "B": {
+   "fala": "faz um combo de café com pão pro Ano-Novo.",
+   "carta": [
+    "Combo de",
+    "Ano-Novo"
+   ],
+   "icone": "presente"
+  }
+ }
+}
