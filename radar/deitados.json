@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-25T21:33:45.895Z",
+ "quando": "2026-12-26T06:33:38.591Z",
  "canais": {
   "lendas": {
    "avisos": [],
@@ -524,14 +524,6 @@
      "assistiu_segundos": 214
     },
     {
-     "id": "EY1b_KLM7kQ",
-     "titulo": "E se uma dívida de R$ 50 DOBRASSE todo dia?",
-     "dia": "2026-12-05",
-     "views": 4,
-     "assistiu_pct": 26,
-     "assistiu_segundos": 214
-    },
-    {
      "id": "scQYx-uFbnM",
      "titulo": "Padaria da Cida: os 5 primeiros dias de uma vez 🥖",
      "dia": "2026-12-18",
@@ -562,6 +554,12 @@
      "views": 2,
      "assistiu_pct": 1,
      "assistiu_segundos": 3
+    },
+    {
+     "id": "e2HxYAlJinM",
+     "titulo": "Padaria da Cida: a nova parcela, do dia 1 ao 4 de uma vez 🥖",
+     "dia": "2026-12-25",
+     "views": 0
     },
     {
      "id": "3KNMUTFtcYo",
@@ -675,7 +673,7 @@
      "id": "Cxj5qW4la3U",
      "titulo": "E se você não pudesse soltar um balão de 3 metros por 8 anos?",
      "dia": "2026-12-23",
-     "views": 55,
+     "views": 66,
      "assistiu_pct": 35,
      "assistiu_segundos": 218,
      "curva": []

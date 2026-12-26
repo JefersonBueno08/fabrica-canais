@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-25T21:31:48.155Z",
+ "quando": "2026-12-26T06:33:29.547Z",
  "lendas": {
   "episodio": 8,
   "A": 1,
@@ -92,11 +92,23 @@
   "comentarios_destaque": [],
   "ultimos_videos": [
    {
+    "titulo": "Nessa cidade, a Cuca só entra onde ninguém está cantando 🌙 (Parte 1)",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Nessa cidade, toda mãe canta a mesma cantiga antes de dormir.",
+    "assistiu_pct": 63,
+    "quando": "2026-12-23",
+    "views_youtube": 1244,
+    "curtidas_youtube": 27,
+    "curtidas_instagram": 109,
+    "comentarios_instagram": 0
+   },
+   {
     "titulo": "Toda simpatia funciona só pro vizinho",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Na minha cidade, toda simpatia funciona, mas só pro vizinho.",
-    "assistiu_pct": 40,
+    "assistiu_pct": 39,
     "quando": "2026-12-21",
     "views_youtube": 1338,
     "curtidas_youtube": 32,
@@ -104,15 +116,15 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "Nessa cidade, a Cuca só entra onde ninguém está cantando 🌙 (Parte 1)",
+    "titulo": "Nessa cidade, a cantiga não espantava a Cuca 🌙 (Parte 2)",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
-    "primeira_fala": "Nessa cidade, toda mãe canta a mesma cantiga antes de dormir.",
-    "assistiu_pct": 63,
+    "primeira_fala": "Lá de cima, alguém cantava a minha cantiga. Igualzinha. Só que mais grossa.",
+    "assistiu_pct": 30,
     "quando": "2026-12-23",
-    "views_youtube": 1234,
-    "curtidas_youtube": 27,
-    "curtidas_instagram": 109,
+    "views_youtube": 620,
+    "curtidas_youtube": 8,
+    "curtidas_instagram": 110,
     "comentarios_instagram": 0
    },
    {
@@ -125,18 +137,6 @@
     "views_youtube": 2436,
     "curtidas_youtube": 55,
     "curtidas_instagram": 69,
-    "comentarios_instagram": 0
-   },
-   {
-    "titulo": "Nessa cidade, a cantiga não espantava a Cuca 🌙 (Parte 2)",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Lá de cima, alguém cantava a minha cantiga. Igualzinha. Só que mais grossa.",
-    "assistiu_pct": 30,
-    "quando": "2026-12-23",
-    "views_youtube": 592,
-    "curtidas_youtube": 8,
-    "curtidas_instagram": 110,
     "comentarios_instagram": 0
    },
    {
@@ -158,9 +158,21 @@
     "primeira_fala": "Nessa cidade, à meia-noite, toda sombra sai pra passear.",
     "assistiu_pct": 27,
     "quando": "2026-12-22",
-    "views_youtube": 37,
+    "views_youtube": 38,
     "curtidas_youtube": 1,
     "curtidas_instagram": 96,
+    "comentarios_instagram": 0
+   },
+   {
+    "titulo": "Nessa cidade, todo relógio parado conta um segredo (Parte 1)",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Nessa cidade, todo relógio parado conta um segredo.",
+    "assistiu_pct": null,
+    "quando": "2026-12-25",
+    "views_youtube": 35,
+    "curtidas_youtube": 0,
+    "curtidas_instagram": 75,
     "comentarios_instagram": 0
    },
    {
@@ -176,26 +188,14 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "Nessa cidade, todo relógio parado conta um segredo (Parte 1)",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Nessa cidade, todo relógio parado conta um segredo.",
-    "assistiu_pct": null,
-    "quando": "2026-12-25",
-    "views_youtube": 8,
-    "curtidas_youtube": 0,
-    "curtidas_instagram": 75,
-    "comentarios_instagram": 0
-   },
-   {
     "titulo": "Nessa cidade, na noite de Natal, os bichos falam (Parte 1)",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Nessa cidade, na noite de Natal, os bichos falam.",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 365,
-    "curtidas_youtube": 7,
+    "views_youtube": 438,
+    "curtidas_youtube": 8,
     "curtidas_instagram": 51,
     "comentarios_instagram": 0
    },
@@ -218,7 +218,7 @@
     "primeira_fala": "Na minha cidade, o Lobisomem uiva música de ninar.",
     "assistiu_pct": 63,
     "quando": "2026-12-16",
-    "views_youtube": 1696,
+    "views_youtube": 1697,
     "curtidas_youtube": 39
    },
    {
@@ -272,7 +272,7 @@
     "primeira_fala": "Você pagaria pra aprender a cantar no chuveiro?",
     "assistiu_pct": 40,
     "quando": "2026-12-16",
-    "views_youtube": 1321,
+    "views_youtube": 1322,
     "curtidas_youtube": 23,
     "curtidas_instagram": 8,
     "comentarios_instagram": 0
@@ -284,7 +284,7 @@
     "primeira_fala": "Nessa cidade, a rua estica pra quem tem pressa.",
     "assistiu_pct": null,
     "quando": "2026-12-25",
-    "views_youtube": 1257,
+    "views_youtube": 1268,
     "curtidas_youtube": 19,
     "curtidas_instagram": 2,
     "comentarios_instagram": 0
@@ -378,7 +378,7 @@
     "primeira_fala": "Nessa cidade, a música do rio só toca pra quem está sozinho.",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 16,
+    "views_youtube": 17,
     "curtidas_youtube": 1,
     "curtidas_instagram": 20,
     "comentarios_instagram": 0
@@ -396,13 +396,25 @@
     "comentarios_instagram": 0
    },
    {
+    "titulo": "Nessa cidade, todo relógio parado conta um segredo (Parte 2)",
+    "tipo": "solta",
+    "gancho": "grito",
+    "primeira_fala": "Quem está batendo na minha porta a essa hora?!",
+    "assistiu_pct": null,
+    "quando": "2026-12-25",
+    "views_youtube": 1,
+    "curtidas_youtube": 0,
+    "curtidas_instagram": 19,
+    "comentarios_instagram": 0
+   },
+   {
     "titulo": "Nessa cidade, na noite de Natal, os bichos falam (Parte 2)",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Na despensa, uma voz pediu segredo. Não era bicho.",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 217,
+    "views_youtube": 273,
     "curtidas_youtube": 2,
     "curtidas_instagram": 9,
     "comentarios_instagram": 0
@@ -429,16 +441,6 @@
     "quando": "2026-12-21",
     "views_youtube": 24,
     "curtidas_youtube": 0
-   },
-   {
-    "titulo": "Nessa cidade, todo relógio parado conta um segredo (Parte 2)",
-    "tipo": "solta",
-    "gancho": "grito",
-    "primeira_fala": "Quem está batendo na minha porta a essa hora?!",
-    "assistiu_pct": null,
-    "quando": "2026-12-25",
-    "views_youtube": 0,
-    "curtidas_youtube": 0
    }
   ],
   "ganchos": [
@@ -458,13 +460,13 @@
     "gancho": "pergunta",
     "videos": 3,
     "media_assistiu_pct": 41,
-    "media_views": 913
+    "media_views": 914
    },
    {
     "gancho": "na_minha_cidade",
     "videos": 12,
     "media_assistiu_pct": 38,
-    "media_views": 976
+    "media_views": 979
    },
    {
     "gancho": "segredo",
@@ -487,6 +489,10 @@
   "opcaoA": "guarda os trinta e oito reais de reserva.",
   "opcaoB": "compra farinha pra uma fornada de sábado.",
   "youtube": {
+   "comentarios": 0
+  },
+  "instagram": {
+   "curtidas": 28,
    "comentarios": 0
   },
   "vencedor": null,
@@ -636,13 +642,25 @@
     "comentarios_instagram": 0
    },
    {
+    "titulo": "Na minha cidade, toda conta atrasada ganha um rabo",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Na minha cidade, toda conta atrasada ganha um rabo.",
+    "assistiu_pct": null,
+    "quando": "2026-12-25",
+    "views_youtube": 1165,
+    "curtidas_youtube": 31,
+    "curtidas_instagram": 100,
+    "comentarios_instagram": 0
+   },
+   {
     "titulo": "Dinheiro no colchão encolhe de noite",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Na minha cidade, dinheiro no colchão encolhe de noite.",
     "assistiu_pct": 61,
     "quando": "2026-12-23",
-    "views_youtube": 1124,
+    "views_youtube": 1126,
     "curtidas_youtube": 31,
     "curtidas_instagram": 90,
     "comentarios_instagram": 0
@@ -654,21 +672,9 @@
     "primeira_fala": "Na minha cidade, toda assinatura esquecida vira um pato faminto.",
     "assistiu_pct": 45,
     "quando": "2026-12-21",
-    "views_youtube": 1017,
+    "views_youtube": 1018,
     "curtidas_youtube": 26,
     "curtidas_instagram": 99,
-    "comentarios_instagram": 0
-   },
-   {
-    "titulo": "Na minha cidade, toda conta atrasada ganha um rabo",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Na minha cidade, toda conta atrasada ganha um rabo.",
-    "assistiu_pct": null,
-    "quando": "2026-12-25",
-    "views_youtube": 788,
-    "curtidas_youtube": 33,
-    "curtidas_instagram": 100,
     "comentarios_instagram": 0
    },
    {
@@ -787,7 +793,7 @@
     "primeira_fala": "Por que o panetone custa mais hoje do que ontem?",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 1508,
+    "views_youtube": 1513,
     "curtidas_youtube": 31
    },
    {
@@ -798,7 +804,7 @@
     "primeira_fala": "Você pegaria dois ônibus pra economizar dez centavos?",
     "assistiu_pct": 68,
     "quando": "2026-12-23",
-    "views_youtube": 1034,
+    "views_youtube": 1035,
     "curtidas_youtube": 27
    },
    {
@@ -811,6 +817,18 @@
     "quando": "2026-12-18",
     "views_youtube": 992,
     "curtidas_youtube": 16
+   },
+   {
+    "titulo": "A parcela saiu do caixa e a dívida caiu",
+    "tipo": "novela",
+    "gancho": "numero",
+    "primeira_fala": "Duzentos e dezoito reais saíram do caixa de uma vez!",
+    "assistiu_pct": null,
+    "quando": "2026-12-25",
+    "views_youtube": 0,
+    "curtidas_youtube": 0,
+    "curtidas_instagram": 28,
+    "comentarios_instagram": 0
    },
    {
     "titulo": "Os envelopes secretos da Dona Cida",
@@ -850,7 +868,7 @@
     "primeira_fala": "Vó! Eu mandei duzentos em vez de vinte!",
     "assistiu_pct": 69,
     "quando": "2026-12-22",
-    "views_youtube": 557,
+    "views_youtube": 556,
     "curtidas_youtube": 22
    },
    {
@@ -860,7 +878,7 @@
     "primeira_fala": "Vinte reais só pra ficar parado na feira?!",
     "assistiu_pct": 23,
     "quando": "2026-12-23",
-    "views_youtube": 151,
+    "views_youtube": 160,
     "curtidas_youtube": 5,
     "curtidas_instagram": 17,
     "comentarios_instagram": 1
@@ -872,8 +890,8 @@
     "primeira_fala": "Quinhentos reais de fatura. Ela pagou só cem!",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 604,
-    "curtidas_youtube": 28
+    "views_youtube": 718,
+    "curtidas_youtube": 32
    },
    {
     "titulo": "Três pães pelo preço de dois e o lucro sumiu",
@@ -882,9 +900,9 @@
     "primeira_fala": "Três pães pelo preço de dois, e o lucro sumiu!",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 438,
+    "views_youtube": 494,
     "curtidas_youtube": 11,
-    "curtidas_instagram": 4,
+    "curtidas_instagram": 5,
     "comentarios_instagram": 1
    },
    {
@@ -927,7 +945,7 @@
     "primeira_fala": "Atenção, freguesia! Hoje o pão custa cinco centavos a mais!",
     "assistiu_pct": 81,
     "quando": "2026-12-21",
-    "views_youtube": 169,
+    "views_youtube": 170,
     "curtidas_youtube": 5
    },
    {
@@ -938,18 +956,8 @@
     "primeira_fala": "Seu Beto, o décimo terceiro já acabou?!",
     "assistiu_pct": null,
     "quando": "2026-12-25",
-    "views_youtube": 46,
-    "curtidas_youtube": 2
-   },
-   {
-    "titulo": "A parcela saiu do caixa e a dívida caiu",
-    "tipo": "novela",
-    "gancho": "numero",
-    "primeira_fala": "Duzentos e dezoito reais saíram do caixa de uma vez!",
-    "assistiu_pct": null,
-    "quando": "2026-12-25",
-    "views_youtube": 0,
-    "curtidas_youtube": 0
+    "views_youtube": 98,
+    "curtidas_youtube": 3
    }
   ],
   "ganchos": [
@@ -969,13 +977,13 @@
     "gancho": "grito",
     "videos": 4,
     "media_assistiu_pct": 55,
-    "media_views": 469
+    "media_views": 471
    },
    {
     "gancho": "na_minha_cidade",
     "videos": 6,
     "media_assistiu_pct": 48,
-    "media_views": 730
+    "media_views": 731
    },
    {
     "gancho": "segredo",
@@ -992,17 +1000,17 @@
   ]
  },
  "leo": {
-  "episodio": 8,
+  "episodio": 9,
   "A": 0,
   "B": 0,
-  "opcaoA": "compra uma calça nova no brechó.",
-  "opcaoB": "paga uma aula de dança pro baile.",
+  "opcaoA": "compra a calça nova no brechó.",
+  "opcaoB": "chama a Clara pra dançar, de graça.",
   "youtube": {
-   "comentarios": 1
+   "comentarios": 0
   },
   "instagram": {
-   "curtidas": 19,
-   "comentarios": 0
+   "curtidas": 6,
+   "comentarios": 1
   },
   "vencedor": null,
   "historico": [
@@ -1077,9 +1085,24 @@
     "opcaoA": "compra uma calça nova no brechó.",
     "opcaoB": "paga uma aula de dança pro baile.",
     "vencedor": null
+   },
+   {
+    "episodio": 9,
+    "titulo": "O Novo Léo: dia 9",
+    "A": 0,
+    "B": 0,
+    "opcaoA": "compra a calça nova no brechó.",
+    "opcaoB": "chama a Clara pra dançar, de graça.",
+    "vencedor": null
    }
   ],
-  "comentarios_destaque": [],
+  "comentarios_destaque": [
+   {
+    "rede": "instagram",
+    "texto": "Compra a calça e chama a clara pra dançar",
+    "curtidas": 0
+   }
+  ],
   "ultimos_videos": [
    {
     "titulo": "O Novo Léo: dia 1",
@@ -1136,9 +1159,9 @@
     "primeira_fala": "O Léo saiu do brechó com a camiseta piando!",
     "assistiu_pct": null,
     "quando": "2026-12-24",
-    "views_youtube": 893,
-    "curtidas_youtube": 13,
-    "curtidas_instagram": 19,
+    "views_youtube": 1012,
+    "curtidas_youtube": 16,
+    "curtidas_instagram": 23,
     "comentarios_instagram": 0
    },
    {
@@ -1160,10 +1183,22 @@
     "primeira_fala": "Com quem o Léo fala sozinho às seis da manhã?",
     "assistiu_pct": 43,
     "quando": "2026-12-23",
-    "views_youtube": 555,
+    "views_youtube": 567,
     "curtidas_youtube": 13,
     "curtidas_instagram": 6,
     "comentarios_instagram": 0
+   },
+   {
+    "titulo": "O Novo Léo: dia 9",
+    "tipo": "novela",
+    "gancho": "numero",
+    "primeira_fala": "Sessenta reais: o Léo pagou pra aprender a dançar!",
+    "assistiu_pct": null,
+    "quando": "2026-12-25",
+    "views_youtube": 176,
+    "curtidas_youtube": 1,
+    "curtidas_instagram": 6,
+    "comentarios_instagram": 1
    },
    {
     "titulo": "O Novo Léo: dia 6",
@@ -1172,7 +1207,7 @@
     "primeira_fala": "Clara! Trouxe um buquê novinho pra você!",
     "assistiu_pct": 31,
     "quando": "2026-12-22",
-    "views_youtube": 136,
+    "views_youtube": 137,
     "curtidas_youtube": 3,
     "curtidas_instagram": 8,
     "comentarios_instagram": 1
@@ -1201,7 +1236,7 @@
     "gancho": "segredo",
     "videos": 1,
     "media_assistiu_pct": 43,
-    "media_views": 555
+    "media_views": 567
    },
    {
     "gancho": "pergunta",
@@ -1213,7 +1248,7 @@
     "gancho": "grito",
     "videos": 1,
     "media_assistiu_pct": 31,
-    "media_views": 136
+    "media_views": 137
    }
   ],
   "cofre": {
@@ -1227,8 +1262,8 @@
     "instagram": 17
    },
    "agora": {
-    "youtube": 731,
-    "instagram": 64
+    "youtube": 730,
+    "instagram": 65
    },
    "episodios": {
     "1": {
@@ -1288,16 +1323,24 @@
      "ik": 0
     },
     "8": {
-     "yc": 13,
+     "yc": 16,
      "yk": 1,
-     "curtidas": 32,
+     "curtidas": 39,
      "comentarios": 1,
-     "ic": 19,
+     "ic": 23,
      "ik": 0
+    },
+    "9": {
+     "yc": 1,
+     "yk": 0,
+     "ic": 6,
+     "ik": 1,
+     "curtidas": 7,
+     "comentarios": 1
     }
    },
    "seguidores_novos": 137,
-   "total": 811.5
+   "total": 826
   }
  }
 }
