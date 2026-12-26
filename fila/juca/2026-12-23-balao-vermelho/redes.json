@@ -16,10 +16,11 @@
   "link": "https://tiktok.com/@vaiquejuca/video/7723257607611338004"
  },
  "tiktok_corte3": {
-  "status": "AGENDADO",
+  "status": "PUBLICADO",
   "via": "buffer",
   "post_id": "6b2c494d2880381f1919a65f",
-  "quando": "2026-12-26T15:00:00.000Z",
-  "tentativas": 1
+  "quando": "2026-12-26T15:07:31.401Z",
+  "tentativas": 1,
+  "link": "https://tiktok.com/@vaiquejuca/video/7723628974244449543"
  }
 }
