@@ -4,6 +4,20 @@
  "agendamento_provado": true,
  "videos": [
   {
+   "quando": "2027-01-02 11:00",
+   "titulo": "Um ano só com a luz do celular quando falta energia",
+   "produto": "Lanterna tática com zoom",
+   "produto_id": "1735512092190672094",
+   "preco": "R$ 33,84",
+   "link_produto": "https://shop.tiktok.com/br/pdp/1735512092190672094",
+   "link_video": "",
+   "status": "agendado",
+   "legenda": "Um ano só com a luz do celular quando falta energia 🔦⛈️ Na sua casa é vela ou celular? História inventada, produto de verdade no carrinho laranja. #achadinhos #casa #tiktokshop",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "quando": "2027-01-01 11:00",
    "titulo": "Um ano com a tela da cerca amarrada com barbante",
    "produto": "Kit 100 abraçadeiras de nylon",
@@ -347,7 +361,7 @@
    "id": "1735512092190672094",
    "preco": "R$ 33,84",
    "link": "https://shop.tiktok.com/br/pdp/1735512092190672094",
-   "uso": "na fila"
+   "uso": "1 vídeo agendado para 02/01"
   },
   {
    "nome": "Sandália ortopédica anti stress",
