@@ -1,5 +1,5 @@
 {
- "tentativas": 2,
- "erro": "render não gerou o vídeo (auto.mjs status 1) :: gravando 2026-12-26-pensao-cidade-18h-assobio-parte2 deitado | ERRO: node produzir.mjs lendas-2026-12-26-pensao-cidade-18h-assobio-parte2: ERRO: um quadro fica parado 8.0s: divida com \"cortes\" (máximo 7 s) | ",
- "quando": "2026-12-26T08:49:50.866Z"
+ "tentativas": 3,
+ "erro": "render não gerou o vídeo (auto.mjs status 1) :: ERRO: terminated | ",
+ "quando": "2026-12-26T08:51:00.686Z"
 }
