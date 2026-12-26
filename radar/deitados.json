@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-26T15:12:55.116Z",
+ "quando": "2026-12-26T20:23:15.787Z",
  "canais": {
   "lendas": {
    "avisos": [],
    "origem": {
-    "RELATED_VIDEO": 221,
+    "RELATED_VIDEO": 222,
     "SUBSCRIBER": 60,
     "YT_CHANNEL": 16,
     "YT_OTHER_PAGE": 11,
@@ -252,8 +252,8 @@
      "titulo": "Meu tio incendiou o pasto na noite em que o Boitatá acordou 🔥🐍",
      "dia": "2026-12-11",
      "views": 32,
-     "assistiu_pct": 18,
-     "assistiu_segundos": 120
+     "assistiu_pct": 17,
+     "assistiu_segundos": 114
     },
     {
      "id": "BkBnDhBbTLI",
@@ -519,7 +519,7 @@
      "id": "EY1b_KLM7kQ",
      "titulo": "E se uma dívida de R$ 50 DOBRASSE todo dia?",
      "dia": "2026-12-05",
-     "views": 4,
+     "views": 5,
      "assistiu_pct": 26,
      "assistiu_segundos": 214
     },
@@ -572,8 +572,8 @@
   "juca": {
    "avisos": [],
    "origem": {
-    "RELATED_VIDEO": 149,
-    "SUBSCRIBER": 39,
+    "RELATED_VIDEO": 184,
+    "SUBSCRIBER": 42,
     "YT_SEARCH": 3,
     "YT_OTHER_PAGE": 1,
     "NO_LINK_OTHER": 0
@@ -673,10 +673,91 @@
      "id": "Cxj5qW4la3U",
      "titulo": "E se você não pudesse soltar um balão de 3 metros por 8 anos?",
      "dia": "2026-12-23",
-     "views": 69,
-     "assistiu_pct": 35,
-     "assistiu_segundos": 218,
-     "curva": []
+     "views": 74,
+     "assistiu_pct": 30,
+     "assistiu_segundos": 184,
+     "curva": [
+      [
+       1,
+       100
+      ],
+      [
+       6,
+       61
+      ],
+      [
+       11,
+       42
+      ],
+      [
+       16,
+       32
+      ],
+      [
+       21,
+       32
+      ],
+      [
+       26,
+       29
+      ],
+      [
+       31,
+       29
+      ],
+      [
+       36,
+       29
+      ],
+      [
+       41,
+       29
+      ],
+      [
+       46,
+       26
+      ],
+      [
+       51,
+       26
+      ],
+      [
+       56,
+       26
+      ],
+      [
+       61,
+       26
+      ],
+      [
+       66,
+       26
+      ],
+      [
+       71,
+       26
+      ],
+      [
+       76,
+       23
+      ],
+      [
+       81,
+       19
+      ],
+      [
+       86,
+       19
+      ],
+      [
+       91,
+       19
+      ],
+      [
+       96,
+       19
+      ]
+     ]
     },
     {
      "id": "OmxMSZ-s3mE",
