@@ -1,14 +1,14 @@
 {
- "quando": "2026-12-26T07:32:25.309Z",
+ "quando": "2026-12-26T15:12:55.116Z",
  "canais": {
   "lendas": {
    "avisos": [],
    "origem": {
-    "RELATED_VIDEO": 258,
-    "SUBSCRIBER": 62,
-    "YT_CHANNEL": 18,
+    "RELATED_VIDEO": 221,
+    "SUBSCRIBER": 60,
+    "YT_CHANNEL": 16,
     "YT_OTHER_PAGE": 11,
-    "NO_LINK_OTHER": 9,
+    "NO_LINK_OTHER": 8,
     "YT_SEARCH": 7,
     "NOTIFICATION": 3
    },
@@ -142,92 +142,92 @@
      ]
     },
     {
-     "id": "6ew6-Khg0yo",
-     "titulo": "E se o seu REFLEXO tirasse folga todo dia?",
-     "dia": "2026-12-04",
-     "views": 42,
-     "assistiu_pct": 20,
-     "assistiu_segundos": 179,
+     "id": "bvA8XWdqoIE",
+     "titulo": "E se o atraso da sua SOMBRA dobrasse todo dia?",
+     "dia": "2026-12-05",
+     "views": 39,
+     "assistiu_pct": 33,
+     "assistiu_segundos": 215,
      "curva": [
       [
        1,
-       111
+       114
       ],
       [
        6,
-       54
+       67
       ],
       [
        11,
-       43
+       62
       ],
       [
        16,
-       30
+       52
       ],
       [
        21,
-       30
+       48
       ],
       [
        26,
-       27
+       43
       ],
       [
        31,
-       19
+       43
       ],
       [
        36,
-       19
+       38
       ],
       [
        41,
-       19
+       33
       ],
       [
        46,
-       16
+       33
       ],
       [
        51,
-       16
+       33
       ],
       [
        56,
-       14
+       29
       ],
       [
        61,
-       14
+       24
       ],
       [
        66,
-       11
+       24
       ],
       [
        71,
-       11
+       24
       ],
       [
        76,
-       11
+       24
       ],
       [
        81,
-       11
+       24
       ],
       [
        86,
-       11
+       19
       ],
       [
        91,
-       11
+       19
       ],
       [
        96,
-       11
+       19
       ]
      ]
     },
@@ -673,7 +673,7 @@
      "id": "Cxj5qW4la3U",
      "titulo": "E se você não pudesse soltar um balão de 3 metros por 8 anos?",
      "dia": "2026-12-23",
-     "views": 66,
+     "views": 69,
      "assistiu_pct": 35,
      "assistiu_segundos": 218,
      "curva": []
