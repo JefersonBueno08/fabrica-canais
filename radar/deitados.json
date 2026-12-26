@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-26T20:23:15.787Z",
+ "quando": "2026-12-26T23:58:31.392Z",
  "canais": {
   "lendas": {
    "avisos": [],
@@ -673,7 +673,7 @@
      "id": "Cxj5qW4la3U",
      "titulo": "E se você não pudesse soltar um balão de 3 metros por 8 anos?",
      "dia": "2026-12-23",
-     "views": 74,
+     "views": 80,
      "assistiu_pct": 30,
      "assistiu_segundos": 184,
      "curva": [
@@ -767,6 +767,12 @@
      "assistiu_pct": 67,
      "assistiu_segundos": 371,
      "curva": []
+    },
+    {
+     "id": "v1QLi_m60Ow",
+     "titulo": "E se você carregasse uma escada de 9 metros por 7 anos?",
+     "dia": "2026-12-26",
+     "views": 0
     }
    ]
   }
