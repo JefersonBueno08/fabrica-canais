@@ -4,6 +4,20 @@
  "agendamento_provado": true,
  "videos": [
   {
+   "quando": "2027-01-03 11:00",
+   "titulo": "Um ano com o varal frouxo no quintal",
+   "produto": "Corda retrátil com fivela",
+   "produto_id": "1737072722406049687",
+   "preco": "R$ 17,79",
+   "link_produto": "https://shop.tiktok.com/br/pdp/1737072722406049687",
+   "link_video": "",
+   "status": "agendado",
+   "legenda": "Um ano com o varal frouxo no quintal 👕🐶 O seu é esticado ou tem vassoura no meio? História inventada, produto de verdade no carrinho laranja. #achadinhos #quintal #tiktokshop",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "quando": "2027-01-02 11:00",
    "titulo": "Um ano só com a luz do celular quando falta energia",
    "produto": "Lanterna tática com zoom",
@@ -265,7 +279,7 @@
    "id": "1737072722406049687",
    "preco": "R$ 17,79",
    "link": "https://shop.tiktok.com/br/pdp/1737072722406049687",
-   "uso": "na fila"
+   "uso": "1 vídeo agendado para 03/01"
   },
   {
    "nome": "Ventilador portátil de cintura",
