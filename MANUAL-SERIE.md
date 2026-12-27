@@ -43,7 +43,7 @@ O que passa de 1 milhão no mesmo estilo tem uma regra que atinge **uma pessoa**
 | 12:00 | história "Nessa cidade", **Parte 1**: termina num gancho e na fala "Parte dois às seis da tarde" |
 | 18:00 | **Parte 2** da história das 12:00 do mesmo dia (substitui a novela da pensão) |
 | 20:00 | O Novo Léo até 15/01/2027, sem mudar nada. Depois dessa data, outra história completa |
-| 10:00 de domingo | maratona deitada: junta as Partes 1 e 2 da semana, em ordem (de 2 a 10 pastas) |
+| 10:00 de domingo | longo da semana: junta de 4 a 7 histórias da seção 00 (só com 4 ou mais prontas) |
 
 Datas: o novo modelo começa em **22/12/2026**. O 12:00 de 22/12 já está na fila (a amostra aprovada); escreva só a Parte 2 dele às 18:00. **Em 21/12 às 18:00 sai o último episódio da novela da pensão, como final de temporada**: feche a história, sem votação nova, e na última fala convide para a Parte 1 do dia seguinte ao meio-dia. Dali em diante não escreva mais `pensao-ep`.
 
@@ -80,12 +80,12 @@ Como escrever cada vídeo do Lendas:
 | 12:00 | **história "Na minha cidade"** (história solta no modelo novo, seção 1.1) | sim (`"instagram": true`) |
 | 18:00 | episódio da novela, com votação | sim (sozinho) |
 | 20:00 no Lendas | **O Novo Léo**, todo dia de 17/12/2026 a 15/01/2027, com votação (seção 1.3) | sim (sozinho) |
-| 20:00 no Nico | história solta em pé; **nas segundas, quartas e sextas é a maratona deitada** (só YouTube) | não |
-| 10:00 de domingo, só no Lendas | maratona deitada (só YouTube) | não |
+| 20:00 no Nico | história solta em pé (todos os dias) | não |
+| 19:00, nos dois canais | a história da seção 00, deitada | não |
 
 Todos os em pé vão pro TikTok do canal.
 
-### Maratona (Nico: segunda, quarta e sexta, 20:00. Lendas: domingo, 10:00)
+### Longo da semana (domingo, 10:00, nos dois canais; o que entra é o da seção 00)
 No Lendas, a de 16/12/2026 às 20:00 ainda sai; a partir de 17/12 é só no domingo às 10:00, em ordem do dono, e junta só episódios da pensão.
 Os vídeos longos feitos do zero quase não tiveram views, então o vídeo deitado é a novela juntada (ordem do dono, 14/12/2026). Desde 23/12/2026 (ordem do dono) é **deitado de verdade**: cada episódio da novela e cada Parte 1 e Parte 2 é gravado duas vezes com a mesma voz, em pé e em tela cheia 16:9, e a maratona junta as versões deitadas. Você não escreve nada a mais. Episódio antigo sem versão deitada é gravado na hora; os dois `ep1` de 12/12 não têm versão deitada, então não ponha na lista. A pasta de uma Parte precisa terminar em `-parte1` ou `-parte2`.
 - Escreva um dia antes, junto com as histórias soltas: `fila/<canal>/<AAAA-MM-DD>-<serie>-maratona/roteiro.json` e `agendar.json` com `{ "longo": "AAAA-MM-DDT20:00:00-03:00" }` (no Lendas, `T10:00:00-03:00`).
