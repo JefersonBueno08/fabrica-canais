@@ -1,0 +1,5 @@
+{
+ "tentativas": 1,
+ "erro": "render não gerou o vídeo (auto.mjs status 1) :: voz gratis: 56.4s, 16 falas, 806 letras | ERRO: Uncaught Error: cena 4: destaque \"umreal\" n￣o est￡ na fala | ",
+ "quando": "2026-12-27T07:44:54.118Z"
+}
