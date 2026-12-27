@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-27T15:36:49.857Z",
+ "quando": "2026-12-27T20:59:41.532Z",
  "canais": {
   "lendas": {
    "avisos": [],
@@ -580,9 +580,10 @@
   "juca": {
    "avisos": [],
    "origem": {
-    "RELATED_VIDEO": 184,
+    "RELATED_VIDEO": 201,
     "SUBSCRIBER": 42,
     "YT_SEARCH": 3,
+    "YT_CHANNEL": 2,
     "YT_OTHER_PAGE": 1,
     "NO_LINK_OTHER": 0
    },
@@ -682,8 +683,8 @@
      "titulo": "E se você não pudesse soltar um balão de 3 metros por 8 anos?",
      "dia": "2026-12-23",
      "views": 84,
-     "assistiu_pct": 30,
-     "assistiu_segundos": 184,
+     "assistiu_pct": 33,
+     "assistiu_segundos": 205,
      "curva": [
       [
        1,
@@ -691,81 +692,88 @@
       ],
       [
        6,
-       61
+       60
       ],
       [
        11,
-       42
+       44
       ],
       [
        16,
-       32
+       37
       ],
       [
        21,
-       32
+       35
       ],
       [
        26,
-       29
+       33
       ],
       [
        31,
-       29
+       33
       ],
       [
        36,
-       29
+       33
       ],
       [
        41,
-       29
+       33
       ],
       [
        46,
-       26
+       30
       ],
       [
        51,
-       26
+       30
       ],
       [
        56,
-       26
+       30
       ],
       [
        61,
-       26
+       30
       ],
       [
        66,
-       26
+       28
       ],
       [
        71,
-       26
+       28
       ],
       [
        76,
-       23
+       26
       ],
       [
        81,
-       19
+       23
       ],
       [
        86,
-       19
+       23
       ],
       [
        91,
-       19
+       23
       ],
       [
        96,
-       19
+       23
       ]
      ]
+    },
+    {
+     "id": "v1QLi_m60Ow",
+     "titulo": "E se você carregasse uma escada de 9 metros por 7 anos?",
+     "dia": "2026-12-26",
+     "views": 7,
+     "curva": []
     },
     {
      "id": "OmxMSZ-s3mE",
@@ -773,14 +781,7 @@
      "dia": "2026-12-19",
      "views": 5,
      "assistiu_pct": 67,
-     "assistiu_segundos": 371,
-     "curva": []
-    },
-    {
-     "id": "v1QLi_m60Ow",
-     "titulo": "E se você carregasse uma escada de 9 metros por 7 anos?",
-     "dia": "2026-12-26",
-     "views": 4
+     "assistiu_segundos": 371
     }
    ]
   }
