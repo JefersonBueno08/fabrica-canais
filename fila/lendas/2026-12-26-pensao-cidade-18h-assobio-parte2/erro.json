@@ -1,5 +1,5 @@
 {
- "tentativas": 2,
+ "tentativas": 3,
  "erro": "render não gerou o vídeo (auto.mjs status 1) :: voz gratis: 116.9s, 28 falas, 1433 letras | ERRO: Uncaught Error: cena 26: a palavra \"junto\" n￣o est￡ na fala \"E o Saci assobiou junto. Pela primeira vez, ningu￩m dormiu.\" | ",
- "quando": "2026-12-27T07:38:08.350Z"
+ "quando": "2026-12-27T07:38:25.603Z"
 }
