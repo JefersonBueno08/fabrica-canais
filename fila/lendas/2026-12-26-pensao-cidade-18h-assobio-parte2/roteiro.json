@@ -428,7 +428,25 @@
      ]
     }
    ],
-   "lembranca": true
+   "lembranca": true,
+   "cortes": [
+    {
+     "quando": "poço,",
+     "fundo": "noite",
+     "personagens": [
+      {
+       "quem": "saci",
+       "pose": "triste",
+       "tamanho": "pequeno",
+       "roupa": "#f2c230",
+       "lugar": [
+        540,
+        0.4
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "fala": "Desde então, o Saci assobia a mesma nota, toda noite, chamando por ele.",
@@ -446,7 +464,23 @@
      "quando": "nota"
     }
    ],
-   "lembranca": true
+   "lembranca": true,
+   "cortes": [
+    {
+     "quando": "toda",
+     "fundo": "cidade_noite",
+     "personagens": [
+      {
+       "quem": "saci",
+       "pose": "triste",
+       "lugar": [
+        540,
+        0.55
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "fala": "Eu respondia, mano! Mas era nota de ninar, e eu dormia!",
@@ -492,7 +526,25 @@
      ]
     }
    ],
-   "pausa": 0.4
+   "pausa": 0.4,
+   "cortes": [
+    {
+     "quando": "ele",
+     "fundo": "cidade_noite",
+     "personagens": [
+      {
+       "quem": "saci",
+       "pose": "susto",
+       "tamanho": "pequeno",
+       "roupa": "#f2c230",
+       "lugar": [
+        540,
+        0.45
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "fala": "Eu ninei meu irmão por cem anos?! Desculpa, mano!",

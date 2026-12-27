@@ -311,15 +311,15 @@
   "A": {
    "fala": "vende pão de queijo quentinho no fim da tarde.",
    "carta": [
-    "Pão de queijo",
-    "no fim da tarde"
+    "Pão de",
+    "queijo"
    ],
    "icone": "pao"
   },
   "B": {
    "fala": "faz um combo de café com pão pro Ano-Novo.",
    "carta": [
-    "Combo de",
+    "Combo",
     "Ano-Novo"
    ],
    "icone": "presente"
