@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-27T06:08:29.710Z",
+ "gerado": "2026-12-27T06:20:14.713Z",
  "status": "atencao",
  "itens": [
   {
@@ -52,8 +52,8 @@
   },
   {
    "nome": "Produção (Lendas do Brasil)",
-   "ok": true,
-   "detalhe": "17 na fila de produção, nenhum travado",
+   "ok": false,
+   "detalhe": "2 vídeo(s) falharam 3 vezes e pararam. Veja o erro.json na fila",
    "grave": false
   },
   {
@@ -71,7 +71,7 @@
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "14 na fila de produção, nenhum travado",
+   "detalhe": "13 na fila de produção, nenhum travado",
    "grave": false
   },
   {
