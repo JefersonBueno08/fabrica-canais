@@ -1,3 +1,2 @@
 voz gratis: 116.9s, 28 falas, 1433 letras
-desenho ok: 31 quadros, o mais longo com 8.0s, 32 sons
-ERRO: um quadro fica parado 8.0s: divida com "cortes" (máximo 7 s)
+ERRO: Uncaught Error: cena 26: a palavra "junto" n￣o est￡ na fala "E o Saci assobiou junto. Pela primeira vez, ningu￩m dormiu."
