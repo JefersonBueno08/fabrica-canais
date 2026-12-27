@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-26T23:58:22.191Z",
+ "quando": "2026-12-27T06:25:21.587Z",
  "lendas": {
   "episodio": 8,
   "A": 1,
@@ -98,7 +98,7 @@
     "primeira_fala": "Nessa cidade, toda mãe canta a mesma cantiga antes de dormir.",
     "assistiu_pct": 63,
     "quando": "2026-12-23",
-    "views_youtube": 1253,
+    "views_youtube": 1257,
     "curtidas_youtube": 27,
     "curtidas_instagram": 109,
     "comentarios_instagram": 0
@@ -123,7 +123,7 @@
     "primeira_fala": "Nessa cidade, todo pedido de estrela vai pra casa errada!",
     "assistiu_pct": null,
     "quando": "2026-12-26",
-    "views_youtube": 1144,
+    "views_youtube": 1146,
     "curtidas_youtube": 21,
     "curtidas_instagram": 108,
     "comentarios_instagram": 0
@@ -135,7 +135,7 @@
     "primeira_fala": "Lá de cima, alguém cantava a minha cantiga. Igualzinha. Só que mais grossa.",
     "assistiu_pct": 36,
     "quando": "2026-12-23",
-    "views_youtube": 625,
+    "views_youtube": 626,
     "curtidas_youtube": 8,
     "curtidas_instagram": 110,
     "comentarios_instagram": 0
@@ -195,7 +195,7 @@
     "primeira_fala": "Nessa cidade, todo relógio parado conta um segredo.",
     "assistiu_pct": null,
     "quando": "2026-12-25",
-    "views_youtube": 95,
+    "views_youtube": 117,
     "curtidas_youtube": 2,
     "curtidas_instagram": 75,
     "comentarios_instagram": 0
@@ -289,7 +289,7 @@
     "primeira_fala": "Nessa cidade, todo assobio de noite ganha uma resposta.",
     "assistiu_pct": null,
     "quando": "2026-12-26",
-    "views_youtube": 14,
+    "views_youtube": 16,
     "curtidas_youtube": 0,
     "curtidas_instagram": 34,
     "comentarios_instagram": 0
@@ -383,7 +383,7 @@
     "primeira_fala": "Nessa cidade, a música do rio só toca pra quem está sozinho.",
     "assistiu_pct": 31,
     "quando": "2026-12-24",
-    "views_youtube": 17,
+    "views_youtube": 19,
     "curtidas_youtube": 1,
     "curtidas_instagram": 20,
     "comentarios_instagram": 0
@@ -465,7 +465,7 @@
     "gancho": "na_minha_cidade",
     "videos": 14,
     "media_assistiu_pct": 35,
-    "media_views": 773
+    "media_views": 774
    },
    {
     "gancho": "fim_primeiro",
@@ -476,16 +476,12 @@
   ]
  },
  "nico": {
-  "episodio": 13,
+  "episodio": 14,
   "A": 0,
   "B": 0,
-  "opcaoA": "guarda os trinta e oito reais de reserva.",
-  "opcaoB": "compra farinha pra uma fornada de sábado.",
+  "opcaoA": "vende pão de queijo quentinho no fim da tarde.",
+  "opcaoB": "faz um combo de café com pão pro Ano-Novo.",
   "youtube": {
-   "comentarios": 0
-  },
-  "instagram": {
-   "curtidas": 72,
    "comentarios": 0
   },
   "vencedor": null,
@@ -606,6 +602,15 @@
     "opcaoA": "guarda os trinta e oito reais de reserva.",
     "opcaoB": "compra farinha pra uma fornada de sábado.",
     "vencedor": null
+   },
+   {
+    "episodio": 14,
+    "titulo": "O forno quebrou e a reserva de R$ 38 salvou o sábado",
+    "A": 0,
+    "B": 0,
+    "opcaoA": "vende pão de queijo quentinho no fim da tarde.",
+    "opcaoB": "faz um combo de café com pão pro Ano-Novo.",
+    "vencedor": null
    }
   ],
   "comentarios_destaque": [],
@@ -617,7 +622,7 @@
     "primeira_fala": "Na minha cidade, se o dinheiro acaba, chove na sua cabeça.",
     "assistiu_pct": 60,
     "quando": "2026-12-24",
-    "views_youtube": 1460,
+    "views_youtube": 1462,
     "curtidas_youtube": 26,
     "curtidas_instagram": 115,
     "comentarios_instagram": 0
@@ -653,7 +658,7 @@
     "primeira_fala": "Na minha cidade, dinheiro no colchão encolhe de noite.",
     "assistiu_pct": 60,
     "quando": "2026-12-23",
-    "views_youtube": 1129,
+    "views_youtube": 1131,
     "curtidas_youtube": 32,
     "curtidas_instagram": 90,
     "comentarios_instagram": 0
@@ -740,18 +745,6 @@
     "views_youtube": 0,
     "curtidas_youtube": 0,
     "curtidas_instagram": 91,
-    "comentarios_instagram": 0
-   },
-   {
-    "titulo": "Toda compra por impulso gruda na mão",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Na minha cidade, toda compra por impulso gruda na mão.",
-    "assistiu_pct": 33,
-    "quando": "2026-12-18",
-    "views_youtube": 2,
-    "curtidas_youtube": 1,
-    "curtidas_instagram": 86,
     "comentarios_instagram": 0
    },
    {
@@ -862,7 +855,7 @@
     "primeira_fala": "Vó! Eu mandei duzentos em vez de vinte!",
     "assistiu_pct": 73,
     "quando": "2026-12-22",
-    "views_youtube": 557,
+    "views_youtube": 558,
     "curtidas_youtube": 22
    },
    {
@@ -872,7 +865,7 @@
     "primeira_fala": "Três pães pelo preço de dois, e o lucro sumiu!",
     "assistiu_pct": 41,
     "quando": "2026-12-24",
-    "views_youtube": 500,
+    "views_youtube": 501,
     "curtidas_youtube": 11,
     "curtidas_instagram": 5,
     "comentarios_instagram": 1
@@ -889,6 +882,17 @@
     "curtidas_youtube": 11
    },
    {
+    "titulo": "Zero real de extra na conta de luz de janeiro",
+    "tipo": "solta",
+    "gancho": "numero",
+    "inspirado": "DncAEACW168",
+    "primeira_fala": "Zero real de extra na conta de luz de janeiro!",
+    "assistiu_pct": null,
+    "quando": "2026-12-26",
+    "views_youtube": 372,
+    "curtidas_youtube": 12
+   },
+   {
     "titulo": "Dez parcelas pequenas somaram uma conta grande",
     "tipo": "solta",
     "gancho": "fim_primeiro",
@@ -897,17 +901,6 @@
     "quando": "2026-12-20",
     "views_youtube": 440,
     "curtidas_youtube": 8
-   },
-   {
-    "titulo": "Zero real de extra na conta de luz de janeiro",
-    "tipo": "solta",
-    "gancho": "numero",
-    "inspirado": "DncAEACW168",
-    "primeira_fala": "Zero real de extra na conta de luz de janeiro!",
-    "assistiu_pct": null,
-    "quando": "2026-12-26",
-    "views_youtube": 355,
-    "curtidas_youtube": 11
    },
    {
     "titulo": "Tem um sócio escondido em cada pão da padaria",
@@ -949,6 +942,16 @@
     "primeira_fala": "Moço! Você me deu dez reais a mais de troco!",
     "assistiu_pct": null,
     "quando": "2026-12-26",
+    "views_youtube": 22,
+    "curtidas_youtube": 1
+   },
+   {
+    "titulo": "O forno quebrou e a reserva de R$ 38 salvou o sábado",
+    "tipo": "novela",
+    "gancho": "pergunta",
+    "primeira_fala": "E se o forno quebrar com só trinta e oito reais?",
+    "assistiu_pct": null,
+    "quando": "2026-12-27",
     "views_youtube": 0,
     "curtidas_youtube": 0
    }
@@ -974,9 +977,9 @@
    },
    {
     "gancho": "na_minha_cidade",
-    "videos": 7,
-    "media_assistiu_pct": 50,
-    "media_views": 836
+    "videos": 6,
+    "media_assistiu_pct": 53,
+    "media_views": 975
    },
    {
     "gancho": "segredo",
@@ -999,6 +1002,10 @@
   "opcaoA": "compra um buquê de margaridas por vinte reais.",
   "opcaoB": "paga cinco reais pra Dona Lurdes ajustar a calça.",
   "youtube": {
+   "comentarios": 0
+  },
+  "instagram": {
+   "curtidas": 3,
    "comentarios": 0
   },
   "vencedor": null,
@@ -1163,9 +1170,9 @@
     "primeira_fala": "Sessenta reais: o Léo pagou pra aprender a dançar!",
     "assistiu_pct": null,
     "quando": "2026-12-25",
-    "views_youtube": 232,
+    "views_youtube": 265,
     "curtidas_youtube": 6,
-    "curtidas_instagram": 29,
+    "curtidas_instagram": 28,
     "comentarios_instagram": 1
    },
    {
@@ -1211,8 +1218,10 @@
     "primeira_fala": "Quarenta reais por uma calça de palhaço gigante!",
     "assistiu_pct": null,
     "quando": "2026-12-26",
-    "views_youtube": 0,
-    "curtidas_youtube": 0
+    "views_youtube": 8,
+    "curtidas_youtube": 0,
+    "curtidas_instagram": 3,
+    "comentarios_instagram": 0
    }
   ],
   "ganchos": [
@@ -1333,9 +1342,9 @@
      "ik": 0
     },
     "9": {
-     "yc": 5,
+     "yc": 6,
      "yk": 0,
-     "ic": 29,
+     "ic": 28,
      "ik": 1,
      "curtidas": 34,
      "comentarios": 1
@@ -1343,12 +1352,14 @@
     "10": {
      "yc": 0,
      "yk": 0,
-     "curtidas": 0,
-     "comentarios": 0
+     "curtidas": 3,
+     "comentarios": 0,
+     "ic": 3,
+     "ik": 0
     }
    },
    "seguidores_novos": 147,
-   "total": 873
+   "total": 876
   }
  }
 }
