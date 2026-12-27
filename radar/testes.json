@@ -335,6 +335,15 @@
    ],
    "o_que": "Conferência de imagem igual para todos: nada na frente do rosto, legenda sem tampar o principal, imagem batendo com a fala e a promessa do título já na primeira imagem. Dias 1 e 2 de janeiro na fila, com o Bicho-Papão.",
    "por_que": "Esses erros apareceram nos testes de hoje. Escritos no manual, valem também para os vídeos que a nuvem cria sozinha."
+  },
+  {
+   "data": "2026-12-27",
+   "canais": [
+    "lendas",
+    "nico"
+   ],
+   "o_que": "Primeiro quadro já mostra o que a fala promete, a conta não tampa mais o rosto e os personagens variam os gestos. Também foi corrigido o defeito que publicava vídeo repetido e o que travava vídeo com corte no meio da cena.",
+   "por_que": "As views caíram, cinco vídeos ficaram travados e cinco saíram repetidos."
   }
  ]
 }

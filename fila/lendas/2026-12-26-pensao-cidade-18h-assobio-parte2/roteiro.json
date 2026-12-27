@@ -59,6 +59,15 @@
    ],
    "objetos": [
     {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-190 -10V-330M190 -10V-330\" stroke=\"#5a3a24\" stroke-width=\"30\"/><path d=\"M-270 -310L0 -470L270 -310Z\" fill=\"#c2452d\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M0 -330V-120\" stroke=\"#e8d3a0\" stroke-width=\"10\"/><rect x=\"-46\" y=\"-130\" width=\"92\" height=\"80\" rx=\"10\" fill=\"#9a6a3c\" stroke=\"#1b1030\" stroke-width=\"10\"/><path d=\"M-230 -30H230V150Q0 200 -230 150Z\" fill=\"#8b8fa8\" stroke=\"#1b1030\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-30\" rx=\"230\" ry=\"52\" fill=\"#151022\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M-222 50Q0 100 222 50M-110 -2V72M90 0V74M-20 84V168M160 70V150M-160 64V146\" stroke=\"#5e627c\" stroke-width=\"9\" fill=\"none\"/>",
+     "lugar": [
+      850,
+      1,
+      -40
+     ]
+    },
+    {
      "tipo": "alerta",
      "lugar": "alto_direita",
      "quando": "respondeu"
@@ -99,6 +108,15 @@
    "fundo": "noite",
    "objetos": [
     {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-190 -10V-330M190 -10V-330\" stroke=\"#5a3a24\" stroke-width=\"30\"/><path d=\"M-270 -310L0 -470L270 -310Z\" fill=\"#c2452d\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M0 -330V-120\" stroke=\"#e8d3a0\" stroke-width=\"10\"/><rect x=\"-46\" y=\"-130\" width=\"92\" height=\"80\" rx=\"10\" fill=\"#9a6a3c\" stroke=\"#1b1030\" stroke-width=\"10\"/><path d=\"M-230 -30H230V150Q0 200 -230 150Z\" fill=\"#8b8fa8\" stroke=\"#1b1030\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-30\" rx=\"230\" ry=\"52\" fill=\"#151022\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M-222 50Q0 100 222 50M-110 -2V72M90 0V74M-20 84V168M160 70V150M-160 64V146\" stroke=\"#5e627c\" stroke-width=\"9\" fill=\"none\"/>",
+     "lugar": [
+      540,
+      1.7,
+      90
+     ]
+    },
+    {
      "tipo": "musica",
      "lugar": "centro",
      "texto": "FIU",
@@ -115,7 +133,18 @@
    "cortes": [
     {
      "quando": "perto",
-     "camera": "aproxima"
+     "camera": "aproxima",
+     "objetos": [
+      {
+       "tipo": "desenho",
+       "svg": "<path d=\"M-190 -10V-330M190 -10V-330\" stroke=\"#5a3a24\" stroke-width=\"30\"/><path d=\"M-270 -310L0 -470L270 -310Z\" fill=\"#c2452d\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M0 -330V-120\" stroke=\"#e8d3a0\" stroke-width=\"10\"/><rect x=\"-46\" y=\"-130\" width=\"92\" height=\"80\" rx=\"10\" fill=\"#9a6a3c\" stroke=\"#1b1030\" stroke-width=\"10\"/><path d=\"M-230 -30H230V150Q0 200 -230 150Z\" fill=\"#8b8fa8\" stroke=\"#1b1030\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-30\" rx=\"230\" ry=\"52\" fill=\"#151022\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M-222 50Q0 100 222 50M-110 -2V72M90 0V74M-20 84V168M160 70V150M-160 64V146\" stroke=\"#5e627c\" stroke-width=\"9\" fill=\"none\"/>",
+       "lugar": [
+        540,
+        1.7,
+        90
+       ]
+      }
+     ]
     }
    ]
   },
@@ -341,7 +370,29 @@
    "cortes": [
     {
      "quando": "em",
-     "camera": "aproxima"
+     "camera": "aproxima",
+     "objetos": [
+      {
+       "tipo": "desenho",
+       "svg": "<path d=\"M-190 -10V-330M190 -10V-330\" stroke=\"#5a3a24\" stroke-width=\"30\"/><path d=\"M-270 -310L0 -470L270 -310Z\" fill=\"#c2452d\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M0 -330V-120\" stroke=\"#e8d3a0\" stroke-width=\"10\"/><rect x=\"-46\" y=\"-130\" width=\"92\" height=\"80\" rx=\"10\" fill=\"#9a6a3c\" stroke=\"#1b1030\" stroke-width=\"10\"/><path d=\"M-230 -30H230V150Q0 200 -230 150Z\" fill=\"#8b8fa8\" stroke=\"#1b1030\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-30\" rx=\"230\" ry=\"52\" fill=\"#151022\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M-222 50Q0 100 222 50M-110 -2V72M90 0V74M-20 84V168M160 70V150M-160 64V146\" stroke=\"#5e627c\" stroke-width=\"9\" fill=\"none\"/>",
+       "lugar": [
+        880,
+        0.9,
+        -60
+       ]
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-190 -10V-330M190 -10V-330\" stroke=\"#5a3a24\" stroke-width=\"30\"/><path d=\"M-270 -310L0 -470L270 -310Z\" fill=\"#c2452d\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M0 -330V-120\" stroke=\"#e8d3a0\" stroke-width=\"10\"/><rect x=\"-46\" y=\"-130\" width=\"92\" height=\"80\" rx=\"10\" fill=\"#9a6a3c\" stroke=\"#1b1030\" stroke-width=\"10\"/><path d=\"M-230 -30H230V150Q0 200 -230 150Z\" fill=\"#8b8fa8\" stroke=\"#1b1030\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-30\" rx=\"230\" ry=\"52\" fill=\"#151022\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M-222 50Q0 100 222 50M-110 -2V72M90 0V74M-20 84V168M160 70V150M-160 64V146\" stroke=\"#5e627c\" stroke-width=\"9\" fill=\"none\"/>",
+     "lugar": [
+      880,
+      0.9,
+      -60
+     ]
     }
    ]
   },
@@ -381,7 +432,29 @@
    "cortes": [
     {
      "quando": "agarraram",
-     "camera": "aproxima"
+     "camera": "aproxima",
+     "objetos": [
+      {
+       "tipo": "desenho",
+       "svg": "<path d=\"M-190 -10V-330M190 -10V-330\" stroke=\"#5a3a24\" stroke-width=\"30\"/><path d=\"M-270 -310L0 -470L270 -310Z\" fill=\"#c2452d\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M0 -330V-120\" stroke=\"#e8d3a0\" stroke-width=\"10\"/><rect x=\"-46\" y=\"-130\" width=\"92\" height=\"80\" rx=\"10\" fill=\"#9a6a3c\" stroke=\"#1b1030\" stroke-width=\"10\"/><path d=\"M-230 -30H230V150Q0 200 -230 150Z\" fill=\"#8b8fa8\" stroke=\"#1b1030\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-30\" rx=\"230\" ry=\"52\" fill=\"#151022\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M-222 50Q0 100 222 50M-110 -2V72M90 0V74M-20 84V168M160 70V150M-160 64V146\" stroke=\"#5e627c\" stroke-width=\"9\" fill=\"none\"/>",
+       "lugar": [
+        540,
+        1.25,
+        -120
+       ]
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-190 -10V-330M190 -10V-330\" stroke=\"#5a3a24\" stroke-width=\"30\"/><path d=\"M-270 -310L0 -470L270 -310Z\" fill=\"#c2452d\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M0 -330V-120\" stroke=\"#e8d3a0\" stroke-width=\"10\"/><rect x=\"-46\" y=\"-130\" width=\"92\" height=\"80\" rx=\"10\" fill=\"#9a6a3c\" stroke=\"#1b1030\" stroke-width=\"10\"/><path d=\"M-230 -30H230V150Q0 200 -230 150Z\" fill=\"#8b8fa8\" stroke=\"#1b1030\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-30\" rx=\"230\" ry=\"52\" fill=\"#151022\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M-222 50Q0 100 222 50M-110 -2V72M90 0V74M-20 84V168M160 70V150M-160 64V146\" stroke=\"#5e627c\" stroke-width=\"9\" fill=\"none\"/>",
+     "lugar": [
+      540,
+      1.25,
+      -120
+     ]
     }
    ]
   },
@@ -711,6 +784,15 @@
    "fundo": "noite",
    "objetos": [
     {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-190 -10V-330M190 -10V-330\" stroke=\"#5a3a24\" stroke-width=\"30\"/><path d=\"M-270 -310L0 -470L270 -310Z\" fill=\"#c2452d\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M0 -330V-120\" stroke=\"#e8d3a0\" stroke-width=\"10\"/><rect x=\"-46\" y=\"-130\" width=\"92\" height=\"80\" rx=\"10\" fill=\"#9a6a3c\" stroke=\"#1b1030\" stroke-width=\"10\"/><path d=\"M-230 -30H230V150Q0 200 -230 150Z\" fill=\"#8b8fa8\" stroke=\"#1b1030\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-30\" rx=\"230\" ry=\"52\" fill=\"#151022\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M-222 50Q0 100 222 50M-110 -2V72M90 0V74M-20 84V168M160 70V150M-160 64V146\" stroke=\"#5e627c\" stroke-width=\"9\" fill=\"none\"/>",
+     "lugar": [
+      540,
+      1.7,
+      90
+     ]
+    },
+    {
      "tipo": "musica",
      "lugar": "centro",
      "texto": "FIU!",
@@ -720,7 +802,18 @@
    "cortes": [
     {
      "quando": "nota",
-     "camera": "aproxima"
+     "camera": "aproxima",
+     "objetos": [
+      {
+       "tipo": "desenho",
+       "svg": "<path d=\"M-190 -10V-330M190 -10V-330\" stroke=\"#5a3a24\" stroke-width=\"30\"/><path d=\"M-270 -310L0 -470L270 -310Z\" fill=\"#c2452d\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M0 -330V-120\" stroke=\"#e8d3a0\" stroke-width=\"10\"/><rect x=\"-46\" y=\"-130\" width=\"92\" height=\"80\" rx=\"10\" fill=\"#9a6a3c\" stroke=\"#1b1030\" stroke-width=\"10\"/><path d=\"M-230 -30H230V150Q0 200 -230 150Z\" fill=\"#8b8fa8\" stroke=\"#1b1030\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-30\" rx=\"230\" ry=\"52\" fill=\"#151022\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M-222 50Q0 100 222 50M-110 -2V72M90 0V74M-20 84V168M160 70V150M-160 64V146\" stroke=\"#5e627c\" stroke-width=\"9\" fill=\"none\"/>",
+       "lugar": [
+        540,
+        1.7,
+        90
+       ]
+      }
+     ]
     }
    ]
   },
@@ -784,6 +877,15 @@
    "fundo": "noite",
    "objetos": [
     {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-190 -10V-330M190 -10V-330\" stroke=\"#5a3a24\" stroke-width=\"30\"/><path d=\"M-270 -310L0 -470L270 -310Z\" fill=\"#c2452d\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M0 -330V-120\" stroke=\"#e8d3a0\" stroke-width=\"10\"/><rect x=\"-46\" y=\"-130\" width=\"92\" height=\"80\" rx=\"10\" fill=\"#9a6a3c\" stroke=\"#1b1030\" stroke-width=\"10\"/><path d=\"M-230 -30H230V150Q0 200 -230 150Z\" fill=\"#8b8fa8\" stroke=\"#1b1030\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-30\" rx=\"230\" ry=\"52\" fill=\"#151022\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M-222 50Q0 100 222 50M-110 -2V72M90 0V74M-20 84V168M160 70V150M-160 64V146\" stroke=\"#5e627c\" stroke-width=\"9\" fill=\"none\"/>",
+     "lugar": [
+      540,
+      1.7,
+      90
+     ]
+    },
+    {
      "tipo": "estrela",
      "lugar": "centro",
      "quando": "sobe"
@@ -793,7 +895,18 @@
    "cortes": [
     {
      "quando": "anos",
-     "camera": "aproxima"
+     "camera": "aproxima",
+     "objetos": [
+      {
+       "tipo": "desenho",
+       "svg": "<path d=\"M-190 -10V-330M190 -10V-330\" stroke=\"#5a3a24\" stroke-width=\"30\"/><path d=\"M-270 -310L0 -470L270 -310Z\" fill=\"#c2452d\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M0 -330V-120\" stroke=\"#e8d3a0\" stroke-width=\"10\"/><rect x=\"-46\" y=\"-130\" width=\"92\" height=\"80\" rx=\"10\" fill=\"#9a6a3c\" stroke=\"#1b1030\" stroke-width=\"10\"/><path d=\"M-230 -30H230V150Q0 200 -230 150Z\" fill=\"#8b8fa8\" stroke=\"#1b1030\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-30\" rx=\"230\" ry=\"52\" fill=\"#151022\" stroke=\"#1b1030\" stroke-width=\"12\"/><path d=\"M-222 50Q0 100 222 50M-110 -2V72M90 0V74M-20 84V168M160 70V150M-160 64V146\" stroke=\"#5e627c\" stroke-width=\"9\" fill=\"none\"/>",
+       "lugar": [
+        540,
+        1.7,
+        90
+       ]
+      }
+     ]
     }
    ]
   },

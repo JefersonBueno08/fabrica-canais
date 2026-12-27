@@ -29,6 +29,8 @@ jobs:
     timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # rodada que esperou na fila precisa ver o feito.json da anterior, senão publica repetido
 
       - uses: actions/setup-node@v4
         with:

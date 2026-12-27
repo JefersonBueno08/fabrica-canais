@@ -46,6 +46,15 @@ const POSES = {
   uiva:t => ({ sobr:[26, 12], boca:'O', bocaS:1.1, abre:.12, cr:-16, cy:-28, ...ab(250, 0, 215, -130) }),
   segura:t => ({ sobr:[16, 4], boca:'sorri', olhar:[0, .5], bE:{ e:[-250, 60], h:[-185, 40] }, bD:{ e:[250, 60], h:[185, 40] } }),
 };
+// mesmo rosto, bracos diferentes: a mesma pose repetida pelo mesmo personagem nunca sai igual duas vezes seguidas
+const solto = { e:[190, 40], h:[150, 150] }, cintura = { e:[250, 60], h:[128, 110] }, nuca = { e:[262, -120], h:[158, -290] }, esq = b => ({ ...b, e:[-b.e[0], b.e[1]], h:[-b.h[0], b.h[1]] });
+const juntas = { bE:{ e:[-200, 90], h:[-40, 130] }, bD:{ e:[200, 90], h:[44, 138] } }, um = (e, d) => ({ bE:esq(e), bD:d });
+const GESTOS = {
+  susto:[um(nuca, nuca), um(solto, { e:[215, 80], h:[60, 60] })], nervoso:[juntas, um(solto, nuca)], vergonha:[um(solto, nuca), juntas],
+  feliz:[um(cintura, cintura), um(cintura, { e:[230, 20], h:[180, -120] })], explica:[um(cintura, { e:[235, 60], h:[215, -40] }), um({ e:[215, 90], h:[130, 70] }, { e:[215, 90], h:[130, 70] })],
+  comemora:[um(cintura, { e:[245, -60], h:[215, -320] })],
+};
+{ const vez = {}; for(const c of ROT.cenas) for(const x of [c, ...(c.cortes || [])]) for(const q of x.personagens || []){ const g = GESTOS[q.pose], k = q.quem + q.pose; if(!g || q.segura || (x.objetos || c.objetos || []).some(o => o.em === q.quem)) continue; const n = (vez[k] = (vez[k] ?? -1) + 1) % (g.length + 1); if(n) q.gesto = g[n - 1]; } }
 const OLHA = { frente:[0, 0], esquerda:[-.9, 0], direita:[.9, 0], cima:[0, -1], baixo:[0, .8] };
 
 // ---------- fundos ----------
@@ -107,9 +116,11 @@ function quebra(txt, s, larg, x, y, cor){   // ate 3 linhas, diminui a letra se 
 }
 
 // ---------- tempo: cada cena dura da sua fala ate a proxima; "cortes" trocam o quadro no meio ----------
+// abertura: o que a fala promete ja aparece no primeiro quadro (e a imagem que faz a pessoa parar de rolar)
+{ const c = ROT.cenas[0], k = c.camera; if(c.objetos?.length){ c.objetos.forEach(o => delete o.quando); if(k === 'rosto') c.camera = 'afasta'; else if(k?.de === 'rosto' && k.para && k.para !== 'rosto') c.camera = k.para; } }
 const PLANOS = [], CUES = [];
 const falasDe = i => TEMPO[i].w;
-const quando = (o, i, ini) => { if(o?.quando == null) return ini; const alvo = norm(o.quando), w = falasDe(i).find(w => norm(w.w) === alvo && w.start >= ini - .3); if(!w) throw new Error(`cena ${i + 1}: a palavra "${o.quando}" não está na fala "${ROT.cenas[i].fala}"`); return w.start - .05; };
+const quando = (o, i, ini) => { if(o?.quando == null) return ini; const alvo = norm(o.quando), ws = falasDe(i).filter(w => norm(w.w) === alvo), w = ws.find(w => w.start >= ini - .3) || ws[0]; /* dita antes do corte: ja aconteceu */ if(!w) throw new Error(`cena ${i + 1}: a palavra "${o.quando}" não está na fala "${ROT.cenas[i].fala}"`); return w.start - .05; };
 ROT.cenas.forEach((c, i) => {
   const ini = i ? TEMPO[i].ini - .12 : 0; PLANOS.push({ t:ini, c, i, desde:ini });
   let antes = c; for(const k of c.cortes || []){ const t = quando(k, i, ini); antes = { ...antes, objetos:undefined, grande:undefined, carimbo:undefined, conta:undefined, ...k }; PLANOS.push({ t, c:antes, i, desde:t }); }
@@ -128,9 +139,10 @@ function ondeL(c, o){
   return [cx + (j - (m - 1) / 2) * 470, c.grande || c.carimbo ? 1330 : 1130, m > 1 ? 1 : c.grande || c.carimbo ? 1.25 : 1.7];
 }
 const piso = c => PISO[String(c.fundo).split(':')[0].replace('_aberta', '')] || 1560;
+const contaPe = c => !!c.conta && !LARGO && !!c.personagens?.length && !c.personagens.some(q => Array.isArray(q.lugar));   // em pe: a conta fica em cima e o rosto embaixo dela
 function elenco(p, t){
   const { c, i } = p, ps = c.personagens || [], n = Math.min(4, Math.max(1, ps.length));
-  const base = { 1:alto(c) ? (c.balcao ? 1.12 : 1.42) : 1.72, 2:1.34, 3:1.06, 4:.92 }[n];
+  const base = contaPe(c) ? 1 : { 1:alto(c) ? (c.balcao ? 1.12 : 1.42) : 1.72, 2:1.34, 3:1.06, 4:.92 }[n];
   return ps.map((q, j) => {
     if(NOV() && !Array.isArray(q.lugar)){ const s = { 1:c.balcao ? 1.3 : 1.62, 2:c.balcao ? 1.2 : 1.45, 3:c.balcao ? 1.1 : 1.3, 4:1.05 }[n] * ({ grande:1.1, pequeno:.74 }[q.tamanho] ?? 1); return { q, s, x:n === 1 ? ladoL(c).x : 540 + (pega(LUGAR[n], q.lugar || Object.keys(LUGAR[n])[j], 'lugar') - 540) * (n > 2 ? 2.1 : c.conta ? 3.4 : c.objetos?.length ? 2.7 : 1.8), y:1935 - 262 * s - (c.balcao ? 250 : 0), j }; }
     if(Array.isArray(q.lugar)){ const [x, s, sobe = 0] = q.lugar; return { q, s, x:x + (q.anda || 0) * (t - p.desde), y:piso(c) - sobe - 562 * s, j, corpo:true }; }   // corpo inteiro: [x, tamanho, altura do chao]
@@ -140,7 +152,7 @@ function elenco(p, t){
 }
 function pessoas(p, t, filtro = () => true){
   return elenco(p, t).filter(e => filtro(e.q)).map(({ q, s, x, y, j, corpo }) => {
-    const { c, i } = p, pose = pega(POSES, q.pose || 'normal', 'pose')(t + j * .7), fala = norm(ROT.cenas[i].quem || 'narrador') === q.quem, v = fala ? visema(falasDe(i), t) : null;
+    const { c, i } = p, pose = { ...pega(POSES, q.pose || 'normal', 'pose')(t + j * .7), ...q.gesto }, fala = norm(ROT.cenas[i].quem || 'narrador') === q.quem, v = fala ? visema(falasDe(i), t) : null;
     const k = q.entra ? eBack(prog(t, p.desde + .05, .4)) : 1, de = x < 540 ? -700 : 700, olhar = q.olha ? pega(OLHA, q.olha, 'olhar') : pose.olhar || [x < 400 ? .5 : x > 680 ? -.5 : 0, 0];
     const { dy = 0, ...resto } = pose, vira = b => ({ ...b, e:[-b.e[0], b.e[1]], h:[-b.h[0], b.h[1]], ang:-180 - (b.ang ?? -90) });
     if(x > 680 && q.pose === 'aponta') [resto.bE, resto.bD] = [vira(resto.bD), vira(resto.bE)];   // quem esta na direita aponta pra dentro
@@ -158,14 +170,14 @@ function noChao(o, p, t, k){
   return [...Array(o.fila || 1)].map((_, n) => { const pulo = (v || o.fila ? Math.abs(Math.sin(t * 9 + n * 1.1)) * 16 : 0) * s; return G(x + (o.anda || 0) * (t - p.desde) - n * (o.passo || 130) * (o.vira ? -1 : 1), piso(p.c) - sobe - pulo, [s * g * k * (o.vira ? -1 : 1), s * g * k * (1 + Math.sin(t * 5 + n) * .015)], 0, `<ellipse cx="0" cy="4" rx="150" ry="18" fill="${INK}" opacity=".2"/>` + G(0, -150, 1, 0, objeto(o, t + n * .37))); }).join('');
 }
 function coisas(p, t, atras = false){
-  return (p.c.objetos || []).map((o, j) => { if(o.em || !!o.atras !== atras) return ''; const a = quando(o, p.i, p.desde + .12 + j * .18), k = eBack(prog(t, a, .32)); if(k <= 0) return ''; if(Array.isArray(o.lugar)) return noChao(o, p, t, k); const [x, y, s] = NOV() ? ondeL(p.c, o) : pega(ONDE, o.lugar || 'alto', 'lugar do objeto'); return G(x, y, k * s, (j % 2 ? 4 : -4) + Math.sin(t * 2.4 + j) * 2, objeto(o, t)); }).join('');
+  return (p.c.objetos || []).map((o, j) => { if(o.em || !!o.atras !== atras) return ''; const a = p.t === 0 ? -1 : quando(o, p.i, p.desde + .12 + j * .18), k = eBack(prog(t, a, .32)); if(k <= 0) return ''; if(Array.isArray(o.lugar)) return noChao(o, p, t, k); const [x, y, s] = NOV() ? ondeL(p.c, o) : pega(ONDE, o.lugar || 'alto', 'lugar do objeto'); return G(x, y, k * s, (j % 2 ? 4 : -4) + Math.sin(t * 2.4 + j) * 2, objeto(o, t)); }).join('');
 }
 function extras(p, t){
   const { c, i, desde } = p, so = (c.personagens || []).length < 2, X = NOV() ? (so ? ladoL(c).cx : 250) : 540, topo = NOV() ? (!so ? 650 : c.objetos?.length ? 900 : 1130) : 0; let s = '';
   if(c.grande){ const g = typeof c.grande === 'string' ? { texto:c.grande } : c.grande, k = eBack(prog(t, quando(g, i, desde + .1), .28)), tam = Math.min(230, 900 / largura(100, g.texto) * 100); if(k > 0) s += G(X, topo || 560, k * (!NOV() ? 1 : so ? 1.25 : .72), -4, texto(0, 0, tam, esc(g.texto), g.cor === 'verde' ? '#8dffa0' : g.cor === 'vermelho' ? '#ff6b5e' : '#fff', contorno(32))); }
   if(c.carimbo){ const g = typeof c.carimbo === 'string' ? { texto:c.carimbo } : c.carimbo, tam = Math.min(150, 1250 / g.texto.length) * (!NOV() ? 1 : so ? 1.3 : .7); s += CARIMBO(t, quando(g, i, desde + .3), X, topo || 520, esc(g.texto), g.cor === 'verde' ? '#1f8f55' : '#d3261d', -7, tam); }
   if(c.conta){ const L = c.conta.linhas, k = eBack(prog(t, desde, .35)), h = 300 + L.length * 100 + 190, passo = Math.min(.45, (p.fim - desde - 1) / (L.length + 1));
-    s += G(NOV() && !so ? 540 : X, lerp(2100, NOV() ? 1130 : LARGO ? 900 : 820, k), 1, -2, R(-400, -h / 2, 800, h, '#fffaf0', 10, 12) + texto(0, -h / 2 + 110, 92, esc(c.conta.titulo || 'A CONTA'), INK) + `<path d="M-320 ${-h / 2 + 150}H320" stroke="#d8c3a5" stroke-width="8" stroke-dasharray="16 14"/>`
+    const e = contaPe(c) ? Math.min(1, 790 / h) : 1; s += G(NOV() && !so ? 540 : X, lerp(2100, NOV() ? 1130 : LARGO ? 900 : contaPe(c) ? 275 + h * e / 2 : 820, k), e, -2, R(-400, -h / 2, 800, h, '#fffaf0', 10, 12) + texto(0, -h / 2 + 110, 92, esc(c.conta.titulo || 'A CONTA'), INK) + `<path d="M-320 ${-h / 2 + 150}H320" stroke="#d8c3a5" stroke-width="8" stroke-dasharray="16 14"/>`
       + L.map(([n, v], j) => t < desde + .35 + j * passo ? '' : `<text x="-330" y="${-h / 2 + 250 + j * 100}" font-size="${Math.min(74, 410 / largura(74, n) * 74)}" fill="${INK}">${esc(n)}</text><text x="330" y="${-h / 2 + 250 + j * 100}" font-size="74" fill="${/^\s*[-−]/.test(v) ? '#d3261d' : '#1f8f55'}" text-anchor="end">${esc(v)}</text>`).join('')
       + (t > desde + .35 + L.length * passo ? G(0, h / 2 - 110, eBack(prog(t, desde + .35 + L.length * passo, .3)), 0, R(-350, -80, 700, 150, '#ffc21a', 22, 10) + texto(0, 28, Math.min(92, 640 / largura(92, c.conta.total) * 92), esc(c.conta.total), INK)) : '')); }
   return s;
@@ -183,12 +195,12 @@ const foco = p => { const ps = p.c.personagens || [], f = p.c.camera?.quem || no
 function ponto(nome, p, t){
   nome = { afasta:'tudo', aproxima:'meio' }[nome] || nome; // o roteirista às vezes usa o nome do movimento dentro de de/para
   if(Array.isArray(nome)) return nome; if(nome === 'tudo') return [540, 960, 1];
-  const q = foco(p), e = q && elenco(p, t).find(x => x.q === q); if(!e) throw new Error(`cena ${p.i + 1}: a câmera "${nome}" precisa de um personagem na cena`);
+  const q = foco(p), e = q && elenco(p, t).find(x => x.q === q); if(!e) return [540, 960, 1];   // so objeto na cena: plano aberto
   if(nome !== 'rosto' && nome !== 'meio') throw new Error(`câmera desconhecida: "${nome}". Use: rosto, meio, tudo ou [x, y, zoom]`);
   const perto = e.corpo ? 2 / e.s : Math.max(1.22, 2.25 / e.s), z = nome === 'rosto' ? perto : e.corpo ? 1.15 / e.s : Math.sqrt(perto); return [e.x, e.y - 318 * e.s + (nome === 'rosto' ? 80 : 90) / z, z];
 }
 function lente(p, t){
-  const c = p.c.camera || 'tudo', k = typeof c === 'string' ? pega(CAMERAS, c, 'câmera') : Array.isArray(c) ? { de:c, para:c } : c, u = t - p.desde, dur = p.fim - p.desde;
+  const c = contaPe(p.c) ? 'tudo' : p.c.camera || 'tudo', k = typeof c === 'string' ? pega(CAMERAS, c, 'câmera') : Array.isArray(c) ? { de:c, para:c } : c, u = t - p.desde, dur = p.fim - p.desde;
   const m = k.quando ? eOut(prog(t, quando(k, p.i, p.desde), k.tempo || .5)) : eIO(prog(u, 0, dur)), a = ponto(k.de || 'tudo', p, t), b = ponto(k.para || k.de || 'tudo', p, t);
   const z = Math.exp(lerp(Math.log(a[2]), Math.log(b[2]), m)) * (1 + Math.min(u, 6) * .014), w = a[2] === b[2] ? m : (1 / a[2] - 1 / Math.exp(lerp(Math.log(a[2]), Math.log(b[2]), m))) / (1 / a[2] - 1 / b[2]);   // o centro acompanha o zoom em linha reta
   const base = String(p.c.fundo).split('_')[0], largo = base in PISO, zz = !largo ? Math.max(1, z) : LARGO ? Math.max(.72, z) : z, dentro = (v, meio) => largo ? v : clamp(v, meio / zz, 2 * meio - meio / zz);   // cenario comum tem 1080x1920: a camera nunca mostra a borda
@@ -232,12 +244,12 @@ function PLACAR(t){
 
 // ---------- legenda ----------
 const COR_QUEM = { teo:'#6ff2b4', cida:'#ffb0c4', lurdes:'#ffb0c4', saci:'#ff8f7a', iara:'#7ff0dc', lobisomem:'#b9c8ff', leo:'#ffcf7a', clara:'#ffd95a' };
-const LEG = []; ROT.cenas.forEach((c, i) => { const forte = new Set((c.destaque || []).map(norm)); for(const d of forte) if(!falasDe(i).some(w => norm(w.w) === d)) throw new Error(`cena ${i + 1}: destaque "${d}" não está na fala`);
+const LEG = []; ROT.cenas.forEach((c, i) => { const forte = new Set((c.destaque || []).flatMap(d => String(d).split(/\s+/)).map(norm)); for(const d of forte) if(!falasDe(i).some(w => norm(w.w) === d)) throw new Error(`cena ${i + 1}: destaque "${d}" não está na fala`);
   let b = []; const solta = () => { if(b.length) LEG.push([b, SUS ? '#ff5a4f' : COR_QUEM[c.quem] || '#ffd02e', i]); b = []; };
   for(const w of falasDe(i)){ b.push({ ...w, forte:forte.has(norm(w.w)) }); if(b.length === 3 || /[.,!?:…]$/.test(w.w) || b.map(x => x.w).join(' ').length > 13) solta(); } solta(); });
 function alturaLegenda(p, t){   // sempre abaixo do queixo de quem esta em cena
-  if(CINE && p.i < nVot) return p.c.conta ? 1392 : 1470;
-  if(p.i >= nVot) return 1500; if(p.c.conta || !(p.c.personagens || []).length) return 1392;
+  if(CINE && p.i < nVot && !contaPe(p.c)) return p.c.conta ? 1392 : 1470;
+  if(p.i >= nVot) return 1500; if((p.c.conta && !contaPe(p.c)) || !(p.c.personagens || []).length) return 1392;
   if(p.c.personagens.some(x => x.segura)) return 440;   // objeto na mao: legenda sobe pra nao tampar
   return clamp(Math.max(...elenco(p, t).map(e => e.y - 165 * e.s)) + 120, 1392, 1660);
 }

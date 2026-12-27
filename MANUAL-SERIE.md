@@ -220,6 +220,8 @@ Todo roteiro (novela e história solta) tem o campo `"gancho"` com um destes tip
 Regras da primeira cena:
 - A primeira fala tem **no máximo 10 palavras** e já mostra o problema ou a surpresa.
 - **Impacto visual logo no começo:** `cortes` na palavra mais forte da primeira fala, ou `grande`, `carimbo` ou objeto `alerta` com `quando` nessa palavra. Nunca comece com narração calma descrevendo o lugar.
+- **O primeiro quadro mostra o que a fala promete:** o objeto principal da frase (o poço, a pedra no sapato, os pintinhos) tem que estar em `objetos` da cena 1. Se não existe pronto, faça com `desenho`. Rosto sozinho de susto não vale como abertura.
+- **O objeto principal da história aparece desenhado** toda vez que a cena acontece nele, e nenhuma cena fica só com cenário vazio: tem personagem ou objeto.
 - Nunca comece com "Oi", "Olá", "Hoje", o nome do canal ou "No episódio de hoje".
 - A segunda cena já tem um personagem falando.
 

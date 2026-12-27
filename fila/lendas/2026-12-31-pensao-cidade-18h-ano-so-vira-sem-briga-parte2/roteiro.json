@@ -9,7 +9,7 @@
  "placar": [
   [
    "ANO",
-   "2025",
+   "2026",
    "azul"
   ],
   [
@@ -896,7 +896,7 @@
    },
    "placar": {
     "ANO": {
-     "texto": "2026",
+     "texto": "2027",
      "cor": "verde",
      "quando": "Feliz"
     }
