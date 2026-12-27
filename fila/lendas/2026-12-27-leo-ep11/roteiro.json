@@ -1,0 +1,440 @@
+{
+ "serie": "leo",
+ "modelo": "cidade",
+ "episodio": 11,
+ "instagram": true,
+ "gancho": "fim_primeiro",
+ "titulo": "O Novo Léo: dia 11",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "11/30"
+  ],
+  [
+   "COFRE",
+   "R$ 76",
+   "verde"
+  ],
+  [
+   "BAILE EM",
+   "20 dias"
+  ]
+ ],
+ "cofre": {
+  "total_contado": 876,
+  "entrou": 48,
+  "gastou": 40,
+  "sobrou": 36
+ },
+ "leo": {
+  "sujo": false,
+  "cabelo": "cortado",
+  "roupa": "camiseta",
+  "mosca": false
+ },
+ "votacao": {
+  "quem": "leo",
+  "A": {
+   "fala": "compra um sapato de dança no brechó por trinta reais.",
+   "carta": [
+    "Sapato de",
+    "dança"
+   ],
+   "icone": "presente"
+  },
+  "B": {
+   "fala": "pede emprestado o sapato do Saci, de graça.",
+   "carta": [
+    "Sapato",
+    "do Saci"
+   ],
+   "icone": "musica"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "Vocês juntaram R$ 48 e os pintinhos comeram o buquê da Clara 💐",
+  "descricao": "O Léo gastou R$ 40 em dois buquês de margaridas, porque os pintinhos comeram o primeiro. A Clara guardou as flores no vaso. Sapato de dança ou sapato do Saci? Comenta A ou B.\nO dinheiro do Léo é de mentirinha e só existe no desenho.\n#desenhoanimado #novelaanimada #historiasanimadas",
+  "tags": [
+   "desenho animado",
+   "novela animada",
+   "história animada",
+   "o novo léo",
+   "vocês decidem",
+   "comédia",
+   "flores"
+  ],
+  "tiktok": "Os pintinhos comeram o buquê da Clara 💐 Comenta A ou B! #desenhoanimado #novelaanimada"
+ },
+ "cenas": [
+  {
+   "fala": "Os pintinhos comeram o buquê da Clara!",
+   "quem": "leo",
+   "destaque": [
+    "pintinhos",
+    "buquê"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": "alto_esquerda",
+     "quando": "pintinhos"
+    },
+    {
+     "tipo": "pintinho",
+     "lugar": "alto_direita",
+     "quando": "pintinhos"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "buquê",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "leo",
+       "pose": "nervoso"
+      }
+     ]
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "comeram"
+   }
+  },
+  {
+   "fala": "Vocês juntaram quarenta e oito reais!",
+   "destaque": [
+    "juntaram",
+    "quarenta"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 48",
+    "cor": "verde",
+    "quando": "quarenta"
+   },
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 76",
+     "cor": "verde",
+     "quando": "reais"
+    }
+   }
+  },
+  {
+   "fala": "Margaridas fresquinhas! Vinte reais o buquê. É pra quem?",
+   "quem": "clara",
+   "destaque": [
+    "Vinte",
+    "quem"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "normal",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "É pra uma moça muito bonita. Que vende flores!",
+   "quem": "leo",
+   "destaque": [
+    "moça",
+    "flores"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Então ela vai gostar. Eu embrulho com laço.",
+   "quem": "clara",
+   "destaque": [
+    "gostar",
+    "laço"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "presente",
+     "lugar": "alto_direita",
+     "quando": "laço"
+    }
+   ]
+  },
+  {
+   "fala": "Pagou vinte, e sobraram cinquenta e seis reais.",
+   "destaque": [
+    "Pagou",
+    "sobraram"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "No cofre",
+      "76"
+     ],
+     [
+      "Buquê",
+      "- 20"
+     ]
+    ],
+    "total": "SOBRAM R$ 56"
+   },
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 56",
+     "cor": "amarelo",
+     "quando": "sobraram"
+    }
+   }
+  },
+  {
+   "fala": "Ele pôs o buquê no banco pra amarrar o sapato.",
+   "destaque": [
+    "banco",
+    "sapato"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "normal",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "camera": "afasta"
+  },
+  {
+   "fala": "Fio, Gel e Pente acharam que era almoço. Nhac, nhac!",
+   "destaque": [
+    "almoço",
+    "Nhac"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "normal",
+     "lugar": [
+      300,
+      0.5
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": "alto_direita",
+     "quando": "Fio"
+    },
+    {
+     "tipo": "balao",
+     "lugar": "alto_esquerda",
+     "texto": "NHAC!",
+     "quando": "Nhac"
+    }
+   ],
+   "tranco": {
+    "quando": "Nhac"
+   }
+  },
+  {
+   "fala": "Meu buquê! Era a coisa que eu não podia perder!",
+   "quem": "leo",
+   "destaque": [
+    "buquê",
+    "perder"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Mais vinte pelo segundo, e o cofre ficou com trinta e seis.",
+   "destaque": [
+    "vinte",
+    "trinta"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "normal",
+     "lugar": "esquerda"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "No cofre",
+      "56"
+     ],
+     [
+      "Outro buquê",
+      "- 20"
+     ]
+    ],
+    "total": "SOBRAM R$ 36"
+   },
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 36",
+     "cor": "amarelo",
+     "quando": "trinta"
+    }
+   }
+  },
+  {
+   "fala": "Dois buquês no mesmo dia? Você gosta mesmo dessa moça.",
+   "quem": "clara",
+   "destaque": [
+    "Dois",
+    "gosta"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Vou pôr as margaridas no vaso, junto da flor murcha.",
+   "quem": "clara",
+   "destaque": [
+    "vaso",
+    "murcha"
+   ],
+   "fundo": "sala",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "flor",
+     "murcha": true,
+     "lugar": "alto_direita",
+     "quando": "murcha"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Cada comentário seu vale cinquenta centavos no cofre!",
+   "quem": "leo",
+   "destaque": [
+    "comentário",
+    "cinquenta"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "Sobraram trinta e seis. Sapato de dança, ou o do Saci?",
+   "destaque": [
+    "trinta",
+    "Saci"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa"
+    }
+   ]
+  },
+  {
+   "fala": "Dessa vez, o buquê chegou inteiro e sem pintinho!",
+   "destaque": [
+    "buquê",
+    "inteiro"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ]
+  }
+ ]
+}

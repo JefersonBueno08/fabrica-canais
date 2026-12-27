@@ -1,0 +1,334 @@
+{
+ "serie": "padaria",
+ "episodio": 15,
+ "titulo": "O Téo esqueceu o copo na conta do combo de R$ 4",
+ "gancho": "grito",
+ "musica": "animada",
+ "avulso": false,
+ "placar": [
+  [
+   "DIA",
+   "1/7"
+  ],
+  [
+   "NO CAIXA",
+   "R$ 8",
+   "amarelo"
+  ],
+  [
+   "DÍVIDA",
+   "R$ 436",
+   "amarelo"
+  ]
+ ],
+ "textos": {
+  "shorts_titulo": "O Téo esqueceu o copo na conta do combo de R$ 4 ☕",
+  "descricao": "Padaria da Cida, dia 1 de 7: café com pão por R$ 4 só dá lucro se o custo inclui o copo. Com R$ 8 no caixa, a dívida segue em R$ 436.\nComenta A ou B: o mais votado decide o próximo episódio! Valores ilustrativos, não é recomendação de investimento.\n#desenhoanimado #dinheiro #educacaofinanceira",
+  "tags": [
+   "desenho animado",
+   "dinheiro",
+   "custo",
+   "lucro",
+   "preço",
+   "educação financeira",
+   "padaria",
+   "animação"
+  ],
+  "tiktok": "O Téo esqueceu o copo na conta do combo ☕ Comenta A ou B! Valores ilustrativos. #desenhoanimado #dinheiro #educacaofinanceira"
+ },
+ "votacao": {
+  "quem": "teo",
+  "A": {
+   "fala": "usa o caixa todo pra fazer o dobro de combos.",
+   "carta": [
+    "O dobro de",
+    "combos"
+   ],
+   "icone": "pao"
+  },
+  "B": {
+   "fala": "testa o combo a cinco reais pra ver se vende igual.",
+   "carta": [
+    "Combo a",
+    "cinco reais"
+   ],
+   "icone": "moeda"
+  }
+ },
+ "cenas": [
+  {
+   "fala": "Téo! Você esqueceu de contar o copo!",
+   "quem": "cida",
+   "destaque": [
+    "esqueceu",
+    "copo"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "bravo"
+    },
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "copo",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "teo",
+       "pose": "susto"
+      }
+     ]
+    }
+   ],
+   "grande": {
+    "texto": "COPO?",
+    "cor": "amarelo",
+    "quando": "copo"
+   },
+   "tranco": {
+    "quando": "copo"
+   }
+  },
+  {
+   "fala": "Oito reais no caixa, e a parcela vence em sete dias.",
+   "destaque": [
+    "Oito",
+    "sete"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ]
+  },
+  {
+   "fala": "Vó, café com pão por quatro reais! Vou ficar rico!",
+   "quem": "teo",
+   "destaque": [
+    "quatro",
+    "rico"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto_direita",
+     "quando": "pão"
+    }
+   ]
+  },
+  {
+   "fala": "O pão custa um real, e o café, cinquenta centavos.",
+   "quem": "cida",
+   "destaque": [
+    "um real",
+    "cinquenta"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "E o copo? Trinta centavos, que você esqueceu.",
+   "quem": "cida",
+   "destaque": [
+    "copo",
+    "trinta"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    },
+    {
+     "quem": "teo",
+     "pose": "vergonha"
+    }
+   ]
+  },
+  {
+   "fala": "Um e oitenta de custo. Vendendo a quatro, sobram dois e vinte.",
+   "quem": "cida",
+   "destaque": [
+    "oitenta",
+    "vinte"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Pão",
+      "1,00"
+     ],
+     [
+      "Café",
+      "0,50"
+     ],
+     [
+      "Copo",
+      "0,30"
+     ]
+    ],
+    "total": "CUSTO R$ 1,80"
+   }
+  },
+  {
+   "fala": "Com oito reais, dá pra fazer quatro combos!",
+   "quem": "teo",
+   "destaque": [
+    "oito",
+    "quatro"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "Café quentinho e pão por quatro reais? Quero um!",
+   "quem": "cliente",
+   "destaque": [
+    "Café",
+    "quatro"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Em uma hora, os quatro combos acabaram: dezesseis reais!",
+   "destaque": [
+    "quatro",
+    "dezesseis"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 16",
+    "cor": "verde",
+    "quando": "dezesseis"
+   }
+  },
+  {
+   "fala": "Dezesseis menos sete e vinte: sobraram oito e oitenta de lucro.",
+   "quem": "cida",
+   "destaque": [
+    "sete",
+    "lucro"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Vendeu",
+      "16,00"
+     ],
+     [
+      "Custo",
+      "- 7,20"
+     ]
+    ],
+    "total": "LUCRO R$ 8,80"
+   }
+  },
+  {
+   "fala": "Com a sobra, o caixa fechou em dezesseis e oitenta.",
+   "destaque": [
+    "sobra",
+    "oitenta"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz"
+    }
+   ],
+   "placar": {
+    "NO CAIXA": {
+     "texto": "R$ 16,80",
+     "cor": "verde",
+     "quando": "caixa"
+    }
+   }
+  },
+  {
+   "fala": "Custo pequeno esquecido come o lucro grande, Téo.",
+   "quem": "cida",
+   "destaque": [
+    "esquecido",
+    "lucro"
+   ],
+   "fundo": "cozinha",
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ]
+  },
+  {
+   "fala": "Faltam duzentos e dezoito pra parcela, mas agora o Téo conta até o copo.",
+   "destaque": [
+    "duzentos",
+    "copo"
+   ],
+   "fundo": "padaria",
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ]
+  }
+ ]
+}

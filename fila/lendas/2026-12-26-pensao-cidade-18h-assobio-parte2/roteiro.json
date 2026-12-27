@@ -111,7 +111,13 @@
      "cor": "roxo",
      "quando": "escada"
     }
-   }
+   },
+   "cortes": [
+    {
+     "quando": "perto",
+     "camera": "aproxima"
+    }
+   ]
   },
   {
    "fala": "Fiu! Fiu de volta. Fiu! Mais perto. O Saci quase desmaiou.",
@@ -137,6 +143,12 @@
      "lugar": "alto_esquerda",
      "texto": "FIU",
      "quando": "Fiu"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "Mais",
+     "camera": "aproxima"
     }
    ]
   },
@@ -229,6 +241,12 @@
      "quem": "lobisomem",
      "pose": "vergonha"
     }
+   ],
+   "cortes": [
+    {
+     "quando": "uma",
+     "camera": "aproxima"
+    }
    ]
   },
   {
@@ -256,6 +274,12 @@
       0.5
      ]
     }
+   ],
+   "cortes": [
+    {
+     "quando": "cabeça",
+     "camera": "aproxima"
+    }
    ]
   },
   {
@@ -270,6 +294,12 @@
     {
      "quem": "lurdes",
      "pose": "bravo"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "hora",
+     "camera": "aproxima"
     }
    ]
   },
@@ -307,7 +337,13 @@
      ]
     }
    ],
-   "camera": "afasta"
+   "camera": "afasta",
+   "cortes": [
+    {
+     "quando": "em",
+     "camera": "aproxima"
+    }
+   ]
   },
   {
    "fala": "Foi aí que duas mãozinhas agarraram a borda do poço.",
@@ -341,7 +377,13 @@
    "pausa": 0.5,
    "tranco": {
     "quando": "agarraram"
-   }
+   },
+   "cortes": [
+    {
+     "quando": "agarraram",
+     "camera": "aproxima"
+    }
+   ]
   },
   {
    "fala": "Subiu um gorrinho vermelho, pequenininho!",
@@ -445,6 +487,10 @@
        ]
       }
      ]
+    },
+    {
+     "quando": "de",
+     "camera": "aproxima"
     }
    ]
   },
@@ -479,6 +525,10 @@
        ]
       }
      ]
+    },
+    {
+     "quando": "chamando",
+     "camera": "aproxima"
     }
    ]
   },
@@ -504,7 +554,13 @@
      "cor": "azul",
      "quando": "ninar"
     }
-   }
+   },
+   "cortes": [
+    {
+     "quando": "nota",
+     "camera": "aproxima"
+    }
+   ]
   },
   {
    "fala": "A resposta vinha ao contrário: ele dormia de cabeça pra baixo!",
@@ -543,6 +599,10 @@
        ]
       }
      ]
+    },
+    {
+     "quando": "cabeça",
+     "camera": "aproxima"
     }
    ]
   },
@@ -603,7 +663,13 @@
      "cor": "vermelho",
      "quando": "abraçaram"
     }
-   }
+   },
+   "cortes": [
+    {
+     "quando": "cada",
+     "camera": "aproxima"
+    }
+   ]
   },
   {
    "fala": "A vila aplaudiu. Até a Dona Lurdes fungou.",
@@ -650,6 +716,12 @@
      "texto": "FIU!",
      "quando": "nova"
     }
+   ],
+   "cortes": [
+    {
+     "quando": "nota",
+     "camera": "aproxima"
+    }
    ]
   },
   {
@@ -694,7 +766,13 @@
    ],
    "tranco": {
     "quando": "junto"
-   }
+   },
+   "cortes": [
+    {
+     "quando": "Pela",
+     "camera": "aproxima"
+    }
+   ]
   },
   {
    "fala": "Às vezes a resposta demora cem anos. Mas ela sobe até você.",
@@ -711,7 +789,13 @@
      "quando": "sobe"
     }
    ],
-   "pausa": 0.4
+   "pausa": 0.4,
+   "cortes": [
+    {
+     "quando": "anos",
+     "camera": "aproxima"
+    }
+   ]
   },
   {
    "fala": "E você, quem está esperando uma resposta sua?",
@@ -735,7 +819,13 @@
     "de": "rosto",
     "para": "tudo",
     "quando": "resposta"
-   }
+   },
+   "cortes": [
+    {
+     "quando": "esperando",
+     "camera": "aproxima"
+    }
+   ]
   }
  ]
 }
