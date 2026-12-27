@@ -1,5 +1,5 @@
 {
- "tentativas": 2,
+ "tentativas": 3,
  "erro": "render não gerou o vídeo (auto.mjs status 1) :: voz gratis: 59.6s, 18 falas, 862 letras | ERRO: Uncaught Error: cena 1: a palavra \"comeram\" n￣o est￡ na fala \"Os pintinhos comeram o buqu￪ da Clara!\" | ",
- "quando": "2026-12-27T07:39:05.256Z"
+ "quando": "2026-12-27T07:39:20.250Z"
 }
