@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-27T22:29:31.367Z",
+ "gerado": "2026-12-27T22:58:00.122Z",
  "status": "atencao",
  "itens": [
   {
@@ -23,7 +23,7 @@
   {
    "nome": "Autorização do Instagram",
    "ok": true,
-   "detalhe": "funcionando, vence em 47 dias",
+   "detalhe": "funcionando, vence em 46 dias",
    "grave": false
   },
   {
@@ -52,8 +52,8 @@
   },
   {
    "nome": "Produção (Lendas do Brasil)",
-   "ok": false,
-   "detalhe": "3 vídeo(s) falharam 3 vezes e pararam. Veja o erro.json na fila",
+   "ok": true,
+   "detalhe": "17 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -70,8 +70,8 @@
   },
   {
    "nome": "Produção (Grana com Nico)",
-   "ok": false,
-   "detalhe": "2 vídeo(s) falharam 3 vezes e pararam. Veja o erro.json na fila",
+   "ok": true,
+   "detalhe": "14 na fila de produção, nenhum travado",
    "grave": false
   },
   {
