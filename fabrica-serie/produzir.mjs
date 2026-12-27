@@ -56,8 +56,8 @@ if (rot.maratona) {
 
 // ---------- regras que barram um episodio ruim antes de gastar voz ----------
 // modelo "Na minha cidade": historia completa com segredo no meio, por isso pode ser mais longa
-const CINE = ["cidade", "suspense"].includes(rot.modelo), MAX = rot.modelo === "suspense" ? { cenas: 60, letras: 2600, seg: 178 } : CINE ? { cenas: 36, letras: 1550, seg: 120 } : { cenas: 22, letras: 800, seg: 70 };
-const DEITA = SO_DEITADO || (["pensao", "padaria"].includes(rot.serie) && (rot.avulso ? /-parte[12]$/.test(pasta) : !CINE));   // só o que entra na maratona
+const CINE = ["cidade", "suspense"].includes(rot.modelo), LONGA = (rot.formatos || []).includes("16x9"), MAX = rot.modelo === "suspense" || LONGA ? { cenas: 60, letras: 2600, seg: 178 } : CINE ? { cenas: 36, letras: 1550, seg: 120 } : { cenas: 22, letras: 800, seg: 70 };
+const DEITA = SO_DEITADO || LONGA || (["pensao", "padaria"].includes(rot.serie) && (rot.avulso ? /-parte[12]$/.test(pasta) : !CINE));   // só o que entra na maratona
 const faltam = [];
 if (rot.modelo && !CINE) faltam.push('"modelo" só pode ser "cidade" ou "suspense"');
 if (!["pensao", "padaria", "leo"].includes(rot.serie)) faltam.push('"serie" precisa ser "pensao", "padaria" ou "leo"');
@@ -66,7 +66,7 @@ const letras = (rot.cenas || []).reduce((s, c) => s + (c.fala || "").replace(/\[
 if (letras < 380 || letras > MAX.letras) faltam.push(`falas somando de 380 a ${MAX.letras} letras (tem ${letras})`);
 (rot.cenas || []).forEach((c, i) => { if (!c.fala) faltam.push(`cena ${i + 1} sem fala`); if (!c.fundo) faltam.push(`cena ${i + 1} sem fundo`); if (!c.personagens?.length && !c.objetos?.length && !c.grande && !c.conta && !c.carimbo) faltam.push(`cena ${i + 1} vazia`); });
 if (rot.avulso ? rot.votacao : !rot.votacao?.A?.fala || !rot.votacao?.B?.fala || !rot.votacao?.quem) faltam.push(rot.avulso ? "história solta não tem votacao" : "votacao com quem, A e B");
-for (const k of ["shorts_titulo", "descricao", "tags"]) if (!rot.textos?.[k]?.length) faltam.push("textos." + k);
+for (const k of ["shorts_titulo", "descricao", "tags", ...(LONGA ? ["youtube_titulo"] : [])]) if (!rot.textos?.[k]?.length) faltam.push("textos." + k);
 if (rot.serie === "padaria" && !/não é recomendação|nao e recomendacao/i.test(rot.textos?.descricao || "")) faltam.push('a descrição da padaria precisa dizer "valores ilustrativos, não é recomendação de investimento"');
 if (rot.serie === "leo") faltam.push(...regrasLeo(rot));
 if (faltam.length) { console.error("ROTEIRO REPROVADO:\n- " + faltam.join("\n- ")); process.exit(1); }
@@ -96,8 +96,13 @@ try {
     if (ff.status !== 0) throw new Error("fotos: " + ff.stderr);
   };
   const deitar = async () => { await p.setViewport({ width: 1920, height: 1080 }); await p.evaluate(() => { deita(true); confere(); }); };
+  // capa da história deitada: a cena mais forte, sem legenda, com a frase em cima
+  const capaCena = async () => {
+    const x = T[(rot.capa?.cena || 1) - 1]; if (!x || !rot.capa?.texto) throw new Error('história deitada precisa de "capa": {"texto": "LINHA 1|LINHA 2", "cena": número}');
+    await p.evaluate((t, tx) => { mostra(t, true); capaTexto(tx); }, x.fim - .1, rot.capa.texto); await p.screenshot({ path: path.join(pasta, "thumb-youtube.png") });
+  };
   await folha("fotos.jpg", 300, 6);
-  if (SO_FOTOS && DEITA) { await deitar(); await folha("fotos-deitado.jpg", 640, 3); }
+  if (SO_FOTOS && DEITA) { await deitar(); if (LONGA) await capaCena(); await folha("fotos-deitado.jpg", 640, 3); }
   roda(PY, [path.join(AQUI, "som.py"), "mix", pasta]);
   if (!SO_FOTOS) {
     const L = "loudnorm=I=-14:TP=-2:LRA=11", med = spawnSync("ffmpeg", ["-hide_banner", "-i", path.join(pasta, "audio.wav"), "-af", L + ":print_format=json", "-f", "null", "-"], { encoding: "utf8" }).stderr, j = JSON.parse(med.slice(med.lastIndexOf("{"), med.lastIndexOf("}") + 1));
@@ -117,6 +122,6 @@ try {
       fs.writeFileSync(path.join(pasta, "episodio.json"), JSON.stringify({ titulo: rot.titulo || rot.textos.shorts_titulo, textos: rot.textos }, null, 1)); console.log("pronto:", saida);
     }
     // novela e Partes 1 e 2: grava também deitado, com a mesma voz, pra maratona do YouTube. Se falhar, o vídeo em pé sai do mesmo jeito
-    if (DEITA) try { await deitar(); console.log("deitado pronto:", await grava("16x9")); } catch (e) { if (SO_DEITADO) throw e; console.error("versão deitada falhou:", e.message); }
+    if (DEITA) try { await deitar(); if (LONGA) await capaCena(); console.log("deitado pronto:", await grava("16x9")); } catch (e) { if (SO_DEITADO) throw e; console.error("versão deitada falhou:", e.message); }
   }
 } catch (e) { console.error("ERRO:", e.message); process.exitCode = 1; } finally { await nav?.close(); }

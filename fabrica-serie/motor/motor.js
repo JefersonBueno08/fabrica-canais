@@ -147,7 +147,7 @@ function elenco(p, t){
     if(NOV() && !Array.isArray(q.lugar)){ const s = { 1:c.balcao ? 1.3 : 1.62, 2:c.balcao ? 1.2 : 1.45, 3:c.balcao ? 1.1 : 1.3, 4:1.05 }[n] * ({ grande:1.1, pequeno:.74 }[q.tamanho] ?? 1); return { q, s, x:n === 1 ? ladoL(c).x : 540 + (pega(LUGAR[n], q.lugar || Object.keys(LUGAR[n])[j], 'lugar') - 540) * (n > 2 ? 2.1 : c.conta ? 3.4 : c.objetos?.length ? 2.7 : 1.8), y:1935 - 262 * s - (c.balcao ? 250 : 0), j }; }
     if(Array.isArray(q.lugar)){ const [x, s, sobe = 0] = q.lugar; return { q, s, x:x + (q.anda || 0) * (t - p.desde), y:piso(c) - sobe - 562 * s, j, corpo:true }; }   // corpo inteiro: [x, tamanho, altura do chao]
     const s = base * ({ grande:1.18, normal:1, pequeno:.74 }[q.tamanho || 'normal'] ?? 1), x = pega(LUGAR[n], q.lugar || (n === 1 ? 'centro' : Object.keys(LUGAR[n])[j]), 'lugar');
-    return { q, s, x, y:1935 - 262 * s - (c.balcao ? 250 : 0), j };
+    return { q, s, x:LARGO && c.conta && n === 1 ? -60 : x, y:1935 - 262 * s - (c.balcao ? 250 : 0), j };   // deitado: a conta fica no meio e quem fala do lado
   }).sort((a, b) => a.s - b.s);
 }
 function pessoas(p, t, filtro = () => true){
@@ -253,7 +253,7 @@ function alturaLegenda(p, t){   // sempre abaixo do queixo de quem esta em cena
   if(p.c.personagens.some(x => x.segura)) return 440;   // objeto na mao: legenda sobe pra nao tampar
   return clamp(Math.max(...elenco(p, t).map(e => e.y - 165 * e.s)) + 120, 1392, 1660);
 }
-function LEGENDA(t, p){
+function LEGENDA(t, p){ if(SEM_LEG) return '';
   const i = LEG.findIndex(([ws], n) => t >= ws[0].start - .04 && t < Math.min(ws.at(-1).end + .22, LEG[n + 1] ? LEG[n + 1][0][0].start - .04 : D)); if(i < 0) return '';
   const [ws, cor] = LEG[i], s = 112, esp = 28, larg = ws.map(w => largura(s, w.w)), tot = larg.reduce((a, b) => a + b, 0) + esp * (ws.length - 1), f = Math.min(1, 940 / tot), k = eBack(prog(t, ws[0].start - .04, .2));
   let x = -tot / 2, out = ''; ws.forEach((w, n) => { const on = t >= w.start - .03 && t < w.end + .05; out += G(x + larg[n] / 2, 0, on ? 1.07 : 1, 0, texto(0, 0, s, esc(w.w), w.forte ? cor : '#fff', contorno(26))); x += larg[n] + esp; });
@@ -278,5 +278,7 @@ function desenha(t){
 }
 window.confere = () => { for(let t = 0; t < D; t += .1){ const s = desenha(t), m = s.match(/NaN|undefined|Infinity/); if(m) throw new Error(`desenho quebrado em ${t.toFixed(1)}s: ${m[0]} ${s.slice(Math.max(0, m.index - 80), m.index + 30)}`); } return { planos:PLANOS.length, cues:window.CUES, maior:Math.max(...PLANOS.map(p => p.fim - p.t)) }; };
 window.deita = v => { LARGO = v; Object.assign(stage.style, v ? { width:'1920px', height:'1080px' } : { width:'1080px', height:'1920px' }); };
-window.mostra = t => { stage.innerHTML = desenha(t); };
+let SEM_LEG = false;
+window.mostra = (t, semLegenda) => { SEM_LEG = !!semLegenda; stage.innerHTML = desenha(t); };
+window.capaTexto = tx => { const l = tx.split('|'), s = Math.min(170, 1700 / (Math.max(...l.map(q => q.length)) * .56)); stage.firstChild.insertAdjacentHTML('beforeend', l.map((q, i) => G(960, 1040 - s * (l.length - i - .5) * 1.02, 1, -2, texto(0, s * .35, s, esc(q), i ? '#fff' : '#ffe23d', contorno(s * .2)))).join('')); };
 document.fonts.load("80px 'Lilita One'").then(f => { if(!f.length) throw new Error('fonte Lilita One não carregou'); mostra(0); window.ready = true; }).catch(e => { window.falha = e.message; });

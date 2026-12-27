@@ -344,6 +344,15 @@
    ],
    "o_que": "Primeiro quadro já mostra o que a fala promete, a conta não tampa mais o rosto e os personagens variam os gestos. Também foi corrigido o defeito que publicava vídeo repetido e o que travava vídeo com corte no meio da cena.",
    "por_que": "As views caíram, cinco vídeos ficaram travados e cinco saíram repetidos."
+  },
+  {
+   "data": "2026-12-27",
+   "canais": [
+    "lendas",
+    "nico"
+   ],
+   "o_que": "Histórias novas: uma pessoa se ferra e dá a volta por cima, com 2 a 3 minutos. A mesma história sai em pé e deitada todo dia, às 19h. No domingo sai um longo com as histórias completas da semana, no lugar da maratona de episódios colados.",
+   "por_que": "O dono reprovou o conteúdo. As histórias repetiam o mesmo molde e os deitados não passavam de 71 views."
   }
  ]
 }

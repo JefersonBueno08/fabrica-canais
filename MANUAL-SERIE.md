@@ -11,6 +11,29 @@ Os dois canais agora são novelas em desenho animado, com personagens fixos, em 
 | Lendas do Brasil, às 20:00 | `fila/lendas/` | O Novo Léo (30 dias, seção 1.3) | `leo` |
 | Grana com Nico | `fila/nico/` | Padaria da Cida | `padaria` |
 
+## 00. A HISTÓRIA QUE VALE (ordem do dono, 27/12/2026). Esta seção vale acima de todo o manual, do MODELO-CIDADE.md e do pedido da tarefa
+O dono reprovou o conteúdo: "sem sentido, uma pior que a outra". Lidas em sequência, as histórias eram sempre a mesma: regra estranha, três piadinhas, "só a minha vó...", segredo fofo, lição, pergunta. **Esse molde está proibido.**
+
+O que passa de 1 milhão no mesmo estilo tem uma regra que atinge **uma pessoa** (não a cidade), uma perda de verdade e de 2 a 3 minutos. Leia inteiros, antes de escrever, os dois exemplos novos: `fabrica-serie/exemplos/historia-todo-mundo-me-esquece.json` e `historia-pressa-dobra-o-preco.json`. Copie a construção, nunca a história.
+
+**Toda história é alguém que se ferra e dá a volta por cima:**
+1. **A regra pega em mim** (primeira fala, até 11 palavras, com "eu"): "quando eu durmo, todo mundo me esquece". Quem ouve entende na hora por que isso é ruim. Regra que é só símbolo ou lição ("sonho vira balão", "elogio vira pedra") não serve.
+2. **O que eu quero** e o que perco por causa da regra. Uma piada, no máximo duas.
+3. **A queda:** eu tento, alguém se aproveita ou eu erro, e perco o que mais importa. Mostre a perda acontecendo.
+4. **O fundo do poço:** eu desisto.
+5. **A descoberta:** uma pista que já estava na tela desde o começo muda tudo (as duas canecas, a plaquinha "última peça"). A pessoa precisa pensar "estava na minha cara".
+6. **A virada:** eu uso a própria regra a meu favor. Quem me fez mal sente o gosto dela.
+7. **Vitória que dá para ver** e uma pergunta que a pessoa responde com a vida dela.
+
+**Teste antes de salvar. Se uma resposta for não, troque a história:** dá para contar em uma frase com "mas" e "então"? Se tirar uma cena, a seguinte perde o sentido? O personagem age (não só observa)? A virada vem de uma pista mostrada antes? A história continua boa sem a frase de lição? O esqueleto é diferente das últimas 5 do canal? A bondade secreta da avó ou da Dona Lurdes não pode ser o segredo mais de uma vez a cada 15 dias.
+
+**Onde entra, todo dia:** Lendas 08:00 e Nico 12:00. São 40 a 55 cenas, 1.800 a 2.400 letras, de 2 a 3 minutos. O mesmo roteiro sai em pé **e deitado**:
+- No topo: `"modelo": "cidade"`, `"avulso": true`, `"instagram": true`, `"gancho": "na_minha_cidade"`, `"formatos": ["9x16", "16x9"]`, `"capa": {"texto": "LINHA 1|LINHA 2", "cena": N}` (a cena mais forte, com 2 personagens e `camera` `aproxima`, senão o texto tampa os rostos; até 12 letras por linha) e `textos.youtube_titulo` (até 70 letras, conta o problema em primeira pessoa e **não** começa com "Nessa cidade").
+- `agendar.json`: `{ "shorts": "<dia>T08:00:00-03:00", "longo": "<dia>T19:00:00-03:00" }` (no Nico, `shorts` às 12:00).
+- **Todo dia tem um deitado novo em cada canal, sem falhar (ordem do dono):** é esta história, às 19:00. Tempo assistido em Short não conta para as horas da monetização; o do deitado conta. Se faltar tempo, corte uma história solta, nunca esta.
+- **Maratona de episódios colados acabou**, mesmo que a tarefa peça: não passava de 71 views. No lugar, só no **domingo às 10:00, nos dois canais**, o longo da semana: junta de 4 a 7 histórias desta seção que já saíram (campo `maratona`, com as pastas em ordem, a mais forte primeiro; `capa` e `textos` como na seção da maratona). Com menos de 4 prontas, não faça. No Nico, segunda, quarta e sexta às 20:00 volta a ser história solta.
+- As outras do dia (soltas do Nico, Partes 1 e 2 do Lendas) também seguem os 7 passos, no tamanho delas. As dicas de dinheiro do Nico precisam de alguém perdendo ou salvando alguma coisa, não de uma aula em diálogo.
+
 ## 0. LENDAS DO BRASIL: MODELO NOVO "NESSA CIDADE" (ordem do dono, 20/12/2026)
 **No Lendas, esta seção vale acima do resto do manual.** O dono aprovou a amostra `fabrica-serie/exemplos/lendas-nessa-cidade-sombras.json` (copie a estrutura, nunca a história) porque as views do Lendas estavam caindo. Nico e Juca não mudam.
 

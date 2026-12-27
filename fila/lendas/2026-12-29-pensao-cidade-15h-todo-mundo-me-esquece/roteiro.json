@@ -1,0 +1,1351 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "titulo": "Nessa cidade, quando eu durmo, todo mundo me ESQUECE",
+ "musica": "calma",
+ "capa": {
+  "texto": "NEM MINHA|MÃE LEMBRA",
+  "cena": 2
+ },
+ "textos": {
+  "shorts_titulo": "Nessa cidade, quando eu durmo, todo mundo me ESQUECE 😢",
+  "youtube_titulo": "Quando eu durmo, todo mundo me esquece. Até a minha mãe",
+  "descricao": "Toda manhã a Lia precisa se apresentar para a própria mãe. Até o dia em que ela repara nas duas canecas.\nQuem escreveria o seu nome? Conta aqui!\n#nessacidade #historia #animacao #mae #emocionante",
+  "tags": [
+   "nessa cidade",
+   "história emocionante",
+   "animação",
+   "desenho animado",
+   "história de mãe",
+   "final surpreendente"
+  ],
+  "tiktok": "Nessa cidade, quando eu durmo, todo mundo me ESQUECE 😢 #nessacidade #historia #animacao #mae"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, quando eu durmo, todo mundo me esquece.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "esquece"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.55
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "pensa",
+     "lugar": [
+      250,
+      0.56
+     ],
+     "olha": "direita"
+    },
+    {
+     "quem": "gerente",
+     "pose": "pensa",
+     "lugar": [
+      840,
+      0.56
+     ],
+     "olha": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": [
+      250,
+      0.42,
+      640
+     ]
+    },
+    {
+     "tipo": "pergunta",
+     "lugar": [
+      840,
+      0.42,
+      640
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     960,
+     1.25
+    ],
+    "para": [
+     540,
+     1000,
+     0.95
+    ]
+   }
+  },
+  {
+   "fala": "Todo mundo. Até a minha mãe.",
+   "quem": "lia",
+   "fundo": "sala",
+   "destaque": [
+    "mãe"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "pensa",
+     "lugar": "esquerda",
+     "olha": "direita"
+    },
+    {
+     "quem": "lia",
+     "pose": "triste",
+     "lugar": "direita",
+     "olha": "esquerda"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Bom dia! Você... é a Lia, não é?",
+   "quem": "freguesa",
+   "fundo": "sala",
+   "destaque": [
+    "Lia"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ela lê o meu nome na mochila. Eu acho.",
+   "quem": "lia",
+   "fundo": "sala",
+   "destaque": [
+    "mochila"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-60 -120Q0 -210 60 -120\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 160V-40Q-130 -140 0 -140T130 -40V160Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 30H80V130H-80Z\" fill=\"#2c5cc4\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita",
+     "quando": "mochila"
+    }
+   ]
+  },
+  {
+   "fala": "Faz três anos que eu começo do zero, toda manhã.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "zero"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "normal",
+     "lugar": [
+      330,
+      0.55
+     ],
+     "anda": 90
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "titulo": "DE NOVO",
+     "texto": "1",
+     "lugar": [
+      800,
+      0.8,
+      300
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Turma, hoje a gente tem uma aluna nova!",
+   "quem": "gerente",
+   "fundo": "predio:ESCOLA",
+   "destaque": [
+    "nova"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lia",
+     "pose": "vergonha",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "É a quarta vez. Só nessa semana.",
+   "quem": "lia",
+   "fundo": "predio:ESCOLA",
+   "destaque": [
+    "quarta"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "bravo"
+    }
+   ],
+   "grande": {
+    "texto": "4 VEZES",
+    "quando": "quarta"
+   }
+  },
+  {
+   "fala": "O lado bom? Ninguém lembra que eu devo lição.",
+   "quem": "lia",
+   "fundo": "predio:ESCOLA",
+   "destaque": [
+    "lição"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "confiante"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "O lado ruim é a Bia.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "Bia"
+   ],
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "feliz",
+     "lugar": [
+      420,
+      0.44
+     ]
+    },
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": [
+      680,
+      0.52
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.1
+    ],
+    "para": [
+     480,
+     1040,
+     1.5
+    ]
+   }
+  },
+  {
+   "fala": "Toda manhã, a gente vira melhor amiga.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "amiga"
+   ],
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lia",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "amiga"
+    }
+   ]
+  },
+  {
+   "fala": "E toda noite, ela me perde de novo.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "perde"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.5
+    ],
+    "para": [
+     540,
+     1000,
+     0.85
+    ]
+   }
+  },
+  {
+   "fala": "Um dia, a escola fez um concurso de desenho.",
+   "quem": "lia",
+   "fundo": "predio:ESCOLA",
+   "destaque": [
+    "concurso"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "titulo": "CONCURSO",
+     "texto": "DESENHO",
+     "lugar": "alto_direita",
+     "quando": "concurso"
+    }
+   ]
+  },
+  {
+   "fala": "O prêmio: o seu nome pintado no muro da praça.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "nome"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": [
+      300,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "trofeu",
+     "lugar": [
+      780,
+      0.8,
+      200
+     ],
+     "quando": "prêmio"
+    }
+   ]
+  },
+  {
+   "fala": "Um nome no muro! Ninguém ia poder me esquecer!",
+   "quem": "lia",
+   "fundo": "raios:rosa",
+   "destaque": [
+    "muro"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "comemora"
+    }
+   ],
+   "tranco": {
+    "quando": "muro"
+   }
+  },
+  {
+   "fala": "Desenhei a minha mãe. Levou um mês.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "mãe"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-190 -200H190V200H-190Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-120 150Q-120 40 0 40T120 150Z\" fill=\"#b0568a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-95 60V-60Q-95 -160 0 -160T95 -60V60Z\" fill=\"#3d1a0b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-30\" r=\"66\" fill=\"#c98a5c\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -5Q0 25 30 -5\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-24\" cy=\"-40\" r=\"7\" fill=\"#22141f\"/><circle cx=\"24\" cy=\"-40\" r=\"7\" fill=\"#22141f\"/>",
+     "lugar": "alto_direita",
+     "quando": "mãe"
+    }
+   ]
+  },
+  {
+   "fala": "No dia da entrega, eu dormi na mesa. Cinco minutos.",
+   "quem": "lia",
+   "fundo": "predio:ESCOLA",
+   "destaque": [
+    "Cinco",
+    "minutos"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste",
+     "fecha": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "texto": "5 MIN",
+     "lugar": "alto",
+     "quando": "Cinco"
+    }
+   ]
+  },
+  {
+   "fala": "Acordei. E o meu desenho estava na mão do Caio.",
+   "quem": "lia",
+   "fundo": "predio:ESCOLA",
+   "destaque": [
+    "Caio"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-190 -200H190V200H-190Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-120 150Q-120 40 0 40T120 150Z\" fill=\"#b0568a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-95 60V-60Q-95 -160 0 -160T95 -60V60Z\" fill=\"#3d1a0b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-30\" r=\"66\" fill=\"#c98a5c\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -5Q0 25 30 -5\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-24\" cy=\"-40\" r=\"7\" fill=\"#22141f\"/><circle cx=\"24\" cy=\"-40\" r=\"7\" fill=\"#22141f\"/>",
+     "lugar": "alto",
+     "quando": "desenho"
+    }
+   ],
+   "tranco": {
+    "quando": "Caio"
+   }
+  },
+  {
+   "fala": "Achei sem dono. Agora é meu!",
+   "quem": "menino",
+   "fundo": "predio:ESCOLA",
+   "destaque": [
+    "meu"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Fui eu que fiz! Pergunta pra qualquer um!",
+   "quem": "lia",
+   "fundo": "predio:ESCOLA",
+   "destaque": [
+    "eu"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A sala inteira olhou pra mim.",
+   "quem": "lia",
+   "fundo": "predio:ESCOLA",
+   "destaque": [
+    "mim"
+   ],
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "gerente",
+     "pose": "pensa",
+     "lugar": "centro"
+    },
+    {
+     "quem": "menino",
+     "pose": "confiante",
+     "lugar": "direita"
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "Desculpa, menina... Quem é você?",
+   "quem": "gerente",
+   "fundo": "predio:ESCOLA",
+   "destaque": [
+    "Quem",
+    "você"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "O Caio ganhou. E eu fui pra casa na chuva.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "chuva"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste",
+     "lugar": [
+      300,
+      0.55
+     ],
+     "anda": 80
+    }
+   ],
+   "camera": {
+    "de": [
+     340,
+     1000,
+     1.3
+    ],
+    "para": [
+     480,
+     1000,
+     1
+    ]
+   }
+  },
+  {
+   "fala": "Meu bem, você se perdeu?",
+   "quem": "freguesa",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "perdeu"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Naquela noite, eu desisti. Arrumei a mochila.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "desisti"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-60 -120Q0 -210 60 -120\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 160V-40Q-130 -140 0 -140T130 -40V160Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 30H80V130H-80Z\" fill=\"#2c5cc4\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita",
+     "quando": "mochila"
+    }
+   ]
+  },
+  {
+   "fala": "Se ninguém lembra de mim, ninguém vai sentir falta.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "falta"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Mas, na saída, eu vi a mesa do café.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "mesa"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "normal",
+     "lugar": "esquerda",
+     "olha": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"translate(-125 0)\"><path d=\"M70 -40q80 0 70 60t-80 50\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -90H80V80Q80 120 40 120H-40Q-80 120 -80 80Z\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -120q-20 -30 0 -60M25 -120q-20 -30 0 -60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\" stroke-linecap=\"round\"/></g><g transform=\"translate(125 0)\"><path d=\"M70 -40q80 0 70 60t-80 50\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -90H80V80Q80 120 40 120H-40Q-80 120 -80 80Z\" fill=\"#b0568a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -120q-20 -30 0 -60M25 -120q-20 -30 0 -60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>",
+     "lugar": "direita",
+     "quando": "café"
+    }
+   ]
+  },
+  {
+   "fala": "Duas canecas.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Duas",
+    "canecas"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"translate(-125 0)\"><path d=\"M70 -40q80 0 70 60t-80 50\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -90H80V80Q80 120 40 120H-40Q-80 120 -80 80Z\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -120q-20 -30 0 -60M25 -120q-20 -30 0 -60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\" stroke-linecap=\"round\"/></g><g transform=\"translate(125 0)\"><path d=\"M70 -40q80 0 70 60t-80 50\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -90H80V80Q80 120 40 120H-40Q-80 120 -80 80Z\" fill=\"#b0568a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -120q-20 -30 0 -60M25 -120q-20 -30 0 -60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>",
+     "lugar": "centro"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   },
+   "pausa": 0.6
+  },
+  {
+   "fala": "Toda manhã, tinha duas. Eu nunca reparei.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "duas"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Se ela me esquece, pra quem era a outra?",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "outra"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pergunta",
+     "lugar": "alto_direita",
+     "quando": "quem"
+    }
+   ]
+  },
+  {
+   "fala": "Embaixo da caneca, tinha um caderno.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "caderno"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-160 -190H150V190H-160Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-120 -190V190\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -110H110V0H-80Z\" fill=\"#fff6dc\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -70H80M-50 -38H50\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita",
+     "quando": "caderno"
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "Era a letra da minha mãe.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "mãe"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-160 -190H150V190H-160Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-120 -190V190\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -110H110V0H-80Z\" fill=\"#fff6dc\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -70H80M-50 -38H50\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "centro"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Você tem uma filha. O nome dela é Lia.",
+   "quem": "freguesa",
+   "fundo": "sala_noite",
+   "destaque": [
+    "filha",
+    "Lia"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "triste",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "texto": "SUA FILHA: LIA",
+     "lugar": "alto",
+     "quando": "filha"
+    }
+   ],
+   "lembranca": true
+  },
+  {
+   "fala": "Você não vai lembrar. Confia, e põe duas canecas.",
+   "quem": "freguesa",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Confia"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "triste",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"translate(-125 0)\"><path d=\"M70 -40q80 0 70 60t-80 50\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -90H80V80Q80 120 40 120H-40Q-80 120 -80 80Z\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -120q-20 -30 0 -60M25 -120q-20 -30 0 -60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\" stroke-linecap=\"round\"/></g><g transform=\"translate(125 0)\"><path d=\"M70 -40q80 0 70 60t-80 50\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -90H80V80Q80 120 40 120H-40Q-80 120 -80 80Z\" fill=\"#b0568a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -120q-20 -30 0 -60M25 -120q-20 -30 0 -60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>",
+     "lugar": "alto_direita",
+     "quando": "canecas"
+    }
+   ],
+   "lembranca": true
+  },
+  {
+   "fala": "Mil páginas. Uma por noite.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Mil"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste"
+    }
+   ],
+   "grande": {
+    "texto": "1.000",
+    "quando": "Mil"
+   }
+  },
+  {
+   "fala": "Hoje ela chegou triste. Amanhã, abraça mais forte.",
+   "quem": "freguesa",
+   "fundo": "sala_noite",
+   "destaque": [
+    "abraça",
+    "forte"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "lembranca": true
+  },
+  {
+   "fala": "Toda noite, a minha mãe me esquecia.",
+   "quem": "lia",
+   "fundo": "noite",
+   "destaque": [
+    "esquecia"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": "esquerda",
+     "fecha": true
+    },
+    {
+     "quem": "lia",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "E, toda manhã, ela me escolhia de novo.",
+   "quem": "lia",
+   "fundo": "sala",
+   "destaque": [
+    "escolhia"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "escolhia"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "fala": "Eu larguei a mochila. E peguei um pincel.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "pincel"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"rotate(35)\"><path d=\"M-22 -40H22V190H-22Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -90H40V-40H-40Z\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -90Q-50 -170 0 -200Q50 -170 40 -90Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+     "lugar": "alto_direita",
+     "quando": "pincel"
+    }
+   ],
+   "tranco": {
+    "quando": "pincel"
+   }
+  },
+  {
+   "fala": "Pintei a cidade a noite toda, sem dormir.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "cidade"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "confiante",
+     "lugar": [
+      260,
+      0.55
+     ],
+     "anda": 110
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"rotate(35)\"><path d=\"M-22 -40H22V190H-22Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -90H40V-40H-40Z\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -90Q-50 -170 0 -200Q50 -170 40 -90Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+     "lugar": [
+      820,
+      0.5,
+      240
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "No portão da Bia: a sua melhor amiga é a Lia.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "amiga"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": [
+      250,
+      0.62
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "texto": "SUA AMIGA É A LIA",
+     "lugar": [
+      740,
+      0.85,
+      420
+     ],
+     "quando": "amiga"
+    }
+   ]
+  },
+  {
+   "fala": "Na escola: o desenho tem dono. Olha atrás dele.",
+   "quem": "lia",
+   "fundo": "predio_noite:ESCOLA",
+   "destaque": [
+    "Olha",
+    "atrás"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "aponta",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "texto": "OLHA ATRÁS",
+     "lugar": "alto",
+     "quando": "Olha"
+    }
+   ]
+  },
+  {
+   "fala": "Aí eu dormi. E a cidade inteira me esqueceu.",
+   "quem": "lia",
+   "fundo": "noite",
+   "destaque": [
+    "esqueceu"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "normal",
+     "fecha": true
+    }
+   ]
+  },
+  {
+   "fala": "Só que, dessa vez, a cidade inteira leu.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "leu"
+   ],
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "pensa",
+     "lugar": [
+      60,
+      0.42
+     ]
+    },
+    {
+     "quem": "menino",
+     "pose": "normal",
+     "lugar": [
+      300,
+      0.46
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "pensa",
+     "lugar": [
+      780,
+      0.55
+     ]
+    },
+    {
+     "quem": "gerente",
+     "pose": "pensa",
+     "lugar": [
+      1010,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "texto": "MEU NOME É LIA",
+     "lugar": [
+      540,
+      0.75,
+      640
+     ],
+     "quando": "leu"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.1
+    ],
+    "para": [
+     540,
+     980,
+     0.85
+    ]
+   }
+  },
+  {
+   "fala": "Atrás do desenho... Para a minha mãe. Lia!",
+   "quem": "gerente",
+   "fundo": "predio:ESCOLA",
+   "destaque": [
+    "Lia"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-190 -200H190V200H-190Z\" fill=\"#f3e2bd\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -70H130M-130 0H60\" stroke=\"#b79a63\" stroke-width=\"10\"/><path d=\"M-40 110q20 -60 40 0t40 0t50 -20\" fill=\"none\" stroke=\"#e3262e\" stroke-width=\"16\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita",
+     "quando": "Atrás"
+    }
+   ],
+   "tranco": {
+    "quando": "Lia"
+   }
+  },
+  {
+   "fala": "Desculpa. Eu achei que ninguém ia saber.",
+   "quem": "menino",
+   "fundo": "predio:ESCOLA",
+   "destaque": [
+    "Desculpa"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Pintaram o meu nome no muro. Bem grande.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "nome"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "comemora",
+     "lugar": [
+      190,
+      0.55
+     ]
+    },
+    {
+     "quem": "menino",
+     "pose": "vergonha",
+     "lugar": [
+      900,
+      0.48
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-420 -200H420V160H-420Z\" fill=\"#fff3dc\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"30\" font-size=\"230\" text-anchor=\"middle\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"8\">LIA</text>",
+     "lugar": [
+      540,
+      0.75,
+      520
+     ],
+     "quando": "nome",
+     "atras": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     1.2
+    ],
+    "para": [
+     540,
+     980,
+     0.9
+    ]
+   }
+  },
+  {
+   "fala": "Lia! Eu não lembro de você. Mas já gosto!",
+   "quem": "bia",
+   "fundo": "vila",
+   "destaque": [
+    "gosto"
+   ],
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Ainda me esquecem, toda noite.",
+   "quem": "lia",
+   "fundo": "noite",
+   "destaque": [
+    "esquecem"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "normal"
+    }
+   ]
+  },
+  {
+   "fala": "Mas, de manhã, tem fila pra me conhecer de novo.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "fila"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": [
+      130,
+      0.55
+     ]
+    },
+    {
+     "quem": "bia",
+     "pose": "comemora",
+     "lugar": [
+      400,
+      0.42
+     ]
+    },
+    {
+     "quem": "gerente",
+     "pose": "feliz",
+     "lugar": [
+      650,
+      0.55
+     ]
+    },
+    {
+     "quem": "menino",
+     "pose": "feliz",
+     "lugar": [
+      900,
+      0.47
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     250,
+     1000,
+     1.4
+    ],
+    "para": [
+     540,
+     1000,
+     0.9
+    ]
+   }
+  },
+  {
+   "fala": "Bom dia, Lia. A sua caneca está na mesa.",
+   "quem": "freguesa",
+   "fundo": "sala",
+   "destaque": [
+    "caneca"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"translate(-125 0)\"><path d=\"M70 -40q80 0 70 60t-80 50\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -90H80V80Q80 120 40 120H-40Q-80 120 -80 80Z\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -120q-20 -30 0 -60M25 -120q-20 -30 0 -60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\" stroke-linecap=\"round\"/></g><g transform=\"translate(125 0)\"><path d=\"M70 -40q80 0 70 60t-80 50\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -90H80V80Q80 120 40 120H-40Q-80 120 -80 80Z\" fill=\"#b0568a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -120q-20 -30 0 -60M25 -120q-20 -30 0 -60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>",
+     "lugar": "alto_direita",
+     "quando": "caneca"
+    }
+   ]
+  },
+  {
+   "fala": "E se todo mundo te esquecesse amanhã? Quem escreveria o seu nome?",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "nome"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "normal",
+     "lugar": [
+      540,
+      0.55
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      250,
+      0.56
+     ],
+     "olha": "direita"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.4
+    ],
+    "para": [
+     540,
+     1000,
+     0.95
+    ]
+   },
+   "cortes": [
+    {
+     "quando": "Quem",
+     "camera": "rosto",
+     "personagens": [
+      {
+       "quem": "lia",
+       "pose": "feliz",
+       "lugar": [
+        540,
+        0.55
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

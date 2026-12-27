@@ -1,0 +1,1135 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "titulo": "Na minha cidade, quando eu tenho pressa, o preço DOBRA",
+ "musica": "animada",
+ "capa": {
+  "texto": "PERDI R$ 2.000|NA PRESSA",
+  "cena": 6
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, quando eu tenho pressa, o preço DOBRA 😱",
+  "youtube_titulo": "Gastei R$ 2.000 num problema de R$ 50. Aí ele precisou de mim",
+  "descricao": "O Téo gastou o dinheiro da avó na pressa e ficou com 7 dias para pagar. Até a pressa bater na porta de outra pessoa.\nO que você já comprou com pressa? História inventada, valores ilustrativos, não é recomendação de investimento.\n#naminhacidade #dinheiro #historia #animacao #educacaofinanceira",
+  "tags": [
+   "na minha cidade",
+   "educação financeira",
+   "história animada",
+   "compra por impulso",
+   "dívida",
+   "desenho animado"
+  ],
+  "tiktok": "Na minha cidade, quando eu tenho pressa, o preço DOBRA 😱 #naminhacidade #dinheiro #historia #animacao"
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, quando eu tenho pressa, o preço dobra.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "pressa",
+    "dobra"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      330,
+      0.56
+     ],
+     "anda": 60
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "texto": "R$ 2",
+     "titulo": "ERA R$ 1",
+     "lugar": [
+      760,
+      0.8,
+      330
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     520,
+     960,
+     1.3
+    ],
+    "para": [
+     540,
+     1000,
+     0.95
+    ]
+   }
+  },
+  {
+   "fala": "Só comigo. O pão é um real. Eu corro, vira dois.",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "dois"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto_direita"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "vira",
+     "grande": "R$ 2",
+     "personagens": [
+      {
+       "quem": "teo",
+       "pose": "susto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "O guarda-chuva é dez. Começou a chover? Vinte.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "Vinte"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "bravo",
+     "lugar": [
+      380,
+      0.56
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "texto": "R$ 20",
+     "titulo": "GUARDA-CHUVA",
+     "lugar": [
+      780,
+      0.85,
+      320
+     ],
+     "quando": "Vinte"
+    }
+   ]
+  },
+  {
+   "fala": "Papel higiênico, então... Eu nem conto.",
+   "quem": "teo",
+   "fundo": "banheiro",
+   "destaque": [
+    "higiênico"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Olha o Téo correndo! Troca a plaquinha!",
+   "quem": "chefe",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "correndo"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "O seu Valdir, do mercadão, amava a minha pressa.",
+   "quem": "teo",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "pressa"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Aí, numa sexta, o forno da minha vó morreu.",
+   "quem": "teo",
+   "fundo": "cozinha_apagada",
+   "destaque": [
+    "morreu"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-190 -200H190V190H-190Z\" fill=\"#7d8398\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-140 -90H140V130H-140Z\" fill=\"#120c18\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-120\" cy=\"-145\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-40\" cy=\"-145\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 -145H140M-120 -60H120\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -230q-30 -40 0 -80M0 -230q-30 -40 0 -80M90 -230q-30 -40 0 -80\" fill=\"none\" stroke=\"#d8d8e4\" stroke-width=\"18\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita",
+     "quando": "forno"
+    }
+   ],
+   "tranco": {
+    "quando": "morreu"
+   }
+  },
+  {
+   "fala": "Sem forno, sem pão. Sem pão, sem padaria.",
+   "quem": "teo",
+   "fundo": "cozinha_apagada",
+   "destaque": [
+    "padaria"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Calma, Téo. Pressa não sabe fazer conta.",
+   "quem": "cida",
+   "fundo": "cozinha_apagada",
+   "destaque": [
+    "Calma"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Vó, amanhã é sábado! É o dia que mais vende!",
+   "quem": "teo",
+   "fundo": "cozinha_apagada",
+   "destaque": [
+    "sábado"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Corri pro mercadão. O forno custava mil reais.",
+   "quem": "teo",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "mil",
+    "reais"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-190 -200H190V190H-190Z\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-140 -90H140V130H-140Z\" fill=\"#3a2b2b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-120\" cy=\"-145\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-40\" cy=\"-145\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 -145H140M-120 -60H120\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita",
+     "quando": "forno"
+    }
+   ]
+  },
+  {
+   "fala": "Última peça! E tem três pessoas de olho!",
+   "quem": "chefe",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "Última"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "aponta",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "texto": "ÚLTIMA PEÇA",
+     "lugar": "alto_direita",
+     "quando": "Última"
+    }
+   ]
+  },
+  {
+   "fala": "O meu coração disparou. E o preço também.",
+   "quem": "teo",
+   "fundo": "raios:vermelho",
+   "destaque": [
+    "preço"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 2.000",
+    "quando": "preço"
+   },
+   "tranco": {
+    "quando": "preço"
+   }
+  },
+  {
+   "fala": "Dei os mil reais que a minha vó juntou em cinco anos.",
+   "quem": "teo",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "cinco",
+    "anos"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "saco",
+     "texto": "R$ 1.000",
+     "lugar": "alto_direita",
+     "quando": "mil"
+    }
+   ]
+  },
+  {
+   "fala": "E assinei mais mil. Pra pagar em sete dias.",
+   "quem": "teo",
+   "fundo": "escritorio",
+   "destaque": [
+    "sete",
+    "dias"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "texto": "7",
+     "lugar": "alto",
+     "quando": "sete"
+    }
+   ]
+  },
+  {
+   "fala": "Cheguei orgulhoso! E o forno não passou na porta.",
+   "quem": "teo",
+   "fundo": "porta",
+   "destaque": [
+    "porta"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha",
+     "lugar": [
+      230,
+      0.62
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-190 -200H190V190H-190Z\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-140 -90H140V130H-140Z\" fill=\"#3a2b2b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-120\" cy=\"-145\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-40\" cy=\"-145\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 -145H140M-120 -60H120\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      720,
+      1.45,
+      300
+     ],
+     "quando": "forno"
+    }
+   ],
+   "tranco": {
+    "quando": "porta"
+   }
+  },
+  {
+   "fala": "Téo... Eu tinha chamado o técnico.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "técnico"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Era só uma pecinha. Cinquenta reais. Já está assando.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "Cinquenta",
+    "reais"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<circle r=\"120\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle r=\"46\" fill=\"#fff6dc\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -120V-170M0 120V170M-120 0H-170M120 0H170M-85 -85L-120 -120M85 85L120 120M85 -85L120 -120M-85 85L-120 120\" stroke=\"#22141f\" stroke-width=\"34\"/>",
+     "lugar": "alto_direita",
+     "quando": "pecinha"
+    }
+   ]
+  },
+  {
+   "fala": "Gastei dois mil num problema de cinquenta.",
+   "quem": "teo",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "dois",
+    "mil"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Forno novo",
+      "2.000"
+     ],
+     [
+      "A pecinha",
+      "50"
+     ]
+    ],
+    "total": "PRESSA R$ 1.950"
+   }
+  },
+  {
+   "fala": "Não aceito devolução! Faltam seis dias!",
+   "quem": "chefe",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "seis"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Vendi pão na chuva. Vendi no ponto. Vendi de madrugada.",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "madrugada"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste",
+     "lugar": [
+      300,
+      0.56
+     ],
+     "anda": 70
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": [
+      760,
+      0.6,
+      200
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "No sexto dia, não tinha nem metade.",
+   "quem": "teo",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "metade"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "texto": "1",
+     "lugar": "alto"
+    }
+   ]
+  },
+  {
+   "fala": "Eu ia perder a padaria da minha vó.",
+   "quem": "teo",
+   "fundo": "fachada_padaria",
+   "destaque": [
+    "perder"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Ela não brigou. Só me deu um papelzinho.",
+   "quem": "teo",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "papelzinho"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": "alto",
+     "quando": "papelzinho"
+    }
+   ]
+  },
+  {
+   "fala": "Antes de comprar, eu durmo uma noite.",
+   "quem": "cida",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "durmo"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "texto": "DORME ANTES",
+     "lugar": "alto_direita",
+     "quando": "durmo"
+    }
+   ]
+  },
+  {
+   "fala": "Por isso o preço dela nunca dobrava!",
+   "quem": "teo",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "nunca"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "ideia",
+     "lugar": "alto"
+    }
+   ]
+  },
+  {
+   "fala": "Voltei no mercadão. Bem devagar. Só pra olhar.",
+   "quem": "teo",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "devagar"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "E, devagar, eu vi. Atrás da cortina, trinta fornos iguais.",
+   "quem": "teo",
+   "fundo": "deposito",
+   "destaque": [
+    "trinta",
+    "fornos"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      170,
+      0.6
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-190 -200H190V190H-190Z\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-140 -90H140V130H-140Z\" fill=\"#3a2b2b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-120\" cy=\"-145\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-40\" cy=\"-145\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 -145H140M-120 -60H120\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      520,
+      0.75,
+      0
+     ],
+     "fila": 5,
+     "passo": 300,
+     "quando": "trinta"
+    }
+   ],
+   "camera": {
+    "de": [
+     300,
+     1100,
+     1.4
+    ],
+    "para": [
+     640,
+     1060,
+     0.85
+    ],
+    "quando": "trinta"
+   }
+  },
+  {
+   "fala": "As três pessoas de olho? Manequins.",
+   "quem": "teo",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "Manequins"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "bravo",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g transform=\"translate(-150 0)\"><path d=\"M0 60V180M-50 180H50\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -60H60L44 70H-44Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-115\" r=\"46\" fill=\"#efe3d3\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0)\"><path d=\"M0 60V180M-50 180H50\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -60H60L44 70H-44Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-115\" r=\"46\" fill=\"#efe3d3\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(150 0)\"><path d=\"M0 60V180M-50 180H50\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -60H60L44 70H-44Z\" fill=\"#2f9e77\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-115\" r=\"46\" fill=\"#efe3d3\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+     "lugar": "alto_direita",
+     "quando": "Manequins"
+    }
+   ]
+  },
+  {
+   "fala": "E o relógio da loja, uma hora adiantado.",
+   "quem": "teo",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "adiantado"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "bravo",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "texto": "19:00",
+     "lugar": "alto",
+     "quando": "relógio"
+    }
+   ]
+  },
+  {
+   "fala": "A pressa nem era minha. Ele me vendia ela.",
+   "quem": "teo",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "vendia"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Último dia. Cinco da manhã. Toc, toc, toc!",
+   "quem": "teo",
+   "fundo": "porta",
+   "destaque": [
+    "Último",
+    "dia"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      260,
+      0.62
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "texto": "05:00",
+     "lugar": [
+      720,
+      0.8,
+      620
+     ],
+     "quando": "Cinco"
+    }
+   ],
+   "onda": {
+    "texto": "TOC TOC!",
+    "lugar": [
+     600,
+     420
+    ],
+    "quando": "Toc"
+   }
+  },
+  {
+   "fala": "Téo! A minha festa é hoje, e o padeiro sumiu!",
+   "quem": "chefe",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "sumiu"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Quinhentos pães! Agora! Rápido!",
+   "quem": "chefe",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "Rápido"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "500 PÃES",
+    "quando": "Quinhentos"
+   },
+   "tranco": {
+    "quando": "Rápido"
+   }
+  },
+  {
+   "fala": "O pão era um real. Aí a plaquinha tremeu.",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "tremeu"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "texto": "R$ 1",
+     "titulo": "PÃO",
+     "lugar": "alto_direita"
+    }
+   ],
+   "tranco": {
+    "quando": "tremeu"
+   }
+  },
+  {
+   "fala": "Dois reais?! Dobrou?!",
+   "quem": "chefe",
+   "fundo": "padaria",
+   "destaque": [
+    "Dobrou"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "texto": "R$ 2",
+     "titulo": "PÃO",
+     "lugar": "alto_direita"
+    }
+   ],
+   "tranco": {
+    "quando": "Dobrou"
+   }
+  },
+  {
+   "fala": "É a pressa, seu Valdir. O senhor conhece.",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "pressa"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Quinhentos pães, a dois reais. Dá mil certinho.",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "mil"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Dívida",
+      "- 1.000"
+     ],
+     [
+      "500 pães",
+      "+ 1.000"
+     ]
+    ],
+    "total": "DÍVIDA ZERO"
+   }
+  },
+  {
+   "fala": "E o forno que não passa na porta, o senhor leva de volta.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "volta"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto",
+   "cortes": [
+    {
+     "quando": "leva",
+     "camera": "tudo",
+     "personagens": [
+      {
+       "quem": "cida",
+       "pose": "aponta",
+       "lugar": "esquerda"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "desenho",
+       "svg": "<path d=\"M-190 -200H190V190H-190Z\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-140 -90H140V130H-140Z\" fill=\"#3a2b2b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-120\" cy=\"-145\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-40\" cy=\"-145\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 -145H140M-120 -60H120\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+       "lugar": "alto_direita"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Levo! Devolvo os mil dela! Mas assa esse pão!",
+   "quem": "chefe",
+   "fundo": "cozinha",
+   "destaque": [
+    "Devolvo"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "saco",
+     "texto": "R$ 1.000",
+     "lugar": "alto_direita",
+     "quando": "mil"
+    }
+   ]
+  },
+  {
+   "fala": "E o forno velho assou os quinhentos. Um por um.",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "quinhentos"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-190 -200H190V190H-190Z\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-140 -90H140V130H-140Z\" fill=\"#ff8a1f\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-120\" cy=\"-145\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-40\" cy=\"-145\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 -145H140M-120 -60H120\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto",
+     "quando": "forno"
+    }
+   ]
+  },
+  {
+   "fala": "A padaria está de pé. E o dinheiro dela voltou.",
+   "quem": "teo",
+   "fundo": "fachada_padaria",
+   "destaque": [
+    "voltou"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "coracao",
+     "lugar": "alto",
+     "quando": "dinheiro"
+    }
+   ]
+  },
+  {
+   "fala": "Ontem eu vi um tênis. Só hoje! Últimas unidades!",
+   "quem": "teo",
+   "fundo": "predio:SAPATARIA",
+   "destaque": [
+    "Só",
+    "hoje"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-180 60V-70Q-120 -40 -70 -80L60 10Q170 20 180 80V110H-180Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-180 80H180V120H-180Z\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -50L-20 -80M-20 -20L20 -50\" stroke=\"#fff\" stroke-width=\"14\"/>",
+     "lugar": "alto_direita",
+     "quando": "tênis"
+    }
+   ]
+  },
+  {
+   "fala": "Fui dormir. Acordei, e nem queria mais.",
+   "quem": "teo",
+   "fundo": "sala",
+   "destaque": [
+    "dormir"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "E você? O que já comprou com pressa, e se arrependeu?",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "pressa"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta",
+     "lugar": [
+      400,
+      0.56
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "texto": "SÓ HOJE!",
+     "lugar": [
+      800,
+      0.75,
+      330
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     520,
+     960,
+     1.3
+    ],
+    "para": [
+     540,
+     1000,
+     0.95
+    ]
+   }
+  }
+ ]
+}

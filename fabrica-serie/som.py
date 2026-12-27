@@ -42,7 +42,7 @@ def saldo():
     except Exception: return 0
 async def edge(fala, voz, rate, pitch, arq):
     import edge_tts
-    for tent in range(4):
+    for tent in range(12):   # a voz gratis falha ~40% das vezes em dia ruim
         try:
             au = bytearray(); ws = []
             async for c in edge_tts.Communicate(fala, voz, rate=rate, pitch=pitch, boundary='WordBoundary').stream():
@@ -51,8 +51,8 @@ async def edge(fala, voz, rate, pitch, arq):
             if not au: raise RuntimeError('sem audio')
             break
         except Exception as e:
-            if tent == 3: raise
-            await asyncio.sleep(3 + 5 * tent)
+            if tent == 11: raise
+            await asyncio.sleep(min(2 + 2 * tent, 12))
     arq.write_bytes(au); toks = fala.split()
     if len(toks) == len(ws): return [(t, s, e) for t, (_, s, e) in zip(toks, ws)]
     ini, fim = ws[0][1], ws[-1][2]; n = np.cumsum([0] + [len(t) + 1 for t in toks]) / sum(len(t) + 1 for t in toks)   # numero lido em varias palavras: reparte pelo tamanho
