@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-28T00:57:57.899Z",
+ "gerado": "2026-12-28T01:01:12.977Z",
  "status": "atencao",
  "itens": [
   {
@@ -83,7 +83,7 @@
   {
    "nome": "Produção (Vai Que, Juca)",
    "ok": true,
-   "detalhe": "0 na fila de produção, nenhum travado",
+   "detalhe": "1 na fila de produção, nenhum travado",
    "grave": false
   },
   {
