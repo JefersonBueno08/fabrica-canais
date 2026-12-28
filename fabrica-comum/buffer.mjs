@@ -8,8 +8,9 @@ import { fileURLToPath } from "node:url";
 // nome da conta em cada rede; as duas séries vão pro mesmo Instagram (ordem do dono, 12/12/2026)
 export const CONTAS = { lendas: { tiktok: "lendas.do.brasill", instagram: "grana.com.nico" }, nico: { tiktok: "grana.com.nico", instagram: "grana.com.nico" }, juca: { tiktok: "vaiquejuca", instagram: "grana.com.nico" } };
 
-async function gql(chave, query, variables = {}) {
+async function gql(chave, query, variables = {}, vez = 1) {
   const r = await fetch("https://api.buffer.com", { method: "POST", headers: { authorization: `Bearer ${chave}`, "content-type": "application/json" }, body: JSON.stringify({ query, variables }), signal: AbortSignal.timeout(60000) });
+  if (r.status === 429 && vez < 4) { await new Promise((s) => setTimeout(s, 25e3 * vez)); return gql(chave, query, variables, vez + 1); }   // pedido recusado antes de rodar: repetir não duplica post
   const j = await r.json().catch(() => ({}));
   if (!r.ok || j.errors || !j.data) throw new Error(`Buffer HTTP ${r.status} ${String(j.errors?.[0]?.message || "").slice(0, 200)}`);
   return j.data;

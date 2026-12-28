@@ -53,7 +53,7 @@ jobs:
         run: |
           git config user.name "fabrica-bot"
           git config user.email "fabrica-bot@users.noreply.github.com"
-          git add -f radar/saude.json radar/pedidos.json
+          git add -f radar/saude.json radar/pedidos.json radar/tendencias-resultado.json
           git diff --cached --quiet || git commit -m "saúde do sistema [skip ci]" -q
           for t in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
       - name: Tentar de outra máquina (algumas do GitHub não alcançam a hospedagem)

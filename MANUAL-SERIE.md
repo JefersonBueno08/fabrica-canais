@@ -212,6 +212,18 @@ As ideias que o dono manda pela aba "Mandar ideia" do painel chegam em `radar/pe
 - Pedido marcado para outro dia: ao escrever esse dia, procure em `radar/respostas.json` o que você prometeu e cumpra. Copie a ideia na resposta em poucas palavras, para dar para cumprir depois.
 - Não mexa em `radar/pedidos.json`: o sistema tira de lá o que já foi respondido. Se o `id` já estiver em `radar/respostas.json`, já foi atendido.
 
+### 1.7 Viral relâmpago e teste de tendência (ordem do dono, 28/12/2026)
+"De que adianta ter o possível viral se não muda nada no meu canal? Quero fazer o mais rápido possível." Uma tarefa das 10:20 escolhe o viral mais forte do dia e a nossa versão sai **no mesmo dia**: Lendas às 15:00 em pé e 16:00 deitado; Nico às 18:00 em pé e 21:00 deitado (escreva `shorts` e `longo` no `agendar.json`). O canal não ganha vídeo extra no dia em que uma dessas horas já estiver ocupada, ou em que já houver 6 envios ou mais (em pé e deitado contam separados): o YouTube tem limite diário.
+0. **Pedido do dono vem primeiro.** Em `radar/pedidos.json`, o que começa com "QUERO A NOSSA VERSÃO DESTE VIRAL" traz o link: é esse o viral do dia daquele canal. Responda em `radar/respostas.json` com o título, o dia e a hora. No Juca, ou sem vaga hoje, ponha em `radar/ideias-aprovadas.json` com `para` no primeiro dia livre e diga esse dia.
+1. **Analise antes de escrever** e guarde em `radar/analise-virais.json`, em `videos["<link>"]`: `canal`, `capa`, `titulo`, `hashtags`, `musica`, `porque`, `usar` (1 ou 2 frases simples cada). De 2 a 3 virais novos por canal, por dia. Mantenha só os 60 mais novos e atualize `quando` e `resumo`.
+   - `capa`: abra a imagem (`https://i.ytimg.com/vi/<id>/oar2.jpg` no Short, `hqdefault.jpg` no longo). Se não abrir, escreva "Não consegui abrir a capa": nunca invente.
+   - `hashtags`: o campo `hashtags` de `radar/virais-dias.json`. `musica`: `som` e `fundo` de `radar/leitura-virais.json` (`tem: true` é som de fundo contínuo; `som` diferente de "próprio" é áudio de outra pessoa). Sem medida, diga que não foi medido.
+2. **Escolha pelo teste da semana.** `radar/tendencias.json` tem os nichos da semana de cada canal. Use o viral que combine com o nicho que tem menos vídeos nesta semana. Cada roteiro leva `"inspirado": "<id do vídeo>"` e `"tendencia": "<id do nicho>"`.
+3. **Escreva** pela seção 000 inteira (abertura, capa, close, `youtube_titulo`) e pelos 7 passos da seção 00, com 26 a 40 cenas e 1.100 a 1.800 letras. Só a estrutura do viral: outro assunto, outros fatos, outros personagens.
+   - **Título, capa e hashtags contam como parte do vídeo.** Título: até 60 letras, com a regra, o número ou o prazo, e sem contar o final. Capa: uma cena que se entende sem ler. Hashtags: 3 a 5, a do nicho primeiro, e nada de lista genérica.
+4. **Segunda-feira:** antes de tudo, feche a semana. A conta já vem pronta em `radar/tendencias-resultado.json` (por canal e semana: `criados`, `medidos`, `vezes` o normal e `veredito`). Com 2 ou mais vídeos medidos (2 dias no ar): 1,3 vez o normal ou mais, o nicho **fica**; menos de 0,8, **sai** e entra um novo tirado do radar; no meio, ou com menos de 2 medidos, fica mais uma semana (no máximo duas seguidas). Acrescente a semana nova (segunda a domingo) no fim de `semanas`, com 3 nichos em lendas e nico e 2 em juca, cada um com `id`, `nome`, `por_que`, `exemplo` e `base`. Não apague as semanas antigas.
+5. As histórias das 08:00 (as que nascem do radar) também levam `"tendencia"` quando combinarem com um nicho da semana.
+
 ### Ideias aprovadas pelo dono (Painel viral, 27/12/2026)
 `radar/ideias-aprovadas.json` guarda as ideias que o dono escolheu, com história, virada, final e o dia (`para`). **Elas vêm antes de qualquer outra ideia.** Se há uma do seu canal com `para` igual ao dia que você está escrevendo, ou já vencida, e nenhum `roteiro.json` da fila tem `"ideia": "<id>"`, escreva essa história e ponha `"ideia": "<id>"` no topo do roteiro. Melhore as falas à vontade, mas mantenha a premissa e a virada. Leia também `radar/painel-viral.json`: o que deu certo, o que não deu e o que vamos fazer em cada canal.
 
@@ -242,7 +254,7 @@ Como usar, todo dia:
 3. Se o público pedir algo proibido pela seção 2, ignore.
 
 ### 1.2 O radar de virais (engenharia reversa, ordem do dono, 15/12/2026)
-`radar/virais.json` é atualizado uma vez por dia. Para cada canal, `virais` traz até 12 vídeos curtos em português que passaram muito do normal do próprio canal nos últimos 14 dias (`vezes_a_media`), com curtidas, comentários e duração. Se `quando` tiver mais de 3 dias ou houver `erro`, siga sem ele e avise no relatório.
+`radar/virais.json` é atualizado duas vezes por dia. Para cada canal, `virais` traz até 12 vídeos curtos em português que passaram muito do normal do próprio canal nos últimos 14 dias (`vezes_a_media`), com curtidas, comentários e duração. Se `quando` tiver mais de 3 dias ou houver `erro`, siga sem ele e avise no relatório.
 
 **Primeiro leia `radar/leitura-virais.json` (se existir):** é o que o radar ouviu de verdade em cada viral, a primeira frase, o que se fala a cada 10 segundos, onde a história vira, quantos cortes por minuto. Escreva em uma linha, para você, **por que aquele vídeo prendeu**, e use esse ritmo numa história nossa. Nunca a frase, a história nem o personagem dele.
 **Todo dia, em cada canal, a história das 08:00 nasce do radar:**

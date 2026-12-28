@@ -1,0 +1,98 @@
+{
+ "lendas": [
+  {
+   "inicio": "2026-12-29",
+   "fim": "2027-01-03",
+   "nichos": [
+    {
+     "id": "corpo-com-limite",
+     "nome": "Regra que limita o corpo",
+     "criados": 0,
+     "medidos": 0,
+     "views": 0,
+     "vezes": null,
+     "veredito": "medindo"
+    },
+    {
+     "id": "prazo-escondido",
+     "nome": "Prazo correndo e esconderijo",
+     "criados": 0,
+     "medidos": 0,
+     "views": 0,
+     "vezes": null,
+     "veredito": "medindo"
+    },
+    {
+     "id": "idade-trocada",
+     "nome": "Idade ou família trocada",
+     "criados": 0,
+     "medidos": 0,
+     "views": 0,
+     "vezes": null,
+     "veredito": "medindo"
+    }
+   ]
+  }
+ ],
+ "nico": [
+  {
+   "inicio": "2026-12-29",
+   "fim": "2027-01-03",
+   "nichos": [
+    {
+     "id": "numero-que-dobra",
+     "nome": "Número que dobra na tela",
+     "criados": 0,
+     "medidos": 0,
+     "views": 0,
+     "vezes": null,
+     "veredito": "medindo"
+    },
+    {
+     "id": "mesmo-comeco",
+     "nome": "Mesmo começo, escolhas diferentes",
+     "criados": 0,
+     "medidos": 0,
+     "views": 0,
+     "vezes": null,
+     "veredito": "medindo"
+    },
+    {
+     "id": "de-graca-ficou-pago",
+     "nome": "O que era de graça ficou pago",
+     "criados": 0,
+     "medidos": 0,
+     "views": 0,
+     "vezes": null,
+     "veredito": "medindo"
+    }
+   ]
+  }
+ ],
+ "juca": [
+  {
+   "inicio": "2026-12-29",
+   "fim": "2027-01-03",
+   "nichos": [
+    {
+     "id": "treino-extremo",
+     "nome": "Treino impossível por anos",
+     "criados": 0,
+     "medidos": 0,
+     "views": 0,
+     "vezes": null,
+     "veredito": "medindo"
+    },
+    {
+     "id": "lugar-errado",
+     "nome": "Criado no lugar errado",
+     "criados": 0,
+     "medidos": 0,
+     "views": 0,
+     "vezes": null,
+     "veredito": "medindo"
+    }
+   ]
+  }
+ ]
+}

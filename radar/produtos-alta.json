@@ -1,0 +1,104 @@
+{
+ "quando": "2026-12-28T20:30:00-03:00",
+ "resumo": "Banheiro domina os achadinhos que estouraram nesta semana: limpeza, organização e chão molhado. O calor de janeiro ajuda ventilador portátil. O TikTok não abre a lista de mais vendidos para fora do app, então isto mede procura por vídeos que explodiram, não vendas confirmadas.",
+ "produtos": [
+  {
+   "nome": "Limpador para sujeira pesada de banheiro",
+   "por_que": "O antes e depois aparece em segundos e quase toda casa tem o problema.",
+   "sinais": [
+    {
+     "texto": "Vídeo de limpeza de banheiro",
+     "link": "https://youtu.be/8siApUqyY_0",
+     "views": 132334,
+     "vezes": 48.3
+    }
+   ],
+   "faixa_preco": "até R$ 40",
+   "na_vitrine": null,
+   "situacao": "procurar"
+  },
+  {
+   "nome": "Porta-escova de parede",
+   "por_que": "Resolve a bagunça da pia e é fácil de mostrar em uma história curta.",
+   "sinais": [
+    {
+     "texto": "Banheiro organizado",
+     "link": "https://youtu.be/sKRi-ik7emI",
+     "views": 71961,
+     "vezes": 47.7
+    }
+   ],
+   "faixa_preco": "até R$ 40",
+   "na_vitrine": null,
+   "situacao": "procurar"
+  },
+  {
+   "nome": "Tapete que seca rápido",
+   "por_que": "O chão molhado depois do banho é briga de toda família: história pronta.",
+   "sinais": [
+    {
+     "texto": "Saiu do banho e molhou tudo",
+     "link": "https://youtu.be/YoMPrcQEkOM",
+     "views": 25639,
+     "vezes": 25.6
+    }
+   ],
+   "faixa_preco": "até R$ 60",
+   "na_vitrine": null,
+   "situacao": "procurar"
+  },
+  {
+   "nome": "Mini seladora de embalagens",
+   "por_que": "É o nosso melhor vídeo com produto até agora. Vale uma segunda história, com outro problema.",
+   "sinais": [
+    {
+     "texto": "Nosso vídeo do salgadinho aberto",
+     "link": "https://www.tiktok.com/@vaiquejuca/video/7722619608959651073",
+     "views": 6895,
+     "vezes": null
+    }
+   ],
+   "faixa_preco": "R$ 29,90",
+   "na_vitrine": "Mini seladora de embalagens USB",
+   "situacao": "na vitrine"
+  },
+  {
+   "nome": "Ventilador portátil de cintura",
+   "por_que": "Janeiro é o mês do calor. É uma aposta pela época, sem vídeo viral medido ainda.",
+   "sinais": [],
+   "faixa_preco": "R$ 30,90",
+   "na_vitrine": "Ventilador portátil de cintura",
+   "situacao": "na vitrine"
+  },
+  {
+   "nome": "Organizador de geladeira",
+   "por_que": "Procura menor que a do banheiro, mas o preço é baixo e a cena é bonita.",
+   "sinais": [
+    {
+     "texto": "Geladeira organizada",
+     "link": "https://youtu.be/94JtyD3LMSE",
+     "views": 5760,
+     "vezes": 4
+    }
+   ],
+   "faixa_preco": "até R$ 40",
+   "na_vitrine": null,
+   "situacao": "procurar"
+  },
+  {
+   "nome": "Box de banheiro em policarbonato",
+   "por_que": "Teve muita procura, mas é caro e precisa instalar. Não combina com compra por impulso.",
+   "sinais": [
+    {
+     "texto": "Box baratinho",
+     "link": "https://youtu.be/cUAGEnYJ7yA",
+     "views": 46467,
+     "vezes": 29.4
+    }
+   ],
+   "faixa_preco": "acima de R$ 100",
+   "na_vitrine": null,
+   "situacao": "não combina"
+  }
+ ]
+}

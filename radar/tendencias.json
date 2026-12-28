@@ -1,0 +1,90 @@
+{
+ "sobre": "Teste de tendência: 3 nichos por canal a cada semana (2 no Juca). O roteiro leva \"tendencia\": \"<id>\". Quem troca os nichos é a tarefa do viral relâmpago, na segunda-feira.",
+ "semanas": [
+  {
+   "inicio": "2026-12-29",
+   "fim": "2027-01-03",
+   "canais": {
+    "lendas": [
+     {
+      "id": "corpo-com-limite",
+      "nome": "Regra que limita o corpo",
+      "por_que": "O vídeo do fio de tomada fez 1,1 milhão de views e mais de 1.000 vezes o normal do canal.",
+      "exemplo": "Todo mundo tem um número certo de passos por dia.",
+      "base": [
+       "https://youtu.be/uhNPsvXk4B8"
+      ]
+     },
+     {
+      "id": "prazo-escondido",
+      "nome": "Prazo correndo e esconderijo",
+      "por_que": "Ficar 24 horas sem ser achado fez 1,6 milhão de views.",
+      "exemplo": "Sobreviver até o sino tocar, com o tempo na tela.",
+      "base": [
+       "https://youtu.be/y4rn_hW-bsQ"
+      ]
+     },
+     {
+      "id": "idade-trocada",
+      "nome": "Idade ou família trocada",
+      "por_que": "O menino de 8 anos com 41 velas fez 67 vezes o normal do perfil.",
+      "exemplo": "Quem mente fica com a idade da mentira.",
+      "base": [
+       "https://www.tiktok.com/@historiadobetinho/video/7718509426981866753"
+      ]
+     }
+    ],
+    "nico": [
+     {
+      "id": "numero-que-dobra",
+      "nome": "Número que dobra na tela",
+      "por_que": "O centavo que dobra por 30 dias fez 100 vezes o normal do canal.",
+      "exemplo": "Uma dívida pequena que cresce a cada cena.",
+      "base": [
+       "https://youtu.be/1jlzXR07uzI"
+      ]
+     },
+     {
+      "id": "mesmo-comeco",
+      "nome": "Mesmo começo, escolhas diferentes",
+      "por_que": "Ricos contra pobres, com uma vaca cada, fez 247 vezes o normal.",
+      "exemplo": "Dois irmãos ganham a mesma quantia no mesmo dia.",
+      "base": [
+       "https://youtu.be/oyaDPtkFKOw"
+      ]
+     },
+     {
+      "id": "de-graca-ficou-pago",
+      "nome": "O que era de graça ficou pago",
+      "por_que": "Pagar para dormir fez 123 mil views em um canal pequeno.",
+      "exemplo": "Nesta cidade, cada palavra falada é cobrada.",
+      "base": [
+       "https://youtu.be/3u_4i0aLnDA"
+      ]
+     }
+    ],
+    "juca": [
+     {
+      "id": "treino-extremo",
+      "nome": "Treino impossível por anos",
+      "por_que": "É o tipo que mais passa de 1 milhão no gênero: o do Triângulo das Bermudas fez 11,5 milhões.",
+      "exemplo": "E se você treinasse dentro de um vulcão?",
+      "base": [
+       "https://youtu.be/BQgftxQ0l5U"
+      ]
+     },
+     {
+      "id": "lugar-errado",
+      "nome": "Criado no lugar errado",
+      "por_que": "Adulto na creche fez 834 mil; criado por tubarões, 211 mil em português.",
+      "exemplo": "E se você fosse criado por pinguins?",
+      "base": [
+       "https://youtu.be/rXqMUhc8xAg",
+       "https://youtu.be/PWV3WbqwuV4"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

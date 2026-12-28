@@ -33,6 +33,8 @@ Leia, nesta ordem:
 - Pedido marcado para outro dia: ao escrever essa história, procure em `radar/respostas.json` o que foi prometido e cumpra. Copie a ideia na resposta em poucas palavras, para dar para cumprir depois.
 - Não mexa em `radar/pedidos.json`: o sistema tira de lá o que já foi respondido. Se o `id` já estiver em `radar/respostas.json`, já foi atendido.
 
+**Teste de tendência (ordem do dono, 28/12/2026).** `radar/tendencias.json`, na última semana, diz os 2 nichos do `juca` que estamos testando, e `radar/analise-virais.json` explica capa, título e som dos virais do gênero. Sempre que a melhor ideia couber em um deles, escolha o que tem menos vídeos na semana e ponha no topo do roteiro `"tendencia": "<id do nicho>"` e `"inspirado": "<id do vídeo>"`. Só a estrutura: a ideia, a história e o título são nossos. Se nenhuma ideia boa couber, siga sem o campo.
+
 **A ideia tem que ser um DESEJO (ordem do dono, 24/12/2026).** Os números dos deitados: nossa melhor história teve 178 views, e as histórias "e se" que passaram de 500 mil falam de algo que qualquer pessoa queria ter, dito em poucas palavras. As nossas falavam de um peso que precisa ser explicado. A partir de agora, o impossível é uma **habilidade ou vantagem que todo mundo quer** (ou um peso que vira uma), com um preço engraçado. Pergunte: "a pessoa pensa *eu queria isso* só de ler o título?". Se não, troque.
 
 Escreva 5 ideias em uma linha e fique com a que passa em todas:
