@@ -1,14 +1,14 @@
 {
- "quando": "2026-12-27T20:59:41.532Z",
+ "quando": "2026-12-28T00:46:11.713Z",
  "canais": {
   "lendas": {
    "avisos": [],
    "origem": {
-    "RELATED_VIDEO": 222,
-    "SUBSCRIBER": 60,
-    "YT_CHANNEL": 16,
+    "RELATED_VIDEO": 257,
+    "SUBSCRIBER": 62,
+    "YT_CHANNEL": 15,
     "YT_OTHER_PAGE": 11,
-    "NO_LINK_OTHER": 8,
+    "NO_LINK_OTHER": 9,
     "YT_SEARCH": 7,
     "NOTIFICATION": 3
    },
@@ -142,94 +142,102 @@
      ]
     },
     {
+     "id": "6ew6-Khg0yo",
+     "titulo": "E se o seu REFLEXO tirasse folga todo dia?",
+     "dia": "2026-12-04",
+     "views": 42,
+     "assistiu_pct": 20,
+     "assistiu_segundos": 179,
+     "curva": [
+      [
+       1,
+       111
+      ],
+      [
+       6,
+       54
+      ],
+      [
+       11,
+       43
+      ],
+      [
+       16,
+       30
+      ],
+      [
+       21,
+       30
+      ],
+      [
+       26,
+       27
+      ],
+      [
+       31,
+       19
+      ],
+      [
+       36,
+       19
+      ],
+      [
+       41,
+       19
+      ],
+      [
+       46,
+       16
+      ],
+      [
+       51,
+       16
+      ],
+      [
+       56,
+       14
+      ],
+      [
+       61,
+       14
+      ],
+      [
+       66,
+       11
+      ],
+      [
+       71,
+       11
+      ],
+      [
+       76,
+       11
+      ],
+      [
+       81,
+       11
+      ],
+      [
+       86,
+       11
+      ],
+      [
+       91,
+       11
+      ],
+      [
+       96,
+       11
+      ]
+     ]
+    },
+    {
      "id": "bvA8XWdqoIE",
      "titulo": "E se o atraso da sua SOMBRA dobrasse todo dia?",
      "dia": "2026-12-05",
      "views": 39,
      "assistiu_pct": 33,
-     "assistiu_segundos": 215,
-     "curva": [
-      [
-       1,
-       114
-      ],
-      [
-       6,
-       67
-      ],
-      [
-       11,
-       62
-      ],
-      [
-       16,
-       52
-      ],
-      [
-       21,
-       48
-      ],
-      [
-       26,
-       43
-      ],
-      [
-       31,
-       43
-      ],
-      [
-       36,
-       38
-      ],
-      [
-       41,
-       33
-      ],
-      [
-       46,
-       33
-      ],
-      [
-       51,
-       33
-      ],
-      [
-       56,
-       29
-      ],
-      [
-       61,
-       24
-      ],
-      [
-       66,
-       24
-      ],
-      [
-       71,
-       24
-      ],
-      [
-       76,
-       24
-      ],
-      [
-       81,
-       24
-      ],
-      [
-       86,
-       19
-      ],
-      [
-       91,
-       19
-      ],
-      [
-       96,
-       19
-      ]
-     ]
+     "assistiu_segundos": 215
     },
     {
      "id": "bvA8XWdqoIE",
@@ -259,7 +267,7 @@
      "id": "Mpvylr3K3T4",
      "titulo": "Meu tio incendiou o pasto na noite em que o Boitatá acordou 🔥🐍",
      "dia": "2026-12-11",
-     "views": 32,
+     "views": 33,
      "assistiu_pct": 17,
      "assistiu_segundos": 114
     },
@@ -302,14 +310,6 @@
      "views": 10,
      "assistiu_pct": 18,
      "assistiu_segundos": 112
-    },
-    {
-     "id": "b_fK7WvxcjE",
-     "titulo": "E se a gravidade mudasse a cada dia da semana?",
-     "dia": "2026-12-04",
-     "views": 5,
-     "assistiu_pct": 5,
-     "assistiu_segundos": 44
     },
     {
      "id": "VV4trB4eKP4",
@@ -772,7 +772,7 @@
      "id": "v1QLi_m60Ow",
      "titulo": "E se você carregasse uma escada de 9 metros por 7 anos?",
      "dia": "2026-12-26",
-     "views": 7,
+     "views": 8,
      "curva": []
     },
     {
