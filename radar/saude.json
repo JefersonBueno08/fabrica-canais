@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-28T01:01:12.977Z",
+ "gerado": "2026-12-28T01:16:41.999Z",
  "status": "atencao",
  "itens": [
   {
@@ -83,7 +83,7 @@
   {
    "nome": "Produção (Vai Que, Juca)",
    "ok": true,
-   "detalhe": "1 na fila de produção, nenhum travado",
+   "detalhe": "0 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -95,7 +95,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 0 h",
+   "detalhe": "atualizado há 1 h",
    "grave": false
   }
  ]
