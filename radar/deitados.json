@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-28T19:28:40.910Z",
+ "quando": "2026-12-28T20:03:39.233Z",
  "canais": {
   "lendas": {
    "avisos": [],
@@ -320,14 +320,6 @@
      "assistiu_segundos": 370
     },
     {
-     "id": "VV4trB4eKP4",
-     "titulo": "E se você virasse a primeira PALAVRA que disser?",
-     "dia": "2026-12-06",
-     "views": 3,
-     "assistiu_pct": 49,
-     "assistiu_segundos": 370
-    },
-    {
      "id": "5mmCW8FaCtM",
      "titulo": "A voz da minha prima chamou de dentro da mata, mas ela estava do meu lado 🌳👁️",
      "dia": "2026-12-12",
@@ -340,12 +332,6 @@
      "titulo": "Cinco noites de regras estranhas: sombras, Cuca, relógio, assobio 🌙",
      "dia": "2026-12-28",
      "views": 0
-    },
-    {
-     "id": "zWSYJAjZxjM",
-     "titulo": "E se seu APELIDO virasse sua profissão?",
-     "dia": "2026-12-06",
-     "views": 0
     }
    ]
   },
@@ -354,8 +340,8 @@
    "origem": {
     "RELATED_VIDEO": 77,
     "SUBSCRIBER": 41,
+    "YT_SEARCH": 9,
     "YT_CHANNEL": 7,
-    "YT_SEARCH": 7,
     "NOTIFICATION": 3,
     "NO_LINK_OTHER": 2
    },
@@ -518,8 +504,8 @@
      "titulo": "E se você trocasse R$ 1 MILHÃO por 1 CENTAVO que dobra todo dia?",
      "dia": "2026-12-04",
      "views": 7,
-     "assistiu_pct": 41,
-     "assistiu_segundos": 359
+     "assistiu_pct": 34,
+     "assistiu_segundos": 302
     },
     {
      "id": "xPxQ0fPc8dc",
@@ -544,6 +530,14 @@
      "views": 5,
      "assistiu_pct": 26,
      "assistiu_segundos": 214
+    },
+    {
+     "id": "scQYx-uFbnM",
+     "titulo": "Padaria da Cida: os 5 primeiros dias de uma vez 🥖",
+     "dia": "2026-12-18",
+     "views": 3,
+     "assistiu_pct": 18,
+     "assistiu_segundos": 46
     },
     {
      "id": "scQYx-uFbnM",
@@ -594,9 +588,9 @@
   "juca": {
    "avisos": [],
    "origem": {
-    "RELATED_VIDEO": 201,
-    "SUBSCRIBER": 42,
-    "YT_SEARCH": 3,
+    "RELATED_VIDEO": 218,
+    "SUBSCRIBER": 43,
+    "YT_SEARCH": 4,
     "YT_CHANNEL": 2,
     "YT_OTHER_PAGE": 1,
     "NO_LINK_OTHER": 0
@@ -698,7 +692,7 @@
      "dia": "2026-12-23",
      "views": 84,
      "assistiu_pct": 33,
-     "assistiu_segundos": 205,
+     "assistiu_segundos": 204,
      "curva": [
       [
        1,
@@ -706,7 +700,7 @@
       ],
       [
        6,
-       60
+       61
       ],
       [
        11,
@@ -722,19 +716,19 @@
       ],
       [
        26,
-       33
+       31
       ],
       [
        31,
-       33
+       31
       ],
       [
        36,
-       33
+       31
       ],
       [
        41,
-       33
+       31
       ],
       [
        46,
@@ -766,19 +760,19 @@
       ],
       [
        81,
-       23
+       24
       ],
       [
        86,
-       23
+       24
       ],
       [
        91,
-       23
+       24
       ],
       [
        96,
-       23
+       24
       ]
      ]
     },

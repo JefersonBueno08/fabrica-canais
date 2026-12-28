@@ -1792,8 +1792,8 @@
   },
   "7723937486384172306": {
    "rede": "tiktok",
-   "views": 717,
-   "likes": 56,
+   "views": 721,
+   "likes": 57,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0,
@@ -1872,7 +1872,7 @@
   },
   "7724417149225258246": {
    "rede": "tiktok",
-   "views": 21,
+   "views": 38,
    "likes": 1,
    "comentarios": 0,
    "compart": 0
@@ -1886,7 +1886,7 @@
   },
   "7724308704270699783": {
    "rede": "tiktok",
-   "views": 112,
+   "views": 113,
    "likes": 5,
    "comentarios": 0,
    "compart": 0
@@ -1907,33 +1907,33 @@
   },
   "7724371038808657153": {
    "rede": "tiktok",
-   "views": 84,
+   "views": 89,
    "likes": 7,
    "comentarios": 0,
    "compart": 0
   },
   "7724308810810101012": {
    "rede": "tiktok",
-   "views": 75,
+   "views": 76,
    "likes": 4,
    "comentarios": 0,
    "compart": 0
   },
   "7724145636307913985": {
    "rede": "tiktok",
-   "views": 116,
-   "likes": 8,
+   "views": 119,
+   "likes": 9,
    "comentarios": 0,
    "compart": 0
   },
   "7724123027335695617": {
    "rede": "tiktok",
-   "views": 225,
+   "views": 227,
    "likes": 12,
    "comentarios": 0,
    "compart": 0
   }
  },
- "quando": "2026-12-28T19:25:09.942Z",
+ "quando": "2026-12-28T20:00:26.103Z",
  "erro": "Buffer: Buffer HTTP 429 Too many requests from this client. Please try again later. You can raise your Buffer API limit:"
 }
