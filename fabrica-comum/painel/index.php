@@ -27,7 +27,7 @@ $pct = fn($a, $b) => $b > 0 ? number_format(100 * $a / $b, 1, ',', '.') . '%' : 
 $estado = is_file(__DIR__ . '/data/estado.json') ? json_decode(file_get_contents(__DIR__ . '/data/estado.json'), true) : null;
 // dois canais no mesmo painel: ?canal=lendas (padrão) ou ?canal=nico
 $CANAIS = [
-  'lendas' => ['nome' => 'Lendas do Brasil', 'h1' => 'LENDAS <em>DO BRASIL</em>', 'yt' => 'https://www.youtube.com/@lendasdobrasilanoite', 'tt' => 'https://www.tiktok.com/@lendas.do.brasill', 'tag' => 'LENDAS', 'cor' => '#ff6a3d', 'horario' => 'Todo dia: 8h história completa, 12h e 18h as partes do “Nunca…”, 20h O Novo Léo. Deitado às 19h; no fim de cada trilogia, a história inteira às 14h', 'tema' => 'formato'],
+  'lendas' => ['nome' => 'Lendas do Brasil', 'h1' => 'LENDAS <em>DO BRASIL</em>', 'yt' => 'https://www.youtube.com/@lendasdobrasilanoite', 'tt' => 'https://www.tiktok.com/@lendas.do.brasill', 'tag' => 'LENDAS', 'cor' => '#ff6a3d', 'horario' => 'Todo dia: 8h história completa, 12h terror em que você é o personagem, 18h terror com voto A ou B, 20h O Novo Léo. Deitado às 19h; no fim de cada história votada, ela inteira às 14h', 'tema' => 'formato'],
   'nico' => ['nome' => 'Grana com Nico', 'h1' => 'GRANA <em>COM NICO</em>', 'yt' => 'https://www.youtube.com/@GranacomNico', 'tt' => 'https://www.tiktok.com/@grana.com.nico', 'tag' => 'NICO', 'cor' => '#f5c518', 'horario' => 'Todo dia: 8h, 12h e 20h em pé, e a história das 12h também deitada às 19h', 'tema' => 'formato'],
   'juca' => ['nome' => 'Vai Que, Juca', 'h1' => 'VAI QUE, <em>JUCA</em>', 'yt' => 'https://www.youtube.com/@vaiquejuca', 'tt' => 'https://www.tiktok.com/@vaiquejuca', 'tag' => 'JUCA', 'cor' => '#3ecf8e', 'horario' => 'Todo dia às 18h uma história deitada, e dois vídeos em pé dela no dia seguinte, 12h e 20h. Domingo às 15h, um deles também sai no Lendas', 'tema' => 'formato'],
 ];
@@ -140,7 +140,7 @@ function tabela($l, $h, $n, $comRet = true, $views = true) {
   return $o . '</tbody></table></div>';
 }
 // ---------- capas, chance e cartões de vídeo ----------
-$FORMA = ['O Novo Léo' => 'leo', 'Na minha cidade' => 'cidade', 'Nessa cidade' => 'cidade', 'Suspense' => 'suspense', 'Novela com votação' => 'novela', 'História solta' => 'solta', 'Maratona' => 'maratona', 'História longa' => 'longa', 'Corte em pé' => 'corte'];
+$FORMA = ['O Novo Léo' => 'leo', 'Na minha cidade' => 'cidade', 'Nessa cidade' => 'cidade', 'Suspense' => 'suspense', 'Terror A ou B' => 'suspense', 'Terror em primeira pessoa' => 'suspense', 'Novela com votação' => 'novela', 'História solta' => 'solta', 'Maratona' => 'maratona', 'História longa' => 'longa', 'Corte em pé' => 'corte'];
 $emoji = fn($s) => preg_match('/[\x{1F300}-\x{1FAFF}\x{2600}-\x{27BF}]/u', (string)$s, $m) ? $m[0] : '🎬';
 // antes de sair o vídeo é privado e não tem capa pública: entra o emoji do título; depois entra a capa de verdade, em pé
 $capa = function ($d, $dentro = '') use ($h, $ytId, $emoji, $FORMA) {
@@ -230,11 +230,11 @@ $grade = function ($dt) use ($dias, $h, $selo, $capa, $abertura, $chance, $cn, $
   if (!$l) return '<div class="vazio">Nenhum vídeo neste dia. A próxima história está na <a href="#calendario">agenda</a>.</div>';
   ksort($l); $o = '<ol class="slots">';
   foreach ($l as $hr => $d) {
-    $vazio = $cn === 'lendas' ? ['08:00' => ['Nessa cidade completa', 'A história completa de amanhã é escrita hoje, de manhã cedo.'], '12:00' => ['Nessa cidade, Parte 1', 'A Parte 1 de amanhã é escrita hoje, de manhã cedo.'], '18:00' => ['Nessa cidade, Parte 2', 'A Parte 2 é escrita de manhã, no próprio dia, lendo a Parte 1.'], '20:00' => ['O Novo Léo', 'O episódio do Léo é escrito de manhã, depois de contar os votos.']][$hr] ?? ['História solta', 'Ainda não foi criado.']
+    $vazio = $cn === 'lendas' ? ['08:00' => ['Nessa cidade completa', 'A história completa de amanhã é escrita hoje, de manhã cedo.'], '12:00' => ['Terror em primeira pessoa', 'A história de amanhã é escrita hoje, de manhã cedo.'], '18:00' => ['Terror A ou B', 'A próxima parte é escrita às 4h30 do próprio dia, depois de contar os votos.'], '20:00' => ['O Novo Léo', 'O episódio do Léo é escrito de manhã, depois de contar os votos.']][$hr] ?? ['História solta', 'Ainda não foi criado.']
       : [$hr === '18:00' ? 'Novela com votação' : 'História solta', $hr === '18:00' ? 'O episódio é escrito às 4h30 do próprio dia, depois de contar os votos.' : 'Ainda não foi criado. O roteiro é escrito às 4h30 da manhã.'];
     $tipo = $d ? $h($d['formato'] ?? '') : $h($vazio[0]);
     $o .= '<li class="slot"' . ($d ? ' data-quando="' . $h($dt . 'T' . $hr . ':00-03:00') . '"' : '') . '><div class="horario"><b>' . $h(str_replace(':00', 'h', $hr)) . '</b><span>' . $tipo . '</span></div>';
-    $o .= $d ? $capa($d) . '<h4>' . $h($d['lenda'] ?? '') . '</h4>' . (!empty($d['abertura']) && !in_array($d['formato'] ?? '', ['Nessa cidade', 'Na minha cidade', 'Suspense']) ? '<p class="ap">Abertura: ' . $h($abertura($d['abertura'])) . '</p>' : '') . (($d['situacao'] ?? '') === 'publicado' ? '' : $chance($d)) . '<div class="selos">' . $selo($d, 'youtube') . ($cn === 'juca' ? '' : $selo($d, 'tiktok') . $selo($d, 'instagram')) . '</div>' . $detalhe($d)
+    $o .= $d ? $capa($d) . '<h4>' . $h($d['lenda'] ?? '') . '</h4>' . (!empty($d['abertura']) && !in_array($d['formato'] ?? '', ['Nessa cidade', 'Na minha cidade', 'Suspense', 'Terror A ou B', 'Terror em primeira pessoa']) ? '<p class="ap">Abertura: ' . $h($abertura($d['abertura'])) . '</p>' : '') . (($d['situacao'] ?? '') === 'publicado' ? '' : $chance($d)) . '<div class="selos">' . $selo($d, 'youtube') . ($cn === 'juca' ? '' : $selo($d, 'tiktok') . $selo($d, 'instagram')) . '</div>' . $detalhe($d)
       : '<p class="ap">' . $h($vazio[1]) . '</p>';
     $o .= '</li>';
   }
@@ -480,8 +480,8 @@ $pendLista = function () use ($PEND, $h, $estado) {
   <div id="dia-hoje"><?= $grade($hoje) ?></div><div id="dia-amanha" hidden><?= $grade($amanha) ?></div>
 
   <div class="duas">
-    <?php $novelaViva = (bool)array_filter($dias, fn($d) => ($d['formato'] ?? '') === 'Novela com votação' && ($d['data'] ?? '') >= date('Y-m-d', strtotime('-1 day'))); ?>
-    <?php if ($cn !== 'juca' && !$novelaViva): ?><div class="cartao"><h3>Votação</h3><div class="vazio">A novela com votação acabou no dia <?= $h(date('d/m', strtotime(max(array_map(fn($d) => ($d['formato'] ?? '') === 'Novela com votação' ? $d['data'] : '2000-01-01', $dias ?: [[]]))))) ?>. Hoje o canal é "Nessa cidade": os votos do Léo ficam na aba Votos.</div></div><?php endif; ?>
+    <?php $novelaViva = (bool)array_filter($dias, fn($d) => in_array($d['formato'] ?? '', ['Novela com votação', 'Terror A ou B']) && ($d['data'] ?? '') >= date('Y-m-d', strtotime('-1 day'))); ?>
+    <?php if ($cn !== 'juca' && !$novelaViva): ?><div class="cartao"><h3>Votação</h3><div class="vazio">A novela com votação acabou no dia <?= $h(date('d/m', strtotime(max(array_map(fn($d) => ($d['formato'] ?? '') === 'Novela com votação' ? $d['data'] : '2000-01-01', $dias ?: [[]]))))) ?>. <?= $cn === 'lendas' ? 'Volta em 03/01, às 18h, com o terror A ou B. ' : '' ?>Os votos do Léo ficam na aba Votos.</div></div><?php endif; ?>
     <?php if ($cn !== 'juca' && $novelaViva): ?><div class="cartao"><div class="topo-c"><h3>Votação do episódio <?= (int)($V['episodio'] ?? 0) ?: '' ?></h3><a href="#publico">Ver todos os votos</a></div><?= isset($V['A']) ? $duelo($V) : '<div class="vazio">A votação aparece aqui depois do primeiro episódio.</div>' ?></div><?php endif; ?>
     <div class="cartao"><h3>Saldo de inscritos por dia</h3><div class="graf baixo" data-graf="saldo"></div></div>
   </div>
@@ -557,7 +557,7 @@ $pendLista = function () use ($PEND, $h, $estado) {
   </div>
   <div id="tipo-longo" hidden>
     <div class="numeros"><?php $quatro('Longos 16:9', 'Vídeos deitados', 'Horas assistidas', $n($horasLongo)); ?></div>
-    <div class="cartao"><p style="margin:0">Agora toda história principal sai em pé e também deitada, desenhada em tela cheia. No fim de cada trilogia do Lendas sai a história inteira num vídeo só.</p></div>
+    <div class="cartao"><p style="margin:0">Agora toda história principal sai em pé e também deitada, desenhada em tela cheia. No fim de cada história votada do Lendas sai ela inteira num vídeo só.</p></div>
     <div class="cartao"><h3>Cada vídeo deitado</h3><?= tabela($longos, $h, $n) ?></div>
   </div>
 </section>

@@ -8,11 +8,11 @@ const media = (l) => (l.length ? l.reduce((a, b) => a + b, 0) / l.length : null)
 export function formato(rot, longo) {
   if (rot.serie === "juca") return longo ? "História longa" : "Corte em pé";
   if (longo) return rot.maratona ? "Maratona" : "Deitado antigo";
-  if (rot.serie === "leo") return "O Novo Léo"; if (rot.modelo === "cidade") return "Nessa cidade"; if (rot.modelo === "suspense") return "Suspense";
+  if (rot.serie === "leo") return "O Novo Léo"; if (rot.modelo === "cidade") return "Nessa cidade"; if (rot.pov) return rot.votacao ? "Terror A ou B" : "Terror em primeira pessoa"; if (rot.modelo === "suspense") return "Suspense";
   if (["pensao", "padaria"].includes(rot.serie)) return rot.avulso ? "História solta" : "Novela com votação";
   return "Formato antigo";
 }
-const GRUPO = { abertura: (d) => d.abertura, formato: (d) => d.formato, hora: (d) => d.hora, votacao: (d) => (["Novela com votação", "O Novo Léo"].includes(d.formato) ? "Pede voto A ou B" : "Pergunta simples"), era: (d) => (d.formato === "Formato antigo" ? "Formato antigo" : "Série nova") };
+const GRUPO = { abertura: (d) => d.abertura, formato: (d) => d.formato, hora: (d) => d.hora, votacao: (d) => (["Novela com votação", "O Novo Léo", "Terror A ou B"].includes(d.formato) ? "Pede voto A ou B" : "Pergunta simples"), era: (d) => (d.formato === "Formato antigo" ? "Formato antigo" : "Série nova") };
 const VALOR = { views: (v) => v.views, retencao: (v) => v.retencao_pct, comentarios: (v) => (v.views >= 100 ? 1000 * v.comentarios / v.views : null) };
 const velho = (d, agora) => agora - new Date(d.quando) >= 2 * DIA;   // antes de 2 dias as views ainda estão subindo
 

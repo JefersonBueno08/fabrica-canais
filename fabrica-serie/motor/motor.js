@@ -221,7 +221,8 @@ function lente(p, t){
 // ar vivo: poeira de luz de dia, vaga-lume de noite, sempre devagar e na frente da cena
 const POEIRA = (t, noite) => [...Array(LARGO ? 26 : 12)].map((_, n) => { const L = LARGO ? 3000 : 1080, x = (n * 397.3 + t * (9 + n % 5 * 4)) % L - (LARGO ? 960 : 0), y = 1500 - (n * 211.7 + t * (16 + n % 4 * 7)) % 1300 + Math.sin(t * .9 + n) * 24; return `<circle cx="${x}" cy="${y}" r="${5 + n % 3 * 2}" fill="${noite ? '#ffe98a' : '#fff'}" opacity="${(noite ? .55 : .28) * (.5 + .5 * Math.sin(t * 1.6 + n * 2.1))}"/>`; }).join('');
 function cenaCine(p, t){
-  const { c, i, desde } = p, L = lente(p, t), treme = [[0, 0]]; let cima = '';
+  const { c, i, desde } = p, L = lente(p, t), treme = [ROT.pov ? [Math.sin(t * .9) * 7, Math.sin(t * 1.7) * 9] : [0, 0]];   // primeira pessoa: a camera respira
+  let cima = '';
   if(c.onda){ const a = quando(c.onda, i, desde + .05), [x, y] = c.onda.lugar || [540, 620]; treme.push(tremor(t, a, 26, .5)); cima += ONDA(t, a, x, y, c.onda.texto); }
   if(c.tranco) treme.push(tremor(t, quando(typeof c.tranco === 'object' ? c.tranco : {}, i, desde + .05), 34, .5));
   if(c.carimbo) treme.push(tremor(t, quando(typeof c.carimbo === 'string' ? {} : c.carimbo, i, desde + .3) + .14, 20));
@@ -230,18 +231,20 @@ function cenaCine(p, t){
   let s = cam(L.z, L.x, L.y, dx, dy, (desf ? `<filter id="lente" filterUnits="userSpaceOnUse" x="${L.x - W / 2}" y="${L.y - H / 2}" width="${W}" height="${H}"><feGaussianBlur stdDeviation="${L.foco * 11 / L.z}"/></filter><g filter="url(#lente)">${longe}</g>` : longe) + perto);
   if(c.lanterna){ const [a, b = a] = c.lanterna.de ? [c.lanterna.de, c.lanterna.para] : [c.lanterna], m = eIO(prog(t, desde, p.fim - desde - .2)), ac = c.lanterna.acende ? prog(t, quando({ quando:c.lanterna.acende }, i, desde), .25) : 0;
     s += `<radialGradient id="lant" gradientUnits="userSpaceOnUse" cx="${lerp(a[0], b[0], m) + Math.sin(t * 3) * 14}" cy="${lerp(a[1], b[1], m) + Math.cos(t * 2.3) * 12}" r="${lerp(400, 2600, ac)}"><stop offset=".72" stop-color="#0b0618" stop-opacity="0"/><stop offset="1" stop-color="#0b0618" stop-opacity="${.88 * (1 - ac)}"/></radialGradient><rect x="-1200" width="3480" height="1920" fill="url(#lant)"/>`; }
+  if(c.falha) s += `<rect x="-1200" width="3480" height="1920" fill="#030208" opacity="${Math.sin(t * 23) + Math.sin(t * 7.3) > .5 ? .82 : .1}"/>`;   // a luz falhando
   if(!SUS) s += POEIRA(t, /noite/.test(c.fundo));
   if(c.chuva) s += LARGO ? [-1, 0, 1].map(n => G(n * 1500, 0, 1, 0, NEBLINA(t)) + G(n * 1300, 0, 1, 0, GAROA(t))).join('') : NEBLINA(t) + GAROA(t);
   return (c.lembranca ? `<g style="filter:sepia(.8) saturate(1.1)">${s}</g>` : s) + estica(VINHETA + (SUS ? VINHETA : '')) + cima + extras(p, t);
 }
 // troca de plano com chicote: borrao horizontal saindo e entrando (so quando muda o lugar; "corte":"seco" desliga)
+const lugarPov = p => /^detalhe:(camera|visor)/.test(p.c.fundo) ? 'tela' : String(p.c.fundo).split(':')[1];   // primeira pessoa: borrao so quando a pessoa vira pra outra coisa
 function chicote(p, t, s){
-  const n = PLANOS.indexOf(p), prox = PLANOS[n + 1], troca = (a, b) => a && b && b.c.corte !== 'seco' && (a.c.fundo !== b.c.fundo || b.i !== a.i);
+  const n = PLANOS.indexOf(p), prox = PLANOS[n + 1], troca = (a, b) => a && b && b.c.corte !== 'seco' && !(ROT.pov && lugarPov(a) === lugarPov(b)) && (a.c.fundo !== b.c.fundo || b.i !== a.i);
   const sai = troca(p, prox) ? prog(t, p.fim - .09, .09) : 0, entra = troca(PLANOS[n - 1], p) ? 1 - eOut(prog(t, p.t, .2)) : 0, k = Math.max(sai, entra); if(k < .02) return s;
   return `<filter id="chic" filterUnits="userSpaceOnUse" x="${LARGO ? -1200 : -100}" y="0" width="${LARGO ? 3480 : 1280}" height="1920"><feGaussianBlur stdDeviation="${k * 70} 0"/></filter><g filter="url(#chic)"><g transform="translate(${sai ? -sai * 90 : entra * 90} 960) scale(${1 + k * .2}) translate(${-540 * (1 - 1 / (1 + k * .2))} -960)">${s}</g></g>`;
 }
 function cena(p, t){
-  if(p.i >= nVot) return votacao(t);
+  if(p.i >= nVot) return ROT.pov ? votacaoPov(t) : votacao(t);
   if(CINE) return chicote(p, t, cenaCine(p, t));
   const { c, desde } = p, u = t - desde, treme = c.carimbo ? tremor(t, quando(typeof c.carimbo === 'string' ? {} : c.carimbo, p.i, desde + .3) + .14, 20) : [0, 0];
   return cam(1.02 + Math.min(u, 6) * .012, 540, 960, ...treme, cenario(c.fundo, t) + pessoas(p, t) + (c.balcao ? estica(BALCAO(1440)) : '') + coisas(p, t)) + extras(p, t);
@@ -278,7 +281,7 @@ function LEGENDA(t, p){ if(SEM_LEG) return '';
 const PASSOS = [], AMB = f => { const a = String(f).split(':')[0]; return /noite/.test(a) ? 'noite' : /^(cidade|vila|predio|rua|feira|fachada|pensao)/.test(a) ? 'rua' : a === 'raios' ? null : 'sala'; };
 PLANOS.forEach((p, n) => { const { c, i, desde } = p; if(i >= nVot) return CUES.push({ k:'pop', t:TEMPO[i].ini });
   const q = (k, o, padrao) => CUES.push({ k, t:quando(typeof o === 'object' && !Array.isArray(o) ? o : {}, i, padrao) });
-  if(n && PLANOS[n - 1].c.fundo !== c.fundo) CUES.push({ k:'whoosh', t:desde });
+  if(n && PLANOS[n - 1].c.fundo !== c.fundo && !(ROT.pov && c.som)) CUES.push({ k:'whoosh', t:desde });
   if((c.personagens || []).some(x => x.anda)) for(let a = desde + .1; a < p.fim - .15; a += Math.PI / 9) PASSOS.push({ k:'passo', t:a });
   const dt = SOM_DETALHE[String(c.fundo).split(':')[1]]; if(/^detalhe/.test(c.fundo) && dt && PLANOS[n - 1]?.c.fundo !== c.fundo) CUES.push({ k:dt, t:desde + .3 });
   if(c.onda) CUES.push({ k:c.onda.som || (/toc/i.test(c.onda.texto) ? 'toc' : 'impacto'), t:quando(c.onda, i, desde + .05) });
@@ -291,8 +294,8 @@ window.CUES = CUES.filter(c => c.k).sort((a, b) => a.t - b.t).filter((c, n, l) =
 const HORA = t => { const p = PLANOS.findLast(x => t >= x.t - 1e-6 && x.c.hora); return p ? [p.c.hora, PLANOS.find(x => x.c.hora === p.c.hora).t] : ['', 0]; };
 function desenha(t){
   UID = 0; const p = PLANOS.findLast(x => t >= x.t - 1e-6), flash = p.t > 0 && !CINE ? (1 - prog(t, p.t, .1)) * .35 : 0;
-  if(LARGO) return `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><g transform="translate(960 540) scale(${ZL}) translate(-540 ${-YL})">${cena(p, t)}</g><rect width="1920" height="1080" fill="#fff" opacity="${flash}"/><g transform="translate(1560 -60) scale(.75) translate(-540 0)">${PLACAR(t)}</g>${CANTO(t, HORA(t)[0], ROT.parte, HORA(t)[1], true)}${LEGENDA(t, p)}</svg>`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">${cena(p, t)}<rect width="1080" height="1920" fill="#fff" opacity="${flash}"/>${PLACAR(t)}${CANTO(t, HORA(t)[0], ROT.parte, HORA(t)[1])}${LEGENDA(t, p)}</svg>`;
+  if(LARGO) return `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><g transform="translate(960 540) scale(${ZL}) translate(-540 ${-YL})">${cena(p, t)}</g><rect width="1920" height="1080" fill="#fff" opacity="${flash}"/><g transform="translate(1560 -60) scale(.75) translate(-540 0)">${PLACAR(t)}</g>${ROT.pov ? CANTO_POV(t, HORA(t)[0], ROT.parte, p, true) : CANTO(t, HORA(t)[0], ROT.parte, HORA(t)[1], true)}${LEGENDA(t, p)}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">${cena(p, t)}<rect width="1080" height="1920" fill="#fff" opacity="${flash}"/>${PLACAR(t)}${ROT.pov ? CANTO_POV(t, HORA(t)[0], ROT.parte, p) : CANTO(t, HORA(t)[0], ROT.parte, HORA(t)[1])}${LEGENDA(t, p)}</svg>`;
 }
 window.confere = () => { for(let t = 0; t < D; t += .1){ const s = desenha(t), m = s.match(/NaN|undefined|Infinity/); if(m) throw new Error(`desenho quebrado em ${t.toFixed(1)}s: ${m[0]} ${s.slice(Math.max(0, m.index - 80), m.index + 30)}`); } return { planos:PLANOS.length, cues:window.CUES, maior:Math.max(...PLANOS.map(p => p.fim - p.t)) }; };
 window.deita = v => { LARGO = v; Object.assign(stage.style, v ? { width:'1920px', height:'1080px' } : { width:'1080px', height:'1920px' }); };

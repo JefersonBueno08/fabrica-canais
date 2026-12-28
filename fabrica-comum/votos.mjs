@@ -75,7 +75,7 @@ for (const [canal, fab, pastaFila, serie] of [["lendas", "fabrica-terror", "lend
     if (PLAYLIST[canal]) try {
       const H = { authorization: `Bearer ${tk}`, "content-type": "application/json" }, P = "https://www.googleapis.com/youtube/v3/playlistItems?part=", tem = new Set(); let pg = "";
       do { const r = await fetch(`${P}contentDetails&maxResults=50&playlistId=${PLAYLIST[canal]}${pg}`, { headers: H }), j = await r.json(); if (!r.ok) throw new Error("HTTP " + r.status); for (const i of j.items) tem.add(i.contentDetails.videoId); pg = j.nextPageToken ? "&pageToken=" + j.nextPageToken : ""; } while (pg);
-      for (const e of eps) if (!tem.has(e.y.id)) { const r = await fetch(P + "snippet", { method: "POST", headers: H, body: JSON.stringify({ snippet: { playlistId: PLAYLIST[canal], resourceId: { kind: "youtube#video", videoId: e.y.id } } }) }); if (!r.ok) throw new Error("HTTP " + r.status); }
+      for (const e of eps) if (!e.r.pov && !tem.has(e.y.id)) { const r = await fetch(P + "snippet", { method: "POST", headers: H, body: JSON.stringify({ snippet: { playlistId: PLAYLIST[canal], resourceId: { kind: "youtube#video", videoId: e.y.id } } }) }); if (!r.ok) throw new Error("HTTP " + r.status); }
     } catch (e) { console.log(`playlist ${canal}:`, e.message); }
     let pag = "", n = 0;
     for (let i = 0; i < 10; i++) {

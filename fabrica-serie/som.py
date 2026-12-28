@@ -13,8 +13,8 @@ GRATIS = {'narrador': (ANT, '+8%', '-4Hz'), 'teo': (ANT, '+12%', '+6Hz'), 'cida'
           'neide': (FRA, '-10%', '-16Hz'), 'tonho': (WIL, '-6%', '-8Hz'), 'rafa': (BRI, '+8%', '+12Hz'), 'marina': (EMM, '+6%', '+2Hz'), 'davi': (AND, '+8%', '+4Hz'), 'bruna': (AVA, '+6%', '+2Hz'), 'joca': (BRI, '+4%', '-4Hz'), 'nina': (AVA, '+12%', '+22Hz'), 'sonia': (EMM, '-2%', '-8Hz'), 'caio': (HYU, '+6%', '+18Hz')}
 ELF = {'velha': 'lurdes', 'lia': 'lurdes', 'bia': 'lurdes', 'iara': 'lurdes', 'freguesa': 'lurdes', 'menina': 'lurdes', 'clara': 'lurdes', 'neide': 'cida', 'tonho': 'lobisomem', 'marina': 'lurdes', 'bruna': 'lurdes', 'nina': 'lurdes', 'sonia': 'cida', 'joca': 'lobisomem'}; ELM = 'saci'   # figurantes pagos pegam emprestada uma voz do elenco
 # listas revezam, pra o mesmo som nunca repetir em seguida
-SFX = {'pop': ['Diversos/Bolhas/Bubble 01.wav', 'Diversos/Pop.wav', 'Diversos/Bolhas/Bubble 02.wav', 'Diversos/Bolhas/Bubble 03.wav'], 'whoosh': ['Wooshes/Fast Swoosh 3.wav', 'Wooshes/Best Whoosh.wav', 'Wooshes/Fast Swoosh 7.wav'], 'impacto': ['Hits - impacts/Impact 01.mp3', 'Hits - impacts/Impact 02.mp3'], 'moeda': ['Diversos/Coins/Coins_1.mp3', 'Diversos/Coins/Coins_3.mp3'], 'caixa': 'Diversos/Cash.wav', 'papel': 'Diversos/Paper Page Flip.wav', 'brilho': 'Ui/Magic Shine.wav', 'relogio': 'Diversos/LG_Sound - Clock Ticking (Wav).wav', 'erro': 'SFX Memes/windows error.mp3', 'ronco': 'Cinematics/Deep Growl.wav', 'plim': 'Bells/Little Shine 04.wav', 'queda': 'SFX Memes/bonk.mp3', 'arremesso': 'SFX Memes/Throw cartoon .mp3', 'passo': None, 'toc': None, 'coracao': None, 'ranger': None, 'pingo': None, 'sopro': None}
-SFXDB = {'pop': -17, 'whoosh': -20, 'impacto': -13, 'caixa': -16, 'moeda': -17, 'papel': -18, 'brilho': -19, 'plim': -18, 'passo': -23, 'toc': -10, 'coracao': -13, 'ranger': -20, 'pingo': -20, 'sopro': -22, 'relogio': -18}   # dB em relacao a voz; padrao -16. Dono, 27/12/2026: sem musica e nada estourado
+SFX = {'pop': ['Diversos/Bolhas/Bubble 01.wav', 'Diversos/Pop.wav', 'Diversos/Bolhas/Bubble 02.wav', 'Diversos/Bolhas/Bubble 03.wav'], 'whoosh': ['Wooshes/Fast Swoosh 3.wav', 'Wooshes/Best Whoosh.wav', 'Wooshes/Fast Swoosh 7.wav'], 'impacto': ['Hits - impacts/Impact 01.mp3', 'Hits - impacts/Impact 02.mp3'], 'moeda': ['Diversos/Coins/Coins_1.mp3', 'Diversos/Coins/Coins_3.mp3'], 'caixa': 'Diversos/Cash.wav', 'papel': 'Diversos/Paper Page Flip.wav', 'brilho': 'Ui/Magic Shine.wav', 'relogio': 'Diversos/LG_Sound - Clock Ticking (Wav).wav', 'erro': 'SFX Memes/windows error.mp3', 'ronco': 'Cinematics/Deep Growl.wav', 'plim': 'Bells/Little Shine 04.wav', 'queda': 'SFX Memes/bonk.mp3', 'arremesso': 'SFX Memes/Throw cartoon .mp3', 'passo': None, 'toc': None, 'coracao': None, 'ranger': None, 'pingo': None, 'sopro': None, 'interfone': None, 'chiado': None, 'elevador': None, 'ding': None}
+SFXDB = {'pop': -17, 'whoosh': -20, 'impacto': -13, 'caixa': -16, 'moeda': -17, 'papel': -18, 'brilho': -19, 'plim': -18, 'passo': -23, 'toc': -10, 'coracao': -13, 'ranger': -20, 'pingo': -20, 'sopro': -22, 'relogio': -18, 'interfone': -14, 'chiado': -23, 'elevador': -20, 'ding': -17}   # dB em relacao a voz; padrao -16. Dono, 27/12/2026: sem musica e nada estourado
 AMBDB = {'rua': -33, 'noite': -33, 'sala': -37, 'chuva': -27}
 
 def ler(arq, dur=None):
@@ -80,7 +80,9 @@ async def voz():
         for i, c in enumerate(cenas):
             arq = V / f'{i:02d}.mp3'; q = c['quem']
             ws = eleven(c['fala'], EL.get(q) or EL[ELF.get(q, ELM)], arq) if pago else prontas[i]
-            x, ws = apara(ler(arq), ws); x = np.clip(x * (.11 / rms(x)), -.95, .95); t += c.get('pausa', .25) if i else 0; tr.append((t, x))
+            x, ws = apara(ler(arq), ws)
+            if c.get('radio'): x = filtra(x, 420, 2900); x = np.tanh(3 * x / max(np.abs(x).max(), 1e-6)) + filtra(np.random.default_rng(i).normal(size=len(x)), 700, 3000) * .03   # voz saindo do interfone
+            x = np.clip(x * (.11 / rms(x)), -.95, .95); t += c.get('pausa', .25) if i else 0; tr.append((t, x))
             tempos.append({'ini': round(t, 3), 'fim': round(t + len(x) / SR, 3), 'w': [{'w': w, 'start': round(t + s, 3), 'end': round(t + e, 3)} for w, s, e in ws]}); t += len(x) / SR
         return t, tr, tempos
     try: t, tr, tempos = await todas(usa); tipo = 'ElevenLabs' if usa else 'gratis'
@@ -103,6 +105,10 @@ def batida(k, u):   # passo no chao e batida na porta, feitos aqui
     if k == 'ranger': t = np.arange(int(SR * .9)) / SR; f = 210 + 120 * np.sin(2 * np.pi * .8 * t) + 30 * np.sin(2 * np.pi * 13 * t); return filtra((2 * ((np.cumsum(f) / SR) % 1) - 1) * (.6 + .4 * np.sin(2 * np.pi * 21 * t)) * np.sin(np.pi * t / .9), 300, 1800)
     if k == 'pingo': t = np.arange(int(SR * .5)) / SR; return (np.sin(2 * np.pi * np.cumsum(900 + 900 * t) / SR) * np.exp(-t * 22)).astype(np.float32)
     if k == 'sopro': n = int(SR * 1.3); return filtra(r.normal(size=n) * np.sin(np.pi * np.arange(n) / n) ** 2, 250, 1100)
+    if k == 'interfone': t = np.arange(int(SR * 1.2)) / SR; return filtra(np.sign(np.sin(2 * np.pi * 420 * t)) * (np.sin(2 * np.pi * 24 * t) > 0) * ((t < .45) | (t > .65)), 300, 2200)
+    if k == 'chiado': n = int(SR * .5); return filtra(r.normal(size=n) * np.linspace(1, .1, n), 900, 4200)
+    if k == 'elevador': t = np.arange(int(SR * 1.4)) / SR; return ((np.sin(2 * np.pi * 88 * t) + .5 * np.sin(2 * np.pi * 176 * t)) * np.sin(np.pi * t / 1.4)).astype(np.float32)
+    if k == 'ding': t = np.arange(int(SR * 1.2)) / SR; return ((np.sin(2 * np.pi * 880 * t) + .4 * np.sin(2 * np.pi * 1760 * t)) * np.exp(-t * 5)).astype(np.float32)
     x = np.zeros(int(SR * .75), np.float32)
     for a in (0, .22, .44): i = int(a * SR); x[i:i + len(um)] += um
     return x

@@ -57,7 +57,7 @@ if (rot.maratona) {
 // ---------- regras que barram um episodio ruim antes de gastar voz ----------
 // modelo "Na minha cidade": historia completa com segredo no meio, por isso pode ser mais longa
 const CINE = ["cidade", "suspense"].includes(rot.modelo), LONGA = (rot.formatos || []).includes("16x9"), MAX = rot.modelo === "suspense" || LONGA ? { cenas: 60, letras: 2600, seg: 178 } : CINE ? { cenas: 36, letras: 1550, seg: 120 } : { cenas: 22, letras: 800, seg: 70 };
-const DEITA = SO_DEITADO || LONGA || (["pensao", "padaria"].includes(rot.serie) && (rot.avulso ? /-parte[123]$/.test(pasta) : !CINE));   // só o que entra na maratona
+const DEITA = SO_DEITADO || LONGA || (["pensao", "padaria"].includes(rot.serie) && (rot.avulso || rot.pov ? /-parte[123]$/.test(pasta) : !CINE));   // só o que entra na maratona
 const faltam = [];
 if (rot.modelo && !CINE) faltam.push('"modelo" só pode ser "cidade" ou "suspense"');
 if (!["pensao", "padaria", "leo"].includes(rot.serie)) faltam.push('"serie" precisa ser "pensao", "padaria" ou "leo"');

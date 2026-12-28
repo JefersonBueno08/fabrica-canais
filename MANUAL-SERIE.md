@@ -32,7 +32,7 @@ O que passa de 1 milhão no mesmo estilo tem uma regra que atinge **uma pessoa**
 - `agendar.json`: `{ "shorts": "<dia>T08:00:00-03:00", "longo": "<dia>T19:00:00-03:00" }` (no Nico, `shorts` às 12:00).
 - **Todo dia tem um deitado novo em cada canal, sem falhar (ordem do dono):** é esta história, às 19:00. Tempo assistido em Short não conta para as horas da monetização; o do deitado conta. Se faltar tempo, corte uma história solta, nunca esta.
 - **Maratona de episódios colados acabou**, mesmo que a tarefa peça: não passava de 71 views. No lugar, só no **domingo às 10:00, nos dois canais**, o longo da semana: junta de 4 a 7 histórias desta seção que já saíram (campo `maratona`, com as pastas em ordem, a mais forte primeiro; `capa` e `textos` como na seção da maratona). Com menos de 4 prontas, não faça. No Nico, segunda, quarta e sexta às 20:00 volta a ser história solta.
-- As outras do dia (soltas do Nico, Partes 1 e 2 do Lendas) também seguem os 7 passos, no tamanho delas. As dicas de dinheiro do Nico precisam de alguém perdendo ou salvando alguma coisa, não de uma aula em diálogo.
+- As outras do dia (soltas do Nico, terror das 12:00 e das 18:00 do Lendas) também seguem os 7 passos, no tamanho delas. As dicas de dinheiro do Nico precisam de alguém perdendo ou salvando alguma coisa, não de uma aula em diálogo.
 
 ## 0. LENDAS DO BRASIL: MODELO NOVO "NESSA CIDADE" (ordem do dono, 20/12/2026)
 **No Lendas, esta seção vale acima do resto do manual.** O dono aprovou a amostra `fabrica-serie/exemplos/lendas-nessa-cidade-sombras.json` (copie a estrutura, nunca a história) porque as views do Lendas estavam caindo. Nico e Juca não mudam.
@@ -40,8 +40,9 @@ O que passa de 1 milhão no mesmo estilo tem uma regra que atinge **uma pessoa**
 | Hora (Lendas) | O que é |
 |---|---|
 | 08:00 | história "Nessa cidade" **completa** (começo, meio e fim no mesmo vídeo) |
-| 12:00 e 18:00 | trilogia "Nunca..." (seção 0.1), que substitui o "Nessa cidade" em duas partes |
-| 14:00 do dia seguinte ao Final | a trilogia inteira, deitada |
+| 12:00 | terror em primeira pessoa **completo**, sem voto (seção 0.1), a partir de 03/01/2027 |
+| 18:00 | terror em primeira pessoa em 3 partes, uma por dia, **com voto A ou B** (seção 0.1), a partir de 03/01/2027 |
+| 14:00 do dia seguinte ao Final | a história votada inteira, deitada |
 | 20:00 | O Novo Léo até 15/01/2027, sem mudar nada. Depois dessa data, outra história completa |
 | 10:00 de domingo | longo da semana: junta de 4 a 7 histórias da seção 00 (só com 4 ou mais prontas) |
 
@@ -60,25 +61,59 @@ Como escrever cada vídeo do Lendas:
 - Pasta: `fila/lendas/<data>-pensao-cidade-<HH>h-<assunto>/` com `roteiro.json` e `agendar.json`. A regra estranha é nova todo dia: leia os títulos do canal que começam com "Nessa cidade" e não repita regra, cor, segredo nem piada. As sombras que saem à meia-noite já foram usadas.
 - Antes de enviar, se o ambiente deixar, rode `node fabrica-serie/produzir.mjs motions/<pasta> --so-fotos` e olhe todas as fotos.
 
-### 0.1 Modelo "Nunca...": história de medo em 3 partes (ordem do dono, 27/12/2026; substitui o modelo dos vultos do folclore)
-O dono: "você está sempre criando os mesmos personagens, o lobisomem, o saci, eu não quero isso". **Saci, Iara, Lobisomem, Cuca, Matinta, Boitatá, Pisadeira, Homem do Saco e Bicho-Papão não entram mais em nenhuma história nova.** Se uma história ainda não produzida da fila usar um deles, troque.
+### 0.1 Terror em primeira pessoa, com voto A ou B (aprovado pelo dono em 28/12/2026; vale a partir de 03/01/2027)
+Substitui a trilogia "Nunca...". O que já está na fila até 02/01/2027 sai como está; não escreva outra "Nunca...". Os perfis de referência passam de 1 milhão de curtidas assim: **quem assiste é o personagem**, uma regra é quebrada, algo piora a cada 10 segundos e o vídeo para no pior instante, com uma escolha.
+**O folclore continua fora:** Saci, Iara, Lobisomem, Cuca, Matinta, Boitatá, Pisadeira, Homem do Saco e Bicho-Papão não entram em nenhuma história nova.
 
-O canal de referência do dono passou de 1 milhão assim: um conselho proibido do dia a dia ("nunca faça tal coisa à noite"), gente comum, uma casa só, história em 3 partes que acabam no pior momento, e muita tomada de objeto (a maçaneta, a fresta da porta, o relógio) no lugar de personagem parado falando.
+**Leia inteiro antes de escrever:** `fabrica-serie/exemplos/lendas-primeira-pessoa-portaria-parte1.json`. Copie a construção, nunca a história, o segredo nem as frases.
 
-- **Quando:** uma trilogia a cada 2 dias. Dia 1: 12:00 Parte 1 e 18:00 Parte 2. Dia 2: 12:00 Final (às 18:00 do dia 2 não sai nada: melhor um vídeo bom do que dois apressados). Dia 3, 14:00: a trilogia inteira, deitada, num vídeo só. A primeira é a do guarda-roupa (30 e 31/12/2026); a seguinte começa em 03/01/2027.
-- **Leia as três partes inteiras antes de escrever:** `fabrica-serie/exemplos/lendas-nunca-guarda-roupa-parte1.json`, `-parte2` e `-parte3`. Copie a construção, nunca a história, o segredo nem as frases. Escreva as 3 partes de uma vez, no dia anterior, para o final fechar com o começo.
-- **Título das 3 partes:** o mesmo, "Nunca <coisa que todo mundo faz> <detalhe> 😨 (Parte 1)", "(Parte 2)", "(Final)". Tem que ser algo que a pessoa vai fazer hoje: atender, abrir, olhar, dormir, responder, varrer. Cada ideia uma vez só. O guarda-roupa já foi.
-- **A história:** uma família comum, uma regra que a pessoa mais velha se recusa a explicar, alguém quebra a regra sem querer. O medo vem de um segredo de verdade dessa família (alguém esquecido, uma promessa não cumprida), e o final tem que emocionar. Plante na Parte 1 a pista que resolve a Final (lá, a contagem que para no dezenove). Vale a seção 00: alguém age, perde e vira o jogo.
-- **Partes 1 e 2** param no meio da ação, com a pessoa em perigo. A Parte 2 começa já no perigo, sem resumo comprido. A Final resolve tudo e deixa um arrepio na última cena.
-- **Tamanho:** 42 a 50 cenas e 1.550 a 1.900 letras por parte (2min05 a 2min40). Frases de até 14 palavras. Quem conta é o `narrador`, calmo, em terceira pessoa; os personagens só falam o que importa.
-- **Metade das cenas sem personagem, em `detalhe:`.** Nunca 3 cenas seguidas com a pessoa parada de frente. Alterne: detalhe, rosto (`"camera": "rosto"`), corpo inteiro (`"lugar": [x, 0.55]`), detalhe.
-- **No JSON:** `"modelo": "suspense"`, `"avulso": true`, `"instagram": true`, `"gancho": "na_minha_cidade"`, `"parte": "PARTE 1"` (ou "PARTE 2", "FINAL"; vira o selo vermelho), sem `placar`. Pasta: `<data>-pensao-cidade-<HH>h-<assunto>-parte1` (2, 3). `"hora": "02h10"` na cena liga o relógio do canto, que fica até a próxima `hora`.
-- **Fundos de detalhe:** `detalhe:macaneta`, `fresta`, `olho` (olho mágico), `janela`, `espelho`, `corredor`, `celular:TEXTO`, `relogio:02h10`, `cama`, `tranca`, `escada`, `portao`, `luz`, `olhos` (ou `olhos:FECHADOS`), `pegadas`, `armario` (ou `:FECHADO`, `:MAO`, `:OLHOS`, `:ABERTO`), `dentro` (dentro do guarda-roupa), `quarto` (ou `:VAZIO`, `:FECHADO`). O som de cada um entra sozinho. Aceitam personagem e objeto na frente. Os outros fundos: `sala`, `sala_noite`, `cozinha`, `vila`, `vila_noite`, `porta`, `porta_aberta`.
-- **Gente:** `neide` (avó de óculos), `tonho` (avô de boina), `sonia` (senhora de brincos), `marina` (mãe), `joca` (homem de barba e boné), `bruna` (ruiva), `davi` (black power e óculos), `rafa` (menino de moletom), `caio` (loiro), `nina` (menina de chiquinhas). **Mude a família a cada trilogia:** nunca repita quem conduziu a anterior, nem mais de um rosto dela. A voz assustadora é `chefe`. A figura escura é o objeto `vulto` (`"olhos": true`).
-- **Som:** nada de música, nunca, em nenhum canal (ordem do dono). Silêncio também assusta: `"pausa": 0.6` antes do pior. Efeitos discretos: `coracao`, `ranger`, `pingo`, `sopro`, `passo`, `toc`.
-- **O deitado completo:** `fila/lendas/<dia 3>-pensao-cidade-14h-<assunto>-completo/` com `agendar.json` `{ "longo": "<dia 3>T14:00:00-03:00" }`; copie o `roteiro.json` de `fila/lendas/2027-01-01-pensao-cidade-14h-guarda-roupa-completo/` e troque `maratona` (as 3 pastas), `capa` e `textos`.
+**Quando**
+- **18:00, todo dia: a história votada, uma parte por dia.** Dia 1 Parte 1, dia 2 Parte 2, dia 3 Final; no dia 4 às 14:00 ela inteira, deitada, e às 18:00 começa outra. A Parte 1 é escrita na véspera. **A Parte 2 e a Final são escritas no próprio dia, depois da contagem dos votos** (`lendas` em `radar/votos.json`; confira que `episodio` é o da parte de ontem).
+- **12:00, todo dia: uma história completa**, no mesmo estilo, sem voto, escrita na véspera.
+
+**A construção, em segunda pessoa e no presente ("você atende", "você olha")**
+1. **Primeira fala de até 5 palavras, já no perigo**, de preferência uma voz: "Não deixa ele descer!". A segunda diz o lugar, a hora e o que está errado.
+2. **Quem é você ali** e **um detalhe físico que a pessoa vê e guarda** (a manga rasgada). Ele é a pista que resolve a história.
+3. **Três regras simples**, escritas na tela. Cada uma tem que importar depois; a primeira já foi quebrada.
+4. **Uma contagem que anda sozinha** (o elevador descendo, a hora) e uma prova nova, pior que a anterior, a cada 10 segundos.
+5. **Duas vozes ou dois sinais que se contradizem.** Alguém mente, e dá para descobrir quem pela pista.
+6. **A escolha tem preço dos dois lados:** cada letra quebra uma regra ou perde alguma coisa. Se uma opção é claramente melhor, troque.
+- **Parte 2:** abre no segundo em que a 1 parou. Uma frase relembra a regra. Se `vencedor` existe, "Vocês escolheram ..."; se for `null`, siga a opção mais assustadora e **não diga que o público votou**. A escolha tem consequência de verdade. Termina com outro voto, pior.
+- **Final:** `"avulso": true`, sem `votacao`. A pista do começo resolve, você usa a própria regra para vencer, e a última cena deixa um arrepio. Vale a seção 00: você age, perde e vira o jogo.
+- **Completa (12:00):** os mesmos passos num vídeo só, com vitória e arrepio no fim, e uma pergunta que a pessoa responde com a vida dela.
+- Medo sem sangue, sem morte mostrada e sem criança em perigo. Lugar novo a cada história: casa sozinho, ônibus vazio, hotel, elevador, escola à noite, estrada, plantão, mercado fechando. Não repita lugar, regra, contagem nem segredo das últimas 10.
+
+**Tamanho:** partes e Final com 30 a 36 cenas e 1.250 a 1.500 letras (1min40 a 2min); a completa das 12:00 com 28 a 34 cenas e 1.150 a 1.450 letras. Frases de até 14 palavras.
+
+**No JSON**
+- `"serie": "pensao"`, `"modelo": "suspense"`, `"pov": true`, `"instagram": true`, `"gancho": "na_minha_cidade"`, sem `placar`. As partes votadas têm `"parte": "PARTE 1"` (ou "PARTE 2"), `votacao` e `"episodio"`: o maior `episodio` das pastas `pensao` do Lendas + 1. A Final (`"parte": "FINAL"`) e a completa têm `"avulso": true`, sem `votacao` e sem `episodio`.
+- Pastas: `<data>-pensao-cidade-18h-<assunto>-parte1` (2, 3) e `<data>-pensao-cidade-12h-<assunto>`. As três partes precisam terminar em `-parte1`, `-parte2`, `-parte3`.
+- `"mundo"`, no topo, troca os textos dos desenhos: `numero` (número que aparece no interfone e na porta), `uniforme` (palavra nas costas), `lugar` (nome da sua câmera, e o que o interfone mostra em `ORIGEM`), `corredor`, `regras` (até 3, cada uma com 2 linhas de até 22 letras) e `verso` (até 3 linhas de até 13 letras). **Se a história usa bilhete, preencha `regras` e `verso`.**
+- `votacao`: `{"quem": "voce", "A": {"fala": "você ...", "carta": ["linha 1", "linha 2"], "cena": ["tranca", 716, null]}, "B": {...}}`. `cena` é o desenho da carta: nome do detalhe, a altura que fica no meio (de 500 a 900) e a variação.
+- **Uma voz pelo telefone:** `"quem": "teo", "radio": true`. A voz de quem assiste é sempre `teo`; o narrador é `narrador`. Outras pessoas ao telefone: qualquer voz da lista, com `"radio": true`.
+- `"hora": "03:00"` liga o relógio digital do canto. `"andar": "13-11"` na cena faz o andar descer de 13 a 11 durante ela (`"0-0"` é o térreo). `"falha": true` faz a luz piscar. `"pausa": 0.6` faz silêncio antes do pior.
+- `camera`: `{"de": [540, 960, 1], "para": [600, 800, 1.3]}` aproxima devagar. Todas as cenas são `detalhe:`, sem `personagens`.
+
+**Desenhos em primeira pessoa**
+- `detalhe:interfone:TOCA`, `:ATENDE`, `:MUDO`, `:ORIGEM` (a ligação passa a vir do seu `lugar`); `detalhe:fone` e `fone:ALTO` (telefone na mão, alguém falando).
+- `detalhe:mesa` (suas mãos na mesa), `detalhe:manga` (sua manga rasgada).
+- `detalhe:bilhete:0` (as regras aparecem), `bilhete:1`, `:2`, `:3` (acende uma), `bilhete:VERSO` (vira o papel), `:FRASE` (mostra o verso), `:LETRA` (sua mão com a caneta).
+- `detalhe:cameras` (as quatro telas) e `detalhe:camera:GARAGEM`, `:ESCADA`, `:CORREDOR` (porta aberta), `:PORTARIA` (cadeira vazia), `:ELEVADOR` (homem de costas), `:RASGO`, `:OLHA` (ele olha para você).
+- `detalhe:visor` (o número do andar; precisa de `andar`), `detalhe:porta:ABRE`, `:ABERTA`, `:ESCONDE` (o homem esconde um braço).
+- Todos os outros detalhes também servem e já são vistos pelos seus olhos: `macaneta`, `fresta`, `olho`, `janela`, `espelho`, `corredor`, `celular:TEXTO`, `relogio:02h10`, `cama`, `tranca`, `escada`, `portao`, `luz`, `pegadas`, `armario` (ou `:FECHADO`, `:MAO`, `:OLHOS`, `:ABERTO`), `dentro`, `quarto` (ou `:VAZIO`, `:FECHADO`). **O desenho mostra o que a fala diz:** história de casa usa estes; interfone, câmeras e elevador só em prédio. Nunca o mesmo desenho em 3 cenas seguidas.
+- **Som:** nada de música, nunca, em nenhum canal (ordem do dono). Efeitos discretos em `"som"`: `interfone`, `chiado`, `elevador`, `ding`, `coracao`, `ranger`, `pingo`, `sopro`, `passo`, `toc`, `papel`.
+
+**O deitado completo:** `fila/lendas/<dia 4>-pensao-cidade-14h-<assunto>-completo/` com `agendar.json` `{ "longo": "<dia 4>T14:00:00-03:00" }`; copie o `roteiro.json` de `fila/lendas/2027-01-01-pensao-cidade-14h-guarda-roupa-completo/` e troque `maratona` (as 3 pastas), `capa` e `textos`.
+
+**A portaria (03 a 05/01/2027): o segredo, para a Parte 2 e a Final não contradizerem a 1**
+- A câmera da portaria está 3 minutos adiantada: a cadeira vazia mostra que você vai levantar. A do elevador também: o homem com o rasgo **é você**, daqui a 3 minutos.
+- O homem que apareceu na porta **não tem o rasgo**, por isso esconde o braço esquerdo. A voz do interfone é a mesma coisa, falando da sua mesa: ela quer a sua cadeira. Enquanto você está sentado, ela não entra.
+- O bilhete é seu: você já viveu esta noite e deixou o aviso.
+- **Parte 2, se ganhou A (levantar):** você tranca a porta, ouve a cadeira ranger atrás de você, e alguém já está sentado nela. O único caminho é o elevador, com o 13 aceso. **Se ganhou B (ficar):** ele sai, chega até a mesa e pede para trocar de lugar; você exige ver o braço, a manga está inteira, ele sorri, e o interfone chama você para o 131. Nos dois casos a votação seguinte é sobre o 131: subir e desligar a ligação, ou esperar amanhecer.
+- **Final:** você entende o rasgo e as câmeras, usa a regra 3 contra a coisa (faz ela olhar para dentro do elevador) e senta de novo às 03:10. Escreve o bilhete para o próximo. Amanhece. Arrepio: na câmera, a sua cadeira continua vazia.
 
 ### 0.2 Variedade (ordem do dono, 27/12/2026)
+- **Gente:** `neide` (avó de óculos), `tonho` (avô de boina), `sonia` (senhora de brincos), `marina` (mãe), `joca` (homem de barba e boné), `bruna` (ruiva), `davi` (black power e óculos), `rafa` (menino de moletom), `caio` (loiro), `nina` (menina de chiquinhas). A voz assustadora é `chefe`. A figura escura é o objeto `vulto` (`"olhos": true`).
 - Em todas as histórias novas do Lendas (08:00 também), use a gente da lista acima, `lia`, `freguesa`, `cliente` (homem), `gerente`, `bia`, `menino` e `menina`. **Só existem os nomes escritos neste manual:** qualquer outro (`freguês`, `moça`, `vizinho`) trava o vídeo. A Dona Lurdes pode aparecer de vez em quando; o resto do folclore, não.
 - Antes de escrever, liste quem foi o principal nos últimos 6 vídeos do canal e escolha outro. O mesmo vale para lugar, tipo de segredo e tipo de final. No Nico, o Téo e a Cida continuam, mas o problema tem que ser de outra pessoa (vizinho, freguês, amigo) em pelo menos metade das histórias.
 - **Objetos no chão:** em `"lugar": [x, tamanho, altura]`, a `altura` é a distância **acima do chão** (0 encosta no chão), nunca a posição na tela. Objeto grande demais sai do quadro: com tamanho perto de 1, use x de 250 a 850.
