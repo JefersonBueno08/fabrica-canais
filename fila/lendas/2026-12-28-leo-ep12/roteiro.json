@@ -1,0 +1,477 @@
+{
+ "serie": "leo",
+ "modelo": "cidade",
+ "episodio": 12,
+ "instagram": true,
+ "gancho": "grito",
+ "titulo": "O Novo Léo: dia 12",
+ "musica": "alegre",
+ "placar": [
+  [
+   "DIA",
+   "12/30"
+  ],
+  [
+   "COFRE",
+   "R$ 70",
+   "verde"
+  ],
+  [
+   "BAILE EM",
+   "19 dias"
+  ]
+ ],
+ "cofre": {
+  "total_contado": 910,
+  "entrou": 34,
+  "gastou": 35,
+  "sobrou": 35
+ },
+ "leo": {
+  "sujo": false,
+  "cabelo": "cortado",
+  "roupa": "camiseta",
+  "mosca": false
+ },
+ "votacao": {
+  "quem": "leo",
+  "A": {
+   "fala": "paga dez reais pro violeiro da praça tocar pra ele ensaiar.",
+   "carta": [
+    "Ensaio com",
+    "violeiro"
+   ],
+   "icone": "musica"
+  },
+  "B": {
+   "fala": "pede pra Dona Lurdes ensinar a dançar, de graça.",
+   "carta": [
+    "Aula com",
+    "Dona Lurdes"
+   ],
+   "icone": "coracao"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "Vocês juntaram R$ 34 e o Léo comprou um sapato que faz tac tac 👞",
+  "descricao": "O Léo gastou R$ 35 num sapato de dança dois números maior, e a Clara bateu palmas no ritmo dele. Ensaio com violeiro ou aula com a Dona Lurdes? Comenta A ou B.\nO dinheiro do Léo é de mentirinha e só existe no desenho.\n#desenhoanimado #novelaanimada #historiasanimadas",
+  "tags": [
+   "desenho animado",
+   "novela animada",
+   "história animada",
+   "o novo léo",
+   "vocês decidem",
+   "comédia",
+   "dança"
+  ],
+  "tiktok": "O sapato do Léo faz tac tac tac 👞 Comenta A ou B! #desenhoanimado #novelaanimada"
+ },
+ "cenas": [
+  {
+   "fala": "Léo, quem calçou um piano nos seus pés?!",
+   "quem": "freguesa",
+   "destaque": [
+    "piano",
+    "pés"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "lugar": "alto_direita",
+     "texto": "TAC!",
+     "quando": "piano"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "pés",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "leo",
+       "pose": "nervoso"
+      }
+     ]
+    }
+   ],
+   "tranco": {
+    "quando": "piano"
+   }
+  },
+  {
+   "fala": "Vocês juntaram trinta e quatro reais!",
+   "destaque": [
+    "juntaram",
+    "trinta"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 34",
+    "cor": "verde",
+    "quando": "trinta"
+   },
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 70",
+     "cor": "verde",
+     "quando": "reais"
+    }
+   }
+  },
+  {
+   "fala": "Sapato de dança, trinta e cinco reais!",
+   "quem": "freguês",
+   "destaque": [
+    "Sapato",
+    "sapateado"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "freguês",
+     "pose": "confiante",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Fechado! É pra dançar com a Clara!",
+   "quem": "leo",
+   "destaque": [
+    "Fechado",
+    "valsa"
+   ],
+   "fundo": "feira",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "No cofre",
+      "70"
+     ],
+     [
+      "Sapato",
+      "- 35"
+     ]
+    ],
+    "total": "SOBRAM R$ 35"
+   },
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 35",
+     "cor": "amarelo",
+     "quando": "Fechado"
+    }
+   }
+  },
+  {
+   "fala": "O sapato era dois números maior. Tac, tac, tac!",
+   "destaque": [
+    "dois",
+    "tac"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "normal",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "lugar": "alto_esquerda",
+     "texto": "TAC!",
+     "quando": "tac"
+    }
+   ],
+   "camera": "afasta"
+  },
+  {
+   "fala": "Cada passo soava como uma cavalaria inteira.",
+   "destaque": [
+    "cavalaria"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": [
+      300,
+      0.5
+     ]
+    }
+   ],
+   "tranco": {
+    "quando": "cavalaria"
+   }
+  },
+  {
+   "fala": "Fio, Gel e Pente dormem na ponta do sapato! Shhh!",
+   "quem": "leo",
+   "destaque": [
+    "Fio",
+    "ponta"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": "alto_esquerda",
+     "quando": "Fio"
+    },
+    {
+     "tipo": "pintinho",
+     "lugar": "alto_direita",
+     "quando": "Gel"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Na praça tocava música, e o pé bateu sozinho.",
+   "destaque": [
+    "música",
+    "sozinho"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "nervoso"
+    }
+   ],
+   "tranco": {
+    "quando": "sozinho"
+   }
+  },
+  {
+   "fala": "Tacatacatac! Eu sapateei sem querer!",
+   "quem": "leo",
+   "destaque": [
+    "tacatacatac",
+    "sapateou"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "lugar": "alto_direita",
+     "texto": "TACATAC!",
+     "quando": "tacatacatac"
+    }
+   ]
+  },
+  {
+   "fala": "Que ritmo bonito! Parece um coração.",
+   "quem": "clara",
+   "destaque": [
+    "ritmo",
+    "coração"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Meu coração? Não, é o sapato!",
+   "quem": "leo",
+   "destaque": [
+    "sapato",
+    "sozinho"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Então dança comigo. Eu marco o ritmo com palmas.",
+   "quem": "clara",
+   "destaque": [
+    "comigo",
+    "palmas"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "Ela bateu palmas, e a praça toda acompanhou.",
+   "destaque": [
+    "palma",
+    "praça"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "comemora",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto",
+     "quando": "praça"
+    }
+   ]
+  },
+  {
+   "fala": "Quando ele girou, a flor murcha espiou no bolso dela.",
+   "destaque": [
+    "girou",
+    "murcha"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "flor",
+     "murcha": true,
+     "lugar": "alto_direita",
+     "quando": "murcha"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Cada seguidor novo vale dois reais no meu cofre!",
+   "quem": "leo",
+   "destaque": [
+    "seguidor",
+    "dois"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "Sobraram trinta e cinco. Violeiro ou Dona Lurdes?",
+   "destaque": [
+    "trinta",
+    "Lurdes"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa"
+    }
+   ]
+  },
+  {
+   "fala": "Quem calçou um piano? Foi o Léo, e a Clara gostou!",
+   "destaque": [
+    "piano",
+    "gostou"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "lugar": "alto",
+     "texto": "TAC!",
+     "quando": "piano"
+    }
+   ]
+  }
+ ]
+}
