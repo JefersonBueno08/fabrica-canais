@@ -15,6 +15,8 @@ const lerJ = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, "utf8
 // ordem do dono (28/12/2026): tudo dos 3 canais vai pro Instagram. São uns 9 por dia numa conta só e o Buffer grátis guarda 10: só entra o que sai nas próximas 20 h.
 // O que já passou de 6 h não volta, pra não despejar vários de uma vez
 const horaDoInstagram = (quando) => { const h = (quando - Date.now()) / 36e5; return h < 20 && h > -6; };
+// o Buffer grátis limita os pedidos por dia: só pergunta do post que já devia ter saído
+const jaSaiu = (v) => v?.status === "AGENDADO" && Date.now() > new Date(v.quando).getTime() + 3 * 60e3;
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));
 async function api(url, o) { const r = await fetch(url, o), j = await r.json().catch(() => ({})); if (!r.ok || j.error) throw new Error(`HTTP ${r.status} ${String(j.error?.message || j.debug_info?.message || "").slice(0, 200)}`); return j; }
 
@@ -53,7 +55,7 @@ for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico
     if (lerJ(path.join(d, "agendar.json"))?.revisao) continue;   // esperando a aprovação do dono
     const quando = new Date(yt.agendado || yt.quando), idade = Date.now() - quando;
     const regF = path.join(d, "redes.json"), reg = lerJ(regF, {}), marcar = (rede, v) => { reg[rede] = v; fs.writeFileSync(regF, JSON.stringify(reg, null, 1)); };
-    if (!TESTE && BUFFER_API_KEY) for (const [rede, v] of Object.entries(reg)) if (v.status === "AGENDADO") try {
+    if (!TESTE && BUFFER_API_KEY) for (const [rede, v] of Object.entries(reg)) if (jaSaiu(v)) try {
       const p = await situacaoBuffer(BUFFER_API_KEY, v.post_id);
       if (p.status === "sent") marcar(rede, { ...v, status: "PUBLICADO", link: p.externalLink, quando: p.sentAt || v.quando });
       else if (p.status === "error") { falhas++; marcar(rede, { status: "ERRO", tentativas: (v.tentativas || 0) + 1, erro: String(p.error?.message || "o Buffer não publicou").slice(0, 300), quando: new Date().toISOString() }); }
@@ -100,7 +102,7 @@ for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico
     for (const [k, v] of Object.entries(pub)) for (const [onde, chave, conta] of saidas) {
       const n = k.match(/^youtube_corte(\d+)$/)?.[1], rede = `${onde}_corte${n}`;
       if (!n || !v?.id || !rot) continue;
-      if (!TESTE && reg[rede]?.status === "AGENDADO") try {
+      if (!TESTE && jaSaiu(reg[rede])) try {
         const p = await situacaoBuffer(chave, reg[rede].post_id);
         if (p.status === "sent") marcar(rede, { ...reg[rede], status: "PUBLICADO", link: p.externalLink, quando: p.sentAt || reg[rede].quando });
         else if (p.status === "error") { falhas++; marcar(rede, { status: "ERRO", tentativas: (reg[rede].tentativas || 0) + 1, erro: String(p.error?.message || "o Buffer não publicou").slice(0, 300), quando: new Date().toISOString() }); }

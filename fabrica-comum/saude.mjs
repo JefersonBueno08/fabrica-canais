@@ -31,10 +31,16 @@ else try {
   const j = await (await T(`https://graph.facebook.com/v27.0/debug_token?input_token=${envIG.IG_TOKEN}`, { headers: { authorization: `Bearer ${envIG.IG_TOKEN}` } })).json(), v = j.data || {}, dias = v.expires_at ? Math.floor((v.expires_at * 1000 - Date.now()) / 864e5) : 9999;
   add("Autorização do Instagram", !!v.is_valid && dias >= 14, !v.is_valid ? "VENCEU ou foi revogada: peça pro Claude renovar" : dias > 999 ? "funcionando" : `funcionando, vence em ${dias} dias${dias < 14 ? ": peça pro Claude renovar agora" : ""}`, !v.is_valid);
 } catch (e) { add("Autorização do Instagram", false, "não deu pra conferir: " + String(e.name)); }
-let buf = null;
-if (envIG.BUFFER_API_KEY) try { buf = await contasBuffer(envIG.BUFFER_API_KEY); } catch (e) { add("Buffer (publica no TikTok e no Instagram)", false, "não deu pra conferir: " + String(e.message).slice(0, 120)); }
+// o Buffer grátis limita os pedidos por dia e isto roda a cada meia hora: com tudo certo, confere de 6 em 6 horas
+let buffer = lerJ(path.join(RAIZ, "radar/saude.json"), {}).buffer;
+if (envIG.BUFFER_API_KEY && !(buffer && Date.now() - new Date(buffer.quando) < (buffer.erro || !buffer.lendas || !buffer.nico ? 1 : 6) * 36e5)) {
+  buffer = { quando: new Date().toISOString() };
+  try { const contas = await contasBuffer(envIG.BUFFER_API_KEY); for (const c of ["lendas", "nico"]) buffer[c] = contaOk(acharConta(contas, c, "tiktok")); } catch (e) { buffer.erro = String(e.message).slice(0, 160); }
+}
+if (buffer?.erro) add("Buffer (publica no TikTok e no Instagram)", false, "não deu pra conferir: " + buffer.erro);
 for (const c of ["lendas", "nico"]) {
-  if (buf) { const ok = contaOk(acharConta(buf, c, "tiktok")); add(`TikTok pelo Buffer (${rotulo[c]})`, ok, ok ? "conta ligada, publica sozinho" : "falta ligar a conta no Buffer"); }
+  if (buffer?.erro) continue;
+  if (envIG.BUFFER_API_KEY) { const ok = buffer[c]; add(`TikTok pelo Buffer (${rotulo[c]})`, ok, ok ? "conta ligada, publica sozinho" : "falta ligar a conta no Buffer"); }
   else { const ok = !!lerEnv(path.join(RAIZ, FAB[c], ".env.local")).TT_REFRESH_TOKEN; add(`Autorização do TikTok (${rotulo[c]})`, ok, ok ? "conta ligada, chega como rascunho" : "falta autorizar a conta"); }
 }
 if (fs.existsSync(path.join(RAIZ, "PAUSADO.md"))) add("Séries novas", false, "pausadas por ordem do dono até a estrutura ficar pronta");
@@ -79,7 +85,7 @@ const horas = rad.atualizado ? Math.round((agora - +new Date(rad.atualizado)) / 
 add("Radar do E Se? (referência)", horas <= 12, horas <= 12 ? `atualizado há ${horas} h` : `desatualizado há ${horas} h`);
 
 const grave = itens.some((i) => !i.ok && i.grave);
-const saude = { gerado: new Date().toISOString(), status: grave ? "erro" : itens.some((i) => !i.ok) ? "atencao" : "ok", itens };
+const saude = { gerado: new Date().toISOString(), status: grave ? "erro" : itens.some((i) => !i.ok) ? "atencao" : "ok", buffer, itens };
 fs.mkdirSync(path.join(RAIZ, "radar"), { recursive: true });
 fs.writeFileSync(path.join(RAIZ, "radar/saude.json"), JSON.stringify(saude, null, 1));
 console.log(saude.status, itens.filter((i) => !i.ok).map((i) => i.nome + ": " + i.detalhe).join(" | ") || "tudo certo");
