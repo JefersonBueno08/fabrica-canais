@@ -5,353 +5,44 @@
  "avulso": true,
  "instagram": true,
  "gancho": "na_minha_cidade",
- "formatos": [
-  "9x16",
-  "16x9"
- ],
+ "formatos": ["9x16", "16x9"],
  "titulo": "O GPS mandou: não olhe pra trás",
- "capa": {
-  "texto": "NÃO OLHE|PRA TRÁS",
-  "cena": 14
- },
- "textos": {
-  "shorts_titulo": "O GPS falou: NÃO olhe pra trás 😨",
-  "youtube_titulo": "O GPS mandou não olhar pra trás. Aí o cinto de trás acendeu",
-  "descricao": "Meia-noite, estrada vazia, e o GPS do carro do avô falou uma coisa que GPS nenhum fala.\nVocê percebeu a pista antes do final?\nHistória inventada.\n#historiadeterror #misterio #terroremprimeirapessoa #desenhoanimado",
-  "tags": [
-   "história de terror",
-   "terror em primeira pessoa",
-   "mistério",
-   "suspense",
-   "gps",
-   "estrada à noite",
-   "histórias de medo",
-   "desenho animado"
-  ],
-  "tiktok": "O GPS falou: NÃO olhe pra trás 😨 Que voz você daria tudo pra ouvir de novo? História inventada. #historiadeterror #misterio #pov"
- },
+ "capa": {"texto": "NÃO OLHE|PRA TRÁS", "cena": 17},
+ "textos": {"shorts_titulo": "O GPS falou: NÃO olhe pra trás 😨", "youtube_titulo": "O GPS mandou não olhar pra trás. Aí o cinto de trás acendeu", "descricao": "Meia-noite, estrada vazia, e o GPS do carro do avô falou uma coisa que GPS nenhum fala.\nVocê percebeu a pista antes do final?\nHistória inventada.\n#historiadeterror #misterio #terroremprimeirapessoa #desenhoanimado", "tags": ["história de terror", "terror em primeira pessoa", "mistério", "suspense", "gps", "estrada à noite", "histórias de medo", "desenho animado"], "tiktok": "O GPS falou: NÃO olhe pra trás 😨 Que voz você daria tudo pra ouvir de novo? História inventada. #historiadeterror #misterio #pov"},
  "cenas": [
-  {
-   "fala": "Não olhe pra trás, por favor.",
-   "fundo": "detalhe:estrada",
-   "destaque": [
-    "trás"
-   ],
-   "quem": "tonho",
-   "radio": true,
-   "hora": "00:12"
-  },
-  {
-   "fala": "Meia-noite. Você está sozinho na estrada. E quem disse isso foi o GPS.",
-   "fundo": "detalhe:gps:NÃO_OLHE",
-   "destaque": [
-    "sozinho",
-    "GPS"
-   ]
-  },
-  {
-   "fala": "GPS não fala isso.",
-   "fundo": "detalhe:gps:9 KM",
-   "destaque": [
-    "isso"
-   ],
-   "pausa": 0.4
-  },
-  {
-   "fala": "O carro era do seu avô. O aparelho também, e tem um defeito antigo.",
-   "fundo": "detalhe:estrada",
-   "destaque": [
-    "avô",
-    "defeito"
-   ]
-  },
-  {
-   "fala": "Toda frase dele termina com por favor. Guarda esse detalhe.",
-   "fundo": "detalhe:gps:9 KM",
-   "destaque": [
-    "por",
-    "favor",
-    "detalhe"
-   ]
-  },
-  {
-   "fala": "Aí, no painel, acende uma luz vermelha.",
-   "fundo": "detalhe:cinto:ACESO",
-   "destaque": [
-    "vermelha"
-   ],
-   "som": "ding"
-  },
-  {
-   "fala": "Cinto solto, no banco de trás.",
-   "fundo": "detalhe:cinto:ACESO",
-   "destaque": [
-    "solto",
-    "trás"
-   ],
-   "camera": {
-    "de": [
-     540,
-     960,
-     1
-    ],
-    "para": [
-     540,
-     800,
-     1.3
-    ]
-   }
-  },
-  {
-   "fala": "Essa luz só acende quando tem alguém sentado.",
-   "fundo": "detalhe:retrovisor:VAZIO",
-   "destaque": [
-    "alguém",
-    "sentado"
-   ],
-   "som": "coracao"
-  },
-  {
-   "fala": "Faltam nove quilômetros. Não pare, por favor.",
-   "fundo": "detalhe:gps:9 KM",
-   "destaque": [
-    "nove"
-   ],
-   "quem": "tonho",
-   "radio": true
-  },
-  {
-   "fala": "Quem está aí?",
-   "fundo": "detalhe:estrada",
-   "destaque": [
-    "Quem"
-   ],
-   "quem": "teo",
-   "pausa": 0.3
-  },
-  {
-   "fala": "Ninguém responde. Só o vidro de trás começa a embaçar.",
-   "fundo": "detalhe:retrovisor:EMBACA",
-   "destaque": [
-    "Ninguém",
-    "embaçar"
-   ],
-   "som": "sopro"
-  },
-  {
-   "fala": "Por dentro.",
-   "fundo": "detalhe:retrovisor:DEDO",
-   "destaque": [
-    "dentro"
-   ],
-   "pausa": 0.5,
-   "som": "ranger"
-  },
-  {
-   "fala": "Faltam seis quilômetros. Não fale com ele, por favor.",
-   "fundo": "detalhe:gps:6 KM",
-   "destaque": [
-    "seis",
-    "ele"
-   ],
-   "quem": "tonho",
-   "radio": true,
-   "hora": "00:16"
-  },
-  {
-   "fala": "Com ele. Então tem mesmo alguém ali.",
-   "fundo": "detalhe:retrovisor:OLHOS",
-   "destaque": [
-    "alguém"
-   ],
-   "som": "coracao"
-  },
-  {
-   "fala": "Você acelera. As mãos escorregam no volante.",
-   "fundo": "detalhe:estrada:RAPIDO",
-   "destaque": [
-    "acelera"
-   ]
-  },
-  {
-   "fala": "Faltam três quilômetros. Pare o carro agora.",
-   "fundo": "detalhe:gps:PARE",
-   "destaque": [
-    "Pare",
-    "agora"
-   ],
-   "quem": "tonho",
-   "radio": true,
-   "hora": "00:19"
-  },
-  {
-   "fala": "Tem um posto à direita. Seu pé já vai pro freio.",
-   "fundo": "detalhe:estrada:POSTO",
-   "destaque": [
-    "posto",
-    "freio"
-   ]
-  },
-  {
-   "fala": "E você percebe. Dessa vez, ele não pediu por favor.",
-   "fundo": "detalhe:gps:PARE",
-   "destaque": [
-    "não",
-    "favor"
-   ],
-   "pausa": 0.5,
-   "camera": {
-    "de": [
-     540,
-     960,
-     1
-    ],
-    "para": [
-     540,
-     780,
-     1.25
-    ]
-   }
-  },
-  {
-   "fala": "Quem falou agora não foi o GPS.",
-   "fundo": "detalhe:retrovisor:OLHOS",
-   "destaque": [
-    "não"
-   ],
-   "som": "coracao",
-   "camera": {
-    "de": [
-     540,
-     960,
-     1
-    ],
-    "para": [
-     640,
-     740,
-     1.4
-    ]
-   }
-  },
-  {
-   "fala": "Uma mão gelada segura o seu banco.",
-   "fundo": "detalhe:retrovisor:MAO",
-   "destaque": [
-    "mão",
-    "gelada"
-   ],
-   "som": "ranger"
-  },
-  {
-   "fala": "Falta um quilômetro. Seu cinto está preso. O dele, não, por favor.",
-   "fundo": "detalhe:gps:1 KM",
-   "destaque": [
-    "preso",
-    "dele"
-   ],
-   "quem": "tonho",
-   "radio": true,
-   "hora": "00:21"
-  },
-  {
-   "fala": "A luz vermelha. O cinto solto. Era isso.",
-   "fundo": "detalhe:cinto:ACESO",
-   "destaque": [
-    "solto",
-    "isso"
-   ]
-  },
-  {
-   "fala": "Você pisa no freio com toda a força!",
-   "fundo": "detalhe:estrada:FREIO",
-   "destaque": [
-    "freio",
-    "força"
-   ],
-   "som": "impacto",
-   "tranco": true
-  },
-  {
-   "fala": "A sombra voa por cima de você, atravessa o vidro e some na estrada.",
-   "fundo": "detalhe:estrada:VOA",
-   "destaque": [
-    "sombra",
-    "some"
-   ],
-   "som": "sopro"
-  },
-  {
-   "fala": "A luz do cinto apaga.",
-   "fundo": "detalhe:cinto:APAGA",
-   "destaque": [
-    "apaga"
-   ],
-   "pausa": 0.4
-  },
-  {
-   "fala": "Você chegou em casa. Agora descansa, por favor.",
-   "fundo": "detalhe:gps:CASA",
-   "destaque": [
-    "casa",
-    "descansa"
-   ],
-   "quem": "tonho",
-   "radio": true,
-   "hora": "00:24"
-  },
-  {
-   "fala": "E aí você lembra. Era o seu avô que falava assim, com todo mundo.",
-   "fundo": "detalhe:estrada",
-   "destaque": [
-    "avô",
-    "assim"
-   ]
-  },
-  {
-   "fala": "Nunca foi defeito.",
-   "fundo": "detalhe:gps:CASA",
-   "destaque": [
-    "defeito"
-   ],
-   "pausa": 0.7
-  },
-  {
-   "fala": "De manhã, você vai guardar o GPS e vê o cabo solto.",
-   "fundo": "detalhe:cabo",
-   "destaque": [
-    "cabo",
-    "solto"
-   ],
-   "hora": "07:30"
-  },
-  {
-   "fala": "Ele está desligado há três anos.",
-   "fundo": "detalhe:cabo",
-   "destaque": [
-    "desligado",
-    "três"
-   ],
-   "pausa": 0.4,
-   "camera": {
-    "de": [
-     540,
-     960,
-     1
-    ],
-    "para": [
-     620,
-     1150,
-     1.35
-    ]
-   }
-  },
-  {
-   "fala": "Que voz você daria tudo pra ouvir de novo?",
-   "fundo": "detalhe:cabo:LIGA",
-   "destaque": [
-    "voz",
-    "novo"
-   ]
-  }
+  {"fala": "Meia-noite. Não olhe pra trás.", "destaque": ["Não", "olhe"], "fundo": "detalhe:estrada", "hora": "00:12", "som": "coracao"},
+  {"fala": "Senão, ele senta do seu lado.", "destaque": ["lado"], "fundo": "detalhe:retrovisor:OLHOS"},
+  {"fala": "Nesta cidade, depois da meia-noite, ninguém dirige sozinho.", "destaque": ["sozinho"], "fundo": "detalhe:estrada:RAPIDO"},
+  {"fala": "Não olhe pra trás, por favor.", "fundo": "detalhe:estrada", "destaque": ["trás"], "quem": "tonho", "radio": true, "hora": "00:12"},
+  {"fala": "E quem disse isso foi o GPS.", "fundo": "detalhe:gps:NÃO_OLHE", "destaque": ["GPS"]},
+  {"fala": "GPS não fala isso.", "fundo": "detalhe:gps:9 KM", "destaque": ["isso"], "pausa": 0.4},
+  {"fala": "O carro era do seu avô. O aparelho também, e tem um defeito antigo.", "fundo": "detalhe:estrada", "destaque": ["avô", "defeito"]},
+  {"fala": "Toda frase dele termina com por favor. Guarda esse detalhe.", "fundo": "detalhe:gps:9 KM", "destaque": ["por", "favor", "detalhe"]},
+  {"fala": "Aí, no painel, acende uma luz vermelha.", "fundo": "detalhe:cinto:ACESO", "destaque": ["vermelha"], "som": "ding"},
+  {"fala": "Cinto solto, no banco de trás.", "fundo": "detalhe:cinto:ACESO", "destaque": ["solto", "trás"], "camera": {"de": [540, 960, 1], "para": [540, 800, 1.3]}},
+  {"fala": "Essa luz só acende quando tem alguém sentado.", "fundo": "detalhe:retrovisor:VAZIO", "destaque": ["alguém", "sentado"], "som": "coracao"},
+  {"fala": "Faltam nove quilômetros. Não pare, por favor.", "fundo": "detalhe:gps:9 KM", "destaque": ["nove"], "quem": "tonho", "radio": true},
+  {"fala": "Quem está aí?", "fundo": "detalhe:estrada", "destaque": ["Quem"], "quem": "teo", "pausa": 0.3},
+  {"fala": "Ninguém responde. Só o vidro de trás começa a embaçar.", "fundo": "detalhe:retrovisor:EMBACA", "destaque": ["Ninguém", "embaçar"], "som": "sopro"},
+  {"fala": "Por dentro.", "fundo": "detalhe:retrovisor:DEDO", "destaque": ["dentro"], "pausa": 0.5, "som": "ranger"},
+  {"fala": "Faltam seis quilômetros. Não fale com ele, por favor.", "fundo": "detalhe:gps:6 KM", "destaque": ["seis", "ele"], "quem": "tonho", "radio": true, "hora": "00:16"},
+  {"fala": "Com ele. Então tem mesmo alguém ali.", "fundo": "detalhe:retrovisor:OLHOS", "destaque": ["alguém"], "som": "coracao"},
+  {"fala": "Você acelera. As mãos escorregam no volante.", "fundo": "detalhe:estrada:RAPIDO", "destaque": ["acelera"]},
+  {"fala": "Faltam três quilômetros. Pare o carro agora.", "fundo": "detalhe:gps:PARE", "destaque": ["Pare", "agora"], "quem": "tonho", "radio": true, "hora": "00:19"},
+  {"fala": "Tem um posto à direita. Seu pé já vai pro freio.", "fundo": "detalhe:estrada:POSTO", "destaque": ["posto", "freio"]},
+  {"fala": "E você percebe. Dessa vez, ele não pediu por favor.", "fundo": "detalhe:gps:PARE", "destaque": ["não", "favor"], "pausa": 0.5, "camera": {"de": [540, 960, 1], "para": [540, 780, 1.25]}},
+  {"fala": "Quem falou agora não foi o GPS.", "fundo": "detalhe:retrovisor:OLHOS", "destaque": ["não"], "som": "coracao", "camera": {"de": [540, 960, 1], "para": [640, 740, 1.4]}},
+  {"fala": "Uma mão gelada segura o seu banco.", "fundo": "detalhe:retrovisor:MAO", "destaque": ["mão", "gelada"], "som": "ranger"},
+  {"fala": "Falta um quilômetro. Seu cinto está preso. O dele, não, por favor.", "fundo": "detalhe:gps:1 KM", "destaque": ["preso", "dele"], "quem": "tonho", "radio": true, "hora": "00:21"},
+  {"fala": "A luz vermelha. O cinto solto. Era isso.", "fundo": "detalhe:cinto:ACESO", "destaque": ["solto", "isso"]},
+  {"fala": "Você pisa no freio com toda a força!", "fundo": "detalhe:estrada:FREIO", "destaque": ["freio", "força"], "som": "impacto", "tranco": true},
+  {"fala": "A sombra voa por cima de você, atravessa o vidro e some na estrada.", "fundo": "detalhe:estrada:VOA", "destaque": ["sombra", "some"], "som": "sopro"},
+  {"fala": "A luz do cinto apaga.", "fundo": "detalhe:cinto:APAGA", "destaque": ["apaga"], "pausa": 0.4},
+  {"fala": "Você chegou em casa. Agora descansa, por favor.", "fundo": "detalhe:gps:CASA", "destaque": ["casa", "descansa"], "quem": "tonho", "radio": true, "hora": "00:24"},
+  {"fala": "E aí você lembra. Era o seu avô que falava assim, com todo mundo.", "fundo": "detalhe:estrada", "destaque": ["avô", "assim"]},
+  {"fala": "Nunca foi defeito.", "fundo": "detalhe:gps:CASA", "destaque": ["defeito"], "pausa": 0.7},
+  {"fala": "De manhã, você vai guardar o GPS e vê o cabo solto.", "fundo": "detalhe:cabo", "destaque": ["cabo", "solto"], "hora": "07:30"},
+  {"fala": "Ele está desligado há três anos.", "fundo": "detalhe:cabo", "destaque": ["desligado", "três"], "pausa": 0.4, "camera": {"de": [540, 960, 1], "para": [620, 1150, 1.35]}},
+  {"fala": "Que voz você daria tudo pra ouvir de novo?", "fundo": "detalhe:cabo:LIGA", "destaque": ["voz", "novo"]}
  ]
 }

@@ -30,6 +30,15 @@ Os dois canais agora são novelas em desenho animado, com personagens fixos, em 
 
 **4. História que prende**, como os perfis de terror que passam de 1 milhão: perigo na primeira frase, uma pista mostrada cedo ("guarda esse detalhe") que resolve tudo no final, uma prova pior a cada 10 segundos, virada que dá para ver, e um final que emociona ou arrepia. Exemplo inteiro: `fila/lendas/2027-01-01-pensao-cidade-08h-gps-nao-olhe/roteiro.json`. Copie a construção, nunca a história.
 
+**5. Abertura fixa do Lendas (ordem do dono, 28/12/2026).** Toda história do Lendas, menos o Léo, começa com estas 3 falas, nesta ordem, em até 12 segundos. Primeiro o acontecido, depois a cidade, depois a história:
+1. **A hora + a ordem:** "Meia-noite. Não olhe pra trás." A hora é a da cena mais tensa da história. Põe também `"hora"` na cena.
+2. **O que acontece com quem desobedece:** "Senão, ele senta do seu lado." Até 9 palavras, uma imagem só. Tem que ser verdade dentro da história, sem entregar a virada.
+3. **"Nesta cidade, ..."** com a regra ou o fato estranho do lugar: "Nesta cidade, depois da meia-noite, ninguém dirige sozinho." É sempre "Nesta cidade", nunca outra forma.
+- As três falas são de quem conta a história. Cada uma tem um desenho diferente, já da parte tensa. Nada de personagem parado se apresentando.
+- Vale também para a Parte 2 e a Final: a hora e a ordem são do momento em que a parte anterior parou, e o "Nesta cidade" relembra a história em uma frase.
+- Varie a hora, a ordem (não olhe, não abra, não atenda, não solte, não responda) e a ameaça: nada igual às últimas 10 histórias. A história depois não repete o que a abertura já disse.
+- Onde outra parte deste manual pedir outra primeira fala para o Lendas, vale esta. O campo `gancho` continua `na_minha_cidade`.
+
 ## 00. A HISTÓRIA QUE VALE (ordem do dono, 27/12/2026). Esta seção vale acima de todo o manual, do MODELO-CIDADE.md e do pedido da tarefa
 O dono reprovou o conteúdo: "sem sentido, uma pior que a outra". Lidas em sequência, as histórias eram sempre a mesma: regra estranha, três piadinhas, "só a minha vó...", segredo fofo, lição, pergunta. **Esse molde está proibido.**
 
@@ -47,18 +56,18 @@ O que passa de 1 milhão no mesmo estilo tem uma regra que atinge **uma pessoa**
 **Teste antes de salvar. Se uma resposta for não, troque a história:** dá para contar em uma frase com "mas" e "então"? Se tirar uma cena, a seguinte perde o sentido? O personagem age (não só observa)? A virada vem de uma pista mostrada antes? A história continua boa sem a frase de lição? O esqueleto é diferente das últimas 5 do canal? A bondade secreta da avó ou da Dona Lurdes não pode ser o segredo mais de uma vez a cada 15 dias.
 
 **Onde entra, todo dia:** Lendas 08:00 e Nico 12:00. São 40 a 55 cenas, 1.800 a 2.400 letras, de 2 a 3 minutos. O mesmo roteiro sai em pé **e deitado**:
-- No topo: `"modelo": "cidade"`, `"avulso": true`, `"instagram": true`, `"gancho": "na_minha_cidade"`, `"formatos": ["9x16", "16x9"]`, `"capa": {"texto": "LINHA 1|LINHA 2", "cena": N}` (a capa é desenhada sozinha: rosto gigante assustado de um lado, frase do outro, objeto embaixo. `cena` dá o fundo; ponha também `"quem": "<personagem>"`, `"pose"` se não for `susto`, e `"objeto"`: o desenho mais estranho da história, copiado da cena dele; até 12 letras por linha, e a frase tem que dar curiosidade sozinha: "ELA COMEU|A PADARIA") e `textos.youtube_titulo` (até 70 letras, conta o problema em primeira pessoa e **não** começa com "Nessa cidade").
+- No topo: `"modelo": "cidade"`, `"avulso": true`, `"instagram": true`, `"gancho": "na_minha_cidade"`, `"formatos": ["9x16", "16x9"]`, `"capa": {"texto": "LINHA 1|LINHA 2", "cena": N}` (a capa é desenhada sozinha: rosto gigante assustado de um lado, frase do outro, objeto embaixo. `cena` dá o fundo; ponha também `"quem": "<personagem>"`, `"pose"` se não for `susto`, e `"objeto"`: o desenho mais estranho da história, copiado da cena dele; até 12 letras por linha, e a frase tem que dar curiosidade sozinha: "ELA COMEU|A PADARIA") e `textos.youtube_titulo` (até 70 letras, conta o problema em primeira pessoa e **não** começa com "Nesta cidade").
 - `agendar.json`: `{ "shorts": "<dia>T08:00:00-03:00", "longo": "<dia>T19:00:00-03:00" }` (no Nico, `shorts` às 12:00).
 - **Todo dia tem um deitado novo em cada canal, sem falhar (ordem do dono):** é esta história, às 19:00. Tempo assistido em Short não conta para as horas da monetização; o do deitado conta. Se faltar tempo, corte uma história solta, nunca esta.
 - **Maratona de episódios colados acabou**, mesmo que a tarefa peça: não passava de 71 views. No lugar, só no **domingo às 10:00, nos dois canais**, o longo da semana: junta de 4 a 7 histórias desta seção que já saíram (campo `maratona`, com as pastas em ordem, a mais forte primeiro; `capa` e `textos` como na seção da maratona). Com menos de 4 prontas, não faça. No Nico, segunda, quarta e sexta às 20:00 volta a ser história solta.
 - As outras do dia (soltas do Nico, terror das 12:00 e das 18:00 do Lendas) também seguem os 7 passos, no tamanho delas. As dicas de dinheiro do Nico precisam de alguém perdendo ou salvando alguma coisa, não de uma aula em diálogo.
 
-## 0. LENDAS DO BRASIL: MODELO NOVO "NESSA CIDADE" (ordem do dono, 20/12/2026)
+## 0. LENDAS DO BRASIL: MODELO NOVO "NESTA CIDADE" (ordem do dono, 20/12/2026)
 **No Lendas, esta seção vale acima do resto do manual.** O dono aprovou a amostra `fabrica-serie/exemplos/lendas-nessa-cidade-sombras.json` (copie a estrutura, nunca a história) porque as views do Lendas estavam caindo. Nico e Juca não mudam.
 
 | Hora (Lendas) | O que é |
 |---|---|
-| 08:00 | história "Nessa cidade" **completa** (começo, meio e fim no mesmo vídeo) |
+| 08:00 | história "Nesta cidade" **completa** (começo, meio e fim no mesmo vídeo) |
 | 12:00 | terror em primeira pessoa **completo**, sem voto (seção 0.1), a partir de 03/01/2027 |
 | 18:00 | terror em primeira pessoa em 3 partes, uma por dia, **com voto A ou B** (seção 0.1), a partir de 03/01/2027 |
 | 14:00 do dia seguinte ao Final | a história votada inteira, deitada |
@@ -69,15 +78,15 @@ Datas: o novo modelo começa em **22/12/2026**. O 12:00 de 22/12 já está na fi
 
 Como escrever cada vídeo do Lendas:
 - Use o `MODELO-CIDADE.md` (`"modelo": "cidade"`, `"avulso": true`, `"instagram": true`, `"gancho": "na_minha_cidade"`), com estas trocas:
-  - **Abertura:** a primeira fala começa com **"Nessa cidade,"** e já diz a regra estranha.
+  - **Abertura:** as 3 falas da seção 000, item 5; a terceira começa com **"Nesta cidade,"** e diz a regra estranha.
   - **Clima:** mistério de lenda e folclore, com medo gostoso. Nada de sangue, morte mostrada ou susto pesado: é para todas as idades. A noite é o fundo principal (`cidade_noite`, `sala_noite`, `deposito`, `porta`, `porta_aberta`). Em história de noite, nunca use `cidade` de dia.
   - **Selo de legenda no topo:** use `placar` com 3 campos que explicam a regra (ex.: `["AZUL","?","azul"]`, `["ROXA","?","roxo"]`, `["VERMELHA","?","vermelho"]`). Comece com "?" e preencha um por um, na palavra em que a fala explica (`"placar": {"AZUL": {"texto": "SONHO", "cor": "azul", "quando": "sonho"}}`). As cores do valor são `azul`, `roxo`, `vermelho` e `verde`. Na virada final, o selo pode voltar para "?".
   - **Tamanho:** 28 a 34 cenas e 1.150 a 1.500 letras de fala (mais ou menos 1min15 a 1min40). O motor barra acima de 36 cenas, 1.550 letras ou 2 minutos.
   - **Personagens:** os da seção 0.2, sempre variando. O folclore saiu. Quem conta é um personagem, em primeira pessoa.
-  - **Parte 1:** a regra, 3 exemplos (o último engraçado), a exceção e o segredo começando a aparecer. Termina com **uma pergunta sem resposta** e "Parte dois às seis da tarde". Título: "Nessa cidade, <a regra> (Parte 1)" + 1 emoji.
-  - **Parte 2:** a primeira fala relembra a Parte 1 em uma frase. Depois vem o segredo inteiro, o clímax e a frase humana. A última fala é uma pergunta para comentar e pode abrir uma pontinha para outra história. Pasta `fila/lendas/<data>-pensao-cidade-18h-<assunto>-parte2/`, escrita no próprio dia, de manhã, lendo o `roteiro.json` da Parte 1 do mesmo dia. Nunca contradiga a Parte 1.
+  - **Parte 1:** a regra, 3 exemplos (o último engraçado), a exceção e o segredo começando a aparecer. Termina com **uma pergunta sem resposta** e "Parte dois às seis da tarde". Título: "Nesta cidade, <a regra> (Parte 1)" + 1 emoji.
+  - **Parte 2:** a abertura da seção 000, item 5, relembra a Parte 1. Depois vem o segredo inteiro, o clímax e a frase humana. A última fala é uma pergunta para comentar e pode abrir uma pontinha para outra história. Pasta `fila/lendas/<data>-pensao-cidade-18h-<assunto>-parte2/`, escrita no próprio dia, de manhã, lendo o `roteiro.json` da Parte 1 do mesmo dia. Nunca contradiga a Parte 1.
   - **Completa (08:00):** fecha a história no mesmo vídeo, com a pergunta final que devolve para o começo.
-- Pasta: `fila/lendas/<data>-pensao-cidade-<HH>h-<assunto>/` com `roteiro.json` e `agendar.json`. A regra estranha é nova todo dia: leia os títulos do canal que começam com "Nessa cidade" e não repita regra, cor, segredo nem piada. As sombras que saem à meia-noite já foram usadas.
+- Pasta: `fila/lendas/<data>-pensao-cidade-<HH>h-<assunto>/` com `roteiro.json` e `agendar.json`. A regra estranha é nova todo dia: leia os títulos do canal que começam com "Nesta cidade" e não repita regra, cor, segredo nem piada. As sombras que saem à meia-noite já foram usadas.
 - Antes de enviar, se o ambiente deixar, rode `node fabrica-serie/produzir.mjs motions/<pasta> --so-fotos` e olhe todas as fotos.
 
 ### 0.1 Terror em primeira pessoa, com voto A ou B (aprovado pelo dono em 28/12/2026; vale a partir de 03/01/2027)
@@ -91,7 +100,7 @@ Substitui a trilogia "Nunca...". O que já está na fila até 02/01/2027 sai com
 - **12:00, todo dia: uma história completa**, no mesmo estilo, sem voto, escrita na véspera.
 
 **A construção, em segunda pessoa e no presente ("você atende", "você olha")**
-1. **Primeira fala de até 5 palavras, já no perigo**, de preferência uma voz: "Não deixa ele descer!". A segunda diz o lugar, a hora e o que está errado.
+1. **A abertura da seção 000, item 5** (hora e ordem, ameaça, "Nesta cidade"). Logo depois, a voz do perigo: "Não deixa ele descer!".
 2. **Quem é você ali** e **um detalhe físico que a pessoa vê e guarda** (a manga rasgada). Ele é a pista que resolve a história.
 3. **Três regras simples**, escritas na tela. Cada uma tem que importar depois; a primeira já foi quebrada.
 4. **Uma contagem que anda sozinha** (o elevador descendo, a hora) e uma prova nova, pior que a anterior, a cada 10 segundos.
@@ -238,7 +247,7 @@ Como usar, todo dia:
 4. Ponha no topo do roteiro `"inspirado": "<id do viral>"`. Ele aparece em `ultimos_videos` de `radar/votos.json`: estruturas que foram bem voltam com assunto novo, as que foram mal não.
 5. O resto do manual continua valendo. Ignore virais de terror, violência, religião, política, remédio, golpe ou ataque a alguém.
 
-O que o radar já mostrou em 15/12/2026: "Na minha cidade / Nessa cidade + regra estranha" está entre os formatos mais fortes do momento, com vários vídeos acima de 250 mil views. Capriche no das 12:00.
+O que o radar já mostrou em 15/12/2026: "Na minha cidade / Nesta cidade + regra estranha" está entre os formatos mais fortes do momento, com vários vídeos acima de 250 mil views. Capriche no das 12:00.
 
 **Nico: assunto do dia (dinheiro, economia e governo).** A história das 08:00 da padaria explica, com humor, uma coisa que mexe no bolso: juros (Selic), inflação, salário mínimo, imposto, 13º, dólar, INSS, conta de luz, orçamento. Use `economia` do mesmo arquivo: `numeros` são do Banco Central e `noticias` da Agência Brasil.
 - Todo número oficial falado ou escrito vem de `numeros` ou da página da notícia, se você conseguir abrir o `link`. Diga a data na `descricao` e a fonte ("Fonte: Banco Central, 11/2026"). Só com a manchete, não complete o que falta: explique a ideia sem número.

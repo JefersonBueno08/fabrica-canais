@@ -1,5 +1,5 @@
 {
- "capa": {"texto": "NÃO|ATENDA", "cena": 2},
+ "capa": {"texto": "NÃO|ATENDA", "cena": 5},
  "serie": "pensao",
  "modelo": "suspense",
  "pov": true,
@@ -8,465 +8,45 @@
  "parte": "PARTE 1",
  "titulo": "A portaria (Parte 1)",
  "cenas": [
-  {
-   "fala": "Não deixa ele descer!",
-   "fundo": "detalhe:fone:ALTO",
-   "destaque": [
-    "ele",
-    "descer"
-   ],
-   "som": "chiado",
-   "hora": "03:00",
-   "quem": "teo",
-   "radio": true
-  },
-  {
-   "fala": "Três da manhã. Quem ligou foi o 131, o apartamento que está vazio há três anos.",
-   "fundo": "detalhe:interfone:ATENDE",
-   "destaque": [
-    "131",
-    "vazio"
-   ],
-   "camera": {
-    "de": [
-     540,
-     960,
-     1
-    ],
-    "para": [
-     600,
-     800,
-     1.25
-    ]
-   }
-  },
-  {
-   "fala": "E a voz do outro lado é a sua.",
-   "fundo": "detalhe:fone",
-   "destaque": [
-    "voz",
-    "sua"
-   ],
-   "som": "coracao"
-  },
-  {
-   "fala": "É a sua primeira noite sozinho nesta portaria.",
-   "fundo": "detalhe:mesa",
-   "destaque": [
-    "sozinho"
-   ],
-   "pausa": 0.5
-  },
-  {
-   "fala": "Você rasgou a manga esquerda no portão, logo na chegada. Guarda esse detalhe.",
-   "fundo": "detalhe:manga",
-   "destaque": [
-    "manga",
-    "esquerda",
-    "detalhe"
-   ]
-  },
-  {
-   "fala": "E o porteiro antigo só deixou um bilhete, com três regras.",
-   "fundo": "detalhe:bilhete:0",
-   "destaque": [
-    "três",
-    "regras"
-   ],
-   "som": "papel"
-  },
-  {
-   "fala": "Um. Nunca atenda o 131.",
-   "fundo": "detalhe:bilhete:1",
-   "destaque": [
-    "131"
-   ]
-  },
-  {
-   "fala": "Dois. Depois das três, não saia da cadeira.",
-   "fundo": "detalhe:bilhete:2",
-   "destaque": [
-    "cadeira"
-   ]
-  },
-  {
-   "fala": "Três. Se o elevador descer sozinho, não olhe para dentro.",
-   "fundo": "detalhe:bilhete:3",
-   "destaque": [
-    "elevador",
-    "dentro"
-   ]
-  },
-  {
-   "fala": "A primeira, você já quebrou.",
-   "fundo": "detalhe:interfone:MUDO",
-   "destaque": [
-    "quebrou"
-   ],
-   "som": "coracao",
-   "hora": "03:04"
-  },
-  {
-   "fala": "Você olha as câmeras. Garagem, escada, corredor. Tudo parado.",
-   "fundo": "detalhe:cameras",
-   "destaque": [
-    "câmeras",
-    "parado"
-   ]
-  },
-  {
-   "fala": "Só que a porta do 131 está aberta.",
-   "fundo": "detalhe:camera:CORREDOR",
-   "destaque": [
-    "131",
-    "aberta"
-   ],
-   "som": "ranger",
-   "camera": {
-    "de": [
-     540,
-     960,
-     1
-    ],
-    "para": [
-     400,
-     860,
-     1.35
-    ]
-   }
-  },
-  {
-   "fala": "O interfone toca de novo.",
-   "fundo": "detalhe:interfone:TOCA",
-   "destaque": [
-    "novo"
-   ],
-   "som": "interfone",
-   "hora": "03:06"
-  },
-  {
-   "fala": "Ele já saiu. Está no elevador.",
-   "fundo": "detalhe:fone",
-   "destaque": [
-    "saiu",
-    "elevador"
-   ],
-   "som": "chiado",
-   "quem": "teo",
-   "radio": true
-  },
-  {
-   "fala": "Treze. Doze. Onze. O elevador começa a descer.",
-   "fundo": "detalhe:visor",
-   "destaque": [
-    "descer"
-   ],
-   "som": "elevador",
-   "andar": "13-11"
-  },
-  {
-   "fala": "Você quebra a terceira regra, e olha.",
-   "fundo": "detalhe:camera:ELEVADOR",
-   "destaque": [
-    "terceira",
-    "olha"
-   ],
-   "andar": "10-9"
-  },
-  {
-   "fala": "Tem um homem lá dentro, de costas, com o seu uniforme.",
-   "fundo": "detalhe:camera:ELEVADOR",
-   "destaque": [
-    "homem",
-    "costas",
-    "seu"
-   ],
-   "andar": "9-8",
-   "camera": {
-    "de": [
-     540,
-     960,
-     1.05
-    ],
-    "para": [
-     540,
-     900,
-     1.25
-    ]
-   }
-  },
-  {
-   "fala": "E com o mesmo rasgo, na mesma manga.",
-   "fundo": "detalhe:camera:RASGO",
-   "destaque": [
-    "mesmo",
-    "rasgo"
-   ],
-   "som": "coracao",
-   "andar": "8-7"
-  },
-  {
-   "fala": "Ele vira a cabeça, devagar, e olha direto para você.",
-   "fundo": "detalhe:camera:OLHA",
-   "destaque": [
-    "devagar",
-    "você"
-   ],
-   "andar": "7-6",
-   "som": "chiado"
-  },
-  {
-   "fala": "Quando a porta abrir, ele vai jurar que é você.",
-   "fundo": "detalhe:fone",
-   "destaque": [
-    "jurar",
-    "você"
-   ],
-   "andar": "6-5",
-   "quem": "teo",
-   "radio": true
-  },
-  {
-   "fala": "Você procura a câmera da portaria.",
-   "fundo": "detalhe:cameras",
-   "destaque": [
-    "portaria"
-   ],
-   "andar": "5-4",
-   "hora": "03:07"
-  },
-  {
-   "fala": "A mesa está lá. O café está lá.",
-   "fundo": "detalhe:camera:PORTARIA",
-   "destaque": [
-    "mesa",
-    "café"
-   ],
-   "andar": "4-3"
-  },
-  {
-   "fala": "E a sua cadeira está vazia.",
-   "fundo": "detalhe:camera:PORTARIA",
-   "destaque": [
-    "cadeira",
-    "vazia"
-   ],
-   "som": "coracao",
-   "andar": "3-3",
-   "camera": {
-    "de": [
-     540,
-     960,
-     1
-    ],
-    "para": [
-     690,
-     840,
-     1.35
-    ]
-   },
-   "pausa": 0.6
-  },
-  {
-   "fala": "Você vira o bilhete. Atrás, tem mais uma frase.",
-   "fundo": "detalhe:bilhete:VERSO",
-   "destaque": [
-    "Atrás"
-   ],
-   "som": "papel",
-   "andar": "3-2"
-  },
-  {
-   "fala": "Não acredite no interfone.",
-   "fundo": "detalhe:bilhete:FRASE",
-   "destaque": [
-    "acredite",
-    "interfone"
-   ],
-   "andar": "2-1",
-   "pausa": 0.4
-  },
-  {
-   "fala": "E a letra é a sua.",
-   "fundo": "detalhe:bilhete:LETRA",
-   "destaque": [
-    "letra",
-    "sua"
-   ],
-   "som": "coracao",
-   "andar": "1-1"
-  },
-  {
-   "fala": "Térreo. A luz começa a falhar.",
-   "fundo": "detalhe:visor",
-   "destaque": [
-    "Térreo",
-    "luz"
-   ],
-   "som": "ding",
-   "andar": "0-0",
-   "pausa": 0.5,
-   "falha": true
-  },
-  {
-   "fala": "E a porta abre.",
-   "fundo": "detalhe:porta:ABRE",
-   "destaque": [
-    "abre"
-   ],
-   "som": "elevador",
-   "andar": "0-0",
-   "falha": true
-  },
-  {
-   "fala": "Desliga isso. Esse aí não sou eu.",
-   "fundo": "detalhe:porta:ESCONDE",
-   "destaque": [
-    "não",
-    "eu"
-   ],
-   "quem": "teo",
-   "andar": "0-0"
-  },
-  {
-   "fala": "Só que ele esconde o braço esquerdo atrás da porta.",
-   "fundo": "detalhe:porta:ESCONDE",
-   "destaque": [
-    "esconde",
-    "esquerdo"
-   ],
-   "som": "coracao",
-   "andar": "0-0",
-   "camera": {
-    "de": [
-     540,
-     960,
-     1.05
-    ],
-    "para": [
-     700,
-     900,
-     1.4
-    ]
-   }
-  },
-  {
-   "fala": "Você olha o interfone. A ligação não vem mais do 131.",
-   "fundo": "detalhe:interfone:ORIGEM",
-   "destaque": [
-    "ligação",
-    "131"
-   ],
-   "andar": "0-0"
-  },
-  {
-   "fala": "Ela vem daqui. Da portaria.",
-   "fundo": "detalhe:interfone:ORIGEM",
-   "destaque": [
-    "daqui",
-    "portaria"
-   ],
-   "som": "coracao",
-   "andar": "0-0",
-   "camera": {
-    "de": [
-     540,
-     960,
-     1.05
-    ],
-    "para": [
-     660,
-     760,
-     1.5
-    ]
-   },
-   "pausa": 0.5
-  },
-  {
-   "fala": "Levanta e tranca a porta! Agora!",
-   "fundo": "detalhe:fone:ALTO",
-   "destaque": [
-    "Levanta",
-    "tranca",
-    "Agora"
-   ],
-   "andar": "0-0",
-   "som": "chiado",
-   "quem": "teo",
-   "radio": true
-  },
-  {
-   "fala": "Só que a segunda regra diz para não sair da cadeira.",
-   "fundo": "detalhe:bilhete:2",
-   "destaque": [
-    "segunda",
-    "cadeira"
-   ],
-   "andar": "0-0"
-  }
+  {"fala": "Três da manhã. Não atenda o interfone.", "destaque": ["Não", "atenda"], "fundo": "detalhe:interfone:TOCA", "hora": "03:00"},
+  {"fala": "Senão, quem fala é você.", "destaque": ["você"], "fundo": "detalhe:fone", "som": "coracao"},
+  {"fala": "Nesta cidade, um apartamento vazio há três anos acabou de ligar.", "destaque": ["vazio"], "fundo": "detalhe:interfone:ATENDE"},
+  {"fala": "Não deixa ele descer!", "fundo": "detalhe:fone:ALTO", "destaque": ["ele", "descer"], "som": "chiado", "hora": "03:00", "quem": "teo", "radio": true},
+  {"fala": "Quem ligou foi o 131. E a voz do outro lado é a sua.", "fundo": "detalhe:interfone:ATENDE", "destaque": ["131", "sua"], "camera": {"de": [540, 960, 1], "para": [600, 800, 1.25]}},
+  {"fala": "É a sua primeira noite sozinho nesta portaria.", "fundo": "detalhe:mesa", "destaque": ["sozinho"], "pausa": 0.5},
+  {"fala": "Você rasgou a manga esquerda no portão, logo na chegada. Guarda esse detalhe.", "fundo": "detalhe:manga", "destaque": ["manga", "esquerda", "detalhe"]},
+  {"fala": "E o porteiro antigo só deixou um bilhete, com três regras.", "fundo": "detalhe:bilhete:0", "destaque": ["três", "regras"], "som": "papel"},
+  {"fala": "Um. Nunca atenda o 131.", "fundo": "detalhe:bilhete:1", "destaque": ["131"]},
+  {"fala": "Dois. Depois das três, não saia da cadeira.", "fundo": "detalhe:bilhete:2", "destaque": ["cadeira"]},
+  {"fala": "Três. Se o elevador descer sozinho, não olhe para dentro.", "fundo": "detalhe:bilhete:3", "destaque": ["elevador", "dentro"]},
+  {"fala": "A primeira, você já quebrou.", "fundo": "detalhe:interfone:MUDO", "destaque": ["quebrou"], "som": "coracao", "hora": "03:04"},
+  {"fala": "Você olha as câmeras. Garagem, escada, corredor. Tudo parado.", "fundo": "detalhe:cameras", "destaque": ["câmeras", "parado"]},
+  {"fala": "Só que a porta do 131 está aberta.", "fundo": "detalhe:camera:CORREDOR", "destaque": ["131", "aberta"], "som": "ranger", "camera": {"de": [540, 960, 1], "para": [400, 860, 1.35]}},
+  {"fala": "O interfone toca de novo.", "fundo": "detalhe:interfone:TOCA", "destaque": ["novo"], "som": "interfone", "hora": "03:06"},
+  {"fala": "Ele já saiu. Está no elevador.", "fundo": "detalhe:fone", "destaque": ["saiu", "elevador"], "som": "chiado", "quem": "teo", "radio": true},
+  {"fala": "Treze. Doze. Onze. O elevador começa a descer.", "fundo": "detalhe:visor", "destaque": ["descer"], "som": "elevador", "andar": "13-11"},
+  {"fala": "Você quebra a terceira regra, e olha.", "fundo": "detalhe:camera:ELEVADOR", "destaque": ["terceira", "olha"], "andar": "10-9"},
+  {"fala": "Tem um homem lá dentro, de costas, com o seu uniforme.", "fundo": "detalhe:camera:ELEVADOR", "destaque": ["homem", "costas", "seu"], "andar": "9-8", "camera": {"de": [540, 960, 1.05], "para": [540, 900, 1.25]}},
+  {"fala": "E com o mesmo rasgo, na mesma manga.", "fundo": "detalhe:camera:RASGO", "destaque": ["mesmo", "rasgo"], "som": "coracao", "andar": "8-7"},
+  {"fala": "Ele vira a cabeça, devagar, e olha direto para você.", "fundo": "detalhe:camera:OLHA", "destaque": ["devagar", "você"], "andar": "7-6", "som": "chiado"},
+  {"fala": "Quando a porta abrir, ele vai jurar que é você.", "fundo": "detalhe:fone", "destaque": ["jurar", "você"], "andar": "6-5", "quem": "teo", "radio": true},
+  {"fala": "Você procura a câmera da portaria.", "fundo": "detalhe:cameras", "destaque": ["portaria"], "andar": "5-4", "hora": "03:07"},
+  {"fala": "A mesa está lá. O café está lá.", "fundo": "detalhe:camera:PORTARIA", "destaque": ["mesa", "café"], "andar": "4-3"},
+  {"fala": "E a sua cadeira está vazia.", "fundo": "detalhe:camera:PORTARIA", "destaque": ["cadeira", "vazia"], "som": "coracao", "andar": "3-3", "camera": {"de": [540, 960, 1], "para": [690, 840, 1.35]}, "pausa": 0.6},
+  {"fala": "Você vira o bilhete. Atrás, tem mais uma frase.", "fundo": "detalhe:bilhete:VERSO", "destaque": ["Atrás"], "som": "papel", "andar": "3-2"},
+  {"fala": "Não acredite no interfone.", "fundo": "detalhe:bilhete:FRASE", "destaque": ["acredite", "interfone"], "andar": "2-1", "pausa": 0.4},
+  {"fala": "E a letra é a sua.", "fundo": "detalhe:bilhete:LETRA", "destaque": ["letra", "sua"], "som": "coracao", "andar": "1-1"},
+  {"fala": "Térreo. A luz começa a falhar.", "fundo": "detalhe:visor", "destaque": ["Térreo", "luz"], "som": "ding", "andar": "0-0", "pausa": 0.5, "falha": true},
+  {"fala": "E a porta abre.", "fundo": "detalhe:porta:ABRE", "destaque": ["abre"], "som": "elevador", "andar": "0-0", "falha": true},
+  {"fala": "Desliga isso. Esse aí não sou eu.", "fundo": "detalhe:porta:ESCONDE", "destaque": ["não", "eu"], "quem": "teo", "andar": "0-0"},
+  {"fala": "Só que ele esconde o braço esquerdo atrás da porta.", "fundo": "detalhe:porta:ESCONDE", "destaque": ["esconde", "esquerdo"], "som": "coracao", "andar": "0-0", "camera": {"de": [540, 960, 1.05], "para": [700, 900, 1.4]}},
+  {"fala": "Você olha o interfone. A ligação não vem mais do 131.", "fundo": "detalhe:interfone:ORIGEM", "destaque": ["ligação", "131"], "andar": "0-0"},
+  {"fala": "Ela vem daqui. Da portaria.", "fundo": "detalhe:interfone:ORIGEM", "destaque": ["daqui", "portaria"], "som": "coracao", "andar": "0-0", "camera": {"de": [540, 960, 1.05], "para": [660, 760, 1.5]}, "pausa": 0.5},
+  {"fala": "Levanta e tranca a porta! Agora!", "fundo": "detalhe:fone:ALTO", "destaque": ["Levanta", "tranca", "Agora"], "andar": "0-0", "som": "chiado", "quem": "teo", "radio": true},
+  {"fala": "Só que a segunda regra diz para não sair da cadeira.", "fundo": "detalhe:bilhete:2", "destaque": ["segunda", "cadeira"], "andar": "0-0"}
  ],
- "votacao": {
-  "quem": "voce",
-  "A": {
-   "fala": "você quebra a regra, levanta e tranca a porta.",
-   "carta": [
-    "Levanta da cadeira",
-    "e tranca a porta"
-   ],
-   "cena": [
-    "tranca",
-    716,
-    null
-   ]
-  },
-  "B": {
-   "fala": "você fica na cadeira e deixa ele sair.",
-   "carta": [
-    "Fica na cadeira",
-    "e deixa ele sair"
-   ],
-   "cena": [
-    "porta",
-    850,
-    "ESCONDE"
-   ]
-  }
- },
- "textos": {
-  "shorts_titulo": "O interfone tocou, e a voz era a minha 😨 (Parte 1)",
-  "descricao": "Sua primeira noite sozinho na portaria. O 131 está vazio há três anos, e ligou de lá alguém com a sua voz. Você reparou no detalhe da manga?\nComenta A ou B: o voto decide a Parte 2. História inventada. #terror #suspense #historia",
-  "tags": [
-   "terror",
-   "suspense",
-   "historia de terror",
-   "portaria",
-   "escolha"
-  ]
- },
- "mundo": {
-  "numero": "131",
-  "uniforme": "PORTARIA",
-  "lugar": "PORTARIA",
-  "corredor": "CORREDOR 13",
-  "regras": [
-   [
-    "1. NUNCA ATENDA",
-    "O 131"
-   ],
-   [
-    "2. DEPOIS DAS 3H, NÃO",
-    "SAIA DA CADEIRA"
-   ],
-   [
-    "3. ELEVADOR SOZINHO?",
-    "NÃO OLHE DENTRO"
-   ]
-  ],
-  "verso": [
-   "NÃO ACREDITE",
-   "NO",
-   "INTERFONE"
-  ]
- },
+ "votacao": {"quem": "voce", "A": {"fala": "você quebra a regra, levanta e tranca a porta.", "carta": ["Levanta da cadeira", "e tranca a porta"], "cena": ["tranca", 716, null]}, "B": {"fala": "você fica na cadeira e deixa ele sair.", "carta": ["Fica na cadeira", "e deixa ele sair"], "cena": ["porta", 850, "ESCONDE"]}},
+ "textos": {"shorts_titulo": "O interfone tocou, e a voz era a minha 😨 (Parte 1)", "descricao": "Sua primeira noite sozinho na portaria. O 131 está vazio há três anos, e ligou de lá alguém com a sua voz. Você reparou no detalhe da manga?\nComenta A ou B: o voto decide a Parte 2. História inventada. #terror #suspense #historia", "tags": ["terror", "suspense", "historia de terror", "portaria", "escolha"]},
+ "mundo": {"numero": "131", "uniforme": "PORTARIA", "lugar": "PORTARIA", "corredor": "CORREDOR 13", "regras": [["1. NUNCA ATENDA", "O 131"], ["2. DEPOIS DAS 3H, NÃO", "SAIA DA CADEIRA"], ["3. ELEVADOR SOZINHO?", "NÃO OLHE DENTRO"]], "verso": ["NÃO ACREDITE", "NO", "INTERFONE"]},
  "episodio": 9
 }
