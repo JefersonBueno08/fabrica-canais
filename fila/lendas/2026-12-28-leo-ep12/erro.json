@@ -1,5 +1,5 @@
 {
- "tentativas": 1,
+ "tentativas": 2,
  "erro": "render não gerou o vídeo (auto.mjs status 1) :: ERRO: python3 som.py voz: personagem sem voz: freguês. Use: narrador, teo, cida, lurdes, saci, iara, lobisomem, chefe, cliente, freguesa, menino, menina, gerente, velha, leo, clara, lia, bia, neide, tonho, rafa, marina, davi, bruna, joca, nina, sonia, caio | ",
- "quando": "2026-12-28T07:39:05.850Z"
+ "quando": "2026-12-28T07:39:09.062Z"
 }
