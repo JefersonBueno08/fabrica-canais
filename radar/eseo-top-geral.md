@@ -9,14 +9,14 @@ Remodelar a PREMISSA no nosso universo (nunca copiar tema nem texto).
 6. E se sua velocidade DOBRASSE a cada dia? — 663276 views, 14.9 min, 3703 curtidas · https://i.ytimg.com/vi/b3f-r8lauYw/maxresdefault.jpg
 7. E se sua beleza DOBRASSE todo dia? — 651602 views, 15 min, 5804 curtidas · https://i.ytimg.com/vi/8-g9d-braMY/maxresdefault.jpg
 8. E se você acordasse todo dia com um poder DIFERENTE? — 579305 views, 14.6 min, 3276 curtidas · https://i.ytimg.com/vi/JP5OLOBmd0k/maxresdefault.jpg
-9. E se sua coragem DOBRASSE todo dia? — 467915 views, 15 min, 2658 curtidas · https://i.ytimg.com/vi/3DC__VI5eDs/maxresdefault.jpg
+9. E se sua coragem DOBRASSE todo dia? — 467934 views, 15 min, 2658 curtidas · https://i.ytimg.com/vi/3DC__VI5eDs/maxresdefault.jpg
 10. E se o seu QI DOBRASSE todo dia? O FIM do poder — 458918 views, 20.3 min, 5354 curtidas · https://i.ytimg.com/vi/acj36hynpK4/maxresdefault.jpg
-11. E se você tivesse IA em 2004? — 455871 views, 12 min, 5603 curtidas · https://i.ytimg.com/vi/yschJT3LzQY/maxresdefault.jpg
-12. E se você fosse simplesmente imortal? — 319350 views, 15 min, 4110 curtidas · https://i.ytimg.com/vi/iz3eO6hs-Uk/maxresdefault.jpg
+11. E se você tivesse IA em 2004? — 455893 views, 12 min, 5603 curtidas · https://i.ytimg.com/vi/yschJT3LzQY/maxresdefault.jpg
+12. E se você fosse simplesmente imortal? — 319421 views, 15 min, 4110 curtidas · https://i.ytimg.com/vi/iz3eO6hs-Uk/maxresdefault.jpg
 13. E se sua sorte DOBRASSE a cada dia? — 278412 views, 14.2 min, 1762 curtidas · https://i.ytimg.com/vi/WMBTO1gNuVg/maxresdefault.jpg
-14. E se você OUVISSE pensamentos? — 168768 views, 13.8 min, 1345 curtidas · https://i.ytimg.com/vi/ZtLtUdKKmD4/maxresdefault.jpg
+14. E se você OUVISSE pensamentos? — 168844 views, 13.8 min, 1345 curtidas · https://i.ytimg.com/vi/ZtLtUdKKmD4/maxresdefault.jpg
 15. E se você DOBRASSE de tamanho todo dia? #ese #shorts #animação — 134440 views, 1.7 min, 2639 curtidas · https://i.ytimg.com/vi/Yrg0pZ5jbRg/maxresdefault.jpg
-16. Histórias "E Se?" Para DORMIR — 108770 views, 208.9 min, 531 curtidas · https://i.ytimg.com/vi/Fc19_9ntpVg/maxresdefault.jpg
+16. Histórias "E Se?" Para DORMIR — 108832 views, 208.9 min, 531 curtidas · https://i.ytimg.com/vi/Fc19_9ntpVg/maxresdefault.jpg
 17. E se você VOLTASSE a infância com SUPER RESISTÊNCIA? — 89436 views, 25.7 min, 679 curtidas · https://i.ytimg.com/vi/8Wf_b80jwVw/maxresdefault.jpg
 18. E se você TROCASSE de vida com um bilionário? — 79435 views, 23 min, 648 curtidas · https://i.ytimg.com/vi/33tk9qo6vrY/maxresdefault.jpg
 19. E se o seu pulo DOBRASSE todo dia? (Parte 2) — 78041 views, 13.7 min, 586 curtidas · https://i.ytimg.com/vi/O3L3GaJb1Xo/maxresdefault.jpg
