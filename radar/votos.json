@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-28T00:42:34.948Z",
+ "quando": "2026-12-28T07:19:21.501Z",
  "lendas": {
   "episodio": 8,
   "A": 1,
@@ -123,7 +123,7 @@
     "primeira_fala": "Nessa cidade, todo pedido de estrela vai pra casa errada!",
     "assistiu_pct": null,
     "quando": "2026-12-26",
-    "views_youtube": 1149,
+    "views_youtube": 1152,
     "curtidas_youtube": 21,
     "curtidas_instagram": 108,
     "comentarios_instagram": 0
@@ -135,8 +135,8 @@
     "primeira_fala": "Nessa cidade, toda casa deixa um sapato a mais na porta.",
     "assistiu_pct": null,
     "quando": "2026-12-27",
-    "views_youtube": 929,
-    "curtidas_youtube": 12,
+    "views_youtube": 950,
+    "curtidas_youtube": 11,
     "curtidas_instagram": 99,
     "comentarios_instagram": 0
    },
@@ -159,8 +159,8 @@
     "primeira_fala": "Nessa cidade, você só envelhece quando alguém te esquece.",
     "assistiu_pct": null,
     "quando": "2026-12-27",
-    "views_youtube": 1176,
-    "curtidas_youtube": 38,
+    "views_youtube": 1184,
+    "curtidas_youtube": 37,
     "curtidas_instagram": 89,
     "comentarios_instagram": 1
    },
@@ -209,7 +209,7 @@
     "quando": "2026-12-25",
     "views_youtube": 4,
     "curtidas_youtube": 0,
-    "curtidas_instagram": 94,
+    "curtidas_instagram": 95,
     "comentarios_instagram": 0
    },
    {
@@ -243,7 +243,7 @@
     "primeira_fala": "Nessa cidade, na noite de Natal, os bichos falam.",
     "assistiu_pct": 35,
     "quando": "2026-12-24",
-    "views_youtube": 457,
+    "views_youtube": 458,
     "curtidas_youtube": 7,
     "curtidas_instagram": 51,
     "comentarios_instagram": 0
@@ -277,7 +277,7 @@
     "primeira_fala": "Nessa cidade, todo assobio de noite ganha uma resposta.",
     "assistiu_pct": null,
     "quando": "2026-12-26",
-    "views_youtube": 29,
+    "views_youtube": 30,
     "curtidas_youtube": 0,
     "curtidas_instagram": 34,
     "comentarios_instagram": 0
@@ -289,7 +289,7 @@
     "primeira_fala": "Nessa cidade, a rua estica pra quem tem pressa.",
     "assistiu_pct": 48,
     "quando": "2026-12-25",
-    "views_youtube": 1279,
+    "views_youtube": 1280,
     "curtidas_youtube": 20,
     "curtidas_instagram": 3,
     "comentarios_instagram": 0
@@ -346,7 +346,7 @@
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Nessa cidade, toda pegada aponta pra onde você queria ir.",
-    "assistiu_pct": 36,
+    "assistiu_pct": 37,
     "quando": "2026-12-23",
     "views_youtube": 279,
     "curtidas_youtube": 1,
@@ -384,7 +384,7 @@
     "primeira_fala": "Nessa cidade, toda cantiga esquecida vira um bichinho de luz.",
     "assistiu_pct": 24,
     "quando": "2026-12-22",
-    "views_youtube": 49,
+    "views_youtube": 51,
     "curtidas_youtube": 1,
     "curtidas_instagram": 19,
     "comentarios_instagram": 0
@@ -396,7 +396,7 @@
     "primeira_fala": "Na despensa, uma voz pediu segredo. Não era bicho.",
     "assistiu_pct": 29,
     "quando": "2026-12-24",
-    "views_youtube": 288,
+    "views_youtube": 289,
     "curtidas_youtube": 2,
     "curtidas_instagram": 9,
     "comentarios_instagram": 0
@@ -420,9 +420,9 @@
     "primeira_fala": "O Homem do Saco deixou isso na nossa porta.",
     "assistiu_pct": null,
     "quando": "2026-12-27",
-    "views_youtube": 33,
+    "views_youtube": 103,
     "curtidas_youtube": 1,
-    "curtidas_instagram": 2,
+    "curtidas_instagram": 3,
     "comentarios_instagram": 0
    },
    {
@@ -479,13 +479,18 @@
  "nico": {
   "episodio": 15,
   "A": 0,
-  "B": 0,
+  "B": 1,
   "opcaoA": "usa o caixa todo pra fazer o dobro de combos.",
   "opcaoB": "testa o combo a cinco reais pra ver se vende igual.",
   "youtube": {
    "comentarios": 0
   },
-  "vencedor": null,
+  "instagram": {
+   "curtidas": 95,
+   "comentarios": 1,
+   "B": 1
+  },
+  "vencedor": "B",
   "historico": [
    {
     "episodio": 1,
@@ -617,10 +622,10 @@
     "episodio": 15,
     "titulo": "O Téo esqueceu o copo na conta do combo de R$ 4",
     "A": 0,
-    "B": 0,
+    "B": 1,
     "opcaoA": "usa o caixa todo pra fazer o dobro de combos.",
     "opcaoB": "testa o combo a cinco reais pra ver se vende igual.",
-    "vencedor": null
+    "vencedor": "B"
    }
   ],
   "comentarios_destaque": [],
@@ -656,8 +661,8 @@
     "primeira_fala": "Na minha cidade, quem te deve fica amarrado em você.",
     "assistiu_pct": null,
     "quando": "2026-12-27",
-    "views_youtube": 987,
-    "curtidas_youtube": 30,
+    "views_youtube": 992,
+    "curtidas_youtube": 31,
     "curtidas_instagram": 101,
     "comentarios_instagram": 0
    },
@@ -666,7 +671,7 @@
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Na minha cidade, dinheiro no colchão encolhe de noite.",
-    "assistiu_pct": 60,
+    "assistiu_pct": 61,
     "quando": "2026-12-23",
     "views_youtube": 1131,
     "curtidas_youtube": 32,
@@ -684,6 +689,18 @@
     "curtidas_youtube": 26,
     "curtidas_instagram": 99,
     "comentarios_instagram": 0
+   },
+   {
+    "titulo": "O Téo esqueceu o copo na conta do combo de R$ 4",
+    "tipo": "novela",
+    "gancho": "grito",
+    "primeira_fala": "Téo! Você esqueceu de contar o copo!",
+    "assistiu_pct": null,
+    "quando": "2026-12-28",
+    "views_youtube": 677,
+    "curtidas_youtube": 19,
+    "curtidas_instagram": 95,
+    "comentarios_instagram": 1
    },
    {
     "titulo": "O pão novo custou um real e vinte e rendeu lucro",
@@ -776,9 +793,9 @@
     "primeira_fala": "E se o forno quebrar com só trinta e oito reais?",
     "assistiu_pct": null,
     "quando": "2026-12-27",
-    "views_youtube": 62,
-    "curtidas_youtube": 3,
-    "curtidas_instagram": 54,
+    "views_youtube": 96,
+    "curtidas_youtube": 5,
+    "curtidas_instagram": 59,
     "comentarios_instagram": 1
    },
    {
@@ -814,6 +831,16 @@
     "curtidas_youtube": 27
    },
    {
+    "titulo": "Ele riu do carro velho da vó. Depois pediu carona",
+    "tipo": "solta",
+    "gancho": "fim_primeiro",
+    "primeira_fala": "Ele riu do carro velho da minha vó. Depois, pediu carona!",
+    "assistiu_pct": null,
+    "quando": "2026-12-27",
+    "views_youtube": 988,
+    "curtidas_youtube": 19
+   },
+   {
     "titulo": "Os envelopes secretos da Dona Cida",
     "tipo": "solta",
     "gancho": "segredo",
@@ -842,7 +869,7 @@
     "primeira_fala": "Vó! Eu mandei duzentos em vez de vinte!",
     "assistiu_pct": 73,
     "quando": "2026-12-22",
-    "views_youtube": 558,
+    "views_youtube": 559,
     "curtidas_youtube": 22
    },
    {
@@ -865,7 +892,7 @@
     "primeira_fala": "Mil seiscentos e vinte e um reais! Acabou de cair!",
     "assistiu_pct": 85,
     "quando": "2026-12-20",
-    "views_youtube": 280,
+    "views_youtube": 281,
     "curtidas_youtube": 11
    },
    {
@@ -912,24 +939,24 @@
     "curtidas_youtube": 5
    },
    {
-    "titulo": "Ele riu do carro velho da vó. Depois pediu carona",
-    "tipo": "solta",
-    "gancho": "fim_primeiro",
-    "primeira_fala": "Ele riu do carro velho da minha vó. Depois, pediu carona!",
-    "assistiu_pct": null,
-    "quando": "2026-12-27",
-    "views_youtube": 184,
-    "curtidas_youtube": 4
-   },
-   {
     "titulo": "Salário mínimo de R$ 1.743: o aumento dá quanto por dia?",
     "tipo": "solta",
     "gancho": "numero",
     "primeira_fala": "Cento e vinte e dois reais a mais todo mês!",
     "assistiu_pct": null,
     "quando": "2026-12-27",
-    "views_youtube": 182,
-    "curtidas_youtube": 4
+    "views_youtube": 209,
+    "curtidas_youtube": 6
+   },
+   {
+    "titulo": "Dez reais a mais de troco comem o lucro de dez pães",
+    "tipo": "solta",
+    "gancho": "grito",
+    "primeira_fala": "Moço! Você me deu dez reais a mais de troco!",
+    "assistiu_pct": null,
+    "quando": "2026-12-26",
+    "views_youtube": 176,
+    "curtidas_youtube": 14
    },
    {
     "titulo": "O décimo terceiro do Seu Beto acabou antes de janeiro",
@@ -941,26 +968,6 @@
     "quando": "2026-12-25",
     "views_youtube": 130,
     "curtidas_youtube": 3
-   },
-   {
-    "titulo": "Dez reais a mais de troco comem o lucro de dez pães",
-    "tipo": "solta",
-    "gancho": "grito",
-    "primeira_fala": "Moço! Você me deu dez reais a mais de troco!",
-    "assistiu_pct": null,
-    "quando": "2026-12-26",
-    "views_youtube": 112,
-    "curtidas_youtube": 9
-   },
-   {
-    "titulo": "O Téo esqueceu o copo na conta do combo de R$ 4",
-    "tipo": "novela",
-    "gancho": "grito",
-    "primeira_fala": "Téo! Você esqueceu de contar o copo!",
-    "assistiu_pct": null,
-    "quando": "2026-12-28",
-    "views_youtube": 0,
-    "curtidas_youtube": 0
    }
   ],
   "ganchos": [
@@ -985,7 +992,7 @@
    {
     "gancho": "na_minha_cidade",
     "videos": 6,
-    "media_assistiu_pct": 51,
+    "media_assistiu_pct": 52,
     "media_views": 991
    },
    {
@@ -1009,6 +1016,10 @@
   "opcaoA": "compra um sapato de dança no brechó por trinta reais.",
   "opcaoB": "pede emprestado o sapato do Saci, de graça.",
   "youtube": {
+   "comentarios": 0
+  },
+  "instagram": {
+   "curtidas": 11,
    "comentarios": 0
   },
   "vencedor": null,
@@ -1170,9 +1181,9 @@
     "primeira_fala": "Sessenta reais: o Léo pagou pra aprender a dançar!",
     "assistiu_pct": 25,
     "quando": "2026-12-25",
-    "views_youtube": 301,
+    "views_youtube": 303,
     "curtidas_youtube": 6,
-    "curtidas_instagram": 27,
+    "curtidas_instagram": 26,
     "comentarios_instagram": 1
    },
    {
@@ -1200,6 +1211,18 @@
     "comentarios_instagram": 0
    },
    {
+    "titulo": "O Novo Léo: dia 11",
+    "tipo": "novela",
+    "gancho": "fim_primeiro",
+    "primeira_fala": "Os pintinhos comeram o buquê da Clara!",
+    "assistiu_pct": null,
+    "quando": "2026-12-28",
+    "views_youtube": 3,
+    "curtidas_youtube": 0,
+    "curtidas_instagram": 11,
+    "comentarios_instagram": 0
+   },
+   {
     "titulo": "O Novo Léo: dia 6",
     "tipo": "novela",
     "gancho": "grito",
@@ -1218,20 +1241,10 @@
     "primeira_fala": "Quarenta reais por uma calça de palhaço gigante!",
     "assistiu_pct": null,
     "quando": "2026-12-26",
-    "views_youtube": 112,
+    "views_youtube": 134,
     "curtidas_youtube": 2,
     "curtidas_instagram": 6,
     "comentarios_instagram": 0
-   },
-   {
-    "titulo": "O Novo Léo: dia 11",
-    "tipo": "novela",
-    "gancho": "fim_primeiro",
-    "primeira_fala": "Os pintinhos comeram o buquê da Clara!",
-    "assistiu_pct": null,
-    "quando": "2026-12-28",
-    "views_youtube": 0,
-    "curtidas_youtube": 0
    }
   ],
   "ganchos": [
@@ -1277,8 +1290,8 @@
     "instagram": 17
    },
    "agora": {
-    "youtube": 746,
-    "instagram": 69
+    "youtube": 744,
+    "instagram": 71
    },
    "episodios": {
     "1": {
@@ -1348,9 +1361,9 @@
     "9": {
      "yc": 6,
      "yk": 0,
-     "ic": 27,
+     "ic": 26,
      "ik": 1,
-     "curtidas": 33,
+     "curtidas": 32,
      "comentarios": 1
     },
     "10": {
@@ -1364,12 +1377,14 @@
     "11": {
      "yc": 0,
      "yk": 0,
-     "curtidas": 0,
-     "comentarios": 0
+     "curtidas": 11,
+     "comentarios": 0,
+     "ic": 11,
+     "ik": 0
     }
    },
    "seguidores_novos": 157,
-   "total": 902
+   "total": 910
   }
  }
 }
