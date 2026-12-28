@@ -139,7 +139,7 @@
   },
   {
    "fala": "Sapato de dança, trinta e cinco reais!",
-   "quem": "freguês",
+   "quem": "cliente",
    "destaque": [
     "Sapato",
     "trinta"
@@ -147,7 +147,7 @@
    "fundo": "feira",
    "personagens": [
     {
-     "quem": "freguês",
+     "quem": "cliente",
      "pose": "confiante",
      "lugar": "direita"
     },
@@ -369,7 +369,7 @@
   {
    "fala": "Ela bateu palmas, e a praça toda acompanhou.",
    "destaque": [
-    "palma",
+    "palmas",
     "praça"
    ],
    "fundo": "palco",

@@ -79,7 +79,7 @@ O canal de referência do dono passou de 1 milhão assim: um conselho proibido d
 - **O deitado completo:** `fila/lendas/<dia 3>-pensao-cidade-14h-<assunto>-completo/` com `agendar.json` `{ "longo": "<dia 3>T14:00:00-03:00" }`; copie o `roteiro.json` de `fila/lendas/2027-01-01-pensao-cidade-14h-guarda-roupa-completo/` e troque `maratona` (as 3 pastas), `capa` e `textos`.
 
 ### 0.2 Variedade (ordem do dono, 27/12/2026)
-- Em todas as histórias novas do Lendas (08:00 também), use a gente da lista acima, `lia`, `freguesa`, `freguês`, `moca` e outros figurantes. A Dona Lurdes pode aparecer de vez em quando; o resto do folclore, não.
+- Em todas as histórias novas do Lendas (08:00 também), use a gente da lista acima, `lia`, `freguesa`, `cliente` (homem), `gerente`, `bia`, `menino` e `menina`. **Só existem os nomes escritos neste manual:** qualquer outro (`freguês`, `moça`, `vizinho`) trava o vídeo. A Dona Lurdes pode aparecer de vez em quando; o resto do folclore, não.
 - Antes de escrever, liste quem foi o principal nos últimos 6 vídeos do canal e escolha outro. O mesmo vale para lugar, tipo de segredo e tipo de final. No Nico, o Téo e a Cida continuam, mas o problema tem que ser de outra pessoa (vizinho, freguês, amigo) em pelo menos metade das histórias.
 - **Objetos no chão:** em `"lugar": [x, tamanho, altura]`, a `altura` é a distância **acima do chão** (0 encosta no chão), nunca a posição na tela. Objeto grande demais sai do quadro: com tamanho perto de 1, use x de 250 a 850.
 
