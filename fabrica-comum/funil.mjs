@@ -16,6 +16,15 @@ const GRUPO = { abertura: (d) => d.abertura, formato: (d) => d.formato, hora: (d
 const VALOR = { views: (v) => v.views, retencao: (v) => v.retencao_pct, comentarios: (v) => (v.views >= 100 ? 1000 * v.comentarios / v.views : null) };
 const velho = (d, agora) => agora - new Date(d.quando) >= 2 * DIA;   // antes de 2 dias as views ainda estão subindo
 
+// teste de tendência da semana: cada vídeo com "tendencia" no roteiro contra o vídeo do meio do canal, do mesmo tipo (em pé com em pé, deitado com deitado)
+export function tendencias(dias, videos, semanas = [], agora = Date.now()) {
+  const por = new Map(videos.map((v) => [v.id, v])), todos = dias.filter((d) => d.id && por.has(d.id) && velho(d, agora)).map((d) => ({ ...d, v: por.get(d.id) }));
+  const normal = { true: mediana(todos.filter((d) => d.longo && !d.tendencia).map((d) => d.v.views)), false: mediana(todos.filter((d) => !d.longo && !d.tendencia).map((d) => d.v.views)) };
+  return semanas.map((s) => ({ ...s, nichos: s.nichos.map((t) => {
+    const deste = dias.filter((d) => d.tendencia === t.id && new Date(d.quando) >= new Date(s.inicio + "T00:00-03:00")), m = todos.filter((d) => deste.some((x) => x.id === d.id)), x = m.map((d) => d.v.views / Math.max(20, normal[!!d.longo] || 0)), vezes = r1(mediana(x));
+    return { ...t, criados: deste.length, medidos: m.length, views: m.reduce((a, d) => a + d.v.views, 0), vezes, veredito: m.length < 2 ? "medindo" : vezes >= 1.3 ? "manter" : vezes < .8 ? "trocar" : "mais uma semana", videos: deste.map((d) => ({ titulo: d.titulo, quando: d.quando, id: d.id, views: por.get(d.id)?.views ?? null, longo: !!d.longo })) };
+  }) }));
+}
 // dias: vídeos da fila { quando, hora, longo, formato, abertura, id }; videos: os públicos do YouTube
 export function funil(dias, videos, testes = [], mudancas = [], agora = Date.now()) {
   const por = new Map(videos.map((v) => [v.id, v])), todos = dias.filter((d) => d.id && por.has(d.id)).map((d) => ({ ...d, v: por.get(d.id) }));
@@ -55,5 +64,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url) && process.argv.includes(
   const c = (a) => f.chance({ abertura: a, formato: "História solta", hora: "08:00" }).pct; assert.ok(c("grito") > c("numero")); assert.equal(f.chance({ longo: true }), null);
   assert.ok(f.mudancas[0].antes && f.mudancas[0].depois); assert.equal(f.diario.length, 3);
   const g = funil([l[0][0]], [l[0][1]], T, [], agora); assert.equal(g.testes[0].situacao, "coletando"); assert.equal(g.testes[0].falta, 9); assert.equal(g.chance({ hora: "08:00" }), null);
+  const q = (id, views, tendencia, dias = 3) => [{ id, quando: new Date(agora - dias * DIA).toISOString(), longo: false, tendencia }, { id, views }], w = [q("n1", 100), q("n2", 100), q("n3", 100), q("t1", 300, "a"), q("t2", 500, "a"), q("u1", 10, "b"), q("u2", 20, "b"), q("c1", 9e3, "c", 0)];
+  const te = tendencias(w.map((x) => x[0]), w.map((x) => x[1]), [{ inicio: "2026-12-10", nichos: [{ id: "a" }, { id: "b" }, { id: "c" }] }], agora)[0].nichos; assert.deepEqual(te.map((t) => t.veredito), ["manter", "trocar", "medindo"]); assert.equal(te[0].vezes, 4); assert.equal(te[2].criados, 1);
   assert.equal(funil([], [], T, [], agora).normal, null); console.log("funil ok");
 }

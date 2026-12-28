@@ -5,6 +5,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const lerEnv = (fab) => { const f = path.join(RAIZ, fab, ".env.local"); return Object.fromEntries((fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "").split(/\r?\n/).map((l) => l.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*?)\s*$/)).filter(Boolean).map((m) => [m[1], m[2].replace(/^["']|["']$/g, "")])); };
+export const hashtags = (t) => [...new Set((String(t || "").match(/#[\p{L}\p{N}_]{2,30}/gu) || []).map((x) => x.toLowerCase()))].slice(0, 12);
 async function pega(url, token, o = {}) {
   const r = await fetch(url, { ...o, headers: { ...(token ? { authorization: `Bearer ${token}` } : {}), ...o.headers }, signal: AbortSignal.timeout(25000) }), j = await r.json().catch(() => ({}));
   if (!r.ok || j.error) throw new Error(`HTTP ${r.status} ${String(j.error?.message || j.error || "").slice(0, 160)}`);
