@@ -1,0 +1,4320 @@
+{
+ "serie": "juca",
+ "formatos": [
+  "16x9"
+ ],
+ "tamanho": "medio",
+ "titulo": "E se você desenhasse e virasse real por 1 minuto?",
+ "vinheta": [
+  "E SE VOCÊ DESENHASSE",
+  "E VIRASSE REAL",
+  "POR 1 MINUTO?"
+ ],
+ "idade": 16,
+ "vitoria": 3,
+ "cortes": [
+  {
+   "cap": 1,
+   "titulo": "O galho rachou e ele só tem um giz que dura 1 minuto"
+  },
+  {
+   "cap": 3,
+   "titulo": "Ele desenhou um cachorro de 5 pernas e o cachorro latiu 😂"
+  }
+ ],
+ "capa": {
+  "texto": "1 MINUTO",
+  "lado": "esquerda",
+  "altura": "baixo",
+  "coisa": {
+   "tipo": "giz",
+   "tam": 1.1,
+   "gira": -10
+  },
+  "cena": {
+   "fundo": "parque",
+   "camera": "aberta",
+   "pessoas": [
+    {
+     "quem": "juca",
+     "x": 1380,
+     "y": 1320,
+     "tam": 1.75,
+     "cara": "susto",
+     "olha": "esquerda",
+     "pose": "aponta",
+     "mao": "giz"
+    },
+    {
+     "quem": "caio",
+     "x": 700,
+     "y": 800,
+     "tam": 0.55,
+     "cara": "susto",
+     "olha": "baixo",
+     "pose": "alto"
+    }
+   ],
+   "coisas": [
+    {
+     "tipo": "arvore",
+     "x": 470,
+     "tam": 2.2
+    }
+   ]
+  }
+ },
+ "textos": {
+  "youtube_titulo": "E se você desenhasse e virasse real por 1 minuto?",
+  "descricao": "Você é o pior desenhista da cidade, até o senhor da pipoca da praça te dar um giz amarelo. Tudo que você desenha vira de verdade, por um minuto, e ele só pede uma coisa: nunca desenhe para ganhar de ninguém.\n\nHistória inventada, com personagens inventados. Na vida real, nunca suba em árvore alta nem em galho fino: chame um adulto ou os bombeiros, no 193.\n\nE você? Se tivesse esse giz, você teria desenhado a estrela no concurso? Conta nos comentários.",
+  "tags": [
+   "e se",
+   "história animada",
+   "desenho animado",
+   "vai que juca",
+   "animação brasileira",
+   "história em segunda pessoa",
+   "giz mágico",
+   "desenho que vira real",
+   "caio"
+  ]
+ },
+ "desenhos": {
+  "giz": {
+   "centro": true,
+   "mao": 0.3,
+   "formas": [
+    [
+     "p",
+     "M-170 30L120 -70L160 20L-130 120Z",
+     "#ffd23a",
+     12
+    ],
+    [
+     "p",
+     "M120 -70Q200 -40 160 20Z",
+     "#fff2a8",
+     10
+    ],
+    [
+     "l",
+     "M-90 20L-60 95",
+     "#e0a810",
+     8
+    ],
+    [
+     "l",
+     "M0 -10L30 65",
+     "#e0a810",
+     8
+    ],
+    [
+     "l",
+     "M-140 40L90 -40",
+     "#fffbe0",
+     10
+    ],
+    [
+     "c",
+     215,
+     30,
+     10,
+     "#fff2a8",
+     4
+    ],
+    [
+     "c",
+     235,
+     -10,
+     7,
+     "#fff2a8",
+     4
+    ]
+   ]
+  },
+  "sanduiche": {
+   "centro": true,
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     0,
+     120,
+     200,
+     20,
+     "#3a2a40",
+     0
+    ],
+    [
+     "p",
+     "M-190 40Q-200 100 -150 110H150Q200 100 190 40Z",
+     "#e0a050",
+     12
+    ],
+    [
+     "p",
+     "M-200 30Q-120 70 -60 30Q0 70 60 30Q120 70 200 30L190 10H-190Z",
+     "#4fb35a",
+     10
+    ],
+    [
+     "r",
+     -185,
+     -20,
+     370,
+     36,
+     "#e8363d",
+     10,
+     10
+    ],
+    [
+     "r",
+     -190,
+     -50,
+     380,
+     34,
+     "#ffd23a",
+     8,
+     10
+    ],
+    [
+     "p",
+     "M-190 -50Q-190 -150 0 -150Q190 -150 190 -50Z",
+     "#e9a85a",
+     12
+    ],
+    [
+     "c",
+     -80,
+     -100,
+     7,
+     "#fff6e0",
+     3
+    ],
+    [
+     "c",
+     0,
+     -115,
+     7,
+     "#fff6e0",
+     3
+    ],
+    [
+     "c",
+     80,
+     -100,
+     7,
+     "#fff6e0",
+     3
+    ],
+    [
+     "l",
+     "M-140 -90Q-80 -130 0 -130",
+     "#ffd9a0",
+     9
+    ]
+   ]
+  },
+  "carrinho_pipoca": {
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     0,
+     8,
+     240,
+     20,
+     "#3a2a40",
+     0
+    ],
+    [
+     "r",
+     -130,
+     -100,
+     100,
+     100,
+     "#7c8aa8",
+     4,
+     11
+    ],
+    [
+     "r",
+     30,
+     -100,
+     100,
+     100,
+     "#7c8aa8",
+     4,
+     11
+    ],
+    [
+     "c",
+     -80,
+     -50,
+     14,
+     "#ffc21a",
+     6
+    ],
+    [
+     "c",
+     80,
+     -50,
+     14,
+     "#ffc21a",
+     6
+    ],
+    [
+     "r",
+     -190,
+     -300,
+     380,
+     200,
+     "#e8363d",
+     14,
+     12
+    ],
+    [
+     "r",
+     -160,
+     -470,
+     320,
+     180,
+     "#fff6f0",
+     10,
+     11
+    ],
+    [
+     "c",
+     -90,
+     -340,
+     30,
+     "#fff2c0",
+     6
+    ],
+    [
+     "c",
+     -30,
+     -360,
+     34,
+     "#fff2c0",
+     6
+    ],
+    [
+     "c",
+     40,
+     -340,
+     30,
+     "#fff2c0",
+     6
+    ],
+    [
+     "c",
+     100,
+     -365,
+     28,
+     "#fff2c0",
+     6
+    ],
+    [
+     "c",
+     5,
+     -405,
+     30,
+     "#fff2c0",
+     6
+    ],
+    [
+     "p",
+     "M-210 -470L0 -560L210 -470Z",
+     "#ffc21a",
+     12
+    ],
+    [
+     "t",
+     0,
+     -190,
+     64,
+     "PIPOCA",
+     "#fffaf0"
+    ],
+    [
+     "l",
+     "M-140 -450V-310",
+     "#ffffff",
+     9
+    ]
+   ]
+  },
+  "cama_elastica": {
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     0,
+     6,
+     330,
+     30,
+     "#3a2a40",
+     0
+    ],
+    [
+     "l",
+     "M-250 -150L-270 0M250 -150L270 0M-90 -130L-100 0M90 -130L100 0",
+     "#22141f",
+     18
+    ],
+    [
+     "e",
+     0,
+     -160,
+     320,
+     80,
+     "#ffd23a",
+     13
+    ],
+    [
+     "e",
+     0,
+     -164,
+     260,
+     56,
+     "#3d7bff",
+     10
+    ],
+    [
+     "l",
+     "M-230 -150L-260 -150M230 -150L260 -150M0 -100V-80",
+     "#e0a810",
+     9
+    ],
+    [
+     "l",
+     "M-180 -185Q0 -215 160 -190",
+     "#8fb6ff",
+     10
+    ]
+   ]
+  },
+  "cachorro_giz": {
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     0,
+     8,
+     230,
+     20,
+     "#3a2a40",
+     0
+    ],
+    [
+     "l",
+     "M-130 -60V0M-60 -50V0M20 -50V0M90 -60V0M150 -70L170 0",
+     "#ffd23a",
+     16
+    ],
+    [
+     "p",
+     "M-190 -140Q-200 -250 -40 -240Q140 -260 190 -150Q210 -50 60 -50Q-200 -30 -190 -140Z",
+     "#ffe680",
+     11
+    ],
+    [
+     "c",
+     190,
+     -230,
+     75,
+     "#ffe680",
+     11
+    ],
+    [
+     "c",
+     215,
+     -245,
+     12,
+     "#22141f",
+     0
+    ],
+    [
+     "c",
+     165,
+     -250,
+     9,
+     "#22141f",
+     0
+    ],
+    [
+     "l",
+     "M-190 -160Q-260 -240 -230 -300",
+     "#ffd23a",
+     14
+    ],
+    [
+     "p",
+     "M215 -185Q240 -150 225 -125Q205 -150 215 -185Z",
+     "#ff7a99",
+     6
+    ],
+    [
+     "l",
+     "M-120 -180Q-40 -220 60 -190",
+     "#fffbe0",
+     10
+    ]
+   ]
+  },
+  "bicicleta_quadrada": {
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     0,
+     8,
+     260,
+     20,
+     "#3a2a40",
+     0
+    ],
+    [
+     "r",
+     -270,
+     -170,
+     170,
+     170,
+     "#fff6c9",
+     6,
+     13
+    ],
+    [
+     "r",
+     100,
+     -170,
+     170,
+     170,
+     "#fff6c9",
+     6,
+     13
+    ],
+    [
+     "l",
+     "M-185 -85L-40 -240L110 -240L185 -85M-40 -240L0 -85L-185 -85M0 -85L110 -240",
+     "#ffd23a",
+     16
+    ],
+    [
+     "l",
+     "M-60 -260H0M110 -240L130 -300H180",
+     "#22141f",
+     14
+    ],
+    [
+     "c",
+     0,
+     -85,
+     16,
+     "#ffc21a",
+     8
+    ]
+   ]
+  }
+ },
+ "capitulos": [
+  {
+   "nome": "O galho rachou",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Você risca um círculo no chão da praça. E ele levanta. De verdade.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "esforco",
+         "olha": "baixo",
+         "pose": "baixa",
+         "mao": "giz"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cama_elastica",
+         "x": 1250,
+         "tam": 0.7,
+         "faz": "surge"
+        }
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "levanta",
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 520,
+         "cara": "susto",
+         "olha": "direita",
+         "pose": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cama_elastica",
+         "x": 1150,
+         "tam": 1.1,
+         "faz": "cresce"
+        }
+       ],
+       "efeitos": [
+        "clarao"
+       ],
+       "selo": {
+        "texto": "DE VERDADE!",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "brilho",
+         0
+        ],
+        [
+         "pop",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Lá em cima, o galho da mangueira racha. O Caio está pendurado nele.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 930,
+         "y": 640,
+         "tam": 0.5,
+         "cara": "susto",
+         "olha": "baixo",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "arvore",
+         "x": 700,
+         "tam": 2.2
+        }
+       ],
+       "treme": true,
+       "efeitos": [
+        "perigo"
+       ],
+       "sons": [
+        [
+         "ranger",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Caio",
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 930,
+         "y": 640,
+         "tam": 0.5,
+         "cara": "choro",
+         "olha": "baixo",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "arvore",
+         "x": 700,
+         "tam": 2.2
+        }
+       ],
+       "em": "caio",
+       "selo": {
+        "texto": "CRAC!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "quebra",
+         0.1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Oito metros de altura. E embaixo, só pedra.",
+     "cenas": [
+      {
+       "fundo": "raios:vermelho",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "susto",
+         "olha": "baixo",
+         "pose": "alto"
+        }
+       ],
+       "selo": {
+        "texto": "8 METROS",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "embaixo",
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1200,
+         "cara": "nervoso",
+         "olha": "cima",
+         "pose": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "pedra",
+         "x": 820,
+         "tam": 0.9
+        },
+        {
+         "tipo": "pedra",
+         "x": 560,
+         "tam": 0.6
+        }
+       ],
+       "em": "pedra"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Esse giz faz tudo virar de verdade. Por um minuto só.",
+     "cenas": [
+      {
+       "fundo": "raios:amarelo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "giz",
+         "x": 960,
+         "tam": 1.3,
+         "faz": "gira"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "minuto",
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "segura",
+         "mao": "giz"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 1300,
+         "texto": "60 s"
+        }
+       ],
+       "selo": {
+        "texto": "1 MINUTO",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E quem te deu esse giz está lá em cima.",
+     "pausa": 0.6,
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "cima",
+         "mao": "giz"
+        }
+       ],
+       "move": "mergulho",
+       "sons": [
+        [
+         "riser",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "lá",
+       "fundo": "parque",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 930,
+         "y": 640,
+         "tam": 0.5,
+         "cara": "preocupado",
+         "olha": "baixo",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "arvore",
+         "x": 700,
+         "tam": 2.2
+        }
+       ],
+       "move": "sai",
+       "efeitos": [
+        "escurece"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Juca Rabisco",
+   "musica": "alegre",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Seis anos antes, o Professor Nilton pede um cavalo na aula.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1250,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 600,
+         "cara": "decidido",
+         "olha": "baixo",
+         "faz": "senta",
+         "idade": 10
+        }
+       ],
+       "faixa": "SEIS ANOS ANTES",
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "cavalo",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "esforco",
+         "olha": "baixo",
+         "faz": "senta",
+         "mao": "papel",
+         "idade": 10
+        }
+       ],
+       "selo": {
+        "texto": "UM CAVALO",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "papel",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Que sofá bonito, Juca. Pena que eu pedi um cavalo.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "pose": "segura",
+         "mao": {
+          "tipo": "papel",
+          "texto": "CAVALO?"
+         }
+        },
+        {
+         "quem": "juca",
+         "x": 620,
+         "cara": "nervoso",
+         "olha": "direita",
+         "idade": 10
+        }
+       ]
+      },
+      {
+       "na": "cavalo",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "sofa",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "selo": {
+        "texto": "SOFÁ?",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "erro",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A turma ri. O Caio rasga o seu cavalo no meio.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1150,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "pose": "aponta",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "texto": "ri"
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "rasga",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "segura",
+         "mao": {
+          "tipo": "papel",
+          "texto": "SOFÁ"
+         },
+         "idade": 10
+        }
+       ],
+       "selo": {
+        "texto": "RASGA!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "papel",
+         0
+        ],
+        [
+         "quebra",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Juca Rabisco!",
+     "cenas": [
+      {
+       "fundo": "raios:rosa",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "aponta",
+         "idade": 10
+        }
+       ],
+       "selo": {
+        "texto": "RABISCO!",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "risos",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na saída, o senhor da pipoca abre a mão. Um giz amarelo, gasto na ponta.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 560,
+         "cara": "triste",
+         "olha": "direita",
+         "idade": 10
+        },
+        {
+         "quem": "senhor",
+         "x": 1000,
+         "cara": "calmo",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "carrinho_pipoca",
+         "x": 1400,
+         "tam": 0.9
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "amarelo",
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 900,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "oferece",
+         "mao": "giz"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhor",
+     "texto": "Mil círculos por dia. E nunca desenhe para ganhar de ninguém.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1100,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 620,
+         "cara": "surpreso",
+         "olha": "direita",
+         "mao": "giz",
+         "idade": 10
+        }
+       ],
+       "selo": {
+        "texto": "1000 POR DIA",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      },
+      {
+       "na": "nunca",
+       "fundo": "parque",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "desconfiado",
+         "olha": "frente",
+         "pose": "aponta"
+        }
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "O cachorro de cinco pernas",
+   "musica": "animada",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Em casa, você desenha um cachorro na calçada. Ele tem cinco pernas.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "esforco",
+         "olha": "baixo",
+         "pose": "baixa",
+         "mao": "giz",
+         "idade": 10
+        }
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "cinco",
+       "fundo": "rua",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cachorro_giz",
+         "x": 960,
+         "tam": 0.8
+        }
+       ],
+       "selo": {
+        "texto": "5 PERNAS",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E ele levanta. Abana o rabo. E lambe a sua cara.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 620,
+         "cara": "susto",
+         "olha": "direita",
+         "pose": "susto",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cachorro_giz",
+         "x": 1150,
+         "tam": 0.9,
+         "faz": "pula"
+        }
+       ],
+       "efeitos": [
+        "clarao"
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ],
+        [
+         "latido",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "lambe",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "gargalha",
+         "olha": "direita",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cachorro_giz",
+         "x": 1080,
+         "tam": 0.9,
+         "faz": "balanca"
+        }
+       ],
+       "selo": {
+        "texto": "SLURP!",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Vó! O desenho lambeu a minha cara!",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 640,
+         "cara": "surpreso",
+         "olha": "direita",
+         "pose": "aponta",
+         "idade": 10
+        },
+        {
+         "quem": "vo",
+         "x": 1220,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "cafe"
+        }
+       ],
+       "sons": [
+        [
+         "corrida",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Então lava essa cara antes do jantar.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 1000,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "pose": "cafe"
+        }
+       ],
+       "sons": [
+        [
+         "gole",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No dia seguinte, o Caio passa rindo pela calçada.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1500,
+         "ate": 1100,
+         "faz": "anda",
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cachorro_giz",
+         "x": 600,
+         "tam": 0.8
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Que batata com perna é essa, Rabisco?",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1150,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "pose": "aponta",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cachorro_giz",
+         "x": 700,
+         "tam": 0.8
+        }
+       ],
+       "selo": {
+        "texto": "BATATA?",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A batata late. O Caio corre. E a rua inteira fica de boca aberta.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cachorro_giz",
+         "x": 960,
+         "tam": 1.1,
+         "faz": "pula"
+        }
+       ],
+       "selo": {
+        "texto": "AU AU!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "latido",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "corre",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 900,
+         "ate": 1700,
+         "faz": "corre",
+         "cara": "susto",
+         "olha": "direita",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cachorro_giz",
+         "x": 500,
+         "faz": "vai",
+         "ate": [
+          1300,
+          965
+         ],
+         "tam": 0.8
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "corrida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "boca",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 700,
+         "cara": "surpreso",
+         "olha": "direita",
+         "pose": "susto"
+        },
+        {
+         "quem": "moco",
+         "x": 1250,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "pose": "susto"
+        }
+       ],
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Um minuto depois, o cachorro some. Sobra um rabisco no chão. E o Caio em cima de um carro.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cachorro_giz",
+         "x": 960,
+         "tam": 0.9,
+         "faz": "some"
+        }
+       ],
+       "selo": {
+        "texto": "PUF",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Caio",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "y": 700,
+         "cara": "nervoso",
+         "olha": "baixo",
+         "pose": "susto",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "carro",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Eu não vi nada. Ninguém viu nada.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "y": 700,
+         "cara": "nervoso",
+         "olha": "frente",
+         "pose": "segura",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "carro",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "selo": {
+        "texto": "NADA!",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Rodas quadradas",
+   "musica": "alegre",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Com dezesseis anos, você tem um giz mágico. E ainda desenha muito mal.",
+     "cenas": [
+      {
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "pose": "alto",
+         "mao": "giz"
+        }
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "mal",
+       "fundo": "quarto",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "baixo",
+         "mao": {
+          "tipo": "papel",
+          "texto": "GATO?"
+         }
+        }
+       ],
+       "sons": [
+        [
+         "erro",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você desenha um sanduíche. Dá a primeira mordida. E ele some.",
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "aponta",
+         "mao": "giz"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "sanduiche",
+         "x": 1200,
+         "tam": 0.8,
+         "faz": "surge"
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "mordida",
+       "fundo": "cozinha",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "frente",
+         "pose": "segura",
+         "mao": "sanduiche"
+        }
+       ],
+       "sons": [
+        [
+         "gole",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "some",
+       "fundo": "cozinha",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "frente",
+         "pose": "segura"
+        }
+       ],
+       "selo": {
+        "texto": "NHAC... NADA",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você desenha uma bicicleta. As rodas saem quadradas.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 620,
+         "cara": "orgulhoso",
+         "olha": "direita",
+         "pose": "aponta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bicicleta_quadrada",
+         "x": 1200
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "quadradas",
+       "fundo": "rua",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "bicicleta_quadrada",
+         "x": 960,
+         "tam": 1.2
+        }
+       ],
+       "selo": {
+        "texto": "QUADRADAS",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "erro",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você atravessa a praça assim. Tum. Tum. Tum. E no meio da rua, ela some.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 500,
+         "ate": 1400,
+         "faz": "pula",
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bicicleta_quadrada",
+         "x": 500,
+         "faz": "vai",
+         "ate": [
+          1400,
+          965
+         ],
+         "frente": true
+        }
+       ],
+       "selo": {
+        "texto": "TUM TUM TUM",
+        "onde": "esquerda",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "batida",
+         0
+        ],
+        [
+         "batida",
+         0.5
+        ],
+        [
+         "batida",
+         1
+        ]
+       ]
+      },
+      {
+       "na": "some",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "faz": "cai",
+         "cara": "susto",
+         "olha": "baixo"
+        }
+       ],
+       "sons": [
+        [
+         "queda",
+         0.1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você desenha um ônibus para não perder a prova. Sobem doze pessoas.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 420,
+         "cara": "orgulhoso",
+         "olha": "direita",
+         "pose": "aponta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1250,
+         "tam": 0.9,
+         "faz": "surge"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ],
+        [
+         "motor",
+         0.4
+        ]
+       ]
+      },
+      {
+       "na": "doze",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 700,
+         "cara": "feliz",
+         "olha": "direita",
+         "faz": "anda"
+        },
+        {
+         "quem": "moco",
+         "x": 1050,
+         "cara": "calmo",
+         "olha": "direita",
+         "faz": "anda"
+        },
+        {
+         "quem": "moca",
+         "x": 1400,
+         "cara": "calmo",
+         "olha": "direita",
+         "faz": "anda"
+        }
+       ],
+       "selo": {
+        "texto": "12 PESSOAS",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No primeiro ponto, ele some. Doze pessoas sentadas no ar. Depois no chão.",
+     "cenas": [
+      {
+       "na": "ar",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 600,
+         "faz": "senta",
+         "sem_cadeira": true,
+         "cara": "susto"
+        },
+        {
+         "quem": "moco",
+         "x": 960,
+         "faz": "senta",
+         "sem_cadeira": true,
+         "cara": "surpreso"
+        },
+        {
+         "quem": "moca",
+         "x": 1320,
+         "faz": "senta",
+         "sem_cadeira": true,
+         "cara": "susto"
+        }
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "chão",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 600,
+         "faz": "chao",
+         "cara": "bravo"
+        },
+        {
+         "quem": "moco",
+         "x": 960,
+         "faz": "chao",
+         "cara": "cansado"
+        },
+        {
+         "quem": "moca",
+         "x": 1320,
+         "faz": "chao",
+         "cara": "bravo"
+        }
+       ],
+       "treme": true,
+       "selo": {
+        "texto": "TUM!",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "quedona",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Menino, eu quero o meu troco!",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1150,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "nervoso",
+         "olha": "direita",
+         "pose": "susto"
+        }
+       ],
+       "selo": {
+        "texto": "TROCO!",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E todo dia, os mil círculos. Na calçada. Sem pular nenhum.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "baixo",
+         "pose": "baixa",
+         "mao": "giz"
+        }
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Sem",
+       "fundo": "raios:bege",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 960,
+         "valor": 1000,
+         "texto": "CÍRCULOS"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Caio, que agora senta atrás de você, vive com os dedos amarelos. Diz que é salgadinho de queijo.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "faz": "senta",
+         "cara": "desconfiado",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1160,
+         "faz": "senta",
+         "cara": "calmo",
+         "olha": "esquerda"
+        }
+       ],
+       "sons": [
+        [
+         "papel",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "amarelos",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "faz": "senta",
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "toca"
+        }
+       ],
+       "selo": {
+        "texto": "QUEIJO?",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E o senhor da pipoca nunca cobra a pipoca dele.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 600,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "segura"
+        },
+        {
+         "quem": "senhor",
+         "x": 1000,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "oferece"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "carrinho_pipoca",
+         "x": 1400,
+         "tam": 0.9
+        }
+       ],
+       "selo": {
+        "texto": "DE GRAÇA",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "moeda",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Por que o senhor não usa o giz?",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "desconfiado",
+         "olha": "direita"
+        },
+        {
+         "quem": "senhor",
+         "x": 1160,
+         "cara": "calmo",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "carrinho_pipoca",
+         "x": 1520,
+         "tam": 0.9
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhor",
+     "texto": "Eu desenho pior que você.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente"
+        }
+       ],
+       "sons": [
+        [
+         "plim",
+         0.3
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "A estrela da praça",
+   "musica": "epica",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Em dezembro, a praça faz o concurso de giz. O prêmio é uma vaga na escola de artes da capital.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 520,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "aponta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1150,
+         "texto": "CONCURSO|DE GIZ"
+        }
+       ],
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "vaga",
+       "fundo": "raios:azul",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "trofeu",
+         "x": 960,
+         "tam": 0.9,
+         "faz": "surge"
+        }
+       ],
+       "selo": {
+        "texto": "1 VAGA",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Caio passa a noite desenhando. Um mar inteiro. Com onda, sombra e peixe.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "baixo",
+         "pose": "baixa"
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "mar",
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "pose": "cintura"
+        }
+       ],
+       "selo": {
+        "texto": "UAU",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você não sabe desenhar mar. Mas sabe desenhar uma estrela. Torta.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "baixo",
+         "pose": "baixa",
+         "mao": "giz"
+        }
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Torta",
+       "fundo": "parque",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "estrela",
+         "x": 960,
+         "tam": 1,
+         "gira": 14
+        }
+       ],
+       "selo": {
+        "texto": "TORTA",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "erro",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você olha o giz amarelo. E esquece a regra.",
+     "pausa": 0.5,
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "baixo",
+         "mao": "giz"
+        }
+       ],
+       "move": "mergulho",
+       "sons": [
+        [
+         "riser",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "esquece",
+       "fundo": "raios:amarelo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "giz",
+         "x": 960,
+         "tam": 1.2,
+         "faz": "treme"
+        }
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A estrela levanta do chão. Sobe. E acende em cima da praça.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 720,
+         "cara": "susto",
+         "olha": "cima",
+         "pose": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "estrela",
+         "x": 1150,
+         "y": 560,
+         "faz": "flutua"
+        }
+       ],
+       "efeitos": [
+        "clarao"
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "acende",
+       "fundo": "ceu",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "estrela",
+         "x": 960,
+         "tam": 1.4,
+         "faz": "gira"
+        }
+       ],
+       "efeitos": [
+        "confete"
+       ],
+       "sons": [
+        [
+         "riser",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Que coisa linda! Como ele fez isso?",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 700,
+         "cara": "surpreso",
+         "olha": "cima",
+         "pose": "alto"
+        },
+        {
+         "quem": "moco",
+         "x": 1250,
+         "cara": "feliz",
+         "olha": "cima",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "estrela",
+         "x": 960,
+         "y": 280,
+         "tam": 0.6,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A praça inteira aplaude. Você ganha.",
+     "cenas": [
+      {
+       "fundo": "feira",
+       "camera": "aberta",
+       "publico": "grita",
+       "selo": {
+        "texto": "CAMPEÃO!",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "torcidona",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "ganha",
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "alto",
+         "mao": "trofeu"
+        }
+       ],
+       "efeitos": [
+        "confete"
+       ],
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Um minuto depois, a estrela some. Ninguém liga. Você já tem o troféu.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "calmo",
+         "olha": "cima",
+         "mao": "trofeu"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "estrela",
+         "x": 1200,
+         "y": 380,
+         "tam": 0.8,
+         "faz": "some"
+        }
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "troféu",
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "segura",
+         "mao": "trofeu"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.6,
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1200,
+         "cara": "triste",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "trofeu",
+         "x": 600,
+         "tam": 0.6
+        }
+       ],
+       "efeitos": [
+        "escurece"
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Caio não reclama. Ele só olha para o giz na sua mão. E vai embora.",
+     "musica": "triste",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1150,
+         "cara": "triste",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "preocupado",
+         "olha": "direita",
+         "mao": "giz"
+        }
+       ]
+      },
+      {
+       "na": "embora",
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1100,
+         "ate": 1800,
+         "faz": "anda",
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "À noite, chove. E a chuva apaga o mar dele inteiro.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "triste",
+         "olha": "baixo"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "apaga",
+       "fundo": "quarto",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "choro",
+         "olha": "baixo"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "chuva",
+        "sombra"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "O dedo amarelo",
+   "musica": "triste",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "No dia seguinte, o senhor da pipoca não sorri.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1100,
+         "cara": "triste",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "preocupado",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "carrinho_pipoca",
+         "x": 1450,
+         "tam": 0.9
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhor",
+     "texto": "Esse giz não é meu, Juca. É do Caio.",
+     "pausa": 0.8,
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "triste",
+         "olha": "esquerda"
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Caio",
+       "fundo": "parque",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "direita",
+         "mao": "giz"
+        }
+       ],
+       "move": "mergulho",
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhor",
+     "texto": "Eu dei para ele quando ele tinha dez anos. Mil círculos por dia.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 900,
+         "cara": "esforco",
+         "olha": "baixo",
+         "pose": "baixa",
+         "mao": "giz",
+         "idade": 10
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Mil",
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhor",
+     "texto": "No dia do cavalo rasgado, ele voltou chorando. E me devolveu.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "choro",
+         "olha": "baixo",
+         "pose": "oferece",
+         "mao": "giz",
+         "idade": 10
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "devolveu",
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 700,
+         "cara": "choro",
+         "olha": "direita",
+         "pose": "oferece",
+         "idade": 10
+        },
+        {
+         "quem": "senhor",
+         "x": 1150,
+         "cara": "triste",
+         "olha": "esquerda",
+         "mao": "giz"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhor",
+     "texto": "Pediu para eu dar para você. E nunca contar de quem era.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "triste",
+         "olha": "frente"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Por isso a pipoca de graça. E o dedo amarelo. Ele treina com giz de escola. Toda noite. Sem mágica nenhuma.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "pose": "toca"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "treina",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "baixo",
+         "pose": "baixa"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E você ganhou dele com o giz dele.",
+     "pausa": 0.6,
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "choro",
+         "olha": "baixo",
+         "mao": "giz"
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.8,
+     "cenas": [
+      {
+       "fundo": "raios:roxo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "giz",
+         "x": 960,
+         "tam": 1.1
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Um círculo perfeito",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Uma semana depois, a bola de um menino prende no alto da mangueira. O Caio sobe para buscar.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 1300,
+         "cara": "preocupado",
+         "olha": "cima",
+         "pose": "aponta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "arvore",
+         "x": 700,
+         "tam": 2.2
+        },
+        {
+         "tipo": "bola",
+         "x": 760,
+         "y": 260,
+         "tam": 0.35
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Caio",
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 930,
+         "y": 640,
+         "tam": 0.5,
+         "cara": "esforco",
+         "olha": "cima",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "arvore",
+         "x": 700,
+         "tam": 2.2
+        }
+       ],
+       "em": "caio",
+       "sons": [
+        [
+         "ranger",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E o galho racha.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 930,
+         "y": 640,
+         "tam": 0.5,
+         "cara": "susto",
+         "olha": "baixo",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "arvore",
+         "x": 700,
+         "tam": 2.2
+        }
+       ],
+       "em": "caio",
+       "treme": true,
+       "selo": {
+        "texto": "CRAC!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "efeitos": [
+        "perigo"
+       ],
+       "sons": [
+        [
+         "quebra",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Juca! Não dá para descer!",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 930,
+         "y": 640,
+         "tam": 0.5,
+         "cara": "choro",
+         "olha": "baixo",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "arvore",
+         "x": 700,
+         "tam": 2.2
+        }
+       ],
+       "em": "caio",
+       "sons": [
+        [
+         "gritos",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O bombeiro leva vinte minutos. O galho não aguenta nem um.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 700,
+         "cara": "nervoso",
+         "olha": "direita",
+         "pose": "segura",
+         "mao": "celular"
+        }
+       ],
+       "selo": {
+        "texto": "20 MIN",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "galho",
+       "fundo": "raios:vermelho",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "60 s",
+         "tam": 1.1
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você pensa numa cama elástica. Mas ela tem perna, mola e pano. Você nunca acertou nada disso.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "cima",
+         "mao": "giz"
+        }
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "nunca",
+       "fundo": "raios:bege",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "bicicleta_quadrada",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "selo": {
+        "texto": "SOCORRO",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "erro",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Aí você lembra. Cama elástica é só um círculo grande. E você risca círculo faz seis anos.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente",
+         "mao": "giz"
+        }
+       ],
+       "move": "mergulho",
+       "sons": [
+        [
+         "riser",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "círculo",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "baixo",
+         "pose": "baixa",
+         "mao": "giz",
+         "idade": 10
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "selo": {
+        "texto": "6 ANOS",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Primeira volta. O chão está molhado. O giz escorrega.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "baixo",
+         "pose": "baixa",
+         "mao": "giz",
+         "faz": "corre"
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "escorrega",
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "baixo",
+         "pose": "baixa",
+         "mao": "giz"
+        }
+       ],
+       "selo": {
+        "texto": "ESCORREGA",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "erro",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Segunda volta. O giz quebra no meio. Sobra um toco do tamanho de um dedo.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "giz",
+         "x": 960,
+         "tam": 0.6,
+         "faz": "treme"
+        }
+       ],
+       "selo": {
+        "texto": "TEC!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "quebra",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "toco",
+       "fundo": "parque",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "baixo",
+         "mao": {
+          "tipo": "giz",
+          "tam": 0.5
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você fecha o círculo com a ponta do dedo. E ele levanta. Redondo. Perfeito.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "esforco",
+         "olha": "baixo",
+         "pose": "baixa"
+        }
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "levanta",
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 500,
+         "cara": "surpreso",
+         "olha": "direita",
+         "pose": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cama_elastica",
+         "x": 1150,
+         "tam": 1.2,
+         "faz": "cresce"
+        }
+       ],
+       "efeitos": [
+        "clarao"
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ],
+        [
+         "boom",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Pula! Agora!",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1350,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "pose": "aponta"
+        },
+        {
+         "quem": "caio",
+         "x": 870,
+         "y": 640,
+         "tam": 0.5,
+         "cara": "susto",
+         "olha": "baixo",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "arvore",
+         "x": 640,
+         "tam": 2.2
+        },
+        {
+         "tipo": "cama_elastica",
+         "x": 700,
+         "tam": 1
+        }
+       ],
+       "selo": {
+        "texto": "PULA!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Caio pula. Afunda no pano. E quica alto demais.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 900,
+         "y": 860,
+         "cara": "susto",
+         "olha": "baixo",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cama_elastica",
+         "x": 900,
+         "tam": 1.1
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "voo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "quica",
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "y": 350,
+         "cara": "susto",
+         "olha": "baixo",
+         "pose": "alto",
+         "faz": "voa"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cama_elastica",
+         "x": 960,
+         "tam": 1.1
+        }
+       ],
+       "selo": {
+        "texto": "BOING!",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Faltam cinco segundos. Quatro. Três.",
+     "cenas": [
+      {
+       "fundo": "raios:vermelho",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "5 s",
+         "tam": 1.1
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Quatro",
+       "fundo": "parque",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "cima"
+        }
+       ],
+       "treme": true
+      },
+      {
+       "na": "Três",
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "y": 650,
+         "cara": "susto",
+         "olha": "baixo",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cama_elastica",
+         "x": 960,
+         "tam": 1.1,
+         "faz": "treme"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele cai de novo no pano. Você puxa o braço dele. E a cama some embaixo de vocês.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1150,
+         "cara": "esforco",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "empurra"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cama_elastica",
+         "x": 1050,
+         "tam": 1.1
+        }
+       ],
+       "junto": true,
+       "sons": [
+        [
+         "impacto",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "some",
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "faz": "chao",
+         "cara": "susto"
+        },
+        {
+         "quem": "caio",
+         "x": 1150,
+         "faz": "chao",
+         "cara": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cama_elastica",
+         "x": 960,
+         "tam": 1.1,
+         "faz": "some"
+        }
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ],
+        [
+         "queda",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.4,
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "faz": "chao",
+         "cara": "cansado"
+        },
+        {
+         "quem": "caio",
+         "x": 1150,
+         "faz": "chao",
+         "cara": "cansado"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "arvore",
+         "x": 450,
+         "tam": 2.2
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "moca",
+     "texto": "Eles estão bem! Os dois!",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "efeitos": [
+        "confete"
+       ],
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Quarenta anos de pipoca",
+   "musica": "calma",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Na grama, você entrega o toco de giz para o Caio.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "faz": "chao",
+         "cara": "calmo",
+         "olha": "direita",
+         "pose": "oferece",
+         "mao": {
+          "tipo": "giz",
+          "tam": 0.5
+         }
+        },
+        {
+         "quem": "caio",
+         "x": 1160,
+         "faz": "chao",
+         "cara": "surpreso",
+         "olha": "esquerda"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "É seu. Sempre foi. A vaga também.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "triste",
+         "olha": "direita",
+         "mao": {
+          "tipo": "giz",
+          "tam": 0.5
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Fica com o giz. Eu desenho melhor sem.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "esquerda"
+        }
+       ],
+       "sons": [
+        [
+         "plim",
+         0.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na segunda, ele embarca para a capital. Com um caderno cheio de círculos.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 700,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "segura",
+         "mao": {
+          "tipo": "livro",
+          "texto": "OOO"
+         }
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 1350,
+         "tam": 0.8
+        }
+       ],
+       "sons": [
+        [
+         "motor",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "círculos",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "alto"
+        }
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "À tarde, você vai pagar uma pipoca. E o carrinho do senhor some. Na sua frente.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 600,
+         "cara": "feliz",
+         "olha": "direita",
+         "mao": "moeda"
+        },
+        {
+         "quem": "senhor",
+         "x": 1000,
+         "cara": "calmo",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "carrinho_pipoca",
+         "x": 1400,
+         "tam": 0.9
+        }
+       ],
+       "sons": [
+        [
+         "moeda",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "some",
+       "fundo": "parque",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 600,
+         "cara": "susto",
+         "olha": "direita",
+         "pose": "susto"
+        },
+        {
+         "quem": "senhor",
+         "x": 1000,
+         "cara": "calmo",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "carrinho_pipoca",
+         "x": 1400,
+         "tam": 0.9,
+         "faz": "some"
+        }
+       ],
+       "selo": {
+        "texto": "PUF",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele tira um giz amarelo do bolso. E desenha outro. Com as rodas quadradas.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "segura",
+         "mao": "giz"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "quadradas",
+       "fundo": "parque",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "carrinho_pipoca",
+         "x": 960,
+         "tam": 1,
+         "faz": "surge"
+        }
+       ],
+       "selo": {
+        "texto": "QUADRADAS",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhor",
+     "texto": "Quarenta anos, Juca. Um carrinho por minuto.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1150,
+         "cara": "orgulhoso",
+         "olha": "esquerda",
+         "pose": "cintura"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "surpreso",
+         "olha": "direita"
+        }
+       ],
+       "selo": {
+        "texto": "40 ANOS",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Debaixo do balcão, tem uma caixa. Cheia de giz amarelo.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "caixa",
+         "x": 960,
+         "texto": "GIZ",
+         "tam": 1
+        }
+       ],
+       "sons": [
+        [
+         "caixa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Cheia",
+       "fundo": "raios:amarelo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "giz",
+         "x": 760,
+         "tam": 0.9,
+         "gira": -20
+        },
+        {
+         "tipo": "giz",
+         "x": 1160,
+         "tam": 0.9,
+         "gira": 25
+        }
+       ],
+       "efeitos": [
+        "confete"
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhor",
+     "texto": "Vai uma pipoca? Come rápido.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "oferece"
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E você? Se tivesse esse giz, você teria desenhado a estrela no concurso? Conta nos comentários.",
+     "cenas": [
+      {
+       "fundo": "parque",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "mao": "giz"
+        }
+       ]
+      },
+      {
+       "na": "Conta",
+       "fundo": "raios:amarelo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "estrela",
+         "x": 960,
+         "tam": 1,
+         "faz": "flutua"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
