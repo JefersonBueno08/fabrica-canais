@@ -398,6 +398,16 @@
    ],
    "o_que": "História nova todo dia às 18h, no lugar de duas por semana. Quarta e sábado são grandes; nos outros dias, de 4 a 6 minutos. Cada uma rende dois vídeos em pé no dia seguinte, às 12h e às 20h.",
    "por_que": "O dono pediu vídeo todo dia. As pessoas assistem de 3 a 4 minutos, e os cortes em pé são o que mais traz gente."
+  },
+  {
+   "data": "2026-12-27",
+   "canais": [
+    "lendas",
+    "nico",
+    "juca"
+   ],
+   "o_que": "Painel viral no ar: você manda a ideia pelo celular, o Claude responde ali mesmo, e a tela mostra o que deu certo, o que não deu, ideias completas e por que outros vídeos viralizaram.",
+   "por_que": "O dono quer mandar ideias de qualquer lugar e ver, num lugar só, o que aproxima cada vídeo de viralizar."
   }
  ]
 }

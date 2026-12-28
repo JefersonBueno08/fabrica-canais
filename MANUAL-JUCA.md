@@ -43,6 +43,9 @@ Escreva 5 ideias em uma linha e fique com a que passa em todas:
 - O motivo escondido é amor, medo de perder, vergonha ou culpa, nunca vingança ou arma. O Juca pode ficar forte, rápido ou esperto, mas vence sem bater em ninguém.
 - É brasileira: feira, ônibus, padaria, escola, varanda, rua.
 
+### Ideias aprovadas pelo dono (Painel viral, 27/12/2026)
+`radar/ideias-aprovadas.json` guarda as ideias que o dono escolheu, com história, virada, final e o dia (`para`). **Elas vêm antes de qualquer outra ideia.** Se há uma do seu canal com `para` igual ao dia que você está escrevendo, ou já vencida, e nenhum `roteiro.json` da fila tem `"ideia": "<id>"`, escreva essa história e ponha `"ideia": "<id>"` no topo do roteiro. Melhore as falas à vontade, mas mantenha a premissa e a virada. Leia também `radar/painel-viral.json`: o que deu certo, o que não deu e o que vamos fazer em cada canal.
+
 ## 2. As peças da história (escreva antes das cenas, só para você)
 1. **O desejo**: o que o Juca passa a conseguir fazer, a regra ou o objeto, e quem entregou. Antes disso ele é o último em tudo e riem dele.
 2. **O preço**: três problemas engraçados do dia a dia, cada um maior que o anterior.

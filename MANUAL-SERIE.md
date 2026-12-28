@@ -143,6 +143,9 @@ As ideias que o dono manda pela aba "Mandar ideia" do painel chegam em `radar/pe
 - Pedido marcado para outro dia: ao escrever esse dia, procure em `radar/respostas.json` o que você prometeu e cumpra. Copie a ideia na resposta em poucas palavras, para dar para cumprir depois.
 - Não mexa em `radar/pedidos.json`: o sistema tira de lá o que já foi respondido. Se o `id` já estiver em `radar/respostas.json`, já foi atendido.
 
+### Ideias aprovadas pelo dono (Painel viral, 27/12/2026)
+`radar/ideias-aprovadas.json` guarda as ideias que o dono escolheu, com história, virada, final e o dia (`para`). **Elas vêm antes de qualquer outra ideia.** Se há uma do seu canal com `para` igual ao dia que você está escrevendo, ou já vencida, e nenhum `roteiro.json` da fila tem `"ideia": "<id>"`, escreva essa história e ponha `"ideia": "<id>"` no topo do roteiro. Melhore as falas à vontade, mas mantenha a premissa e a virada. Leia também `radar/painel-viral.json`: o que deu certo, o que não deu e o que vamos fazer em cada canal.
+
 ### Datas
 Quem manda no dia e na hora é o `agendar.json`, não o nome da pasta: antes de escrever, veja nos `agendar.json` quais horários já estão ocupados. Horário ocupado não ganha outro vídeo.
 

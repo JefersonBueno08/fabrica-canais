@@ -1,0 +1,48 @@
+{
+ "quando": "2026-12-27T21:50:00-03:00",
+ "resumo": "Regra simples do dia a dia com um castigo faz as pessoas pararem. Ideia bonita, mas sem perigo, quase ninguém vê. É nisso que as próximas histórias foram escritas.",
+ "canais": {
+  "lendas": {
+   "certo": [
+    { "titulo": "Todo mundo espirra quando falam mal dele", "numero": "2.438 views", "por_que": "Todo mundo já teve essa dúvida. A regra cabe em uma frase e a pessoa pensa nela mesma na hora." },
+    { "titulo": "Quem deixa a louça suja fica invisível", "numero": "1.610 views", "por_que": "Coisa que toda casa tem, com um castigo absurdo já no título." },
+    { "titulo": "A Cuca só entra onde ninguém está cantando (Parte 1)", "numero": "62% assistido", "por_que": "Regra de sobrevivência com perigo de verdade: a pessoa fica para saber se a regra falha." }
+   ],
+   "errado": [
+    { "titulo": "A música do rio só toca pra quem está sozinho", "numero": "19 views", "por_que": "É poético, mas não tem risco nem pergunta. Nada obriga a ficar." },
+    { "titulo": "As Partes 2 soltas", "numero": "de 4 a 634 views", "por_que": "Quem não viu a Parte 1 não entende o começo. Agora toda parte abre com o perigo e explica a regra em uma frase." }
+   ],
+   "fazer": ["Trilogia “Nunca…”: uma regra, um perigo, três partes que terminam no pior momento.", "Gente comum no lugar do Saci e do Lobisomem.", "Sem música: a voz calma e os sons da casa fazem o medo."]
+  },
+  "nico": {
+   "certo": [
+    { "titulo": "Por que o panetone custa mais hoje do que ontem?", "numero": "1.515 views, 67% assistido", "por_que": "Pergunta que a pessoa já fez no mercado naquela semana." },
+    { "titulo": "Ela pagou só cem reais da fatura de quinhentos", "numero": "97% assistido", "por_que": "Começa com um erro comum e dá medo do que vem depois. Quase todo mundo foi até o fim." },
+    { "titulo": "Se o dinheiro acaba, chove na sua cabeça", "numero": "1.464 views", "por_que": "Transforma o aperto do fim do mês em uma coisa que dá para ver." }
+   ],
+   "errado": [
+    { "titulo": "Conta de padaria e lucro do Téo", "numero": "de 0 a 330 views", "por_que": "É problema do Téo, não de quem assiste. Falta a pessoa se ver ali." },
+    { "titulo": "O Téo recebeu metade antes de assar", "numero": "32% assistido", "por_que": "Conta o final na primeira frase, e não sobra motivo para ficar." }
+   ],
+   "fazer": ["Toda história parte de um erro que a pessoa já cometeu com dinheiro.", "O valor aparece na primeira frase e vai piorando.", "A saída fica guardada para o fim, com uma conta fácil de repetir em casa."]
+  },
+  "juca": {
+   "certo": [
+    { "titulo": "Ele só tem 3 palavras para salvar o Caio", "numero": "89% assistido", "por_que": "Um limite, um relógio e alguém em perigo na mesma frase." },
+    { "titulo": "Juca Mudo falou pela primeira vez em 6 anos", "numero": "1.350 views", "por_que": "Muito tempo de espera e a recompensa logo ali." }
+   ],
+   "errado": [
+    { "titulo": "Os vídeos deitados", "numero": "de 5 a 179 views", "por_que": "Quem abre assiste bastante (até 6 minutos), mas quase ninguém recebe. O canal tem 16 inscritos e poucos vídeos para o YouTube comparar." }
+   ],
+   "fazer": ["História nova todo dia às 18h.", "Dois vídeos em pé por história, para trazer gente até o deitado.", "Mudar quem guarda o segredo: não ser sempre a Vó."]
+  }
+ },
+ "ideias": [
+  { "canal": "lendas", "titulo": "Nunca atenda quando a SUA voz chamar do quintal", "historia": "O Tonho acabou de mudar para a casa da avó. Na porta tem três regras, e a última está riscada. Na primeira noite, ele ouve a própria voz pedindo ajuda no quintal.", "virada": "A voz só repete frases que ele já falou. Até que ela diz uma que ele ainda não disse.", "final": "Ele entende que a voz não imita: ela avisa. E a frase nova é um pedido para ele sair da casa agora.", "por_que": "Regra proibida, pista plantada no começo e final que muda tudo o que a pessoa viu." },
+  { "canal": "lendas", "titulo": "Nunca durma com o relógio do corredor PARADO", "historia": "Toda noite alguém da casa precisa dar corda. A Nina esquece uma vez, e na manhã seguinte ninguém lembra que ela tem um irmão.", "virada": "Cada minuto parado apaga uma lembrança. O relógio já tinha parado antes, na noite em que ela nasceu.", "final": "Ela descobre de quem a família inteira se esqueceu para que ela ficasse.", "por_que": "Tem relógio correndo, perda dentro da família e uma pergunta que só o último segundo responde." },
+  { "canal": "nico", "titulo": "Ele pagou o mínimo por 12 meses. Olha o tamanho da dívida", "historia": "O Beto passa mil reais no cartão e paga só o mínimo. A dívida mora na casa dele, e a cada mês precisa de um cômodo maior.", "virada": "Ele descobre que pagou mais do que gastou, e a dívida continua sentada no sofá.", "final": "Uma ligação para trocar a dívida por parcelas fixas faz ela caber de novo numa caixa de sapato.", "por_que": "Erro que muita gente comete agora, com um número que só cresce na tela." },
+  { "canal": "nico", "titulo": "Quem empresta para parente assina com o coração", "historia": "O Davi empresta 800 reais para o primo. Cada desculpa que ele ouve vira um tijolo entre os dois na mesa do almoço.", "virada": "O muro não era do primo: metade dos tijolos era do que o Davi não teve coragem de falar.", "final": "Uma combinação simples, com data e valor, derruba o muro. E o almoço de domingo volta.", "por_que": "Todo mundo já emprestou ou já pediu. Vai dar briga boa nos comentários." },
+  { "canal": "juca", "titulo": "E se você só pudesse dar 1.000 passos por dia?", "historia": "O Juca ganha um contador que trava as pernas no passo mil. Ele vira um gênio dos atalhos e fica famoso na escola.", "virada": "Faltam 40 passos, e o Caio está do outro lado da rua sem ver o carro.", "final": "Os passos que ele guardou por anos eram de outra pessoa, que parou de andar para ele poder correr.", "por_que": "Mesmo motor do vídeo de 89%: limite, contagem na tela e alguém para salvar." },
+  { "canal": "juca", "titulo": "Ele guardou a mesma cadeira vazia por 5 anos", "historia": "Todo dia, na cantina, o Juca segura um lugar e não deixa ninguém sentar. A escola inteira ri e inventa apostas.", "virada": "Um aluno novo senta sem perguntar. E sabe o nome de quem o Juca estava esperando.", "final": "A cadeira nunca foi para quem foi embora. Foi um pedido de quem ficou.", "por_que": "Mistério em uma imagem só: todo mundo quer saber de quem é a cadeira." }
+ ]
+}

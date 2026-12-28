@@ -8,12 +8,12 @@ import assert from "node:assert";
 import { fileURLToPath } from "node:url";
 import { lerEnv } from "./metricas.mjs";
 const RADAR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../radar"), SITE = "https://lendas.admei.cloud/api.php", DESDE = "2026-12-16T03:30:00-03:00";
-const limpa = (t) => String(t || "").replace(/\S+@\S+\.\S+/g, "[contato]").replace(/@[\w.]+/g, "@...").replace(/https?:\/\/\S+/g, "").replace(/\+?\d[\d\s().-]{8,}\d/g, "[número]").replace(/\s+/g, " ").trim().slice(0, 600);
+const limpa = (t) => String(t || "").replace(/\S+@\S+\.\S+/g, "[contato]").replace(/@[\w.]+/g, "@...").replace(/https?:\/\/\S+/g, "").replace(/\+?\d[\d\s().-]{8,}\d/g, "[número]").replace(/\s+/g, " ").trim().slice(0, 1800);
 const deVideo = (l) => { try { const u = new URL(l); return u.protocol === "https:" && /(^|\.)(youtube\.com|youtu\.be|tiktok\.com|instagram\.com)$/.test(u.hostname) ? u.href : null; } catch { return null; } };
 export function separa(refs, respostas) {
   const abertas = refs.filter((r) => r.status !== "usada" && !r.resposta);
   return { marcar: abertas.filter((r) => respostas[r.id]), antigas: abertas.filter((r) => !(new Date(r.criado) >= new Date(DESDE))).length,
-    pedidos: abertas.filter((r) => !respostas[r.id] && new Date(r.criado) >= new Date(DESDE)).map((r) => { const m = String(r.nota || "").match(/^\[(LENDAS|NICO|JUCA)\]\s*/); return { id: r.id, canal: m ? m[1].toLowerCase() : "lendas", tipo: r.tipo, quando: r.criado, nota: limpa(String(r.nota || "").slice(m ? m[0].length : 0)), link: deVideo(r.link), mandou_arquivo: !!r.arquivo }; }) };
+    pedidos: abertas.filter((r) => !respostas[r.id] && new Date(r.criado) >= new Date(DESDE)).map((r) => { const m = String(r.nota || "").match(/^\[(LENDAS|NICO|JUCA|TODOS)\]\s*/); return { id: r.id, canal: m ? m[1].toLowerCase() : "lendas", tipo: r.tipo, quando: r.criado, nota: limpa(String(r.nota || "").slice(m ? m[0].length : 0)), link: deVideo(r.link), mandou_arquivo: !!r.arquivo }; }) };
 }
 if (process.argv.includes("--teste")) {
   const c = "2026-12-17T10:00:00-03:00", s = separa([{ id: "a", nota: "[NICO] fala de fiado, me liga 11 98888-7777 ou eu@x.com", criado: c, link: "https://youtu.be/abc" }, { id: "b", nota: "x", criado: c }, { id: "c", nota: "velha", criado: "2026-12-01T10:00:00-03:00" }, { id: "d", status: "usada", criado: c }, { id: "e", nota: "guardei R$ 1.200", criado: c, link: "https://mal.com/youtube.com" }], { b: "entra dia 18" });

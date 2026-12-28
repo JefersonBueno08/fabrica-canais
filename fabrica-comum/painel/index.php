@@ -27,9 +27,9 @@ $pct = fn($a, $b) => $b > 0 ? number_format(100 * $a / $b, 1, ',', '.') . '%' : 
 $estado = is_file(__DIR__ . '/data/estado.json') ? json_decode(file_get_contents(__DIR__ . '/data/estado.json'), true) : null;
 // dois canais no mesmo painel: ?canal=lendas (padrão) ou ?canal=nico
 $CANAIS = [
-  'lendas' => ['nome' => 'Lendas do Brasil', 'h1' => 'LENDAS <em>DO BRASIL</em>', 'yt' => 'https://www.youtube.com/@lendasdobrasilanoite', 'tt' => 'https://www.tiktok.com/@lendas.do.brasill', 'tag' => 'LENDAS', 'cor' => '#ff6a3d', 'horario' => 'Meta: 4 vídeos por dia (8h história completa, 12h Parte 1, 18h Parte 2, 20h O Novo Léo com votação). Domingo às 10h: maratona deitada no YouTube', 'tema' => 'formato'],
-  'nico' => ['nome' => 'Grana com Nico', 'h1' => 'GRANA <em>COM NICO</em>', 'yt' => 'https://www.youtube.com/@GranacomNico', 'tt' => 'https://www.tiktok.com/@grana.com.nico', 'tag' => 'NICO', 'cor' => '#f5c518', 'horario' => 'Meta: 4 vídeos por dia, todos os dias (8h, 12h, 18h novela com votação, 20h). Seg, qua e sex às 20h: maratona deitada no YouTube', 'tema' => 'formato'],
-  'juca' => ['nome' => 'Vai Que, Juca', 'h1' => 'VAI QUE, <em>JUCA</em>', 'yt' => 'https://www.youtube.com/@vaiquejuca', 'tt' => 'https://www.tiktok.com/@vaiquejuca', 'tag' => 'JUCA', 'cor' => '#3ecf8e', 'horario' => 'História longa quarta e sábado às 18h, e um corte em pé todo dia ao meio-dia. Domingo às 15h, um corte também sai no Lendas', 'tema' => 'formato'],
+  'lendas' => ['nome' => 'Lendas do Brasil', 'h1' => 'LENDAS <em>DO BRASIL</em>', 'yt' => 'https://www.youtube.com/@lendasdobrasilanoite', 'tt' => 'https://www.tiktok.com/@lendas.do.brasill', 'tag' => 'LENDAS', 'cor' => '#ff6a3d', 'horario' => 'Todo dia: 8h história completa, 12h e 18h as partes do “Nunca…”, 20h O Novo Léo. Deitado às 19h; no fim de cada trilogia, a história inteira às 14h', 'tema' => 'formato'],
+  'nico' => ['nome' => 'Grana com Nico', 'h1' => 'GRANA <em>COM NICO</em>', 'yt' => 'https://www.youtube.com/@GranacomNico', 'tt' => 'https://www.tiktok.com/@grana.com.nico', 'tag' => 'NICO', 'cor' => '#f5c518', 'horario' => 'Todo dia: 8h, 12h e 20h em pé, e a história das 12h também deitada às 19h', 'tema' => 'formato'],
+  'juca' => ['nome' => 'Vai Que, Juca', 'h1' => 'VAI QUE, <em>JUCA</em>', 'yt' => 'https://www.youtube.com/@vaiquejuca', 'tt' => 'https://www.tiktok.com/@vaiquejuca', 'tag' => 'JUCA', 'cor' => '#3ecf8e', 'horario' => 'Todo dia às 18h uma história deitada, e dois vídeos em pé dela no dia seguinte, 12h e 20h. Domingo às 15h, um deles também sai no Lendas', 'tema' => 'formato'],
 ];
 $cn = isset($CANAIS[$_GET['canal'] ?? '']) ? $_GET['canal'] : 'lendas';
 $C = $CANAIS[$cn];
@@ -256,7 +256,7 @@ $ultDia = $serieDia ? end($serieDia)['dia'] : null;
 $DADOS = ['diario' => array_map(fn($d) => ['dia' => $d['dia'], 'views' => (int)$d['views'], 'saldo' => (int)$fs($d)], $serieDia),
   'pontos' => array_values(array_map(fn($v) => ['t' => $v['titulo'], 'x' => min(100, round($v['retencao_pct'], 1)), 'y' => (int)$v['views'], 'nova' => isset($novela[$v['id']])], array_filter($shorts, fn($v) => isset($v['retencao_pct'])))),
   'rede' => array_map(fn($S) => array_map(fn($p) => ['t' => $p['titulo'], 'c' => $p['conta'], 'q' => $p['quando'], 'v' => (int)$p['views'], 'r' => $p['likes'] + $p['comentarios']], array_reverse(array_values(array_filter($S['posts'], fn($p) => $p['conta'] !== 'antes')))), ['tiktok' => $TT, 'instagram' => $IG])];
-$MENU = ['Dia a dia' => ['tudo' => ['Hoje em tudo', 'agenda'], 'geral' => ['Início', 'casa'], 'publico' => ['Votos', 'voto'], 'calendario' => ['Agenda', 'agenda'], 'publicados' => ['Publicados', 's-ok']], 'Números' => ['shorts' => ['YouTube', 'youtube'], 'instagram' => ['Instagram', 'instagram'], 'tiktok' => ['TikTok', 'tiktok']], 'Melhorar' => ['funil' => ['Funil e testes', 'funil'], 'radar' => ['Possíveis virais', 'radar'], 'semana' => ['Semana', 'grafico'], 'refs' => ['Mandar ideia', 'ideia']]];
+$MENU = ['Dia a dia' => ['viral' => ['Painel viral', 'ideia'], 'tudo' => ['Hoje em tudo', 'agenda'], 'geral' => ['Início', 'casa'], 'publico' => ['Votos', 'voto'], 'calendario' => ['Agenda', 'agenda'], 'publicados' => ['Publicados', 's-ok']], 'Números' => ['shorts' => ['YouTube', 'youtube'], 'instagram' => ['Instagram', 'instagram'], 'tiktok' => ['TikTok', 'tiktok']], 'Melhorar' => ['funil' => ['Funil e testes', 'funil'], 'radar' => ['Possíveis virais', 'radar'], 'semana' => ['Semana', 'grafico'], ]];
 if ($cn === 'juca') unset($MENU['Dia a dia']['publico']); // sem votação neste canal
 if ($cn === 'juca') $MENU['Números']['shop'] = ['TikTok Shop', 'tiktok']; // vídeos com produto, só na @vaiquejuca
 $SHOP = $estado['tiktokShop'] ?? ['videos' => [], 'vitrine' => []];
@@ -344,6 +344,9 @@ ul.dicas{margin:0;padding-left:20px;display:grid;gap:8px}.vazio{color:var(--apag
 .grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:24px;align-items:start}label{display:block;font-size:15px;font-weight:600;margin:14px 0 6px}
 input,select,textarea{width:100%;background:var(--noite);color:var(--texto);border:1px solid #8468ad;border-radius:12px;padding:12px;min-height:48px;font:inherit}textarea{min-height:110px}#busca{max-width:280px}.filtros select{width:auto}
 .bt{background:var(--canal);color:var(--tinta);border:0;border-radius:12px;min-height:50px;padding:0 20px;font:700 16px var(--fx);cursor:pointer;width:100%;margin-top:16px}.bt:hover{filter:brightness(1.1)}.bt:disabled{opacity:.5}.votos{display:flex;gap:10px;flex-wrap:wrap}.voto{width:auto;margin:0;background:var(--sup2);border:1px solid var(--canal)}
+.placar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:16px}.placar a{display:flex;flex-direction:column;gap:2px;padding:18px 20px;border-radius:18px;background:var(--sup);color:var(--texto);text-decoration:none;font-size:15px}.placar a:hover{background:var(--sup2)}.placar .n{color:var(--c);font-weight:700}.placar b{font:900 38px/1.1 var(--ft)}
+.conversa{list-style:none;margin:0;padding:0;display:grid;gap:18px;max-height:720px;overflow-y:auto}.conversa li{display:grid;gap:8px}.eu,.ele{max-width:88%;padding:12px 16px;overflow-wrap:anywhere}.eu small,.ele small{display:block;font-weight:700}.eu{justify-self:end;background:var(--sup2);border-radius:18px 18px 4px 18px}.ele{justify-self:start;background:var(--texto);color:var(--tinta);border-radius:18px 18px 18px 4px}.ele small{color:#5b4579}.ele.espera{background:none;border:1px dashed var(--linha);color:var(--apagado);display:flex;gap:8px;align-items:center}
+.licao summary{cursor:pointer;font:800 19px var(--ft);color:var(--c);min-height:32px}.tres{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:14px}.tres ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:14px}.tres small{display:block}.ideias details{width:100%}.ideias summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline;text-underline-offset:3px}.ideias details p{margin-bottom:8px}.quero{margin-top:auto}.leitura h4{margin:6px 0 10px}.leitura p{margin:0 0 10px}
 .aviso{font-size:15px;margin-top:10px;min-height:22px}.refs{display:grid;gap:10px}.ref{border:1px solid var(--linha);background:var(--sup);border-radius:14px;padding:14px;overflow-wrap:anywhere}
 .entrar{max-width:430px;margin:12vh auto 0}.entrar .marca{font-size:40px;padding:0 0 20px}.entrar .cartao{padding:26px}
 @media(max-width:1180px){.slots{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -405,7 +408,7 @@ input,select,textarea{width:100%;background:var(--noite);color:var(--texto);bord
   <div class="fim"><a href="?sair=1"><?= $ico('sair') ?>Sair</a></div>
 </nav>
 <nav class="embaixo" aria-label="Menu rápido">
-  <?php foreach (['tudo' => ['Hoje', 's-hora'], 'geral' => ['Início', 'casa'], 'calendario' => ['Agenda', 'agenda'], 'publicados' => ['Publicados', 's-ok']] as $id => [$rot, $ic]): ?><a href="#<?= $id ?>" data-aba="<?= $id ?>"><?= $ico($ic) . $rot ?></a><?php endforeach; ?>
+  <?php foreach (['tudo' => ['Hoje', 's-hora'], 'geral' => ['Início', 'casa'], 'calendario' => ['Agenda', 'agenda'], 'viral' => ['Viral', 'ideia']] as $id => [$rot, $ic]): ?><a href="#<?= $id ?>" data-aba="<?= $id ?>"><?= $ico($ic) . $rot ?></a><?php endforeach; ?>
   <button type="button" id="abre-mais" aria-haspopup="dialog"><?= $ico('mais') ?>Mais</button>
 </nav>
 <dialog class="folha" id="folha" aria-label="Todas as telas"><h3>Todas as telas</h3><div><?php foreach ($MENU as $its) foreach ($its as $id => [$rot, $ic]): ?><a href="#<?= $id ?>" data-aba="<?= $id ?>"><?= $ico($ic) . $rot ?></a><?php endforeach; ?><a href="?sair=1"><?= $ico('sair') ?>Sair</a></div><form method="dialog"><button class="bt">Fechar</button></form></dialog>
@@ -493,7 +496,7 @@ $pendLista = function () use ($PEND, $h, $estado) {
   <div class="cartao"><h3>Metas para ganhar dinheiro</h3><div class="metas">
     <?php foreach ($metas as [$rot, $a, $b]): if (str_starts_with($rot, 'TikTok') || ($cn === 'juca' && str_starts_with($rot, 'Instagram'))) continue; ?><div><div class="l"><span><?= $h($rot) ?></span><b><?= $pct(min($a, $b), $b) ?></b></div><?= $barra($a, $b) ?><small><?= $n($a) ?> de <?= $n($b) ?></small></div><?php endforeach; ?></div>
     <p class="ap" style="margin-bottom:0">Regras públicas das plataformas em novembro de 2026. Confira no app antes de contar com elas. O TikTok pede 10 mil seguidores, mas não libera esse número para o painel.</p></div>
-  <div class="atalhos"><a href="#radar"><?= $ico('radar') ?>Possíveis virais de hoje</a><a href="#funil"><?= $ico('funil') ?>Testes e chance de estourar</a><a href="#publicados"><?= $ico('s-ok') ?>O que já saiu</a><a href="#refs"><?= $ico('ideia') ?>Mandar uma ideia</a></div>
+  <div class="atalhos"><a href="#radar"><?= $ico('radar') ?>Possíveis virais de hoje</a><a href="#funil"><?= $ico('funil') ?>Testes e chance de estourar</a><a href="#publicados"><?= $ico('s-ok') ?>O que já saiu</a><a href="#viral"><?= $ico('ideia') ?>Mandar uma ideia</a></div>
 </section>
 
 <!-- VOTOS -->
@@ -554,7 +557,7 @@ $pendLista = function () use ($PEND, $h, $estado) {
   </div>
   <div id="tipo-longo" hidden>
     <div class="numeros"><?php $quatro('Longos 16:9', 'Vídeos deitados', 'Horas assistidas', $n($horasLongo)); ?></div>
-    <div class="cartao"><p style="margin:0">O formato antigo de 10 minutos parou porque quase ninguém via. No lugar entrou a <b>maratona</b>: os episódios juntos num vídeo só, segunda, quarta e sexta às 20h.</p></div>
+    <div class="cartao"><p style="margin:0">Agora toda história principal sai em pé e também deitada, desenhada em tela cheia. No fim de cada trilogia do Lendas sai a história inteira num vídeo só.</p></div>
     <div class="cartao"><h3>Cada vídeo deitado</h3><?= tabela($longos, $h, $n) ?></div>
   </div>
 </section>
@@ -714,46 +717,66 @@ $truque = function ($t) { foreach (['/\bcidade\b/iu' => 'Cidade com regra absurd
   <?php endif; ?>
 </section>
 
-<!-- REFERÊNCIAS / IDEIAS -->
-<section class="aba" id="aba-refs">
-  <div class="cab"><h2>Mandar ideia</h2></div>
-  <div class="grade"><div>
-    <h3 style="margin-bottom:12px">O que você já mandou</h3>
-    <div class="refs">
-    <?php if (!$refs): ?><div class="vazio">Nada ainda.</div><?php endif; ?>
-    <?php foreach (array_slice($refs, 0, 40) as $r): ?>
-      <div class="ref">
-        <div><small><?= $h(date('d/m H:i', strtotime($r['criado'] ?? 'now'))) ?> · <?= $h($r['tipo'] ?? '') ?> · <?= $h($r['status'] ?? 'nova') ?></small></div>
-        <div><?= $h($r['nota'] ?? '') ?></div>
-        <?php if (!empty($r['link'])): ?><a href="<?= $h($r['link']) ?>" target="_blank" rel="noopener"><?= $h($r['link']) ?></a><?php endif; ?>
-        <?php if (!empty($r['arquivo'])): ?> · <a href="<?= $h($r['arquivo']) ?>" target="_blank">arquivo</a><?php endif; ?>
-        <?php if (!empty($r['resposta'])): ?><div style="color:var(--ok)">Produção: <?= $h($r['resposta']) ?></div><?php endif; ?>
-      </div>
-    <?php endforeach; ?>
-    </div></div>
-  <aside class="cartao" style="margin-top:0">
-    <h3>Sugira uma ideia</h3>
-    <p class="sub" style="margin:0">Uma história, um tema, um vídeo que bombou ou um ajuste. <?= $cn === 'juca' ? 'O roteirista lê às 6h30 de segunda, terça, quinta e sexta' : 'O roteirista lê todo dia às 4h30' ?> e a resposta aparece embaixo da ideia, com o dia em que ela entra.</p>
-    <p class="ap" style="margin:10px 0 0"><b class="claro">Atenção:</b> a ideia passa por um arquivo público do projeto. Não escreva senha, telefone nem nome de pessoas.</p>
-    <form id="form-ref">
-      
-      <p class="ap" style="margin:10px 0 0">Vai pro canal: <b><?= $h($C['nome']) ?></b> (troque no topo)</p>
-      <label for="ref-tipo">Tipo</label>
-      <select id="ref-tipo" name="tipo">
-        <option value="video">Vídeo de referência (estrutura, ritmo, visual)</option>
-        <option value="lenda">Ideia de história ou tema</option>
-        <option value="ajuste">Ajuste no estilo dos vídeos</option>
-      </select>
-      <label for="ref-link">Link (YouTube, TikTok, Instagram…)</label>
-      <input id="ref-link" name="link" type="url" placeholder="https://…">
-      <label for="ref-nota">O que você quer copiar ou mudar</label>
-      <textarea id="ref-nota" name="nota" placeholder="Ex.: quero esse ritmo de cortes e a voz mais lenta no começo"></textarea>
-      <label for="ref-arquivo">Arquivo (opcional, até 50 MB). O roteirista não abre arquivos: conte no texto o que você quer</label>
-      <input id="ref-arquivo" name="arquivo" type="file" accept="image/*,video/*,application/pdf">
-      <button class="bt" type="submit" id="ref-enviar">Enviar pra produção</button>
-      <div class="aviso" id="ref-aviso" role="status"></div>
-    </form>
-  </aside></div>
+<!-- PAINEL VIRAL: conversa com o Claude, o que deu certo e ideias completas (radar/painel-viral.json) -->
+<?php $PV = $estado['viral'] ?? []; $RESP = $estado['respostas'] ?? []; $LEI = $estado['leitura'] ?? [];
+  $corDe = fn($k) => $CANAIS[$k]['cor'] ?? '#cbbbe0'; $nomeDe = fn($k) => $CANAIS[$k]['nome'] ?? 'Todos os canais';
+  $doCanalN = fn($k) => ($k === 'lendas' ? $estado : ($estado[$k] ?? []))['metricas']['youtube'] ?? []; ?>
+<section class="aba" id="aba-viral" aria-labelledby="t-vi">
+  <div class="cab"><div><h2 id="t-vi">Painel viral</h2><p class="sub">Mande sua ideia, veja o que funcionou e escolha a próxima história. Vale para os três canais.</p></div></div>
+  <nav class="pulos" aria-label="Partes desta tela"><?php foreach (['vi-conversa' => 'Conversa', 'vi-certo' => 'O que deu certo', 'vi-ideias' => 'Ideias prontas', 'vi-porque' => 'Por que viralizou'] as $k => $r): ?><button type="button" data-pula="<?= $k ?>"><?= $r ?></button><?php endforeach; ?></nav>
+
+  <div class="placar"><?php foreach ($CANAIS as $k => $c): $y = $doCanalN($k); $dd = $y['diario'] ?? []; $s7 = $soma(array_slice($dd, -7), 'views'); $a7 = $soma(array_slice($dd, -14, 7), 'views'); $rt = array_filter($y['shorts'] ?? [], fn($v) => isset($v['retencao_pct'])); $fica = $rt ? $soma($rt, 'retencao_pct') / count($rt) : null; $var = $a7 > 0 ? round(100 * ($s7 - $a7) / $a7) : null; ?>
+    <a href="?canal=<?= $k ?>#geral" style="--c:<?= $c['cor'] ?>"><span class="n"><?= $h($c['nome']) ?></span><b><?= $n($s7) ?></b><span>views nos últimos 7 dias fechados</span><span class="ap"><?= $var === null ? 'Sem semana anterior para comparar' : ($var >= 0 ? 'Subiu ' : 'Caiu ') . abs($var) . '% sobre os 7 dias de antes' ?></span><span class="ap"><?= $n($y['canal']['inscritos'] ?? 0) ?> inscritos<?= $fica === null ? '' : ', assistem ' . round($fica) . '% de cada Short' ?></span></a>
+  <?php endforeach; ?></div>
+
+  <div class="grade" id="vi-conversa" tabindex="-1" style="margin-top:16px">
+    <aside class="cartao" style="margin-top:0">
+      <h3>Mandar uma ideia</h3>
+      <p class="sub" style="margin:0">Escreva do seu jeito: história, link de vídeo, reclamação ou pergunta. O Claude lê e responde aqui, em geral em até 2 horas.</p>
+      <form id="form-ref">
+        <label for="ref-canal">Para qual canal?</label>
+        <select id="ref-canal" name="canal"><?php foreach ($CANAIS as $k => $c): ?><option value="<?= $c['tag'] ?>" <?= $k === $cn ? 'selected' : '' ?>><?= $h($c['nome']) ?></option><?php endforeach; ?><option value="TODOS">Todos</option></select>
+        <input type="hidden" name="tipo" value="lenda">
+        <label for="ref-nota">Sua ideia</label>
+        <textarea id="ref-nota" name="nota" maxlength="1700" placeholder="Ex.: uma história de um menino que acha o próprio nome numa lápide"></textarea>
+        <label for="ref-link">Link do vídeo (se tiver)</label>
+        <input id="ref-link" name="link" type="url" inputmode="url" placeholder="https://">
+        <button class="bt" type="submit" id="ref-enviar">Enviar ideia</button>
+        <div class="aviso" id="ref-aviso" role="status"></div>
+        <p class="ap" style="margin:0"><b class="claro">Atenção:</b> a ideia passa por um arquivo público do projeto. Não escreva senha, telefone nem nome de pessoas.</p>
+      </form>
+    </aside>
+    <div>
+      <h3 style="margin-bottom:12px">Conversa</h3>
+      <?php if (!$todasRefs): ?><div class="vazio">Nenhuma conversa ainda. Mande a primeira ideia.</div><?php endif; ?>
+      <ol class="conversa"><?php foreach (array_slice($todasRefs, 0, 40) as $r): $nt = (string)($r['nota'] ?? ''); $k = preg_match('/^\[(LENDAS|NICO|JUCA|TODOS)\]\s*/', $nt, $m) ? strtolower($m[1]) : 'lendas'; $nt = $m ? substr($nt, strlen($m[0])) : $nt; $rp = $RESP[$r['id'] ?? ''] ?? $r['resposta'] ?? ''; ?>
+        <li><div class="eu"><small style="color:<?= $corDe($k) ?>"><?= $h($nomeDe($k)) ?>, <?= $h(date('d/m \à\s H:i', strtotime($r['criado'] ?? 'now'))) ?></small><?= nl2br($h($nt)) ?><?php if (preg_match('#^https?://#', $r['link'] ?? '')): ?> <a href="<?= $h($r['link']) ?>" target="_blank" rel="noopener">Abrir o link</a><?php endif; ?></div>
+          <?php if ($rp): ?><div class="ele"><small>Claude</small><?= nl2br($h($rp)) ?></div><?php elseif (($r['status'] ?? 'nova') === 'nova'): ?><div class="ele espera"><?= $ico('s-hora') ?>Esperando a resposta</div><?php endif; ?></li>
+      <?php endforeach; ?></ol>
+    </div>
+  </div>
+
+  <div class="cab" id="vi-certo" tabindex="-1"><div><h3 class="h22">O que deu certo e o que não deu</h3><?php if (!empty($PV['resumo'])): ?><p class="sub"><?= $h($PV['resumo']) ?></p><?php endif; ?></div><?php if (!empty($PV['quando'])): ?><small>Analisado em <?= $h(date('d/m \à\s H:i', strtotime($PV['quando']))) ?></small><?php endif; ?></div>
+  <?php if (empty($PV['canais'])): ?><div class="vazio">A primeira análise ainda não chegou.</div><?php endif; ?>
+  <?php foreach ($CANAIS as $k => $c): if (empty($PV['canais'][$k])) continue; $x = $PV['canais'][$k]; ?>
+  <details class="cartao licao" style="--c:<?= $c['cor'] ?>" <?= $k === $cn ? 'open' : '' ?>><summary><?= $h($c['nome']) ?></summary><div class="tres">
+    <?php foreach (['certo' => ['Deu certo', 't-ok', 'sobe'], 'errado' => ['Não deu certo', 't-erro', 'cai']] as $q => [$rt, $cl, $ic]): ?><div><h4 class="com-ico"><span class="<?= $cl ?>"><?= $ico($ic) ?></span><?= $rt ?></h4><ul><?php foreach ($x[$q] ?? [] as $v): ?><li><b><?= $h($v['titulo'] ?? '') ?></b><small><?= $h($v['numero'] ?? '') ?></small><?= $h($v['por_que'] ?? '') ?></li><?php endforeach; ?></ul></div><?php endforeach; ?>
+    <div><h4 class="com-ico"><span class="t-atencao"><?= $ico('ideia') ?></span>O que vamos fazer</h4><ul><?php foreach ($x['fazer'] ?? [] as $v): ?><li><?= $h($v) ?></li><?php endforeach; ?></ul></div>
+  </div></details><?php endforeach; ?>
+
+  <div class="cab" id="vi-ideias" tabindex="-1"><div><h3 class="h22">Ideias prontas</h3><p class="sub">Gostou de uma? Toque em “Quero essa” e ela entra na frente das outras.</p></div></div>
+  <?php if (empty($PV['ideias'])): ?><div class="vazio">As ideias aparecem aqui depois da próxima análise.</div><?php endif; ?>
+  <div class="ideias"><?php foreach ($PV['ideias'] ?? [] as $x): $k = $x['canal'] ?? 'lendas'; ?><article class="cartao" style="--canal:<?= $corDe($k) ?>"><small style="color:<?= $corDe($k) ?>;font-weight:700"><?= $h($nomeDe($k)) ?></small><h4><?= $h($x['titulo'] ?? '') ?></h4><p><?= $h($x['historia'] ?? '') ?></p>
+    <details><summary>Ver a virada e o final</summary><p><b>Virada:</b> <?= $h($x['virada'] ?? '') ?></p><p><b>Final:</b> <?= $h($x['final'] ?? '') ?></p></details>
+    <p class="ap"><b class="claro">Por que pode pegar:</b> <?= $h($x['por_que'] ?? '') ?></p>
+    <button type="button" class="bt quero" data-canal="<?= $h($CANAIS[$k]['tag'] ?? 'TODOS') ?>" data-ideia="<?= $h($x['titulo'] ?? '') ?>">Quero essa</button></article><?php endforeach; ?></div>
+
+  <div class="cab" id="vi-porque" tabindex="-1"><div><h3 class="h22">Por que viralizou</h3><p class="sub">Vídeos de outros canais que o radar ouviu inteiros. Usamos a construção, nunca a história.</p></div></div>
+  <?php if (!$LEI): ?><div class="vazio">O radar ainda está ouvindo os primeiros vídeos.</div><?php endif; ?>
+  <div class="duas"><?php foreach ($LEI as $v): $vir = array_values(array_filter($v['partes'] ?? [], fn($p) => !empty($p['virada']))); ?><article class="cartao leitura"><small><?= $h($v['autor'] ?? '') ?>, <?= $n($v['views'] ?? 0) ?> views<?= !empty($v['vezes_a_media']) ? ', ' . $dec($v['vezes_a_media'], 0) . ' vezes o normal dele' : '' ?></small><h4><?= $h($v['titulo'] ?? '') ?></h4>
+    <p>Começa assim: <b>“<?= $h($v['primeira_frase'] ?? '') ?>…”</b></p>
+    <p class="ap">Dura <?= (int)($v['duracao_s'] ?? 0) ?> segundos, troca de imagem <?= $dec($v['cortes_por_minuto'] ?? 0, 0) ?> vezes por minuto e fala como “<?= $h($v['conta_como'] ?? '') ?>”.<?php if ($vir): ?> A história vira aos <?= $h(implode(', ', array_map(fn($p) => (int)$p['s'], array_slice($vir, 0, 5)))) ?> segundos.<?php endif; ?></p>
+    <?php if (str_starts_with($v['link'] ?? '', 'https://')): ?><a href="<?= $h($v['link']) ?>" target="_blank" rel="noopener">Ver o vídeo</a><?php endif; ?></article><?php endforeach; ?></div>
 </section>
 
 </main>
@@ -762,7 +785,7 @@ $truque = function ($t) { foreach (['/\bcidade\b/iu' => 'Cidade com regra absurd
 <script>
 const $$ = (s, r = document) => [...r.querySelectorAll(s)], parado = matchMedia('(prefers-reduced-motion:reduce)').matches;
 // ---------- telas (os endereços antigos continuam valendo) ----------
-const VELHAS = { posts: 'calendario', longos: 'shorts', virais: 'radar', testes: 'funil' };
+const VELHAS = { posts: 'calendario', longos: 'shorts', virais: 'radar', testes: 'funil', refs: 'viral' };
 function abre() {
   let id = location.hash.slice(1); if (id === 'conteudo') return;
   if (id === 'longos') document.querySelector('[data-mostra=tipo-longo]').click();
@@ -905,6 +928,12 @@ maisPub.addEventListener('click', () => { limite += 24; publicados(); }); public
 
 // ---------- enquete e caixa de ideias ----------
 const TAG = '[<?= $C['tag'] ?>] ';
+$$('.quero').forEach((b) => b.addEventListener('click', async () => {
+  b.disabled = true; b.textContent = 'Enviando…';
+  const fd = new FormData(); fd.set('tipo', 'lenda'); fd.set('nota', `[${b.dataset.canal}] QUERO ESSA IDEIA DO PAINEL: ${b.dataset.ideia}`);
+  let ok = false; try { ok = (await (await fetch('api.php?acao=referencia', { method: 'POST', body: fd })).json()).ok; } catch {}
+  b.textContent = ok ? 'Pedido enviado' : 'Não enviou. Tocar para tentar de novo'; b.disabled = !!ok;
+}));
 $$('.voto').forEach((b) => b.addEventListener('click', async () => {
   const av = document.getElementById('voto-aviso'); av.textContent = 'Enviando voto…';
   const fd = new FormData(); fd.set('tipo', 'lenda'); fd.set('nota', TAG + 'VOTO: ' + b.dataset.voto);
@@ -916,9 +945,10 @@ document.getElementById('form-ref').addEventListener('submit', async (e) => {
   const aviso = document.getElementById('ref-aviso'), bt = document.getElementById('ref-enviar');
   bt.disabled = true; aviso.textContent = 'Enviando…';
   try {
-    const fd = new FormData(e.target); fd.set('nota', TAG + (fd.get('nota') || ''));
+    const fd = new FormData(e.target); fd.set('nota', `[${fd.get('canal')}] ` + (fd.get('nota') || '')); fd.delete('canal');
+    if (!e.target.nota.value.trim() && !e.target.link.value) { aviso.textContent = 'Escreva a ideia ou cole um link.'; bt.disabled = false; return; }
     const j = await (await fetch('api.php?acao=referencia', { method: 'POST', body: fd })).json();
-    if (j.ok) { aviso.textContent = 'Enviado. O roteirista responde aqui na próxima rodada.'; setTimeout(() => location.reload(), 900); }
+    if (j.ok) { aviso.textContent = 'Enviada. A resposta aparece aqui.'; setTimeout(() => location.reload(), 900); }
     else aviso.textContent = 'Não deu: ' + (j.erro || 'erro');
   } catch { aviso.textContent = 'Falhou a conexão. Tente de novo.'; }
   bt.disabled = false;
