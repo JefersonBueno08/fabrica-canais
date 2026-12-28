@@ -1,12 +1,12 @@
 {
- "quando": "2026-12-28T07:33:37.511Z",
+ "quando": "2026-12-28T19:28:40.910Z",
  "canais": {
   "lendas": {
    "avisos": [],
    "origem": {
-    "RELATED_VIDEO": 257,
+    "RELATED_VIDEO": 259,
     "SUBSCRIBER": 62,
-    "YT_CHANNEL": 15,
+    "YT_CHANNEL": 18,
     "YT_OTHER_PAGE": 11,
     "NO_LINK_OTHER": 9,
     "YT_SEARCH": 7,
@@ -240,14 +240,6 @@
      "assistiu_segundos": 215
     },
     {
-     "id": "bvA8XWdqoIE",
-     "titulo": "E se o atraso da sua SOMBRA dobrasse todo dia?",
-     "dia": "2026-12-05",
-     "views": 39,
-     "assistiu_pct": 33,
-     "assistiu_segundos": 215
-    },
-    {
      "id": "eoMt7zKL7jM",
      "titulo": "E se a sua casa GANHASSE um cômodo novo toda noite?",
      "dia": "2026-12-06",
@@ -312,6 +304,22 @@
      "assistiu_segundos": 112
     },
     {
+     "id": "b_fK7WvxcjE",
+     "titulo": "E se a gravidade mudasse a cada dia da semana?",
+     "dia": "2026-12-04",
+     "views": 5,
+     "assistiu_pct": 5,
+     "assistiu_segundos": 44
+    },
+    {
+     "id": "VV4trB4eKP4",
+     "titulo": "E se você virasse a primeira PALAVRA que disser?",
+     "dia": "2026-12-06",
+     "views": 3,
+     "assistiu_pct": 49,
+     "assistiu_segundos": 370
+    },
+    {
      "id": "VV4trB4eKP4",
      "titulo": "E se você virasse a primeira PALAVRA que disser?",
      "dia": "2026-12-06",
@@ -326,6 +334,12 @@
      "views": 2,
      "assistiu_pct": 18,
      "assistiu_segundos": 113
+    },
+    {
+     "id": "OHozSm_m8V8",
+     "titulo": "Cinco noites de regras estranhas: sombras, Cuca, relógio, assobio 🌙",
+     "dia": "2026-12-28",
+     "views": 0
     },
     {
      "id": "zWSYJAjZxjM",
@@ -772,14 +786,14 @@
      "id": "v1QLi_m60Ow",
      "titulo": "E se você carregasse uma escada de 9 metros por 7 anos?",
      "dia": "2026-12-26",
-     "views": 11,
+     "views": 19,
      "curva": []
     },
     {
      "id": "OmxMSZ-s3mE",
      "titulo": "E se você só pudesse falar 100 palavras por dia por 6 anos?",
      "dia": "2026-12-19",
-     "views": 5,
+     "views": 6,
      "assistiu_pct": 67,
      "assistiu_segundos": 371
     }
