@@ -1,0 +1,36 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "formatos": [
+  "16x9"
+ ],
+ "titulo": "Nunca durma com o guarda-roupa aberto",
+ "maratona": [
+  "2026-12-30-pensao-cidade-12h-guarda-roupa-parte1",
+  "2026-12-30-pensao-cidade-18h-guarda-roupa-parte2",
+  "2026-12-31-pensao-cidade-12h-guarda-roupa-parte3"
+ ],
+ "capa": {
+  "texto": "ESTAVA|ABERTO",
+  "quem": "rafa",
+  "pose": "susto",
+  "fundo": "sala_noite",
+  "objeto": {
+   "tipo": "desenho",
+   "svg": "<path d=\"M-170 -230H-10V230H-170Z\" fill=\"#04040a\" stroke=\"#22141f\" stroke-width=\"16\"/><path d=\"M-10 -230H190V230H-10Z\" fill=\"#8a5636\" stroke=\"#22141f\" stroke-width=\"16\"/><path d=\"M30 -180H150V-20H30ZM30 30H150V180H30Z\" fill=\"#7a4a2e\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"-110\" cy=\"-150\" r=\"13\" fill=\"#ffe9a8\"/><circle cx=\"-60\" cy=\"-150\" r=\"13\" fill=\"#ffe9a8\"/><g transform=\"translate(-20 50) scale(.62)\"><path d=\"M-60 -105h150\" stroke=\"#22141f\" stroke-width=\"62\" stroke-linecap=\"round\"/><path d=\"M-60 -105h150\" stroke=\"#cdbccd\" stroke-width=\"40\" stroke-linecap=\"round\"/><path d=\"M-60 -35h150\" stroke=\"#22141f\" stroke-width=\"62\" stroke-linecap=\"round\"/><path d=\"M-60 -35h150\" stroke=\"#cdbccd\" stroke-width=\"40\" stroke-linecap=\"round\"/><path d=\"M-60 35h150\" stroke=\"#22141f\" stroke-width=\"62\" stroke-linecap=\"round\"/><path d=\"M-60 35h150\" stroke=\"#cdbccd\" stroke-width=\"40\" stroke-linecap=\"round\"/><path d=\"M-60 105h150\" stroke=\"#22141f\" stroke-width=\"62\" stroke-linecap=\"round\"/><path d=\"M-60 105h150\" stroke=\"#cdbccd\" stroke-width=\"40\" stroke-linecap=\"round\"/></g>"
+  }
+ },
+ "textos": {
+  "youtube_titulo": "Nunca durma com o guarda-roupa aberto | História completa 😨",
+  "descricao": "A avó só tinha uma regra: fechar o guarda-roupa antes de dormir. Na primeira noite, alguém esqueceu.\nHistória completa, com começo, meio e fim. História inventada.\n\nO seu guarda-roupa está fechado? Conta aqui embaixo.\n#historiadeterror #misterio #desenhoanimado",
+  "tags": [
+   "história de terror completa",
+   "histórias de medo",
+   "mistério",
+   "guarda-roupa",
+   "suspense",
+   "desenho animado",
+   "história para dormir"
+  ]
+ }
+}

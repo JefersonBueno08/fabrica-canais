@@ -46,6 +46,12 @@ jobs:
         continue-on-error: true
         timeout-minutes: 25
         run: pip install --quiet yt-dlp curl_cffi && node fabrica-comum/radar-redes.mjs
+      - name: Ouvir os virais de história e tirar o esqueleto deles
+        continue-on-error: true
+        timeout-minutes: 15
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install --quiet faster-whisper && python3 fabrica-comum/radar-entende.py
       - name: Números e comentários do Vai Que, Juca
         continue-on-error: true
         run: node fabrica-juca/numeros.mjs

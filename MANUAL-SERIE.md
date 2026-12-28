@@ -28,7 +28,7 @@ O que passa de 1 milhão no mesmo estilo tem uma regra que atinge **uma pessoa**
 **Teste antes de salvar. Se uma resposta for não, troque a história:** dá para contar em uma frase com "mas" e "então"? Se tirar uma cena, a seguinte perde o sentido? O personagem age (não só observa)? A virada vem de uma pista mostrada antes? A história continua boa sem a frase de lição? O esqueleto é diferente das últimas 5 do canal? A bondade secreta da avó ou da Dona Lurdes não pode ser o segredo mais de uma vez a cada 15 dias.
 
 **Onde entra, todo dia:** Lendas 08:00 e Nico 12:00. São 40 a 55 cenas, 1.800 a 2.400 letras, de 2 a 3 minutos. O mesmo roteiro sai em pé **e deitado**:
-- No topo: `"modelo": "cidade"`, `"avulso": true`, `"instagram": true`, `"gancho": "na_minha_cidade"`, `"formatos": ["9x16", "16x9"]`, `"capa": {"texto": "LINHA 1|LINHA 2", "cena": N}` (a cena mais forte, com 2 personagens e `camera` `aproxima`, senão o texto tampa os rostos; até 12 letras por linha) e `textos.youtube_titulo` (até 70 letras, conta o problema em primeira pessoa e **não** começa com "Nessa cidade").
+- No topo: `"modelo": "cidade"`, `"avulso": true`, `"instagram": true`, `"gancho": "na_minha_cidade"`, `"formatos": ["9x16", "16x9"]`, `"capa": {"texto": "LINHA 1|LINHA 2", "cena": N}` (a capa é desenhada sozinha: rosto gigante assustado de um lado, frase do outro, objeto embaixo. `cena` dá o fundo; ponha também `"quem": "<personagem>"`, `"pose"` se não for `susto`, e `"objeto"`: o desenho mais estranho da história, copiado da cena dele; até 12 letras por linha, e a frase tem que dar curiosidade sozinha: "ELA COMEU|A PADARIA") e `textos.youtube_titulo` (até 70 letras, conta o problema em primeira pessoa e **não** começa com "Nessa cidade").
 - `agendar.json`: `{ "shorts": "<dia>T08:00:00-03:00", "longo": "<dia>T19:00:00-03:00" }` (no Nico, `shorts` às 12:00).
 - **Todo dia tem um deitado novo em cada canal, sem falhar (ordem do dono):** é esta história, às 19:00. Tempo assistido em Short não conta para as horas da monetização; o do deitado conta. Se faltar tempo, corte uma história solta, nunca esta.
 - **Maratona de episódios colados acabou**, mesmo que a tarefa peça: não passava de 71 views. No lugar, só no **domingo às 10:00, nos dois canais**, o longo da semana: junta de 4 a 7 histórias desta seção que já saíram (campo `maratona`, com as pastas em ordem, a mais forte primeiro; `capa` e `textos` como na seção da maratona). Com menos de 4 prontas, não faça. No Nico, segunda, quarta e sexta às 20:00 volta a ser história solta.
@@ -40,8 +40,8 @@ O que passa de 1 milhão no mesmo estilo tem uma regra que atinge **uma pessoa**
 | Hora (Lendas) | O que é |
 |---|---|
 | 08:00 | história "Nessa cidade" **completa** (começo, meio e fim no mesmo vídeo) |
-| 12:00 | história "Nessa cidade", **Parte 1**: termina num gancho e na fala "Parte dois às seis da tarde" |
-| 18:00 | **Parte 2** da história das 12:00 do mesmo dia (substitui a novela da pensão) |
+| 12:00 e 18:00 | trilogia "Nunca..." (seção 0.1), que substitui o "Nessa cidade" em duas partes |
+| 14:00 do dia seguinte ao Final | a trilogia inteira, deitada |
 | 20:00 | O Novo Léo até 15/01/2027, sem mudar nada. Depois dessa data, outra história completa |
 | 10:00 de domingo | longo da semana: junta de 4 a 7 histórias da seção 00 (só com 4 ou mais prontas) |
 
@@ -53,21 +53,35 @@ Como escrever cada vídeo do Lendas:
   - **Clima:** mistério de lenda e folclore, com medo gostoso. Nada de sangue, morte mostrada ou susto pesado: é para todas as idades. A noite é o fundo principal (`cidade_noite`, `sala_noite`, `deposito`, `porta`, `porta_aberta`). Em história de noite, nunca use `cidade` de dia.
   - **Selo de legenda no topo:** use `placar` com 3 campos que explicam a regra (ex.: `["AZUL","?","azul"]`, `["ROXA","?","roxo"]`, `["VERMELHA","?","vermelho"]`). Comece com "?" e preencha um por um, na palavra em que a fala explica (`"placar": {"AZUL": {"texto": "SONHO", "cor": "azul", "quando": "sonho"}}`). As cores do valor são `azul`, `roxo`, `vermelho` e `verde`. Na virada final, o selo pode voltar para "?".
   - **Tamanho:** 28 a 34 cenas e 1.150 a 1.500 letras de fala (mais ou menos 1min15 a 1min40). O motor barra acima de 36 cenas, 1.550 letras ou 2 minutos.
-  - **Personagens:** o elenco da pensão (Saci, Iara, Lobisomem, Dona Lurdes e figurantes). Quem conta é um personagem, em primeira pessoa.
+  - **Personagens:** os da seção 0.2, sempre variando. O folclore saiu. Quem conta é um personagem, em primeira pessoa.
   - **Parte 1:** a regra, 3 exemplos (o último engraçado), a exceção e o segredo começando a aparecer. Termina com **uma pergunta sem resposta** e "Parte dois às seis da tarde". Título: "Nessa cidade, <a regra> (Parte 1)" + 1 emoji.
   - **Parte 2:** a primeira fala relembra a Parte 1 em uma frase. Depois vem o segredo inteiro, o clímax e a frase humana. A última fala é uma pergunta para comentar e pode abrir uma pontinha para outra história. Pasta `fila/lendas/<data>-pensao-cidade-18h-<assunto>-parte2/`, escrita no próprio dia, de manhã, lendo o `roteiro.json` da Parte 1 do mesmo dia. Nunca contradiga a Parte 1.
   - **Completa (08:00):** fecha a história no mesmo vídeo, com a pergunta final que devolve para o começo.
 - Pasta: `fila/lendas/<data>-pensao-cidade-<HH>h-<assunto>/` com `roteiro.json` e `agendar.json`. A regra estranha é nova todo dia: leia os títulos do canal que começam com "Nessa cidade" e não repita regra, cor, segredo nem piada. As sombras que saem à meia-noite já foram usadas.
 - Antes de enviar, se o ambiente deixar, rode `node fabrica-serie/produzir.mjs motions/<pasta> --so-fotos` e olhe todas as fotos.
 
-### 0.1 Modelo suspense: lenda de verdade, com medo e final bonito (25/12/2026)
-- **Quando:** Lendas 12h (Parte 1) e 18h (Parte 2), um dia sim, um dia não a partir de 30/12/2026. Nos outros dias, o "Nessa cidade" normal. Não repetir vulto em menos de 10 dias (Cuca 23/12, Homem do Saco 27/12, Pisadeira 28/12, Matinta 29/12, Boitatá 30/12, Bicho-Papão 01/01).
-- **No JSON:** `"modelo":"suspense","musica":"suspense","avulso":true,"instagram":true,"gancho":"na_minha_cidade"`, sem `placar`. De 24 a 28 cenas, 800 a 1000 letras, frases de no máximo 12 palavras.
-- **Quem conta:** a Lia, em primeira pessoa. Davi = `menino`, Bia = `bia`, Dona Zefa = `cida`, idosa misteriosa = `velha`. Aqui não entra ninguém da pensão.
-- **O vulto aparece no primeiro segundo.** Objetos: `cuca`, `matinta`, `pisadeira`, `saco_velho`, `boitata` (`cor` muda o fogo), `papao`, sempre com `"mudo":true`, `lugar` [x, tamanho, altura]; em cima do telhado da vila é [830, 0.75, 650]. `inclina` vira a cabeça. No personagem, `"fecha": true` deixa de olho fechado e, no elenco da pensão e nos figurantes, `"roupa": "#cor"` troca a cor da roupa (nunca cor de pele).
-- **Fundos:** vila_noite, sala_noite, rua_noite, noite, porta, porta_aberta. `"chuva":true` só ao ar livre. `lanterna` nos sustos, `onda` no barulho, `lembranca` no passado.
-- **História:** regra que todo mundo segue, alguém quebra, o vulto chega, a Parte 1 para no pior momento. Na Parte 2, a coragem de uma criança mostra que o vulto queria outra coisa (companhia, a filha perdida), final com carinho e uma última frase de arrepio.
-- **Exemplos para copiar o jeito, nunca a história:** `fila/lendas/2026-12-27-pensao-cidade-12h-sapato-a-mais-parte1` e a `-18h-...-parte2`.
+### 0.1 Modelo "Nunca...": história de medo em 3 partes (ordem do dono, 27/12/2026; substitui o modelo dos vultos do folclore)
+O dono: "você está sempre criando os mesmos personagens, o lobisomem, o saci, eu não quero isso". **Saci, Iara, Lobisomem, Cuca, Matinta, Boitatá, Pisadeira, Homem do Saco e Bicho-Papão não entram mais em nenhuma história nova.** Se uma história ainda não produzida da fila usar um deles, troque.
+
+O canal de referência do dono passou de 1 milhão assim: um conselho proibido do dia a dia ("nunca faça tal coisa à noite"), gente comum, uma casa só, história em 3 partes que acabam no pior momento, e muita tomada de objeto (a maçaneta, a fresta da porta, o relógio) no lugar de personagem parado falando.
+
+- **Quando:** uma trilogia a cada 2 dias. Dia 1: 12:00 Parte 1 e 18:00 Parte 2. Dia 2: 12:00 Final (às 18:00 do dia 2 não sai nada: melhor um vídeo bom do que dois apressados). Dia 3, 14:00: a trilogia inteira, deitada, num vídeo só. A primeira é a do guarda-roupa (30 e 31/12/2026); a seguinte começa em 03/01/2027.
+- **Leia as três partes inteiras antes de escrever:** `fabrica-serie/exemplos/lendas-nunca-guarda-roupa-parte1.json`, `-parte2` e `-parte3`. Copie a construção, nunca a história, o segredo nem as frases. Escreva as 3 partes de uma vez, no dia anterior, para o final fechar com o começo.
+- **Título das 3 partes:** o mesmo, "Nunca <coisa que todo mundo faz> <detalhe> 😨 (Parte 1)", "(Parte 2)", "(Final)". Tem que ser algo que a pessoa vai fazer hoje: atender, abrir, olhar, dormir, responder, varrer. Cada ideia uma vez só. O guarda-roupa já foi.
+- **A história:** uma família comum, uma regra que a pessoa mais velha se recusa a explicar, alguém quebra a regra sem querer. O medo vem de um segredo de verdade dessa família (alguém esquecido, uma promessa não cumprida), e o final tem que emocionar. Plante na Parte 1 a pista que resolve a Final (lá, a contagem que para no dezenove). Vale a seção 00: alguém age, perde e vira o jogo.
+- **Partes 1 e 2** param no meio da ação, com a pessoa em perigo. A Parte 2 começa já no perigo, sem resumo comprido. A Final resolve tudo e deixa um arrepio na última cena.
+- **Tamanho:** 42 a 50 cenas e 1.550 a 1.900 letras por parte (2min05 a 2min40). Frases de até 14 palavras. Quem conta é o `narrador`, calmo, em terceira pessoa; os personagens só falam o que importa.
+- **Metade das cenas sem personagem, em `detalhe:`.** Nunca 3 cenas seguidas com a pessoa parada de frente. Alterne: detalhe, rosto (`"camera": "rosto"`), corpo inteiro (`"lugar": [x, 0.55]`), detalhe.
+- **No JSON:** `"modelo": "suspense"`, `"avulso": true`, `"instagram": true`, `"gancho": "na_minha_cidade"`, `"parte": "PARTE 1"` (ou "PARTE 2", "FINAL"; vira o selo vermelho), sem `placar`. Pasta: `<data>-pensao-cidade-<HH>h-<assunto>-parte1` (2, 3). `"hora": "02h10"` na cena liga o relógio do canto, que fica até a próxima `hora`.
+- **Fundos de detalhe:** `detalhe:macaneta`, `fresta`, `olho` (olho mágico), `janela`, `espelho`, `corredor`, `celular:TEXTO`, `relogio:02h10`, `cama`, `tranca`, `escada`, `portao`, `luz`, `olhos` (ou `olhos:FECHADOS`), `pegadas`, `armario` (ou `:FECHADO`, `:MAO`, `:OLHOS`, `:ABERTO`), `dentro` (dentro do guarda-roupa), `quarto` (ou `:VAZIO`, `:FECHADO`). O som de cada um entra sozinho. Aceitam personagem e objeto na frente. Os outros fundos: `sala`, `sala_noite`, `cozinha`, `vila`, `vila_noite`, `porta`, `porta_aberta`.
+- **Gente:** `neide` (avó de óculos), `tonho` (avô de boina), `sonia` (senhora de brincos), `marina` (mãe), `joca` (homem de barba e boné), `bruna` (ruiva), `davi` (black power e óculos), `rafa` (menino de moletom), `caio` (loiro), `nina` (menina de chiquinhas). **Mude a família a cada trilogia:** nunca repita quem conduziu a anterior, nem mais de um rosto dela. A voz assustadora é `chefe`. A figura escura é o objeto `vulto` (`"olhos": true`).
+- **Som:** nada de música, nunca, em nenhum canal (ordem do dono). Silêncio também assusta: `"pausa": 0.6` antes do pior. Efeitos discretos: `coracao`, `ranger`, `pingo`, `sopro`, `passo`, `toc`.
+- **O deitado completo:** `fila/lendas/<dia 3>-pensao-cidade-14h-<assunto>-completo/` com `agendar.json` `{ "longo": "<dia 3>T14:00:00-03:00" }`; copie o `roteiro.json` de `fila/lendas/2027-01-01-pensao-cidade-14h-guarda-roupa-completo/` e troque `maratona` (as 3 pastas), `capa` e `textos`.
+
+### 0.2 Variedade (ordem do dono, 27/12/2026)
+- Em todas as histórias novas do Lendas (08:00 também), use a gente da lista acima, `lia`, `freguesa`, `freguês`, `moca` e outros figurantes. A Dona Lurdes pode aparecer de vez em quando; o resto do folclore, não.
+- Antes de escrever, liste quem foi o principal nos últimos 6 vídeos do canal e escolha outro. O mesmo vale para lugar, tipo de segredo e tipo de final. No Nico, o Téo e a Cida continuam, mas o problema tem que ser de outra pessoa (vizinho, freguês, amigo) em pelo menos metade das histórias.
+- **Objetos no chão:** em `"lugar": [x, tamanho, altura]`, a `altura` é a distância **acima do chão** (0 encosta no chão), nunca a posição na tela. Objeto grande demais sai do quadro: com tamanho perto de 1, use x de 250 a 850.
 
 ## 1. O que fazer todo dia
 **Todos os dias, de domingo a domingo, sem folga (ordem do dono). Começou em 13/12/2026.** O episódio 1 de cada novela já está pronto e agendado para 13/12 às 18:00 (pastas `2026-12-12-*-ep1`, data no `agendar.json`), e os outros vídeos do dia 13 são do formato antigo: não escreva nada para o dia 13, só as histórias soltas do dia 14. O episódio 2 sai em 14/12 às 18:00.
@@ -158,6 +172,7 @@ Como usar, todo dia:
 ### 1.2 O radar de virais (engenharia reversa, ordem do dono, 15/12/2026)
 `radar/virais.json` é atualizado uma vez por dia. Para cada canal, `virais` traz até 12 vídeos curtos em português que passaram muito do normal do próprio canal nos últimos 14 dias (`vezes_a_media`), com curtidas, comentários e duração. Se `quando` tiver mais de 3 dias ou houver `erro`, siga sem ele e avise no relatório.
 
+**Primeiro leia `radar/leitura-virais.json` (se existir):** é o que o radar ouviu de verdade em cada viral, a primeira frase, o que se fala a cada 10 segundos, onde a história vira, quantos cortes por minuto. Escreva em uma linha, para você, **por que aquele vídeo prendeu**, e use esse ritmo numa história nossa. Nunca a frase, a história nem o personagem dele.
 **Todo dia, em cada canal, a história das 08:00 nasce do radar:**
 1. Escolha 1 viral que combine com os nossos personagens. Dê preferência a muitas `vezes_a_media` **e** muitos comentários. Não use o mesmo `id` duas vezes (veja `inspirado` nos roteiros anteriores).
 2. Escreva para você, em uma linha cada: **o que prende** no título, **qual emoção** ele mexe (os `comentarios_top` mostram), **qual a estrutura** (pergunta impossível, regra estranha, contagem, confusão de família, virada) e **a duração**.

@@ -10,3 +10,4 @@ resultados/
 *.log
 .tmp-voz/
 render-bruto.mp4
+__pycache__/

@@ -23,6 +23,7 @@ export function desenha(rot) {   // roda o mesmo codigo do video aqui dentro; qu
 const CONHECIDOS = new Set([...fs.readFileSync(path.join(AQUI, "som.py"), "utf8").matchAll(/k == '(\w+)'/g), ...fs.readFileSync(path.join(AQUI, "som.py"), "utf8").match(/^ARQ = .*$/m)[0].matchAll(/'(\w+)':/g), ...fs.readFileSync(path.join(RAIZ, "fabrica-serie/som.py"), "utf8").match(/^SFX = .*$/m)[0].matchAll(/'(\w+)':/g)].map((m) => m[1]).concat("ranger", "freada", "raspa"));
 // devolve { erros, info }; "curto" libera o tamanho (so para amostras)
 export function confereRoteiro(r, { curto = false, antigos = [] } = {}) {
+  const M = r.tamanho === "medio" ? { pal: [650, 950], antes: 130, caps: [6, 8], cenas: 70, lug: 5, ditas: 10, fim: 3 } : { pal: [1150, 1700], antes: 210, caps: [9, 13], cenas: 120, lug: 7, ditas: 18, fim: 5 };   // medio = os dias que nao sao quarta nem sabado
   const E = [], caps = r.capitulos || [], falas = caps.flatMap((c) => c.falas || []), cenas = falas.flatMap((f) => f.cenas || []), tx = r.textos || {}, total = falas.reduce((s, f) => s + palavras(f.texto).length, 0);
   if (r.serie !== "juca") E.push('"serie" tem que ser "juca"');
   if (JSON.stringify(r.formatos) !== '["16x9"]') E.push('"formatos" tem que ser ["16x9"]');
@@ -34,14 +35,14 @@ export function confereRoteiro(r, { curto = false, antigos = [] } = {}) {
   const tc = String(r.capa?.texto || "").split("|"); if (!r.capa?.coisa?.tipo || !tc[0] || tc.length > 2 || tc.some((l) => l.length > 10)) E.push('"capa": coisa com tipo e texto de 1 ou 2 linhas (separadas por |), até 10 letras cada');
   if (!r.capa?.cena?.fundo || !(r.capa.cena.pessoas?.length && r.capa.cena.coisas?.length)) E.push('"capa.cena": o momento mais forte da história, com fundo, pessoas e coisas');
   if (antigos.map(simples).includes(simples(r.titulo))) E.push("título repetido: já existe um vídeo com ele");
-  const cs = Array.isArray(r.cortes) ? r.cortes : []; if (!curto || r.cortes) { if (!(curto ? cs.length === 1 : cs.length === 3 || cs.length === 4) || cs[0]?.cap !== 1 || new Set(cs.map((c) => c.cap)).size !== cs.length || cs.some((c) => !Number.isInteger(c.cap) || c.cap < 1 || c.cap > Math.max(1, caps.length - 5) || !(c.titulo?.length >= 15 && c.titulo.length <= 70)) || new Set(cs.map((c) => c.titulo)).size !== cs.length) E.push(`"cortes" (vídeos em pé): 3 itens (4 na história de sábado) { "cap", "titulo" }; o primeiro é o capítulo 1 e os outros são capítulos até o ${Math.max(1, caps.length - 5)} (sem contar o segredo), com títulos diferentes de 15 a 70 letras`); }
+  const cs = Array.isArray(r.cortes) ? r.cortes : []; if (!curto || r.cortes) { if (!(curto ? cs.length === 1 : cs.length >= 2 && cs.length <= 4) || cs[0]?.cap !== 1 || new Set(cs.map((c) => c.cap)).size !== cs.length || cs.some((c) => !Number.isInteger(c.cap) || c.cap < 1 || c.cap > Math.max(1, caps.length - M.fim) || !(c.titulo?.length >= 15 && c.titulo.length <= 70)) || new Set(cs.map((c) => c.titulo)).size !== cs.length) E.push(`"cortes" (vídeos em pé): 2 itens { "cap", "titulo" }; o primeiro é o capítulo 1 e o outro é um capítulo até o ${Math.max(1, caps.length - M.fim)} (sem contar o segredo), com títulos diferentes de 15 a 70 letras`); }
   if (!curto) {
-    if (total < 1150 || total > 1700) E.push(`o roteiro tem ${total} palavras; o certo é de 1150 a 1700`);
-    const v = r.vitoria, antes = caps.slice(0, v - 1).flatMap((c) => c.falas || []).reduce((s, f) => s + palavras(f.texto).length, 0); if (!(v >= 2 && v <= 4) || antes > 210) E.push(`"vitoria": número do capítulo da primeira vitória do Juca (2 a 4), com até 210 palavras antes dele (tem ${antes}), para chegar antes de 1 minuto e meio`);
-    if (caps.length < 9 || caps.length > 13) E.push(`${caps.length} capítulos; o certo é de 9 a 13`);
-    if (cenas.length < 120) E.push(`${cenas.length} cenas; o mínimo é 120`);
-    const lug = new Set(cenas.map((c) => String(c.fundo).split(":")[0])); if (lug.size < 7) E.push(`só ${lug.size} lugares diferentes; use 7 ou mais`);
-    const ditas = falas.filter((f) => f.quem && f.quem !== "narrador").length; if (ditas < 18) E.push(`só ${ditas} falas de personagem; use 18 ou mais`);
+    if (total < M.pal[0] || total > M.pal[1]) E.push(`o roteiro tem ${total} palavras; o certo é de ${M.pal.join(" a ")}`);
+    const v = r.vitoria, antes = caps.slice(0, v - 1).flatMap((c) => c.falas || []).reduce((s, f) => s + palavras(f.texto).length, 0); if (!(v >= 2 && v <= 4) || antes > M.antes) E.push(`"vitoria": número do capítulo da primeira vitória do Juca (2 a 4), com até ${M.antes} palavras antes dele (tem ${antes}), para chegar antes de 1 minuto e meio`);
+    if (caps.length < M.caps[0] || caps.length > M.caps[1]) E.push(`${caps.length} capítulos; o certo é de ${M.caps.join(" a ")}`);
+    if (cenas.length < M.cenas) E.push(`${cenas.length} cenas; o mínimo é ${M.cenas}`);
+    const lug = new Set(cenas.map((c) => String(c.fundo).split(":")[0])); if (lug.size < M.lug) E.push(`só ${lug.size} lugares diferentes; use ${M.lug} ou mais`);
+    const ditas = falas.filter((f) => f.quem && f.quem !== "narrador").length; if (ditas < M.ditas) E.push(`só ${ditas} falas de personagem; use ${M.ditas} ou mais`);
     const abertas = cenas.filter((c) => !c.camera || c.camera === "aberta").length; if (abertas > cenas.length * 0.5) E.push(`${abertas} de ${cenas.length} cenas com a câmera aberta; no máximo metade`);
   }
   caps.forEach((c, i) => { if (!c.nome || c.nome.length > 34) E.push(`capítulo ${i + 1}: nome de até 34 letras`); if (!MUSICAS.includes(c.musica)) E.push(`capítulo "${c.nome}": música "${c.musica}" não existe. Use: ${MUSICAS.join(", ")}`); if (!c.falas?.[0]?.cenas?.length) E.push(`capítulo "${c.nome}": a primeira fala precisa de cena`); });

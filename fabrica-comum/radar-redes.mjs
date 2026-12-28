@@ -16,7 +16,7 @@ const lerJ = (f, d) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } 
 
 // perfis do nicho conferidos em 16/12/2026; quem sumir ou for perfil pessoal aparece em "sem_acesso"
 const PERFIS = {
-  tiktok: { lendas: "historiadobetinho vieiratoons drawmaskofc desenhodedomingo ifnation quasepossivel turmadamonica gatogalactico", nico: "nathfinancas faveladoinvestidor mepoupenaweb gustavocerbasi primorico bruamilli naocainessa.oficial" },
+  tiktok: { lendas: "historiadobetinho naminhacidade_ arquivodomedo3 vieiratoons drawmaskofc desenhodedomingo ifnation quasepossivel turmadamonica gatogalactico", nico: "nathfinancas faveladoinvestidor mepoupenaweb gustavocerbasi primorico bruamilli naocainessa.oficial" },
   instagram: { lendas: "historiadobetinho vieiratoons drawnmask desenhodedomingo turmadamonica umsabadoqualquer gatogalactico ifnation", nico: "nathfinancas faveladoinvestidor mepoupenaweb gustavocerbasi primorico primopobre bruamilli infomoney" },
 };
 const NOSSOS_TT = ["lendas.do.brasill", "grana.com.nico"];

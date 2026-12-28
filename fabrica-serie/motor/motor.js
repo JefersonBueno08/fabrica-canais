@@ -9,8 +9,8 @@ const esc = s => String(s).replace(/[&<>]/g, c => ({ '&':'&amp;', '<':'&lt;', '>
 const CORES = { laranja:['#ff8a2b', '#ffa04f'], amarelo:['#ffb52e', '#ffc95c'], rosa:['#ff8fb1', '#ffa6c1'], verde:['#2aa36b', '#36b87b'], azul:['#3a7f9c', '#4790ad'], vermelho:['#b93518', '#c8452a'], roxo:['#4b3a8f', '#5947a3'] };
 
 // ---------- figurantes: mesma anatomia do elenco ----------
-const gente = (c, cab) => p => { const cfg = { som:'#8a5030', iris:'#4a2d18', vel:3, fase:1, ...c };
-  return CORPO(p, { ...cfg, manga:cfg.roupa }, cab(cfg) + ROSTO2(p, cfg, cfg.cab, .88), `<path d="M-44 -166Q0 -108 44 -166" fill="${cfg.som}" stroke="${INK}" stroke-width="9"/>` + (cfg.gravata ? P('M-18 -120H18L10 -86L30 90L0 130L-30 90L-10 -86Z', cfg.gravata, 8) : '')); };
+const gente = (c, cab, rosto = '') => p => { const cfg = { som:'#8a5030', iris:'#4a2d18', vel:3, fase:1, ...c };
+  return CORPO(p, { ...cfg, manga:cfg.roupa }, cab(cfg) + ROSTO2(p, cfg, cfg.cab, .88) + rosto, `<path d="M-44 -166Q0 -108 44 -166" fill="${cfg.som}" stroke="${INK}" stroke-width="9"/>` + (cfg.gravata ? P('M-18 -120H18L10 -86L30 90L0 130L-30 90L-10 -86Z', cfg.gravata, 8) : '') + (cfg.extra || '')); };
 const curto = c => orelhas(c) + chapado(ROSTO, c.pele, c.som, -22, -6) + P('M-126 -20C-140 -150 -70 -186 10 -180C100 -180 142 -130 126 -20Q110 -92 60 -104Q-30 -84 -92 -100Q-114 -70 -126 -20Z', c.cab, 9);
 const comprido = c => P('M0 -186C-170 -190 -160 -20 -158 150H158C160 -20 170 -190 0 -186Z', c.cab, 9) + chapado(ROSTO, c.pele, c.som, -22, -6) + P('M-124 0C-140 -110 -80 -170 0 -168C80 -170 140 -110 124 0Q104 -84 20 -116Q-70 -90 -124 0Z', c.cab, 9);
 const careca = c => orelhas(c) + chapado('M-120 -30C-126 -176 126 -176 120 -30C120 62 66 130 0 130C-66 130 -120 62 -120 -30Z', c.pele, c.som, -22, -6) + P('M-124 10Q-140 -50 -118 -80Q-104 -40 -108 10ZM124 10Q140 -50 118 -80Q104 -40 108 10Z', c.cab, 7);
@@ -23,6 +23,7 @@ const ELENCO = { lia:p => ELENCO.menina(p), bia:p => ELENCO.miuda(p), lurdes:LUR
   miuda:gente({ pele:'#a86a44', som:'#87502f', cab:'#2a1a14', roupa:'#8fd3ff', roupaS:'#5fb0e6' }, comprido),
   menina:gente({ pele:'#7b4a2e', som:'#5f3621', cab:'#2f2430', roupa:'#ff5f9a', roupaS:'#d43f78' }, comprido),
   gerente:gente({ pele:'#e9b48c', som:'#cc8d62', cab:'#22141f', roupa:'#e3262e', roupaS:'#b0141c', gravata:'#ffc21a', longa:true }, curto) };
+Object.assign(ELENCO, GENTE_NOVA(gente));
 
 // modelo "Na minha cidade" (MODELO-CIDADE.md): camera de verdade, corpo inteiro, chicote. Sem esse campo, tudo fica como sempre foi.
 const SUS = ROT.modelo === 'suspense';   // suspense: cenario apagado, garoa, neblina e destaque vermelho
@@ -74,7 +75,8 @@ const AZULEJO = t => { let a = '<rect x="-100" y="-100" width="1280" height="212
 const FUNDOS = { pensao:t => PENSAO(t), pensao_aberta:t => PENSAO(t, [1, 1, 1]), sala:t => SALA(t, false), sala_noite:t => SALA(t, true), escritorio:t => ESCRITORIO(t, false), escritorio_noite:t => ESCRITORIO(t, true),
   padaria:t => INTERIOR(t), fachada_padaria:t => FACHADA(t, '7', 1e9, 1e9), cozinha:t => COZINHA(t, false), cozinha_noite:t => COZINHA(t, true), cozinha_apagada:t => COZINHA(t, true, true), rua:t => CASAS(t, false), rua_noite:t => CASAS(t, true), feira:FEIRA, palco:PALCO, cidade:t => CIDADE(t, false), cidade_noite:t => CIDADE(t, true), vila:t => CIDADE(t, false, true), vila_noite:t => CIDADE(t, true, true), deposito:DEPOSITO, porta:t => PORTA(t, 0), porta_aberta:t => PORTA(t, 1), banheiro:AZULEJO,
   noite:t => `<defs><linearGradient id="noite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141a4a"/><stop offset="1" stop-color="#5a3f94"/></linearGradient></defs><rect x="-100" y="-100" width="1280" height="2120" fill="url(#noite)"/>${ESTRELAS(t)}<path d="M-100 1560V1330h150v-80h120v130h170v-190h130v210h190v-130h150v90h170v-170h200v860H-100z" fill="#1c1538"/>` };
-const fundo = (nome, t) => { const [a, b] = String(nome).split(':');
+const fundo = (nome, t) => { const [a, b, c] = String(nome).split(':');
+  if(a === 'detalhe'){ const p = PLANOS.findLast(x => t >= x.t - 1e-6); return pega(DETALHES, b, 'detalhe')(t, prog(t, p.t, p.fim - p.t), c); }
   if(a === 'raios') return raios(...pega(CORES, b || 'laranja', 'cor de raios'), t);
   if(a === 'predio' || a === 'predio_noite') return PREDIO(t, b, a === 'predio_noite');
   return pega(FUNDOS, a, 'fundo')(t); };
@@ -83,7 +85,7 @@ const estica = s => LARGO ? `<g transform="translate(540 0) scale(2.6 1) transla
 function cenario(nome, t){
   const s = fundo(nome, t), a = String(nome).split(':')[0]; if(!LARGO) return s; if(a === 'raios' || a === 'palco') return estica(s);
   const lado = (/^(predio|fachada|pensao|feira)/.test(a) ? CASAS(t, /noite/.test(a)).replace('#8fd6ee', a.startsWith('fachada') ? 'url(#ceu)' : a.startsWith('pensao') ? 'url(#ceu2)' : '#8fd6ee') : s.replace(/<text[\s\S]*?<\/text>/g, '')).replace(LUA(820, 480, 100), '');   // espelhado, letreiro sairia ao contrario: rua ganha casas vizinhas
-  if(/^(cidade|vila)/.test(a)) return s; const [e, d] = /^(porta|deposito)/.test(a) ? [-400, 1500] : [0, 1080];   // cidade ja e larga
+  if(/^(cidade|vila|detalhe)/.test(a)) return s; const [e, d] = /^(porta|deposito)/.test(a) ? [-400, 1500] : [0, 1080];   // cidade ja e larga
   const peca = (x, v, d) => `<g transform="translate(${x} 0) scale(${v} 1)"><g clip-path="url(#peca)">${d}</g></g>`;
   return `<clipPath id="peca"><rect x="${e}" y="-400" width="${d - e}" height="2700"/></clipPath>` + peca(2 * e + 2, -1, lado) + peca(2 * d - 2, -1, lado) + peca(0, 1, s);
 }
@@ -147,30 +149,38 @@ function elenco(p, t){
     if(NOV() && !Array.isArray(q.lugar)){ const s = { 1:c.balcao ? 1.3 : 1.62, 2:c.balcao ? 1.2 : 1.45, 3:c.balcao ? 1.1 : 1.3, 4:1.05 }[n] * ({ grande:1.1, pequeno:.74 }[q.tamanho] ?? 1); return { q, s, x:n === 1 ? ladoL(c).x : 540 + (pega(LUGAR[n], q.lugar || Object.keys(LUGAR[n])[j], 'lugar') - 540) * (n > 2 ? 2.1 : c.conta ? 3.4 : c.objetos?.length ? 2.7 : 1.8), y:1935 - 262 * s - (c.balcao ? 250 : 0), j }; }
     if(Array.isArray(q.lugar)){ const [x, s, sobe = 0] = q.lugar; return { q, s, x:x + (q.anda || 0) * (t - p.desde), y:piso(c) - sobe - 562 * s, j, corpo:true }; }   // corpo inteiro: [x, tamanho, altura do chao]
     const s = base * ({ grande:1.18, normal:1, pequeno:.74 }[q.tamanho || 'normal'] ?? 1), x = pega(LUGAR[n], q.lugar || (n === 1 ? 'centro' : Object.keys(LUGAR[n])[j]), 'lugar');
-    return { q, s, x:LARGO && c.conta && n === 1 ? -60 : x, y:1935 - 262 * s - (c.balcao ? 250 : 0), j };   // deitado: a conta fica no meio e quem fala do lado
+    return { q, s, x:!LARGO ? x : c.conta && n === 1 ? -60 : 540 + (x - 540) * 1.6, y:1935 - 262 * s - (c.balcao ? 250 : 0), j };   // deitado: a conta fica no meio e quem fala do lado
   }).sort((a, b) => a.s - b.s);
 }
+// ninguem troca de pose de repente: braco, sobrancelha e corpo saem da pose anterior e passam um pouco do ponto antes de assentar
+const misto = (a, b, k) => typeof b === 'number' ? lerp(typeof a === 'number' ? a : 0, b, k) : Array.isArray(b) && b.every(x => typeof x === 'number') ? b.map((x, i) => lerp(Array.isArray(a) ? a[i] ?? x : x, x, k)) : b && typeof b === 'object' ? { ...b, e:misto(a?.e, b.e, k), h:misto(a?.h, b.h, k) } : b;
+const passa = (de, para, k) => { const m = { ...para }; for(const c of ['bE', 'bD', 'sobr', 'cr', 'r', 'dy', 'cora']) if(para[c] != null || de[c] != null) m[c] = misto(de[c], para[c] ?? (Array.isArray(de[c]) ? de[c] : 0), k); return m; };
+const poseDe = (q, t) => ({ ...pega(POSES, q.pose || 'normal', 'pose')(t), ...q.gesto });
+// quem fala da um impulso com a cabeca em cada palavra e um pulinho na palavra em destaque
+const impulso = (i, t) => { const w = falasDe(i).findLast(x => t >= x.start), u = w ? (t - w.start) / .24 : 1; return u < 1 ? [Math.sin(u * Math.PI), (ROT.cenas[i].destaque || []).some(d => String(d).split(/\s+/).some(x => norm(x) === norm(w.w)))] : [0, false]; };
 function pessoas(p, t, filtro = () => true){
+  const antes = PLANOS[PLANOS.indexOf(p) - 1];
   return elenco(p, t).filter(e => filtro(e.q)).map(({ q, s, x, y, j, corpo }) => {
-    const { c, i } = p, pose = { ...pega(POSES, q.pose || 'normal', 'pose')(t + j * .7), ...q.gesto }, fala = norm(ROT.cenas[i].quem || 'narrador') === q.quem, v = fala ? visema(falasDe(i), t) : null;
+    const { c, i } = p, u = t - p.t, de0 = antes?.c.personagens?.find(x => x.quem === q.quem) || { pose:'normal' }, pose = antes ? passa(poseDe(de0, t + j * .7), poseDe(q, t + j * .7), eBack(prog(u, 0, .34))) : poseDe(q, t + j * .7), fala = norm(ROT.cenas[i].quem || 'narrador') === q.quem, v = fala ? visema(falasDe(i), t) : null;
     const k = q.entra ? eBack(prog(t, p.desde + .05, .4)) : 1, de = x < 540 ? -700 : 700, olhar = q.olha ? pega(OLHA, q.olha, 'olhar') : pose.olhar || [x < 400 ? .5 : x > 680 ? -.5 : 0, 0];
-    const { dy = 0, ...resto } = pose, vira = b => ({ ...b, e:[-b.e[0], b.e[1]], h:[-b.h[0], b.h[1]], ang:-180 - (b.ang ?? -90) });
+    const { dy = 0, ...resto } = pose, [imp, forte] = fala ? impulso(i, t) : [0, false], mola = 1 + (antes ? -.07 * Math.exp(-u * 9) * Math.cos(u * 26) : 0) + Math.sin(t * 2.3 + j * 1.7) * .008 + (forte ? imp * .035 : 0); resto.cr = (resto.cr || 0) + imp * (forte ? 5 : 2) * (i % 2 ? 1 : -1);
+    const vira = b => ({ ...b, e:[-b.e[0], b.e[1]], h:[-b.h[0], b.h[1]], ang:-180 - (b.ang ?? -90) });
     if(x > 680 && q.pose === 'aponta') [resto.bE, resto.bD] = [vira(resto.bD), vira(resto.bE)];   // quem esta na direita aponta pra dentro
     const fig = pega(ELENCO, q.quem, 'personagem')({ t:t + j, pisca:q.fecha ? 1 : pisca(t, j * .8 + .3), frente:true, ...resto, visual:q.visual, roupa:q.roupa, olhar, boca:v || (fala && pose.boca === 'A' ? 'sorri' : pose.boca) });
     const seg = q.segura ? G(0, 20, .8, 0, objeto(typeof q.segura === 'string' ? { tipo:q.segura } : q.segura, t)) : '';
     const colado = (c.objetos || []).filter(o => o.em === q.quem).map((o, n) => { const a = quando(o, i, p.desde - 1), [ox, oy, os] = o.lugar; return G(ox, oy, os * (t < a ? 0 : eBack(prog(t, a, .25))), Math.sin(t * 3 + n) * 4, objeto(o, t)); }).join('');   // objeto grudado no personagem (cabeca, mao)
-    return G(lerp(x + de, x, k), y + dy * s - (q.anda ? Math.abs(Math.sin(t * 9)) * 14 * s : 0), s, 0, (corpo ? PERNAS(t + j, q.anda, q.calca || (q.quem === 'clara' ? cCLA.pele : undefined), undefined, q.quem === 'saci') : '') + fig + seg + colado);
+    return G(lerp(x + de, x, k), y + dy * s + 562 * s * (1 - mola) - (forte ? imp * 16 * s : 0) - (q.anda ? Math.abs(Math.sin(t * 9)) * 14 * s : 0), [s * (2 - mola), s * mola], 0, (corpo ? PERNAS(t + j, q.anda, q.calca || (q.quem === 'clara' ? cCLA.pele : undefined), undefined, q.quem === 'saci') : '') + fig + seg + colado);
   }).join('');
 }
 const objeto = (o, t) => pega(OBJETOS, o.tipo, 'objeto')(o, t);
-const ONDE = { alto:[540, 600, 1], alto_esquerda:[260, 560, .8], alto_direita:[820, 560, .8], centro:[540, 880, 1.7], esquerda:[230, 1000, .85], direita:[850, 1000, .85] };
+const ONDE = { alto:[540, 600, 1], alto_esquerda:[260, 560, .8], alto_direita:[820, 560, .8], centro:[540, 880, 1.7], esquerda:[230, 1000, .85], direita:[850, 1000, .85] }, ONDE_L = { ...ONDE, alto_esquerda:[40, 760, 1.35], alto_direita:[1040, 760, 1.35], esquerda:[-60, 1000, 1.2], direita:[1140, 1000, 1.2] };   // deitado: ocupa a largura
 // objeto no cenario: lugar [x, tamanho, altura do chao], fila, anda (px/s), cresce [de, ate], vira (olha pra esquerda)
 function noChao(o, p, t, k){
   const [x, s, sobe = 0] = o.lugar, v = Math.abs(o.anda || 0), [a, b] = o.cresce || [1, 1], g = lerp(a, b, eIO(prog(t, quando(o, p.i, p.desde), Math.max(.4, (p.fim - p.desde) * .8))));
   return [...Array(o.fila || 1)].map((_, n) => { const pulo = (v || o.fila ? Math.abs(Math.sin(t * 9 + n * 1.1)) * 16 : 0) * s; return G(x + (o.anda || 0) * (t - p.desde) - n * (o.passo || 130) * (o.vira ? -1 : 1), piso(p.c) - sobe - pulo, [s * g * k * (o.vira ? -1 : 1), s * g * k * (1 + Math.sin(t * 5 + n) * .015)], 0, `<ellipse cx="0" cy="4" rx="150" ry="18" fill="${INK}" opacity=".2"/>` + G(0, -150, 1, 0, objeto(o, t + n * .37))); }).join('');
 }
 function coisas(p, t, atras = false){
-  return (p.c.objetos || []).map((o, j) => { if(o.em || !!o.atras !== atras) return ''; const a = p.t === 0 ? -1 : quando(o, p.i, p.desde + .12 + j * .18), k = eBack(prog(t, a, .32)); if(k <= 0) return ''; if(Array.isArray(o.lugar)) return noChao(o, p, t, k); const [x, y, s] = NOV() ? ondeL(p.c, o) : pega(ONDE, o.lugar || 'alto', 'lugar do objeto'); return G(x, y, k * s, (j % 2 ? 4 : -4) + Math.sin(t * 2.4 + j) * 2, objeto(o, t)); }).join('');
+  return (p.c.objetos || []).map((o, j) => { if(o.em || !!o.atras !== atras) return ''; const a = p.t === 0 ? -1 : quando(o, p.i, p.desde + .12 + j * .18), k = eBack(prog(t, a, .32)); if(k <= 0) return ''; if(Array.isArray(o.lugar)) return noChao(o, p, t, k); const [x, y, s] = NOV() ? ondeL(p.c, o) : pega(LARGO ? ONDE_L : ONDE, o.lugar || 'alto', 'lugar do objeto'); return G(x, y, k * s, (j % 2 ? 4 : -4) + Math.sin(t * 2.4 + j) * 2, objeto(o, t)); }).join('');
 }
 function extras(p, t){
   const { c, i, desde } = p, so = (c.personagens || []).length < 2, X = NOV() ? (so ? ladoL(c).cx : 250) : 540, topo = NOV() ? (!so ? 650 : c.objetos?.length ? 900 : 1130) : 0; let s = '';
@@ -194,7 +204,8 @@ const CAMERAS = { rosto:{ de:'rosto', para:'rosto' }, aproxima:{ de:'tudo', para
 const foco = p => { const ps = p.c.personagens || [], f = p.c.camera?.quem || norm(ROT.cenas[p.i].quem || ''); return ps.find(q => q.quem === f) || ps[0]; };
 function ponto(nome, p, t){
   nome = { afasta:'tudo', aproxima:'meio' }[nome] || nome; // o roteirista às vezes usa o nome do movimento dentro de de/para
-  if(Array.isArray(nome)) return nome; if(nome === 'tudo') return [540, 960, 1];
+  const perto0 = LARGO && String(p.c.fundo).split('_')[0] in PISO ? 1.4 : 1;   // deitado: plano aberto mais perto, gente grande na tela
+  if(Array.isArray(nome)) return [nome[0], nome[1], nome[2] * perto0]; if(nome === 'tudo') return [540, 960, perto0];
   const q = foco(p), e = q && elenco(p, t).find(x => x.q === q); if(!e) return [540, 960, 1];   // so objeto na cena: plano aberto
   if(nome !== 'rosto' && nome !== 'meio') throw new Error(`câmera desconhecida: "${nome}". Use: rosto, meio, tudo ou [x, y, zoom]`);
   const perto = e.corpo ? 2 / e.s : Math.max(1.22, 2.25 / e.s), z = nome === 'rosto' ? perto : e.corpo ? 1.15 / e.s : Math.sqrt(perto); return [e.x, e.y - 318 * e.s + (nome === 'rosto' ? 80 : 90) / z, z];
@@ -203,21 +214,24 @@ function lente(p, t){
   const c = contaPe(p.c) ? 'tudo' : p.c.camera || 'tudo', k = typeof c === 'string' ? pega(CAMERAS, c, 'câmera') : Array.isArray(c) ? { de:c, para:c } : c, u = t - p.desde, dur = p.fim - p.desde;
   const m = k.quando ? eOut(prog(t, quando(k, p.i, p.desde), k.tempo || .5)) : eIO(prog(u, 0, dur)), a = ponto(k.de || 'tudo', p, t), b = ponto(k.para || k.de || 'tudo', p, t);
   const z = Math.exp(lerp(Math.log(a[2]), Math.log(b[2]), m)) * (1 + Math.min(u, 6) * .014), w = a[2] === b[2] ? m : (1 / a[2] - 1 / Math.exp(lerp(Math.log(a[2]), Math.log(b[2]), m))) / (1 / a[2] - 1 / b[2]);   // o centro acompanha o zoom em linha reta
-  const base = String(p.c.fundo).split('_')[0], largo = base in PISO, zz = !largo ? Math.max(1, z) : LARGO ? Math.max(.72, z) : z, dentro = (v, meio) => largo ? v : clamp(v, meio / zz, 2 * meio - meio / zz);   // cenario comum tem 1080x1920: a camera nunca mostra a borda
+  const base = String(p.c.fundo).split('_')[0], largo = base in PISO, zz = !largo ? Math.max(1, z) : LARGO ? Math.max(.72, z) : z, dentro = (v, meio) => largo ? v : LARGO && meio === 540 ? clamp(v, -1080 + 1334 / zz, 2160 - 1334 / zz) : clamp(v, meio / zz, 2 * meio - meio / zz);   // cenario comum tem 1080x1920: a camera nunca mostra a borda
   const meia = 960 / ZL / zz, [e, d] = !LARGO || !largo ? [-1e9, 1e9] : /cidade|vila/.test(base) ? [-1390 + meia, 2490 - meia] : [-2200 + meia, 3300 - meia];   // deitado: a camera nao passa do fim do cenario
   return { x:clamp(dentro(lerp(a[0], b[0], w), 540), e, d), y:dentro(lerp(a[1], b[1], w), 960), z:zz, foco:lerp(+(k.de === 'rosto'), +((k.para || k.de) === 'rosto'), m) };
 }
+// ar vivo: poeira de luz de dia, vaga-lume de noite, sempre devagar e na frente da cena
+const POEIRA = (t, noite) => [...Array(LARGO ? 26 : 12)].map((_, n) => { const L = LARGO ? 3000 : 1080, x = (n * 397.3 + t * (9 + n % 5 * 4)) % L - (LARGO ? 960 : 0), y = 1500 - (n * 211.7 + t * (16 + n % 4 * 7)) % 1300 + Math.sin(t * .9 + n) * 24; return `<circle cx="${x}" cy="${y}" r="${5 + n % 3 * 2}" fill="${noite ? '#ffe98a' : '#fff'}" opacity="${(noite ? .55 : .28) * (.5 + .5 * Math.sin(t * 1.6 + n * 2.1))}"/>`; }).join('');
 function cenaCine(p, t){
   const { c, i, desde } = p, L = lente(p, t), treme = [[0, 0]]; let cima = '';
   if(c.onda){ const a = quando(c.onda, i, desde + .05), [x, y] = c.onda.lugar || [540, 620]; treme.push(tremor(t, a, 26, .5)); cima += ONDA(t, a, x, y, c.onda.texto); }
   if(c.tranco) treme.push(tremor(t, quando(typeof c.tranco === 'object' ? c.tranco : {}, i, desde + .05), 34, .5));
   if(c.carimbo) treme.push(tremor(t, quando(typeof c.carimbo === 'string' ? {} : c.carimbo, i, desde + .3) + .14, 20));
   const [dx, dy] = treme.reduce((a, b) => [a[0] + b[0], a[1] + b[1]]), q = foco(p), desf = L.foco > .02 && q, W = (LARGO ? 3000 : 1400) / L.z, H = 2300 / L.z;
-  const longe = (SUS && !c.lembranca && /noite|porta/.test(c.fundo) ? `<g style="filter:saturate(.45) brightness(.6) contrast(1.08)">${cenario(c.fundo, t)}</g>` : cenario(c.fundo, t)) + coisas(p, t, true) + (desf ? pessoas(p, t, x => x !== q) : ''), perto = (desf ? pessoas(p, t, x => x === q) : pessoas(p, t)) + (c.balcao ? estica(BALCAO(1440)) : '') + coisas(p, t);
+  const longe = (SUS && !c.lembranca && /noite|^porta/.test(c.fundo) ? `<g style="filter:saturate(.45) brightness(.6) contrast(1.08)">${cenario(c.fundo, t)}</g>` : cenario(c.fundo, t)) + coisas(p, t, true) + (desf ? pessoas(p, t, x => x !== q) : ''), perto = (desf ? pessoas(p, t, x => x === q) : pessoas(p, t)) + (c.balcao ? estica(BALCAO(1440)) : '') + coisas(p, t);
   let s = cam(L.z, L.x, L.y, dx, dy, (desf ? `<filter id="lente" filterUnits="userSpaceOnUse" x="${L.x - W / 2}" y="${L.y - H / 2}" width="${W}" height="${H}"><feGaussianBlur stdDeviation="${L.foco * 11 / L.z}"/></filter><g filter="url(#lente)">${longe}</g>` : longe) + perto);
   if(c.lanterna){ const [a, b = a] = c.lanterna.de ? [c.lanterna.de, c.lanterna.para] : [c.lanterna], m = eIO(prog(t, desde, p.fim - desde - .2)), ac = c.lanterna.acende ? prog(t, quando({ quando:c.lanterna.acende }, i, desde), .25) : 0;
     s += `<radialGradient id="lant" gradientUnits="userSpaceOnUse" cx="${lerp(a[0], b[0], m) + Math.sin(t * 3) * 14}" cy="${lerp(a[1], b[1], m) + Math.cos(t * 2.3) * 12}" r="${lerp(400, 2600, ac)}"><stop offset=".72" stop-color="#0b0618" stop-opacity="0"/><stop offset="1" stop-color="#0b0618" stop-opacity="${.88 * (1 - ac)}"/></radialGradient><rect x="-1200" width="3480" height="1920" fill="url(#lant)"/>`; }
-  if(SUS && c.chuva) s += LARGO ? [-1, 0, 1].map(n => G(n * 1500, 0, 1, 0, NEBLINA(t)) + G(n * 1300, 0, 1, 0, GAROA(t))).join('') : NEBLINA(t) + GAROA(t);
+  if(!SUS) s += POEIRA(t, /noite/.test(c.fundo));
+  if(c.chuva) s += LARGO ? [-1, 0, 1].map(n => G(n * 1500, 0, 1, 0, NEBLINA(t)) + G(n * 1300, 0, 1, 0, GAROA(t))).join('') : NEBLINA(t) + GAROA(t);
   return (c.lembranca ? `<g style="filter:sepia(.8) saturate(1.1)">${s}</g>` : s) + estica(VINHETA + (SUS ? VINHETA : '')) + cima + extras(p, t);
 }
 // troca de plano com chicote: borrao horizontal saindo e entrando (so quando muda o lugar; "corte":"seco" desliga)
@@ -261,24 +275,34 @@ function LEGENDA(t, p){ if(SEM_LEG) return '';
 }
 
 // ---------- sons: saem sozinhos do que aparece na tela ----------
+const PASSOS = [], AMB = f => { const a = String(f).split(':')[0]; return /noite/.test(a) ? 'noite' : /^(cidade|vila|predio|rua|feira|fachada|pensao)/.test(a) ? 'rua' : a === 'raios' ? null : 'sala'; };
 PLANOS.forEach((p, n) => { const { c, i, desde } = p; if(i >= nVot) return CUES.push({ k:'pop', t:TEMPO[i].ini });
   const q = (k, o, padrao) => CUES.push({ k, t:quando(typeof o === 'object' && !Array.isArray(o) ? o : {}, i, padrao) });
   if(n && PLANOS[n - 1].c.fundo !== c.fundo) CUES.push({ k:'whoosh', t:desde });
-  if(c.onda) CUES.push({ k:c.onda.som || 'impacto', t:quando(c.onda, i, desde + .05) });
+  if((c.personagens || []).some(x => x.anda)) for(let a = desde + .1; a < p.fim - .15; a += Math.PI / 9) PASSOS.push({ k:'passo', t:a });
+  const dt = SOM_DETALHE[String(c.fundo).split(':')[1]]; if(/^detalhe/.test(c.fundo) && dt && PLANOS[n - 1]?.c.fundo !== c.fundo) CUES.push({ k:dt, t:desde + .3 });
+  if(c.onda) CUES.push({ k:c.onda.som || (/toc/i.test(c.onda.texto) ? 'toc' : 'impacto'), t:quando(c.onda, i, desde + .05) });
   if(c.tranco) CUES.push({ k:'impacto', t:quando(typeof c.tranco === 'object' ? c.tranco : {}, i, desde + .05) });
   if(c.som) CUES.push({ k:c.som.tipo || c.som, t:quando(typeof c.som === 'object' ? c.som : {}, i, desde + .1) });
   if(c.carimbo) q('impacto', c.carimbo, desde + .42); if(c.grande) q(/R\$/.test(c.grande.texto || c.grande) ? 'caixa' : 'brilho', c.grande, desde + .1); if(c.conta) CUES.push({ k:'papel', t:desde });
   (c.objetos || []).forEach((o, j) => CUES.push({ k:['moeda', 'nota'].includes(o.tipo) ? 'moeda' : ['carta', 'cartaz', 'calendario'].includes(o.tipo) ? 'papel' : o.mudo ? null : 'pop', t:quando(o, i, desde + .12 + j * .18) })); });
-window.CUES = CUES.filter(c => c.k).sort((a, b) => a.t - b.t).filter((c, n, l) => !n || c.t - l[n - 1].t > .25);
+window.CUES = CUES.filter(c => c.k).sort((a, b) => a.t - b.t).filter((c, n, l) => !n || c.t - l[n - 1].t > .25).concat(PASSOS, PLANOS.map(p => ({ amb:p.c.chuva ? 'chuva' : AMB(p.c.fundo), t:p.t, ate:p.fim })).filter(a => a.amb));   // passos e ambiente vao por baixo, sem brigar com os outros sons
 
+const HORA = t => { const p = PLANOS.findLast(x => t >= x.t - 1e-6 && x.c.hora); return p ? [p.c.hora, PLANOS.find(x => x.c.hora === p.c.hora).t] : ['', 0]; };
 function desenha(t){
   UID = 0; const p = PLANOS.findLast(x => t >= x.t - 1e-6), flash = p.t > 0 && !CINE ? (1 - prog(t, p.t, .1)) * .35 : 0;
-  if(LARGO) return `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><g transform="translate(960 540) scale(${ZL}) translate(-540 ${-YL})">${cena(p, t)}</g><rect width="1920" height="1080" fill="#fff" opacity="${flash}"/><g transform="translate(1560 -60) scale(.75) translate(-540 0)">${PLACAR(t)}</g>${LEGENDA(t, p)}</svg>`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">${cena(p, t)}<rect width="1080" height="1920" fill="#fff" opacity="${flash}"/>${PLACAR(t)}${LEGENDA(t, p)}</svg>`;
+  if(LARGO) return `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><g transform="translate(960 540) scale(${ZL}) translate(-540 ${-YL})">${cena(p, t)}</g><rect width="1920" height="1080" fill="#fff" opacity="${flash}"/><g transform="translate(1560 -60) scale(.75) translate(-540 0)">${PLACAR(t)}</g>${CANTO(t, HORA(t)[0], ROT.parte, HORA(t)[1], true)}${LEGENDA(t, p)}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">${cena(p, t)}<rect width="1080" height="1920" fill="#fff" opacity="${flash}"/>${PLACAR(t)}${CANTO(t, HORA(t)[0], ROT.parte, HORA(t)[1])}${LEGENDA(t, p)}</svg>`;
 }
 window.confere = () => { for(let t = 0; t < D; t += .1){ const s = desenha(t), m = s.match(/NaN|undefined|Infinity/); if(m) throw new Error(`desenho quebrado em ${t.toFixed(1)}s: ${m[0]} ${s.slice(Math.max(0, m.index - 80), m.index + 30)}`); } return { planos:PLANOS.length, cues:window.CUES, maior:Math.max(...PLANOS.map(p => p.fim - p.t)) }; };
 window.deita = v => { LARGO = v; Object.assign(stage.style, v ? { width:'1920px', height:'1080px' } : { width:'1080px', height:'1920px' }); };
 let SEM_LEG = false;
 window.mostra = (t, semLegenda) => { SEM_LEG = !!semLegenda; stage.innerHTML = desenha(t); };
-window.capaTexto = tx => { const l = tx.split('|'), s = Math.min(170, 1700 / (Math.max(...l.map(q => q.length)) * .56)); stage.firstChild.insertAdjacentHTML('beforeend', l.map((q, i) => G(960, 1040 - s * (l.length - i - .5) * 1.02, 1, -2, texto(0, s * .35, s, esc(q), i ? '#fff' : '#ffe23d', contorno(s * .2)))).join('')); };
+// capa deitada: rosto gigante de um lado, frase do outro e a coisa da historia embaixo dela; nada tampa o rosto
+window.capa = (n, k) => { const p = PLANOS.find(x => x.i === n - 1), t = p.fim - .1, c = p.c, l = k.texto.split('|'), o = k.objeto || (c.objetos || []).find(x => !x.em), quem = k.quem || (c.personagens || [])[0]?.quem;
+  if(!quem) throw new Error(`capa: a cena ${n} não tem personagem; escolha outra ou diga "quem"`);
+  const s = Math.min(o ? 235 : 290, 1120 / Math.max(...l.map(q => largura(1, q)))), y0 = o ? 90 : 540 - s * l.length * .52, rosto = pessoas({ ...p, desde:p.t, c:{ fundo:'', personagens:[{ quem, pose:k.pose || 'susto', lugar:[0, 1, 0] }] } }, t);
+  stage.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><g style="filter:blur(9px) saturate(1.25) brightness(${/noite|apagada|porta|detalhe/.test(c.fundo) ? 1.15 : .92})"><g transform="translate(960 540) scale(.95) translate(-540 -960)">${cenario(c.fundo, t)}</g></g><ellipse cx="1420" cy="560" rx="620" ry="640" fill="#ffe23d" opacity=".28" style="filter:blur(60px)"/>`
+    + (o ? `<ellipse cx="600" cy="${y0 + s * l.length * 1.04 + 235}" rx="470" ry="400" fill="#fff3c4" opacity=".6" style="filter:blur(50px)"/>` : '') + G(1450, 905, 1.95, 0, `<g transform="translate(0 -998)">${rosto}</g>`) + (o ? G(600, y0 + s * l.length * 1.04 + 235, 1.5, -5, objeto(o, t)) : '')
+    + l.map((q, i) => G(620, y0 + s * (i + .5) * 1.04, 1, -3, texto(0, s * .35, s, esc(q), i ? '#fff' : '#ffe23d', contorno(s * .2)))).join('') + '</svg>'; };
 document.fonts.load("80px 'Lilita One'").then(f => { if(!f.length) throw new Error('fonte Lilita One não carregou'); mostra(0); window.ready = true; }).catch(e => { window.falha = e.message; });

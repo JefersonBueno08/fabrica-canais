@@ -25,7 +25,7 @@
  ],
  "textos": {
   "shorts_titulo": "O ano da cidade TRAVOU por causa de um pudim 🍮 (Parte 2)",
-  "descricao": "Mais de trinta anos sem se falar, por causa de um furinho no pudim. E faltava um minuto pra meia-noite.\nPra quem você vai ligar hoje?\n#nessacidade #anonovo #reveillon #historiaanimada #desenhoanimado",
+  "descricao": "Mais de trinta anos sem se falar, por causa de um furinho no pudim. E faltava um minuto pra meia-noite.\nPra quem você vai ligar hoje?\n#nesdavidade #anonovo #reveillon #historiaanimada #desenhoanimado",
   "tags": [
    "nessa cidade",
    "ano novo",
@@ -33,26 +33,26 @@
    "história animada",
    "desenho animado",
    "lendas brasileiras",
-   "saci",
-   "lobisomem",
-   "iara",
+   "davi",
+   "joca",
+   "marina",
    "perdão",
    "meia-noite",
    "família"
   ],
-  "tiktok": "O ano da cidade TRAVOU por causa de um pudim 🍮 (Parte 2) #nessacidade #anonovo #reveillon"
+  "tiktok": "O ano da cidade TRAVOU por causa de um pudim 🍮 (Parte 2) #nesdavidade #anonovo #reveillon"
  },
  "cenas": [
   {
-   "fala": "A Dona Lurdes travou o ano da cidade inteira!",
-   "quem": "saci",
+   "fala": "A Dona Neide travou o ano da cidade inteira!",
+   "quem": "davi",
    "fundo": "cidade_noite",
    "destaque": [
     "inteira"
    ],
    "personagens": [
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "vergonha",
      "lugar": [
       330,
@@ -87,7 +87,7 @@
   },
   {
    "fala": "O relógio parou em onze e cinquenta e nove, porque alguém estava brigado.",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "cidade_noite",
    "destaque": [
     "brigado"
@@ -136,7 +136,7 @@
   },
   {
    "fala": "E, na cadeira dela, um nome riscado: Neide.",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "deposito",
    "destaque": [
     "Neide"
@@ -174,20 +174,20 @@
    }
   },
   {
-   "fala": "Quem é Neide, Dona Lurdes?",
-   "quem": "iara",
+   "fala": "Quem é Neide, Dona Neide?",
+   "quem": "marina",
    "fundo": "sala_noite",
    "destaque": [
     "Neide"
    ],
    "personagens": [
     {
-     "quem": "iara",
+     "quem": "marina",
      "pose": "pensa",
      "lugar": "esquerda"
     },
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "bravo",
      "lugar": "direita"
     }
@@ -196,14 +196,14 @@
   },
   {
    "fala": "Ninguém. É a minha irmã.",
-   "quem": "lurdes",
+   "quem": "neide",
    "fundo": "sala_noite",
    "destaque": [
     "Ninguém"
    ],
    "personagens": [
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "bravo"
     }
    ],
@@ -212,14 +212,14 @@
   },
   {
    "fala": "A senhora tem irmã?!",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "sala_noite",
    "destaque": [
     "irmã"
    ],
    "personagens": [
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "susto"
     }
    ],
@@ -230,14 +230,14 @@
   },
   {
    "fala": "Tinha. Até o pudim.",
-   "quem": "lurdes",
+   "quem": "neide",
    "fundo": "sala_noite",
    "destaque": [
     "pudim"
    ],
    "personagens": [
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "triste"
     }
    ],
@@ -254,14 +254,14 @@
   },
   {
    "fala": "Que pudim?",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "sala_noite",
    "destaque": [
     "Que"
    ],
    "personagens": [
     {
-     "quem": "saci",
+     "quem": "davi",
      "pose": "pensa"
     }
    ],
@@ -269,7 +269,7 @@
   },
   {
    "fala": "Natal de oitenta e nove. Ela disse que o meu pudim tinha furinho.",
-   "quem": "lurdes",
+   "quem": "neide",
    "fundo": "sala",
    "destaque": [
     "furinho"
@@ -281,7 +281,7 @@
      "lugar": "esquerda"
     },
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "bravo",
      "lugar": "direita"
     }
@@ -300,14 +300,14 @@
   },
   {
    "fala": "E eu disse que o dela tinha gosto de ovo.",
-   "quem": "lurdes",
+   "quem": "neide",
    "fundo": "sala",
    "destaque": [
     "ovo"
    ],
    "personagens": [
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "bravo",
      "lugar": "esquerda"
     },
@@ -322,14 +322,14 @@
   },
   {
    "fala": "Mais de trinta anos sem se falar.",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "sala_noite",
    "destaque": [
     "trinta"
    ],
    "personagens": [
     {
-     "quem": "saci",
+     "quem": "davi",
      "pose": "susto"
     }
    ],
@@ -342,14 +342,14 @@
   },
   {
    "fala": "Por causa de um furinho?",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "sala_noite",
    "destaque": [
     "furinho"
    ],
    "personagens": [
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "pensa"
     }
    ],
@@ -366,19 +366,19 @@
   },
   {
    "fala": "Liga pra ela.",
-   "quem": "iara",
+   "quem": "marina",
    "fundo": "sala_noite",
    "destaque": [
     "ela"
    ],
    "personagens": [
     {
-     "quem": "iara",
+     "quem": "marina",
      "pose": "confiante",
      "lugar": "esquerda"
     },
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "nervoso",
      "lugar": "direita"
     }
@@ -394,14 +394,14 @@
   },
   {
    "fala": "Ela que ligue!",
-   "quem": "lurdes",
+   "quem": "neide",
    "fundo": "sala_noite",
    "destaque": [
     "ligue"
    ],
    "personagens": [
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "bravo"
     }
    ],
@@ -409,14 +409,14 @@
   },
   {
    "fala": "Aí o relógio andou pra trás.",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "cidade_noite",
    "destaque": [
     "trás"
    ],
    "personagens": [
     {
-     "quem": "saci",
+     "quem": "davi",
      "pose": "susto",
      "lugar": [
       300,
@@ -457,15 +457,15 @@
    }
   },
   {
-   "fala": "Dona Lurdes, liga! A gente vai voltar pra dois mil e vinte!",
-   "quem": "lobisomem",
+   "fala": "Dona Neide, liga! A gente vai voltar pra dois mil e vinte!",
+   "quem": "joca",
    "fundo": "cidade_noite",
    "destaque": [
     "vinte"
    ],
    "personagens": [
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "nervoso",
      "lugar": [
       540,
@@ -480,14 +480,14 @@
   },
   {
    "fala": "Ela pegou o telefone. A mão tremia.",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "sala_noite",
    "destaque": [
     "tremia"
    ],
    "personagens": [
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "nervoso"
     }
    ],
@@ -506,14 +506,14 @@
   },
   {
    "fala": "Tocou uma vez. Duas.",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "sala_noite",
    "destaque": [
     "Duas"
    ],
    "personagens": [
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "triste"
     }
    ],
@@ -552,14 +552,14 @@
   },
   {
    "fala": "Neide, o seu pudim era bom.",
-   "quem": "lurdes",
+   "quem": "neide",
    "fundo": "sala_noite",
    "destaque": [
     "bom"
    ],
    "personagens": [
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "vergonha"
     }
    ],
@@ -584,7 +584,7 @@
   },
   {
    "fala": "Fazia uma hora que ela estava ali, sem coragem de bater.",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "porta_aberta",
    "destaque": [
     "bater"
@@ -614,7 +614,7 @@
   },
   {
    "fala": "Com um pudim na mão. Cheio de furinho.",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "porta_aberta",
    "destaque": [
     "Cheio"
@@ -657,14 +657,14 @@
   },
   {
    "fala": "Ficou lindo.",
-   "quem": "lurdes",
+   "quem": "neide",
    "fundo": "porta_aberta",
    "destaque": [
     "lindo"
    ],
    "personagens": [
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "vergonha",
      "lugar": [
       300,
@@ -702,7 +702,7 @@
    ],
    "personagens": [
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "comemora",
      "lugar": [
       300,
@@ -733,14 +733,14 @@
   },
   {
    "fala": "As duas riram. E o relógio fez: tique.",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "cidade_noite",
    "destaque": [
     "tique"
    ],
    "personagens": [
     {
-     "quem": "saci",
+     "quem": "davi",
      "pose": "pensa",
      "lugar": [
       300,
@@ -788,14 +788,14 @@
   },
   {
    "fala": "Feliz ano novo! Às quatro da manhã!",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "cidade_noite",
    "destaque": [
     "Feliz"
    ],
    "personagens": [
     {
-     "quem": "saci",
+     "quem": "davi",
      "pose": "comemora",
      "lugar": [
       200,
@@ -803,7 +803,7 @@
      ]
     },
     {
-     "quem": "iara",
+     "quem": "marina",
      "pose": "comemora",
      "lugar": [
       420,
@@ -811,7 +811,7 @@
      ]
     },
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "comemora",
      "lugar": [
       660,
@@ -904,14 +904,14 @@
   },
   {
    "fala": "E a cadeira voltou pra mesa.",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "sala",
    "destaque": [
     "mesa"
    ],
    "personagens": [
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "feliz",
      "lugar": "esquerda"
     },
@@ -941,14 +941,14 @@
   },
   {
    "fala": "A briga era do tamanho de um furinho. O silêncio é que cresceu.",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "sala",
    "destaque": [
     "cresceu"
    ],
    "personagens": [
     {
-     "quem": "saci",
+     "quem": "davi",
      "pose": "normal"
     }
    ],
@@ -960,14 +960,14 @@
   },
   {
    "fala": "Hoje é dia trinta e um. O seu relógio também está esperando.",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "cidade_noite",
    "destaque": [
     "esperando"
    ],
    "personagens": [
     {
-     "quem": "saci",
+     "quem": "davi",
      "pose": "aponta",
      "lugar": [
       330,
@@ -1006,14 +1006,14 @@
   },
   {
    "fala": "Pra quem você vai ligar, antes que o ano trave?",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "cidade_noite",
    "destaque": [
     "ligar"
    ],
    "personagens": [
     {
-     "quem": "saci",
+     "quem": "davi",
      "pose": "confiante",
      "lugar": [
       330,

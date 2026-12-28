@@ -4,25 +4,23 @@
  "avulso": true,
  "instagram": true,
  "gancho": "na_minha_cidade",
- "titulo": "Nessa cidade, ninguém deixa o PÉ pra fora da cama (Parte 1)",
- "musica": "suspense",
+ "titulo": "Nunca deixe o PÉ pra fora da cama (Parte 1)",
  "textos": {
-  "shorts_titulo": "Nessa cidade, ninguém deixa o PÉ pra fora da cama 🛏️ (Parte 1)",
-  "descricao": "Ele mora embaixo. Todo mundo sabe. Só que, naquela noite, ele falou comigo.\nVocê dorme com o pé coberto?\n#nessacidade #bichopapao #folclorebrasileiro #lendasbrasileiras #historiadeterror",
+  "shorts_titulo": "Nunca deixe o PÉ pra fora da cama 🛏️ (Parte 1)",
+  "descricao": "Ele mora embaixo. Todo mundo sabe. Só que, naquela noite, ele falou comigo.\nVocê dorme com o pé coberto?\n#misterio #suspense #historiadeterror",
   "tags": [
-   "nessa cidade",
-   "bicho-papão",
    "embaixo da cama",
-   "folclore brasileiro",
-   "lendas brasileiras",
    "história de terror",
+   "mistério",
+   "suspense",
+   "histórias de medo",
    "desenho animado"
   ],
-  "tiktok": "Nessa cidade, ninguém deixa o PÉ pra fora da cama 🛏️ (Parte 1) #nessacidade #bichopapao #folclorebrasileiro"
+  "tiktok": "Nunca deixe o PÉ pra fora da cama 🛏️ (Parte 1) #historiadeterror #misterio"
  },
  "cenas": [
   {
-   "fala": "Nessa cidade, ninguém deixa o pé pra fora da cama.",
+   "fala": "Nunca deixe o pé pra fora da cama.",
    "quem": "lia",
    "fundo": "porta",
    "destaque": [
@@ -88,7 +86,8 @@
    },
    "tranco": {
     "quando": "pé"
-   }
+   },
+   "hora": "22h15"
   },
   {
    "fala": "Porque ele mora embaixo.",
@@ -143,14 +142,15 @@
      2.2
     ]
    },
-   "pausa": 0.3
+   "pausa": 0.3,
+   "hora": "22h15"
   },
   {
-   "fala": "O Bicho-Papão.",
+   "fala": "O Vizinho de Baixo.",
    "quem": "lia",
    "fundo": "porta",
    "destaque": [
-    "Bicho-Papão"
+    "Vizinho de Baixo"
    ],
    "objetos": [
     {
@@ -165,14 +165,15 @@
      "mudo": true
     },
     {
-     "tipo": "papao",
+     "tipo": "vulto",
      "lugar": [
       540,
       1.25,
       0
      ],
      "inclina": -6,
-     "mudo": true
+     "mudo": true,
+     "olhos": true
     }
    ],
    "camera": {
@@ -188,8 +189,9 @@
     ]
    },
    "tranco": {
-    "quando": "Bicho-Papão"
-   }
+    "quando": "vizinho"
+   },
+   "hora": "22h15"
   },
   {
    "fala": "Ele não faz barulho. Ele só respira.",
@@ -255,7 +257,8 @@
      1.7
     ]
    },
-   "pausa": 0.4
+   "pausa": 0.4,
+   "hora": "22h15"
   },
   {
    "fala": "Toda casa tem a mesma regra.",
@@ -282,7 +285,8 @@
      "tamanho": "pequeno"
     }
    ],
-   "camera": "aproxima"
+   "camera": "aproxima",
+   "hora": "22h15"
   },
   {
    "fala": "Cobre o pé, apaga a luz, e não olha pra baixo.",
@@ -348,7 +352,8 @@
      1050,
      1.5
     ]
-   }
+   },
+   "hora": "22h15"
   },
   {
    "fala": "A Dona Zefa dorme de bota.",
@@ -372,7 +377,8 @@
      "mudo": true
     }
    ],
-   "camera": "aproxima"
+   "camera": "aproxima",
+   "hora": "22h15"
   },
   {
    "fala": "Desde os sete anos, menina.",
@@ -387,7 +393,8 @@
      "pose": "nervoso"
     }
    ],
-   "camera": "rosto"
+   "camera": "rosto",
+   "hora": "22h15"
   },
   {
    "fala": "E se cair o travesseiro?",
@@ -402,7 +409,8 @@
      "pose": "pensa"
     }
    ],
-   "camera": "rosto"
+   "camera": "rosto",
+   "hora": "22h15"
   },
   {
    "fala": "Aí você dorme sem travesseiro, Davi.",
@@ -423,7 +431,8 @@
      "lugar": "direita"
     }
    ],
-   "camera": "aproxima"
+   "camera": "aproxima",
+   "hora": "22h15"
   },
   {
    "fala": "Na sexta, eu acordei com frio.",
@@ -484,7 +493,8 @@
      1000,
      1
     ]
-   }
+   },
+   "hora": "02h40"
   },
   {
    "fala": "A minha coberta tinha caído.",
@@ -539,7 +549,8 @@
      1.7
     ]
    },
-   "pausa": 0.3
+   "pausa": 0.3,
+   "hora": "02h40"
   },
   {
    "fala": "Era só esticar o braço.",
@@ -593,7 +604,8 @@
      "mudo": true
     }
    ],
-   "camera": "rosto"
+   "camera": "rosto",
+   "hora": "02h40"
   },
   {
    "fala": "Eu contei até três. Um. Dois.",
@@ -652,7 +664,8 @@
     "de": "meio",
     "para": "rosto"
    },
-   "pausa": 0.5
+   "pausa": 0.5,
+   "hora": "02h40"
   },
   {
    "fala": "Eu estiquei a mão.",
@@ -718,7 +731,8 @@
      1.6
     ]
    },
-   "pausa": 0.5
+   "pausa": 0.5,
+   "hora": "02h40"
   },
   {
    "fala": "E alguém me entregou a coberta.",
@@ -789,7 +803,8 @@
    "tranco": {
     "quando": "entregou"
    },
-   "pausa": 0.7
+   "pausa": 0.7,
+   "hora": "02h40"
   },
   {
    "fala": "Eu não gritei. Eu nem conseguia.",
@@ -844,7 +859,8 @@
     }
    ],
    "camera": "rosto",
-   "pausa": 0.3
+   "pausa": 0.3,
+   "hora": "02h40"
   },
   {
    "fala": "Bem devagar, eu olhei pra baixo.",
@@ -909,7 +925,8 @@
      1160,
      1.7
     ]
-   }
+   },
+   "hora": "02h40"
   },
   {
    "fala": "Dois olhos. Bem abertos.",
@@ -964,7 +981,8 @@
      2.8
     ]
    },
-   "pausa": 0.5
+   "pausa": 0.5,
+   "hora": "02h40"
   },
   {
    "fala": "Fala baixo.",
@@ -1019,7 +1037,8 @@
      2.3
     ]
    },
-   "pausa": 0.4
+   "pausa": 0.4,
+   "hora": "02h40"
   },
   {
    "fala": "Ele também estava com medo.",
@@ -1074,7 +1093,8 @@
     }
    ],
    "camera": "rosto",
-   "pausa": 0.3
+   "pausa": 0.3,
+   "hora": "02h40"
   },
   {
    "fala": "Ele está no seu armário.",
@@ -1121,7 +1141,8 @@
    "tranco": {
     "quando": "armário"
    },
-   "pausa": 0.6
+   "pausa": 0.6,
+   "hora": "02h40"
   },
   {
    "fala": "E a porta do armário abriu. Sozinha.",
@@ -1170,7 +1191,8 @@
     "cor": "vermelho",
     "quando": "Sozinha"
    },
-   "pausa": 0.4
+   "pausa": 0.4,
+   "hora": "02h40"
   },
   {
    "fala": "Parte dois, às seis da tarde.",
@@ -1186,7 +1208,9 @@
     }
    ],
    "camera": "tudo",
-   "chuva": true
+   "chuva": true,
+   "hora": "02h40"
   }
- ]
+ ],
+ "parte": "PARTE 1"
 }

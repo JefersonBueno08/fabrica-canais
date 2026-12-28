@@ -69,7 +69,7 @@ for (const it of itens.slice(0, MAX)) {
     if ((rot.formatos || ["9x16"]).includes("9x16")) dests.push(["--shorts", ag.shorts]);
     if (longo) dests.push(["--longo", ag.longo || ag.shorts]);
     const sabado = ag.longo && new Date(+new Date(ag.longo) - 3 * 36e5).getUTCDay() === 6;   // dia em Brasília
-    if (it.canal === "juca" && ag.longo) (rot.cortes || []).slice(0, sabado ? 4 : 3).forEach((_, i) => dests.push([`--corte=${i + 1}`, new Date(+new Date(ag.longo) + (18 + i * 24) * 36e5).toISOString()])); // em pé: 12:00 dos dias seguintes, um por dia até o próximo longo
+    if (it.canal === "juca" && ag.longo) (rot.cortes || []).slice(0, sabado ? 4 : 3).forEach((_, i) => dests.push([`--corte=${i + 1}`, new Date(+new Date(ag.longo) + (18 + i * (rot.cortes.length === 2 ? 8 : 24)) * 36e5).toISOString()])); // em pé: 2 cortes = 12:00 e 20:00 do dia seguinte (o normal desde 27/12/2026); 3 ou 4 = um por dia às 12:00
     // ordem do dono (20/12/2026): uma vez por semana o 1º corte da história de sábado também sai no Lendas (domingo 15:00), chamando pro Juca
     if (it.canal === "juca" && sabado && rot.cortes?.length) dests.push(["--divulgar", new Date(+new Date(ag.longo) + 21 * 36e5).toISOString(), {}]);
     if (TIKTOK && it.canal !== "juca" && ag.tiktok !== "nao") dests.push(["--tiktok", ag.tiktok || ag.shorts]);

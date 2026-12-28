@@ -1,0 +1,1148 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "titulo": "Na minha cidade, à meia-noite do dia 31, todo dinheiro SOME",
+ "inspirado": "iLVsaEVH4kc",
+ "capa": {
+  "texto": "À MEIA-NOITE|TUDO SOME",
+  "cena": 8,
+  "quem": "teo",
+  "objeto": {
+   "tipo": "desenho",
+   "svg": "<path d=\"M-120 -150H120V-110Q150 -90 150 -40V150Q150 190 110 190H-110Q-150 190 -150 150V-40Q-150 -90 -120 -110Z\" fill=\"#dff3ff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -190H130V-145H-130Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-95\" cy=\"140\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-32\" cy=\"140\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"140\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"95\" cy=\"140\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-95\" cy=\"85\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-32\" cy=\"85\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"85\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"95\" cy=\"85\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-95\" cy=\"30\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-32\" cy=\"30\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"30\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"95\" cy=\"30\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "Na minha cidade, à meia-noite do dia 31, todo dinheiro SOME 😱",
+  "youtube_titulo": "Meu dinheiro ia sumir à meia-noite. Comprei tudo em farinha",
+  "descricao": "O Téo juntou um real por dia o ano inteiro, e tudo ia sumir à meia-noite. A cidade riu quando ele comprou farinha.\nNo que você transformava o seu? História inventada, valores ilustrativos, não é recomendação de investimento.\n#naminhacidade #dinheiro #historia #animacao #anonovo",
+  "tags": [
+   "na minha cidade",
+   "educação financeira",
+   "ano novo",
+   "história animada",
+   "economizar",
+   "desenho animado"
+  ],
+  "tiktok": "Na minha cidade, à meia-noite do dia 31, todo dinheiro SOME 😱 #naminhacidade #dinheiro #historia #animacao #anonovo"
+ },
+ "cenas": [
+  {
+   "fala": "Na minha cidade, à meia-noite do dia trinta e um, todo dinheiro some.",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "some"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto",
+     "lugar": [
+      330,
+      0.56
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-120 -150H120V-110Q150 -90 150 -40V150Q150 190 110 190H-110Q-150 190 -150 150V-40Q-150 -90 -120 -110Z\" fill=\"#dff3ff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -190H130V-145H-130Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-95\" cy=\"140\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-32\" cy=\"140\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"140\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"95\" cy=\"140\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-95\" cy=\"85\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-32\" cy=\"85\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"85\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"95\" cy=\"85\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-95\" cy=\"30\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-32\" cy=\"30\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"30\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"95\" cy=\"30\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      780,
+      1.05,
+      30
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     960,
+     1.2
+    ],
+    "para": [
+     560,
+     960,
+     0.95
+    ]
+   },
+   "cortes": [
+    {
+     "quando": "some",
+     "personagens": [
+      {
+       "quem": "teo",
+       "pose": "susto",
+       "lugar": "esquerda"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "desenho",
+       "svg": "<path d=\"M-120 -150H120V-110Q150 -90 150 -40V150Q150 190 110 190H-110Q-150 190 -150 150V-40Q-150 -90 -120 -110Z\" fill=\"#dff3ff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -190H130V-145H-130Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+       "lugar": "alto_direita"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Nota, moeda, cofrinho. Puf. Todo ano.",
+   "quem": "teo",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Puf"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-120 -150H120V-110Q150 -90 150 -40V150Q150 190 110 190H-110Q-150 190 -150 150V-40Q-150 -90 -120 -110Z\" fill=\"#dff3ff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -190H130V-145H-130Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto"
+    }
+   ]
+  },
+  {
+   "fala": "Por isso, no dia trinta e um, a cidade fica maluca.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "maluca"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso",
+     "lugar": [
+      230,
+      0.55
+     ],
+     "anda": 120
+    },
+    {
+     "quem": "cliente",
+     "pose": "nervoso",
+     "lugar": [
+      800,
+      0.56
+     ],
+     "anda": -100
+    }
+   ]
+  },
+  {
+   "fala": "Eu comprei três televisões! E eu nem tenho sala!",
+   "quem": "freguesa",
+   "fundo": "cidade",
+   "destaque": [
+    "três"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-200 -140H200V110H-200Z\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-165 -105H165V75H-165Z\" fill=\"#6fd0ff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 110L-90 170M60 110L90 170\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita",
+     "quando": "televisões"
+    }
+   ]
+  },
+  {
+   "fala": "Eu comprei um cavalo! Moro no quinto andar!",
+   "quem": "cliente",
+   "fundo": "cidade",
+   "destaque": [
+    "cavalo"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "O seu Valdir, do mercadão, adora. Ele troca o preço a cada hora.",
+   "quem": "teo",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "preço"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-200 -140H200V110H-200Z\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-165 -105H165V75H-165Z\" fill=\"#6fd0ff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 110L-90 170M60 110L90 170\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita"
+    }
+   ]
+  },
+  {
+   "fala": "Eu só queria uma coisa. Um telhado.",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "telhado"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "normal",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -90q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -90q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 -90q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -20q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -20q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 -20q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 50q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 50q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 50q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita",
+     "quando": "telhado"
+    }
+   ]
+  },
+  {
+   "fala": "Na padaria da minha vó, chove mais dentro do que fora.",
+   "quem": "teo",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "dentro"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 -120Q80 0 0 60Q-80 0 0 -120Z\" fill=\"#6fd0ff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-110 90H110L85 180H-85Z\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto"
+    }
+   ]
+  },
+  {
+   "fala": "Um real por dia. O ano inteiro. Trezentos e sessenta e cinco.",
+   "quem": "teo",
+   "fundo": "cozinha",
+   "destaque": [
+    "Trezentos"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-120 -150H120V-110Q150 -90 150 -40V150Q150 190 110 190H-110Q-150 190 -150 150V-40Q-150 -90 -120 -110Z\" fill=\"#dff3ff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -190H130V-145H-130Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-95\" cy=\"140\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-32\" cy=\"140\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"140\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"95\" cy=\"140\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-95\" cy=\"85\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-32\" cy=\"85\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"85\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"95\" cy=\"85\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-95\" cy=\"30\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-32\" cy=\"30\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"30\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"95\" cy=\"30\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "O preço exato das telhas. Eu fui correndo!",
+   "quem": "teo",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "exato"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -90q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -90q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 -90q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -20q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -20q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 -20q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 50q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 50q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 50q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita"
+    }
+   ]
+  },
+  {
+   "fala": "Telha? Era. Agora é mil.",
+   "quem": "chefe",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "mil"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "confiante"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 1.000",
+    "quando": "mil"
+   },
+   "tranco": {
+    "quando": "mil"
+   }
+  },
+  {
+   "fala": "Mas ontem era trezentos e sessenta e cinco!",
+   "quem": "teo",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "ontem"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ontem o seu dinheiro valia. Hoje ele tem pressa.",
+   "quem": "chefe",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "pressa"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Dez da noite. Duas horas pra perder um ano.",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "ano"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      330,
+      0.56
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "texto": "22:00",
+     "lugar": [
+      770,
+      0.8,
+      480
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Tentei esconder no colchão. A minha vó riu.",
+   "quem": "teo",
+   "fundo": "sala_noite",
+   "destaque": [
+    "colchão"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Eu já tentei no colchão, na meia e dentro do frango.",
+   "quem": "cida",
+   "fundo": "sala_noite",
+   "destaque": [
+    "frango"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Tentei amarrar numa pedra. A pedra ficou me olhando.",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "pedra"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Onze horas. Começou a chover na cozinha.",
+   "quem": "teo",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "cozinha"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "texto": "23:00",
+     "lugar": "alto_direita"
+    }
+   ]
+  },
+  {
+   "fala": "A minha vó foi dormir de guarda-chuva.",
+   "quem": "teo",
+   "fundo": "sala_noite",
+   "destaque": [
+    "guarda-chuva"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "fecha": true
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "Eu olhei aquilo, e chorei em cima do pote.",
+   "quem": "teo",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "chorei"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Foi aí que eu vi o saco de farinha.",
+   "quem": "teo",
+   "fundo": "deposito",
+   "destaque": [
+    "farinha"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 -150Q0 -110 130 -150L150 170Q0 200 -150 170Z\" fill=\"#fff3dc\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -150L-90 -200H90L130 -150\" fill=\"#e8d3a4\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"50\" font-size=\"62\" text-anchor=\"middle\" fill=\"#8a3f24\" font-weight=\"900\">FARINHA</text>",
+     "lugar": "alto_direita",
+     "quando": "saco"
+    }
+   ]
+  },
+  {
+   "fala": "Aquele saco era do ano passado.",
+   "quem": "teo",
+   "fundo": "deposito",
+   "destaque": [
+    "passado"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 -150Q0 -110 130 -150L150 170Q0 200 -150 170Z\" fill=\"#fff3dc\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -150L-90 -200H90L130 -150\" fill=\"#e8d3a4\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"50\" font-size=\"62\" text-anchor=\"middle\" fill=\"#8a3f24\" font-weight=\"900\">FARINHA</text>",
+     "lugar": "centro"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   },
+   "pausa": 0.3
+  },
+  {
+   "fala": "Meia-noite passou por ele. E ele não sumiu.",
+   "quem": "teo",
+   "fundo": "deposito",
+   "destaque": [
+    "não"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "O dinheiro some. O que ele virou, fica!",
+   "quem": "teo",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "virou",
+    "fica"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "ideia",
+     "lugar": "alto"
+    }
+   ],
+   "tranco": {
+    "quando": "fica"
+   }
+  },
+  {
+   "fala": "Só que não adianta virar qualquer coisa. Pra que serve uma televisão, amanhã?",
+   "quem": "teo",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "serve"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-200 -140H200V110H-200Z\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-165 -105H165V75H-165Z\" fill=\"#6fd0ff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 110L-90 170M60 110L90 170\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita",
+     "quando": "televisão"
+    }
+   ]
+  },
+  {
+   "fala": "Corri pro moinho. Vazio. Ninguém compra farinha na virada.",
+   "quem": "teo",
+   "fundo": "predio_noite:MOINHO",
+   "destaque": [
+    "Ninguém"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      300,
+      0.56
+     ],
+     "anda": 120
+    }
+   ]
+  },
+  {
+   "fala": "Farinha? Hoje? Leva pelo preço normal, ué.",
+   "quem": "clara",
+   "fundo": "predio_noite:MOINHO",
+   "destaque": [
+    "normal"
+   ],
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Meu ano inteiro virou trinta sacos.",
+   "quem": "teo",
+   "fundo": "predio_noite:MOINHO",
+   "destaque": [
+    "trinta"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso",
+     "lugar": [
+      170,
+      0.56
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-130 -150Q0 -110 130 -150L150 170Q0 200 -150 170Z\" fill=\"#fff3dc\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -150L-90 -200H90L130 -150\" fill=\"#e8d3a4\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"50\" font-size=\"62\" text-anchor=\"middle\" fill=\"#8a3f24\" font-weight=\"900\">FARINHA</text>",
+     "lugar": [
+      430,
+      0.6,
+      1200
+     ],
+     "fila": 4,
+     "passo": 210,
+     "quando": "trinta"
+    }
+   ],
+   "camera": {
+    "de": [
+     400,
+     1040,
+     1.3
+    ],
+    "para": [
+     600,
+     1020,
+     0.9
+    ]
+   }
+  },
+  {
+   "fala": "Olha lá! O menino gastou tudo em farinha!",
+   "quem": "chefe",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "farinha"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A rua inteira riu. Eu ri também. De nervoso.",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "nervoso"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      190,
+      0.55
+     ]
+    },
+    {
+     "quem": "teo",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.55
+     ]
+    },
+    {
+     "quem": "chefe",
+     "pose": "comemora",
+     "lugar": [
+      880,
+      0.56
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Três. Dois. Um.",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "Um"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "texto": "00:00",
+     "lugar": "alto",
+     "quando": "Um"
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "Puf.",
+   "quem": "teo",
+   "fundo": "noite",
+   "destaque": [
+    "Puf"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "normal",
+     "lugar": "esquerda",
+     "fecha": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-120 -150H120V-110Q150 -90 150 -40V150Q150 190 110 190H-110Q-150 190 -150 150V-40Q-150 -90 -120 -110Z\" fill=\"#dff3ff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -190H130V-145H-130Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita"
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "Dia primeiro. Seis da manhã. A cidade acordou com fome.",
+   "quem": "teo",
+   "fundo": "cidade",
+   "destaque": [
+    "fome"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "triste",
+     "lugar": [
+      250,
+      0.55
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "triste",
+     "lugar": [
+      800,
+      0.56
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Eu tenho três televisões. E nenhum pão.",
+   "quem": "freguesa",
+   "fundo": "cidade",
+   "destaque": [
+    "nenhum"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Só uma chaminé tinha fumaça.",
+   "quem": "teo",
+   "fundo": "fachada_padaria",
+   "destaque": [
+    "chaminé"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "fala": "A fila dobrou a esquina. E ninguém tinha um real.",
+   "quem": "teo",
+   "fundo": "fachada_padaria",
+   "destaque": [
+    "ninguém"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "nervoso",
+     "lugar": [
+      170,
+      0.56
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "nervoso",
+     "lugar": [
+      420,
+      0.55
+     ]
+    },
+    {
+     "quem": "clara",
+     "pose": "nervoso",
+     "lugar": [
+      670,
+      0.55
+     ]
+    },
+    {
+     "quem": "gerente",
+     "pose": "nervoso",
+     "lugar": [
+      900,
+      0.56
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Então, cada um pagou com o que sabia fazer.",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "fazer"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "A costureira fez cortina. O pedreiro ficou me devendo um dia.",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "pedreiro"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "comemora"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Cortina",
+      "ok"
+     ],
+     [
+      "Pedreiro",
+      "1 dia"
+     ]
+    ],
+    "total": "FALTA A TELHA"
+   }
+  },
+  {
+   "fala": "Aí a fila abriu. Era o seu Valdir.",
+   "quem": "teo",
+   "fundo": "fachada_padaria",
+   "destaque": [
+    "Valdir"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "fala": "Eu vendi tudo ontem. Fiquei com um milhão. Às onze e cinquenta e nove.",
+   "quem": "chefe",
+   "fundo": "padaria",
+   "destaque": [
+    "milhão"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "triste"
+    }
+   ],
+   "grande": {
+    "texto": "1 MILHÃO",
+    "quando": "milhão"
+   }
+  },
+  {
+   "fala": "Puf.",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "Puf"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.5
+  },
+  {
+   "fala": "Sobrou só o que ninguém quis. Umas telhas.",
+   "quem": "chefe",
+   "fundo": "predio:MERCADÃO",
+   "destaque": [
+    "telhas"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "triste",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -90q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -90q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 -90q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -20q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -20q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 -20q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 50q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 50q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 50q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto_direita",
+     "quando": "telhas"
+    }
+   ],
+   "tranco": {
+    "quando": "telhas"
+   }
+  },
+  {
+   "fala": "Eu podia cobrar mil pães. Ele tinha pressa.",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "pressa"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pao",
+     "lugar": "alto_direita"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "fala": "Mas eu cobrei o preço de ontem. Trezentos e sessenta e cinco.",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "ontem"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Um pão por dia. O ano inteiro. Pelo telhado.",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "telhado"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-150 -90q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -90q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 -90q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -20q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -20q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 -20q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 50q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 50q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 50q50 -60 100 0v50q-50 -50 -100 0Z\" fill=\"#d9572b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": "alto",
+     "quando": "telhado"
+    }
+   ]
+  },
+  {
+   "fala": "Naquela noite choveu. E, na cozinha, não caiu uma gota.",
+   "quem": "teo",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "gota"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "teo",
+     "pose": "comemora",
+     "lugar": "direita"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "fala": "Agora eu vou dormir é de touca.",
+   "quem": "cida",
+   "fundo": "sala_noite",
+   "destaque": [
+    "touca"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E se o seu dinheiro sumisse hoje, à meia-noite? No que você transformava ele?",
+   "quem": "teo",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "meia-noite"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta",
+     "lugar": [
+      330,
+      0.56
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-120 -150H120V-110Q150 -90 150 -40V150Q150 190 110 190H-110Q-150 190 -150 150V-40Q-150 -90 -120 -110Z\" fill=\"#dff3ff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -190H130V-145H-130Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-95\" cy=\"140\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-32\" cy=\"140\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"140\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"95\" cy=\"140\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-95\" cy=\"85\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-32\" cy=\"85\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"85\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"95\" cy=\"85\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-95\" cy=\"30\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-32\" cy=\"30\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"30\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"95\" cy=\"30\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      780,
+      1.05,
+      30
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     960,
+     1.3
+    ],
+    "para": [
+     560,
+     960,
+     0.95
+    ]
+   }
+  }
+ ]
+}

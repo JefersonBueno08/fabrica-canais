@@ -18,39 +18,39 @@
    "roxo"
   ],
   [
-   "LOBISOMEM",
+   "JOCA",
    "SUMIU",
    "vermelho"
   ]
  ],
  "textos": {
   "shorts_titulo": "Chegou uma foto do FUTURO, e eu não estava nela 📷 (Parte 2)",
-  "descricao": "O Lobisomem já estava de mala pronta. Aí a Iara olhou a foto de novo.\nMarca quem sempre tira as fotos na sua casa e nunca aparece!\n#nessacidade #historiaanimada #lendasbrasileiras #desenhoanimado #anonovo",
+  "descricao": "O Joca já estava de mala pronta. Aí a Marina olhou a foto de novo.\nMarca quem sempre tira as fotos na sua casa e nunca aparece!\n#nesdavidade #historiaanimada #lendasbrasileiras #desenhoanimado #anonovo",
   "tags": [
    "nessa cidade",
    "história animada",
    "lendas brasileiras",
    "desenho animado",
    "folclore",
-   "saci",
-   "lobisomem",
-   "iara",
+   "davi",
+   "joca",
+   "marina",
    "carta do futuro",
    "foto de família"
   ],
-  "tiktok": "Chegou uma foto do FUTURO, e eu não estava nela 📷 (Parte 2) #nessacidade #historiaanimada #lendasbrasileiras"
+  "tiktok": "Chegou uma foto do FUTURO, e eu não estava nela 📷 (Parte 2) #nesdavidade #historiaanimada #lendasbrasileiras"
  },
  "cenas": [
   {
    "fala": "Chegou uma foto do futuro, e eu não estava nela.",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "cidade",
    "destaque": [
     "nela"
    ],
    "personagens": [
     {
-     "quem": "iara",
+     "quem": "marina",
      "pose": "comemora",
      "lugar": [
       230,
@@ -58,7 +58,7 @@
      ]
     },
     {
-     "quem": "saci",
+     "quem": "davi",
      "pose": "comemora",
      "lugar": [
       420,
@@ -66,7 +66,7 @@
      ]
     },
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "comemora",
      "lugar": [
       830,
@@ -104,15 +104,15 @@
    }
   },
   {
-   "fala": "Estava a Iara. O Saci. A Dona Lurdes. Rindo.",
-   "quem": "lobisomem",
+   "fala": "Estava a Marina. O Davi. A Dona Neide. Rindo.",
+   "quem": "joca",
    "fundo": "cidade",
    "destaque": [
     "Rindo"
    ],
    "personagens": [
     {
-     "quem": "iara",
+     "quem": "marina",
      "pose": "comemora",
      "lugar": [
       230,
@@ -120,7 +120,7 @@
      ]
     },
     {
-     "quem": "saci",
+     "quem": "davi",
      "pose": "comemora",
      "lugar": [
       420,
@@ -128,7 +128,7 @@
      ]
     },
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "comemora",
      "lugar": [
       830,
@@ -163,14 +163,14 @@
   },
   {
    "fala": "Atrás, uma data: dois de janeiro do ano que vem.",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "sala_noite",
    "destaque": [
     "vem"
    ],
    "personagens": [
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "triste"
     }
    ],
@@ -186,14 +186,14 @@
   },
   {
    "fala": "Então é isso. Eu vou embora.",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "sala_noite",
    "destaque": [
     "embora"
    ],
    "personagens": [
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "triste"
     }
    ],
@@ -205,14 +205,14 @@
   },
   {
    "fala": "Deixei a chave na mesa, e peguei a mala.",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "porta",
    "destaque": [
     "mala"
    ],
    "personagens": [
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "triste",
      "lugar": [
       400,
@@ -248,14 +248,14 @@
   },
   {
    "fala": "Abri a porta. E estava todo mundo ali.",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "porta_aberta",
    "destaque": [
     "ali"
    ],
    "personagens": [
     {
-     "quem": "iara",
+     "quem": "marina",
      "pose": "pensa",
      "lugar": [
       520,
@@ -263,7 +263,7 @@
      ]
     },
     {
-     "quem": "saci",
+     "quem": "davi",
      "pose": "susto",
      "lugar": [
       700,
@@ -271,7 +271,7 @@
      ]
     },
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "bravo",
      "lugar": [
       880,
@@ -297,19 +297,19 @@
   },
   {
    "fala": "Aonde você vai com essa mala?!",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "sala",
    "destaque": [
     "mala"
    ],
    "personagens": [
     {
-     "quem": "saci",
+     "quem": "davi",
      "pose": "susto",
      "lugar": "esquerda"
     },
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "vergonha",
      "lugar": "direita"
     }
@@ -324,15 +324,15 @@
    "camera": "aproxima"
   },
   {
-   "fala": "Eu não estou na foto, Saci.",
-   "quem": "lobisomem",
+   "fala": "Eu não estou na foto, Davi.",
+   "quem": "joca",
    "fundo": "sala",
    "destaque": [
     "foto"
    ],
    "personagens": [
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "triste"
     }
    ],
@@ -341,14 +341,14 @@
   },
   {
    "fala": "Deixa eu ver isso.",
-   "quem": "iara",
+   "quem": "marina",
    "fundo": "sala",
    "destaque": [
     "ver"
    ],
    "personagens": [
     {
-     "quem": "iara",
+     "quem": "marina",
      "pose": "pensa"
     }
    ],
@@ -365,19 +365,19 @@
   },
   {
    "fala": "Ela virou de um lado. Virou do outro.",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "sala",
    "destaque": [
     "outro"
    ],
    "personagens": [
     {
-     "quem": "iara",
+     "quem": "marina",
      "pose": "pensa",
      "lugar": "esquerda"
     },
     {
-     "quem": "saci",
+     "quem": "davi",
      "pose": "pensa",
      "lugar": "direita"
     }
@@ -385,15 +385,15 @@
    "camera": "aproxima"
   },
   {
-   "fala": "Lobisomem. Olha o vidro da janela.",
-   "quem": "iara",
+   "fala": "Joca. Olha o vidro da janela.",
+   "quem": "marina",
    "fundo": "sala",
    "destaque": [
     "vidro"
    ],
    "personagens": [
     {
-     "quem": "iara",
+     "quem": "marina",
      "pose": "susto"
     }
    ],
@@ -402,14 +402,14 @@
   },
   {
    "fala": "No reflexo, tinha alguém segurando a câmera.",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "cidade",
    "destaque": [
     "segurando"
    ],
    "personagens": [
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "normal",
      "lugar": [
       540,
@@ -454,15 +454,15 @@
    "pausa": 0.3
   },
   {
-   "fala": "Alto. Peludo. De gravata.",
-   "quem": "lobisomem",
+   "fala": "Alto. De boné. De barba.",
+   "quem": "joca",
    "fundo": "cidade",
    "destaque": [
-    "gravata"
+    "boné"
    ],
    "personagens": [
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "feliz",
      "lugar": [
       540,
@@ -508,14 +508,14 @@
   },
   {
    "fala": "Era eu! Eu tirei a foto!",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "sala",
    "destaque": [
     "Eu"
    ],
    "personagens": [
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "comemora"
     }
    ],
@@ -533,7 +533,7 @@
     "quando": "Eu"
    },
    "placar": {
-    "LOBISOMEM": {
+    "JOCA": {
      "texto": "FOTÓGRAFO",
      "cor": "verde",
      "quando": "tirei"
@@ -542,14 +542,14 @@
   },
   {
    "fala": "Por isso que está torta!",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "sala",
    "destaque": [
     "torta"
    ],
    "personagens": [
     {
-     "quem": "saci",
+     "quem": "davi",
      "pose": "comemora"
     }
    ],
@@ -557,19 +557,19 @@
   },
   {
    "fala": "E por que você não mandou carta, menino?",
-   "quem": "lurdes",
+   "quem": "neide",
    "fundo": "sala",
    "destaque": [
     "carta"
    ],
    "personagens": [
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "pensa",
      "lugar": "esquerda"
     },
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "pensa",
      "lugar": "direita"
     }
@@ -585,14 +585,14 @@
   },
   {
    "fala": "No cantinho da foto, tinha a minha letra.",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "sala",
    "destaque": [
     "letra"
    ],
    "personagens": [
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "pensa"
     }
    ],
@@ -615,14 +615,14 @@
   },
   {
    "fala": "Eu estava feliz demais, e esqueci de escrever.",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "sala",
    "destaque": [
     "esqueci"
    ],
    "personagens": [
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "vergonha"
     }
    ],
@@ -633,15 +633,15 @@
    "pausa": 0.7
   },
   {
-   "fala": "O Saci chorou. Disse que foi o vento.",
-   "quem": "lobisomem",
+   "fala": "O Davi chorou. Disse que foi o vento.",
+   "quem": "joca",
    "fundo": "sala",
    "destaque": [
     "vento"
    ],
    "personagens": [
     {
-     "quem": "saci",
+     "quem": "davi",
      "pose": "triste"
     }
    ],
@@ -650,19 +650,19 @@
   },
   {
    "fala": "Eu desfiz a mala. Só tinha meia.",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "sala",
    "destaque": [
     "meia"
    ],
    "personagens": [
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "feliz",
      "lugar": "esquerda"
     },
     {
-     "quem": "iara",
+     "quem": "marina",
      "pose": "comemora",
      "lugar": "direita"
     }
@@ -677,14 +677,14 @@
   },
   {
    "fala": "E, ali mesmo, a gente tirou a primeira do ano.",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "cidade",
    "destaque": [
     "primeira"
    ],
    "personagens": [
     {
-     "quem": "iara",
+     "quem": "marina",
      "pose": "comemora",
      "lugar": [
       180,
@@ -692,7 +692,7 @@
      ]
     },
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "comemora",
      "lugar": [
       400,
@@ -700,7 +700,7 @@
      ]
     },
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "comemora",
      "lugar": [
       640,
@@ -736,14 +736,14 @@
   },
   {
    "fala": "Deixa que eu tiro!",
-   "quem": "saci",
+   "quem": "davi",
    "fundo": "cidade",
    "destaque": [
     "tiro"
    ],
    "personagens": [
     {
-     "quem": "saci",
+     "quem": "davi",
      "pose": "comemora",
      "lugar": [
       540,
@@ -767,14 +767,14 @@
   },
   {
    "fala": "Saiu todo mundo sem cabeça.",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "cidade",
    "destaque": [
     "cabeça"
    ],
    "personagens": [
     {
-     "quem": "iara",
+     "quem": "marina",
      "pose": "comemora",
      "lugar": [
       230,
@@ -782,7 +782,7 @@
      ]
     },
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "comemora",
      "lugar": [
       500,
@@ -790,7 +790,7 @@
      ]
     },
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "comemora",
      "lugar": [
       800,
@@ -828,14 +828,14 @@
   },
   {
    "fala": "Toda família tem alguém que nunca aparece na foto.",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "cidade_noite",
    "destaque": [
     "foto"
    ],
    "personagens": [
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "normal",
      "lugar": [
       540,
@@ -851,14 +851,14 @@
   },
   {
    "fala": "É quem está segurando a câmera.",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "cidade_noite",
    "destaque": [
     "segurando"
    ],
    "personagens": [
     {
-     "quem": "lurdes",
+     "quem": "neide",
      "pose": "feliz",
      "lugar": [
       330,
@@ -866,7 +866,7 @@
      ]
     },
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "feliz",
      "lugar": [
       700,
@@ -908,14 +908,14 @@
   },
   {
    "fala": "Quem é essa pessoa na sua casa?",
-   "quem": "lobisomem",
+   "quem": "joca",
    "fundo": "cidade",
    "destaque": [
     "casa"
    ],
    "personagens": [
     {
-     "quem": "lobisomem",
+     "quem": "joca",
      "pose": "aponta",
      "lugar": [
       330,

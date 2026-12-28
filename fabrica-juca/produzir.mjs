@@ -46,7 +46,7 @@ try {
       v.stdin.end(); if ((await fim)[0] !== 0) throw new Error("ffmpeg do pedaço " + i); await b.nav.close(); return arq;
     }));
     fs.writeFileSync(path.join(pasta, "lista.txt"), pedacos.map((p) => `file '${p.replace(/\\/g, "/")}'`).join("\n"));
-    const L = "loudnorm=I=-14:TP=-1.5:LRA=11", corte = ["-ss", String(de / FPS), "-t", String((ate - de) / FPS)], med = spawnSync("ffmpeg", ["-hide_banner", ...corte, "-i", path.join(pasta, "audio.wav"), "-af", L + ":print_format=json", "-f", "null", "-"], { encoding: "utf8" }).stderr, j = JSON.parse(med.slice(med.lastIndexOf("{"), med.lastIndexOf("}") + 1));
+    const L = "loudnorm=I=-16:TP=-2:LRA=11", corte = ["-ss", String(de / FPS), "-t", String((ate - de) / FPS)], med = spawnSync("ffmpeg", ["-hide_banner", ...corte, "-i", path.join(pasta, "audio.wav"), "-af", L + ":print_format=json", "-f", "null", "-"], { encoding: "utf8" }).stderr, j = JSON.parse(med.slice(med.lastIndexOf("{"), med.lastIndexOf("}") + 1));
     roda("ffmpeg", ["-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", path.join(pasta, "lista.txt"), ...corte, "-i", path.join(pasta, "audio.wav"), "-af", `${L}:measured_I=${j.input_i}:measured_TP=${j.input_tp}:measured_LRA=${j.input_lra}:measured_thresh=${j.input_thresh}:offset=${j.target_offset}:linear=true,aresample=48000`, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-movflags", "+faststart", saida]);
     const d = +spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", saida], { encoding: "utf8" }).stdout; if (Math.abs(d - (ate - de) / FPS) > 0.3) throw new Error(`vídeo com ${d}s, esperado ${(ate - de) / FPS}s`);
     console.log(`pronto em ${((Date.now() - t0) / 60000).toFixed(1)} min: ${saida}`);

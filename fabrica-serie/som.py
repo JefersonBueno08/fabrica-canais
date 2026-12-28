@@ -6,12 +6,16 @@ import numpy as np, soundfile as sf
 AQUI = pathlib.Path(__file__).resolve().parent; RAIZ = AQUI.parent; SR = 44100; PASTA = pathlib.Path(sys.argv[2])
 EL = {'narrador': '7lu3ze7orhWaNeSPowWx', 'teo': 'BOYge8jiiI3FDxFbbxQr', 'cida': 'FrCDCQwye0euHmliGxP9', 'lurdes': 'fs3nd19KF2GO2hLTzkBm', 'saci': 'IGmfzACCDHYu8YfQJuVi', 'lobisomem': 'oQL5kq26ctJzupM0mJot'}
 ANT, FRA, THA = 'pt-BR-AntonioNeural', 'pt-BR-FranciscaNeural', 'pt-BR-ThalitaMultilingualNeural'
-GRATIS = {'narrador': (ANT, '+14%', '+0Hz'), 'teo': (ANT, '+14%', '+24Hz'), 'cida': (FRA, '-4%', '-22Hz'), 'lurdes': (FRA, '+4%', '-10Hz'), 'saci': (ANT, '+18%', '+38Hz'), 'iara': (THA, '+6%', '+6Hz'), 'lobisomem': (ANT, '-4%', '-22Hz'),
-          'chefe': (ANT, '+4%', '-30Hz'), 'cliente': (ANT, '+10%', '+10Hz'), 'freguesa': (THA, '+10%', '+0Hz'), 'menino': (FRA, '+16%', '+46Hz'), 'menina': (THA, '+14%', '+40Hz'), 'gerente': (ANT, '+6%', '-14Hz'), 'velha': (FRA, '-10%', '-34Hz'), 'leo': (ANT, '+8%', '+16Hz'), 'clara': (THA, '+4%', '+14Hz'), 'lia': (FRA, '+6%', '+8Hz'), 'bia': (THA, '+10%', '+34Hz')}
-ELF = {'velha': 'lurdes', 'lia': 'lurdes', 'bia': 'lurdes', 'iara': 'lurdes', 'freguesa': 'lurdes', 'menina': 'lurdes', 'clara': 'lurdes'}; ELM = 'saci'   # figurantes pagos pegam emprestada uma voz do elenco
-SFX = {'pop': 'Diversos/Pop.wav', 'whoosh': 'Wooshes/Fast Swoosh 3.wav', 'impacto': 'Hits - impacts/Impact 01.mp3', 'moeda': 'Diversos/Coins/Coins_1.mp3', 'caixa': 'Diversos/Cash.wav', 'papel': 'Diversos/Paper Page Flip.wav', 'brilho': 'Ui/Magic Shine.wav', 'relogio': 'Diversos/LG_Sound - Clock Ticking (Wav).wav', 'erro': 'SFX Memes/windows error.mp3', 'ronco': 'Cinematics/Deep Growl.wav', 'plim': 'Bells/Little Shine 04.wav'}
-SFXDB = {'pop': -15, 'whoosh': -17, 'impacto': -11, 'caixa': -12, 'moeda': -14}   # dB em relacao a voz; padrao -14
-MUSICA = {'alegre': 'videogame-alegre.mp3', 'calma': 'bossa-lofi.mp3', 'animada': 'funk-pop-animado.mp3', 'suspense': 'suspense-grave.mp3'}; MUSDB = -17
+AND, BRI, AVA, EMM, WIL, HYU = [x + 'MultilingualNeural' for x in ('en-US-Andrew', 'en-US-Brian', 'en-US-Ava', 'en-US-Emma', 'en-AU-William', 'ko-KR-Hyunsu')]   # falam portugues certo (conferido por transcricao, 27/12/2026)
+# tom quase natural: puxar muito a voz (+30Hz, +46Hz) e o que deixava ela feia e robotica
+GRATIS = {'narrador': (ANT, '+8%', '-4Hz'), 'teo': (ANT, '+12%', '+6Hz'), 'cida': (FRA, '-6%', '-14Hz'), 'lurdes': (FRA, '+2%', '-6Hz'), 'saci': (HYU, '+14%', '+14Hz'), 'iara': (THA, '+4%', '+4Hz'), 'lobisomem': (WIL, '-4%', '-12Hz'),
+          'chefe': (WIL, '+4%', '-4Hz'), 'cliente': (BRI, '+8%', '+0Hz'), 'freguesa': (EMM, '+8%', '+0Hz'), 'menino': (HYU, '+10%', '+20Hz'), 'menina': (AVA, '+10%', '+18Hz'), 'gerente': (AND, '+6%', '+0Hz'), 'velha': (FRA, '-12%', '-20Hz'), 'leo': (ANT, '+8%', '+10Hz'), 'clara': (THA, '+4%', '+6Hz'), 'lia': (THA, '+8%', '+0Hz'), 'bia': (AVA, '+8%', '+12Hz'),
+          'neide': (FRA, '-10%', '-16Hz'), 'tonho': (WIL, '-6%', '-8Hz'), 'rafa': (BRI, '+8%', '+12Hz'), 'marina': (EMM, '+6%', '+2Hz'), 'davi': (AND, '+8%', '+4Hz'), 'bruna': (AVA, '+6%', '+2Hz'), 'joca': (BRI, '+4%', '-4Hz'), 'nina': (AVA, '+12%', '+22Hz'), 'sonia': (EMM, '-2%', '-8Hz'), 'caio': (HYU, '+6%', '+18Hz')}
+ELF = {'velha': 'lurdes', 'lia': 'lurdes', 'bia': 'lurdes', 'iara': 'lurdes', 'freguesa': 'lurdes', 'menina': 'lurdes', 'clara': 'lurdes', 'neide': 'cida', 'tonho': 'lobisomem', 'marina': 'lurdes', 'bruna': 'lurdes', 'nina': 'lurdes', 'sonia': 'cida', 'joca': 'lobisomem'}; ELM = 'saci'   # figurantes pagos pegam emprestada uma voz do elenco
+# listas revezam, pra o mesmo som nunca repetir em seguida
+SFX = {'pop': ['Diversos/Bolhas/Bubble 01.wav', 'Diversos/Pop.wav', 'Diversos/Bolhas/Bubble 02.wav', 'Diversos/Bolhas/Bubble 03.wav'], 'whoosh': ['Wooshes/Fast Swoosh 3.wav', 'Wooshes/Best Whoosh.wav', 'Wooshes/Fast Swoosh 7.wav'], 'impacto': ['Hits - impacts/Impact 01.mp3', 'Hits - impacts/Impact 02.mp3'], 'moeda': ['Diversos/Coins/Coins_1.mp3', 'Diversos/Coins/Coins_3.mp3'], 'caixa': 'Diversos/Cash.wav', 'papel': 'Diversos/Paper Page Flip.wav', 'brilho': 'Ui/Magic Shine.wav', 'relogio': 'Diversos/LG_Sound - Clock Ticking (Wav).wav', 'erro': 'SFX Memes/windows error.mp3', 'ronco': 'Cinematics/Deep Growl.wav', 'plim': 'Bells/Little Shine 04.wav', 'queda': 'SFX Memes/bonk.mp3', 'arremesso': 'SFX Memes/Throw cartoon .mp3', 'passo': None, 'toc': None, 'coracao': None, 'ranger': None, 'pingo': None, 'sopro': None}
+SFXDB = {'pop': -17, 'whoosh': -20, 'impacto': -13, 'caixa': -16, 'moeda': -17, 'papel': -18, 'brilho': -19, 'plim': -18, 'passo': -23, 'toc': -10, 'coracao': -13, 'ranger': -20, 'pingo': -20, 'sopro': -22, 'relogio': -18}   # dB em relacao a voz; padrao -16. Dono, 27/12/2026: sem musica e nada estourado
+AMBDB = {'rua': -33, 'noite': -33, 'sala': -37, 'chuva': -27}
 
 def ler(arq, dur=None):
     r = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(arq)] + (['-t', str(dur)] if dur else []) + ['-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True)
@@ -52,6 +56,7 @@ async def edge(fala, voz, rate, pitch, arq):
             break
         except Exception as e:
             if tent == 11: raise
+            if tent == 5 and not voz.startswith('pt-BR'): voz = ANT if voz in (AND, BRI, WIL, HYU) else THA   # voz de fora caiu: fala com a brasileira
             await asyncio.sleep(min(2 + 2 * tent, 12))
     arq.write_bytes(au); toks = fala.split()
     if len(toks) == len(ws): return [(t, s, e) for t, (_, s, e) in zip(toks, ws)]
@@ -68,10 +73,13 @@ async def voz():
     total = sum(len(c['fala']) for c in cenas); usa = bool(os.environ.get('ELEVENLABS_API_KEY')) and saldo() >= total + 50
     V = PASTA / 'falas'; V.mkdir(exist_ok=True)
     async def todas(pago):   # o episodio inteiro sai com vozes do mesmo tipo: nunca mistura no meio
-        t = .3; tr = []; tempos = []
+        t = .3; tr = []; tempos = []; fila = asyncio.Semaphore(4)
+        async def uma(i, c):
+            async with fila: return await edge(limpa(c['fala']), *GRATIS[c['quem']], V / f'{i:02d}.mp3')
+        prontas = None if pago else await asyncio.gather(*[uma(i, c) for i, c in enumerate(cenas)])
         for i, c in enumerate(cenas):
             arq = V / f'{i:02d}.mp3'; q = c['quem']
-            ws = eleven(c['fala'], EL.get(q) or EL[ELF.get(q, ELM)], arq) if pago else await edge(limpa(c['fala']), *GRATIS[q], arq)
+            ws = eleven(c['fala'], EL.get(q) or EL[ELF.get(q, ELM)], arq) if pago else prontas[i]
             x, ws = apara(ler(arq), ws); x = np.clip(x * (.11 / rms(x)), -.95, .95); t += c.get('pausa', .25) if i else 0; tr.append((t, x))
             tempos.append({'ini': round(t, 3), 'fim': round(t + len(x) / SR, 3), 'w': [{'w': w, 'start': round(t + s, 3), 'end': round(t + e, 3)} for w, s, e in ws]}); t += len(x) / SR
         return t, tr, tempos
@@ -85,18 +93,47 @@ async def voz():
     for c in cenas: c['fala'] = limpa(c['fala'])
     (PASTA / 'roteiro-pronto.json').write_text(json.dumps(R, ensure_ascii=False), 'utf8'); print(f'voz {tipo}: {D:.1f}s, {len(cenas)} falas, {total} letras')
 
+def filtra(x, baixo, alto):   # deixa passar so de `baixo` a `alto` Hz, com borda suave
+    S = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / SR); return np.fft.irfft(S / np.sqrt((1 + (baixo / np.maximum(f, 1)) ** 4) * (1 + (f / alto) ** 4)), len(x)).astype(np.float32)
+macio = lambda x: filtra(x, 60, 6500)   # tira o grave que faz caixinha estourar e o agudo que arde
+def batida(k, u):   # passo no chao e batida na porta, feitos aqui
+    r = np.random.default_rng(u); t = np.arange(int(SR * .12)) / SR; um = np.sin(2 * np.pi * (95 if k == 'passo' else 190) * (1 + r.uniform(-.06, .06)) * t) * np.exp(-t * 45) + filtra(r.normal(size=len(t)), 200, 1400) * np.exp(-t * 70) * .5
+    if k == 'passo': return um.astype(np.float32)
+    if k == 'coracao': t = np.arange(int(SR * 1.3)) / SR; return sum(v * np.sin(2 * np.pi * 58 * np.maximum(0, t - a)) * np.exp(-np.maximum(0, t - a) * 16) * (t > a) for a, v in ((0, 1), (.2, .7), (.8, 1), (1, .7))).astype(np.float32)
+    if k == 'ranger': t = np.arange(int(SR * .9)) / SR; f = 210 + 120 * np.sin(2 * np.pi * .8 * t) + 30 * np.sin(2 * np.pi * 13 * t); return filtra((2 * ((np.cumsum(f) / SR) % 1) - 1) * (.6 + .4 * np.sin(2 * np.pi * 21 * t)) * np.sin(np.pi * t / .9), 300, 1800)
+    if k == 'pingo': t = np.arange(int(SR * .5)) / SR; return (np.sin(2 * np.pi * np.cumsum(900 + 900 * t) / SR) * np.exp(-t * 22)).astype(np.float32)
+    if k == 'sopro': n = int(SR * 1.3); return filtra(r.normal(size=n) * np.sin(np.pi * np.arange(n) / n) ** 2, 250, 1100)
+    x = np.zeros(int(SR * .75), np.float32)
+    for a in (0, .22, .44): i = int(a * SR); x[i:i + len(um)] += um
+    return x
+def ambiente(a, n):
+    r = np.random.default_rng(7); ruido = r.normal(size=n)
+    if a == 'chuva': return filtra(ruido, 500, 5000)
+    if a == 'sala': return filtra(ruido, 60, 260)
+    y = filtra(ruido, 90, 700); y /= np.sqrt((y ** 2).mean()); t = np.arange(n) / SR
+    if a == 'noite': return y * .5 + np.sin(2 * np.pi * 4100 * t) * (np.sin(2 * np.pi * 27 * t) > 0) * np.clip(np.sin(2 * np.pi * .8 * t) * 3, 0, 1) * .5   # grilo
+    for s in np.arange(1, n / SR - 1, 2.7):   # passarinho longe
+        for z in range(r.integers(2, 5)):
+            i = int((s + r.uniform(0, .4) + z * .16) * SR); m = int(.09 * SR); u = np.arange(m) / m
+            if i + m < n: y[i:i + m] += np.sin(2 * np.pi * np.cumsum(2600 + 900 * np.sin(u * 5 + z)) / SR) * np.sin(np.pi * u) * 1.1
+    return y
 def mix():
     R = json.loads((PASTA / 'roteiro-pronto.json').read_text('utf8')); v, _ = sf.read(PASTA / 'voz.wav', dtype='float32'); n = len(v); ref = rms(v); g = lambda db: ref * 10 ** (db / 20)
-    nome = R.get('musica', 'alegre')
-    if nome not in MUSICA: raise SystemExit(f"musica desconhecida: {nome}. Use: {', '.join(MUSICA)}")
-    m = ler(RAIZ / 'sons/trilhas' / MUSICA[nome]); m = np.tile(m, n // len(m) + 1)[:n]; m *= g(MUSDB) / rms(m)
-    f = SR // 2; ac = np.concatenate([[0], np.cumsum(np.abs(v) > .01)]); j = np.arange(n); env = (ac[np.minimum(j + f // 2, n)] - ac[np.maximum(j - f // 2, 0)]) / f; m *= 1.25 - .45 * np.clip(env * 2, 0, 1)   # respira um pouco so nas pausas
-    k = int(SR * .8); m[-k:] *= np.linspace(1, 0, k); fx = np.zeros(n, np.float32)
-    for c in json.loads((PASTA / 'cues.json').read_text('utf8')):
-        if c['k'] not in SFX: raise SystemExit(f"som desconhecido: {c['k']}. Use: {', '.join(SFX)}")
-        x = ler(RAIZ / 'sons/efeitos/biblioteca-sfx' / SFX[c['k']], 6); on = np.where(np.abs(x) > .05 * np.abs(x).max())[0][0]; x = x[max(0, on - 200):][:int(1.4 * SR)]
-        x *= g(SFXDB.get(c['k'], -14)) / pico(x); q = min(len(x), SR // 4); x[-q:] *= np.linspace(1, 0, q); i = int(c['t'] * SR); x = x[:n - i]; fx[i:i + len(x)] += x
-    fala = np.abs(v) > .02; b = m + fx; d = 20 * np.log10(np.sqrt((v[fala] ** 2).mean()) / np.sqrt((b[fala] ** 2).mean()))
-    sf.write(PASTA / 'audio.wav', np.tanh((v + b) * 1.0), SR); print(f'voz {d:.1f} dB acima do fundo')
-    if d < 12: raise SystemExit('fundo alto demais em relacao a voz')
+    cues = json.loads((PASTA / 'cues.json').read_text('utf8')); fx = np.zeros(n, np.float32); vez = {}
+    for c in cues:
+        if 'amb' in c: continue
+        k = c['k']
+        if k not in SFX: raise SystemExit(f"som desconhecido: {k}. Use: {', '.join(SFX)}")
+        vez[k] = u = vez.get(k, -1) + 1; arq = SFX[k][u % len(SFX[k])] if isinstance(SFX[k], list) else SFX[k]
+        x = macio(ler(RAIZ / 'sons/efeitos/biblioteca-sfx' / arq, 6)) if arq else batida(k, u); on = np.where(np.abs(x) > .05 * np.abs(x).max())[0][0]; x = x[max(0, on - 200):][:int(1.4 * SR)]
+        x *= g(SFXDB.get(k, -16)) / pico(x); q = min(len(x), SR // 4 if arq else len(x) // 3); x[-q:] *= np.linspace(1, 0, q); i = int(c['t'] * SR); x = x[:n - i]; fx[i:i + len(x)] += x
+    for a in AMBDB:   # som do lugar, sempre baixinho, entrando e saindo devagar
+        env = np.zeros(n, np.float32)
+        for c in cues:
+            if c.get('amb') == a: env[int(c['t'] * SR):int(c['ate'] * SR)] = 1
+        if env.any(): f = SR // 3; ac = np.concatenate([[0], np.cumsum(env, dtype=np.float64)]); j = np.arange(n); y = ambiente(a, n); fx += (y * g(AMBDB[a]) / np.sqrt((y ** 2).mean()) * (ac[np.minimum(j + f // 2, n)] - ac[np.maximum(j - f // 2, 0)]) / f).astype(np.float32)
+    k = int(SR * .5); fx[-k:] *= np.linspace(1, 0, k)
+    fala = np.abs(v) > .02; d = 20 * np.log10(np.sqrt((v[fala] ** 2).mean()) / np.sqrt((fx[fala] ** 2).mean())); y = v + fx; topo = float(np.abs(y).max())
+    sf.write(PASTA / 'audio.wav', y * min(1, .89 / topo), SR); print(f'voz {d:.1f} dB acima do fundo, pico {topo:.2f}, sem musica')   # so abaixa, nunca achata: achatar e o que soa estourado
+    if d < 18: raise SystemExit('fundo alto demais em relacao a voz')
 if __name__ == '__main__': asyncio.run(voz()) if sys.argv[1] == 'voz' else mix()

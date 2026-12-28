@@ -4,25 +4,23 @@
  "avulso": true,
  "instagram": true,
  "gancho": "na_minha_cidade",
- "titulo": "O Bicho-Papão me avisou: ele está no seu ARMÁRIO (Parte 2)",
- "musica": "suspense",
+ "titulo": "Nunca deixe o PÉ pra fora da cama (Parte 2)",
  "textos": {
-  "shorts_titulo": "O Bicho-Papão me avisou: ele está no seu ARMÁRIO 🛏️ (Parte 2)",
-  "descricao": "A gente passou a vida cobrindo o pé, com medo do monstro errado.\nVocê já sentiu puxarem o seu pé de noite?\n#nessacidade #bichopapao #folclorebrasileiro #lendasbrasileiras #historiadeterror",
+  "shorts_titulo": "Nunca deixe o PÉ pra fora da cama 🛏️ (Parte 2)",
+  "descricao": "A gente passou a vida cobrindo o pé, com medo do monstro errado.\nVocê já sentiu puxarem o seu pé de noite?\n#misterio #suspense #historiadeterror",
   "tags": [
-   "nessa cidade",
-   "bicho-papão",
    "embaixo da cama",
-   "folclore brasileiro",
-   "lendas brasileiras",
    "história de terror",
+   "mistério",
+   "suspense",
+   "histórias de medo",
    "desenho animado"
   ],
-  "tiktok": "O Bicho-Papão me avisou: ele está no seu ARMÁRIO 🛏️ (Parte 2) #nessacidade #bichopapao #folclorebrasileiro"
+  "tiktok": "Nunca deixe o PÉ pra fora da cama 🛏️ (Parte 2) #historiadeterror #misterio"
  },
  "cenas": [
   {
-   "fala": "O Bicho-Papão me avisou: tem alguém no seu armário.",
+   "fala": "O Vizinho de Baixo me avisou: tem alguém no seu armário.",
    "quem": "lia",
    "fundo": "porta",
    "destaque": [
@@ -51,14 +49,15 @@
      "mudo": true
     },
     {
-     "tipo": "papao",
+     "tipo": "vulto",
      "lugar": [
       300,
       0.85,
       0
      ],
      "atras": true,
-     "mudo": true
+     "mudo": true,
+     "olhos": true
     }
    ],
    "camera": {
@@ -76,7 +75,8 @@
    },
    "tranco": {
     "quando": "armário"
-   }
+   },
+   "hora": "02h40"
   },
   {
    "fala": "A porta abriu mais um pouquinho.",
@@ -120,7 +120,8 @@
      2.4
     ]
    },
-   "pausa": 0.3
+   "pausa": 0.3,
+   "hora": "02h40"
   },
   {
    "fala": "Quem é que está aí?",
@@ -175,7 +176,8 @@
     }
    ],
    "camera": "rosto",
-   "pausa": 0.4
+   "pausa": 0.4,
+   "hora": "02h40"
   },
   {
    "fala": "O Pesadelo.",
@@ -230,7 +232,8 @@
      2.3
     ]
    },
-   "pausa": 0.3
+   "pausa": 0.3,
+   "hora": "02h40"
   },
   {
    "fala": "Ele entra quando você dorme. Toda noite.",
@@ -308,7 +311,8 @@
      1
     ]
    },
-   "lembranca": true
+   "lembranca": true,
+   "hora": "02h40"
   },
   {
    "fala": "E você faz o quê?",
@@ -362,14 +366,15 @@
      "mudo": true
     }
    ],
-   "camera": "rosto"
+   "camera": "rosto",
+   "hora": "02h40"
   },
   {
-   "fala": "Eu papo ele.",
+   "fala": "Eu engulo ele.",
    "quem": "chefe",
    "fundo": "porta",
    "destaque": [
-    "papo"
+    "ele"
    ],
    "objetos": [
     {
@@ -384,13 +389,14 @@
      "mudo": true
     },
     {
-     "tipo": "papao",
+     "tipo": "vulto",
      "lugar": [
       540,
       1.2,
       0
      ],
-     "mudo": true
+     "mudo": true,
+     "olhos": true
     }
    ],
    "camera": {
@@ -405,14 +411,15 @@
      1.9
     ]
    },
-   "pausa": 0.3
+   "pausa": 0.3,
+   "hora": "02h40"
   },
   {
-   "fala": "Bicho-Papão. A gente nunca tinha entendido.",
+   "fala": "A gente fugia de quem cuidava da gente.",
    "quem": "lia",
    "fundo": "porta",
    "destaque": [
-    "Bicho-Papão"
+    "gente"
    ],
    "personagens": [
     {
@@ -464,9 +471,10 @@
     "para": "rosto"
    },
    "tranco": {
-    "quando": "Bicho-Papão"
+    "quando": "da"
    },
-   "pausa": 0.3
+   "pausa": 0.3,
+   "hora": "02h40"
   },
   {
    "fala": "E eu puxo o seu pé, pra você acordar.",
@@ -533,7 +541,8 @@
      2.1
     ]
    },
-   "lembranca": true
+   "lembranca": true,
+   "hora": "02h40"
   },
   {
    "fala": "Toda vez que puxaram o meu pé, o sonho era ruim.",
@@ -588,7 +597,8 @@
     }
    ],
    "camera": "rosto",
-   "pausa": 0.4
+   "pausa": 0.4,
+   "hora": "02h40"
   },
   {
    "fala": "Lia, com quem você está falando?",
@@ -603,7 +613,8 @@
      "pose": "pensa"
     }
    ],
-   "camera": "rosto"
+   "camera": "rosto",
+   "hora": "02h40"
   },
   {
    "fala": "E o Davi acendeu a luz.",
@@ -634,10 +645,11 @@
    "camera": "aproxima",
    "tranco": {
     "quando": "luz"
-   }
+   },
+   "hora": "02h40"
   },
   {
-   "fala": "O Bicho-Papão sumiu. Ele não aguenta luz.",
+   "fala": "O Vizinho de Baixo sumiu. Ele não aguenta luz.",
    "quem": "lia",
    "fundo": "porta",
    "destaque": [
@@ -688,7 +700,8 @@
      1190,
      2
     ]
-   }
+   },
+   "hora": "02h40"
   },
   {
    "fala": "E o armário abriu inteiro.",
@@ -743,7 +756,8 @@
     ],
     "quando": "abriu",
     "som": "ronco"
-   }
+   },
+   "hora": "02h40"
   },
   {
    "fala": "Saiu uma sombra do tamanho do teto.",
@@ -808,7 +822,8 @@
     ],
     "quando": "sombra"
    },
-   "pausa": 0.3
+   "pausa": 0.3,
+   "hora": "02h40"
   },
   {
    "fala": "Davi, apaga a luz!",
@@ -843,7 +858,8 @@
    "camera": "rosto",
    "tranco": {
     "quando": "luz"
-   }
+   },
+   "hora": "02h40"
   },
   {
    "fala": "Você enlouqueceu?!",
@@ -875,7 +891,8 @@
      "mudo": true
     }
    ],
-   "camera": "rosto"
+   "camera": "rosto",
+   "hora": "02h40"
   },
   {
    "fala": "Apaga! Confia em mim!",
@@ -937,7 +954,8 @@
      1000,
      1.4
     ]
-   }
+   },
+   "hora": "02h40"
   },
   {
    "fala": "Ficou tudo escuro. E eu ouvi: nhac.",
@@ -990,7 +1008,8 @@
     "quando": "nhac",
     "som": "impacto"
    },
-   "pausa": 0.7
+   "pausa": 0.7,
+   "hora": "02h40"
   },
   {
    "fala": "Esse estava azedo.",
@@ -1012,14 +1031,15 @@
      "mudo": true
     },
     {
-     "tipo": "papao",
+     "tipo": "vulto",
      "lugar": [
       540,
       1.2,
       0
      ],
      "inclina": 8,
-     "mudo": true
+     "mudo": true,
+     "olhos": true
     }
    ],
    "camera": {
@@ -1034,7 +1054,8 @@
      1.9
     ]
    },
-   "pausa": 0.3
+   "pausa": 0.3,
+   "hora": "02h40"
   },
   {
    "fala": "Hoje, ninguém mais cobre o pé nessa casa.",
@@ -1095,7 +1116,8 @@
      1010,
      1
     ]
-   }
+   },
+   "hora": "02h40"
   },
   {
    "fala": "E tem sempre um biscoito embaixo da cama.",
@@ -1146,14 +1168,15 @@
      "mudo": true
     },
     {
-     "tipo": "papao",
+     "tipo": "vulto",
      "lugar": [
       820,
       0.75,
       0
      ],
      "atras": true,
-     "mudo": true
+     "mudo": true,
+     "olhos": true
     }
    ],
    "camera": {
@@ -1167,7 +1190,8 @@
      1010,
      1.1
     ]
-   }
+   },
+   "hora": "02h40"
   },
   {
    "fala": "Quando ele puxa o meu pé, eu digo obrigada.",
@@ -1222,7 +1246,8 @@
     }
    ],
    "camera": "rosto",
-   "pausa": 0.3
+   "pausa": 0.3,
+   "hora": "02h40"
   },
   {
    "fala": "Só que ontem ele puxou, e eu estava acordada.",
@@ -1283,7 +1308,8 @@
    "tranco": {
     "quando": "acordada"
    },
-   "pausa": 0.6
+   "pausa": 0.6,
+   "hora": "02h40"
   },
   {
    "fala": "E você? Já sentiu puxarem o seu pé?",
@@ -1350,7 +1376,9 @@
     ],
     "quando": "pé"
    },
-   "pausa": 0.3
+   "pausa": 0.3,
+   "hora": "02h40"
   }
- ]
+ ],
+ "parte": "PARTE 2"
 }

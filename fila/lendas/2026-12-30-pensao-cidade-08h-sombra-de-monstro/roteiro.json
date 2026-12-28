@@ -1,0 +1,1281 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "titulo": "Nessa cidade, a sombra mostra quem você vai ser. A minha é um MONSTRO",
+ "inspirado": "6ErxUmHs5X4",
+ "capa": {
+  "texto": "SOU UM|MONSTRO?",
+  "cena": 24,
+  "quem": "lia",
+  "objeto": {
+   "tipo": "desenho",
+   "svg": "<g fill=\"#241a3a\" opacity=\".82\" stroke=\"#241a3a\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-60 60V210M60 60V210\" stroke-width=\"46\"/><path d=\"M-95 -50H95L85 90H-85Z\"/><circle cx=\"-70\" cy=\"-100\" r=\"60\"/><circle cx=\"66\" cy=\"-150\" r=\"56\"/><circle cx=\"-6\" cy=\"-250\" r=\"54\"/><path d=\"M-90 -20L-200 -70L-215 -120M90 -20L200 -60L220 -110M-100 30L-190 60L-210 20M100 30L195 70L215 30M-40 -200L-150 -250L-160 -300M40 -210L150 -270L165 -320\" fill=\"none\" stroke-width=\"30\"/></g>"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "Nessa cidade, a sombra mostra quem você vai ser. A minha é um MONSTRO 😨",
+  "youtube_titulo": "A minha sombra tinha 6 braços. Só entendi no dia da enchente",
+  "descricao": "A cidade inteira tinha medo da sombra da Lia. Até a noite em que um raio iluminou a parede.\nO que a sua sombra ia mostrar? Conta aqui!\n#nessacidade #historia #animacao #emocionante #finalsurpreendente",
+  "tags": [
+   "nessa cidade",
+   "história emocionante",
+   "animação",
+   "desenho animado",
+   "final surpreendente",
+   "história de amizade"
+  ],
+  "tiktok": "Nessa cidade, a sombra mostra quem você vai ser. A minha é um MONSTRO 😨 #nessacidade #historia #animacao"
+ },
+ "cenas": [
+  {
+   "fala": "Nessa cidade, a sombra mostra quem você vai ser. A minha é um monstro.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "monstro"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste",
+     "lugar": [
+      330,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#241a3a\" opacity=\".82\" stroke=\"#241a3a\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-60 60V210M60 60V210\" stroke-width=\"46\"/><path d=\"M-95 -50H95L85 90H-85Z\"/><circle cx=\"-70\" cy=\"-100\" r=\"60\"/><circle cx=\"66\" cy=\"-150\" r=\"56\"/><circle cx=\"-6\" cy=\"-250\" r=\"54\"/><path d=\"M-90 -20L-200 -70L-215 -120M90 -20L200 -60L220 -110M-100 30L-190 60L-210 20M100 30L195 70L215 30M-40 -200L-150 -250L-160 -300M40 -210L150 -270L165 -320\" fill=\"none\" stroke-width=\"30\"/></g>",
+     "lugar": [
+      800,
+      1.45,
+      70
+     ],
+     "atras": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     960,
+     1.2
+    ],
+    "para": [
+     600,
+     960,
+     0.95
+    ]
+   },
+   "cortes": [
+    {
+     "quando": "monstro",
+     "camera": "rosto",
+     "personagens": [
+      {
+       "quem": "lia",
+       "pose": "susto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Três cabeças. Seis braços.",
+   "quem": "lia",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "Três",
+    "Seis"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#241a3a\" opacity=\".82\" stroke=\"#241a3a\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-60 60V210M60 60V210\" stroke-width=\"46\"/><path d=\"M-95 -50H95L85 90H-85Z\"/><circle cx=\"-70\" cy=\"-100\" r=\"60\"/><circle cx=\"66\" cy=\"-150\" r=\"56\"/><circle cx=\"-6\" cy=\"-250\" r=\"54\"/><path d=\"M-90 -20L-200 -70L-215 -120M90 -20L200 -60L220 -110M-100 30L-190 60L-210 20M100 30L195 70L215 30M-40 -200L-150 -250L-160 -300M40 -210L150 -270L165 -320\" fill=\"none\" stroke-width=\"30\"/></g>",
+     "lugar": "centro"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "A sombra da Bia usa jaleco. Vai ser médica.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "médica"
+   ],
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "feliz",
+     "lugar": [
+      330,
+      0.46
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#241a3a\" opacity=\".82\" stroke=\"#241a3a\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cy=\"-150\" r=\"62\"/><path d=\"M-60 -80H60L76 90H-76Z\"/><path d=\"M-36 90V210M36 90V210\" stroke-width=\"40\"/><path d=\"M-62 -60L-130 40M62 -60L130 40\" stroke-width=\"30\"/><path d=\"M-76 90L-110 150H110L76 90Z\"/><path d=\"M-14 -40H14V-14H40V14H14V40H-14V14H-40V-14H-14Z\" fill=\"#fff\" stroke=\"none\"/></g>",
+     "lugar": [
+      800,
+      1.45,
+      70
+     ],
+     "atras": true
+    }
+   ]
+  },
+  {
+   "fala": "A do Caio levanta uma taça. Vai ser campeão.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "campeão"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "comemora",
+     "lugar": [
+      330,
+      0.48
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#241a3a\" opacity=\".82\" stroke=\"#241a3a\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cy=\"-150\" r=\"62\"/><path d=\"M-60 -80H60L76 90H-76Z\"/><path d=\"M-36 90V210M36 90V210\" stroke-width=\"40\"/><path d=\"M-62 -60L-130 40M62 -60L130 40\" stroke-width=\"30\"/><path d=\"M130 40L150 -190\" stroke-width=\"30\"/><path d=\"M95 -290H205Q205 -190 150 -190T95 -290Z\"/></g>",
+     "lugar": [
+      800,
+      1.45,
+      70
+     ],
+     "atras": true
+    }
+   ]
+  },
+  {
+   "fala": "Aqui, ninguém olha pra sua cara. Olham pro chão.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "chão"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "pensa",
+     "lugar": [
+      250,
+      0.56
+     ],
+     "olha": "direita"
+    },
+    {
+     "quem": "lia",
+     "pose": "vergonha",
+     "lugar": [
+      560,
+      0.52
+     ]
+    },
+    {
+     "quem": "gerente",
+     "pose": "pensa",
+     "lugar": [
+      870,
+      0.56
+     ],
+     "olha": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Filho, vem pra cá. Não chega perto dela.",
+   "quem": "freguesa",
+   "fundo": "vila",
+   "destaque": [
+    "perto"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Só a Bia senta comigo.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "Bia"
+   ],
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "feliz",
+     "lugar": [
+      400,
+      0.46
+     ]
+    },
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": [
+      690,
+      0.53
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Monstro não divide lanche. Você divide.",
+   "quem": "bia",
+   "fundo": "vila",
+   "destaque": [
+    "divide"
+   ],
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu tentei fugir dela. Só saía ao meio-dia, que a sombra encolhe.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "encolhe"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "confiante",
+     "lugar": [
+      300,
+      0.55
+     ],
+     "anda": 90
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "relogio",
+     "texto": "12:00",
+     "lugar": [
+      800,
+      0.7,
+      400
+     ],
+     "quando": "meio-dia"
+    }
+   ]
+  },
+  {
+   "fala": "A minha não encolheu.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "não"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto",
+     "lugar": [
+      300,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#241a3a\" opacity=\".82\" stroke=\"#241a3a\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-60 60V210M60 60V210\" stroke-width=\"46\"/><path d=\"M-95 -50H95L85 90H-85Z\"/><circle cx=\"-70\" cy=\"-100\" r=\"60\"/><circle cx=\"66\" cy=\"-150\" r=\"56\"/><circle cx=\"-6\" cy=\"-250\" r=\"54\"/><path d=\"M-90 -20L-200 -70L-215 -120M90 -20L200 -60L220 -110M-100 30L-190 60L-210 20M100 30L195 70L215 30M-40 -200L-150 -250L-160 -300M40 -210L150 -270L165 -320\" fill=\"none\" stroke-width=\"30\"/></g>",
+     "lugar": [
+      800,
+      1.45,
+      70
+     ],
+     "atras": true
+    }
+   ],
+   "tranco": {
+    "quando": "não"
+   }
+  },
+  {
+   "fala": "Joguei água. Ela tomou banho.",
+   "quem": "lia",
+   "fundo": "banheiro",
+   "destaque": [
+    "banho"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "bravo",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#241a3a\" opacity=\".82\" stroke=\"#241a3a\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-60 60V210M60 60V210\" stroke-width=\"46\"/><path d=\"M-95 -50H95L85 90H-85Z\"/><circle cx=\"-70\" cy=\"-100\" r=\"60\"/><circle cx=\"66\" cy=\"-150\" r=\"56\"/><circle cx=\"-6\" cy=\"-250\" r=\"54\"/><path d=\"M-90 -20L-200 -70L-215 -120M90 -20L200 -60L220 -110M-100 30L-190 60L-210 20M100 30L195 70L215 30M-40 -200L-150 -250L-160 -300M40 -210L150 -270L165 -320\" fill=\"none\" stroke-width=\"30\"/></g>",
+     "lugar": "alto_direita"
+    }
+   ]
+  },
+  {
+   "fala": "Em casa, a gente janta no escuro. Minha mãe diz que a luz está cara.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "escuro",
+    "cara"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "normal",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lia",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "E tem uma lei: com dez anos, a sombra fica pra sempre.",
+   "quem": "lia",
+   "fundo": "predio:PREFEITURA",
+   "destaque": [
+    "sempre"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "nervoso",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "titulo": "LEI",
+     "texto": "10 ANOS",
+     "lugar": "alto_direita",
+     "quando": "dez"
+    }
+   ]
+  },
+  {
+   "fala": "Eu fazia dez anos no sábado.",
+   "quem": "lia",
+   "fundo": "sala",
+   "destaque": [
+    "sábado"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "texto": "3",
+     "lugar": "alto_direita"
+    }
+   ]
+  },
+  {
+   "fala": "Monstro formado não mora aqui. Sexta-feira, você vai embora.",
+   "quem": "gerente",
+   "fundo": "predio:PREFEITURA",
+   "destaque": [
+    "embora"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Três dias pra deixar de ser um monstro.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "Três"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "grande": {
+    "texto": "3 DIAS",
+    "quando": "Três"
+   }
+  },
+  {
+   "fala": "Ajudei todo mundo que eu vi. Carreguei compra, carreguei cadeira.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "Carreguei"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "confiante",
+     "lugar": [
+      260,
+      0.55
+     ],
+     "anda": 110
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "saco",
+     "texto": "COMPRAS",
+     "lugar": [
+      790,
+      0.7,
+      560
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "A sombra só ficou mais nítida.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "nítida"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste",
+     "lugar": [
+      300,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#241a3a\" opacity=\".82\" stroke=\"#241a3a\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-60 60V210M60 60V210\" stroke-width=\"46\"/><path d=\"M-95 -50H95L85 90H-85Z\"/><circle cx=\"-70\" cy=\"-100\" r=\"60\"/><circle cx=\"66\" cy=\"-150\" r=\"56\"/><circle cx=\"-6\" cy=\"-250\" r=\"54\"/><path d=\"M-90 -20L-200 -70L-215 -120M90 -20L200 -60L220 -110M-100 30L-190 60L-210 20M100 30L195 70L215 30M-40 -200L-150 -250L-160 -300M40 -210L150 -270L165 -320\" fill=\"none\" stroke-width=\"30\"/></g>",
+     "lugar": [
+      800,
+      1.45,
+      70
+     ],
+     "atras": true
+    }
+   ]
+  },
+  {
+   "fala": "Na quinta, eu achei a conta de luz. Estava paga.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "paga"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "carta",
+     "lugar": "alto_direita",
+     "quando": "conta"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "fala": "Doze reais. Luz nunca foi cara.",
+   "quem": "lia",
+   "fundo": "sala_noite",
+   "destaque": [
+    "nunca"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu apagava pra você não ter que ver, filha.",
+   "quem": "freguesa",
+   "fundo": "sala_noite",
+   "destaque": [
+    "ver"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.5
+  },
+  {
+   "fala": "Um ano inteiro no escuro. Por mim.",
+   "quem": "lia",
+   "fundo": "noite",
+   "destaque": [
+    "mim"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lia",
+     "pose": "triste",
+     "lugar": "direita"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Sexta-feira. Eu fiz a mala antes que me mandassem.",
+   "quem": "lia",
+   "fundo": "porta",
+   "destaque": [
+    "mala"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste",
+     "lugar": [
+      250,
+      0.62
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-60 -120Q0 -210 60 -120\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 160V-40Q-130 -140 0 -140T130 -40V160Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 30H80V130H-80Z\" fill=\"#2c5cc4\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "lugar": [
+      720,
+      0.9,
+      700
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "A cidade inteira foi ver o monstro ir embora.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "monstro"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.52
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "pensa",
+     "lugar": [
+      180,
+      0.55
+     ],
+     "olha": "direita"
+    },
+    {
+     "quem": "gerente",
+     "pose": "confiante",
+     "lugar": [
+      900,
+      0.56
+     ],
+     "olha": "esquerda"
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     1000,
+     1.4
+    ],
+    "para": [
+     540,
+     1000,
+     0.9
+    ]
+   }
+  },
+  {
+   "fala": "Aí choveu. E a represa não aguentou.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "represa"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.55
+     ]
+    }
+   ],
+   "chuva": true,
+   "tranco": {
+    "quando": "represa"
+   }
+  },
+  {
+   "fala": "Socorro! A Bia e o Caio ficaram na escola!",
+   "quem": "menina",
+   "fundo": "vila_noite",
+   "destaque": [
+    "escola"
+   ],
+   "personagens": [
+    {
+     "quem": "miuda",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "chuva": true
+  },
+  {
+   "fala": "A água já batia na janela. Ninguém se mexeu.",
+   "quem": "lia",
+   "fundo": "predio_noite:ESCOLA",
+   "destaque": [
+    "Ninguém"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "gerente",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Calma! Quem aqui tem sombra de herói?",
+   "quem": "gerente",
+   "fundo": "predio_noite:PREFEITURA",
+   "destaque": [
+    "herói"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Todo mundo olhou pro chão. Ninguém tinha.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "chão"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "vergonha",
+     "lugar": [
+      220,
+      0.55
+     ]
+    },
+    {
+     "quem": "velha",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.55
+     ]
+    },
+    {
+     "quem": "gerente",
+     "pose": "vergonha",
+     "lugar": [
+      860,
+      0.56
+     ]
+    }
+   ],
+   "chuva": true,
+   "pausa": 0.3
+  },
+  {
+   "fala": "Eu larguei a mala. E fui.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "fui"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "confiante",
+     "lugar": [
+      250,
+      0.55
+     ],
+     "anda": 160
+    }
+   ],
+   "camera": {
+    "de": [
+     340,
+     1000,
+     1.5
+    ],
+    "para": [
+     560,
+     1000,
+     1
+    ]
+   },
+   "chuva": true
+  },
+  {
+   "fala": "A água na cintura. Gelada.",
+   "quem": "lia",
+   "fundo": "predio_noite:ESCOLA",
+   "destaque": [
+    "Gelada"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   },
+   "chuva": true
+  },
+  {
+   "fala": "Lia! O meu pé está preso!",
+   "quem": "bia",
+   "fundo": "noite",
+   "destaque": [
+    "preso"
+   ],
+   "personagens": [
+    {
+     "quem": "bia",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Você voltou... por mim?",
+   "quem": "menino",
+   "fundo": "noite",
+   "destaque": [
+    "mim"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Sobe! Os dois! Nas minhas costas!",
+   "quem": "lia",
+   "fundo": "noite",
+   "destaque": [
+    "Sobe"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "Sobe"
+   }
+  },
+  {
+   "fala": "Um passo. A perna tremeu.",
+   "quem": "lia",
+   "fundo": "noite",
+   "destaque": [
+    "tremeu"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.62
+     ]
+    }
+   ],
+   "tranco": {
+    "quando": "tremeu"
+   }
+  },
+  {
+   "fala": "Dois passos. Eu não ia aguentar.",
+   "quem": "lia",
+   "fundo": "noite",
+   "destaque": [
+    "aguentar"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "E aí, caiu um raio.",
+   "quem": "lia",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "raio"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "susto"
+    }
+   ],
+   "onda": {
+    "texto": "CRAC!",
+    "lugar": [
+     540,
+     420
+    ],
+    "quando": "raio"
+   },
+   "tranco": {
+    "quando": "raio"
+   }
+  },
+  {
+   "fala": "A luz bateu na gente. E a sombra apareceu na parede.",
+   "quem": "lia",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "parede"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#241a3a\" opacity=\".82\" stroke=\"#241a3a\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-60 60V210M60 60V210\" stroke-width=\"46\"/><path d=\"M-95 -50H95L85 90H-85Z\"/><circle cx=\"-70\" cy=\"-100\" r=\"60\"/><circle cx=\"66\" cy=\"-150\" r=\"56\"/><circle cx=\"-6\" cy=\"-250\" r=\"54\"/><path d=\"M-90 -20L-200 -70L-215 -120M90 -20L200 -60L220 -110M-100 30L-190 60L-210 20M100 30L195 70L215 30M-40 -200L-150 -250L-160 -300M40 -210L150 -270L165 -320\" fill=\"none\" stroke-width=\"30\"/></g>",
+     "lugar": "centro",
+     "quando": "E"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   },
+   "pausa": 0.5
+  },
+  {
+   "fala": "Três cabeças. Seis braços.",
+   "quem": "lia",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "Três",
+    "Seis"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#241a3a\" opacity=\".82\" stroke=\"#241a3a\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-60 60V210M60 60V210\" stroke-width=\"46\"/><path d=\"M-95 -50H95L85 90H-85Z\"/><circle cx=\"-70\" cy=\"-100\" r=\"60\"/><circle cx=\"66\" cy=\"-150\" r=\"56\"/><circle cx=\"-6\" cy=\"-250\" r=\"54\"/><path d=\"M-90 -20L-200 -70L-215 -120M90 -20L200 -60L220 -110M-100 30L-190 60L-210 20M100 30L195 70L215 30M-40 -200L-150 -250L-160 -300M40 -210L150 -270L165 -320\" fill=\"none\" stroke-width=\"30\"/></g>",
+     "lugar": "centro"
+    }
+   ],
+   "camera": {
+    "de": "meio",
+    "para": "tudo"
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "A minha. A da Bia. E a do Caio.",
+   "quem": "lia",
+   "fundo": "noite",
+   "destaque": [
+    "minha"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "susto",
+     "lugar": [
+      260,
+      0.5
+     ]
+    },
+    {
+     "quem": "lia",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.58
+     ]
+    },
+    {
+     "quem": "bia",
+     "pose": "susto",
+     "lugar": [
+      820,
+      0.46
+     ]
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "Nunca foi um monstro. Era eu, carregando os dois.",
+   "quem": "lia",
+   "fundo": "raios:roxo",
+   "destaque": [
+    "Nunca",
+    "carregando"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#241a3a\" opacity=\".82\" stroke=\"#241a3a\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-60 60V210M60 60V210\" stroke-width=\"46\"/><path d=\"M-95 -50H95L85 90H-85Z\"/><circle cx=\"-70\" cy=\"-100\" r=\"60\"/><circle cx=\"66\" cy=\"-150\" r=\"56\"/><circle cx=\"-6\" cy=\"-250\" r=\"54\"/><path d=\"M-90 -20L-200 -70L-215 -120M90 -20L200 -60L220 -110M-100 30L-190 60L-210 20M100 30L195 70L215 30M-40 -200L-150 -250L-160 -300M40 -210L150 -270L165 -320\" fill=\"none\" stroke-width=\"30\"/></g>",
+     "lugar": "alto_direita"
+    }
+   ],
+   "pausa": 0.5
+  },
+  {
+   "fala": "Eu saí da água com eles. E ninguém falou nada.",
+   "quem": "lia",
+   "fundo": "vila_noite",
+   "destaque": [
+    "ninguém"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "triste",
+     "lugar": [
+      280,
+      0.48
+     ]
+    },
+    {
+     "quem": "lia",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.55
+     ]
+    },
+    {
+     "quem": "bia",
+     "pose": "feliz",
+     "lugar": [
+      800,
+      0.46
+     ]
+    }
+   ],
+   "chuva": true
+  },
+  {
+   "fala": "Eu... li a sua sombra errado.",
+   "quem": "gerente",
+   "fundo": "vila_noite",
+   "destaque": [
+    "errado"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Ela não era o monstro. Ela era a gente.",
+   "quem": "menino",
+   "fundo": "vila_noite",
+   "destaque": [
+    "gente"
+   ],
+   "personagens": [
+    {
+     "quem": "menino",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Naquela noite, a minha mãe acendeu a casa inteira.",
+   "quem": "lia",
+   "fundo": "sala",
+   "destaque": [
+    "acendeu"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Come no claro, filha. Deixa ela aparecer.",
+   "quem": "freguesa",
+   "fundo": "sala",
+   "destaque": [
+    "claro"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Sábado, eu fiz dez anos. E a sombra ficou pra sempre.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "sempre"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "comemora",
+     "lugar": [
+      320,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#241a3a\" opacity=\".82\" stroke=\"#241a3a\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-60 60V210M60 60V210\" stroke-width=\"46\"/><path d=\"M-95 -50H95L85 90H-85Z\"/><circle cx=\"-70\" cy=\"-100\" r=\"60\"/><circle cx=\"66\" cy=\"-150\" r=\"56\"/><circle cx=\"-6\" cy=\"-250\" r=\"54\"/><path d=\"M-90 -20L-200 -70L-215 -120M90 -20L200 -60L220 -110M-100 30L-190 60L-210 20M100 30L195 70L215 30M-40 -200L-150 -250L-160 -300M40 -210L150 -270L165 -320\" fill=\"none\" stroke-width=\"30\"/></g>",
+     "lugar": [
+      800,
+      1.45,
+      70
+     ],
+     "atras": true
+    }
+   ]
+  },
+  {
+   "fala": "Agora, as crianças fazem fila pra ficar perto dela.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "fila"
+   ],
+   "personagens": [
+    {
+     "quem": "miuda",
+     "pose": "comemora",
+     "lugar": [
+      180,
+      0.4
+     ]
+    },
+    {
+     "quem": "bia",
+     "pose": "comemora",
+     "lugar": [
+      420,
+      0.44
+     ]
+    },
+    {
+     "quem": "menino",
+     "pose": "feliz",
+     "lugar": [
+      650,
+      0.47
+     ]
+    },
+    {
+     "quem": "lia",
+     "pose": "feliz",
+     "lugar": [
+      900,
+      0.54
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "E a sombra do prefeito? Olharam direito. Tem um rabinho.",
+   "quem": "lia",
+   "fundo": "predio:PREFEITURA",
+   "destaque": [
+    "rabinho"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#241a3a\" opacity=\".82\" stroke=\"#241a3a\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cy=\"-150\" r=\"62\"/><path d=\"M-60 -80H60L76 90H-76Z\"/><path d=\"M-36 90V210M36 90V210\" stroke-width=\"40\"/><path d=\"M-62 -60L-130 40M62 -60L130 40\" stroke-width=\"30\"/><path d=\"M76 90Q190 90 170 -10\" fill=\"none\" stroke-width=\"22\"/></g>",
+     "lugar": "alto_direita",
+     "quando": "rabinho"
+    }
+   ]
+  },
+  {
+   "fala": "E a sua sombra? O que ela ia mostrar pra cidade?",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "sua"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "aponta",
+     "lugar": [
+      330,
+      0.55
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<g fill=\"#241a3a\" opacity=\".82\" stroke=\"#241a3a\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cy=\"-150\" r=\"62\"/><path d=\"M-60 -80H60L76 90H-76Z\"/><path d=\"M-36 90V210M36 90V210\" stroke-width=\"40\"/><path d=\"M-62 -60L-130 40M62 -60L130 40\" stroke-width=\"30\"/></g>",
+     "lugar": [
+      800,
+      1.45,
+      70
+     ],
+     "atras": true
+    }
+   ],
+   "camera": {
+    "de": [
+     540,
+     960,
+     1.3
+    ],
+    "para": [
+     560,
+     960,
+     0.95
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,853 @@
+{
+ "serie": "pensao",
+ "modelo": "suspense",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "parte": "PARTE 2",
+ "titulo": "Nunca durma com o guarda-roupa ABERTO 😨 (Parte 2)",
+ "capa": {
+  "texto": "NÃO TEM|FUNDO",
+  "cena": 1
+ },
+ "textos": {
+  "shorts_titulo": "Nunca durma com o guarda-roupa ABERTO 😨 (Parte 2)",
+  "youtube_titulo": "O guarda-roupa que não tem fundo",
+  "descricao": "Uma avó, uma regra, e uma voz de criança que nunca passa do dezenove.\nO seu guarda-roupa está fechado? História inventada, em três partes.\n#historiadeterror #misterio #desenhoanimado #suspense #historias",
+  "tags": [
+   "história de terror",
+   "mistério",
+   "guarda-roupa",
+   "suspense",
+   "desenho animado",
+   "histórias de medo"
+  ],
+  "tiktok": "Nunca durma com o guarda-roupa ABERTO 😨 (Parte 2) #historiadeterror #misterio #suspense #desenhoanimado"
+ },
+ "cenas": [
+  {
+   "fala": "A Nina entrou no guarda-roupa. E o guarda-roupa não tem fundo.",
+   "quem": "narrador",
+   "fundo": "detalhe:dentro",
+   "destaque": [
+    "fundo"
+   ],
+   "personagens": [
+    {
+     "quem": "nina",
+     "pose": "susto",
+     "lugar": [
+      540,
+      0.45
+     ]
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   },
+   "hora": "02h12"
+  },
+  {
+   "fala": "O Rafa empurrou os casacos. Um. Dois. Dez.",
+   "quem": "narrador",
+   "fundo": "detalhe:dentro",
+   "destaque": [
+    "Dez"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.62
+     ]
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Era pra ter uma parede ali. Não tinha.",
+   "quem": "narrador",
+   "fundo": "detalhe:corredor",
+   "destaque": [
+    "parede"
+   ]
+  },
+  {
+   "fala": "Nina!",
+   "quem": "rafa",
+   "fundo": "detalhe:dentro",
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Rafa? Eu estou aqui no fim!",
+   "quem": "nina",
+   "fundo": "detalhe:corredor",
+   "destaque": [
+    "fim"
+   ]
+  },
+  {
+   "fala": "Ele ia correr. Mas alguém segurou a camiseta dele.",
+   "quem": "narrador",
+   "fundo": "detalhe:armario:MAO",
+   "destaque": [
+    "segurou"
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     1
+    ],
+    "para": [
+     660,
+     800,
+     1.7
+    ]
+   },
+   "tranco": {
+    "quando": "segurou"
+   }
+  },
+  {
+   "fala": "Não entra sem isso.",
+   "quem": "neide",
+   "fundo": "detalhe:quarto",
+   "personagens": [
+    {
+     "quem": "neide",
+     "pose": "bravo",
+     "lugar": [
+      560,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Era a avó. Com um novelo de lã vermelha na mão.",
+   "quem": "narrador",
+   "fundo": "detalhe:quarto",
+   "destaque": [
+    "vermelha"
+   ],
+   "personagens": [
+    {
+     "quem": "neide",
+     "pose": "normal",
+     "lugar": [
+      560,
+      0.56
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "lugar": [
+      540,
+      0.6,
+      300
+     ],
+     "svg": "<path d=\"M-900 -200Q-300 100 0 -40T900 120\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"26\"/><path d=\"M-900 -200Q-300 100 0 -40T900 120\" fill=\"none\" stroke=\"#e3262e\" stroke-width=\"12\"/>"
+    }
+   ]
+  },
+  {
+   "fala": "Ela amarrou a ponta na cintura dele. E sentou no chão.",
+   "quem": "narrador",
+   "fundo": "detalhe:quarto",
+   "destaque": [
+    "cintura"
+   ],
+   "personagens": [
+    {
+     "quem": "neide",
+     "pose": "triste",
+     "lugar": [
+      420,
+      0.56
+     ]
+    },
+    {
+     "quem": "rafa",
+     "pose": "normal",
+     "lugar": [
+      640,
+      0.52
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "lugar": [
+      540,
+      0.35,
+      250
+     ],
+     "svg": "<path d=\"M-900 -200Q-300 100 0 -40T900 120\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"26\"/><path d=\"M-900 -200Q-300 100 0 -40T900 120\" fill=\"none\" stroke=\"#e3262e\" stroke-width=\"12\"/>"
+    }
+   ]
+  },
+  {
+   "fala": "O menino da foto é o meu irmão. O Caio.",
+   "quem": "neide",
+   "fundo": "detalhe:quarto:VAZIO",
+   "destaque": [
+    "irmão"
+   ],
+   "personagens": [
+    {
+     "quem": "neide",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A gente brincava de esconde-esconde. Eu contava. Ele se escondia.",
+   "quem": "neide",
+   "fundo": "sala",
+   "destaque": [
+    "esconde-esconde"
+   ],
+   "personagens": [
+    {
+     "quem": "marina",
+     "pose": "vergonha",
+     "lugar": [
+      380,
+      0.42
+     ],
+     "fecha": true,
+     "roupa": "#8a63c9"
+    },
+    {
+     "quem": "caio",
+     "pose": "feliz",
+     "lugar": [
+      800,
+      0.42
+     ],
+     "anda": 70
+    }
+   ],
+   "lembranca": true,
+   "hora": "11h50"
+  },
+  {
+   "fala": "Eu contei até dezenove.",
+   "quem": "neide",
+   "fundo": "sala",
+   "destaque": [
+    "dezenove"
+   ],
+   "personagens": [
+    {
+     "quem": "marina",
+     "pose": "vergonha",
+     "lugar": [
+      540,
+      0.5
+     ],
+     "fecha": true,
+     "roupa": "#8a63c9"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   },
+   "lembranca": true
+  },
+  {
+   "fala": "Aí a minha mãe gritou que o almoço estava na mesa.",
+   "quem": "neide",
+   "fundo": "cozinha",
+   "destaque": [
+    "almoço"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "explica"
+    }
+   ],
+   "lembranca": true
+  },
+  {
+   "fala": "Eu fui comer. E nunca terminei de contar.",
+   "quem": "neide",
+   "fundo": "cozinha",
+   "destaque": [
+    "nunca"
+   ],
+   "personagens": [
+    {
+     "quem": "marina",
+     "pose": "triste",
+     "roupa": "#8a63c9"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   },
+   "lembranca": true
+  },
+  {
+   "fala": "Isso faz sessenta anos.",
+   "quem": "neide",
+   "fundo": "detalhe:relogio:02h15",
+   "destaque": [
+    "sessenta"
+   ],
+   "hora": "02h15",
+   "pausa": 0.6
+  },
+  {
+   "fala": "Procuraram o Caio na cidade inteira. No rio. No mato.",
+   "quem": "narrador",
+   "fundo": "vila_noite",
+   "destaque": [
+    "inteira"
+   ],
+   "personagens": [
+    {
+     "quem": "joca",
+     "pose": "nervoso",
+     "lugar": [
+      300,
+      0.56
+     ]
+    },
+    {
+     "quem": "sonia",
+     "pose": "triste",
+     "lugar": [
+      800,
+      0.56
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Só a avó sabia onde ele estava. E ninguém acreditou nela.",
+   "quem": "narrador",
+   "fundo": "vila_noite",
+   "destaque": [
+    "ninguém"
+   ],
+   "personagens": [
+    {
+     "quem": "neide",
+     "pose": "triste",
+     "lugar": [
+      540,
+      0.56
+     ]
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Quem entra ali só sai quando alguém termina de contar.",
+   "quem": "neide",
+   "fundo": "detalhe:armario:OLHOS",
+   "destaque": [
+    "termina"
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     1
+    ],
+    "para": [
+     660,
+     800,
+     1.7
+    ]
+   }
+  },
+  {
+   "fala": "Então conta, vó!",
+   "quem": "rafa",
+   "fundo": "detalhe:quarto",
+   "destaque": [
+    "conta"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "bravo",
+     "lugar": [
+      560,
+      0.54
+     ]
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Eu conto toda noite. No dezenove, a minha voz some.",
+   "quem": "neide",
+   "fundo": "detalhe:quarto",
+   "destaque": [
+    "some"
+   ],
+   "personagens": [
+    {
+     "quem": "neide",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "O Rafa respirou fundo. E entrou.",
+   "quem": "narrador",
+   "fundo": "detalhe:dentro",
+   "destaque": [
+    "entrou"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   },
+   "som": "sopro"
+  },
+  {
+   "fala": "O fio vermelho foi junto, desenrolando no escuro.",
+   "quem": "narrador",
+   "fundo": "detalhe:corredor",
+   "destaque": [
+    "vermelho"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "lugar": [
+      540,
+      1,
+      150
+     ],
+     "svg": "<path d=\"M-900 -200Q-300 100 0 -40T900 120\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"26\"/><path d=\"M-900 -200Q-300 100 0 -40T900 120\" fill=\"none\" stroke=\"#e3262e\" stroke-width=\"12\"/>"
+    }
+   ]
+  },
+  {
+   "fala": "O corredor tinha uma porta pra cada criança que ninguém terminou de procurar.",
+   "quem": "narrador",
+   "fundo": "detalhe:corredor",
+   "destaque": [
+    "ninguém"
+   ]
+  },
+  {
+   "fala": "Numa delas, tinha água no chão. Pegadas pequenas.",
+   "quem": "narrador",
+   "fundo": "detalhe:pegadas",
+   "destaque": [
+    "Pegadas"
+   ]
+  },
+  {
+   "fala": "Ele foi atrás.",
+   "quem": "narrador",
+   "fundo": "detalhe:escada",
+   "destaque": [
+    "atrás"
+   ]
+  },
+  {
+   "fala": "E achou a Nina, sentada do lado de um menino loiro.",
+   "quem": "narrador",
+   "fundo": "detalhe:dentro",
+   "destaque": [
+    "menino"
+   ],
+   "personagens": [
+    {
+     "quem": "nina",
+     "pose": "normal",
+     "lugar": [
+      380,
+      0.48
+     ]
+    },
+    {
+     "quem": "caio",
+     "pose": "triste",
+     "lugar": [
+      720,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Nove anos. A mesma roupa da foto.",
+   "quem": "narrador",
+   "fundo": "detalhe:dentro",
+   "destaque": [
+    "mesma"
+   ],
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "normal"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Vocês me acharam?",
+   "quem": "caio",
+   "fundo": "detalhe:dentro",
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "feliz"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   }
+  },
+  {
+   "fala": "Eu troquei os brinquedos porque eu queria que alguém viesse.",
+   "quem": "caio",
+   "fundo": "detalhe:dentro",
+   "destaque": [
+    "alguém"
+   ],
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "O Rafa sentiu um nó na garganta.",
+   "quem": "narrador",
+   "fundo": "detalhe:dentro",
+   "destaque": [
+    "garganta"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Vem com a gente. A sua irmã está ali fora.",
+   "quem": "rafa",
+   "fundo": "detalhe:dentro",
+   "destaque": [
+    "irmã"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "caio",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "A Neide? Ela já almoçou?",
+   "quem": "caio",
+   "fundo": "detalhe:dentro",
+   "destaque": [
+    "almoçou"
+   ],
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Foi quando o fio esticou. E, do outro lado, alguma coisa puxou.",
+   "quem": "narrador",
+   "fundo": "detalhe:corredor",
+   "destaque": [
+    "puxou"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "lugar": [
+      540,
+      1,
+      150
+     ],
+     "svg": "<path d=\"M-900 -200Q-300 100 0 -40T900 120\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"26\"/><path d=\"M-900 -200Q-300 100 0 -40T900 120\" fill=\"none\" stroke=\"#e3262e\" stroke-width=\"12\"/>"
+    }
+   ],
+   "tranco": {
+    "quando": "puxou"
+   }
+  },
+  {
+   "fala": "Corre. É o que conta errado.",
+   "quem": "caio",
+   "fundo": "detalhe:dentro",
+   "destaque": [
+    "errado"
+   ],
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ele é que faz todo mundo parar no dezenove.",
+   "quem": "caio",
+   "fundo": "detalhe:escada",
+   "destaque": [
+    "dezenove"
+   ]
+  },
+  {
+   "fala": "Os três correram, seguindo o fio.",
+   "quem": "narrador",
+   "fundo": "detalhe:dentro",
+   "destaque": [
+    "fio"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "susto",
+     "lugar": [
+      260,
+      0.56
+     ],
+     "anda": 70
+    },
+    {
+     "quem": "nina",
+     "pose": "susto",
+     "lugar": [
+      480,
+      0.42
+     ],
+     "anda": 70
+    },
+    {
+     "quem": "caio",
+     "pose": "susto",
+     "lugar": [
+      680,
+      0.46
+     ],
+     "anda": 70
+    }
+   ]
+  },
+  {
+   "fala": "Dava pra ver a luz do quarto. Dava pra ver a avó.",
+   "quem": "narrador",
+   "fundo": "detalhe:armario",
+   "destaque": [
+    "luz"
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     1
+    ],
+    "para": [
+     540,
+     820,
+     1.35
+    ]
+   }
+  },
+  {
+   "fala": "E, do lado de fora, a mãe acordou com o barulho.",
+   "quem": "narrador",
+   "fundo": "sala_noite",
+   "destaque": [
+    "mãe"
+   ],
+   "personagens": [
+    {
+     "quem": "marina",
+     "pose": "pensa"
+    }
+   ],
+   "camera": {
+    "de": "tudo",
+    "para": "meio"
+   },
+   "hora": "02h30"
+  },
+  {
+   "fala": "Ela viu a avó dormindo sentada. Viu o guarda-roupa aberto.",
+   "quem": "narrador",
+   "fundo": "detalhe:quarto",
+   "destaque": [
+    "aberto"
+   ],
+   "personagens": [
+    {
+     "quem": "marina",
+     "pose": "pensa",
+     "lugar": [
+      560,
+      0.56
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "E fez o que a avó sempre pediu.",
+   "quem": "narrador",
+   "fundo": "detalhe:armario",
+   "destaque": [
+    "sempre"
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     1
+    ],
+    "para": [
+     540,
+     820,
+     1.35
+    ]
+   }
+  },
+  {
+   "fala": "Mãe, não!",
+   "quem": "rafa",
+   "fundo": "detalhe:dentro",
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Fechou a porta.",
+   "quem": "narrador",
+   "fundo": "detalhe:armario:FECHADO",
+   "destaque": [
+    "Fechou"
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     1
+    ],
+    "para": [
+     540,
+     820,
+     1.35
+    ]
+   },
+   "tranco": {
+    "quando": "Fechou"
+   },
+   "pausa": 0.5
+  },
+  {
+   "fala": "O fio vermelho caiu no chão. Cortado.",
+   "quem": "narrador",
+   "fundo": "detalhe:fresta",
+   "destaque": [
+    "Cortado"
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "lugar": [
+      540,
+      0.9,
+      120
+     ],
+     "svg": "<path d=\"M-900 -200Q-300 100 0 -40T900 120\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"26\"/><path d=\"M-900 -200Q-300 100 0 -40T900 120\" fill=\"none\" stroke=\"#e3262e\" stroke-width=\"12\"/>"
+    }
+   ],
+   "pausa": 0.5
+  },
+  {
+   "fala": "O final é amanhã, ao meio-dia.",
+   "quem": "narrador",
+   "fundo": "detalhe:armario:OLHOS",
+   "destaque": [
+    "amanhã"
+   ],
+   "camera": {
+    "de": [
+     540,
+     900,
+     1
+    ],
+    "para": [
+     660,
+     800,
+     1.7
+    ]
+   }
+  }
+ ]
+}
