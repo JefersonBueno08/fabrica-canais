@@ -19,7 +19,7 @@ function mostra(t){
 }
 // corte em pe: a mesma cena desenhada na tela inteira. o = { v:titulo (3 linhas) | null, g:palavras da legenda, j:a que esta sendo dita, fim:linhas da tela final }
 function mostraEmPe(t, o){
-  EMPE = true; mostra(t); const cena = CENA + todo(VINHETA); EMPE = false;
+  EMPE = o.v ? 'titulo' : true; mostra(t); const cena = CENA + todo(VINHETA); EMPE = false;
   const tx = (s, y, m, cor) => G(540, y, 1, 0, texto(0, 0, Math.min(m, 1000 / (s.length * .56)), esc(s), cor, contorno(m * .2))), leg = (o.g || []).join(' ');
   palco.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"><g transform="translate(-420 520)">${cena}</g>`
     + (o.v ? tx(o.v[0], 200, 78, '#fff') + tx(o.v[1], 315, 116, '#ffe23d') + tx(o.v[2], 420, 84, '#fff') : '')
