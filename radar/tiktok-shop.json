@@ -4,6 +4,20 @@
  "agendamento_provado": true,
  "videos": [
   {
+   "quando": "2027-01-04 11:00",
+   "titulo": "Um verão inteiro se abanando com papel",
+   "produto": "Mini ventilador de mão",
+   "produto_id": "1737810814405936503",
+   "preco": "R$ 21,46",
+   "link_produto": "https://shop.tiktok.com/br/pdp/1737810814405936503",
+   "link_video": "",
+   "status": "agendado",
+   "legenda": "Um verão inteiro se abanando com papel 🥵🚌 No calor, você pega um papel ou a tampa da panela? História inventada, produto de verdade no carrinho laranja. #achadinhos #verao #tiktokshop",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "quando": "2027-01-03 11:00",
    "titulo": "Um ano com o varal frouxo no quintal",
    "produto": "Corda retrátil com fivela",
@@ -307,7 +321,7 @@
    "id": "1737810814405936503",
    "preco": "R$ 21,46",
    "link": "https://shop.tiktok.com/br/pdp/1737810814405936503",
-   "uso": "na fila"
+   "uso": "1 vídeo agendado para 04/01"
   },
   {
    "nome": "Desentupidor manual de pressão",
