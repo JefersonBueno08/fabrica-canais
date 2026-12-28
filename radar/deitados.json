@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-28T20:03:39.233Z",
+ "quando": "2026-12-28T23:14:54.162Z",
  "canais": {
   "lendas": {
    "avisos": [],
@@ -572,6 +572,12 @@
      "assistiu_segundos": 3
     },
     {
+     "id": "qEIrcSixFVA",
+     "titulo": "O forno quebrou e a dívida da padaria ainda é R$ 436 🥖",
+     "dia": "2026-12-28",
+     "views": 0
+    },
+    {
      "id": "e2HxYAlJinM",
      "titulo": "Padaria da Cida: a nova parcela, do dia 1 ao 4 de uma vez 🥖",
      "dia": "2026-12-25",
@@ -780,7 +786,7 @@
      "id": "v1QLi_m60Ow",
      "titulo": "E se você carregasse uma escada de 9 metros por 7 anos?",
      "dia": "2026-12-26",
-     "views": 19,
+     "views": 23,
      "curva": []
     },
     {
@@ -790,6 +796,12 @@
      "views": 6,
      "assistiu_pct": 67,
      "assistiu_segundos": 371
+    },
+    {
+     "id": "rpvJhcXqsCk",
+     "titulo": "E se você pudesse ouvir tudo a 1 km de distância?",
+     "dia": "2026-12-28",
+     "views": 0
     }
    ]
   }

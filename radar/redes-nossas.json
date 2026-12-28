@@ -1762,7 +1762,7 @@
   },
   "7723937545905573140": {
    "rede": "tiktok",
-   "views": 88,
+   "views": 89,
    "likes": 5,
    "comentarios": 0,
    "compart": 0,
@@ -1792,7 +1792,7 @@
   },
   "7723937486384172306": {
    "rede": "tiktok",
-   "views": 721,
+   "views": 722,
    "likes": 57,
    "comentarios": 0,
    "compart": 0,
@@ -1802,7 +1802,7 @@
   },
   "7723864875268672769": {
    "rede": "tiktok",
-   "views": 139,
+   "views": 140,
    "likes": 6,
    "comentarios": 0,
    "compart": 0,
@@ -1872,68 +1872,82 @@
   },
   "7724417149225258246": {
    "rede": "tiktok",
-   "views": 38,
+   "views": 57,
    "likes": 1,
    "comentarios": 0,
    "compart": 0
   },
   "7724370963051203861": {
    "rede": "tiktok",
-   "views": 59,
+   "views": 61,
    "likes": 2,
    "comentarios": 0,
    "compart": 0
   },
   "7724308704270699783": {
    "rede": "tiktok",
-   "views": 113,
+   "views": 119,
    "likes": 5,
    "comentarios": 0,
    "compart": 0
   },
   "7724145641567292724": {
    "rede": "tiktok",
-   "views": 76,
+   "views": 77,
    "likes": 5,
    "comentarios": 0,
    "compart": 0
   },
   "7724092025334680838": {
    "rede": "tiktok",
-   "views": 66,
+   "views": 71,
    "likes": 4,
    "comentarios": 0,
    "compart": 0
   },
   "7724371038808657153": {
    "rede": "tiktok",
-   "views": 89,
-   "likes": 7,
+   "views": 110,
+   "likes": 8,
    "comentarios": 0,
    "compart": 0
   },
   "7724308810810101012": {
    "rede": "tiktok",
-   "views": 76,
-   "likes": 4,
+   "views": 94,
+   "likes": 5,
    "comentarios": 0,
    "compart": 0
   },
   "7724145636307913985": {
    "rede": "tiktok",
-   "views": 119,
-   "likes": 9,
+   "views": 147,
+   "likes": 10,
    "comentarios": 0,
    "compart": 0
   },
   "7724123027335695617": {
    "rede": "tiktok",
-   "views": 227,
-   "likes": 12,
+   "views": 251,
+   "likes": 13,
+   "comentarios": 0,
+   "compart": 0
+  },
+  "7724493899141500168": {
+   "rede": "tiktok",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "compart": 0
+  },
+  "7724463488080317697": {
+   "rede": "tiktok",
+   "views": 40,
+   "likes": 1,
    "comentarios": 0,
    "compart": 0
   }
  },
- "quando": "2026-12-28T20:00:26.103Z",
+ "quando": "2026-12-28T23:08:05.750Z",
  "erro": "Buffer: Buffer HTTP 429 Too many requests from this client. Please try again later. You can raise your Buffer API limit:"
 }
