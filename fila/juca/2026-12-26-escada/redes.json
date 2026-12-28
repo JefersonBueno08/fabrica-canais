@@ -7,10 +7,11 @@
   "link": "https://tiktok.com/@vaiquejuca/video/7724000000694390036"
  },
  "tiktok_corte2": {
-  "status": "AGENDADO",
+  "status": "PUBLICADO",
   "via": "buffer",
   "post_id": "6b2cf000cf4001168b6d3eca",
-  "quando": "2026-12-28T15:00:00.000Z"
+  "quando": "2026-12-28T15:07:54.280Z",
+  "link": "https://tiktok.com/@vaiquejuca/video/7724371449590435124"
  },
  "tiktok_corte3": {
   "status": "AGENDADO",
@@ -23,5 +24,11 @@
   "via": "buffer",
   "post_id": "6b2cf003f3f624c49fd3df27",
   "quando": "2026-12-30T15:00:00.000Z"
+ },
+ "instagram_corte2": {
+  "status": "AGENDADO",
+  "via": "buffer",
+  "post_id": "6b329a26342c77b8813d37b6",
+  "quando": "2026-12-28T17:19:34.818Z"
  }
 }
