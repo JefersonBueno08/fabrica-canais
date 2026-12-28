@@ -58,7 +58,11 @@ Escreva 5 ideias em uma linha e fique com a que passa em todas:
 
 ## 3. Os capítulos (9 a 13 na grande, 6 a 8 na média)
 1. **Abertura, 20 a 30 segundos:** o momento mais impressionante da prova, com o poder em ação, sem explicar. Termina na imagem mais estranha da história. A vinheta do canal entra sozinha depois. Ordem do dono (20/12/2026): no vídeo do chinelo, metade das pessoas saiu antes do minuto 3, então a abertura segue estas regras:
-   - **Primeira fala (até 3 segundos):** o impossível já em ação, mais o perigo. Ex.: "Você tem cinco segundos pra parar um ônibus com um chinelo de quinhentos quilos." Nada de "oi", data ou apresentação.
+   - **As 3 primeiras falas são fixas (ordem do dono, 28/12/2026), do narrador, até 40 palavras juntas:**
+     1. **A hora e a ordem**, com o objeto impossível já em ação: "Meio-dia em ponto. Não largue essa porta."
+     2. **"Senão, ..."**: o que acontece, uma imagem só: "Senão, a sua rua inteira some."
+     3. **"Nesta cidade, ..."**: o seu impossível, falando com você: "Nesta cidade, você carrega uma porta nas costas. Há sete anos."
+     Depois delas, segue o perigo. A hora, a ordem e a ameaça mudam em cada história. O clima é de aventura e piada, nunca de terror. O título continua "E se você...?". A conferência barra sem essas 3 falas. O primeiro corte em pé leva a abertura junto; se usar `trechos` nele, comece por `[1, 1, 3]`.
    - **Até 10 segundos:** quem assiste já sabe o que você pode perder.
    - **Uma promessa antes da vinheta:** uma frase que só o final responde. Ex.: "E foi a Vó quem pediu pra você fazer isso."
    - **Na abertura, troque de cena a cada 4 a 6 segundos.**

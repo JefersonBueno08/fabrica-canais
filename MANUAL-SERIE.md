@@ -30,14 +30,19 @@ Os dois canais agora são novelas em desenho animado, com personagens fixos, em 
 
 **4. História que prende**, como os perfis de terror que passam de 1 milhão: perigo na primeira frase, uma pista mostrada cedo ("guarda esse detalhe") que resolve tudo no final, uma prova pior a cada 10 segundos, virada que dá para ver, e um final que emociona ou arrepia. Exemplo inteiro: `fila/lendas/2027-01-01-pensao-cidade-08h-gps-nao-olhe/roteiro.json`. Copie a construção, nunca a história.
 
-**5. Abertura fixa do Lendas (ordem do dono, 28/12/2026).** Toda história do Lendas, menos o Léo, começa com estas 3 falas, nesta ordem, em até 12 segundos. Primeiro o acontecido, depois a cidade, depois a história:
+**5. Abertura fixa do Lendas e do Nico (ordem do dono, 28/12/2026).** Toda história dos dois canais, menos o Léo, começa com estas 3 falas, nesta ordem, em até 12 segundos. Primeiro o acontecido, depois a cidade, depois a história:
 1. **A hora + a ordem:** "Meia-noite. Não olhe pra trás." A hora é a da cena mais tensa da história. Põe também `"hora"` na cena.
 2. **O que acontece com quem desobedece:** "Senão, ele senta do seu lado." Até 9 palavras, uma imagem só. Tem que ser verdade dentro da história, sem entregar a virada.
 3. **"Nesta cidade, ..."** com a regra ou o fato estranho do lugar: "Nesta cidade, depois da meia-noite, ninguém dirige sozinho." É sempre "Nesta cidade", nunca outra forma.
 - As três falas são de quem conta a história. Cada uma tem um desenho diferente, já da parte tensa. Nada de personagem parado se apresentando.
 - Vale também para a Parte 2 e a Final: a hora e a ordem são do momento em que a parte anterior parou, e o "Nesta cidade" relembra a história em uma frase.
 - Varie a hora, a ordem (não olhe, não abra, não atenda, não solte, não responda) e a ameaça: nada igual às últimas 10 histórias. A história depois não repete o que a abertura já disse.
-- Onde outra parte deste manual pedir outra primeira fala para o Lendas, vale esta. O campo `gancho` continua `na_minha_cidade`.
+- **No Nico, o assunto é sempre dinheiro.** A ordem é um erro que custa caro, a ameaça é a perda em reais (ou em dias) e o "Nesta cidade" apresenta quem está com o problema ou a regra impossível:
+  - "Seis da manhã. Não assine esse plano." / "Senão, são quatrocentos reais pra suar quarenta minutos." / "Nesta cidade, a Rosa assinou sem pensar."
+  - "Dez da noite. Não abra esse armário." / "Senão, três mil reais comem a sua casa." / "Nesta cidade, toda dívida vira um bicho."
+  - As duas primeiras cenas usam `close` do objeto (contrato, fatura, cartão, etiqueta). O valor da ameaça tem que bater com a conta da história. Nada de terror, monstro que mata ou morte.
+  - Lei e direito valem no Brasil todo: o "Nesta cidade" conta o caso, nunca diz que a lei é só dali. O título também usa "Nesta cidade", não "Na minha cidade".
+- Onde outra parte deste manual pedir outra primeira fala para o Lendas ou para o Nico ("Na minha cidade", número, pergunta, grito), vale esta. O campo `gancho` continua `na_minha_cidade`.
 
 ## 00. A HISTÓRIA QUE VALE (ordem do dono, 27/12/2026). Esta seção vale acima de todo o manual, do MODELO-CIDADE.md e do pedido da tarefa
 O dono reprovou o conteúdo: "sem sentido, uma pior que a outra". Lidas em sequência, as histórias eram sempre a mesma: regra estranha, três piadinhas, "só a minha vó...", segredo fofo, lição, pergunta. **Esse molde está proibido.**
@@ -63,7 +68,7 @@ O que passa de 1 milhão no mesmo estilo tem uma regra que atinge **uma pessoa**
 - As outras do dia (soltas do Nico, terror das 12:00 e das 18:00 do Lendas) também seguem os 7 passos, no tamanho delas. As dicas de dinheiro do Nico precisam de alguém perdendo ou salvando alguma coisa, não de uma aula em diálogo.
 
 ## 0. LENDAS DO BRASIL: MODELO NOVO "NESTA CIDADE" (ordem do dono, 20/12/2026)
-**No Lendas, esta seção vale acima do resto do manual.** O dono aprovou a amostra `fabrica-serie/exemplos/lendas-nessa-cidade-sombras.json` (copie a estrutura, nunca a história) porque as views do Lendas estavam caindo. Nico e Juca não mudam.
+**No Lendas, esta seção vale acima do resto do manual.** O dono aprovou a amostra `fabrica-serie/exemplos/lendas-nessa-cidade-sombras.json` (copie a estrutura, nunca a história) porque as views do Lendas estavam caindo. No Nico e no Juca só vale a abertura.
 
 | Hora (Lendas) | O que é |
 |---|---|
@@ -183,11 +188,11 @@ O episódio da novela é escrito no próprio dia, depois de ler os votos. O do L
 - **Cada uma precisa ser diferente de verdade.** Leia os títulos das últimas 30 histórias soltas do canal e não repita assunto, piada, conta nem formato do gancho. No mesmo dia, varie o personagem principal, os fundos e a música. Vídeos parecidos em massa podem fazer o YouTube limitar o canal.
 - Na padaria, cada uma ensina **uma** ideia de dinheiro, com a conta fechando. Na pensão, uma confusão engraçada que termina bem.
 
-### 1.1 A história das 12:00: modelo "Na minha cidade" (ordem do dono, 15/12/2026)
+### 1.1 A história das 12:00: modelo "Nesta cidade" (ordem do dono, 15/12/2026; abertura da seção 000, item 5)
 Todo dia, nos dois canais, a partir de 17/12/2026 (o de 16/12 já está pronto). **Antes de escrever, leia `MODELO-CIDADE.md` inteiro** e copie a estrutura de `fabrica-serie/exemplos/cidade-divida-bicho.json`.
 - Campos obrigatórios: `"modelo": "cidade"`, `"avulso": true`, `"instagram": true`, `"gancho": "na_minha_cidade"`.
 - Vale o tamanho do `MODELO-CIDADE.md` (22 a 26 cenas, 800 a 1.050 letras), e não os 9 a 13 cenas da seção 3.
-- A regra impossível é nova todo dia. Leia os títulos que já começam com "Na minha cidade" no canal e não repita regra, segredo nem piada. A dívida que vira bicho já foi usada.
+- A regra impossível é nova todo dia. Leia os títulos que já começam com "Na minha cidade" ou "Nesta cidade" no canal e não repita regra, segredo nem piada. A dívida que vira bicho já foi usada.
 - Escreva primeiro as 5 peças da história; só depois as cenas. Se a conferência falhar e não der para consertar, use uma história solta comum nesse horário: nunca deixe as 12:00 sem vídeo.
 
 ### 1.4 Ideias do dia, para o painel do dono (ordem do dono, 16/12/2026)

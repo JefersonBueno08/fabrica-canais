@@ -19,6 +19,16 @@
   },
   "capitulos": [
     { "nome": "A rua que sumiu", "musica": "tensao", "falas": [
+      { "quem": "narrador", "texto": "Meio-dia em ponto. Não largue essa porta.", "cenas": [
+        { "fundo": "rua", "camera": "rosto", "move": "entra", "em": "juca", "pessoas": [{ "quem": "juca", "x": 960, "cara": "esforco", "olha": "esquerda" }], "sons": [["grave", 0]] },
+        { "na": "largue", "fundo": "raios:laranja", "camera": "aberta", "treme": true, "coisas": [{ "tipo": "porta_com_alca", "x": 960, "y": 900, "tam": 1.3, "faz": "balanca" }], "selo": { "texto": "NÃO LARGUE", "onde": "baixo", "cor": "#ff5d4f" }, "sons": [["ranger", 0]] }
+      ] },
+      { "quem": "narrador", "texto": "Senão, a sua rua inteira some.", "cenas": [
+        { "fundo": "rua", "camera": "aberta", "move": "esquerda", "pessoas": [{ "quem": "juca", "x": 1300, "cara": "susto", "olha": "esquerda" }], "coisas": [{ "tipo": "arvore", "x": 420, "faz": "some", "atraso": 0.9 }], "sons": [["vento", 0.4]] }
+      ] },
+      { "quem": "narrador", "texto": "Nesta cidade, você carrega uma porta nas costas. Há sete anos.", "cenas": [
+        { "fundo": "feira", "publico": "olha", "camera": "media", "pessoas": [{ "quem": "juca", "x": 860, "cara": "cansado", "olha": "direita", "pose": "costas" }], "coisas": [{ "tipo": "porta_com_alca", "x": 1180, "tam": 1 }], "selo": { "texto": "7 ANOS", "onde": "esquerda", "cor": "#ffc21a", "atraso": 1.6 } }
+      ] },
       { "quem": "narrador", "texto": "A sua rua está sumindo. Casa por casa. Da esquerda para a direita.", "cenas": [
         { "fundo": "rua", "camera": "media", "move": "entra", "pessoas": [{ "quem": "juca", "x": 960, "cara": "susto", "olha": "esquerda" }], "coisas": [{ "tipo": "porta_com_alca", "x": 1180, "tam": 1 }], "sons": [["grave", 0], ["vento", 0.6]] },
         { "na": "Casa", "fundo": "rua", "camera": "aberta", "move": "esquerda", "treme": true, "pessoas": [{ "quem": "senhora", "x": 420, "ate": 900, "faz": "corre", "cara": "susto" }, { "quem": "moco", "x": 780, "ate": 1420, "faz": "corre", "cara": "susto" }], "efeitos": ["perigo"], "sons": [["gritos", 0], ["corrida", 0.2]] }

@@ -248,7 +248,7 @@ function cenaClose(p, t){
   const o = p.c.close, u = t - p.t, dur = p.fim - p.t, a = o.quando || o.faz === 'some' ? quando(o, p.i, p.t + .35) : p.t, v = t - a, faz = { undefined:() => [0, 0, 1], treme:() => [Math.sin(t * 47) * 9, Math.cos(t * 39) * 7, 1], cai:() => [0, -1500 * (1 - Math.min(1, (u / .32) ** 2)) - Math.abs(Math.sin(Math.max(0, u - .32) * 9)) * 60 * Math.exp(-Math.max(0, u - .32) * 6), 1], some:() => [0, 0, 1 - eIO(prog(v, 0, .3))] };
   const [dx, dy, k] = pega(faz, String(o.faz), 'movimento do close')(), s = (o.tam || 2.1) * (LARGO ? .84 : 1) * k * (o.faz === 'cai' ? 1 : lerp(.72, 1, eBack(prog(u, 0, .3)))) * (1 + .09 * u / Math.max(dur, 1)), W = LARGO ? 3480 : 1280, X = LARGO ? -1200 : -100;
   const chao = String(p.c.fundo).startsWith('raios') ? cenario(p.c.fundo, t) : `<g style="filter:blur(16px) brightness(${/noite/.test(p.c.fundo) ? .8 : .95})">${cam(1.35, 540, 900, 0, 0, cenario(p.c.fundo, t))}</g>`;
-  return chao + `<radialGradient id="clz" gradientUnits="userSpaceOnUse" cx="540" cy="800" r="760"><stop stop-color="#fff6cf" stop-opacity=".75"/><stop offset="1" stop-color="#fff6cf" stop-opacity="0"/></radialGradient><rect x="${X}" y="-100" width="${W}" height="2120" fill="url(#clz)"/>` + G(540 + dx, 800 + dy, Math.max(.001, s), Math.sin(t * 1.9) * 1.6 + (o.gira || 0), `<g style="filter:drop-shadow(0 14px 0 rgba(20,10,36,.28))">${(o.atras || []).map(q => vivo(q, p, t)).join('')}${o.svg || o.tipo ? objeto({ tipo:'desenho', ...o }, t) : ''}${(o.partes || []).map(q => vivo(q, p, t)).join('')}</g>`) + estica(VINHETA) + extras(p, t);
+  return chao + `<radialGradient id="clz" gradientUnits="userSpaceOnUse" cx="540" cy="800" r="760"><stop stop-color="#fff6cf" stop-opacity=".75"/><stop offset="1" stop-color="#fff6cf" stop-opacity="0"/></radialGradient><rect x="${X}" y="-100" width="${W}" height="2120" fill="url(#clz)"/>` + G(540 + dx, (NOV() ? YL - 160 : 800) + dy, Math.max(.001, s), Math.sin(t * 1.9) * 1.6 + (o.gira || 0), `<g style="filter:drop-shadow(0 14px 0 rgba(20,10,36,.28))">${(o.atras || []).map(q => vivo(q, p, t)).join('')}${o.svg || o.tipo ? objeto({ tipo:'desenho', ...o }, t) : ''}${(o.partes || []).map(q => vivo(q, p, t)).join('')}</g>`) + estica(VINHETA) + extras(p, t);
 }
 function cenaCine(p, t){
   if(p.c.close) return cenaClose(p, t);
@@ -277,6 +277,7 @@ function chicote(p, t, s){
 function cena(p, t){
   if(p.i >= nVot) return ROT.pov ? votacaoPov(t) : votacao(t);
   if(CINE) return chicote(p, t, cenaCine(p, t));
+  if(p.c.close) return cenaClose(p, t);
   const { c, desde } = p, u = t - desde, treme = c.carimbo ? tremor(t, quando(typeof c.carimbo === 'string' ? {} : c.carimbo, p.i, desde + .3) + .14, 20) : [0, 0];
   return cam(1.02 + Math.min(u, 6) * .012, 540, 960, ...treme, cenario(c.fundo, t) + pessoas(p, t) + (c.balcao ? estica(BALCAO(1440)) : '') + coisas(p, t)) + extras(p, t);
 }

@@ -442,6 +442,15 @@
    ],
    "o_que": "Abertura fixa em todas as histórias: a hora e a ordem (\"Meia-noite. Não olhe pra trás.\"), a ameaça (\"Senão, ele senta do seu lado.\") e só depois \"Nesta cidade...\". Vale desde 30/12.",
    "por_que": "O dono quer prender a pessoa nos primeiros segundos: primeiro o acontecido, depois a história, sempre com o mesmo gancho."
+  },
+  {
+   "data": "2026-12-28",
+   "canais": [
+    "nico",
+    "juca"
+   ],
+   "o_que": "A abertura fixa do Lendas agora vale também no Nico e no Juca, cada um no seu assunto. No Nico, a ameaça é perder dinheiro (\"Não assine esse plano. Senão, são quatrocentos reais...\"). No Juca, é a aventura impossível (\"Não largue essa porta. Senão, a sua rua inteira some.\"). Nico desde 30/12, Juca a partir da história de 31/12.",
+   "por_que": "O dono aprovou a abertura do Lendas e pediu a mesma nos outros dois, respeitando o nicho de cada um."
   }
  ]
 }
