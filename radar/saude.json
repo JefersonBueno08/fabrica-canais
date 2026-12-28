@@ -1,6 +1,10 @@
 {
- "gerado": "2026-12-28T22:25:52.644Z",
+ "gerado": "2026-12-28T23:11:12.559Z",
  "status": "atencao",
+ "buffer": {
+  "quando": "2026-12-28T23:11:11.224Z",
+  "erro": "Buffer HTTP 429 (libera em 20165 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co"
+ },
  "itens": [
   {
    "nome": "Autorização do YouTube (Lendas do Brasil)",
@@ -23,25 +27,13 @@
   {
    "nome": "Autorização do Instagram",
    "ok": true,
-   "detalhe": "funcionando, vence em 46 dias",
+   "detalhe": "funcionando, vence em 45 dias",
    "grave": false
   },
   {
    "nome": "Buffer (publica no TikTok e no Instagram)",
    "ok": false,
-   "detalhe": "não deu pra conferir: Buffer HTTP 429 Too many requests from this client. Please try again later. You can raise your Buffer API limit: https:/",
-   "grave": false
-  },
-  {
-   "nome": "Autorização do TikTok (Lendas do Brasil)",
-   "ok": true,
-   "detalhe": "conta ligada, chega como rascunho",
-   "grave": false
-  },
-  {
-   "nome": "Autorização do TikTok (Grana com Nico)",
-   "ok": true,
-   "detalhe": "conta ligada, chega como rascunho",
+   "detalhe": "não deu pra conferir: Buffer HTTP 429 (libera em 20165 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co",
    "grave": false
   },
   {
@@ -53,7 +45,7 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "6 agendado(s)",
+   "detalhe": "5 agendado(s)",
    "grave": false
   },
   {
@@ -101,7 +93,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 2 h",
+   "detalhe": "atualizado há 3 h",
    "grave": false
   }
  ]
