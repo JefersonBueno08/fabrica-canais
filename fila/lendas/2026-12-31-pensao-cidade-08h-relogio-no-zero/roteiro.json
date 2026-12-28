@@ -4,11 +4,7 @@
  "avulso": true,
  "instagram": true,
  "gancho": "na_minha_cidade",
- "formatos": [
-  "9x16",
-  "16x9"
- ],
- "titulo": "Nessa cidade, o relógio conta quanto falta pro dia mais FELIZ. O meu parou no zero",
+ "titulo": "O meu relógio parou no ZERO. Tenho 9 anos",
  "inspirado": "CQEoj1WEmiA",
  "capa": {
   "texto": "ZERO|NÃO ENTRA",
@@ -20,7 +16,7 @@
   }
  },
  "textos": {
-  "shorts_titulo": "O relógio conta quanto falta pro dia mais FELIZ da vida. O meu parou no zero 😢",
+  "shorts_titulo": "O meu relógio parou no ZERO, e eu tenho 9 anos 😢",
   "youtube_titulo": "Ela perdeu a festa pra ficar comigo. Aí o relógio dela zerou",
   "descricao": "Quem tem o relógio no zero não entra na festa do dia 31. A mãe da Lia podia entrar. Ela sentou no meio-fio.\nQual dia você está esperando? Conta aqui!\n#nessacidade #historia #animacao #anonovo #mae",
   "tags": [
@@ -35,62 +31,89 @@
  },
  "cenas": [
   {
-   "fala": "Nessa cidade, o relógio conta quanto falta pro dia mais feliz da sua vida. O meu parou no zero.",
+   "fala": "O meu relógio parou no zero.",
    "quem": "lia",
    "fundo": "vila",
    "destaque": [
     "zero"
    ],
+   "close": {
+    "svg": "<path d=\"M-600 -95L-250 -78H260Q330 -78 330 0T260 86H-250L-600 108Z\" fill=\"#7b4a2e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-600 -130L-330 -112L-318 128L-600 150Z\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-95\" y=\"-108\" width=\"190\" height=\"216\" rx=\"16\" fill=\"#4b2f66\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"54\" fill=\"#ff8fb1\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-155\" y=\"-90\" width=\"310\" height=\"180\" rx=\"30\" fill=\"#1a1230\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#fff\"></text><rect x=\"188\" y=\"-28\" width=\"26\" height=\"56\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"36.827999999999996\" font-size=\"102.3\" text-anchor=\"middle\" fill=\"#8dffb0\">1 DIA</text>",
+      "ate": "parou"
+     },
+     {
+      "svg": "<text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#ff6b5e\">ZERO</text>",
+      "quando": "parou",
+      "faz": "carimba"
+     }
+    ],
+    "tam": 2.3
+   },
+   "tranco": {
+    "quando": "parou"
+   },
+   "som": {
+    "tipo": "toc",
+    "quando": "parou"
+   }
+  },
+  {
+   "fala": "Nessa cidade, ele conta quanto falta pro dia mais feliz da sua vida.",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "feliz"
+   ],
    "personagens": [
     {
-     "quem": "lia",
-     "pose": "triste",
+     "quem": "bia",
+     "pose": "feliz",
      "lugar": [
-      330,
-      0.55
+      250,
+      0.5
      ]
-    }
-   ],
-   "objetos": [
+    },
     {
-     "tipo": "desenho",
-     "svg": "<path d=\"M-70 -230H70V-120H-70ZM-70 120H70V230H-70Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"50\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-155\" y=\"-88\" width=\"310\" height=\"176\" rx=\"26\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"30\" font-size=\"100\" text-anchor=\"middle\" fill=\"#8dffb0\" font-weight=\"900\">ZERO</text>",
+     "quem": "freguesa",
+     "pose": "comemora",
      "lugar": [
-      770,
-      1.15,
-      330
+      545,
+      0.56
+     ]
+    },
+    {
+     "quem": "menino",
+     "pose": "comemora",
+     "lugar": [
+      840,
+      0.52
      ]
     }
    ],
-   "camera": {
-    "de": [
-     540,
-     960,
-     1.2
-    ],
-    "para": [
-     580,
-     960,
-     0.95
-    ]
-   },
    "cortes": [
     {
-     "quando": "parou",
-     "personagens": [
-      {
-       "quem": "lia",
-       "pose": "triste",
-       "lugar": "esquerda"
-      }
-     ],
-     "objetos": [
-      {
-       "tipo": "desenho",
-       "svg": "<path d=\"M-70 -230H70V-120H-70ZM-70 120H70V230H-70Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"50\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-155\" y=\"-88\" width=\"310\" height=\"176\" rx=\"26\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"30\" font-size=\"100\" text-anchor=\"middle\" fill=\"#8dffb0\" font-weight=\"900\">ZERO</text>",
-       "lugar": "alto_direita"
-      }
-     ]
+     "quando": "falta",
+     "close": {
+      "partes": [
+       {
+        "svg": "<g transform=\"translate(-105 -190) rotate(0) scale(0.52)\"><rect x=\"-95\" y=\"-200\" width=\"190\" height=\"400\" rx=\"16\" fill=\"#4b2f66\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"54\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-155\" y=\"-90\" width=\"310\" height=\"180\" rx=\"30\" fill=\"#1a1230\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"26\" font-size=\"73.07142857142858\" text-anchor=\"middle\" fill=\"#8dffb0\">12 ANOS</text></g>",
+        "faz": "brota"
+       },
+       {
+        "svg": "<g transform=\"translate(115 -10) rotate(0) scale(0.52)\"><rect x=\"-95\" y=\"-200\" width=\"190\" height=\"400\" rx=\"16\" fill=\"#4b2f66\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"54\" fill=\"#5fb0e6\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-155\" y=\"-90\" width=\"310\" height=\"180\" rx=\"30\" fill=\"#1a1230\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"26\" font-size=\"73.07142857142858\" text-anchor=\"middle\" fill=\"#8dffb0\">2 HORAS</text></g>",
+        "atraso": 0.4,
+        "faz": "brota"
+       },
+       {
+        "svg": "<g transform=\"translate(-90 185) rotate(0) scale(0.52)\"><rect x=\"-95\" y=\"-200\" width=\"190\" height=\"400\" rx=\"16\" fill=\"#4b2f66\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"54\" fill=\"#ff8fb1\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-155\" y=\"-90\" width=\"310\" height=\"180\" rx=\"30\" fill=\"#1a1230\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"26\" font-size=\"102.3\" text-anchor=\"middle\" fill=\"#8dffb0\">1 MÊS</text></g>",
+        "atraso": 0.8,
+        "faz": "brota"
+       }
+      ]
+     }
     }
    ]
   },
@@ -108,63 +131,52 @@
      "pose": "triste"
     }
    ],
-   "camera": "rosto"
-  },
-  {
-   "fala": "O da Bia marca doze anos. Ela já escolheu o vestido.",
-   "quem": "lia",
-   "fundo": "vila",
-   "destaque": [
-    "vestido"
-   ],
-   "personagens": [
+   "camera": "rosto",
+   "cortes": [
     {
-     "quem": "bia",
-     "pose": "comemora",
-     "lugar": [
-      330,
-      0.46
-     ]
-    }
-   ],
-   "objetos": [
-    {
-     "tipo": "desenho",
-     "svg": "<path d=\"M-70 -230H70V-120H-70ZM-70 120H70V230H-70Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"50\" fill=\"#ff8ac0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-155\" y=\"-88\" width=\"310\" height=\"176\" rx=\"26\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"30\" font-size=\"62\" text-anchor=\"middle\" fill=\"#8dffb0\" font-weight=\"900\">12 ANOS</text>",
-     "lugar": [
-      760,
-      0.85,
-      600
-     ]
+     "quando": "eu",
+     "close": {
+      "svg": "<rect x=\"-190\" y=\"20\" width=\"380\" height=\"170\" rx=\"18\" fill=\"#ffb0c4\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-172 44q21 40 43 0t43 0t43 0t43 0t43 0t43 0t43 0t43 0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"10\" font-size=\"300\" text-anchor=\"middle\" fill=\"#3d7bff\">9</text>",
+      "partes": [
+       {
+        "svg": "<path d=\"M0 -70Q46 -10 0 26Q-46 -10 0 -70Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -30Q18 0 0 16Q-18 0 0 -30Z\" fill=\"#fff3c4\" stroke=\"#22141f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "x": 0,
+        "y": -232,
+        "vel": 11,
+        "para": 9,
+        "faz": "balanca"
+       }
+      ]
+     }
     }
    ]
   },
   {
-   "fala": "O do Caio marca duas horas. Ele não sai do portão.",
+   "fala": "O do Caio marcava duas horas. Ele não saiu do portão.",
    "quem": "lia",
    "fundo": "porta",
    "destaque": [
-    "portão"
+    "duas"
    ],
-   "personagens": [
+   "close": {
+    "svg": "<path d=\"M-600 -95L-250 -78H260Q330 -78 330 0T260 86H-250L-600 108Z\" fill=\"#e0a070\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-600 -130L-330 -112L-318 128L-600 150Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-95\" y=\"-108\" width=\"190\" height=\"216\" rx=\"16\" fill=\"#4b2f66\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"54\" fill=\"#5fb0e6\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-155\" y=\"-90\" width=\"310\" height=\"180\" rx=\"30\" fill=\"#1a1230\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#fff\"></text><rect x=\"188\" y=\"-28\" width=\"26\" height=\"56\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"26.305714285714288\" font-size=\"73.07142857142858\" text-anchor=\"middle\" fill=\"#8dffb0\">2 HORAS</text>",
+      "faz": "brota"
+     }
+    ]
+   },
+   "cortes": [
     {
-     "quem": "menino",
-     "pose": "nervoso",
-     "lugar": [
-      260,
-      0.54
-     ]
-    }
-   ],
-   "objetos": [
-    {
-     "tipo": "desenho",
-     "svg": "<path d=\"M-70 -230H70V-120H-70ZM-70 120H70V230H-70Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"50\" fill=\"#6fd0ff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-155\" y=\"-88\" width=\"310\" height=\"176\" rx=\"26\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"30\" font-size=\"62\" text-anchor=\"middle\" fill=\"#8dffb0\" font-weight=\"900\">2 HORAS</text>",
-     "lugar": [
-      740,
-      0.8,
-      480
-     ]
+     "quando": "Ele",
+     "personagens": [
+      {
+       "quem": "menino",
+       "pose": "nervoso"
+      }
+     ],
+     "camera": "rosto"
     }
    ]
   },
@@ -175,73 +187,59 @@
    "destaque": [
     "pizza"
    ],
-   "personagens": [
-    {
-     "quem": "menino",
-     "pose": "comemora",
-     "lugar": "esquerda"
-    }
-   ],
-   "objetos": [
-    {
-     "tipo": "pizza",
-     "lugar": "alto_direita"
-    }
-   ]
+   "close": {
+    "tipo": "pizza",
+    "tam": 2.1,
+    "partes": [
+     {
+      "svg": "<path d=\"M0 0q-26 -34 0 -66t0 -60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "x": -80,
+      "y": -170,
+      "atraso": 0.0,
+      "para": 110,
+      "faz": "sobe"
+     },
+     {
+      "svg": "<path d=\"M0 0q-26 -34 0 -66t0 -60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "x": 0,
+      "y": -170,
+      "atraso": -0.55,
+      "para": 110,
+      "faz": "sobe"
+     },
+     {
+      "svg": "<path d=\"M0 0q-26 -34 0 -66t0 -60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "x": 80,
+      "y": -170,
+      "atraso": -1.1,
+      "para": 110,
+      "faz": "sobe"
+     }
+    ]
+   }
   },
   {
-   "fala": "Já quem é zero, ninguém convida pra nada.",
+   "fala": "Mas quem é zero, ninguém convida pra nada.",
    "quem": "lia",
    "fundo": "vila",
    "destaque": [
     "ninguém"
    ],
-   "personagens": [
-    {
-     "quem": "lia",
-     "pose": "triste",
-     "lugar": [
-      540,
-      0.55
-     ]
-    },
-    {
-     "quem": "freguesa",
-     "pose": "pensa",
-     "lugar": [
-      200,
-      0.55
-     ],
-     "olha": "direita"
-    },
-    {
-     "quem": "velha",
-     "pose": "pensa",
-     "lugar": [
-      880,
-      0.55
-     ],
-     "olha": "esquerda"
-    }
-   ]
+   "close": {
+    "svg": "<rect x=\"-200\" y=\"-150\" width=\"400\" height=\"290\" rx=\"10\" fill=\"#fff6dc\" stroke=\"#22141f\" stroke-width=\"10\"/><path d=\"M-196 -144L0 20L196 -144\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "partes": [
+     {
+      "svg": "<rect x=\"-165\" y=\"-55\" width=\"330\" height=\"110\" rx=\"12\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"24\" font-size=\"68\" text-anchor=\"middle\" fill=\"#fff\">MENOS LIA</text>",
+      "quando": "ninguém",
+      "y": 40,
+      "gira": -8,
+      "faz": "carimba"
+     }
+    ]
+   }
   },
   {
-   "fala": "Convidar zero pra quê? O melhor dela já foi.",
-   "quem": "gerente",
-   "fundo": "predio:CLUBE",
-   "destaque": [
-    "foi"
-   ],
-   "personagens": [
-    {
-     "quem": "gerente",
-     "pose": "confiante"
-    }
-   ],
-   "camera": "rosto"
-  },
-  {
-   "fala": "E o meu ainda veio com defeito. Todo dia, às sete, ele faz um clique.",
+   "fala": "E o meu tinha um defeito. Toda manhã, às sete, fazia um clique.",
    "quem": "lia",
    "fundo": "sala",
    "destaque": [
@@ -250,35 +248,82 @@
    "personagens": [
     {
      "quem": "lia",
-     "pose": "pensa",
-     "lugar": "esquerda"
+     "pose": "pensa"
     }
    ],
-   "objetos": [
+   "camera": "rosto",
+   "cortes": [
     {
-     "tipo": "desenho",
-     "svg": "<path d=\"M-70 -230H70V-120H-70ZM-70 120H70V230H-70Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"50\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-155\" y=\"-88\" width=\"310\" height=\"176\" rx=\"26\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"30\" font-size=\"100\" text-anchor=\"middle\" fill=\"#8dffb0\" font-weight=\"900\">ZERO</text>",
-     "lugar": "alto_direita"
+     "quando": "Toda",
+     "close": {
+      "svg": "<path d=\"M-600 -95L-250 -78H260Q330 -78 330 0T260 86H-250L-600 108Z\" fill=\"#7b4a2e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-600 -130L-330 -112L-318 128L-600 150Z\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-95\" y=\"-108\" width=\"190\" height=\"216\" rx=\"16\" fill=\"#4b2f66\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"54\" fill=\"#ff8fb1\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-155\" y=\"-90\" width=\"310\" height=\"180\" rx=\"30\" fill=\"#1a1230\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#fff\"></text><rect x=\"188\" y=\"-28\" width=\"26\" height=\"56\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+      "partes": [
+       {
+        "svg": "<text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#ff6b5e\">ZERO</text>",
+        "ate": "clique"
+       },
+       {
+        "svg": "<text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#ffd02e\">ZERO</text>",
+        "quando": "clique",
+        "faz": "carimba"
+       },
+       {
+        "svg": "<path d=\"M-210 -160l-50 -46\" fill=\"none\" stroke=\"#ffc21a\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 -190l0 -66\" fill=\"none\" stroke=\"#ffc21a\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M210 -160l50 -46\" fill=\"none\" stroke=\"#ffc21a\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-210 165l-50 46\" fill=\"none\" stroke=\"#ffc21a\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 190l0 60\" fill=\"none\" stroke=\"#ffc21a\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M210 165l50 46\" fill=\"none\" stroke=\"#ffc21a\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "quando": "clique",
+        "faz": "carimba"
+       }
+      ]
+     },
+     "som": {
+      "tipo": "toc",
+      "quando": "clique"
+     }
     }
    ]
   },
   {
-   "fala": "O relojoeiro abriu, olhou, e fechou rapidinho.",
+   "fala": "A relojoeira abriu, olhou, e fechou rapidinho.",
    "quem": "lia",
    "fundo": "predio:RELOJOARIA",
    "destaque": [
     "fechou"
    ],
-   "personagens": [
+   "close": {
+    "svg": "<rect x=\"-95\" y=\"-215\" width=\"190\" height=\"430\" rx=\"16\" fill=\"#4b2f66\" stroke=\"#22141f\" stroke-width=\"10\"/><circle cx=\"0\" cy=\"0\" r=\"175\" fill=\"#d9b25a\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"0\" cy=\"0\" r=\"148\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<circle cx=\"0\" cy=\"0\" r=\"56\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-9\" y=\"-72\" width=\"18\" height=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(0.0)\"/><rect x=\"-9\" y=\"-72\" width=\"18\" height=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(45.0)\"/><rect x=\"-9\" y=\"-72\" width=\"18\" height=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(90.0)\"/><rect x=\"-9\" y=\"-72\" width=\"18\" height=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(135.0)\"/><rect x=\"-9\" y=\"-72\" width=\"18\" height=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(180.0)\"/><rect x=\"-9\" y=\"-72\" width=\"18\" height=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(225.0)\"/><rect x=\"-9\" y=\"-72\" width=\"18\" height=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(270.0)\"/><rect x=\"-9\" y=\"-72\" width=\"18\" height=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(315.0)\"/><circle cx=\"0\" cy=\"0\" r=\"17.92\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"6\"/>",
+      "x": -50,
+      "y": -34,
+      "vel": 95,
+      "faz": "gira"
+     },
+     {
+      "svg": "<circle cx=\"0\" cy=\"0\" r=\"46\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-9\" y=\"-62\" width=\"18\" height=\"24\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(0.0)\"/><rect x=\"-9\" y=\"-62\" width=\"18\" height=\"24\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(51.42857142857143)\"/><rect x=\"-9\" y=\"-62\" width=\"18\" height=\"24\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(102.85714285714286)\"/><rect x=\"-9\" y=\"-62\" width=\"18\" height=\"24\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(154.28571428571428)\"/><rect x=\"-9\" y=\"-62\" width=\"18\" height=\"24\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(205.71428571428572)\"/><rect x=\"-9\" y=\"-62\" width=\"18\" height=\"24\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(257.14285714285717)\"/><rect x=\"-9\" y=\"-62\" width=\"18\" height=\"24\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(308.57142857142856)\"/><circle cx=\"0\" cy=\"0\" r=\"14.72\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"6\"/>",
+      "x": 56,
+      "y": 30,
+      "vel": -120,
+      "faz": "gira"
+     },
+     {
+      "svg": "<circle cx=\"0\" cy=\"0\" r=\"28\" fill=\"#ff8a2b\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-9\" y=\"-44\" width=\"18\" height=\"24\" fill=\"#ff8a2b\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(0.0)\"/><rect x=\"-9\" y=\"-44\" width=\"18\" height=\"24\" fill=\"#ff8a2b\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(60.0)\"/><rect x=\"-9\" y=\"-44\" width=\"18\" height=\"24\" fill=\"#ff8a2b\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(120.0)\"/><rect x=\"-9\" y=\"-44\" width=\"18\" height=\"24\" fill=\"#ff8a2b\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(180.0)\"/><rect x=\"-9\" y=\"-44\" width=\"18\" height=\"24\" fill=\"#ff8a2b\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(240.0)\"/><rect x=\"-9\" y=\"-44\" width=\"18\" height=\"24\" fill=\"#ff8a2b\" stroke=\"#22141f\" stroke-width=\"6\" transform=\"rotate(300.0)\"/><circle cx=\"0\" cy=\"0\" r=\"8.96\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"6\"/>",
+      "x": 36,
+      "y": -72,
+      "vel": 170,
+      "faz": "gira"
+     }
+    ]
+   },
+   "cortes": [
     {
-     "quem": "velha",
-     "pose": "susto",
-     "lugar": "esquerda"
-    },
-    {
-     "quem": "lia",
-     "pose": "pensa",
-     "lugar": "direita"
+     "quando": "fechou",
+     "personagens": [
+      {
+       "quem": "velha",
+       "pose": "susto"
+      }
+     ],
+     "camera": "rosto"
     }
    ]
   },
@@ -295,8 +340,7 @@
      "pose": "feliz"
     }
    ],
-   "camera": "rosto",
-   "pausa": 0.3
+   "camera": "rosto"
   },
   {
    "fala": "Achei que era pena de mim.",
@@ -310,105 +354,113 @@
      "quem": "lia",
      "pose": "triste",
      "lugar": [
-      340,
-      0.55
-     ],
-     "anda": 70
-    }
-   ]
-  },
-  {
-   "fala": "Aí chegou o dia trinta e um. A maior festa do ano.",
-   "quem": "lia",
-   "fundo": "cidade_noite",
-   "destaque": [
-    "festa"
-   ],
-   "personagens": [
-    {
-     "quem": "lia",
-     "pose": "feliz",
-     "lugar": [
-      330,
-      0.55
+      540,
+      0.62
      ]
     }
    ],
-   "objetos": [
-    {
-     "tipo": "cartaz",
-     "titulo": "31 DE DEZEMBRO",
-     "texto": "A FESTA",
-     "lugar": [
-      770,
-      0.85,
-      480
-     ],
-     "quando": "festa"
-    }
-   ]
+   "camera": "aproxima"
   },
   {
-   "fala": "E o relógio da minha mãe estava em um dia. Um!",
+   "fala": "Aí veio a maior festa do ano. E o da minha mãe marcava uma hora.",
    "quem": "lia",
-   "fundo": "sala",
+   "fundo": "cidade_noite",
    "destaque": [
-    "Um"
-   ],
-   "personagens": [
-    {
-     "quem": "freguesa",
-     "pose": "susto",
-     "lugar": "esquerda"
-    }
-   ],
-   "objetos": [
-    {
-     "tipo": "desenho",
-     "svg": "<path d=\"M-70 -230H70V-120H-70ZM-70 120H70V230H-70Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"50\" fill=\"#8a5cf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-155\" y=\"-88\" width=\"310\" height=\"176\" rx=\"26\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"30\" font-size=\"62\" text-anchor=\"middle\" fill=\"#8dffb0\" font-weight=\"900\">1 DIA</text>",
-     "lugar": "alto_direita"
-    }
-   ],
-   "tranco": {
-    "quando": "Um"
-   }
-  },
-  {
-   "fala": "O dia mais feliz da vida dela ia ser naquela festa.",
-   "quem": "lia",
-   "fundo": "sala",
-   "destaque": [
-    "festa"
+    "uma",
+    "hora"
    ],
    "personagens": [
     {
      "quem": "lia",
      "pose": "comemora",
-     "lugar": "esquerda"
+     "lugar": [
+      340,
+      0.5
+     ]
     },
     {
      "quem": "freguesa",
      "pose": "comemora",
-     "lugar": "direita"
+     "lugar": [
+      740,
+      0.58
+     ]
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "marcava",
+     "close": {
+      "svg": "<path d=\"M-600 -95L-250 -78H260Q330 -78 330 0T260 86H-250L-600 108Z\" fill=\"#c98a5c\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-600 -130L-330 -112L-318 128L-600 150Z\" fill=\"#b0568a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-95\" y=\"-108\" width=\"190\" height=\"216\" rx=\"16\" fill=\"#4b2f66\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"54\" fill=\"#a98bea\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-155\" y=\"-90\" width=\"310\" height=\"180\" rx=\"30\" fill=\"#1a1230\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#fff\"></text><rect x=\"188\" y=\"-28\" width=\"26\" height=\"56\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+      "partes": [
+       {
+        "svg": "<text x=\"0\" y=\"30.689999999999998\" font-size=\"85.25\" text-anchor=\"middle\" fill=\"#8dffb0\">1 HORA</text>",
+        "faz": "brota"
+       }
+      ]
+     }
     }
    ]
   },
   {
-   "fala": "Ela costurou o vestido por seis meses. Azul.",
+   "fala": "Seis meses costurando o vestido. Azul.",
    "quem": "lia",
    "fundo": "sala_noite",
    "destaque": [
     "Azul"
    ],
-   "personagens": [
-    {
-     "quem": "freguesa",
-     "pose": "feliz"
-    }
-   ],
-   "grande": {
-    "texto": "6 MESES",
-    "quando": "seis"
+   "close": {
+    "svg": "<path d=\"M-70 -210L-40 -170Q0 -140 40 -170L70 -210L96 -196L72 -60L190 200Q0 250 -190 200L-72 -60L-96 -196Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-74 -66H74L80 -30H-80Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 20L-110 190M0 20V212M60 20L110 190\" fill=\"none\" stroke=\"#2c5cc4\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "partes": [
+     {
+      "svg": "<circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"5\"/>",
+      "x": -70,
+      "y": 120,
+      "atraso": 0.25,
+      "faz": "carimba"
+     },
+     {
+      "svg": "<circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"5\"/>",
+      "x": 40,
+      "y": 90,
+      "atraso": 0.53,
+      "faz": "carimba"
+     },
+     {
+      "svg": "<circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"5\"/>",
+      "x": 90,
+      "y": 170,
+      "atraso": 0.81,
+      "faz": "carimba"
+     },
+     {
+      "svg": "<circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"5\"/>",
+      "x": -20,
+      "y": 170,
+      "atraso": 1.09,
+      "faz": "carimba"
+     },
+     {
+      "svg": "<circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"5\"/>",
+      "x": -120,
+      "y": 180,
+      "atraso": 1.37,
+      "faz": "carimba"
+     },
+     {
+      "svg": "<circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"5\"/>",
+      "x": 20,
+      "y": 30,
+      "atraso": 1.6500000000000001,
+      "faz": "carimba"
+     },
+     {
+      "svg": "<path d=\"M0 0L-90 90\" fill=\"none\" stroke=\"#dfe6f2\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 0Q90 40 40 160\" fill=\"none\" stroke=\"#ff5f9a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"6\" cy=\"-6\" r=\"9\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"5\"/>",
+      "x": 130,
+      "y": 30,
+      "faz": "pula"
+     }
+    ]
    }
   },
   {
@@ -421,21 +473,27 @@
    "personagens": [
     {
      "quem": "lia",
-     "pose": "susto",
-     "lugar": "esquerda"
+     "pose": "feliz"
     }
    ],
-   "objetos": [
+   "camera": "rosto",
+   "cortes": [
     {
-     "tipo": "cartaz",
-     "texto": "ZERO NÃO ENTRA",
-     "lugar": "alto_direita",
-     "quando": "placa"
+     "quando": "placa",
+     "close": {
+      "faz": "cai",
+      "partes": [
+       {
+        "svg": "<path d=\"M-120 -210L0 -290L120 -210\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-215\" y=\"-210\" width=\"430\" height=\"330\" rx=\"18\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><text x=\"0\" y=\"-70\" font-size=\"120\" text-anchor=\"middle\" fill=\"#d3261d\">ZERO</text><text x=\"0\" y=\"60\" font-size=\"71.11111111111111\" text-anchor=\"middle\" fill=\"#22141f\">NÃO ENTRA</text>",
+        "vel": 3,
+        "para": 4,
+        "faz": "balanca"
+       }
+      ]
+     },
+     "tranco": true
     }
-   ],
-   "tranco": {
-    "quando": "placa"
-   }
+   ]
   },
   {
    "fala": "A senhora entra. A menina fica.",
@@ -454,7 +512,7 @@
    "pausa": 0.3
   },
   {
-   "fala": "Mãe, vai. É o seu dia.",
+   "fala": "Vai, mãe. É o seu dia.",
    "quem": "lia",
    "fundo": "predio_noite:CLUBE",
    "destaque": [
@@ -485,30 +543,43 @@
    "pausa": 0.4
   },
   {
-   "fala": "Ela olhou pra porta. Olhou pro relógio.",
+   "fala": "Ela olhou pra porta. Olhou pro relógio. Nove minutos.",
    "quem": "lia",
    "fundo": "predio_noite:CLUBE",
    "destaque": [
-    "relógio"
+    "Nove",
+    "minutos"
    ],
    "personagens": [
     {
      "quem": "freguesa",
-     "pose": "pensa",
-     "lugar": "esquerda"
+     "pose": "pensa"
     }
    ],
-   "objetos": [
+   "camera": "rosto",
+   "cortes": [
     {
-     "tipo": "desenho",
-     "svg": "<path d=\"M-70 -230H70V-120H-70ZM-70 120H70V230H-70Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"50\" fill=\"#8a5cf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-155\" y=\"-88\" width=\"310\" height=\"176\" rx=\"26\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"30\" font-size=\"62\" text-anchor=\"middle\" fill=\"#8dffb0\" font-weight=\"900\">2 HORAS</text>",
-     "lugar": "alto_direita",
-     "quando": "relógio"
+     "quando": "relógio",
+     "som": "relogio",
+     "close": {
+      "svg": "<path d=\"M-600 -95L-250 -78H260Q330 -78 330 0T260 86H-250L-600 108Z\" fill=\"#c98a5c\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-600 -130L-330 -112L-318 128L-600 150Z\" fill=\"#b0568a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-95\" y=\"-108\" width=\"190\" height=\"216\" rx=\"16\" fill=\"#4b2f66\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"54\" fill=\"#a98bea\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-155\" y=\"-90\" width=\"310\" height=\"180\" rx=\"30\" fill=\"#1a1230\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#fff\"></text><rect x=\"188\" y=\"-28\" width=\"26\" height=\"56\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+      "partes": [
+       {
+        "svg": "<text x=\"0\" y=\"30.689999999999998\" font-size=\"85.25\" text-anchor=\"middle\" fill=\"#8dffb0\">10 MIN</text>",
+        "ate": "Nove"
+       },
+       {
+        "svg": "<text x=\"0\" y=\"36.827999999999996\" font-size=\"102.3\" text-anchor=\"middle\" fill=\"#ffd02e\">9 MIN</text>",
+        "quando": "Nove",
+        "faz": "carimba"
+       }
+      ]
+     }
     }
    ]
   },
   {
-   "fala": "E sentou no meio-fio, do meu lado.",
+   "fala": "E sentou na calçada, do meu lado.",
    "quem": "lia",
    "fundo": "cidade_noite",
    "destaque": [
@@ -517,25 +588,25 @@
    "personagens": [
     {
      "quem": "freguesa",
-     "pose": "normal",
+     "pose": "feliz",
      "lugar": [
       400,
-      0.5
+      0.58
      ]
     },
     {
      "quem": "lia",
      "pose": "triste",
      "lugar": [
-      680,
-      0.47
+      690,
+      0.5
      ]
     }
    ],
    "pausa": 0.3
   },
   {
-   "fala": "Mãe, você vai perder o dia mais feliz da sua vida!",
+   "fala": "Mãe! Você vai perder o dia mais feliz da sua vida!",
    "quem": "lia",
    "fundo": "cidade_noite",
    "destaque": [
@@ -544,13 +615,13 @@
    "personagens": [
     {
      "quem": "lia",
-     "pose": "bravo"
+     "pose": "susto"
     }
    ],
    "camera": "rosto"
   },
   {
-   "fala": "Faltam duas horas ainda. Chega pra lá.",
+   "fala": "Chega pra lá, menina.",
    "quem": "freguesa",
    "fundo": "cidade_noite",
    "destaque": [
@@ -565,33 +636,7 @@
    "camera": "rosto"
   },
   {
-   "fala": "Lá dentro, música, luz, camarão. Aqui fora, um gato.",
-   "quem": "lia",
-   "fundo": "cidade_noite",
-   "destaque": [
-    "gato"
-   ],
-   "personagens": [
-    {
-     "quem": "lia",
-     "pose": "triste",
-     "lugar": [
-      400,
-      0.5
-     ]
-    },
-    {
-     "quem": "freguesa",
-     "pose": "normal",
-     "lugar": [
-      700,
-      0.52
-     ]
-    }
-   ]
-  },
-  {
-   "fala": "Aí a porta abriu. Colocaram mais um pra fora.",
+   "fala": "Aí a porta abriu. Botaram mais uma pra fora.",
    "quem": "lia",
    "fundo": "predio_noite:CLUBE",
    "destaque": [
@@ -600,138 +645,130 @@
    "personagens": [
     {
      "quem": "lurdes",
-     "pose": "bravo",
-     "lugar": "esquerda"
-    }
-   ]
-  },
-  {
-   "fala": "Zero também. Desde sessenta e dois!",
-   "quem": "lurdes",
-   "fundo": "cidade_noite",
-   "destaque": [
-    "Zero"
-   ],
-   "personagens": [
-    {
-     "quem": "lurdes",
-     "pose": "confiante"
+     "pose": "bravo"
     }
    ],
    "camera": "rosto"
+  },
+  {
+   "fala": "Zero também! Desde sessenta e dois!",
+   "quem": "lurdes",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "sessenta"
+   ],
+   "close": {
+    "svg": "<path d=\"M-600 -95L-250 -78H260Q330 -78 330 0T260 86H-250L-600 108Z\" fill=\"#9a5a34\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-600 -130L-330 -112L-318 128L-600 150Z\" fill=\"#17a398\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-95\" y=\"-108\" width=\"190\" height=\"216\" rx=\"16\" fill=\"#4b2f66\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"54\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-155\" y=\"-90\" width=\"310\" height=\"180\" rx=\"30\" fill=\"#1a1230\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#fff\"></text><rect x=\"188\" y=\"-28\" width=\"26\" height=\"56\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#ff6b5e\">ZERO</text>",
+      "faz": "carimba"
+     }
+    ]
+   }
   },
   {
    "fala": "E mais um. E mais um. A calçada encheu de zero.",
    "quem": "lia",
    "fundo": "cidade_noite",
    "destaque": [
-    "calçada"
+    "encheu"
    ],
    "personagens": [
     {
      "quem": "lurdes",
-     "pose": "normal",
+     "pose": "comemora",
      "lugar": [
-      160,
-      0.5
+      190,
+      0.52
      ]
     },
     {
      "quem": "velha",
-     "pose": "normal",
+     "pose": "feliz",
      "lugar": [
-      410,
-      0.5
+      430,
+      0.52
      ]
     },
     {
      "quem": "lia",
      "pose": "susto",
      "lugar": [
-      660,
-      0.48
+      655,
+      0.46
      ]
     },
     {
      "quem": "clara",
-     "pose": "triste",
+     "pose": "feliz",
      "lugar": [
-      900,
-      0.5
+      890,
+      0.53
      ]
     }
-   ],
-   "camera": {
-    "de": [
-     540,
-     1000,
-     1.4
-    ],
-    "para": [
-     540,
-     1000,
-     0.9
-    ]
-   }
+   ]
   },
   {
-   "fala": "A Dona Lurdes trouxe uma panela. Alguém trouxe uma mesa.",
+   "fala": "Alguém trouxe uma panela. Alguém trouxe uma mesa.",
    "quem": "lia",
    "fundo": "cidade_noite",
    "destaque": [
     "panela"
    ],
-   "personagens": [
+   "close": {
+    "svg": "<path d=\"M-180 -40H180V70Q180 150 90 150H-90Q-180 150 -180 70Z\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-215 10H-190M190 10H215\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+    "atras": [
+     {
+      "svg": "<path d=\"M0 0q-26 -34 0 -66t0 -60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "x": -90,
+      "y": -110,
+      "atraso": 0.0,
+      "para": 110,
+      "faz": "sobe"
+     },
+     {
+      "svg": "<path d=\"M0 0q-26 -34 0 -66t0 -60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "x": 0,
+      "y": -110,
+      "atraso": -0.55,
+      "para": 110,
+      "faz": "sobe"
+     },
+     {
+      "svg": "<path d=\"M0 0q-26 -34 0 -66t0 -60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "x": 90,
+      "y": -110,
+      "atraso": -1.1,
+      "para": 110,
+      "faz": "sobe"
+     }
+    ],
+    "partes": [
+     {
+      "svg": "<rect x=\"-205\" y=\"-38\" width=\"410\" height=\"44\" rx=\"18\" fill=\"#8593b3\" stroke=\"#22141f\" stroke-width=\"10\"/><circle cx=\"0\" cy=\"-58\" r=\"22\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"9\"/>",
+      "y": -40,
+      "faz": "treme"
+     }
+    ]
+   },
+   "cortes": [
     {
-     "quem": "lurdes",
-     "pose": "comemora",
-     "lugar": "esquerda"
-    }
-   ],
-   "objetos": [
-    {
-     "tipo": "desenho",
-     "svg": "<path d=\"M-170 -60H170V60Q170 130 90 130H-90Q-170 130 -170 60Z\" fill=\"#aeb6c9\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-200 -60H200M-170 -10H-220M170 -10H220\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-70 -100q-20 -40 0 -80M0 -100q-20 -40 0 -80M70 -100q-20 -40 0 -80\" fill=\"none\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\"/>",
-     "lugar": "alto_direita",
-     "quando": "panela"
-    }
-   ]
-  },
-  {
-   "fala": "Eu notei uma coisa. Ninguém ali olhava pro pulso.",
-   "quem": "lia",
-   "fundo": "cidade_noite",
-   "destaque": [
-    "pulso"
-   ],
-   "personagens": [
-    {
-     "quem": "lia",
-     "pose": "pensa"
-    }
-   ],
-   "camera": "rosto",
-   "pausa": 0.3
-  },
-  {
-   "fala": "Lá dentro, só olhavam pra isso.",
-   "quem": "lia",
-   "fundo": "predio_noite:CLUBE",
-   "destaque": [
-    "isso"
-   ],
-   "personagens": [
-    {
-     "quem": "gerente",
-     "pose": "nervoso",
-     "lugar": "esquerda"
-    }
-   ],
-   "objetos": [
-    {
-     "tipo": "desenho",
-     "svg": "<path d=\"M-70 -230H70V-120H-70ZM-70 120H70V230H-70Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"50\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-155\" y=\"-88\" width=\"310\" height=\"176\" rx=\"26\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"30\" font-size=\"62\" text-anchor=\"middle\" fill=\"#8dffb0\" font-weight=\"900\">9 MIN</text>",
-     "lugar": "alto_direita"
+     "quando": "mesa.",
+     "close": {
+      "partes": [
+       {
+        "svg": "<path d=\"M-230 -40H230V10H-230Z\" fill=\"#e6bd80\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-190 16V210M190 16V210\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"34\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-190 16V210M190 16V210\" fill=\"none\" stroke=\"#d6a968\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "de": 900,
+        "faz": "desliza"
+       },
+       {
+        "svg": "<circle cx=\"-90\" cy=\"-62\" r=\"28\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"8\"/><circle cx=\"90\" cy=\"-62\" r=\"28\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+        "atraso": 0.5,
+        "faz": "entra"
+       }
+      ]
+     }
     }
    ]
   },
@@ -745,18 +782,13 @@
    "personagens": [
     {
      "quem": "lia",
-     "pose": "pensa",
-     "lugar": "esquerda"
-    },
-    {
-     "quem": "lurdes",
-     "pose": "feliz",
-     "lugar": "direita"
+     "pose": "pensa"
     }
-   ]
+   ],
+   "camera": "rosto"
   },
   {
-   "fala": "Todo dia, às sete! Ele não parou, minha filha. Ele recomeça.",
+   "fala": "Todo dia, às sete. Ele não parou, minha filha. Ele recomeça.",
    "quem": "lurdes",
    "fundo": "cidade_noite",
    "destaque": [
@@ -769,54 +801,60 @@
     }
    ],
    "camera": "rosto",
-   "pausa": 0.5
-  },
-  {
-   "fala": "O clique. O relojoeiro. Nem precisa de conserto.",
-   "quem": "lia",
-   "fundo": "raios:amarelo",
-   "destaque": [
-    "conserto"
-   ],
-   "personagens": [
+   "cortes": [
     {
-     "quem": "lia",
-     "pose": "susto",
-     "lugar": "esquerda"
+     "quando": "recomeça.",
+     "som": "brilho",
+     "close": {
+      "svg": "<path d=\"M-600 -95L-250 -78H260Q330 -78 330 0T260 86H-250L-600 108Z\" fill=\"#9a5a34\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-600 -130L-330 -112L-318 128L-600 150Z\" fill=\"#17a398\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-95\" y=\"-108\" width=\"190\" height=\"216\" rx=\"16\" fill=\"#4b2f66\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"54\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-155\" y=\"-90\" width=\"310\" height=\"180\" rx=\"30\" fill=\"#1a1230\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#fff\"></text><rect x=\"188\" y=\"-28\" width=\"26\" height=\"56\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+      "partes": [
+       {
+        "svg": "<text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#ff6b5e\">ZERO</text>"
+       },
+       {
+        "svg": "<path d=\"M-250 0A250 210 0 1 1 -60 204\" fill=\"none\" stroke=\"#ffd02e\" stroke-width=\"26\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-60 160L-120 214L-40 246Z\" fill=\"#ffd02e\" stroke=\"#22141f\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "vel": -150,
+        "faz": "gira"
+       }
+      ]
+     }
     }
    ],
-   "objetos": [
-    {
-     "tipo": "desenho",
-     "svg": "<path d=\"M-70 -230H70V-120H-70ZM-70 120H70V230H-70Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"50\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-155\" y=\"-88\" width=\"310\" height=\"176\" rx=\"26\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"30\" font-size=\"100\" text-anchor=\"middle\" fill=\"#8dffb0\" font-weight=\"900\">ZERO</text>",
-     "lugar": "alto_direita"
-    }
-   ]
+   "pausa": 0.3
   },
   {
-   "fala": "Zero não era já passou. Zero era hoje.",
+   "fala": "Zero não é já passou. Zero é hoje.",
    "quem": "lia",
    "fundo": "raios:amarelo",
    "destaque": [
     "hoje"
    ],
-   "personagens": [
-    {
-     "quem": "lia",
-     "pose": "comemora"
-    }
-   ],
-   "grande": {
-    "texto": "HOJE",
-    "quando": "hoje"
+   "close": {
+    "tam": 2.35,
+    "svg": "<path d=\"M-600 -95L-250 -78H260Q330 -78 330 0T260 86H-250L-600 108Z\" fill=\"#7b4a2e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-600 -130L-330 -112L-318 128L-600 150Z\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-95\" y=\"-108\" width=\"190\" height=\"216\" rx=\"16\" fill=\"#4b2f66\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"54\" fill=\"#ff8fb1\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-155\" y=\"-90\" width=\"310\" height=\"180\" rx=\"30\" fill=\"#1a1230\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#fff\"></text><rect x=\"188\" y=\"-28\" width=\"26\" height=\"56\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#8dffb0\">ZERO</text>",
+      "ate": "hoje"
+     },
+     {
+      "svg": "<text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#ffd02e\">HOJE</text>",
+      "quando": "hoje",
+      "faz": "carimba"
+     }
+    ]
    },
    "tranco": {
-    "quando": "hoje"
+    "quando": "hoje."
+   },
+   "som": {
+    "tipo": "brilho",
+    "quando": "hoje."
    },
    "pausa": 0.4
   },
   {
-   "fala": "Aí a luz do clube apagou.",
+   "fala": "Aí a luz do clube apagou. E o bolo caiu.",
    "quem": "lia",
    "fundo": "predio_noite:CLUBE",
    "destaque": [
@@ -828,37 +866,24 @@
      "pose": "susto"
     }
    ],
-   "tranco": {
-    "quando": "apagou"
-   }
-  },
-  {
-   "fala": "O bolo caiu. O som morreu. Faltava um minuto.",
-   "quem": "lia",
-   "fundo": "predio_noite:CLUBE",
-   "destaque": [
-    "minuto"
-   ],
-   "personagens": [
+   "camera": "rosto",
+   "falha": true,
+   "cortes": [
     {
-     "quem": "gerente",
-     "pose": "triste",
-     "lugar": "esquerda"
-    }
-   ],
-   "objetos": [
-    {
-     "tipo": "desenho",
-     "svg": "<path d=\"M-70 -230H70V-120H-70ZM-70 120H70V230H-70Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"50\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-155\" y=\"-88\" width=\"310\" height=\"176\" rx=\"26\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"30\" font-size=\"62\" text-anchor=\"middle\" fill=\"#8dffb0\" font-weight=\"900\">1 MIN</text>",
-     "lugar": "alto_direita",
-     "quando": "minuto"
+     "quando": "bolo",
+     "falha": false,
+     "close": {
+      "svg": "<g transform=\"translate(0 20) rotate(17) scale(1)\"><path d=\"M-190 60H190V160H-190Z\" fill=\"#ffb0c4\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-140 -40H140V60H-140Z\" fill=\"#fff0d8\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -130H90V-40H-90Z\" fill=\"#ffb0c4\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-190 74q24 40 47 0t47 0t47 0t47 0t47 0t47 0t47 0t47 0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-140 -26q23 34 46 0t46 0t46 0t46 0t46 0t46 0\" fill=\"none\" stroke=\"#ff5f8f\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-150\" r=\"20\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"8\"/></g><path d=\"M-210 210H210\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "faz": "cai"
+     },
+     "tranco": true
     }
    ]
   },
   {
-   "fala": "O meu dia feliz era hoje! Era agora!",
+   "fala": "O meu dia feliz era agora! Era lá dentro!",
    "quem": "gerente",
-   "fundo": "predio_noite:CLUBE",
+   "fundo": "cidade_noite",
    "destaque": [
     "agora"
    ],
@@ -871,28 +896,22 @@
    "camera": "rosto"
   },
   {
-   "fala": "Eu podia fechar a mesa. Botar uma placa.",
+   "fala": "Eu também podia botar uma placa.",
    "quem": "lia",
    "fundo": "cidade_noite",
    "destaque": [
     "placa"
    ],
-   "personagens": [
-    {
-     "quem": "lia",
-     "pose": "confiante",
-     "lugar": "esquerda"
-    }
-   ],
-   "objetos": [
-    {
-     "tipo": "cartaz",
-     "texto": "SÓ ZERO",
-     "lugar": "alto_direita",
-     "quando": "placa"
-    }
-   ],
-   "pausa": 0.3
+   "close": {
+    "partes": [
+     {
+      "svg": "<path d=\"M-120 -210L0 -290L120 -210\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-215\" y=\"-210\" width=\"430\" height=\"330\" rx=\"18\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><text x=\"0\" y=\"-70\" font-size=\"120\" text-anchor=\"middle\" fill=\"#d3261d\">SÓ</text><text x=\"0\" y=\"60\" font-size=\"92\" text-anchor=\"middle\" fill=\"#22141f\">ZERO</text>",
+      "vel": 3,
+      "para": 4,
+      "faz": "balanca"
+     }
+    ]
+   }
   },
   {
    "fala": "Eu puxei uma cadeira.",
@@ -901,16 +920,19 @@
    "destaque": [
     "cadeira"
    ],
-   "personagens": [
-    {
-     "quem": "lia",
-     "pose": "feliz"
-    }
-   ],
-   "camera": "rosto"
+   "close": {
+    "partes": [
+     {
+      "svg": "<path d=\"M-110 -220H110V-20H-110Z\" fill=\"#d6a968\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -190V-50M0 -190V-50M50 -190V-50\" fill=\"none\" stroke=\"#8a5a2f\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-140 -20H140L160 40H-160Z\" fill=\"#e6bd80\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 46V220M130 46V220\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"34\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-130 46V220M130 46V220\" fill=\"none\" stroke=\"#d6a968\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "de": -900,
+      "faz": "desliza"
+     }
+    ]
+   },
+   "pausa": 0.3
   },
   {
-   "fala": "Cinco. Quatro. Três. Dois. Um!",
+   "fala": "Três. Dois. Um!",
    "quem": "lia",
    "fundo": "cidade_noite",
    "destaque": [
@@ -921,130 +943,73 @@
      "quem": "lurdes",
      "pose": "comemora",
      "lugar": [
-      180,
-      0.5
-     ]
-    },
-    {
-     "quem": "gerente",
-     "pose": "susto",
-     "lugar": [
-      430,
-      0.54
-     ]
-    },
-    {
-     "quem": "lia",
-     "pose": "comemora",
-     "lugar": [
-      680,
-      0.48
-     ]
-    },
-    {
-     "quem": "bia",
-     "pose": "comemora",
-     "lugar": [
-      900,
-      0.44
-     ]
-    }
-   ]
-  },
-  {
-   "fala": "O relógio do gerente zerou. Com a boca cheia de farofa.",
-   "quem": "lia",
-   "fundo": "cidade_noite",
-   "destaque": [
-    "farofa"
-   ],
-   "personagens": [
-    {
-     "quem": "gerente",
-     "pose": "comemora",
-     "lugar": "esquerda"
-    }
-   ],
-   "objetos": [
-    {
-     "tipo": "desenho",
-     "svg": "<path d=\"M-70 -230H70V-120H-70ZM-70 120H70V230H-70Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"50\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-155\" y=\"-88\" width=\"310\" height=\"176\" rx=\"26\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"30\" font-size=\"100\" text-anchor=\"middle\" fill=\"#8dffb0\" font-weight=\"900\">ZERO</text>",
-     "lugar": "alto_direita",
-     "quando": "zerou"
-    }
-   ]
-  },
-  {
-   "fala": "E eu lembrei do da minha mãe.",
-   "quem": "lia",
-   "fundo": "cidade_noite",
-   "destaque": [
-    "mãe"
-   ],
-   "personagens": [
-    {
-     "quem": "lia",
-     "pose": "susto"
-    }
-   ],
-   "camera": "rosto",
-   "pausa": 0.3
-  },
-  {
-   "fala": "Zero também.",
-   "quem": "lia",
-   "fundo": "cidade_noite",
-   "destaque": [
-    "Zero"
-   ],
-   "personagens": [
-    {
-     "quem": "freguesa",
-     "pose": "feliz",
-     "lugar": "esquerda"
-    }
-   ],
-   "objetos": [
-    {
-     "tipo": "desenho",
-     "svg": "<path d=\"M-70 -230H70V-120H-70ZM-70 120H70V230H-70Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"50\" fill=\"#8a5cf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-155\" y=\"-88\" width=\"310\" height=\"176\" rx=\"26\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"30\" font-size=\"100\" text-anchor=\"middle\" fill=\"#8dffb0\" font-weight=\"900\">ZERO</text>",
-     "lugar": "alto_direita"
-    }
-   ],
-   "pausa": 0.4
-  },
-  {
-   "fala": "O dia mais feliz da vida dela nunca foi lá dentro.",
-   "quem": "lia",
-   "fundo": "cidade_noite",
-   "destaque": [
-    "nunca"
-   ],
-   "personagens": [
-    {
-     "quem": "freguesa",
-     "pose": "feliz",
-     "lugar": [
-      400,
+      190,
       0.52
      ]
     },
     {
-     "quem": "lia",
-     "pose": "triste",
+     "quem": "gerente",
+     "pose": "comemora",
      "lugar": [
-      690,
-      0.48
+      430,
+      0.56
+     ]
+    },
+    {
+     "quem": "lia",
+     "pose": "comemora",
+     "lugar": [
+      655,
+      0.46
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "comemora",
+     "lugar": [
+      890,
+      0.55
      ]
     }
    ],
    "camera": {
     "de": "tudo",
-    "para": "meio"
+    "para": [
+     600,
+     1180,
+     1.3
+    ]
    }
   },
   {
-   "fala": "Era no meio-fio. Com você.",
+   "fala": "E o relógio da minha mãe virou zero.",
+   "quem": "lia",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "zero"
+   ],
+   "close": {
+    "svg": "<path d=\"M-600 -95L-250 -78H260Q330 -78 330 0T260 86H-250L-600 108Z\" fill=\"#c98a5c\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-600 -130L-330 -112L-318 128L-600 150Z\" fill=\"#b0568a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-95\" y=\"-108\" width=\"190\" height=\"216\" rx=\"16\" fill=\"#4b2f66\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"54\" fill=\"#a98bea\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-155\" y=\"-90\" width=\"310\" height=\"180\" rx=\"30\" fill=\"#1a1230\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#fff\"></text><rect x=\"188\" y=\"-28\" width=\"26\" height=\"56\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"36.827999999999996\" font-size=\"102.3\" text-anchor=\"middle\" fill=\"#8dffb0\">1 SEG</text>",
+      "ate": "virou"
+     },
+     {
+      "svg": "<text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#ffd02e\">ZERO</text>",
+      "quando": "virou",
+      "faz": "carimba"
+     }
+    ],
+    "tam": 2.25
+   },
+   "som": {
+    "tipo": "brilho",
+    "quando": "virou"
+   }
+  },
+  {
+   "fala": "O meu dia mais feliz nunca foi lá dentro. Era na calçada. Com você.",
    "quem": "freguesa",
    "fundo": "cidade_noite",
    "destaque": [
@@ -1057,105 +1022,80 @@
     }
    ],
    "camera": "rosto",
+   "cortes": [
+    {
+     "quando": "você",
+     "personagens": [
+      {
+       "quem": "freguesa",
+       "pose": "feliz",
+       "lugar": [
+        420,
+        0.58
+       ]
+      },
+      {
+       "quem": "lia",
+       "pose": "feliz",
+       "lugar": [
+        660,
+        0.5
+       ]
+      }
+     ],
+     "camera": [
+      540,
+      1200,
+      1.6
+     ]
+    }
+   ],
    "pausa": 0.5
   },
   {
-   "fala": "Sete da manhã. Na cidade toda, um clique só.",
+   "fala": "Sete da manhã. Clique.",
    "quem": "lia",
    "fundo": "vila",
    "destaque": [
-    "clique"
+    "Clique"
    ],
-   "personagens": [
-    {
-     "quem": "lia",
-     "pose": "feliz",
-     "lugar": [
-      330,
-      0.55
-     ]
-    }
-   ],
-   "objetos": [
-    {
-     "tipo": "desenho",
-     "svg": "<path d=\"M-70 -230H70V-120H-70ZM-70 120H70V230H-70Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"50\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-155\" y=\"-88\" width=\"310\" height=\"176\" rx=\"26\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"30\" font-size=\"100\" text-anchor=\"middle\" fill=\"#8dffb0\" font-weight=\"900\">HOJE</text>",
-     "lugar": [
-      770,
-      0.95,
-      560
-     ],
-     "quando": "clique"
-    }
-   ]
-  },
-  {
-   "fala": "E a placa do clube? Virou mesa.",
-   "quem": "lia",
-   "fundo": "cidade",
-   "destaque": [
-    "mesa"
-   ],
-   "personagens": [
-    {
-     "quem": "gerente",
-     "pose": "vergonha",
-     "lugar": "esquerda"
-    },
-    {
-     "quem": "lurdes",
-     "pose": "comemora",
-     "lugar": "direita"
-    }
-   ],
-   "objetos": [
-    {
-     "tipo": "cartaz",
-     "texto": "ZERO NÃO ENTRA",
-     "lugar": "alto"
-    }
-   ]
-  },
-  {
-   "fala": "E você? Está esperando qual dia, se hoje ainda não acabou?",
-   "quem": "lia",
-   "fundo": "vila",
-   "destaque": [
-    "hoje"
-   ],
-   "personagens": [
-    {
-     "quem": "lia",
-     "pose": "aponta",
-     "lugar": [
-      330,
-      0.55
-     ]
-    }
-   ],
-   "objetos": [
-    {
-     "tipo": "desenho",
-     "svg": "<path d=\"M-70 -230H70V-120H-70ZM-70 120H70V230H-70Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"50\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-155\" y=\"-88\" width=\"310\" height=\"176\" rx=\"26\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"30\" font-size=\"100\" text-anchor=\"middle\" fill=\"#8dffb0\" font-weight=\"900\">HOJE</text>",
-     "lugar": [
-      770,
-      0.95,
-      560
-     ]
-    }
-   ],
-   "camera": {
-    "de": [
-     540,
-     960,
-     1.3
-    ],
-    "para": [
-     560,
-     960,
-     0.95
+   "som": {
+    "tipo": "toc",
+    "quando": "Clique"
+   },
+   "close": {
+    "svg": "<path d=\"M-600 -95L-250 -78H260Q330 -78 330 0T260 86H-250L-600 108Z\" fill=\"#7b4a2e\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-600 -130L-330 -112L-318 128L-600 150Z\" fill=\"#ff5f9a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-95\" y=\"-108\" width=\"190\" height=\"216\" rx=\"16\" fill=\"#4b2f66\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-190\" y=\"-125\" width=\"380\" height=\"250\" rx=\"54\" fill=\"#ff8fb1\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-155\" y=\"-90\" width=\"310\" height=\"180\" rx=\"30\" fill=\"#1a1230\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#fff\"></text><rect x=\"188\" y=\"-28\" width=\"26\" height=\"56\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#ff6b5e\">ZERO</text>",
+      "ate": "Clique"
+     },
+     {
+      "svg": "<text x=\"0\" y=\"43.199999999999996\" font-size=\"120\" text-anchor=\"middle\" fill=\"#ffd02e\">HOJE</text>",
+      "quando": "Clique",
+      "faz": "carimba"
+     }
     ]
    }
+  },
+  {
+   "fala": "E o seu relógio? Está marcando quanto?",
+   "quem": "lia",
+   "fundo": "vila",
+   "destaque": [
+    "quanto"
+   ],
+   "personagens": [
+    {
+     "quem": "lia",
+     "pose": "aponta"
+    }
+   ],
+   "camera": "rosto"
   }
+ ],
+ "formatos": [
+  "9x16",
+  "16x9"
  ]
 }

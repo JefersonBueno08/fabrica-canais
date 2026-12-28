@@ -15,6 +15,7 @@ const args = process.argv.slice(2);
 const MAX = args.includes("--max") ? +args[args.indexOf("--max") + 1] : 6;
 const SO = args.includes("--so") ? args[args.indexOf("--so") + 1] : null;
 const TIKTOK = process.env.TIKTOK_ATIVO === "1";
+const SERIES = ["pensao", "padaria", "leo"];
 const lerJ = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return d; } };
 
 const PAUSA = fs.existsSync(path.join(RAIZ, "PAUSADO.md")); // segura só as séries novas
@@ -56,7 +57,7 @@ for (const it of itens.slice(0, MAX)) {
     const rot = lerJ(path.join(pasta, "roteiro.json"));
     rot.canal = it.canal;
     fs.writeFileSync(path.join(pasta, "roteiro.json"), JSON.stringify(rot));
-    const a = spawnSync(process.execPath, [it.canal === "juca" ? path.join(RAIZ, "fabrica-juca/produzir.mjs") : ["pensao", "padaria", "leo"].includes(rot.serie) ? path.join(RAIZ, "fabrica-serie/produzir.mjs") : path.join(AQUI, "auto.mjs"), pasta], { encoding: "utf8", maxBuffer: 1e9, cwd: RAIZ, env: { ...process.env, ITEM_FILA: it.p } });
+    const a = spawnSync(process.execPath, [it.canal === "juca" ? path.join(RAIZ, "fabrica-juca/produzir.mjs") : SERIES.includes(rot.serie) ? path.join(RAIZ, "fabrica-serie/produzir.mjs") : path.join(AQUI, "auto.mjs"), pasta], { encoding: "utf8", maxBuffer: 1e9, cwd: RAIZ, env: { ...process.env, ITEM_FILA: it.p } });
     const saidaAuto = (a.stdout || "") + (a.stderr || "");
     fs.writeFileSync(path.join(it.p, "log-auto.txt"), saidaAuto.slice(-8000));
     for (const fl of fs.existsSync(pasta) ? fs.readdirSync(pasta).filter((n) => n.startsWith("log-render-")) : []) fs.copyFileSync(path.join(pasta, fl), path.join(it.p, fl)); console.log(saidaAuto.slice(-6000));
@@ -67,7 +68,9 @@ for (const it of itens.slice(0, MAX)) {
     const feito = { quando: new Date().toISOString(), publicado: {} };
     const dests = [];
     if ((rot.formatos || ["9x16"]).includes("9x16")) dests.push(["--shorts", ag.shorts]);
-    if (longo) dests.push(["--longo", ag.longo || ag.shorts]);
+    // ordem do dono (28/12/2026): toda história sai em pé e deitada. Sem hora marcada, a deitada sai 1 h depois; as Partes saem deitadas juntas, no vídeo completo
+    const deitada = longo || (SERIES.includes(rot.serie) && !/-parte\d$/.test(it.id) && fs.existsSync(res("16x9")));
+    if (deitada) dests.push(["--longo", ag.longo || (ag.shorts && new Date(+new Date(ag.shorts) + 36e5).toISOString())]);
     const sabado = ag.longo && new Date(+new Date(ag.longo) - 3 * 36e5).getUTCDay() === 6;   // dia em Brasília
     if (it.canal === "juca" && ag.longo) (rot.cortes || []).slice(0, sabado ? 4 : 3).forEach((_, i) => dests.push([`--corte=${i + 1}`, new Date(+new Date(ag.longo) + (18 + i * (rot.cortes.length === 2 ? 8 : 24)) * 36e5).toISOString()])); // em pé: 2 cortes = 12:00 e 20:00 do dia seguinte (o normal desde 27/12/2026); 3 ou 4 = um por dia às 12:00
     // ordem do dono (20/12/2026): uma vez por semana o 1º corte da história de sábado também sai no Lendas (domingo 15:00), chamando pro Juca
@@ -85,7 +88,7 @@ for (const it of itens.slice(0, MAX)) {
     fs.writeFileSync(path.join(it.p, "feito.json"), JSON.stringify(feito, null, 1));
     fs.rmSync(path.join(it.p, "erro.json"), { force: true });
     const th = path.join(pasta, "thumb-youtube.png");
-    if (fs.existsSync(th)) fs.copyFileSync(th, path.join(it.p, "thumb.png"));
+    if (fs.existsSync(th) && (it.canal === "juca" || !fs.existsSync(path.join(it.p, "thumb.png")))) fs.copyFileSync(th, path.join(it.p, "thumb.png"));
     // libera espaço do runner
     for (const f of ["9x16", "16x9"]) fs.rmSync(path.join(pasta, f), { recursive: true, force: true });
   } catch (e) {

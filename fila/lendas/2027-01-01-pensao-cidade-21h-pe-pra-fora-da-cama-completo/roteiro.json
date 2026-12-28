@@ -1,0 +1,34 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "formatos": [
+  "16x9"
+ ],
+ "titulo": "Nunca deixe o pé pra fora da cama",
+ "maratona": [
+  "2027-01-01-pensao-cidade-12h-pe-pra-fora-da-cama-parte1",
+  "2027-01-01-pensao-cidade-18h-pe-pra-fora-da-cama-parte2"
+ ],
+ "capa": {
+  "texto": "PÉ PRA|FORA?",
+  "quem": "lia",
+  "pose": "susto",
+  "fundo": "sala_noite",
+  "objeto": {
+   "tipo": "desenho",
+   "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"><path d=\"M-250 -60H60Q110 -60 110 0V70H-250Z\" fill=\"#5fb0e6\"/><path d=\"M60 -40H190Q200 -150 236 -160Q280 -160 276 -60L268 60Q262 84 230 84H60Z\" fill=\"#e0a070\"/><path d=\"M-250 70H170V150H-250Z\" fill=\"#8a5636\"/></g><path d=\"M200 230q40 -60 0 -110M250 240q40 -60 0 -110\" stroke=\"#e3262e\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>"
+  }
+ },
+ "textos": {
+  "youtube_titulo": "Deixei o pé pra fora da cama, e ele falou comigo | História completa 😨",
+  "descricao": "Ele mora embaixo da cama. Todo mundo sabe. Só que, naquela noite, ele falou comigo.\nHistória completa, com começo, meio e fim. História inventada.\n\nVocê dorme com o pé coberto?\n#historiadeterror #misterio #desenhoanimado",
+  "tags": [
+   "história de terror completa",
+   "histórias de medo",
+   "embaixo da cama",
+   "suspense",
+   "mistério",
+   "desenho animado"
+  ]
+ }
+}

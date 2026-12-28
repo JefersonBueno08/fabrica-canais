@@ -6,7 +6,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 // nome da conta em cada rede; as duas séries vão pro mesmo Instagram (ordem do dono, 12/12/2026)
-export const CONTAS = { lendas: { tiktok: "lendas.do.brasill", instagram: "grana.com.nico" }, nico: { tiktok: "grana.com.nico", instagram: "grana.com.nico" }, juca: { tiktok: "vaiquejuca" } };
+export const CONTAS = { lendas: { tiktok: "lendas.do.brasill", instagram: "grana.com.nico" }, nico: { tiktok: "grana.com.nico", instagram: "grana.com.nico" }, juca: { tiktok: "vaiquejuca", instagram: "grana.com.nico" } };
 
 async function gql(chave, query, variables = {}) {
   const r = await fetch("https://api.buffer.com", { method: "POST", headers: { authorization: `Bearer ${chave}`, "content-type": "application/json" }, body: JSON.stringify({ query, variables }), signal: AbortSignal.timeout(60000) });
@@ -27,18 +27,18 @@ export async function contasBuffer(chave) {
 export const acharConta = (contas, canal, rede) => contas.find((c) => c.service === rede && [c.name, (c.externalLink || "").split("?")[0].replace(/\/$/, "").split("/").pop()].some((n) => String(n || "").replace(/^@/, "").toLowerCase() === CONTAS[canal][rede]));
 export const contaOk = (c) => !!c && !c.isDisconnected && !c.isLocked && !c.isQueuePaused;
 
-export function montarPost(conta, rede, idVideo, texto, quando, agora = Date.now()) {
+export function montarPost(conta, rede, idVideo, texto, quando, capa = 1500, agora = Date.now()) {
   const futuro = quando.getTime() > agora + 120e3;
   return {
     channelId: conta.id, text: texto.slice(0, 2200), schedulingType: "automatic", aiAssisted: true,
     ...(futuro ? { mode: "customScheduled", dueAt: quando.toISOString() } : { mode: "shareNow" }),
-    assets: [{ video: { id: idVideo, metadata: { thumbnailOffset: 1500 } } }],
+    assets: [{ video: { id: idVideo, metadata: { thumbnailOffset: capa } } }],
     metadata: rede === "instagram" ? { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: true } } : { tiktok: { isAiGenerated: true } },
   };
 }
 
 // marcar() roda logo antes de criar o post: se a resposta se perder, não repete sozinho
-export async function agendarBuffer(chave, conta, rede, arquivo, texto, quando, marcar) {
+export async function agendarBuffer(chave, conta, rede, arquivo, texto, quando, marcar, capa) {
   const dados = fs.readFileSync(arquivo), b64 = (t) => Buffer.from(t).toString("base64");
   // shortcut: um pedido só aceita até 100 MB, trocar pelo envio em partes (tus) se um Short passar disso
   const r = await fetch("https://uploads.buffer.com/uploads", { method: "POST", body: dados, headers: {
@@ -47,7 +47,7 @@ export async function agendarBuffer(chave, conta, rede, arquivo, texto, quando, 
   const v = await r.json().catch(() => ({}));
   if (!r.ok || v.status !== "ready") throw new Error(`o Buffer não recebeu o vídeo: HTTP ${r.status} ${String(v.error || v.status || "").slice(0, 200)}`);
   marcar();
-  const { createPost: p } = await gql(chave, "mutation($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }", { i: montarPost(conta, rede, v.id, texto, quando) });
+  const { createPost: p } = await gql(chave, "mutation($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }", { i: montarPost(conta, rede, v.id, texto, quando, capa) });
   if (!p.post) { marcar(false); throw new Error("o Buffer recusou: " + String(p.message).slice(0, 250)); }
   return { status: "AGENDADO", via: "buffer", post_id: p.post.id, quando: p.post.dueAt || new Date().toISOString() };
 }

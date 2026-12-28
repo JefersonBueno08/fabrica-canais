@@ -1,4 +1,5 @@
 {
+ "capa": {"texto": "EU SUMI|DA FOTO", "objeto": {"tipo": "desenho", "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"><rect x=\"-210\" y=\"-230\" width=\"420\" height=\"470\" rx=\"10\" fill=\"#fffdf5\"/><rect x=\"-175\" y=\"-195\" width=\"350\" height=\"330\" fill=\"#8fd3f4\"/></g><g fill=\"#3a5a78\"><circle cx=\"-105\" cy=\"-50\" r=\"42\"/><path d=\"M-165 135V60Q-160 5 -105 5T-45 60V135Z\"/></g><g fill=\"none\" stroke=\"#e3262e\" stroke-width=\"10\" stroke-dasharray=\"20 14\"><circle cx=\"80\" cy=\"-50\" r=\"42\"/><path d=\"M20 130V60Q25 5 80 5T140 60V130\"/></g><text x=\"80\" y=\"100\" font-size=\"110\" text-anchor=\"middle\" fill=\"#e3262e\">?</text>"}},
  "serie": "pensao",
  "modelo": "cidade",
  "avulso": true,

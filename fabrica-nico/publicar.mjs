@@ -112,7 +112,7 @@ async function subirTT(arquivo, legenda) {
   // É o jeito de usar enquanto o app não passa na análise (post direto só vale pra conta privada).
   const rascunho = (env.TT_MODO || "") === "rascunho";
   const r0 = await fetch(`https://open.tiktokapis.com/v2/post/publish/${rascunho ? "inbox/video" : "video"}/init/`, { method: "POST", headers: H, body: JSON.stringify(rascunho ? { source_info: fonte } : {
-    post_info: { title: legenda.slice(0, 2200), privacy_level: priv, disable_comment: false, disable_duet: false, disable_stitch: false, video_cover_timestamp_ms: 1500, is_aigc: true },
+    post_info: { title: legenda.slice(0, 2200), privacy_level: priv, disable_comment: false, disable_duet: false, disable_stitch: false, video_cover_timestamp_ms: ep.capa_ms || 1500, is_aigc: true },
     source_info: fonte,
   }) });
   const ini = await (await ok(r0, "início do envio TikTok")).json();
@@ -131,7 +131,7 @@ async function subirTT(arquivo, legenda) {
 // ---------------- execução
 const tarefas = [];
 if (quer("--shorts")) tarefas.push(["youtube_shorts", vid9, () => subirYT(vid9, tx.shorts_titulo || ep.titulo, false)]);
-if (quer("--longo")) tarefas.push(["youtube_longo", vid16, () => subirYT(vid16, tx.youtube_titulo || ep.titulo, true)]);
+if (quer("--longo")) tarefas.push(["youtube_longo", vid16, () => subirYT(vid16, tx.youtube_titulo || tx.shorts_titulo || ep.titulo, true)]);
 if (quer("--tiktok")) tarefas.push(["tiktok", vid9, () => subirTT(vid9, tx.tiktok || ep.titulo)]);
 
 let falhou = false;

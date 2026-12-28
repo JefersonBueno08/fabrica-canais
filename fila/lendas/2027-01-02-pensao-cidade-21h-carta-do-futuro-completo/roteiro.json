@@ -1,0 +1,34 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "formatos": [
+  "16x9"
+ ],
+ "titulo": "Chegou carta do futuro",
+ "maratona": [
+  "2027-01-02-pensao-cidade-12h-carta-do-futuro-parte1",
+  "2027-01-02-pensao-cidade-18h-carta-do-futuro-parte2"
+ ],
+ "capa": {
+  "texto": "EU SUMI|DA FOTO",
+  "quem": "joca",
+  "pose": "susto",
+  "fundo": "cidade_noite",
+  "cor": "azul",
+  "objeto": {
+   "tipo": "desenho",
+   "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"><rect x=\"-210\" y=\"-230\" width=\"420\" height=\"470\" rx=\"10\" fill=\"#fffdf5\"/><rect x=\"-175\" y=\"-195\" width=\"350\" height=\"330\" fill=\"#8fd3f4\"/></g><g fill=\"#3a5a78\"><circle cx=\"-105\" cy=\"-50\" r=\"42\"/><path d=\"M-165 135V60Q-160 5 -105 5T-45 60V135Z\"/></g><g fill=\"none\" stroke=\"#e3262e\" stroke-width=\"10\" stroke-dasharray=\"20 14\"><circle cx=\"80\" cy=\"-50\" r=\"42\"/><path d=\"M20 130V60Q25 5 80 5T140 60V130\"/></g><text x=\"80\" y=\"100\" font-size=\"110\" text-anchor=\"middle\" fill=\"#e3262e\">?</text>"
+  }
+ },
+ "textos": {
+  "youtube_titulo": "Chegou uma foto do futuro, e eu não estava nela | História completa ✉️",
+  "descricao": "Nessa cidade, dia 2 de janeiro todo mundo recebe uma carta do futuro. Menos o Joca.\nHistória completa, com começo, meio e fim. História inventada.\n\nO que você escreveria pra você mesmo?\n#historiaanimada #misterio #desenhoanimado",
+  "tags": [
+   "história completa",
+   "carta do futuro",
+   "história animada",
+   "mistério",
+   "desenho animado"
+  ]
+ }
+}

@@ -125,7 +125,7 @@ const falasDe = i => TEMPO[i].w;
 const quando = (o, i, ini) => { if(o?.quando == null) return ini; const alvo = norm(o.quando), ws = falasDe(i).filter(w => norm(w.w) === alvo), w = ws.find(w => w.start >= ini - .3) || ws[0]; /* dita antes do corte: ja aconteceu */ if(!w) throw new Error(`cena ${i + 1}: a palavra "${o.quando}" não está na fala "${ROT.cenas[i].fala}"`); return w.start - .05; };
 ROT.cenas.forEach((c, i) => {
   const ini = i ? TEMPO[i].ini - .12 : 0; PLANOS.push({ t:ini, c, i, desde:ini });
-  let antes = c; for(const k of c.cortes || []){ const t = quando(k, i, ini); antes = { ...antes, objetos:undefined, grande:undefined, carimbo:undefined, conta:undefined, ...k }; PLANOS.push({ t, c:antes, i, desde:t }); }
+  let antes = c; for(const k of c.cortes || []){ const t = quando(k, i, ini); antes = { ...antes, close:undefined, objetos:undefined, grande:undefined, carimbo:undefined, conta:undefined, ...k }; PLANOS.push({ t, c:antes, i, desde:t }); }
 });
 PLANOS.sort((a, b) => a.t - b.t); PLANOS.forEach((p, n) => p.fim = PLANOS[n + 1]?.t ?? D);
 const VOT = ROT.votacao, nVot = VOT ? ROT.cenas.length - 3 : Infinity;   // as 3 ultimas cenas (A, B, comenta) o voz.py cria sozinho
@@ -205,7 +205,11 @@ const foco = p => { const ps = p.c.personagens || [], f = p.c.camera?.quem || no
 function ponto(nome, p, t){
   nome = { afasta:'tudo', aproxima:'meio' }[nome] || nome; // o roteirista às vezes usa o nome do movimento dentro de de/para
   const perto0 = LARGO && String(p.c.fundo).split('_')[0] in PISO ? 1.4 : 1;   // deitado: plano aberto mais perto, gente grande na tela
-  if(Array.isArray(nome)) return [nome[0], nome[1], nome[2] * perto0]; if(nome === 'tudo') return [540, 960, perto0];
+  if(Array.isArray(nome)) return [nome[0], nome[1], nome[2] * perto0];
+  if(nome === 'tudo'){   // em pe: fecha ate a gente e as coisas da cena encherem a largura, sem metade da tela de asfalto
+    const l = !LARGO && String(p.c.fundo).split('_')[0] in PISO ? elenco(p, t) : []; if(!l.length || l.some(e => !e.corpo)) return [540, 960, perto0];
+    const b = [...l.map(e => [e.x, 215 * e.s]), ...(p.c.objetos || []).filter(o => !o.em).map(o => Array.isArray(o.lugar) ? [o.lugar[0], 250 * o.lugar[1] * Math.max(...(o.cresce || [1]))] : [540, 540])], e = Math.min(...b.map(([x, r]) => x - r)), d = Math.max(...b.map(([x, r]) => x + r)), z = clamp(1080 / (d - e + 60), 1, 1.5);
+    return [lerp(540, (e + d) / 2, z > 1 ? 1 : 0), 960 + (z - 1) * 480, z]; }
   const q = foco(p), e = q && elenco(p, t).find(x => x.q === q); if(!e) return [540, 960, 1];   // so objeto na cena: plano aberto
   if(nome !== 'rosto' && nome !== 'meio') throw new Error(`câmera desconhecida: "${nome}". Use: rosto, meio, tudo ou [x, y, zoom]`);
   const perto = e.corpo ? 2 / e.s : Math.max(1.22, 2.25 / e.s), z = nome === 'rosto' ? perto : e.corpo ? 1.15 / e.s : Math.sqrt(perto); return [e.x, e.y - 318 * e.s + (nome === 'rosto' ? 80 : 90) / z, z];
@@ -220,7 +224,34 @@ function lente(p, t){
 }
 // ar vivo: poeira de luz de dia, vaga-lume de noite, sempre devagar e na frente da cena
 const POEIRA = (t, noite) => [...Array(LARGO ? 26 : 12)].map((_, n) => { const L = LARGO ? 3000 : 1080, x = (n * 397.3 + t * (9 + n % 5 * 4)) % L - (LARGO ? 960 : 0), y = 1500 - (n * 211.7 + t * (16 + n % 4 * 7)) % 1300 + Math.sin(t * .9 + n) * 24; return `<circle cx="${x}" cy="${y}" r="${5 + n % 3 * 2}" fill="${noite ? '#ffe98a' : '#fff'}" opacity="${(noite ? .55 : .28) * (.5 + .5 * Math.sin(t * 1.6 + n * 2.1))}"/>`; }).join('');
+// pedacos que se mexem dentro do close: { svg, x, y, faz, quando:"palavra", ate:"palavra", atraso, vel, de, para }
+const VIVO = {
+  gira:(v, d, o) => [0, 0, o.para === undefined ? v * (o.vel || 60) : lerp(o.de || 0, o.para, eIO(prog(v, 0, Math.max(.4, d - .3))))],
+  balanca:(v, d, o) => [0, 0, Math.sin(v * (o.vel || 4)) * (o.para || 6)],
+  pula:v => [0, -Math.abs(Math.sin(v * 7)) * 22],
+  treme:v => [Math.sin(v * 47) * 5, Math.cos(v * 39) * 4],
+  entra:v => { const k = Math.min(1, (v / .24) ** 2); return [0, -900 * (1 - k) - Math.abs(Math.sin(Math.max(0, v - .24) * 10)) * 34 * Math.exp(-Math.max(0, v - .24) * 7)]; },
+  desliza:(v, d, o) => [lerp(o.de ?? -900, 0, eOut(prog(v, 0, .55))), 0],
+  carimba:v => [0, 0, 0, lerp(2.6, 1, eOut(prog(v, 0, .18))), prog(v, 0, .08)],
+  brota:v => [0, 0, 0, eBack(prog(v, 0, .3))],
+  voa:(v, d, o) => { const k = prog(v, 0, .8) ** 1.6; return [(o.para || 0) * k, -760 * k, (o.para || 200) * k * .3, 1 - k * .5, 1 - prog(v, .5, .3)]; },
+  pinga:(v, d, o) => { const k = (v * (o.vel || 1.3)) % 1; return [0, (o.para || 200) * k * k, 0, 1, k < .92 ? 1 : 0]; },
+  sobe:(v, d, o) => { const k = (v * (o.vel || .6)) % 1; return [Math.sin(k * 6) * 12, -(o.para || 130) * k, 0, .6 + k * .6, Math.sin(k * Math.PI)]; },
+};
+function vivo(o, p, t){
+  const a = (o.quando ? quando(o, p.i, p.t) : p.t) + (o.atraso || 0), v = t - a, solta = ['voa', 'gira', 'balanca', 'pula', 'treme'].includes(o.faz); if((v < 0 && !solta) || (o.ate && t >= quando({ quando:o.ate }, p.i, p.t))) return '';
+  const [dx, dy, r = 0, s = 1, op = 1] = o.faz ? pega(VIVO, o.faz, 'movimento do pedaço')(Math.max(0, v), p.fim - a, o) : [0, 0];
+  return `<g opacity="${op}">${G((o.x || 0) + dx, (o.y || 0) + dy, Math.max(.001, s) * (o.tam || 1), r + (o.gira || 0), o.svg)}</g>`;
+}
+// "close": a coisa que a fala cita, gigante na tela, com o lugar desfocado atras. faz: treme, cai, some
+function cenaClose(p, t){
+  const o = p.c.close, u = t - p.t, dur = p.fim - p.t, a = o.quando || o.faz === 'some' ? quando(o, p.i, p.t + .35) : p.t, v = t - a, faz = { undefined:() => [0, 0, 1], treme:() => [Math.sin(t * 47) * 9, Math.cos(t * 39) * 7, 1], cai:() => [0, -1500 * (1 - Math.min(1, (u / .32) ** 2)) - Math.abs(Math.sin(Math.max(0, u - .32) * 9)) * 60 * Math.exp(-Math.max(0, u - .32) * 6), 1], some:() => [0, 0, 1 - eIO(prog(v, 0, .3))] };
+  const [dx, dy, k] = pega(faz, String(o.faz), 'movimento do close')(), s = (o.tam || 2.1) * (LARGO ? .84 : 1) * k * (o.faz === 'cai' ? 1 : lerp(.72, 1, eBack(prog(u, 0, .3)))) * (1 + .09 * u / Math.max(dur, 1)), W = LARGO ? 3480 : 1280, X = LARGO ? -1200 : -100;
+  const chao = String(p.c.fundo).startsWith('raios') ? cenario(p.c.fundo, t) : `<g style="filter:blur(16px) brightness(${/noite/.test(p.c.fundo) ? .8 : .95})">${cam(1.35, 540, 900, 0, 0, cenario(p.c.fundo, t))}</g>`;
+  return chao + `<radialGradient id="clz" gradientUnits="userSpaceOnUse" cx="540" cy="800" r="760"><stop stop-color="#fff6cf" stop-opacity=".75"/><stop offset="1" stop-color="#fff6cf" stop-opacity="0"/></radialGradient><rect x="${X}" y="-100" width="${W}" height="2120" fill="url(#clz)"/>` + G(540 + dx, 800 + dy, Math.max(.001, s), Math.sin(t * 1.9) * 1.6 + (o.gira || 0), `<g style="filter:drop-shadow(0 14px 0 rgba(20,10,36,.28))">${(o.atras || []).map(q => vivo(q, p, t)).join('')}${o.svg || o.tipo ? objeto({ tipo:'desenho', ...o }, t) : ''}${(o.partes || []).map(q => vivo(q, p, t)).join('')}</g>`) + estica(VINHETA) + extras(p, t);
+}
 function cenaCine(p, t){
+  if(p.c.close) return cenaClose(p, t);
   const { c, i, desde } = p, L = lente(p, t), treme = [ROT.pov ? [Math.sin(t * .9) * 7, Math.sin(t * 1.7) * 9] : [0, 0]];   // primeira pessoa: a camera respira
   let cima = '';
   if(c.onda){ const a = quando(c.onda, i, desde + .05), [x, y] = c.onda.lugar || [540, 620]; treme.push(tremor(t, a, 26, .5)); cima += ONDA(t, a, x, y, c.onda.texto); }
@@ -284,6 +315,7 @@ PLANOS.forEach((p, n) => { const { c, i, desde } = p; if(i >= nVot) return CUES.
   if(n && PLANOS[n - 1].c.fundo !== c.fundo && !(ROT.pov && c.som)) CUES.push({ k:'whoosh', t:desde });
   if((c.personagens || []).some(x => x.anda)) for(let a = desde + .1; a < p.fim - .15; a += Math.PI / 9) PASSOS.push({ k:'passo', t:a });
   const dt = SOM_DETALHE[String(c.fundo).split(':')[1]]; if(/^detalhe/.test(c.fundo) && dt && PLANOS[n - 1]?.c.fundo !== c.fundo) CUES.push({ k:dt, t:desde + .3 });
+  if(c.close && !c.som && c.close !== PLANOS[n - 1]?.c.close) CUES.push({ k:c.close.faz === 'cai' ? 'impacto' : 'pop', t:desde + (c.close.faz === 'cai' ? .3 : .08) });
   if(c.onda) CUES.push({ k:c.onda.som || (/toc/i.test(c.onda.texto) ? 'toc' : 'impacto'), t:quando(c.onda, i, desde + .05) });
   if(c.tranco) CUES.push({ k:'impacto', t:quando(typeof c.tranco === 'object' ? c.tranco : {}, i, desde + .05) });
   if(c.som) CUES.push({ k:c.som.tipo || c.som, t:quando(typeof c.som === 'object' ? c.som : {}, i, desde + .1) });
@@ -301,11 +333,23 @@ window.confere = () => { for(let t = 0; t < D; t += .1){ const s = desenha(t), m
 window.deita = v => { LARGO = v; Object.assign(stage.style, v ? { width:'1920px', height:'1080px' } : { width:'1080px', height:'1920px' }); };
 let SEM_LEG = false;
 window.mostra = (t, semLegenda) => { SEM_LEG = !!semLegenda; stage.innerHTML = desenha(t); };
-// capa deitada: rosto gigante de um lado, frase do outro e a coisa da historia embaixo dela; nada tampa o rosto
-window.capa = (n, k) => { const p = PLANOS.find(x => x.i === n - 1), t = p.fim - .1, c = p.c, l = k.texto.split('|'), o = k.objeto || (c.objetos || []).find(x => !x.em), quem = k.quem || (c.personagens || [])[0]?.quem;
-  if(!quem) throw new Error(`capa: a cena ${n} não tem personagem; escolha outra ou diga "quem"`);
-  const s = Math.min(o ? 235 : 290, 1120 / Math.max(...l.map(q => largura(1, q)))), y0 = o ? 90 : 540 - s * l.length * .52, rosto = pessoas({ ...p, desde:p.t, c:{ fundo:'', personagens:[{ quem, pose:k.pose || 'susto', lugar:[0, 1, 0] }] } }, t);
-  stage.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><g style="filter:blur(9px) saturate(1.25) brightness(${/noite|apagada|porta|detalhe/.test(c.fundo) ? 1.15 : .92})"><g transform="translate(960 540) scale(.95) translate(-540 -960)">${cenario(c.fundo, t)}</g></g><ellipse cx="1420" cy="560" rx="620" ry="640" fill="#ffe23d" opacity=".28" style="filter:blur(60px)"/>`
-    + (o ? `<ellipse cx="600" cy="${y0 + s * l.length * 1.04 + 235}" rx="470" ry="400" fill="#fff3c4" opacity=".6" style="filter:blur(50px)"/>` : '') + G(1450, 905, 1.95, 0, `<g transform="translate(0 -998)">${rosto}</g>`) + (o ? G(600, y0 + s * l.length * 1.04 + 235, 1.5, -5, objeto(o, t)) : '')
-    + l.map((q, i) => G(620, y0 + s * (i + .5) * 1.04, 1, -3, texto(0, s * .35, s, esc(q), i ? '#fff' : '#ffe23d', contorno(s * .2)))).join('') + '</svg>'; };
+// capa (em pe e deitada): raios, rosto gigante recortado, a coisa da historia enorme e ate 5 palavras. Sem gente na historia (primeira pessoa), a propria cena vira a capa
+const RECORTE = 'filter:' + [[9, 0], [-9, 0], [0, 9], [0, -9]].map(([x, y]) => `drop-shadow(${x}px ${y}px 0 #fff)`).join(' ') + ' drop-shadow(0 18px 0 rgba(20,10,36,.45))';
+window.capa = (k = ROT.capa || {}) => {
+  UID = 0; const titulo = ROT.textos.shorts_titulo, forte = (titulo.replace(/\(.*?\)/g, '').match(/(?:R\$ ?)?[\d.,]*\d|\b[A-ZÀ-Ú]{3,}\b/g) || []).slice(0, 2).join('|') || titulo.split(/\s+/).slice(0, 3).join(' ');   // roteiro sem capa: as palavras fortes do titulo
+  const l = (k.texto || forte).toUpperCase().split('|'), p = PLANOS.find(x => x.i === (k.cena || 1) - 1), t = p.fim - .1, c = p.c, todas = ROT.cenas, W = LARGO ? 1920 : 1080, H = LARGO ? 1080 : 1920;
+  const quem = k.quem || c.personagens?.[0]?.quem || todas.find(x => x.personagens?.length)?.personagens[0].quem, visto = c.close || (k.cena ? null : todas.find(x => x.close)?.close), solto = visto && { tipo:'desenho', svg:(visto.svg || '') + (visto.partes || []).filter(q => !q.ate).map(q => G(q.x || 0, q.y || 0, q.tam || 1, q.gira || 0, q.svg)).join('') };
+  const o = k.objeto !== undefined ? k.objeto : (c.objetos || []).find(x => !x.em) || (visto?.tipo ? visto : solto), larg = Math.max(...l.map(q => largura(1, q))), s = Math.min(LARGO ? (o ? 235 : 290) : 270, (LARGO ? quem ? 1120 : 900 : 960) / larg), bloco = s * l.length * 1.04;
+  const frase = (x, y, cor) => l.map((q, i) => G(x, y + s * (i + .5) * 1.04, 1, -3, texto(0, s * .35, s, esc(q), i === l.length - 1 && l.length > 1 ? '#fff' : cor, contorno(s * .22)))).join('');
+  let dentro;
+  if(!quem) dentro = `<rect width="${W}" height="${H}" fill="#07040d"/><g style="filter:brightness(1.35) saturate(1.25)">` + (LARGO ? `<g transform="translate(1330 540) scale(${ZL * 1.1}) translate(-540 ${-YL})">${cena(p, t)}</g>` : `<g transform="translate(0 400)">${cam(1.05, 540, 960, 0, 0, cena(p, t))}</g>`)   // a cena sai de baixo do texto
+    + `</g><linearGradient id="cpe" x1="0" y1="0" ${LARGO ? 'x2="1" y2="0"' : 'x2="0" y2="1"'}><stop offset=".45" stop-color="#07040d" stop-opacity=".92"/><stop offset="1" stop-color="#07040d" stop-opacity="0"/></linearGradient><rect width="${LARGO ? 1150 : W}" height="${LARGO ? H : 960}" fill="url(#cpe)"/>` + frase(LARGO ? 500 : 540, LARGO ? 540 - bloco / 2 : 250, '#ff4a3d');
+  else {
+    const rosto = pessoas({ ...p, desde:p.t, c:{ fundo:'', personagens:[{ quem, pose:k.pose || 'susto', lugar:[0, 1, 0] }] } }, t), cor = pega(CORES, k.cor || (SUS ? 'vermelho' : ({ pensao:['roxo', 'azul', 'rosa'], padaria:['amarelo', 'verde', 'laranja'] }[ROT.serie] || ['azul'])[titulo.length % 3] || 'azul'), 'cor da capa');
+    const cx = LARGO ? 1450 : o ? 690 : 540, cy = LARGO ? 905 : o ? 1690 : 1830, ox = LARGO ? 600 : 345, oy = LARGO ? (o ? 90 + bloco + 235 : 0) : 1500;
+    dentro = `<g transform="translate(${W / 2} ${H / 2}) scale(${LARGO ? 1.8 : 1}) translate(-540 -960)">${raios(...cor, 3, 540, 1100)}</g><ellipse cx="${cx}" cy="${LARGO ? 845 : 1080}" rx="640" ry="640" fill="#fff3c4" opacity=".5" style="filter:blur(70px)"/>` + `<g style="${RECORTE}">${G(cx, cy, LARGO ? 1.95 : o ? 1.95 : 2.35, 0, `<g transform="translate(0 -998)">${rosto}</g>`)}</g>`
+      + (o ? `<g style="${RECORTE}">${G(ox, oy, LARGO ? 1.5 : 1.25, -7, objeto(o, t))}</g>` : '') + frase(LARGO ? 620 : 540, LARGO ? (o ? 90 : 540 - bloco / 2) : 270, '#ffe23d');
+  }
+  stage.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${dentro}</svg>`;
+};
 document.fonts.load("80px 'Lilita One'").then(f => { if(!f.length) throw new Error('fonte Lilita One não carregou'); mostra(0); window.ready = true; }).catch(e => { window.falha = e.message; });

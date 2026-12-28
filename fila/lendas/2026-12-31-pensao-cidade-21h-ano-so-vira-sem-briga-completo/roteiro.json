@@ -1,0 +1,35 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "formatos": [
+  "16x9"
+ ],
+ "titulo": "O ano só vira se ninguém estiver brigado",
+ "maratona": [
+  "2026-12-31-pensao-cidade-15h-ano-so-vira-sem-briga-parte1",
+  "2026-12-31-pensao-cidade-18h-ano-so-vira-sem-briga-parte2"
+ ],
+ "capa": {
+  "texto": "O ANO|TRAVOU",
+  "quem": "davi",
+  "pose": "susto",
+  "fundo": "cidade_noite",
+  "cor": "roxo",
+  "objeto": {
+   "tipo": "desenho",
+   "svg": "<rect x=\"-230\" y=\"-120\" width=\"460\" height=\"240\" rx=\"40\" fill=\"#241a3a\" stroke=\"#22141f\" stroke-width=\"14\"/><text y=\"44\" font-size=\"130\" text-anchor=\"middle\" fill=\"#ff5a4f\" font-weight=\"900\">23:59</text>"
+  }
+ },
+ "textos": {
+  "youtube_titulo": "O relógio travou em 23:59 por causa de um pudim | História completa 🎆",
+  "descricao": "Nessa cidade, o ano só vira quando ninguém está brigado. E alguém ainda estava.\nHistória completa, com começo, meio e fim. História inventada.\n\nCom quem você faria as pazes hoje?\n#anonovo #historiaanimada #desenhoanimado",
+  "tags": [
+   "ano novo",
+   "réveillon",
+   "história completa",
+   "história animada",
+   "desenho animado",
+   "perdão"
+  ]
+ }
+}

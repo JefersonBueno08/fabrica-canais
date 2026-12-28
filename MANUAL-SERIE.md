@@ -11,6 +11,25 @@ Os dois canais agora são novelas em desenho animado, com personagens fixos, em 
 | Lendas do Brasil, às 20:00 | `fila/lendas/` | O Novo Léo (30 dias, seção 1.3) | `leo` |
 | Grana com Nico | `fila/nico/` | Padaria da Cida | `padaria` |
 
+## 000. DOIS FORMATOS, CAPA E DESENHO (ordem do dono, 28/12/2026). Vale acima de todo o resto, inclusive do pedido da tarefa
+**1. Toda história sai em pé e deitada, sem exceção.** O sistema grava e publica os dois sozinho.
+- História inteira (soltas do Nico, Léo, completas do Lendas): basta o `shorts` no `agendar.json`; a deitada sai 1 hora depois. As da seção 00 continuam com `"longo"` às 19:00.
+- **História em partes:** no mesmo dia em que escrever a última parte, crie também a pasta `...-completo` com `maratona`, `capa` e `textos` (modelo: `fila/lendas/2027-01-02-pensao-cidade-21h-carta-do-futuro-completo/`). Sem ela, a história fica sem versão deitada. Em partes do mesmo dia, ela sai às 21:00; na votada de 3 dias, às 14:00 do dia seguinte ao Final.
+- Escreva sempre `textos.youtube_titulo` (até 70 letras, com o problema em primeira pessoa). É o título da versão deitada.
+- O em pé vai para YouTube, TikTok e Instagram; o deitado, para o YouTube. `"instagram": true` não muda mais nada.
+
+**2. `capa` é obrigatória em todo roteiro**, no topo: `{"texto": "LINHA 1|LINHA 2", "cena": N, "quem": "...", "objeto": {...}}`. O sistema desenha as duas: em pé (TikTok e Instagram) e deitada (YouTube).
+- `texto`: 2 linhas de até 12 letras que dão curiosidade **sozinhas**: "ELA COMEU|A PADARIA", "EU SUMI|DA FOTO". Nunca o título, "PARTE 1" ou o nome do canal.
+- `quem`: quem sofre. `objeto`: a coisa mais estranha da história, um desenho grande e simples que se entende em miniatura (`{"tipo": "desenho", "svg": "..."}`, cerca de 400 por 400, centro em 0,0). `"objeto": null` tira. `cor` (opcional): laranja, amarelo, rosa, verde, azul, vermelho, roxo.
+- Na primeira pessoa não há rosto: a capa é a própria cena `N`. Escolha a mais assustadora e clara.
+- Não repita texto, objeto nem rosto das últimas 5 capas do canal. Confira `capa-em-pe.png` e `thumb-youtube.png`, que saem com `--so-fotos`.
+
+**3. A tela mostra o que está sendo dito, de perto e se mexendo.** Nas histórias com personagem, em pelo menos metade das cenas use `close` no lugar de gente parada falando. Leia dois exemplos antes: `fila/lendas/2026-12-31-pensao-cidade-08h-relogio-no-zero/roteiro.json` e `fila/nico/2026-12-31-padaria-cidade-12h-dinheiro-some-meia-noite/roteiro.json`.
+- `"close": {"svg": "...", "partes": [{"svg": "...", "x": 0, "y": 0, "tam": 1, "faz": "gira", "quando": "palavra"}], "atras": [...]}`. `faz`: gira, balanca, pula, treme, entra, desliza, carimba, brota, voa, pinga, sobe. `quando` e `ate` são palavras da fala: a parte aparece e some na hora certa.
+- Em toda cena, alguma coisa acontece por causa da fala. Desenho parado não vale.
+
+**4. História que prende**, como os perfis de terror que passam de 1 milhão: perigo na primeira frase, uma pista mostrada cedo ("guarda esse detalhe") que resolve tudo no final, uma prova pior a cada 10 segundos, virada que dá para ver, e um final que emociona ou arrepia. Exemplo inteiro: `fila/lendas/2027-01-01-pensao-cidade-08h-gps-nao-olhe/roteiro.json`. Copie a construção, nunca a história.
+
 ## 00. A HISTÓRIA QUE VALE (ordem do dono, 27/12/2026). Esta seção vale acima de todo o manual, do MODELO-CIDADE.md e do pedido da tarefa
 O dono reprovou o conteúdo: "sem sentido, uma pior que a outra". Lidas em sequência, as histórias eram sempre a mesma: regra estranha, três piadinhas, "só a minha vó...", segredo fofo, lição, pergunta. **Esse molde está proibido.**
 
@@ -101,6 +120,7 @@ Substitui a trilogia "Nunca...". O que já está na fila até 02/01/2027 sai com
 - `detalhe:cameras` (as quatro telas) e `detalhe:camera:GARAGEM`, `:ESCADA`, `:CORREDOR` (porta aberta), `:PORTARIA` (cadeira vazia), `:ELEVADOR` (homem de costas), `:RASGO`, `:OLHA` (ele olha para você).
 - `detalhe:visor` (o número do andar; precisa de `andar`), `detalhe:porta:ABRE`, `:ABERTA`, `:ESCONDE` (o homem esconde um braço).
 - Todos os outros detalhes também servem e já são vistos pelos seus olhos: `macaneta`, `fresta`, `olho`, `janela`, `espelho`, `corredor`, `celular:TEXTO`, `relogio:02h10`, `cama`, `tranca`, `escada`, `portao`, `luz`, `pegadas`, `armario` (ou `:FECHADO`, `:MAO`, `:OLHOS`, `:ABERTO`), `dentro`, `quarto` (ou `:VAZIO`, `:FECHADO`). **O desenho mostra o que a fala diz:** história de casa usa estes; interfone, câmeras e elevador só em prédio. Nunca o mesmo desenho em 3 cenas seguidas.
+- Dentro do carro: `estrada` (ou `:RAPIDO`, `:POSTO`, `:FREIO`, `:VOA`), `gps:TEXTO` (verde com número ou `CASA`, vermelho com o resto; `_` quebra a linha; `:OFF` apagado), `retrovisor:VAZIO`, `:EMBACA`, `:DEDO`, `:OLHOS`, `:MAO`, `cinto:ACESO`, `:APAGA`, `cabo` (ou `:LIGA`).
 - **Som:** nada de música, nunca, em nenhum canal (ordem do dono). Efeitos discretos em `"som"`: `interfone`, `chiado`, `elevador`, `ding`, `coracao`, `ranger`, `pingo`, `sopro`, `passo`, `toc`, `papel`.
 
 **O deitado completo:** `fila/lendas/<dia 4>-pensao-cidade-14h-<assunto>-completo/` com `agendar.json` `{ "longo": "<dia 4>T14:00:00-03:00" }`; copie o `roteiro.json` de `fila/lendas/2027-01-01-pensao-cidade-14h-guarda-roupa-completo/` e troque `maratona` (as 3 pastas), `capa` e `textos`.
@@ -125,14 +145,14 @@ Substitui a trilogia "Nunca...". O que já está na fila até 02/01/2027 sai com
 
 | Hora | O que é | Vai pro Instagram? |
 |---|---|---|
-| 08:00 | história solta em pé, **feita a partir do radar de virais** (seção 1.2) | não |
-| 12:00 | **história "Na minha cidade"** (história solta no modelo novo, seção 1.1) | sim (`"instagram": true`) |
+| 08:00 | história solta em pé, **feita a partir do radar de virais** (seção 1.2) | sim |
+| 12:00 | **história "Na minha cidade"** (história solta no modelo novo, seção 1.1) | sim |
 | 18:00 | episódio da novela, com votação | sim (sozinho) |
 | 20:00 no Lendas | **O Novo Léo**, todo dia de 17/12/2026 a 15/01/2027, com votação (seção 1.3) | sim (sozinho) |
-| 20:00 no Nico | história solta em pé (todos os dias) | não |
-| 19:00, nos dois canais | a história da seção 00, deitada | não |
+| 20:00 no Nico | história solta em pé (todos os dias) | sim |
+| 19:00, nos dois canais | a história da seção 00, deitada | não (deitado só no YouTube) |
 
-Todos os em pé vão pro TikTok do canal.
+Todos os em pé vão pro TikTok do canal e pro Instagram.
 
 ### Longo da semana (domingo, 10:00, nos dois canais; o que entra é o da seção 00)
 No Lendas, a de 16/12/2026 às 20:00 ainda sai; a partir de 17/12 é só no domingo às 10:00, em ordem do dono, e junta só episódios da pensão.

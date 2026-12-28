@@ -1,4 +1,5 @@
 {
+ "capa": {"texto": "PÉ PRA|FORA?", "objeto": {"tipo": "desenho", "svg": "<g stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\"><path d=\"M-250 -60H60Q110 -60 110 0V70H-250Z\" fill=\"#5fb0e6\"/><path d=\"M60 -40H190Q200 -150 236 -160Q280 -160 276 -60L268 60Q262 84 230 84H60Z\" fill=\"#e0a070\"/><path d=\"M-250 70H170V150H-250Z\" fill=\"#8a5636\"/></g><path d=\"M200 230q40 -60 0 -110M250 240q40 -60 0 -110\" stroke=\"#e3262e\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>"}},
  "serie": "pensao",
  "modelo": "suspense",
  "avulso": true,

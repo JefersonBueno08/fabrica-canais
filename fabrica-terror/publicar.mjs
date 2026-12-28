@@ -118,7 +118,7 @@ async function subirTT(arquivo, legenda) {
   // É o jeito de usar enquanto o app não passa na análise (post direto só vale pra conta privada).
   const rascunho = (env.TT_MODO || "") === "rascunho";
   const r0 = await fetch(`https://open.tiktokapis.com/v2/post/publish/${rascunho ? "inbox/video" : "video"}/init/`, { method: "POST", headers: H, body: JSON.stringify(rascunho ? { source_info: fonte } : {
-    post_info: { title: legenda.slice(0, 2200), privacy_level: priv, disable_comment: false, disable_duet: false, disable_stitch: false, video_cover_timestamp_ms: 1500, is_aigc: true },
+    post_info: { title: legenda.slice(0, 2200), privacy_level: priv, disable_comment: false, disable_duet: false, disable_stitch: false, video_cover_timestamp_ms: ep.capa_ms || 1500, is_aigc: true },
     source_info: fonte,
   }) });
   const ini = await (await ok(r0, "início do envio TikTok")).json();
@@ -137,7 +137,7 @@ async function subirTT(arquivo, legenda) {
 // ---------------- execução
 const tarefas = [];
 if (quer("--shorts")) tarefas.push(["youtube_shorts", vid9, () => subirYT(vid9, tx.shorts_titulo || ep.titulo, false)]);
-if (quer("--longo")) tarefas.push(["youtube_longo", vid16, () => subirYT(vid16, tx.youtube_titulo || ep.titulo, true)]);
+if (quer("--longo")) tarefas.push(["youtube_longo", vid16, () => subirYT(vid16, tx.youtube_titulo || tx.shorts_titulo || ep.titulo, true)]);
 for (const d of destinos.filter((x) => x.startsWith("--corte="))) { const n = +d.slice(8), arq = path.join(RES, `${nome}-corte${n}-9x16.mp4`); tarefas.push([`youtube_corte${n}`, arq, () => { tx.descricao = `${(tx.descricao || "").split("\n\nCapítulos:")[0]}\n\nHistória completa no canal${reg.youtube_longo?.link ? ": " + reg.youtube_longo.link : ""}.`; return subirYT(arq, tx.cortes[n - 1].titulo, false); }]); }
 if (tem("--divulgar")) { const arq = path.join(RES, `${nome}-corte1-9x16.mp4`); tarefas.push(["youtube_divulga_lendas", arq, () => { tx.descricao = `Um pedaço de uma história do nosso canal novo, o Vai Que, Juca.\n\nHistória completa${reg.youtube_longo?.link ? ": " + reg.youtube_longo.link : " no canal"}\nInscreva-se: https://www.youtube.com/@vaiquejuca`; return subirYT(arq, tx.cortes[0].titulo, false); }]); }   // só com --divulgar: chaves do Lendas
 if (quer("--tiktok")) tarefas.push(["tiktok", vid9, () => subirTT(vid9, tx.tiktok || ep.titulo)]);

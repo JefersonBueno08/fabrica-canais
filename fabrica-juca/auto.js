@@ -71,6 +71,15 @@ const FORMA = { p:([d, c, w]) => P(caminho(d), tinta(c, '#fff'), num(w, 10)), l:
 // texto em ate 3 linhas (separadas por |), centrado em y e do tamanho que cabe em larg
 const escrito = (o, y, larg, max, cor) => { const l = String(o.texto ?? '').split('|'), s = Math.min(max, larg / (Math.max(2, ...l.map(q => q.length)) * .56)); return l.map((q, i) => texto(0, y + s * .35 + (i - (l.length - 1) / 2) * s * 1.15, s, esc(q), cor)).join(''); };
 const ALCA = 'M-100 -330q-110 10 -80 100t100 60M100 -330q110 10 80 100t-100 60';
+// o circulo de giz visto de cima, sendo riscado: valor = ate onde vai (0 a 1), parte = de onde comeca, seg = quanto demora; texto "quebra" parte o giz, "dedo" risca sem giz
+const CIRCULO = (o, t, u) => {
+  const seg = num(o.seg, 1.6), q = prog(u, 0, seg), k = lerp(num(o.parte, 0), num(o.valor, 1), q), a = k * Math.PI * 2 - Math.PI / 2, tr = q < 1 ? Math.sin(t * 38) * 4 : 0, x = Math.cos(a) * 285 + tr, y = Math.sin(a) * 285 + tr, C = 2 * Math.PI * 285, br = k >= 1 ? 1 : 0, cai = o.texto === 'quebra' ? prog(u, seg, .5) : 0;
+  return '<rect x="-2000" y="-2000" width="4000" height="4000" fill="#7c879b"/>' + [...Array(46)].map((_, i) => `<ellipse cx="${(i * 383) % 1500 - 750}" cy="${(i * 271) % 2100 - 1050}" rx="${14 + i % 4 * 9}" ry="${6 + i % 3 * 4}" fill="${i % 3 ? '#6b7689' : '#93a0b5'}"/>`).join('') + '<path d="M-2000 -520H2000M-2000 560H2000M-470 -2000V2000M480 -2000V2000" stroke="#657084" stroke-width="12"/>'
+    + (br ? `<circle r="${300 + Math.sin(t * 9) * 12}" fill="#ffe23d" opacity="${.3 + Math.sin(t * 9) * .1}"/>` : '') + `<g transform="rotate(-90)"><circle r="285" fill="none" stroke="#ffd02e" stroke-width="40" stroke-dasharray="${C * k} ${C}" stroke-linecap="round"/><circle r="285" fill="none" stroke="#fff3b0" stroke-width="12" stroke-dasharray="${C * k} ${C}" stroke-linecap="round"/></g>`
+    + [...Array(7)].map((_, i) => `<circle cx="${x + Math.sin(i * 9 + t * 11) * 60}" cy="${y + Math.cos(i * 5 + t * 13) * 46}" r="${5 + i % 3 * 3}" fill="#ffe88a" opacity="${q < 1 ? .9 : 0}"/>`).join('')
+    + (cai ? G(x - 150 * cai, y + 40 + 90 * cai, 1, -200 * cai, R(-26, -46, 52, 92, '#ffd02e', 8, 11)) : '') + G(x, y, 1, 0, '<path d="M70 70L330 900" stroke="#22141f" stroke-width="190" stroke-linecap="round"/><path d="M70 70L330 900" stroke="#8d5a3b" stroke-width="164" stroke-linecap="round"/><path d="M190 460L330 900" stroke="#22141f" stroke-width="232"/><path d="M196 480L330 900" stroke="#17b3a0" stroke-width="206"/>'
+      + (o.texto === 'dedo' ? '' : G(0, 0, 1, -24, R(-27, o.texto === 'quebra' && cai ? -30 : -84, 54, o.texto === 'quebra' && cai ? 90 : 150, '#ffd02e', 8, 12))) + [[-34, 44, -40], [-6, 26, -26], [38, 22, -12]].map(([a, b, r]) => G(a, b, 1, r, '<rect x="-27" y="-34" width="54" height="118" rx="27" fill="#8d5a3b" stroke="#22141f" stroke-width="11"/>')).join(''));
+};
 const COISAS = {
   chinelo:[() => CHINELO(0, 0, 1, 0), 'c', .34], par_de_chinelos:[() => PAR(0, 0, 1), 'c', .25], ovo:[() => OVO(0, 0, 1), 'c', .9], ovo_quebrado:[() => OVO_QUEBRADO(0, 0, 1), 'b', .6], caixa:[o => R(-170, -230, 340, 230, '#d6a968', 6, 11) + R(-34, -230, 68, 230, '#f0d9a8', 0, 7) + (o.texto ? R(-140, -155, 280, 90, '#fffaf0', 6, 7) + escrito(o, -110, 250, 62, '#8a3f24') : ''), 'b', .6],
   onibus:[(o, t) => ONIBUS(0, 0, 1, t, { m:'olha' }), 'b', .2], onibus_frente:[(o, t) => ONIBUS_FRENTE(0, 0, 1, t, { m:'olha' }), 'b', .2], carro:[(o, t) => CARRO(0, 0, 1, tinta(o.cor, '#f0512d'), t, o.alarme), 'b', .3], trator:[(o, t) => TRATOR(0, 0, 1, t), 'b', .3], barraca:[(o, t) => BARRACA(0, 0, 1, 1, t, o.texto === 'ovos' ? OVOS : FRUTAS(tinta(o.cor, '#ff8a2b'))), 'b', .3],
@@ -83,6 +92,7 @@ const COISAS = {
   porta:[o => R(-160, -560, 320, 560, '#3a3348', 8, 13) + (o.texto === 'aberta' ? P('M-160 -560L-300 -520V40L-160 0Z', tinta(o.cor, '#2f9e77'), 13) : R(-160, -560, 320, 560, tinta(o.cor, '#2f9e77'), 8, 13) + `<circle cx="110" cy="-270" r="17" fill="#ffc21a" stroke="${INK}" stroke-width="8"/>`), 'b', .2],
   dinheiro:[o => [2, 1, 0].map(i => G(i * 10, -i * 22, 1.3, -i * 2, NOTA(esc(o.texto || '100'), '#8fd0a0', '#2a6b3c'))).join(''), 'c', .6], moeda:[o => MOEDA(0, 0, 3.4, esc(o.texto || '1')), 'c', .35], bola:[() => `<circle r="120" fill="#fffaf0" stroke="${INK}" stroke-width="12"/>` + P('M0 -46L44 -14L27 37H-27L-44 -14Z', INK, 4) + [0, 72, 144, 216, 288].map(a => `<path d="M0 -46V-112" stroke="${INK}" stroke-width="9" transform="rotate(${a})"/>`).join(''), 'c', .6],
   livro:[o => R(-150, -200, 300, 400, tinta(o.cor, '#3d7bff'), 12, 12) + R(-150, -200, 44, 400, '#22141f', 8, 6) + (o.texto ? G(22, 0, 1, 0, escrito(o, 0, 220, 70, '#fff')) : ''), 'c', .4], trofeu:[() => `<path d="${ALCA}" fill="none" stroke="${INK}" stroke-width="40"/><path d="${ALCA}" fill="none" stroke="#e09a0c" stroke-width="20"/>` + P('M-120 -370H120Q120 -150 30 -120V-60H90V0H-90V-60H-30V-120Q-120 -150 -120 -370Z', '#ffc21a', 12), 'b', .5],
+  circulo:[(o, t, u) => CIRCULO(o, t, u), 'c', 0],
   estrela:[() => P('M0 -170L50 -56L170 -45L79 38L106 158L0 95L-106 158L-79 38L-170 -45L-50 -56Z', '#ffc21a', 12), 'c', .4], coracao:[o => P('M0 150C-220 -10 -150 -170 -70 -160C-20 -158 0 -110 0 -90C0 -110 20 -158 70 -160C150 -170 220 -10 0 150Z', tinta(o.cor, '#e8363d'), 12), 'c', .4], seta:[o => P('M-170 -45H40V-120L190 0L40 120V45H-170Z', tinta(o.cor, '#e8363d'), 13), 'c', .4],
   fogo:[(o, t) => G(0, 0, [1, 1 + Math.sin(t * 13) * .06], Math.sin(t * 9) * 2, P('M-130 0C-190 -140 -90 -190 -80 -310C-20 -270 0 -220 10 -170C40 -220 50 -270 40 -370C150 -280 190 -110 120 0Z', '#ff6b3d', 12) + P('M-66 0C-100 -80 -40 -120 -30 -190C30 -140 90 -80 60 0Z', '#ffc21a', 1)), 'b', .3], pedra:[() => chapado('M-190 0L-160 -150L-50 -230L90 -210L180 -90L190 0Z', '#8d8798', '#6f6a7d', -20, -10, 12), 'b', .4],
   lampada:[(o, t) => `<circle r="230" fill="#fff6c9" opacity="${.3 + Math.sin(t * 5) * .08}"/>` + P('M-60 90Q-130 20 -120 -50Q-100 -160 0 -160T120 -50Q130 20 60 90Z', '#ffe23d', 12) + R(-56, 90, 112, 70, '#7c8aa8', 10, 11), 'c', .4], mochila:[o => `<path d="M-60 -330q0 -80 60 -80t60 80" fill="none" stroke="${INK}" stroke-width="22"/>` + P('M-150 0V-230Q-150 -340 0 -340T150 -230V0Z', tinta(o.cor, '#e8363d'), 12) + R(-96, -150, 192, 120, '#fff3dc', 14, 10), 'b', .5],
@@ -122,9 +132,19 @@ function plano(c, nome, k){
 const LUGSELO = { cima:[960, 200], esquerda:[430, 270], direita:[1490, 270], baixo:[960, 930], centro:[960, 560], baixo_esquerda:[430, 900], baixo_direita:[1490, 900] };
 const EFEITOS = { confete:(u, t) => CONFETE(u, t), clarao:u => CLARAO(u), linhas:(u, t) => LINHAS(t, -1, .5), escurece:(u, t, k) => TURVO('#0c0620', eIO(k) * .8), sombra:() => TURVO('#1a1450', .35), lembranca:() => TURVO('#ffcf6b', .28), perigo:(u, t) => TURVO('#ff2d2d', .16 + Math.sin(t * 7) * .1),
   chuva:(u, t) => TURVO('#1c2a5a', .22) + [...Array(70)].map((_, i) => `<path d="M${(i * 283) % 2000 - 40} ${((i * 211 + t * 1900) % 1300) - 100}l-12 70" stroke="#bfe6ff" stroke-width="6" opacity=".7" stroke-linecap="round"/>`).join('') };
-const selo = (s, u) => { const q = typeof s === 'string' ? { texto:s } : s, [x, y] = acha(LUGSELO, q.onde || 'cima', 'lugar do selo'); return SELO(u - num(q.atraso, .1), esc(q.texto), x, y, Math.min(num(q.tam, 170), (/esquerda|direita/.test(q.onde || '') ? 760 : 1700) / (Math.max(2, q.texto.length) * .56)), tinta(q.cor, '#ffe23d'), num(q.gira, -3)); };
+// em pe: a tela mostra x de 420 a 1500 e y de -520 a 1400; gente e coisas da cena sao enquadradas juntas
+let EMPE = false;
+const todo = s => EMPE ? `<g transform="translate(960 540) scale(2) translate(-960 -540)">${s}</g>` : s;
+function emPe(c, [z, x, y]){
+  const l = c.em === undefined ? [...(c.pessoas || []).map((p, i) => [posX(p, .5), 190]), ...(c.coisas || []).flatMap(o => [[num(o.x, 960), Math.min(400, 270 * num(o.tam, 1))], ...(o.faz === 'vai' ? [[num(o.ate?.[0], 960), Math.min(400, 270 * num(o.tam, 1))]] : [])])] : [];
+  if((c.coisas || [])[0]?.tipo === 'circulo') return [1.42, 960, 560];
+  if(l.length < 2) return [Math.max(z, 1.35), x, y];
+  const e = Math.min(...l.map(q => q[0] - q[1])), d = Math.max(...l.map(q => q[0] + q[1])); return [clamp(1080 / (d - e), .72, Math.max(z, 1.35)), (e + d) / 2, y];
+}
+const selo = (s, u) => { const q = typeof s === 'string' ? { texto:s } : s, [x, y] = acha(LUGSELO, q.onde || 'cima', 'lugar do selo'); if(EMPE) return SELO(u - num(q.atraso, .1), esc(q.texto), 960, -130, Math.min(200, 900 / (Math.max(2, q.texto.length) * .56)), tinta(q.cor, '#ffe23d'), num(q.gira, -3)); return SELO(u - num(q.atraso, .1), esc(q.texto), x, y, Math.min(num(q.tam, 170), (/esquerda|direita/.test(q.onde || '') ? 760 : 1700) / (Math.max(2, q.texto.length) * .56)), tinta(q.cor, '#ffe23d'), num(q.gira, -3)); };
 function balao(c, a, b){   // do lado da cabeca de quem fala, sem sair da tela
   const p = (c.pessoas || []).find(q => q.quem === c.balao.em) || falha(`balao "em": "${c.balao.em}" nao esta na cena`), w = Math.max(260, c.balao.texto.length * 32 + 90), [hx, hy, hs] = cabeca(c, p, .5), s = (a[0] + b[0]) / 2, x = (hx - (a[1] + b[1]) / 2) * s + 960, y = (hy - (a[2] + b[2]) / 2) * s + 540, l = x < 960 ? 1 : -1;
+  if(EMPE){ const f = Math.min(1, 1020 / w); return G(960, clamp(y - 300 * hs * s, -250, 700), f, 0, BALAO(0, 0, w, esc(c.balao.texto), 56, clamp(x - 960, 80 - w / 2, w / 2 - 100))); }
   return BALAO(clamp(x + l * (170 * hs * s + w / 2), w / 2 + 30, 1890 - w / 2), clamp(y - 120 * hs * s, 130, 900), w, esc(c.balao.texto), 56, -l * (w / 2 - 70));
 }
 function desenhaCena(c, u, t, k){
@@ -132,13 +152,14 @@ function desenhaCena(c, u, t, k){
   if(c.publico) acha(MBOCA, c.publico, 'publico');
   const dentro = acha(LUGARES, lugar(c), 'fundo')(t, !!c.noite, separa(c.fundo)[1], c) + pinta(cs.filter(o => !o.frente)) + (c.pessoas || []).map(p => pessoa(c, p, u, t, k)).join('') + pinta(cs.filter(o => o.frente));
   let a = plano(c, cam, 0), b = plano(c, mv === 'mergulho' ? 'rosto' : cam, 1);
+  if(EMPE){ a = emPe(c, a); b = emPe(c, b); }
   if(mv === 'entra') b[0] *= 1.09;
   if(mv === 'parada') b[0] *= 1.02;
   if(mv === 'sai') a[0] *= 1.12;
   if(mv === 'direita') b[1] += 110 / b[0];
   if(mv === 'esquerda') b[1] -= 110 / b[0];
   const cai = cs.find(o => o.faz === 'cai' && !o.leve), d = cai ? treme(u, num(cai.atraso, 0) + .22, 34) : c.treme ? [Math.sin(t * 50) * 5, Math.cos(t * 43) * 6] : [0, 0];
-  return Z(mv === 'mergulho' ? eIO(k) : k, a, b, dentro, d) + (c.efeitos || []).map(e => acha(EFEITOS, e, 'efeito')(u, t, k)).join('') + (c.faixa ? FAIXA(u, esc(c.faixa), 110 + c.faixa.length * 35) : '')
+  return Z(mv === 'mergulho' ? eIO(k) : k, a, b, dentro, d) + todo((c.efeitos || []).map(e => acha(EFEITOS, e, 'efeito')(u, t, k)).join('')) + (c.faixa ? G(EMPE ? 380 : 0, EMPE ? -330 : 0, 1, 0, FAIXA(u, esc(c.faixa), 110 + c.faixa.length * 35)) : '')
     + (c.balao ? balao(c, a, b) : '') + [].concat(c.selo || []).map(s => selo(s, u)).join('');
 }
 
@@ -164,6 +185,14 @@ ROT.capitulos.forEach((cap, ic) => {
     F(null, '', [(u, t) => RAIOS('#1677c9', '#2fb6ff', t) + CLARAO(u) + [270, 1650].map((x, i) => G(x, ap === 'b' ? 760 : 580, num(o.tam, 1) * .6, (i ? 8 : -8) + Math.sin(t * 3 + i) * 3, fn(o, t, 9))).join('') + LOGO(u, 960, 250, 1.25) + l.map(([x, y, s, c], i) => SELO(u - .25 - i * .15, esc(x), 960, y, Math.min(s, 1080 / (x.length * .56)), c, i === 1 ? -2 : 0)).join('')], { dur:2.3, s:[['batida', '+0'], ['brilho', '+.5']] }); fundoAntes = '';
   }
 });
+// capa em pe de cada corte: Juca gigante de susto e a coisa da historia embaixo do texto. k = corte ("capa": "LINHA|LINHA", "coisa": {...})
+const COR_CAPA = [['#ff7a3d', '#ff9a55'], ['#7a3fd0', '#9359e8'], ['#1677c9', '#2f93e6']];
+function CAPA_EM_PE(k, n){
+  ONDE_ERRO = 'capa do corte'; const c = ROT.capa, o = k.coisa || c.coisa, [f, ap] = acha(COISAS, o.tipo, 'coisa'), l = String(k.capa || c.texto).toUpperCase().split('|'), s = Math.min(270, 960 / (Math.max(...l.map(q => q.length)) * .58));
+  const rec = 'filter:' + [[9, 0], [-9, 0], [0, 9], [0, -9]].map(([x, y]) => `drop-shadow(${x}px ${y}px 0 #fff)`).join(' ') + ' drop-shadow(0 18px 0 rgba(20,10,36,.45))';
+  return RAIOS(...COR_CAPA[(n + ROT.titulo.length) % 3], 3, 540, 1100) + `<ellipse cx="640" cy="1120" rx="640" ry="640" fill="#fff3c4" opacity=".5" style="filter:blur(70px)"/><g style="${rec}">${JUCA({ t:0, x:690, y:2420, s:1.75, pose:'susto', ...acha(CARAS, k.cara || 'susto', 'cara')(0), olhar:[-.6, .3], semSombra:1 })}</g><g style="${rec}">${G(330, ap === 'b' ? 1720 : 1520, Math.min(1.25, num(o.tam, 1)), num(o.gira, -7), f(o, 0, 9))}</g>`
+    + l.map((q, i) => G(540, 270 + s * (.5 + i) * 1.04, 1, -3, texto(0, s * .35, s, esc(q), i && i === l.length - 1 ? '#fff' : '#ffe23d', contorno(s * .22)))).join('');
+}
 // capa: com "cena", o momento mais forte da historia; sem ela, Juca grande na esquerda e a coisa na direita. Ate 2 linhas de texto
 function CAPA(){
   ONDE_ERRO = 'capa'; const c = ROT.capa, o = c.coisa, [f, ap] = acha(COISAS, o.tipo, 'coisa'), l = String(c.texto).split('|'), x = 1330, s = Math.min(l.length > 1 ? 190 : 290, 1080 / (Math.max(...l.map(q => q.length)) * .58));

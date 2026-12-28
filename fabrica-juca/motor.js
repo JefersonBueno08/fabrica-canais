@@ -1,6 +1,6 @@
 // Motor do video longo: junta falas (tempos.json) e cenas, e desenha qualquer instante t em 1920x1080.
 const EP = window.EP || null, palco = document.getElementById('palco');
-let agora = { i:-1, t:0 };
+let agora = { i:-1, t:0 }, CENA = '';
 // boca de quem esta falando agora; quem esta calado fica com a expressao da cena
 function M(q, calado){
   const f = VIDEO.falas[agora.i]; if(!f || !EP || (f.quem === 'jucap' ? 'juca' : f.quem) !== q) return calado;
@@ -15,7 +15,16 @@ const VINHETA = `<radialGradient id="vin" cx=".5" cy=".48" r=".75"><stop offset=
 function mostra(t){
   UID = 1000; TOPOS = []; agora.t = t; agora.i = EP.T.findIndex(x => t >= x.ini && t <= x.fim);
   let p = PLANOS[0]; for(const q of PLANOS) if(q.t <= t + 1e-6) p = q;
-  const u = t - p.t; palco.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">${p.fn(u, t, clamp(u / (p.fim - p.t)))}${VINHETA}</svg>`;
+  const u = t - p.t; CENA = p.fn(u, t, clamp(u / (p.fim - p.t))); palco.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">${CENA}${VINHETA}</svg>`;
+}
+// corte em pe: a mesma cena desenhada na tela inteira. o = { v:titulo (3 linhas) | null, g:palavras da legenda, j:a que esta sendo dita, fim:linhas da tela final }
+function mostraEmPe(t, o){
+  EMPE = true; mostra(t); const cena = CENA + todo(VINHETA); EMPE = false;
+  const tx = (s, y, m, cor) => G(540, y, 1, 0, texto(0, 0, Math.min(m, 1000 / (s.length * .56)), esc(s), cor, contorno(m * .2))), leg = (o.g || []).join(' ');
+  palco.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"><g transform="translate(-420 520)">${cena}</g>`
+    + (o.v ? tx(o.v[0], 200, 78, '#fff') + tx(o.v[1], 315, 116, '#ffe23d') + tx(o.v[2], 420, 84, '#fff') : '')
+    + (leg ? `<text x="540" y="1500" font-size="${Math.min(120, 960 / (leg.length * .56))}" text-anchor="middle" stroke="#22141f" stroke-width="24" stroke-linejoin="round" paint-order="stroke" xml:space="preserve">${o.g.map((w, i) => `<tspan fill="${i === o.j ? '#ffe23d' : '#fff'}">${esc(w.toUpperCase())}${i < o.g.length - 1 ? ' ' : ''}</tspan>`).join('')}</text>` : '')
+    + (o.fim ? '<rect width="1080" height="1920" fill="#140a24" opacity=".72"/>' + o.fim.map((s, i) => tx(s, 960 + (i - (o.fim.length - 1) / 2) * 210, 180, i % 2 ? '#ffe23d' : '#fff')).join('') : '') + '</svg>';
 }
 // sons com o instante certo; palavra inexistente = erro claro
 function sons(){

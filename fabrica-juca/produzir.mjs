@@ -35,7 +35,8 @@ try {
     await a.p.evaluate(() => { palco.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">${CAPA()}${VINHETA}</svg>`; }); await a.p.screenshot({ path: path.join(pasta, "capa.png") }); roda("ffmpeg", ["-y", "-v", "error", "-i", path.join(pasta, "capa.png"), "-vf", "scale=1280:720:flags=lanczos", path.join(pasta, "thumb-youtube.png")]);
   } else fs.writeFileSync(pasta + "-capitulos.txt", capitulos);
   fs.writeFileSync(ROT ? path.join(pasta, "legenda.srt") : pasta + "-legenda.srt", falas.flatMap((f, i) => { const w = T[i].w, l = []; for (let k = 0; k < w.length; k += 9) { const q = w.slice(k, k + 9); l.push(`${++n}\n${hms(q[0].start, 1)} --> ${hms(q.at(-1).end, 1)}\n${q.map((x) => x.w).join(" ")}\n`); } return l; }).join("\n"));
-  if (FOTOS) {   // folhas: comeco, meio e fim de cada cena, 30 imagens por folha
+  if (process.argv.includes("--so-cortes")) { await a.nav.close(); await cortes({ ROT, falas, T, pasta, saida, abre });
+  } else if (FOTOS) {   // folhas: comeco, meio e fim de cada cena, 30 imagens por folha
     for (const f of fs.readdirSync(pasta)) if (/^folha-/.test(f)) fs.rmSync(path.join(pasta, f));
     const ts = pl.flatMap(([x, y]) => [x + 0.3 * (y - x), y - 0.08]); for (let k = 0; k < ts.length; k += 30) { const l = []; for (const t of ts.slice(k, k + 30)) l.push(await a.foto(t, 80)); spawnSync("ffmpeg", ["-y", "-v", "error", "-f", "image2pipe", "-c:v", "mjpeg", "-i", "-", "-vf", "scale=384:-2,tile=5x6:padding=4", "-frames:v", "1", "-q:v", "4", path.join(pasta, `folha-${String(k / 30 + 1).padStart(2, "0")}.jpg`)], { input: Buffer.concat(l) }); }
   } else {
@@ -50,6 +51,6 @@ try {
     roda("ffmpeg", ["-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", path.join(pasta, "lista.txt"), ...corte, "-i", path.join(pasta, "audio.wav"), "-af", `${L}:measured_I=${j.input_i}:measured_TP=${j.input_tp}:measured_LRA=${j.input_lra}:measured_thresh=${j.input_thresh}:offset=${j.target_offset}:linear=true,aresample=48000`, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-movflags", "+faststart", saida]);
     const d = +spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", saida], { encoding: "utf8" }).stdout; if (Math.abs(d - (ate - de) / FPS) > 0.3) throw new Error(`vídeo com ${d}s, esperado ${(ate - de) / FPS}s`);
     console.log(`pronto em ${((Date.now() - t0) / 60000).toFixed(1)} min: ${saida}`);
-    if (ROT?.cortes && de === 0 && ate === tot) await cortes({ ROT, falas, T, pasta, saida, abre, roda }).catch((e) => console.error("cortes em pé falharam (o vídeo deitado segue):", e.message));
+    if (ROT?.cortes && de === 0 && ate === tot) await cortes({ ROT, falas, T, pasta, saida, abre }).catch((e) => console.error("cortes em pé falharam (o vídeo deitado segue):", e.message));
   }
 } catch (e) { console.error("ERRO:", e.message); process.exitCode = 1; } finally { for (const b of abertos) await b.nav.close().catch(() => {}); }
