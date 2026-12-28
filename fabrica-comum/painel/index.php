@@ -256,7 +256,7 @@ $ultDia = $serieDia ? end($serieDia)['dia'] : null;
 $DADOS = ['diario' => array_map(fn($d) => ['dia' => $d['dia'], 'views' => (int)$d['views'], 'saldo' => (int)$fs($d)], $serieDia),
   'pontos' => array_values(array_map(fn($v) => ['t' => $v['titulo'], 'x' => min(100, round($v['retencao_pct'], 1)), 'y' => (int)$v['views'], 'nova' => isset($novela[$v['id']])], array_filter($shorts, fn($v) => isset($v['retencao_pct'])))),
   'rede' => array_map(fn($S) => array_map(fn($p) => ['t' => $p['titulo'], 'c' => $p['conta'], 'q' => $p['quando'], 'v' => (int)$p['views'], 'r' => $p['likes'] + $p['comentarios']], array_reverse(array_values(array_filter($S['posts'], fn($p) => $p['conta'] !== 'antes')))), ['tiktok' => $TT, 'instagram' => $IG])];
-$MENU = ['Dia a dia' => ['viral' => ['Painel viral', 'ideia'], 'tudo' => ['Hoje em tudo', 'agenda'], 'geral' => ['Início', 'casa'], 'publico' => ['Votos', 'voto'], 'calendario' => ['Agenda', 'agenda'], 'publicados' => ['Publicados', 's-ok']], 'Números' => ['shorts' => ['YouTube', 'youtube'], 'instagram' => ['Instagram', 'instagram'], 'tiktok' => ['TikTok', 'tiktok']], 'Melhorar' => ['funil' => ['Funil e testes', 'funil'], 'radar' => ['Possíveis virais', 'radar'], 'semana' => ['Semana', 'grafico'], ]];
+$MENU = ['Dia a dia' => ['viral' => ['Painel viral', 'ideia'], 'tudo' => ['Hoje em tudo', 'agenda'], 'geral' => ['Início', 'casa'], 'publico' => ['Votos', 'voto'], 'calendario' => ['Agenda', 'agenda'], 'publicados' => ['Publicados', 's-ok']], 'Números' => ['shorts' => ['YouTube', 'youtube'], 'instagram' => ['Instagram', 'instagram'], 'tiktok' => ['TikTok', 'tiktok']], 'Melhorar' => ['funil' => ['Funil e testes', 'funil'], 'radar' => ['Possíveis virais', 'radar'], 'referencias' => ['Suas referências', 'ideia'], 'semana' => ['Semana', 'grafico'], ]];
 if ($cn === 'juca') unset($MENU['Dia a dia']['publico']); // sem votação neste canal
 if ($cn === 'juca') $MENU['Números']['shop'] = ['TikTok Shop', 'tiktok']; // vídeos com produto, só na @vaiquejuca
 $SHOP = $estado['tiktokShop'] ?? ['videos' => [], 'vitrine' => []];
@@ -715,6 +715,24 @@ $truque = function ($t) { foreach (['/\bcidade\b/iu' => 'Cidade com regra absurd
     <div class="aviso" id="voto-aviso" role="status"></div></div>
   <?php endif; ?>
   <?php endif; ?>
+</section>
+
+<!-- REFERÊNCIAS que o dono mandou, separadas por canal (radar/referencias-dono.json); os links enviados pela Conversa entram sozinhos -->
+<?php $GR = $estado['referencias'] ?? []; $jaTem = array_column(array_merge(...array_map(fn($g) => $g['itens'] ?? [], $GR)), 'link');
+foreach ($todasRefs as $r) if (preg_match('#^https?://#', $r['link'] ?? '') && !in_array($r['link'], $jaTem, true)) {
+  $k = preg_match('/^\[(NICO|JUCA|TODOS)\]/', $r['nota'] ?? '', $m) ? strtolower($m[1]) : 'lendas'; $i = array_search($k, array_column($GR, 'id'), true);
+  if ($i === false) { $GR[] = ['id' => $k, 'nome' => $CANAIS[$k]['nome'] ?? 'Todos os canais', 'itens' => []]; $i = count($GR) - 1; }
+  array_unshift($GR[$i]['itens'], ['data' => $r['criado'] ?? '', 'nome' => 'Enviada pelo painel', 'link' => $r['link'], 'o_que' => trim(preg_replace('/^\[\w+\]\s*/', '', $r['nota'] ?? ''))]);
+} ?>
+<section class="aba" id="aba-referencias" aria-labelledby="t-rf">
+  <div class="cab"><div><h2 id="t-rf">Suas referências</h2><p class="sub">Os vídeos e perfis que você mandou, separados por canal, e o que a gente aprende com cada grupo. Usamos o jeito de contar, nunca a história.</p></div><a class="bt-l" href="#viral">Mandar outra</a></div>
+  <nav class="pulos" aria-label="Canais"><?php foreach ($GR as $g): ?><button type="button" data-pula="rf-<?= $h($g['id']) ?>"><?= $h($g['nome']) ?> (<?= count($g['itens']) ?>)</button><?php endforeach; ?></nav>
+  <?php if (!$GR): ?><div class="vazio">Nenhuma referência guardada ainda.</div><?php endif; ?>
+  <?php foreach ($GR as $g): $cor = $CANAIS[$g['id']]['cor'] ?? '#cbbbe0'; ?>
+  <div class="cartao" id="rf-<?= $h($g['id']) ?>" tabindex="-1" style="border-top:4px solid <?= $cor ?>"><h3><?= $h($g['nome']) ?></h3>
+    <div class="duas"><div><h4 style="margin:0 0 8px">O que você mandou</h4><ul class="dicas" style="list-style:none;padding:0"><?php foreach ($g['itens'] as $x): $rd = str_contains($x['link'], 'tiktok') ? 'tiktok' : (str_contains($x['link'], 'instagram') ? 'instagram' : 'youtube'); ?><li><a class="mini" href="<?= $h($x['link']) ?>" target="_blank" rel="noopener"><?= $ico($rd) ?><span><b><?= $h($x['nome']) ?></b><br><?= $h($x['o_que'] ?? '') ?><?php if (!empty($x['data'])): ?><br><small>Mandada em <?= $h(date('d/m', strtotime($x['data']))) ?></small><?php endif; ?></span></a></li><?php endforeach; ?></ul></div>
+    <div><?php if (!empty($g['aprende'])): ?><h4 style="margin:0 0 8px">O que a gente aprende</h4><ul class="dicas"><?php foreach ($g['aprende'] as $x): ?><li><?= $h($x) ?></li><?php endforeach; ?></ul><?php endif; ?><?php if (!empty($g['usado'])): ?><h4 style="margin:16px 0 8px"><?= $h($g['titulo_usado'] ?? 'Onde já está sendo usado') ?></h4><p style="margin:0"><?= $h($g['usado']) ?></p><?php endif; ?></div></div>
+  </div><?php endforeach; ?>
 </section>
 
 <!-- PAINEL VIRAL: conversa com o Claude, o que deu certo e ideias completas (radar/painel-viral.json) -->

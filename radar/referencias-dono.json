@@ -1,0 +1,151 @@
+[
+ {
+  "id": "lendas",
+  "nome": "Lendas do Brasil",
+  "aprende": [
+   "Começar por uma regra proibida ou por uma coisa errada no lugar.",
+   "Quem assiste é o personagem: só aparecem as mãos, o celular e a porta.",
+   "Uma prova nova a cada 10 a 15 segundos, sempre pior que a anterior.",
+   "Parar no pior segundo e perguntar: A ou B?",
+   "Voz calma e sem música. O medo vem do silêncio e dos sons da casa."
+  ],
+  "usado": "Trilogia “Nunca…” desde 30/12 e terror em primeira pessoa com voto a partir de 03/01.",
+  "itens": [
+   {
+    "data": "2026-12-28",
+    "nome": "@paralisisaldormir",
+    "link": "https://www.instagram.com/paralisisaldormir",
+    "o_que": "Terror em que você é o personagem"
+   },
+   {
+    "data": "2026-12-28",
+    "nome": "@voce_escolhe.ai",
+    "link": "https://www.instagram.com/reel/Dheg_WBBdTT/",
+    "o_que": "Duas mães: o público escolhe A ou B"
+   },
+   {
+    "data": "2026-12-22",
+    "nome": "@naminhacidade_",
+    "link": "https://www.tiktok.com/@naminhacidade_",
+    "o_que": "Cidade com uma regra absurda"
+   },
+   {
+    "data": "2026-12-20",
+    "nome": "@arquivodomedo3",
+    "link": "https://vt.tiktok.com/ZSGpwNLjK/",
+    "o_que": "Regra proibida, em três partes"
+   }
+  ]
+ },
+ {
+  "id": "nico",
+  "nome": "Grana com Nico",
+  "aprende": [
+   "O valor em dinheiro aparece na primeira frase.",
+   "Parte de um erro que a pessoa já cometeu.",
+   "O problema piora com números na tela, e a saída fica para o fim."
+  ],
+  "usado": "Histórias “Na minha cidade” com o valor na tela.",
+  "itens": [
+   {
+    "data": "2026-12-16",
+    "nome": "@grananamesa1",
+    "link": "https://youtube.com/@grananamesa1",
+    "o_que": "Dinheiro explicado com um erro comum"
+   }
+  ]
+ },
+ {
+  "id": "juca",
+  "nome": "Vai Que, Juca",
+  "aprende": [
+   "“E se…?” com um limite absurdo e um número.",
+   "Primeira vitória antes de 1 minuto e meio.",
+   "O preço aumenta até quebrar alguma coisa importante.",
+   "O final volta no objeto do começo."
+  ],
+  "usado": "A história deitada de todo dia, às 18h.",
+  "itens": [
+   {
+    "data": "2026-12-16",
+    "nome": "@MikoIf",
+    "link": "https://www.youtube.com/@MikoIf/videos",
+    "o_que": "Histórias longas de “E se…?”"
+   }
+  ]
+ },
+ {
+  "id": "shop",
+  "nome": "TikTok Shop",
+  "aprende": [
+   "A história vem primeiro. O produto só aparece no fim, como solução.",
+   "Contagem de dias na tela: dia 1, dia 30, dia 100."
+  ],
+  "usado": "O vídeo com produto do Juca, às 11h.",
+  "itens": [
+   {
+    "data": "2026-12-20",
+    "nome": "@achadinhostikkot, vídeo 1",
+    "link": "https://vt.tiktok.com/ZSGp7wwts/",
+    "o_que": "História com produto no final"
+   },
+   {
+    "data": "2026-12-20",
+    "nome": "@achadinhostikkot, vídeo 2",
+    "link": "https://vt.tiktok.com/ZSGsFp5Xk/",
+    "o_que": "História com produto no final"
+   },
+   {
+    "data": "2026-12-20",
+    "nome": "@tramasquegrudam",
+    "link": "https://www.instagram.com/tramasquegrudam",
+    "o_que": "História que prende até o fim"
+   }
+  ]
+ },
+ {
+  "id": "queda",
+  "nome": "Queda e virada em 3D",
+  "aprende": [
+   "Começa na acusação, com a prova na mão.",
+   "Prazo claro e os dias passando na tela.",
+   "Quem humilhou muda de cara no final, e o vídeo para aí."
+  ],
+  "usado": "O estilo 3D está guardado para depois. A ideia de queda e virada já entra nas histórias dos canais.",
+  "itens": [
+   {
+    "data": "2026-12-28",
+    "nome": "@ryanaistudio",
+    "link": "https://www.instagram.com/reel/DhVpIATq8dd/",
+    "o_que": "O filho de fora, parte 2"
+   },
+   {
+    "data": "2026-12-27",
+    "nome": "Vídeo 1",
+    "link": "https://www.instagram.com/reel/DhZ_cNVhzdM/",
+    "o_que": "A pessoa se ferra e dá a volta por cima"
+   },
+   {
+    "data": "2026-12-27",
+    "nome": "Vídeo 2",
+    "link": "https://www.instagram.com/reel/DhX-hPHSktA/",
+    "o_que": "A pessoa se ferra e dá a volta por cima"
+   }
+  ]
+ },
+ {
+  "id": "motion",
+  "nome": "Admei e motion",
+  "aprende": [],
+  "usado": "Os 20 vídeos de motion que você separou estão na pasta “REFERÊNCIAS DE VÍDEOS” do seu computador.",
+  "itens": [
+   {
+    "data": "2026-12-15",
+    "nome": "@construturajoiabrasil",
+    "link": "https://www.instagram.com/construturajoiabrasil/",
+    "o_que": "Referência de motion"
+   }
+  ],
+  "titulo_usado": "Onde estão os vídeos"
+ }
+]
