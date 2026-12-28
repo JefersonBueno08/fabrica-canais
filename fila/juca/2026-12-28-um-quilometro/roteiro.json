@@ -1,0 +1,4687 @@
+{
+ "serie": "juca",
+ "formatos": [
+  "16x9"
+ ],
+ "tamanho": "medio",
+ "titulo": "E se você pudesse ouvir tudo a 1 km de distância?",
+ "vinheta": [
+  "E SE VOCÊ PUDESSE",
+  "OUVIR TUDO A 1 KM",
+  "DE DISTÂNCIA?"
+ ],
+ "idade": 16,
+ "vitoria": 3,
+ "cortes": [
+  {
+   "cap": 1,
+   "titulo": "Ele ouve um piano a 1 km, dentro de uma escola cheia de fumaça"
+  },
+  {
+   "cap": 3,
+   "titulo": "O Caio armou um balde na porta, mas ele ouviu tudo 😂"
+  }
+ ],
+ "capa": {
+  "texto": "1 KM",
+  "lado": "direita",
+  "coisa": {
+   "tipo": "concha",
+   "tam": 1.1,
+   "gira": 8
+  },
+  "cena": {
+   "fundo": "escola",
+   "noite": true,
+   "camera": "aberta",
+   "pessoas": [
+    {
+     "quem": "juca",
+     "x": 520,
+     "y": 1320,
+     "tam": 1.75,
+     "cara": "susto",
+     "olha": "direita",
+     "pose": "toca",
+     "mao": "concha"
+    },
+    {
+     "quem": "nilton",
+     "x": 1300,
+     "tam": 0.75,
+     "cara": "calmo",
+     "olha": "esquerda",
+     "faz": "senta"
+    }
+   ],
+   "coisas": [
+    {
+     "tipo": "piano",
+     "x": 1620,
+     "tam": 0.6
+    },
+    {
+     "tipo": "fumaca",
+     "x": 1700,
+     "y": 640,
+     "tam": 0.8
+    },
+    {
+     "tipo": "fogo",
+     "x": 1850,
+     "tam": 0.5
+    }
+   ]
+  }
+ },
+ "textos": {
+  "youtube_titulo": "E se você pudesse ouvir tudo a 1 km de distância?",
+  "descricao": "A escola inteira te chama de Juca Lua, porque você nunca ouve nada. Até o Professor Nilton colocar uma concha na sua mão, com uma regra só: nunca conte o que ouvir.\n\nHistória inventada, com personagens inventados. Na vida real, em caso de fogo, ligue 193 e nunca entre num lugar com fumaça.\n\nE você? Se ouvisse o segredo de alguém, você teria contado? Conta nos comentários.",
+  "tags": [
+   "e se",
+   "história animada",
+   "desenho animado",
+   "vai que juca",
+   "animação brasileira",
+   "história em segunda pessoa",
+   "super audição",
+   "professor nilton"
+  ]
+ },
+ "desenhos": {
+  "concha": {
+   "centro": true,
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     10,
+     170,
+     150,
+     20,
+     "#3a2a40",
+     0
+    ],
+    [
+     "p",
+     "M-150 120Q-190 -60 -40 -170Q120 -260 170 -90Q200 40 90 130Q0 190 -150 120Z",
+     "#ff9e8a",
+     12
+    ],
+    [
+     "p",
+     "M-150 120L-200 160L-120 175Z",
+     "#ff7a66",
+     10
+    ],
+    [
+     "l",
+     "M60 -10Q50 -80 -10 -70Q-70 -50 -50 20Q-20 80 60 60Q130 30 120 -60Q100 -150 0 -150Q-110 -140 -130 -20",
+     "#c2465c",
+     11
+    ],
+    [
+     "l",
+     "M-60 110Q-90 40 -40 -10",
+     "#ffd2c6",
+     9
+    ],
+    [
+     "c",
+     20,
+     0,
+     18,
+     "#ffe8dd",
+     6
+    ],
+    [
+     "l",
+     "M-110 -110Q-60 -170 10 -180",
+     "#fff6f0",
+     12
+    ]
+   ]
+  },
+  "piano": {
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     0,
+     8,
+     260,
+     22,
+     "#3a2a40",
+     0
+    ],
+    [
+     "r",
+     -230,
+     -380,
+     460,
+     380,
+     "#5b2f22",
+     12,
+     12
+    ],
+    [
+     "r",
+     -250,
+     -400,
+     500,
+     50,
+     "#7a4030",
+     12,
+     10
+    ],
+    [
+     "r",
+     -210,
+     -200,
+     420,
+     70,
+     "#fffaf0",
+     10,
+     4
+    ],
+    [
+     "l",
+     "M-150 -200V-130M-90 -200V-130M-30 -200V-130M30 -200V-130M90 -200V-130M150 -200V-130",
+     "#22141f",
+     6
+    ],
+    [
+     "l",
+     "M-120 -200V-160M-60 -200V-160M60 -200V-160M120 -200V-160",
+     "#22141f",
+     18
+    ],
+    [
+     "r",
+     -160,
+     -330,
+     320,
+     90,
+     "#7a4030",
+     9,
+     8
+    ],
+    [
+     "l",
+     "M-200 -60V-10M200 -60V-10",
+     "#22141f",
+     14
+    ],
+    [
+     "l",
+     "M-200 -360H-60",
+     "#c07a5a",
+     10
+    ]
+   ]
+  },
+  "trem": {
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     0,
+     8,
+     330,
+     20,
+     "#3a2a40",
+     0
+    ],
+    [
+     "r",
+     -300,
+     -260,
+     420,
+     200,
+     "#d3261d",
+     12,
+     16
+    ],
+    [
+     "r",
+     120,
+     -330,
+     180,
+     270,
+     "#2f6fb5",
+     12,
+     14
+    ],
+    [
+     "r",
+     150,
+     -300,
+     110,
+     80,
+     "#cfe9ff",
+     9,
+     8
+    ],
+    [
+     "r",
+     -260,
+     -220,
+     90,
+     70,
+     "#cfe9ff",
+     9,
+     8
+    ],
+    [
+     "r",
+     -130,
+     -220,
+     90,
+     70,
+     "#cfe9ff",
+     9,
+     8
+    ],
+    [
+     "r",
+     -280,
+     -380,
+     60,
+     120,
+     "#22141f",
+     8,
+     6
+    ],
+    [
+     "c",
+     -200,
+     -40,
+     48,
+     "#22141f",
+     10
+    ],
+    [
+     "c",
+     0,
+     -40,
+     48,
+     "#22141f",
+     10
+    ],
+    [
+     "c",
+     210,
+     -40,
+     48,
+     "#22141f",
+     10
+    ],
+    [
+     "l",
+     "M-280 -300H160",
+     "#ffc21a",
+     10
+    ]
+   ]
+  },
+  "fumaca": {
+   "centro": true,
+   "mao": 0.3,
+   "formas": [
+    [
+     "c",
+     -120,
+     30,
+     120,
+     "#4f4a5c",
+     10
+    ],
+    [
+     "c",
+     110,
+     40,
+     130,
+     "#4f4a5c",
+     10
+    ],
+    [
+     "c",
+     0,
+     -60,
+     150,
+     "#625d70",
+     10
+    ],
+    [
+     "c",
+     -200,
+     80,
+     80,
+     "#625d70",
+     9
+    ],
+    [
+     "c",
+     210,
+     90,
+     80,
+     "#625d70",
+     9
+    ],
+    [
+     "l",
+     "M-80 -120Q-20 -170 50 -140",
+     "#b9b3c4",
+     12
+    ]
+   ]
+  },
+  "balde": {
+   "mao": 0.35,
+   "formas": [
+    [
+     "e",
+     0,
+     6,
+     150,
+     16,
+     "#3a2a40",
+     0
+    ],
+    [
+     "l",
+     "M-130 -260Q0 -420 130 -260",
+     "#22141f",
+     12
+    ],
+    [
+     "p",
+     "M-140 -260L-110 0H110L140 -260Z",
+     "#2f8fd8",
+     12
+    ],
+    [
+     "e",
+     0,
+     -260,
+     140,
+     30,
+     "#7fd0ff",
+     10
+    ],
+    [
+     "l",
+     "M-115 -180H115",
+     "#1f6aa8",
+     9
+    ],
+    [
+     "l",
+     "M-90 -230V-30",
+     "#a9e4ff",
+     10
+    ]
+   ]
+  },
+  "pastel": {
+   "centro": true,
+   "mao": 0.3,
+   "formas": [
+    [
+     "p",
+     "M-170 40Q-170 -110 0 -110Q170 -110 170 40Z",
+     "#f2b33d",
+     12
+    ],
+    [
+     "l",
+     "M-150 30H150",
+     "#c07a1a",
+     10
+    ],
+    [
+     "l",
+     "M-110 -40L-90 -20M-30 -70L-10 -50M60 -50L80 -30",
+     "#c07a1a",
+     8
+    ],
+    [
+     "l",
+     "M-120 -60Q-60 -100 0 -95",
+     "#ffe39a",
+     10
+    ]
+   ]
+  }
+ },
+ "capitulos": [
+  {
+   "nome": "O piano na fumaça",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Você ouve um piano tocando a um quilômetro daqui. Dentro de uma escola cheia de fumaça.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 640,
+         "cara": "susto",
+         "olha": "direita",
+         "pose": "toca",
+         "mao": "concha"
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "grave",
+         0
+        ],
+        [
+         "piano",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "Dentro",
+       "fundo": "escola",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "fumaca",
+         "x": 760,
+         "y": 380,
+         "tam": 1.4
+        },
+        {
+         "tipo": "fumaca",
+         "x": 1260,
+         "y": 330,
+         "tam": 1.1
+        },
+        {
+         "tipo": "fogo",
+         "x": 1500,
+         "tam": 0.8
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "perigo"
+       ],
+       "selo": {
+        "texto": "1 KM",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "alarme",
+         0
+        ],
+        [
+         "pop",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O alarme grita. A cidade inteira escuta. Menos quem está tocando.",
+     "cenas": [
+      {
+       "fundo": "raios:vermelho",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "fogo",
+         "x": 960,
+         "tam": 1.4,
+         "faz": "treme"
+        }
+       ],
+       "selo": {
+        "texto": "FOGO!",
+        "onde": "baixo_direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "cidade",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 520,
+         "cara": "susto",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "moco",
+         "x": 900,
+         "cara": "susto",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1280,
+         "cara": "susto",
+         "olha": "direita",
+         "pose": "susto"
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Menos",
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 760,
+         "cara": "calmo",
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "piano",
+         "x": 1150,
+         "tam": 0.9
+        },
+        {
+         "tipo": "fumaca",
+         "x": 1500,
+         "y": 300,
+         "tam": 0.9
+        }
+       ],
+       "efeitos": [
+        "escurece"
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "É o Professor Nilton. E ele não ouve o alarme.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "baixo"
+        }
+       ],
+       "em": "nilton",
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "não",
+       "fundo": "raios:roxo",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "fumaca",
+         "x": 560,
+         "y": 420,
+         "tam": 0.9
+        }
+       ],
+       "selo": {
+        "texto": "NÃO OUVE",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Os bombeiros estão a dez minutos. A fumaça chega nele em três.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "direita",
+         "mao": "celular"
+        }
+       ],
+       "noite": true,
+       "selo": {
+        "texto": "10 MIN",
+        "onde": "esquerda",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "fumaça",
+       "fundo": "escola",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "fumaca",
+         "x": 900,
+         "y": 420,
+         "tam": 1.1,
+         "faz": "cresce"
+        },
+        {
+         "tipo": "piano",
+         "x": 1350,
+         "tam": 0.5
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "perigo"
+       ],
+       "selo": {
+        "texto": "3 MIN",
+        "onde": "baixo_esquerda",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "vento",
+         0
+        ],
+        [
+         "grave",
+         0.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E é por sua causa que ele não ouve nada.",
+     "pausa": 0.6,
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "triste",
+         "olha": "baixo",
+         "mao": "concha"
+        }
+       ],
+       "move": "mergulho",
+       "noite": true,
+       "sons": [
+        [
+         "grave",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "ouve",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "concha",
+         "x": 960,
+         "y": 540,
+         "tam": 1.5,
+         "faz": "gira"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Juca Lua",
+   "musica": "alegre",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Três anos antes, a escola inteira acha que você vive no mundo da lua.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "feliz",
+         "olha": "cima",
+         "faz": "senta",
+         "idade": 13
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "lua",
+         "x": 1250,
+         "y": 330,
+         "tam": 0.8
+        }
+       ],
+       "faixa": "3 ANOS ANTES",
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "lua",
+       "fundo": "raios:azul",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "feliz",
+         "olha": "cima",
+         "idade": 13
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "lua",
+         "x": 1250,
+         "y": 380,
+         "tam": 1.1,
+         "faz": "flutua"
+        }
+       ],
+       "selo": {
+        "texto": "JUCA LUA",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O professor chama três vezes. Você olha a lua. De dia.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 560,
+         "cara": "bravo",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 1300,
+         "cara": "feliz",
+         "olha": "cima",
+         "faz": "senta",
+         "idade": 13
+        }
+       ],
+       "balao": {
+        "texto": "Juca! JUCA!",
+        "em": "nilton"
+       },
+       "sons": [
+        [
+         "erro",
+         0.5
+        ]
+       ]
+      },
+      {
+       "na": "lua.",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 860,
+         "cara": "feliz",
+         "olha": "direita",
+         "idade": 13
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "lua",
+         "x": 1320,
+         "y": 380,
+         "tam": 0.7,
+         "faz": "balanca"
+        }
+       ],
+       "selo": {
+        "texto": "DE DIA?",
+        "onde": "baixo_direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O ônibus buzina. Você amarra o tênis.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1200,
+         "cara": "calmo",
+         "olha": "baixo",
+         "pose": "baixa",
+         "idade": 13
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 560,
+         "tam": 0.9
+        }
+       ],
+       "sons": [
+        [
+         "motor",
+         0
+        ],
+        [
+         "freada",
+         0.4
+        ]
+       ]
+      },
+      {
+       "na": "amarra",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "baixo",
+         "pose": "baixa",
+         "idade": 13
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus",
+         "x": 260,
+         "tam": 0.8,
+         "faz": "vai",
+         "ate": [
+          -600,
+          965
+         ]
+        }
+       ],
+       "selo": {
+        "texto": "FOI EMBORA",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "motor",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Terra chamando Juca Lua!",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 770,
+         "idade": 13,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "calmo",
+         "olha": "cima",
+         "idade": 13
+        }
+       ],
+       "publico": "ri",
+       "sons": [
+        [
+         "risos",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Esse é o Caio. Ele tem a voz mais alta da escola.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "idade": 13,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "em": "caio",
+       "selo": {
+        "texto": "CAIO",
+        "onde": "esquerda",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      },
+      {
+       "na": "voz",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "idade": 13,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1450,
+         "texto": "SILÊNCIO",
+         "faz": "treme"
+        }
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "vidro",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No fim da aula, o Professor Nilton coloca uma concha na sua mão.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "oferece",
+         "mao": "concha"
+        },
+        {
+         "quem": "juca",
+         "x": 770,
+         "cara": "surpreso",
+         "olha": "direita",
+         "idade": 13
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "concha",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "concha",
+         "x": 960,
+         "y": 540,
+         "tam": 1.6,
+         "faz": "surge"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0.1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Põe no ouvido. E nunca conte o que ouvir.",
+     "pausa": 0.35,
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1100,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 600,
+         "idade": 13
+        }
+       ],
+       "em": "nilton",
+       "move": "mergulho",
+       "sons": [
+        [
+         "grave",
+         0.3
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "O balde",
+   "musica": "animada",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Você põe a concha. E o mundo liga.",
+     "cenas": [
+      {
+       "fundo": "quarto",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "pose": "toca",
+         "mao": "concha",
+         "idade": 13
+        }
+       ],
+       "sons": [
+        [
+         "clique",
+         0.4
+        ]
+       ]
+      },
+      {
+       "na": "mundo",
+       "fundo": "raios:amarelo",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "frente",
+         "pose": "alto",
+         "idade": 13
+        }
+       ],
+       "efeitos": [
+        "clarao"
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "riser",
+         0
+        ],
+        [
+         "boom",
+         0.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você ouve a padaria fritando ovo. O Bolacha mastigando. Um grilo do outro lado do rio.",
+     "cenas": [
+      {
+       "fundo": "cozinha",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "panela",
+         "x": 960,
+         "y": 600,
+         "tam": 1.2
+        },
+        {
+         "tipo": "ovo",
+         "x": 960,
+         "y": 470,
+         "faz": "pula"
+        }
+       ],
+       "selo": {
+        "texto": "TSSSS",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Bolacha",
+       "fundo": "cozinha",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "gordura": 0.6
+        }
+       ],
+       "selo": {
+        "texto": "NHAC NHAC",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       }
+      },
+      {
+       "na": "grilo",
+       "fundo": "parque",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "arvore",
+         "x": 960,
+         "tam": 0.9,
+         "faz": "balanca"
+        }
+       ],
+       "selo": {
+        "texto": "CRI CRI",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E, a trezentos metros, o Caio cochichando.",
+     "cenas": [
+      {
+       "fundo": "raios:rosa",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "pose": "toca",
+         "mao": "concha",
+         "idade": 13
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "seta",
+         "x": 1300,
+         "tam": 0.8
+        }
+       ],
+       "selo": {
+        "texto": "300 M",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Caio",
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 820,
+         "idade": 13,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "segura",
+         "mao": "balde"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "porta",
+         "x": 1300
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Balde em cima da porta. O Lua vai entrar molhado.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 680,
+         "idade": 13,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "aponta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "porta",
+         "x": 1200
+        },
+        {
+         "tipo": "balde",
+         "x": 1200,
+         "y": 520,
+         "tam": 0.5,
+         "frente": true
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0.5
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No dia seguinte, você não entra pela porta. Entra pela janela.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "direita",
+         "faz": "pula",
+         "idade": 13
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Entra",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "faz": "senta",
+         "idade": 13
+        }
+       ],
+       "selo": {
+        "texto": "BOM DIA!",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Caio vai ver por que você está atrasado. E abre a porta.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1000,
+         "idade": 13,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 1150
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "porta",
+         "x": 1350
+        },
+        {
+         "tipo": "balde",
+         "x": 1350,
+         "y": 520,
+         "tam": 0.5,
+         "frente": true
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "abre",
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1050,
+         "idade": 13,
+         "cara": "surpreso",
+         "olha": "cima",
+         "pose": "toca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "porta",
+         "x": 1350
+        },
+        {
+         "tipo": "balde",
+         "x": 1350,
+         "y": 520,
+         "tam": 0.5,
+         "faz": "treme",
+         "frente": true
+        }
+       ],
+       "sons": [
+        [
+         "ranger",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.3,
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 900,
+         "idade": 13,
+         "cara": "susto",
+         "olha": "cima",
+         "pose": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "balde",
+         "x": 1250,
+         "tam": 0.6,
+         "faz": "cai",
+         "leve": true
+        }
+       ],
+       "treme": true,
+       "selo": {
+        "texto": "SPLASH!",
+        "onde": "baixo",
+        "cor": "#3fa9f5",
+        "atraso": 0.3
+       },
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "batida",
+         0.2
+        ],
+        [
+         "risos",
+         0.6
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Caio fica de boca aberta. E cheia de água.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "idade": 13,
+         "cara": "surpreso",
+         "olha": "frente"
+        }
+       ],
+       "em": "caio",
+       "efeitos": [
+        "chuva"
+       ],
+       "sons": [
+        [
+         "gole",
+         0.6
+        ]
+       ]
+      },
+      {
+       "na": "cheia",
+       "fundo": "sala_de_aula",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 600,
+         "idade": 13,
+         "cara": "surpreso",
+         "olha": "direita"
+        },
+        {
+         "quem": "juca",
+         "x": 1320,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "faz": "senta",
+         "idade": 13
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "tam": 0.9
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0
+        ],
+        [
+         "torcida",
+         0.4
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Às cinco da tarde",
+   "musica": "alegre",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Só que a concha não desliga.",
+     "cenas": [
+      {
+       "fundo": "quarto",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "frente",
+         "pose": "toca",
+         "mao": "concha",
+         "idade": 13
+        }
+       ],
+       "noite": true,
+       "selo": {
+        "texto": "NÃO DESLIGA",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "erro",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "À noite, você ouve a rua inteira roncar. Trezentos e doze roncos. Um é do Bolacha.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "lua",
+         "x": 1500,
+         "y": 200,
+         "tam": 0.7
+        }
+       ],
+       "noite": true,
+       "selo": {
+        "texto": "ZZZ ZZZ ZZZ",
+        "onde": "centro",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Trezentos",
+       "fundo": "quarto",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "cansado",
+         "faz": "dorme",
+         "idade": 13
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 1450,
+         "y": 360,
+         "valor": 312,
+         "texto": "RONCOS"
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Bolacha",
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "faz": "dorme",
+         "gordura": 0.5
+        }
+       ],
+       "noite": true,
+       "selo": {
+        "texto": "RONC!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "grave",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você ouve tudo o que falam de você. A padaria acha que o seu cabelo é uma vassoura.",
+     "cenas": [
+      {
+       "fundo": "predio:PADARIA",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 770,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "senhora",
+         "x": 1150,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "pose": "cintura"
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "cabelo",
+       "fundo": "rua",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "bravo",
+         "olha": "frente",
+         "idade": 13
+        }
+       ],
+       "em": "juca",
+       "selo": {
+        "texto": "VASSOURA?",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "erro",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E, todo dia às seis da manhã, você ouve o Caio cantando no chuveiro. Desafinado.",
+     "cenas": [
+      {
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "cansado",
+         "olha": "direita",
+         "faz": "dorme",
+         "idade": 13
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "relogio",
+         "x": 1400,
+         "y": 380,
+         "faz": "treme"
+        }
+       ],
+       "selo": {
+        "texto": "6H DA MANHÃ",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Caio",
+       "fundo": "raios:verde",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "idade": 13,
+         "cara": "gargalha",
+         "olha": "cima",
+         "pose": "alto"
+        }
+       ],
+       "selo": {
+        "texto": "LÁÁÁ LÁ!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "erro",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na aula, a música sai da sua boca sozinha. O Caio fica vermelho.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "feliz",
+         "olha": "frente",
+         "faz": "senta",
+         "idade": 13
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 1300,
+         "tam": 0.7
+        }
+       ],
+       "balao": {
+        "texto": "Lá lá lááá",
+        "em": "juca"
+       },
+       "sons": [
+        [
+         "risos",
+         0.6
+        ]
+       ]
+      },
+      {
+       "na": "Caio",
+       "fundo": "sala_de_aula",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "idade": 13,
+         "cara": "nervoso",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "caio"
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Como você sabe essa música?",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 770,
+         "idade": 13,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "nervoso",
+         "olha": "esquerda",
+         "idade": 13
+        }
+       ],
+       "em": "caio"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Toda tarde, às cinco, o Professor Nilton te leva para o pátio vazio.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 760,
+         "cara": "calmo",
+         "olha": "direita",
+         "faz": "anda"
+        },
+        {
+         "quem": "juca",
+         "x": 1120,
+         "cara": "cansado",
+         "olha": "esquerda",
+         "faz": "anda",
+         "idade": 13
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "sol",
+         "x": 1600,
+         "y": 260,
+         "tam": 0.7
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ],
+        [
+         "passo",
+         0.5
+        ]
+       ]
+      },
+      {
+       "na": "pátio",
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 770,
+         "cara": "calmo",
+         "olha": "direita",
+         "pose": "cintura"
+        },
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "idade": 13
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "relogio",
+         "x": 960,
+         "y": 280,
+         "tam": 0.6
+        }
+       ],
+       "selo": {
+        "texto": "17H",
+        "onde": "baixo_esquerda",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Fecha o olho. Acha um som só. Como está o trem hoje?",
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "toca"
+        }
+       ],
+       "em": "nilton"
+      },
+      {
+       "na": "trem",
+       "fundo": "raios:bege",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "calmo",
+         "olha": "frente",
+         "idade": 13
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "trem",
+         "x": 1150,
+         "tam": 0.5
+        }
+       ],
+       "sons": [
+        [
+         "apito",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele sempre pergunta do trem. E sempre olha para a sua boca. Você acha que é feijão no dente.",
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "desconfiado",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "nilton",
+       "move": "parada"
+      },
+      {
+       "na": "feijão",
+       "fundo": "fundos_escola",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "frente",
+         "idade": 13
+        }
+       ],
+       "em": "juca",
+       "selo": {
+        "texto": "FEIJÃO?",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele também te ensina a ouvir com o pé. Toc. Toc toc. Toc.",
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 770,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "alto"
+        },
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "idade": 13
+        }
+       ],
+       "sons": [
+        [
+         "batidinha",
+         0.6
+        ]
+       ]
+      },
+      {
+       "na": "Toc.",
+       "fundo": "raios:laranja",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "pe_grande",
+         "x": 960,
+         "tam": 0.8,
+         "faz": "pula"
+        }
+       ],
+       "selo": {
+        "texto": "TOC TOC TOC",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "batida",
+         0
+        ],
+        [
+         "batidinha",
+         0.4
+        ],
+        [
+         "batidinha",
+         0.6
+        ],
+        [
+         "batida",
+         1.0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Por que sempre às cinco, professor?",
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 770,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "idade": 13
+        },
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "calmo",
+         "olha": "frente",
+         "pose": "costas"
+        }
+       ],
+       "em": "juca"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele finge que não ouviu. A escola jura que ele é surdo de propósito.",
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1100,
+         "cara": "calmo",
+         "olha": "direita",
+         "pose": "costas",
+         "faz": "anda",
+         "ate": 1500
+        },
+        {
+         "quem": "juca",
+         "x": 620,
+         "cara": "bravo",
+         "olha": "direita",
+         "idade": 13
+        }
+       ],
+       "sons": [
+        [
+         "grilo",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "escola",
+       "fundo": "escola",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 600,
+         "idade": 13,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "nilton",
+         "x": 1300,
+         "cara": "calmo",
+         "olha": "direita",
+         "faz": "anda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "tam": 0.6
+        }
+       ],
+       "balao": {
+        "texto": "Professor! Ô!",
+        "em": "caio"
+       },
+       "sons": [
+        [
+         "risos",
+         0.4
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Rádio Juca",
+   "musica": "animada",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Com dezesseis anos, você cansa de ser o Juca Lua. E quebra a regra.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente",
+         "pose": "cintura",
+         "mao": "concha"
+        }
+       ],
+       "faixa": "3 ANOS DEPOIS",
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "quebra",
+       "fundo": "raios:vermelho",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "selo": {
+        "texto": "REGRA? QUE REGRA",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "impacto",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você abre uma rádio no recreio. A Rádio Juca.",
+     "cenas": [
+      {
+       "fundo": "cantina",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "segura",
+         "mao": "celular"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1450,
+         "texto": "RÁDIO|JUCA",
+         "faz": "surge"
+        }
+       ],
+       "sons": [
+        [
+         "plim",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Notícia do dia! O gato da cantina está no forro da farmácia!",
+     "cenas": [
+      {
+       "fundo": "cantina",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "em": "juca",
+       "sons": [
+        [
+         "torcida",
+         0.6
+        ]
+       ]
+      },
+      {
+       "na": "farmácia",
+       "fundo": "farmacia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 900,
+         "cara": "surpreso",
+         "olha": "cima",
+         "pose": "toca"
+        }
+       ],
+       "selo": {
+        "texto": "MIAU",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você acha o gato. Acha a bola do vizinho. Acha o celular do diretor.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "orgulhoso",
+         "olha": "direita",
+         "pose": "oferece",
+         "mao": "bola"
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "celular",
+       "fundo": "raios:amarelo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "celular",
+         "x": 960,
+         "y": 540,
+         "tam": 1.4,
+         "faz": "pula",
+         "texto": "CELULAR|DO|DIRETOR"
+        }
+       ],
+       "selo": {
+        "texto": "ACHEI!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Em um mês, a escola inteira paga você em pastel.",
+     "cenas": [
+      {
+       "fundo": "cantina",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "tam": 0.8
+        }
+       ],
+       "sons": [
+        [
+         "torcidona",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "pastel",
+       "fundo": "cantina",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "segura",
+         "mao": "pastel"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "pastel",
+         "x": 640,
+         "y": 700,
+         "tam": 0.8
+        },
+        {
+         "tipo": "pastel",
+         "x": 1290,
+         "y": 740,
+         "tam": 0.8
+        }
+       ],
+       "selo": {
+        "texto": "+38 PASTÉIS",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "moeda",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Tem notícia minha hoje? Fala que não.",
+     "cenas": [
+      {
+       "fundo": "cantina",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 770,
+         "cara": "nervoso",
+         "olha": "direita",
+         "pose": "oferece",
+         "mao": "pastel"
+        },
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "desconfiado",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "caio",
+       "sons": [
+        [
+         "risos",
+         0.6
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Até que, numa tarde, a concha pega uma conversa na sala da diretora.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "direita",
+         "pose": "toca",
+         "mao": "concha"
+        }
+       ],
+       "sons": [
+        [
+         "grave",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "diretora",
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 770,
+         "cara": "preocupado",
+         "olha": "direita",
+         "pose": "cintura"
+        },
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "triste",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "mesa",
+         "x": 960
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Professor, se descobrirem que o senhor não ouve, o senhor sai.",
+     "pausa": 0.4,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 770,
+         "cara": "preocupado",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "triste",
+         "olha": "baixo"
+        }
+       ],
+       "em": "senhora",
+       "efeitos": [
+        "sombra"
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você não entende. Você acha que é piada. E, no microfone, você conta.",
+     "cenas": [
+      {
+       "fundo": "cantina",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "desconfiado",
+         "olha": "frente"
+        }
+       ],
+       "em": "juca"
+      },
+      {
+       "na": "microfone",
+       "fundo": "cantina",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "alto",
+         "mao": "celular"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "tam": 0.7
+        }
+       ],
+       "sons": [
+        [
+         "riser",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Notícia do dia! O Professor Nilton não ouve nada!",
+     "cenas": [
+      {
+       "fundo": "cantina",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "aponta"
+        }
+       ],
+       "em": "juca",
+       "selo": {
+        "texto": "NÃO OUVE NADA!",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "risos",
+         0.5
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A escola inteira grita atrás dele. Ele não vira.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 520,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "alto"
+        },
+        {
+         "quem": "moco",
+         "x": 860,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "alto"
+        },
+        {
+         "quem": "nilton",
+         "x": 1420,
+         "cara": "calmo",
+         "olha": "direita",
+         "pose": "costas"
+        }
+       ],
+       "sons": [
+        [
+         "gritos",
+         0
+        ],
+        [
+         "risos",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "vira",
+       "fundo": "escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "triste",
+         "olha": "baixo",
+         "pose": "costas"
+        }
+       ],
+       "em": "nilton",
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.6,
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "triste",
+         "olha": "baixo",
+         "faz": "anda",
+         "ate": 1500,
+         "mao": "caixa"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "piano",
+         "x": 600,
+         "tam": 0.9
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "passo",
+         0.3
+        ],
+        [
+         "passo",
+         0.9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No dia seguinte, a sala de música está trancada. O Professor Nilton foi aposentado.",
+     "pausa": 0.5,
+     "musica": "triste",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "porta",
+         "x": 1250
+        },
+        {
+         "tipo": "placa",
+         "x": 1250,
+         "y": 480,
+         "texto": "FECHADA",
+         "frente": true
+        }
+       ],
+       "sons": [
+        [
+         "clique",
+         0.2
+        ]
+       ]
+      },
+      {
+       "na": "Nilton",
+       "fundo": "escola",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "triste",
+         "olha": "baixo"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 1500,
+         "tam": 0.5
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Cinquenta anos de concha",
+   "musica": "triste",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Você vai até a casa dele. Ele está na varanda. Olha para a sua boca.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "triste",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 1300
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ],
+        [
+         "passo",
+         0.5
+        ]
+       ]
+      },
+      {
+       "na": "varanda",
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "triste",
+         "olha": "esquerda",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 770,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ]
+      },
+      {
+       "na": "Olha",
+       "fundo": "varanda",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "nilton",
+       "move": "parada"
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Desculpa. Eu não sabia.",
+     "pausa": 0.4,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 770,
+         "cara": "choro",
+         "olha": "direita"
+        },
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "triste",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "em": "juca"
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Eu sei que não. Ninguém sabia. Nem de você.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "triste",
+         "olha": "esquerda",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 770,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "em": "nilton"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele fala devagar. Alto. Como quem não escuta a própria voz.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "triste",
+         "olha": "frente"
+        }
+       ],
+       "em": "nilton",
+       "move": "mergulho"
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Eu nasci quase sem ouvir. Essa concha foi minha por cinquenta anos.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "triste",
+         "olha": "baixo",
+         "faz": "senta"
+        }
+       ],
+       "em": "nilton"
+      },
+      {
+       "na": "concha",
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "toca",
+         "mao": "concha",
+         "novo": true
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "piano",
+         "x": 1400,
+         "tam": 0.8
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Aí eu vi um menino que nunca ouvia a chamada. Três anos seguidos. Igual a mim.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "feliz",
+         "olha": "cima",
+         "faz": "senta",
+         "idade": 13
+        },
+        {
+         "quem": "nilton",
+         "x": 770,
+         "cara": "preocupado",
+         "olha": "direita"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "Igual",
+       "fundo": "varanda",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "triste",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "nilton"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você não era o Juca Lua. Você só não ouvia.",
+     "pausa": 0.8,
+     "cenas": [
+      {
+       "fundo": "raios:azul",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "frente"
+        }
+       ],
+       "move": "mergulho",
+       "sons": [
+        [
+         "grave",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Desde que eu te dei a concha, eu não ouço nada.",
+     "pausa": 0.6,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "triste",
+         "olha": "esquerda",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 770,
+         "cara": "choro",
+         "olha": "direita"
+        }
+       ],
+       "em": "nilton"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Por isso o trem. Faz três anos que ele não escuta um.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "trem",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Faz",
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "triste",
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "trem",
+         "x": 1600,
+         "tam": 0.35
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você tenta devolver a concha. Ele fecha a sua mão.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 770,
+         "cara": "choro",
+         "olha": "direita",
+         "pose": "oferece",
+         "mao": "concha"
+        },
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "triste",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ]
+      },
+      {
+       "na": "fecha",
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1100,
+         "cara": "triste",
+         "olha": "esquerda",
+         "pose": "toca"
+        },
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "choro",
+         "olha": "direita"
+        }
+       ],
+       "em": "nilton"
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Agora não adianta. A escola já me tirou.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "triste",
+         "olha": "baixo"
+        }
+       ],
+       "em": "nilton",
+       "efeitos": [
+        "sombra"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Toc. Toc toc. Toc.",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Um mês depois, às dez da noite, você ouve um alarme. A um quilômetro.",
+     "cenas": [
+      {
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "direita",
+         "faz": "dorme"
+        }
+       ],
+       "noite": true,
+       "faixa": "UM MÊS DEPOIS",
+       "sons": [
+        [
+         "alarme",
+         0.8
+        ]
+       ]
+      },
+      {
+       "na": "alarme",
+       "fundo": "quarto",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "direita",
+         "pose": "toca",
+         "mao": "concha"
+        }
+       ],
+       "noite": true,
+       "selo": {
+        "texto": "1 KM",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A escola está pegando fogo. E, lá no meio, um piano.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "fogo",
+         "x": 700,
+         "tam": 1
+        },
+        {
+         "tipo": "fumaca",
+         "x": 1200,
+         "y": 340,
+         "tam": 1.3
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "perigo"
+       ],
+       "sons": [
+        [
+         "alarme",
+         0
+        ],
+        [
+         "grave",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "piano",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "piano",
+         "x": 960,
+         "tam": 1.1
+        }
+       ],
+       "efeitos": [
+        "escurece"
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O professor tem a chave da sala de música. Veio tocar uma última vez.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 760,
+         "cara": "calmo",
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "piano",
+         "x": 1150,
+         "tam": 0.9
+        }
+       ],
+       "efeitos": [
+        "escurece"
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "última",
+       "fundo": "sala_de_aula",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "baixo"
+        }
+       ],
+       "em": "nilton"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você liga para os bombeiros. Dez minutos. Então você corre.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "direita",
+         "pose": "toca",
+         "mao": "celular"
+        }
+       ],
+       "noite": true,
+       "selo": {
+        "texto": "193",
+        "onde": "esquerda",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "clique",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "corre",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 400,
+         "faz": "corre",
+         "ate": 1500,
+         "cara": "decidido",
+         "olha": "direita"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "corrida",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No corredor, você não vê nada. Só fumaça. Você fecha o olho. Acha um som só.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "fumaca",
+         "x": 700,
+         "y": 420,
+         "tam": 1.2
+        },
+        {
+         "tipo": "fumaca",
+         "x": 1250,
+         "y": 380,
+         "tam": 1.1,
+         "frente": true
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "fecha",
+       "fundo": "vazio",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente"
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "som",
+       "fundo": "raios:roxo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "piano",
+         "x": 960,
+         "tam": 0.9
+        }
+       ],
+       "selo": {
+        "texto": "PLIM... PLIM",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A porta da sala de música está trancada.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "empurra"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "porta",
+         "x": 1150
+        }
+       ],
+       "noite": true,
+       "treme": true,
+       "selo": {
+        "texto": "TRANCADA",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "batida",
+         0
+        ],
+        [
+         "erro",
+         0.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você grita. Ele não vira. Claro que não vira.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "direita"
+        }
+       ],
+       "noite": true,
+       "selo": {
+        "texto": "PROFESSOR!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Claro",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "baixo",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "fumaca",
+         "x": 1400,
+         "y": 360,
+         "tam": 0.8
+        }
+       ],
+       "efeitos": [
+        "escurece"
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A fumaça desce. Você tosse. E o piano para.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "baixo",
+         "pose": "baixa"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "fumaca",
+         "x": 960,
+         "y": 320,
+         "tam": 1.6,
+         "faz": "cresce"
+        }
+       ],
+       "noite": true,
+       "treme": true,
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "piano",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "piano",
+         "x": 960,
+         "tam": 0.9
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Aí você lembra do pé. Você deita no chão. E bate.",
+     "pausa": 0.5,
+     "cenas": [
+      {
+       "fundo": "raios:bege",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 770,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "alto"
+        },
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "idade": 13
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "deita",
+       "fundo": "escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "direita",
+         "faz": "chao"
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Toc. Toc toc. Toc.",
+     "cenas": [
+      {
+       "fundo": "raios:laranja",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "pe_grande",
+         "x": 960,
+         "tam": 0.8,
+         "faz": "pula"
+        }
+       ],
+       "selo": {
+        "texto": "TOC TOC TOC",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "batida",
+         0
+        ],
+        [
+         "batidinha",
+         0.3
+        ],
+        [
+         "batidinha",
+         0.5
+        ],
+        [
+         "batida",
+         0.8
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.5,
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "baixo"
+        }
+       ],
+       "em": "nilton",
+       "move": "mergulho",
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Do outro lado da porta, alguém bate de volta. Toc. Toc toc. Toc.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "surpreso",
+         "olha": "direita",
+         "faz": "chao"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "porta",
+         "x": 1250
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "batida",
+         1.2
+        ]
+       ]
+      },
+      {
+       "na": "Toc.",
+       "fundo": "raios:verde",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "mao_grande",
+         "x": 960,
+         "tam": 0.8,
+         "faz": "pula"
+        }
+       ],
+       "selo": {
+        "texto": "TOC TOC TOC",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "batida",
+         0
+        ],
+        [
+         "batidinha",
+         0.3
+        ],
+        [
+         "batidinha",
+         0.5
+        ],
+        [
+         "batida",
+         0.8
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele segue a batida no chão. E destranca a porta.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "faz": "chao"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "fumaca",
+         "x": 1400,
+         "y": 360
+        }
+       ],
+       "efeitos": [
+        "escurece"
+       ]
+      },
+      {
+       "na": "destranca",
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 770,
+         "cara": "feliz",
+         "olha": "direita",
+         "faz": "chao"
+        },
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "cansado",
+         "olha": "esquerda",
+         "faz": "chao"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "porta",
+         "x": 1500
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "clique",
+         0
+        ],
+        [
+         "ranger",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Vocês saem engatinhando. Os bombeiros chegam. Você tosse por dois dias.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "cansado",
+         "olha": "direita",
+         "faz": "chao"
+        },
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "cansado",
+         "olha": "esquerda",
+         "faz": "chao"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "fumaca",
+         "x": 1500,
+         "y": 300
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "tosse",
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "frente",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "xicara",
+         "x": 1300,
+         "y": 640
+        }
+       ],
+       "selo": {
+        "texto": "COF COF",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Surdo de propósito",
+   "musica": "feliz",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Na segunda, você pega o microfone da Rádio Juca. Pela última vez.",
+     "cenas": [
+      {
+       "fundo": "cantina",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente",
+         "pose": "segura",
+         "mao": "celular"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "tam": 0.7
+        }
+       ],
+       "sons": [
+        [
+         "clique",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Notícia do dia. O Professor Nilton não ouve. E é o melhor professor desta escola.",
+     "cenas": [
+      {
+       "fundo": "cantina",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "em": "juca"
+      },
+      {
+       "na": "melhor",
+       "fundo": "cantina",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 700,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "alto"
+        },
+        {
+         "quem": "moca",
+         "x": 1250,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "tam": 0.8
+        }
+       ],
+       "efeitos": [
+        "confete"
+       ],
+       "sons": [
+        [
+         "torcidona",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele volta. E a aula de música ganha uma regra nova. Toda batida é no chão.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "piano",
+         "x": 1450,
+         "tam": 0.8
+        }
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "batida",
+       "fundo": "sala_de_aula",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 600,
+         "cara": "gargalha",
+         "olha": "direita",
+         "faz": "pula"
+        },
+        {
+         "quem": "juca",
+         "x": 1000,
+         "cara": "gargalha",
+         "olha": "direita",
+         "faz": "pula"
+        },
+        {
+         "quem": "nilton",
+         "x": 1400,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "alto"
+        }
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "batida",
+         0
+        ],
+        [
+         "batida",
+         0.5
+        ],
+        [
+         "torcida",
+         0.8
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você devolve a concha. E ele ouve o trem das cinco de olho fechado.",
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 770,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "oferece",
+         "mao": "concha"
+        },
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "surpreso",
+         "olha": "esquerda"
+        }
+       ]
+      },
+      {
+       "na": "trem",
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 760,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "toca",
+         "mao": "concha"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "trem",
+         "x": 1250,
+         "tam": 0.5
+        }
+       ],
+       "sons": [
+        [
+         "apito",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você senta na primeira fila. E a turma aprende a falar olhando para você.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 1500,
+         "tam": 0.6
+        }
+       ]
+      },
+      {
+       "na": "olhando",
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 770,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 1150,
+         "cara": "gargalha",
+         "olha": "esquerda"
+        }
+       ],
+       "balao": {
+        "texto": "Ô LUA! Tô aqui!",
+        "em": "caio"
+       },
+       "sons": [
+        [
+         "risos",
+         0.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No sábado, a Vó Dalva chega na casa do professor com uma panela de pudim.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 770,
+         "cara": "calmo",
+         "olha": "direita",
+         "pose": "oferece",
+         "mao": "panela"
+        },
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "surpreso",
+         "olha": "esquerda"
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "vo",
+     "texto": "Nilton. Faz cinquenta anos que você finge que não me ouve.",
+     "pausa": 0.4,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 770,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "pose": "cintura"
+        },
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "nervoso",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "vo"
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Eu ouvia tudo, Dalva. A um quilômetro. Eu só fingia.",
+     "pausa": 0.5,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "esquerda"
+        }
+       ],
+       "em": "nilton"
+      },
+      {
+       "na": "fingia",
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 770,
+         "cara": "surpreso",
+         "olha": "direita"
+        },
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "gargalha",
+         "olha": "esquerda"
+        }
+       ],
+       "selo": {
+        "texto": "FINGIA?!",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A Vó fica vermelha. O professor também. E você entende o apelido.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "vo",
+         "x": 700,
+         "cara": "nervoso",
+         "olha": "direita"
+        },
+        {
+         "quem": "nilton",
+         "x": 1100,
+         "cara": "nervoso",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "juca",
+         "x": 1560,
+         "cara": "gargalha",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "coracao",
+         "x": 900,
+         "y": 360,
+         "tam": 0.5,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "entende",
+       "fundo": "varanda",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "desconfiado",
+         "olha": "frente"
+        }
+       ],
+       "em": "juca",
+       "selo": {
+        "texto": "SURDO? SEI.",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E você? Se ouvisse o segredo de alguém, você teria contado?",
+     "musica": "calma",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "pose": "toca",
+         "mao": "concha"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "lua",
+         "x": 1500,
+         "y": 240,
+         "tam": 0.6
+        }
+       ],
+       "noite": true,
+       "move": "mergulho"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
