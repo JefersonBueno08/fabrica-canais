@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-28T21:35:55.382Z",
+ "gerado": "2026-12-28T22:25:52.644Z",
  "status": "atencao",
  "itens": [
   {
@@ -53,7 +53,7 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "5 agendado(s)",
+   "detalhe": "6 agendado(s)",
    "grave": false
   },
   {
@@ -71,7 +71,7 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Grana com Nico)",
    "ok": true,
-   "detalhe": "3 agendado(s)",
+   "detalhe": "4 agendado(s)",
    "grave": false
   },
   {
