@@ -13,7 +13,7 @@ async function gql(chave, query, variables = {}, vez = 1) {
   const falta = +r.headers.get("retry-after") || 25 * vez;   // segundos até liberar
   if (r.status === 429 && vez < 3 && falta <= 90) { await new Promise((s) => setTimeout(s, falta * 1e3)); return gql(chave, query, variables, vez + 1); }   // pedido recusado antes de rodar: repetir não duplica post
   const j = await r.json().catch(() => ({}));
-  if (!r.ok || j.errors || !j.data) throw new Error(`Buffer HTTP ${r.status}${r.status === 429 ? ` (libera em ${Math.ceil(falta / 60)} min)` : ""} ${String(j.errors?.[0]?.message || "").slice(0, 200)}`);
+  if (!r.ok || j.errors || !j.data) throw Object.assign(new Error(`Buffer HTTP ${r.status}${r.status === 429 ? ` (libera em ${Math.ceil(falta / 60)} min)` : ""} ${String(j.errors?.[0]?.message || "").slice(0, 200)}`), { espera: r.status === 429 ? falta : 0 });
   return j.data;
 }
 

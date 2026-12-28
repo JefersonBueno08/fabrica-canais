@@ -41,8 +41,11 @@ const lerEnv = (fab) => { const f = path.join(RAIZ, fab, ".env.local"); return O
 // ordem do dono (12/12/2026): as duas séries vão pro mesmo Instagram, o do Nico
 const { IG_USER_ID, IG_TOKEN, BUFFER_API_KEY } = lerEnv("fabrica-nico");
 if (!TESTE && fs.existsSync(path.join(RAIZ, "PAUSADO.md"))) { console.log("pausado pelo dono (PAUSADO.md): nada publicado"); process.exit(0); }
-let falhas = 0, noBuffer = [];
-if (BUFFER_API_KEY) try { noBuffer = await contasBuffer(BUFFER_API_KEY); } catch (e) { falhas++; console.log("Buffer ERRO", e.message); if (!TESTE) process.exit(1); }   // sem isto trocaria de caminho por uma queda momentânea
+let falhas = 0, noBuffer = [], semBuffer = false;
+if (BUFFER_API_KEY) try { noBuffer = await contasBuffer(BUFFER_API_KEY); } catch (e) {
+  console.log("Buffer ERRO", e.message); semBuffer = e.espera > 6 * 3600;   // acabou a cota do mês (3.000 pedidos em 30 dias): segue pelas APIs oficiais até ela voltar
+  if (!semBuffer) { falhas++; if (!TESTE) process.exit(1); }   // queda momentânea não troca de caminho
+}
 for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico"]]) {
   const env = { ...lerEnv(fab), IG_USER_ID, IG_TOKEN };
   const temIG = !!(env.IG_USER_ID && env.IG_TOKEN), temTT = !!(env.TT_CLIENT_KEY && env.TT_CLIENT_SECRET && env.TT_REFRESH_TOKEN);
@@ -55,7 +58,7 @@ for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico
     if (lerJ(path.join(d, "agendar.json"))?.revisao) continue;   // esperando a aprovação do dono
     const quando = new Date(yt.agendado || yt.quando), idade = Date.now() - quando;
     const regF = path.join(d, "redes.json"), reg = lerJ(regF, {}), marcar = (rede, v) => { reg[rede] = v; fs.writeFileSync(regF, JSON.stringify(reg, null, 1)); };
-    if (!TESTE && BUFFER_API_KEY) for (const [rede, v] of Object.entries(reg)) if (jaSaiu(v)) try {
+    if (!TESTE && BUFFER_API_KEY && !semBuffer) for (const [rede, v] of Object.entries(reg)) if (jaSaiu(v)) try {
       const p = await situacaoBuffer(BUFFER_API_KEY, v.post_id);
       if (p.status === "sent") marcar(rede, { ...v, status: "PUBLICADO", link: p.externalLink, quando: p.sentAt || v.quando });
       else if (p.status === "error") { falhas++; marcar(rede, { status: "ERRO", tentativas: (v.tentativas || 0) + 1, erro: String(p.error?.message || "o Buffer não publicou").slice(0, 300), quando: new Date().toISOString() }); }
@@ -95,6 +98,7 @@ for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico
   let tt = null;
   if (chave) try { tt = acharConta(chave === BUFFER_API_KEY ? noBuffer : await contasBuffer(chave), "juca", "tiktok"); } catch (e) { falhas++; console.log("Buffer juca ERRO", e.message); }
   const ig = acharConta(noBuffer, "juca", "instagram"), saidas = [["tiktok", chave, tt], ["instagram", BUFFER_API_KEY, ig]].filter(([, , c]) => contaOk(c));
+  if (semBuffer && IG_USER_ID && IG_TOKEN) saidas.push(["instagram", null, null]);   // direto, depois que o Short sai
   console.log(`== juca: ${saidas.map(([r]) => r).join(" e ") || "sem conta"} pelo Buffer`);
   for (const id of fs.readdirSync(path.join(RAIZ, "fila", "juca"))) {
     const d = path.join(RAIZ, "fila", "juca", id), rot = lerJ(path.join(d, "roteiro.json")), pub = lerJ(path.join(d, "feito.json"))?.publicado || {};
@@ -102,19 +106,20 @@ for (const [canal, fab] of [["lendas", "fabrica-terror"], ["nico", "fabrica-nico
     for (const [k, v] of Object.entries(pub)) for (const [onde, chave, conta] of saidas) {
       const n = k.match(/^youtube_corte(\d+)$/)?.[1], rede = `${onde}_corte${n}`;
       if (!n || !v?.id || !rot) continue;
-      if (!TESTE && jaSaiu(reg[rede])) try {
+      if (!TESTE && conta && jaSaiu(reg[rede])) try {
         const p = await situacaoBuffer(chave, reg[rede].post_id);
         if (p.status === "sent") marcar(rede, { ...reg[rede], status: "PUBLICADO", link: p.externalLink, quando: p.sentAt || reg[rede].quando });
         else if (p.status === "error") { falhas++; marcar(rede, { status: "ERRO", tentativas: (reg[rede].tentativas || 0) + 1, erro: String(p.error?.message || "o Buffer não publicou").slice(0, 300), quando: new Date().toISOString() }); }
       } catch (e) { falhas++; console.log(`  ${id}: ${rede} não deu pra conferir no Buffer`, e.message); }
       const quando = new Date(v.agendado || v.quando);
-      if (["PUBLICADO", "PUBLICANDO", "AGENDADO"].includes(reg[rede]?.status) || (reg[rede]?.tentativas || 0) >= 3 || Date.now() - quando > 48 * 3600e3 || (onde === "instagram" && !horaDoInstagram(quando))) continue;
+      if (["PUBLICADO", "PUBLICANDO", "AGENDADO"].includes(reg[rede]?.status) || (reg[rede]?.tentativas || 0) >= 3 || Date.now() - quando > 48 * 3600e3 || (onde === "instagram" && !horaDoInstagram(quando)) || (!conta && quando > Date.now())) continue;
       if (TESTE) { console.log(`  ${id}: faltaria ${rede}`); continue; }
       const nome = `juca-${id}-corte${n}`, arquivo = path.join(RAIZ, "resultados", `${nome}-9x16.mp4`), antes = reg[rede] || {};
       const legenda = `${rot.cortes?.[n - 1]?.titulo || rot.titulo} 🎬 História inventada. A história inteira está no YouTube: Vai Que, Juca. #vaiquejuca #historiaanimada #desenhoanimado`;
       try {
         if (!fs.existsSync(arquivo)) { const r = await fetch(`https://github.com/${REPO}/releases/download/videos/${nome}-9x16.mp4`); if (!r.ok) throw new Error("corte não está no link público: HTTP " + r.status); fs.mkdirSync(path.dirname(arquivo), { recursive: true }); fs.writeFileSync(arquivo, Buffer.from(await r.arrayBuffer())); }
-        marcar(rede, { ...(await agendarBuffer(chave, conta, onde, arquivo, legenda, quando, (indo = true) => marcar(rede, indo ? { status: "PUBLICANDO", quando: new Date().toISOString() } : antes), lerJ(path.join(d, "capa.json"))?.["corte" + n])), tentativas: antes.tentativas });
+        if (!conta) marcar(rede, await instagram({ IG_USER_ID, IG_TOKEN }, arquivo, legenda, (v) => marcar(rede, v), lerJ(path.join(d, "capa.json"))?.["corte" + n]));
+        else marcar(rede, { ...(await agendarBuffer(chave, conta, onde, arquivo, legenda, quando, (indo = true) => marcar(rede, indo ? { status: "PUBLICANDO", quando: new Date().toISOString() } : antes), lerJ(path.join(d, "capa.json"))?.["corte" + n])), tentativas: antes.tentativas });
         console.log(`  ${id}: ${rede} ok`);
       } catch (e) {
         falhas++; console.log(`  ${id}: ${rede} ERRO`, e.message);

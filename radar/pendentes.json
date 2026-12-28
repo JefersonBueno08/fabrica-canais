@@ -1,8 +1,32 @@
 {
  "sobre": "O que só o dono pode fazer. Quando um item for feito, apague a linha (ou peça ao Claude).",
  "itens": [
-  { "o_que": "Recarregar a ElevenLabs", "por_que": "Os créditos acabaram: os vídeos estão saindo com a voz grátis.", "como": "elevenlabs.io > Subscription. Depois me avise que eu confiro.", "canal": "todos" },
-  { "o_que": "Renovar a chave do Buffer", "por_que": "Sem ela o TikTok do Lendas e do Nico para de postar sozinho.", "como": "Buffer > Settings > API. Depois cole a chave nova no Secret do GitHub.", "ate": "2027-01-11", "canal": "todos" },
-  { "o_que": "Renovar a chave do Instagram", "por_que": "Sem ela o Instagram para de postar sozinho.", "como": "Me peça no dia: eu abro a página e você só confirma.", "ate": "2027-02-10", "canal": "todos" }
+  {
+   "o_que": "Buffer sem pedidos até 11/01",
+   "por_que": "A cota grátis do mês acabou. Até lá o Instagram sai direto e o vídeo do TikTok do Lendas e do Nico chega como rascunho no seu app: falta só tocar em Postar.",
+   "como": "Se quiser o TikTok sozinho antes disso, compre um pacote de créditos em Buffer > Settings > API. O preço aparece lá.",
+   "ate": "2027-01-11",
+   "canal": "todos"
+  },
+  {
+   "o_que": "Recarregar a ElevenLabs",
+   "por_que": "Os créditos acabaram: os vídeos estão saindo com a voz grátis.",
+   "como": "elevenlabs.io > Subscription. Depois me avise que eu confiro.",
+   "canal": "todos"
+  },
+  {
+   "o_que": "Renovar a chave do Buffer",
+   "por_que": "Sem ela o TikTok do Lendas e do Nico para de postar sozinho.",
+   "como": "Buffer > Settings > API. Depois cole a chave nova no Secret do GitHub.",
+   "ate": "2027-01-11",
+   "canal": "todos"
+  },
+  {
+   "o_que": "Renovar a chave do Instagram",
+   "por_que": "Sem ela o Instagram para de postar sozinho.",
+   "como": "Me peça no dia: eu abro a página e você só confirma.",
+   "ate": "2027-02-10",
+   "canal": "todos"
+  }
  ]
 }
