@@ -1,0 +1,838 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "titulo": "Nesta cidade, eu nunca paguei frete. Isso me custou R$ 71",
+ "musica": "animada",
+ "capa": {
+  "texto": "FRETE R$ 12|GASTEI R$ 71",
+  "cena": 15,
+  "quem": "bruna",
+  "objeto": {
+   "tipo": "desenho",
+   "svg": "<path d=\"M-170 -130H-120L-70 70H120L160 -70H-100\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-50\" cy=\"130\" r=\"28\" fill=\"#22141f\"/><circle cx=\"100\" cy=\"130\" r=\"28\" fill=\"#22141f\"/><text x=\"30\" y=\"-5\" font-size=\"70\" text-anchor=\"middle\" fill=\"99\" font-weight=\"900\">#d3261d</text>"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "Nesta cidade, eu nunca paguei frete. Isso me custou R$ 71 🛒",
+  "youtube_titulo": "Gastei R$ 71 pra não pagar R$ 12 de frete. Perdi o presente",
+  "descricao": "A Bruna encheu o carrinho até ganhar frete grátis e ficou sem dinheiro pro presente da irmã. Uma regra da lei e um cartaz na padaria desfizeram a conta.\nO que você já comprou só pra fugir do frete? História inventada, valores ilustrativos, não é recomendação de investimento.\n#naminhacidade #dinheiro #fretegratis #compraonline #educacaofinanceira",
+  "tags": [
+   "frete grátis",
+   "compra online",
+   "direito do consumidor",
+   "educação financeira",
+   "história animada",
+   "desenho animado",
+   "economizar"
+  ],
+  "tiktok": "Gastei R$ 71 pra não pagar R$ 12 de frete 🛒 #dinheiro #fretegratis #compraonline #historia"
+ },
+ "cenas": [
+  {
+   "fala": "Onze da noite. Não complete o carrinho.",
+   "quem": "bruna",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Não",
+    "complete"
+   ],
+   "hora": "23:00",
+   "close": {
+    "svg": "<rect x=\"-150\" y=\"-200\" width=\"300\" height=\"400\" rx=\"14\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><rect x=\"-150\" y=\"-200\" width=\"300\" height=\"76\" rx=\"14\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-144\" font-size=\"46\" text-anchor=\"middle\" fill=\"CARRINHO\" font-weight=\"900\">#22141f</text><text x=\"-125\" y=\"-60\" font-size=\"30\" text-anchor=\"start\" fill=\"Carregador  R$ 28\" font-weight=\"900\">#22141f</text><text x=\"-125\" y=\"10\" font-size=\"30\" text-anchor=\"start\" fill=\"Frete  R$ 12\" font-weight=\"900\">#22141f</text><path d=\"M-130 50H130\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"6\"/><text x=\"-125\" y=\"100\" font-size=\"34\" text-anchor=\"start\" fill=\"TOTAL  R$ 40\" font-weight=\"900\">#22141f</text>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"0\" font-size=\"60\" text-anchor=\"middle\" fill=\"FRETE R$ 12\" font-weight=\"900\">#d3261d</text>",
+      "x": 0,
+      "y": 150,
+      "faz": "carimba",
+      "quando": "carrinho"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Senão, setenta e um reais pra fugir de doze.",
+   "quem": "bruna",
+   "fundo": "sala_noite",
+   "destaque": [
+    "setenta",
+    "doze"
+   ],
+   "close": {
+    "svg": "<rect x=\"-170\" y=\"-90\" width=\"340\" height=\"180\" rx=\"14\" fill=\"#fff3c4\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-10\" font-size=\"92\" text-anchor=\"middle\" fill=\"R$ 71\" font-weight=\"900\">#d3261d</text><text x=\"0\" y=\"60\" font-size=\"36\" text-anchor=\"middle\" fill=\"PRA FUGIR DE R$ 12\" font-weight=\"900\">#22141f</text>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"0\" font-size=\"56\" text-anchor=\"middle\" fill=\"R$ 12\" font-weight=\"900\">#d3261d</text>",
+      "x": 120,
+      "y": -120,
+      "faz": "entra",
+      "quando": "doze"
+     }
+    ]
+   },
+   "tranco": {
+    "quando": "setenta"
+   }
+  },
+  {
+   "fala": "Nesta cidade, eu nunca paguei frete na vida.",
+   "quem": "bruna",
+   "fundo": "cidade",
+   "destaque": [
+    "nunca",
+    "frete"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "confiante",
+     "lugar": [
+      330,
+      0.56
+     ],
+     "anda": 60
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "texto": "GRÁTIS",
+     "titulo": "RETIRE AQUI",
+     "lugar": [
+      800,
+      0.8,
+      320
+     ]
+    }
+   ],
+   "camera": {
+    "de": [
+     520,
+     960,
+     1.3
+    ],
+    "para": [
+     540,
+     1000,
+     0.95
+    ]
+   }
+  },
+  {
+   "fala": "Já esperei um mês pra economizar dois reais.",
+   "quem": "bruna",
+   "fundo": "cidade",
+   "destaque": [
+    "mês",
+    "dois"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "nervoso",
+     "lugar": [
+      430,
+      0.56
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "calendario",
+     "lugar": "alto_esquerda",
+     "quando": "mês"
+    }
+   ]
+  },
+  {
+   "fala": "Meu celular morria às quatro da tarde.",
+   "quem": "bruna",
+   "fundo": "sala_noite",
+   "destaque": [
+    "morria",
+    "quatro"
+   ],
+   "close": {
+    "svg": "<rect x=\"-100\" y=\"-190\" width=\"200\" height=\"380\" rx=\"36\" fill=\"#2b323b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><rect x=\"-80\" y=\"-150\" width=\"160\" height=\"300\" rx=\"10\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"25\" font-size=\"84\" text-anchor=\"middle\" fill=\"3%\" font-weight=\"900\">#fffaf0</text>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"100\" font-size=\"50\" text-anchor=\"middle\" fill=\"BATERIA\" font-weight=\"900\">#ffe23d</text>",
+      "x": 0,
+      "y": -210,
+      "faz": "balanca",
+      "quando": "morria"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Eu precisava de um carregador. Vinte e oito reais. O frete, doze.",
+   "quem": "bruna",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Vinte",
+    "doze"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "nervoso"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Carregador",
+      "28"
+     ],
+     [
+      "Frete",
+      "12"
+     ]
+    ],
+    "total": "TOTAL R$ 40"
+   },
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu tinha cento e vinte reais até o pagamento. Sessenta eram dos patins da Nina.",
+   "quem": "bruna",
+   "fundo": "sala",
+   "destaque": [
+    "cento",
+    "patins"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "nina",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "presente",
+     "lugar": "alto",
+     "quando": "patins"
+    }
+   ]
+  },
+  {
+   "fala": "Falta pouco pro frete grátis! Só mais setenta e um reais!",
+   "quem": "chefe",
+   "fundo": "raios:vermelho",
+   "destaque": [
+    "Falta",
+    "setenta"
+   ],
+   "close": {
+    "svg": "<rect x=\"-190\" y=\"-110\" width=\"380\" height=\"220\" rx=\"20\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-30\" font-size=\"50\" text-anchor=\"middle\" fill=\"FALTAM R$ 71\" font-weight=\"900\">#fffaf0</text><text x=\"0\" y=\"40\" font-size=\"40\" text-anchor=\"middle\" fill=\"PRO FRETE GRÁTIS!\" font-weight=\"900\">#ffe23d</text>",
+    "partes": []
+   },
+   "tranco": {
+    "quando": "setenta"
+   }
+  },
+  {
+   "fala": "Setenta e um é mais que doze. Eu sei fazer conta.",
+   "quem": "bruna",
+   "fundo": "sala_noite",
+   "destaque": [
+    "mais",
+    "conta"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Mas uma capinha eu ia comprar mesmo. Vinte e cinco.",
+   "quem": "bruna",
+   "fundo": "sala_noite",
+   "destaque": [
+    "capinha",
+    "Vinte"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "pensa"
+    }
+   ],
+   "grande": {
+    "texto": "+ R$ 25",
+    "cor": "vermelho",
+    "quando": "Vinte"
+   }
+  },
+  {
+   "fala": "Quase lá! Faltam só quarenta e seis!",
+   "quem": "chefe",
+   "fundo": "raios:vermelho",
+   "destaque": [
+    "Quase",
+    "quarenta"
+   ],
+   "close": {
+    "svg": "<rect x=\"-170\" y=\"-90\" width=\"340\" height=\"180\" rx=\"20\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-5\" font-size=\"60\" text-anchor=\"middle\" fill=\"FALTAM\" font-weight=\"900\">#fffaf0</text><text x=\"0\" y=\"70\" font-size=\"80\" text-anchor=\"middle\" fill=\"R$ 46\" font-weight=\"900\">#ffe23d</text>",
+    "partes": []
+   }
+  },
+  {
+   "fala": "Um cabo trançado. Dezenove. Ele é tão bonito!",
+   "quem": "bruna",
+   "fundo": "sala_noite",
+   "destaque": [
+    "cabo",
+    "Dezenove"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "feliz"
+    }
+   ],
+   "grande": {
+    "texto": "+ R$ 19",
+    "cor": "vermelho",
+    "quando": "Dezenove"
+   }
+  },
+  {
+   "fala": "Faltam vinte e sete! Não desista!",
+   "quem": "chefe",
+   "fundo": "raios:vermelho",
+   "destaque": [
+    "vinte",
+    "desista"
+   ],
+   "close": {
+    "svg": "<rect x=\"-170\" y=\"-90\" width=\"340\" height=\"180\" rx=\"20\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-5\" font-size=\"60\" text-anchor=\"middle\" fill=\"FALTAM\" font-weight=\"900\">#fffaf0</text><text x=\"0\" y=\"70\" font-size=\"80\" text-anchor=\"middle\" fill=\"R$ 27\" font-weight=\"900\">#ffe23d</text>",
+    "partes": []
+   }
+  },
+  {
+   "fala": "Uma película, dez. Um suporte, dezessete.",
+   "quem": "bruna",
+   "fundo": "sala_noite",
+   "destaque": [
+    "película",
+    "suporte"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "nervoso"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Película",
+      "10"
+     ],
+     [
+      "Suporte",
+      "17"
+     ]
+    ],
+    "total": "CARRINHO R$ 99"
+   }
+  },
+  {
+   "fala": "Noventa e nove! Frete grátis! Você economizou doze reais!",
+   "quem": "chefe",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "Noventa",
+    "economizou"
+   ],
+   "close": {
+    "svg": "<rect x=\"-190\" y=\"-90\" width=\"380\" height=\"180\" rx=\"20\" fill=\"#7ed492\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"18\" font-size=\"64\" text-anchor=\"middle\" fill=\"FRETE GRÁTIS\" font-weight=\"900\">#1f6b3a</text>",
+    "partes": []
+   },
+   "tranco": {
+    "quando": "Noventa"
+   }
+  },
+  {
+   "fala": "Eu economizei doze! Fui dormir feliz.",
+   "quem": "bruna",
+   "fundo": "sala_noite",
+   "destaque": [
+    "economizei",
+    "feliz"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "comemora"
+    }
+   ]
+  },
+  {
+   "fala": "Cento e vinte, menos noventa e nove. Sobraram vinte e um.",
+   "quem": "bruna",
+   "fundo": "sala",
+   "destaque": [
+    "noventa",
+    "vinte"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "susto"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Eu tinha",
+      "120"
+     ],
+     [
+      "Carrinho",
+      "- 99"
+     ]
+    ],
+    "total": "SOBRAM R$ 21"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Os patins custavam sessenta. Eu tinha vinte e um.",
+   "quem": "bruna",
+   "fundo": "sala",
+   "destaque": [
+    "sessenta",
+    "vinte"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "triste"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 21",
+    "cor": "vermelho",
+    "quando": "vinte"
+   },
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Quando as quatro caixas chegaram, eu quis sumir.",
+   "quem": "bruna",
+   "fundo": "porta",
+   "destaque": [
+    "quatro",
+    "sumir"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "vergonha",
+     "lugar": [
+      240,
+      0.62
+     ]
+    }
+   ],
+   "close": {
+    "tam": 1.6,
+    "partes": [
+     {
+      "svg": "<rect x=\"-70\" y=\"-60\" width=\"140\" height=\"120\" rx=\"10\" fill=\"#c68a52\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><path d=\"M-70 -20H70M0 -60V-20\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+      "x": -110,
+      "y": 110,
+      "faz": "entra",
+      "atraso": 0
+     },
+     {
+      "svg": "<rect x=\"-70\" y=\"-60\" width=\"140\" height=\"120\" rx=\"10\" fill=\"#d9a066\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><path d=\"M-70 -20H70M0 -60V-20\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+      "x": 110,
+      "y": 110,
+      "faz": "entra",
+      "atraso": 0.25
+     },
+     {
+      "svg": "<rect x=\"-70\" y=\"-60\" width=\"140\" height=\"120\" rx=\"10\" fill=\"#b97a45\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><path d=\"M-70 -20H70M0 -60V-20\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+      "x": -60,
+      "y": -30,
+      "faz": "entra",
+      "atraso": 0.5
+     },
+     {
+      "svg": "<rect x=\"-70\" y=\"-60\" width=\"140\" height=\"120\" rx=\"10\" fill=\"#d9a066\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><path d=\"M-70 -20H70M0 -60V-20\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+      "x": 70,
+      "y": -30,
+      "faz": "entra",
+      "atraso": 0.75
+     }
+    ]
+   }
+  },
+  {
+   "fala": "A capinha serviu direitinho no celular da vizinha.",
+   "quem": "bruna",
+   "fundo": "sala",
+   "destaque": [
+    "capinha",
+    "vizinha"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "nervoso"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_direita",
+     "quando": "capinha"
+    }
+   ]
+  },
+  {
+   "fala": "Bruna, e o meu presente? Eu quero patins!",
+   "quem": "nina",
+   "fundo": "sala",
+   "destaque": [
+    "presente",
+    "patins"
+   ],
+   "personagens": [
+    {
+     "quem": "nina",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "bruna",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Eu falei que ia atrasar. Ela só disse: tudo bem.",
+   "quem": "bruna",
+   "fundo": "sala",
+   "destaque": [
+    "atrasar",
+    "tudo"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu desisti. Fui comprar pão com moedas do bolso.",
+   "quem": "bruna",
+   "fundo": "padaria",
+   "destaque": [
+    "desisti",
+    "moedas"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "triste",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "Que cara é essa, Bruna? Brigou com o dinheiro?",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "cara",
+    "dinheiro"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Gastei setenta e um a mais pra fugir de doze.",
+   "quem": "bruna",
+   "fundo": "padaria",
+   "destaque": [
+    "setenta",
+    "doze"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Quantos dias faz? Compra pela internet tem sete dias pra devolver.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "dias",
+    "devolver"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Sem dar motivo. É lei. E o dinheiro volta inteirinho.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "lei",
+    "volta"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Daqui pra frente, manda entregar aqui. É frete zero.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "entregar",
+    "zero"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "aponta",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "bruna",
+     "pose": "susto",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "cartaz",
+     "texto": "GRÁTIS",
+     "titulo": "RETIRE AQUI",
+     "lugar": [
+      800,
+      0.8,
+      320
+     ],
+     "quando": "aqui"
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "zero",
+     "close": {
+      "svg": "<rect x=\"-190\" y=\"-130\" width=\"380\" height=\"260\" rx=\"20\" fill=\"#ffe23d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-40\" font-size=\"48\" text-anchor=\"middle\" fill=\"PONTO DE\" font-weight=\"900\">#22141f</text><text x=\"0\" y=\"20\" font-size=\"48\" text-anchor=\"middle\" fill=\"RETIRADA\" font-weight=\"900\">#22141f</text><text x=\"0\" y=\"90\" font-size=\"58\" text-anchor=\"middle\" fill=\"GRÁTIS\" font-weight=\"900\">#1f6b3a</text>",
+      "tam": 1.4,
+      "partes": []
+     }
+    }
+   ]
+  },
+  {
+   "fala": "Esse cartaz... Estava na minha cara o tempo todo!",
+   "quem": "bruna",
+   "fundo": "padaria",
+   "destaque": [
+    "cartaz",
+    "cara"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Devolvi a capinha, o cabo, a película e o suporte.",
+   "quem": "bruna",
+   "fundo": "sala",
+   "destaque": [
+    "capinha",
+    "suporte"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "feliz"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Eu tinha",
+      "21"
+     ],
+     [
+      "Devolvi",
+      "+ 71"
+     ],
+     [
+      "Patins",
+      "- 60"
+     ]
+    ],
+    "total": "SOBRAM R$ 32"
+   }
+  },
+  {
+   "fala": "Patins! Meus patins! Obrigada, Bruna!",
+   "quem": "nina",
+   "fundo": "cidade",
+   "destaque": [
+    "Patins",
+    "Obrigada"
+   ],
+   "personagens": [
+    {
+     "quem": "nina",
+     "pose": "comemora",
+     "lugar": [
+      500,
+      0.56
+     ]
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Na semana seguinte, o site tentou de novo.",
+   "quem": "bruna",
+   "fundo": "sala_noite",
+   "destaque": [
+    "semana",
+    "site"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "confiante"
+    }
+   ]
+  },
+  {
+   "fala": "Falta pouco pro frete grátis! Só mais cinquenta reais!",
+   "quem": "chefe",
+   "fundo": "raios:vermelho",
+   "destaque": [
+    "Falta",
+    "cinquenta"
+   ],
+   "close": {
+    "svg": "<rect x=\"-190\" y=\"-110\" width=\"380\" height=\"220\" rx=\"20\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-30\" font-size=\"50\" text-anchor=\"middle\" fill=\"FALTAM R$ 50\" font-weight=\"900\">#fffaf0</text><text x=\"0\" y=\"40\" font-size=\"40\" text-anchor=\"middle\" fill=\"PRO FRETE GRÁTIS!\" font-weight=\"900\">#ffe23d</text>",
+    "partes": []
+   }
+  },
+  {
+   "fala": "Retirar na padaria. Zero reais. Boa noite.",
+   "quem": "bruna",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Retirar",
+    "Zero"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Espera! Volta! Eu te dou cupom!",
+   "quem": "chefe",
+   "fundo": "raios:vermelho",
+   "destaque": [
+    "Espera",
+    "cupom"
+   ],
+   "close": {
+    "svg": "<rect x=\"-190\" y=\"-110\" width=\"380\" height=\"220\" rx=\"20\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-30\" font-size=\"50\" text-anchor=\"middle\" fill=\"FALTAM R$ 71\" font-weight=\"900\">#fffaf0</text><text x=\"0\" y=\"40\" font-size=\"40\" text-anchor=\"middle\" fill=\"PRO FRETE GRÁTIS!\" font-weight=\"900\">#ffe23d</text>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"0\" font-size=\"70\" text-anchor=\"middle\" fill=\"VOLTA!\" font-weight=\"900\">#ffe23d</text>",
+      "x": 0,
+      "y": 150,
+      "faz": "balanca",
+      "quando": "Volta"
+     }
+    ]
+   },
+   "tranco": {
+    "quando": "Espera"
+   }
+  },
+  {
+   "fala": "Hoje, onze da noite, o carrinho fica como está. E você: o que já comprou só pra fugir do frete?",
+   "quem": "bruna",
+   "fundo": "sala_noite",
+   "destaque": [
+    "carrinho",
+    "frete"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "aponta"
+    }
+   ],
+   "hora": "23:00",
+   "close": {
+    "svg": "<rect x=\"-150\" y=\"-200\" width=\"300\" height=\"400\" rx=\"14\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><rect x=\"-150\" y=\"-200\" width=\"300\" height=\"76\" rx=\"14\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-144\" font-size=\"46\" text-anchor=\"middle\" fill=\"CARRINHO\" font-weight=\"900\">#22141f</text><text x=\"-125\" y=\"-60\" font-size=\"30\" text-anchor=\"start\" fill=\"Carregador  R$ 28\" font-weight=\"900\">#22141f</text><text x=\"-125\" y=\"10\" font-size=\"30\" text-anchor=\"start\" fill=\"Frete  R$ 12\" font-weight=\"900\">#22141f</text><path d=\"M-130 50H130\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"6\"/><text x=\"-125\" y=\"100\" font-size=\"34\" text-anchor=\"start\" fill=\"TOTAL  R$ 40\" font-weight=\"900\">#22141f</text>",
+    "partes": []
+   }
+  }
+ ]
+}
