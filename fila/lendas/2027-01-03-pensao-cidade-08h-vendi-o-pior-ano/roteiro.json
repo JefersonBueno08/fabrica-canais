@@ -1,0 +1,949 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "titulo": "Vendi o PIOR ano da minha vida. Aí um estranho me chamou de amor",
+ "capa": {
+  "texto": "VENDI UM ANO|DA VIDA",
+  "cena": 6,
+  "quem": "bruna",
+  "objeto": {
+   "tipo": "desenho",
+   "svg": "<rect x=\"-130\" y=\"-170\" width=\"260\" height=\"370\" rx=\"50\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"30\" rx=\"80\" ry=\"110\" fill=\"#ffd66b\" stroke=\"#22141f\" stroke-width=\"0\"/><ellipse cx=\"0\" cy=\"30\" rx=\"45\" ry=\"65\" fill=\"#fff8d8\" stroke=\"#22141f\" stroke-width=\"0\"/><rect x=\"-140\" y=\"-225\" width=\"280\" height=\"70\" rx=\"16\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-85\" y=\"120\" width=\"170\" height=\"56\" rx=\"6\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"164\" font-size=\"46\" text-anchor=\"middle\" fill=\"#22141f\">1 ANO</text>"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "Vendi o PIOR ano da minha vida. Aí um estranho me chamou de amor 💔",
+  "youtube_titulo": "Vendi o pior ano da minha vida, e esqueci quem mais me amava",
+  "descricao": "Nesta cidade, dá pra vender um ano da sua vida. A Bruna vendeu o pior. Você reparou no anel?\nQuem apareceu no seu pior ano? História inventada.\n#nestacidade #historiaemocionante #animacao #amor",
+  "tags": [
+   "nesta cidade",
+   "história emocionante",
+   "história de amor",
+   "história animada",
+   "desenho animado",
+   "animação"
+  ],
+  "tiktok": "Vendi o PIOR ano da minha vida. Aí um estranho me chamou de amor 💔 Quem apareceu no seu pior ano? #nestacidade #historia #animacao #amor"
+ },
+ "cenas": [
+  {
+   "fala": "Nove da noite. Não assine esse papel.",
+   "quem": "bruna",
+   "fundo": "predio_noite:COMPRO ANOS",
+   "destaque": [
+    "Não",
+    "assine"
+   ],
+   "close": {
+    "svg": "<rect x=\"-190\" y=\"-240\" width=\"380\" height=\"480\" rx=\"10\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><text x=\"0\" y=\"-160\" font-size=\"50\" text-anchor=\"middle\" fill=\"#22141f\">VENDO 1 ANO</text><path d=\"M-140 -90H140M-140 -40H140M-140 10H90\" fill=\"none\" stroke=\"#b9aebf\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-140 160H140\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+    "partes": [
+     {
+      "svg": "<g transform=\"translate(110 90) rotate(35) scale(1)\"><path d=\"M-20 -170H20V0L0 50L-20 0Z\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+      "faz": "pula"
+     }
+    ]
+   },
+   "som": "coracao"
+  },
+  {
+   "fala": "Senão, um ano inteiro da sua vida some.",
+   "quem": "bruna",
+   "fundo": "noite",
+   "destaque": [
+    "some"
+   ],
+   "close": {
+    "faz": "treme",
+    "svg": "<rect x=\"-130\" y=\"-170\" width=\"260\" height=\"370\" rx=\"50\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"30\" rx=\"80\" ry=\"110\" fill=\"#ffd66b\" stroke=\"#22141f\" stroke-width=\"0\"/><ellipse cx=\"0\" cy=\"30\" rx=\"45\" ry=\"65\" fill=\"#fff8d8\" stroke=\"#22141f\" stroke-width=\"0\"/><rect x=\"-140\" y=\"-225\" width=\"280\" height=\"70\" rx=\"16\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-85\" y=\"120\" width=\"170\" height=\"56\" rx=\"6\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"164\" font-size=\"46\" text-anchor=\"middle\" fill=\"#22141f\">1 ANO</text>"
+   }
+  },
+  {
+   "fala": "Nesta cidade, dá pra vender um ano da sua vida. Eu vendi o pior.",
+   "quem": "bruna",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "pior"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "feliz",
+     "lugar": [
+      250,
+      0.55
+     ]
+    },
+    {
+     "quem": "bruna",
+     "pose": "confiante",
+     "lugar": [
+      545,
+      0.57
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "pensa",
+     "lugar": [
+      840,
+      0.55
+     ]
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "Eu",
+     "personagens": [
+      {
+       "quem": "bruna",
+       "pose": "confiante"
+      }
+     ],
+     "camera": "rosto"
+    }
+   ]
+  },
+  {
+   "fala": "O ano em que eu perdi o emprego, a casa e até o guarda-chuva.",
+   "quem": "bruna",
+   "fundo": "sala_noite",
+   "destaque": [
+    "perdi"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ano ruim? Eu pago dez mil. À vista.",
+   "quem": "gerente",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "dez",
+    "mil"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto",
+   "cortes": [
+    {
+     "quando": "dez",
+     "close": {
+      "partes": [
+       {
+        "svg": "<rect x=\"-170\" y=\"-85\" width=\"340\" height=\"170\" rx=\"12\" fill=\"#7fd18a\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"0\" cy=\"0\" r=\"52\" fill=\"#c9f2cd\" stroke=\"#22141f\" stroke-width=\"9\"/><text x=\"0\" y=\"24\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">$</text>",
+        "x": -60,
+        "y": 70
+       },
+       {
+        "svg": "<rect x=\"-170\" y=\"-85\" width=\"340\" height=\"170\" rx=\"12\" fill=\"#7fd18a\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"0\" cy=\"0\" r=\"52\" fill=\"#c9f2cd\" stroke=\"#22141f\" stroke-width=\"9\"/><text x=\"0\" y=\"24\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">$</text>",
+        "x": 40,
+        "y": 0,
+        "atraso": 0.2,
+        "faz": "entra"
+       },
+       {
+        "svg": "<rect x=\"-170\" y=\"-85\" width=\"340\" height=\"170\" rx=\"12\" fill=\"#7fd18a\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"0\" cy=\"0\" r=\"52\" fill=\"#c9f2cd\" stroke=\"#22141f\" stroke-width=\"9\"/><text x=\"0\" y=\"24\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">$</text>",
+        "x": -10,
+        "y": -80,
+        "atraso": 0.4,
+        "faz": "entra"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "fala": "Eu assinei. Ele puxou um fio de luz da minha cabeça, e guardou num vidro.",
+   "quem": "bruna",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "luz",
+    "vidro"
+   ],
+   "close": {
+    "svg": "<rect x=\"-190\" y=\"-240\" width=\"380\" height=\"480\" rx=\"10\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><text x=\"0\" y=\"-160\" font-size=\"50\" text-anchor=\"middle\" fill=\"#22141f\">VENDO 1 ANO</text><path d=\"M-140 -90H140M-140 -40H140M-140 10H90\" fill=\"none\" stroke=\"#b9aebf\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-140 160H140\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+    "partes": [
+     {
+      "svg": "<path d=\"M-120 140Q-80 60 -50 130T20 130T100 120\" fill=\"none\" stroke=\"#1d49b8\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "quando": "assinei",
+      "faz": "carimba"
+     }
+    ]
+   },
+   "cortes": [
+    {
+     "quando": "puxou",
+     "som": "brilho",
+     "close": {
+      "svg": "<rect x=\"-130\" y=\"-170\" width=\"260\" height=\"370\" rx=\"50\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-140\" y=\"-225\" width=\"280\" height=\"70\" rx=\"16\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"12\"/>",
+      "partes": [
+       {
+        "svg": "<rect x=\"-130\" y=\"-170\" width=\"260\" height=\"370\" rx=\"50\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"30\" rx=\"80\" ry=\"110\" fill=\"#ffd66b\" stroke=\"#22141f\" stroke-width=\"0\"/><ellipse cx=\"0\" cy=\"30\" rx=\"45\" ry=\"65\" fill=\"#fff8d8\" stroke=\"#22141f\" stroke-width=\"0\"/><rect x=\"-140\" y=\"-225\" width=\"280\" height=\"70\" rx=\"16\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-85\" y=\"120\" width=\"170\" height=\"56\" rx=\"6\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"164\" font-size=\"46\" text-anchor=\"middle\" fill=\"#22141f\">1 ANO</text>",
+        "quando": "guardou",
+        "faz": "brota"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "fala": "Não doeu nada. Eu saí de lá leve. E com dez mil no bolso.",
+   "quem": "bruna",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "leve"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Só uma coisa estranha. Um anel no meu dedo, que eu não lembrava de ter comprado.",
+   "quem": "bruna",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "anel"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto",
+   "cortes": [
+    {
+     "quando": "anel",
+     "som": "brilho",
+     "close": {
+      "svg": "<path d=\"M-90 250V40Q-110 -10 -80 -40L-70 -170Q-60 -215 -25 -170V-60L-15 -210Q5 -250 32 -205L30 -60L50 -190Q75 -225 92 -180L80 -40L112 -120Q140 -145 148 -105L118 60Q120 180 90 250Z\" fill=\"#f3b58e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "partes": [
+       {
+        "svg": "<path d=\"M-20 -108H34\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"40\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-18 -108H32\" fill=\"none\" stroke=\"#ffc21a\" stroke-width=\"24\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "faz": "brota"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "fala": "Achei bonito, e deixei. Guarda esse anel.",
+   "quem": "bruna",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "anel"
+   ],
+   "close": {
+    "svg": "<path d=\"M-90 250V40Q-110 -10 -80 -40L-70 -170Q-60 -215 -25 -170V-60L-15 -210Q5 -250 32 -205L30 -60L50 -190Q75 -225 92 -180L80 -40L112 -120Q140 -145 148 -105L118 60Q120 180 90 250Z\" fill=\"#f3b58e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-20 -108H34\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"40\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-18 -108H32\" fill=\"none\" stroke=\"#ffc21a\" stroke-width=\"24\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+   }
+  },
+  {
+   "fala": "Cheguei em casa. E tinha um homem na minha cozinha.",
+   "quem": "bruna",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "homem"
+   ],
+   "personagens": [
+    {
+     "quem": "joca",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima",
+   "pausa": 0.3,
+   "som": "coracao"
+  },
+  {
+   "fala": "Oi, amor! Fiz a sua sopa!",
+   "quem": "joca",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "amor"
+   ],
+   "personagens": [
+    {
+     "quem": "joca",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Quem é você?!",
+   "quem": "bruna",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "Quem"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": true
+  },
+  {
+   "fala": "Ele riu. Achou que era brincadeira.",
+   "quem": "bruna",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "riu"
+   ],
+   "personagens": [
+    {
+     "quem": "joca",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu gritei. Chamei o vizinho. Chamei a rua inteira.",
+   "quem": "bruna",
+   "fundo": "rua_noite",
+   "destaque": [
+    "gritei"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "bravo",
+     "lugar": [
+      240,
+      0.57
+     ]
+    },
+    {
+     "quem": "bruna",
+     "pose": "bravo",
+     "lugar": [
+      540,
+      0.57
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "bravo",
+     "lugar": [
+      840,
+      0.56
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Bru... sou eu.",
+   "quem": "joca",
+   "fundo": "rua_noite",
+   "destaque": [
+    "eu"
+   ],
+   "personagens": [
+    {
+     "quem": "joca",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Ele pegou o casaco. Mas antes, deixou a sopa no fogo baixo.",
+   "quem": "bruna",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "sopa"
+   ],
+   "personagens": [
+    {
+     "quem": "joca",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "cortes": [
+    {
+     "quando": "sopa",
+     "close": {
+      "atras": [
+       {
+        "svg": "<path d=\"M0 40Q-30 0 0 -40T0 -120\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "x": -90,
+        "y": -110,
+        "atraso": 0,
+        "para": 110,
+        "faz": "sobe"
+       },
+       {
+        "svg": "<path d=\"M0 40Q-30 0 0 -40T0 -120\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "x": 0,
+        "y": -110,
+        "atraso": -0.55,
+        "para": 110,
+        "faz": "sobe"
+       },
+       {
+        "svg": "<path d=\"M0 40Q-30 0 0 -40T0 -120\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "x": 90,
+        "y": -110,
+        "atraso": -1.1,
+        "para": 110,
+        "faz": "sobe"
+       }
+      ],
+      "svg": "<rect x=\"-200\" y=\"-70\" width=\"400\" height=\"230\" rx=\"30\" fill=\"#d9643a\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-225\" y=\"-100\" width=\"450\" height=\"50\" rx=\"20\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-270\" y=\"-30\" width=\"60\" height=\"40\" rx=\"12\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"210\" y=\"-30\" width=\"60\" height=\"40\" rx=\"12\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"12\"/>"
+     }
+    }
+   ]
+  },
+  {
+   "fala": "No dia seguinte, tinha pão na minha porta. Quentinho.",
+   "quem": "bruna",
+   "fundo": "porta",
+   "destaque": [
+    "pão"
+   ],
+   "close": {
+    "atras": [
+     {
+      "svg": "<path d=\"M0 40Q-30 0 0 -40T0 -120\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "x": -70,
+      "y": -110,
+      "atraso": 0,
+      "para": 110,
+      "faz": "sobe"
+     },
+     {
+      "svg": "<path d=\"M0 40Q-30 0 0 -40T0 -120\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "x": 60,
+      "y": -110,
+      "atraso": -0.6,
+      "para": 110,
+      "faz": "sobe"
+     }
+    ],
+    "svg": "<path d=\"M-210 60Q-220 -90 0 -100Q220 -90 210 60Q200 110 0 110Q-200 110 -210 60Z\" fill=\"#e0a04f\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-110 -50L-70 20M-10 -65L30 10M90 -50L130 20\" fill=\"none\" stroke=\"#a8662a\" stroke-width=\"14\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+   }
+  },
+  {
+   "fala": "No outro também. Com um bilhete.",
+   "quem": "bruna",
+   "fundo": "porta",
+   "destaque": [
+    "bilhete"
+   ],
+   "close": {
+    "faz": "cai",
+    "svg": "<rect x=\"-210\" y=\"-130\" width=\"420\" height=\"260\" rx=\"8\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><text x=\"0\" y=\"-15\" font-size=\"62\" text-anchor=\"middle\" fill=\"#22141f\">CUIDADO:</text><text x=\"0\" y=\"65\" font-size=\"62\" text-anchor=\"middle\" fill=\"#22141f\">HOJE CHOVE</text>"
+   },
+   "som": "papel"
+  },
+  {
+   "fala": "Eu joguei fora. Eu tinha dez mil reais. Não precisava de pão de estranho.",
+   "quem": "bruna",
+   "fundo": "porta",
+   "destaque": [
+    "estranho"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Só que toda noite, eu botava dois pratos na mesa.",
+   "quem": "bruna",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "dois",
+    "pratos"
+   ],
+   "close": {
+    "tam": 1.45,
+    "svg": "<path d=\"M-320 20H320L360 110H-360Z\" fill=\"#a8662a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-300\" y=\"110\" width=\"44\" height=\"150\" rx=\"6\" fill=\"#8a4d1c\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"256\" y=\"110\" width=\"44\" height=\"150\" rx=\"6\" fill=\"#8a4d1c\" stroke=\"#22141f\" stroke-width=\"12\"/>",
+    "partes": [
+     {
+      "svg": "<ellipse cx=\"0\" cy=\"0\" rx=\"130\" ry=\"60\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-4\" rx=\"80\" ry=\"34\" fill=\"#dfe6ee\" stroke=\"#22141f\" stroke-width=\"7\"/>",
+      "x": -140,
+      "y": 20,
+      "faz": "entra"
+     },
+     {
+      "svg": "<ellipse cx=\"0\" cy=\"0\" rx=\"130\" ry=\"60\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-4\" rx=\"80\" ry=\"34\" fill=\"#dfe6ee\" stroke=\"#22141f\" stroke-width=\"7\"/>",
+      "x": 140,
+      "y": 20,
+      "quando": "pratos",
+      "faz": "entra"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Sem saber por quê.",
+   "quem": "bruna",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "quê"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.6
+  },
+  {
+   "fala": "Aí eu tirei o anel pra lavar a louça. E tinha uma coisa escrita por dentro.",
+   "quem": "bruna",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "escrita",
+    "dentro"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto",
+   "cortes": [
+    {
+     "quando": "escrita",
+     "close": {
+      "partes": [
+       {
+        "svg": "<ellipse cx=\"0\" cy=\"40\" rx=\"230\" ry=\"170\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"40\" rx=\"165\" ry=\"110\" fill=\"#fff3c9\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+        "faz": "brota"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "fala": "No meu pior ano, o melhor dia. Joca.",
+   "quem": "bruna",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "Joca"
+   ],
+   "close": {
+    "tam": 2.1,
+    "svg": "<ellipse cx=\"0\" cy=\"40\" rx=\"230\" ry=\"170\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"40\" rx=\"165\" ry=\"110\" fill=\"#fff3c9\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"20\" font-size=\"40\" text-anchor=\"middle\" fill=\"#22141f\">NO PIOR ANO,</text>",
+      "faz": "carimba"
+     },
+     {
+      "svg": "<text x=\"0\" y=\"72\" font-size=\"40\" text-anchor=\"middle\" fill=\"#22141f\">O MELHOR DIA</text>",
+      "quando": "melhor",
+      "faz": "carimba"
+     },
+     {
+      "svg": "<text x=\"0\" y=\"120\" font-size=\"40\" text-anchor=\"middle\" fill=\"#e3262e\">JOCA</text>",
+      "quando": "Joca",
+      "faz": "carimba"
+     }
+    ]
+   },
+   "som": "coracao",
+   "pausa": 0.4
+  },
+  {
+   "fala": "O pior ano. Era o que eu tinha vendido.",
+   "quem": "bruna",
+   "fundo": "raios:azul",
+   "destaque": [
+    "vendido"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu quero o meu ano de volta!",
+   "quem": "bruna",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "volta"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Claro, moça. São cem mil.",
+   "quem": "gerente",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "cem",
+    "mil"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ano ruim é o que mais vale. É dentro dele que a gente descobre quem fica.",
+   "quem": "gerente",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "quem",
+    "fica"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "explica"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ele tinha uma parede inteira. Em cada vidro, alguém esquecido.",
+   "quem": "bruna",
+   "fundo": "deposito",
+   "destaque": [
+    "esquecido"
+   ],
+   "close": {
+    "faz": "treme",
+    "tam": 1.6,
+    "svg": "<path d=\"M-290 -40H290V-16H-290Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-290 190H290V214H-290Z\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(-215 -125) rotate(0) scale(0.42)\"><rect x=\"-130\" y=\"-170\" width=\"260\" height=\"370\" rx=\"50\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"30\" rx=\"80\" ry=\"110\" fill=\"#ffd66b\" stroke=\"#22141f\" stroke-width=\"0\"/><ellipse cx=\"0\" cy=\"30\" rx=\"45\" ry=\"65\" fill=\"#fff8d8\" stroke=\"#22141f\" stroke-width=\"0\"/><rect x=\"-140\" y=\"-225\" width=\"280\" height=\"70\" rx=\"16\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-85\" y=\"120\" width=\"170\" height=\"56\" rx=\"6\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"164\" font-size=\"46\" text-anchor=\"middle\" fill=\"#22141f\">?</text></g><g transform=\"translate(-72 -125) rotate(0) scale(0.42)\"><rect x=\"-130\" y=\"-170\" width=\"260\" height=\"370\" rx=\"50\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"30\" rx=\"80\" ry=\"110\" fill=\"#ff9ab8\" stroke=\"#22141f\" stroke-width=\"0\"/><ellipse cx=\"0\" cy=\"30\" rx=\"45\" ry=\"65\" fill=\"#fff8d8\" stroke=\"#22141f\" stroke-width=\"0\"/><rect x=\"-140\" y=\"-225\" width=\"280\" height=\"70\" rx=\"16\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-85\" y=\"120\" width=\"170\" height=\"56\" rx=\"6\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"164\" font-size=\"46\" text-anchor=\"middle\" fill=\"#22141f\">?</text></g><g transform=\"translate(72 -125) rotate(0) scale(0.42)\"><rect x=\"-130\" y=\"-170\" width=\"260\" height=\"370\" rx=\"50\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"30\" rx=\"80\" ry=\"110\" fill=\"#8fd3f4\" stroke=\"#22141f\" stroke-width=\"0\"/><ellipse cx=\"0\" cy=\"30\" rx=\"45\" ry=\"65\" fill=\"#fff8d8\" stroke=\"#22141f\" stroke-width=\"0\"/><rect x=\"-140\" y=\"-225\" width=\"280\" height=\"70\" rx=\"16\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-85\" y=\"120\" width=\"170\" height=\"56\" rx=\"6\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"164\" font-size=\"46\" text-anchor=\"middle\" fill=\"#22141f\">?</text></g><g transform=\"translate(215 -125) rotate(0) scale(0.42)\"><rect x=\"-130\" y=\"-170\" width=\"260\" height=\"370\" rx=\"50\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"30\" rx=\"80\" ry=\"110\" fill=\"#b9f0a0\" stroke=\"#22141f\" stroke-width=\"0\"/><ellipse cx=\"0\" cy=\"30\" rx=\"45\" ry=\"65\" fill=\"#fff8d8\" stroke=\"#22141f\" stroke-width=\"0\"/><rect x=\"-140\" y=\"-225\" width=\"280\" height=\"70\" rx=\"16\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-85\" y=\"120\" width=\"170\" height=\"56\" rx=\"6\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"164\" font-size=\"46\" text-anchor=\"middle\" fill=\"#22141f\">?</text></g><g transform=\"translate(-215 105) rotate(0) scale(0.42)\"><rect x=\"-130\" y=\"-170\" width=\"260\" height=\"370\" rx=\"50\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"30\" rx=\"80\" ry=\"110\" fill=\"#8fd3f4\" stroke=\"#22141f\" stroke-width=\"0\"/><ellipse cx=\"0\" cy=\"30\" rx=\"45\" ry=\"65\" fill=\"#fff8d8\" stroke=\"#22141f\" stroke-width=\"0\"/><rect x=\"-140\" y=\"-225\" width=\"280\" height=\"70\" rx=\"16\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-85\" y=\"120\" width=\"170\" height=\"56\" rx=\"6\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"164\" font-size=\"46\" text-anchor=\"middle\" fill=\"#22141f\">?</text></g><g transform=\"translate(-72 105) rotate(0) scale(0.42)\"><rect x=\"-130\" y=\"-170\" width=\"260\" height=\"370\" rx=\"50\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"30\" rx=\"80\" ry=\"110\" fill=\"#ffd66b\" stroke=\"#22141f\" stroke-width=\"0\"/><ellipse cx=\"0\" cy=\"30\" rx=\"45\" ry=\"65\" fill=\"#fff8d8\" stroke=\"#22141f\" stroke-width=\"0\"/><rect x=\"-140\" y=\"-225\" width=\"280\" height=\"70\" rx=\"16\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-85\" y=\"120\" width=\"170\" height=\"56\" rx=\"6\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"164\" font-size=\"46\" text-anchor=\"middle\" fill=\"#22141f\">?</text></g><g transform=\"translate(72 105) rotate(0) scale(0.42)\"><rect x=\"-130\" y=\"-170\" width=\"260\" height=\"370\" rx=\"50\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"30\" rx=\"80\" ry=\"110\" fill=\"#d3b0ff\" stroke=\"#22141f\" stroke-width=\"0\"/><ellipse cx=\"0\" cy=\"30\" rx=\"45\" ry=\"65\" fill=\"#fff8d8\" stroke=\"#22141f\" stroke-width=\"0\"/><rect x=\"-140\" y=\"-225\" width=\"280\" height=\"70\" rx=\"16\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-85\" y=\"120\" width=\"170\" height=\"56\" rx=\"6\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"164\" font-size=\"46\" text-anchor=\"middle\" fill=\"#22141f\">?</text></g><g transform=\"translate(215 105) rotate(0) scale(0.42)\"><rect x=\"-130\" y=\"-170\" width=\"260\" height=\"370\" rx=\"50\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"30\" rx=\"80\" ry=\"110\" fill=\"#ff9ab8\" stroke=\"#22141f\" stroke-width=\"0\"/><ellipse cx=\"0\" cy=\"30\" rx=\"45\" ry=\"65\" fill=\"#fff8d8\" stroke=\"#22141f\" stroke-width=\"0\"/><rect x=\"-140\" y=\"-225\" width=\"280\" height=\"70\" rx=\"16\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-85\" y=\"120\" width=\"170\" height=\"56\" rx=\"6\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"164\" font-size=\"46\" text-anchor=\"middle\" fill=\"#22141f\">?</text></g>"
+   }
+  },
+  {
+   "fala": "Eu só tinha dez. Sentei na calçada. Acabou.",
+   "quem": "bruna",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "Acabou"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.5
+  },
+  {
+   "fala": "E pela vitrine, eu vi o calendário dele. Três de janeiro.",
+   "quem": "bruna",
+   "fundo": "predio_noite:COMPRO ANOS",
+   "destaque": [
+    "Três",
+    "janeiro"
+   ],
+   "close": {
+    "svg": "<rect x=\"-190\" y=\"-210\" width=\"380\" height=\"430\" rx=\"22\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-190\" y=\"-210\" width=\"380\" height=\"110\" rx=\"22\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\"/><text x=\"0\" y=\"-130\" font-size=\"68\" text-anchor=\"middle\" fill=\"#fff\">JANEIRO</text>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"110\" font-size=\"230\" text-anchor=\"middle\" fill=\"#e3262e\">3</text>",
+      "quando": "Três",
+      "faz": "carimba"
+     }
+    ]
+   },
+   "som": {
+    "tipo": "brilho",
+    "quando": "Três"
+   }
+  },
+  {
+   "fala": "Moço! Compra mais um ano meu?",
+   "quem": "bruna",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "mais"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Compro! Qual?",
+   "quem": "gerente",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "Qual"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Este.",
+   "quem": "bruna",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "Este"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Este? Mas só tem três dias! Passa pra cá!",
+   "quem": "gerente",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "três",
+    "dias"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ele nem pensou. Foi neste ano que eu vendi o outro.",
+   "quem": "bruna",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "neste"
+   ],
+   "close": {
+    "svg": "<rect x=\"-190\" y=\"-240\" width=\"380\" height=\"480\" rx=\"10\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><text x=\"0\" y=\"-160\" font-size=\"50\" text-anchor=\"middle\" fill=\"#22141f\">VENDO 1 ANO</text><path d=\"M-140 -90H140M-140 -40H140M-140 10H90\" fill=\"none\" stroke=\"#b9aebf\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-140 160H140\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+    "partes": [
+     {
+      "svg": "<path d=\"M-120 140Q-80 60 -50 130T20 130T100 120\" fill=\"none\" stroke=\"#1d49b8\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "faz": "carimba"
+     }
+    ]
+   },
+   "som": "papel"
+  },
+  {
+   "fala": "Sem este ano, eu nunca entrei naquela loja!",
+   "quem": "bruna",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "nunca",
+    "entrei"
+   ],
+   "close": {
+    "svg": "<rect x=\"-190\" y=\"-240\" width=\"380\" height=\"480\" rx=\"10\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><text x=\"0\" y=\"-160\" font-size=\"50\" text-anchor=\"middle\" fill=\"#22141f\">VENDO 1 ANO</text><path d=\"M-140 -90H140M-140 -40H140M-140 10H90\" fill=\"none\" stroke=\"#b9aebf\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-140 160H140\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-120 140Q-80 60 -50 130T20 130T100 120\" fill=\"none\" stroke=\"#1d49b8\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+    "partes": [
+     {
+      "svg": "<path d=\"M-170 -220L170 220M170 -220L-170 220\" fill=\"none\" stroke=\"#e3262e\" stroke-width=\"34\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "quando": "nunca",
+      "faz": "carimba"
+     }
+    ]
+   },
+   "tranco": {
+    "quando": "nunca"
+   }
+  },
+  {
+   "fala": "O vidro rachou. E a luz voltou correndo pra mim.",
+   "quem": "bruna",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "luz"
+   ],
+   "close": {
+    "svg": "<rect x=\"-130\" y=\"-170\" width=\"260\" height=\"370\" rx=\"50\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"30\" rx=\"80\" ry=\"110\" fill=\"#ffd66b\" stroke=\"#22141f\" stroke-width=\"0\"/><ellipse cx=\"0\" cy=\"30\" rx=\"45\" ry=\"65\" fill=\"#fff8d8\" stroke=\"#22141f\" stroke-width=\"0\"/><rect x=\"-140\" y=\"-225\" width=\"280\" height=\"70\" rx=\"16\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-85\" y=\"120\" width=\"170\" height=\"56\" rx=\"6\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"164\" font-size=\"46\" text-anchor=\"middle\" fill=\"#22141f\">1 ANO</text>",
+    "partes": [
+     {
+      "svg": "<path d=\"M-60 -140L10 -60L-40 0L50 70L0 170\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "quando": "rachou",
+      "faz": "carimba"
+     }
+    ]
+   },
+   "som": {
+    "tipo": "impacto",
+    "quando": "rachou"
+   },
+   "cortes": [
+    {
+     "quando": "luz",
+     "som": "brilho",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "bruna",
+       "pose": "susto"
+      }
+     ],
+     "camera": "rosto"
+    }
+   ]
+  },
+  {
+   "fala": "Pra ele, sobraram três dias. Só de saudade.",
+   "quem": "bruna",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "saudade"
+   ],
+   "personagens": [
+    {
+     "quem": "gerente",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Oi, amor! Fiz a sua sopa!",
+   "quem": "joca",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "amor"
+   ],
+   "personagens": [
+    {
+     "quem": "joca",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "E dessa vez, eu sabia quem ele era.",
+   "quem": "bruna",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "sabia"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "feliz",
+     "lugar": [
+      410,
+      0.6
+     ]
+    },
+    {
+     "quem": "joca",
+     "pose": "feliz",
+     "lugar": [
+      690,
+      0.62
+     ]
+    }
+   ],
+   "camera": [
+    540,
+    1250,
+    1.6
+   ]
+  },
+  {
+   "fala": "Eu não lembro de nada disso. Só sei porque escrevi no braço, antes de assinar.",
+   "quem": "bruna",
+   "fundo": "sala_noite",
+   "destaque": [
+    "braço"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto",
+   "cortes": [
+    {
+     "quando": "escrevi",
+     "close": {
+      "svg": "<path d=\"M-320 -80Q0 -130 320 -70V110Q0 150 -320 90Z\" fill=\"#f3b58e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "partes": [
+       {
+        "svg": "<text x=\"0\" y=\"0\" font-size=\"66\" text-anchor=\"middle\" fill=\"#1d49b8\">NÃO VENDA</text>",
+        "faz": "carimba"
+       },
+       {
+        "svg": "<text x=\"0\" y=\"72\" font-size=\"66\" text-anchor=\"middle\" fill=\"#1d49b8\">O ANO RUIM</text>",
+        "quando": "antes",
+        "faz": "carimba"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "fala": "E você? Quem apareceu no seu pior ano?",
+   "quem": "bruna",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Quem"
+   ],
+   "personagens": [
+    {
+     "quem": "bruna",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  }
+ ]
+}

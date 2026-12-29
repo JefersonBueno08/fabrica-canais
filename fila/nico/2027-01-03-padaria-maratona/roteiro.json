@@ -1,0 +1,38 @@
+{
+ "serie": "padaria",
+ "avulso": true,
+ "formatos": [
+  "16x9"
+ ],
+ "titulo": "Cinco histórias de quem perdeu dinheiro e virou o jogo",
+ "maratona": [
+  "2027-01-02-padaria-cidade-12h-divida-de-uma-coxinha",
+  "2026-12-30-padaria-cidade-12h-divida-vira-bicho",
+  "2026-12-29-padaria-cidade-12h-pressa-dobra-o-preco",
+  "2026-12-31-padaria-cidade-12h-dinheiro-some-meia-noite",
+  "2027-01-01-padaria-cidade-12h-ano-inteiro-de-uma-vez"
+ ],
+ "capa": {
+  "texto": "DEVO R$ 5|OU R$ 1.280?",
+  "quem": "caio",
+  "pose": "susto",
+  "fundo": "cidade",
+  "cor": "vermelho",
+  "objeto": {
+   "tipo": "desenho",
+   "svg": "<path d=\"M0 -190Q50 -90 130 20Q180 130 90 180Q0 215 -90 180Q-180 130 -130 20Q-50 -90 0 -190Z\" fill=\"#e09a3f\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 60L-40 80M30 20L50 40M-10 130L20 140M70 110L85 95\" fill=\"none\" stroke=\"#a8662a\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+  }
+ },
+ "textos": {
+  "youtube_titulo": "Uma coxinha virou uma dívida de R$ 1.280 | 5 histórias de dinheiro",
+  "descricao": "Cinco histórias completas: a dívida da coxinha, a dívida que vira bicho, a pressa que dobra o preço, o dinheiro que some à meia-noite e o ano inteiro num envelope.\nHistórias inventadas, valores ilustrativos, não é recomendação de investimento.\n\nEm qual delas você já caiu?\n#dinheiro #educacaofinanceira #historiaanimada",
+  "tags": [
+   "educação financeira",
+   "dívida",
+   "histórias animadas",
+   "organizar dinheiro",
+   "nesta cidade",
+   "desenho animado"
+  ]
+ }
+}

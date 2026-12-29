@@ -1,0 +1,1034 @@
+{
+ "serie": "pensao",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "titulo": "Eu só posso dar 500 PASSOS por dia. E a minha irmã sumiu",
+ "inspirado": "uhNPsvXk4B8",
+ "tendencia": "corpo-com-limite",
+ "capa": {
+  "texto": "SÓ TENHO|20 PASSOS",
+  "cena": 19,
+  "quem": "davi",
+  "objeto": {
+   "tipo": "desenho",
+   "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.85)\"><path d=\"M-260 -70H260V90H-260Z\" fill=\"#8a5236\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-120\" width=\"300\" height=\"260\" rx=\"40\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-118\" y=\"-88\" width=\"236\" height=\"196\" rx=\"22\" fill=\"#0f2b22\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"45\" font-size=\"150\" text-anchor=\"middle\" fill=\"#ff9a3d\">20</text></g>"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "Eu só posso dar 500 PASSOS por dia. E a minha irmã sumiu 😨",
+  "youtube_titulo": "Só posso dar 500 passos por dia. Aí a minha irmã sumiu",
+  "descricao": "Nesta cidade, quando os passos do dia acabam, a perna trava até meia-noite. O Davi tem menos que todo mundo, e só ele ainda andava.\nCom quinhentos passos, você ia até quem? História inventada.\n#nestacidade #historia #animacao #irmaos",
+  "tags": [
+   "nesta cidade",
+   "história animada",
+   "história emocionante",
+   "irmãos",
+   "desenho animado",
+   "animação"
+  ],
+  "tiktok": "Eu só posso dar 500 PASSOS por dia. E a minha irmã sumiu 😨 Você ia até quem? #nestacidade #historia #animacao #irmaos"
+ },
+ "cenas": [
+  {
+   "fala": "Onze da noite. Não dê mais nenhum passo.",
+   "quem": "davi",
+   "fundo": "vila_noite",
+   "destaque": [
+    "nenhum",
+    "passo"
+   ],
+   "close": {
+    "tam": 2.0,
+    "svg": "<path d=\"M-260 -70H260V90H-260Z\" fill=\"#8a5236\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-120\" width=\"300\" height=\"260\" rx=\"40\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-118\" y=\"-88\" width=\"236\" height=\"196\" rx=\"22\" fill=\"#0f2b22\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"170\" text-anchor=\"middle\" fill=\"#ff5d5d\">0</text>",
+      "faz": "carimba"
+     }
+    ]
+   },
+   "som": "coracao"
+  },
+  {
+   "fala": "Senão, a sua perna trava até amanhã.",
+   "quem": "davi",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "trava"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "susto",
+     "lugar": [
+      250,
+      0.56
+     ]
+    },
+    {
+     "quem": "caio",
+     "pose": "susto",
+     "lugar": [
+      545,
+      0.54
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": [
+      840,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Nesta cidade, todo mundo nasce com um número de passos por dia.",
+   "quem": "davi",
+   "fundo": "vila",
+   "destaque": [
+    "número"
+   ],
+   "close": {
+    "svg": "<path d=\"M-260 -70H260V90H-260Z\" fill=\"#8a5236\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-120\" width=\"300\" height=\"260\" rx=\"40\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-118\" y=\"-88\" width=\"236\" height=\"196\" rx=\"22\" fill=\"#0f2b22\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"84\" text-anchor=\"middle\" fill=\"#7dff9b\">8.000</text>",
+      "ate": "número"
+     },
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"84\" text-anchor=\"middle\" fill=\"#7dff9b\">6.500</text>",
+      "quando": "número",
+      "ate": "passos",
+      "faz": "carimba"
+     },
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"84\" text-anchor=\"middle\" fill=\"#7dff9b\">9.200</text>",
+      "quando": "passos",
+      "faz": "carimba"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "O do Caio é dez mil. O meu é quinhentos.",
+   "quem": "davi",
+   "fundo": "vila",
+   "destaque": [
+    "quinhentos"
+   ],
+   "close": {
+    "svg": "<path d=\"M-260 -70H260V90H-260Z\" fill=\"#8a5236\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-120\" width=\"300\" height=\"260\" rx=\"40\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-118\" y=\"-88\" width=\"236\" height=\"196\" rx=\"22\" fill=\"#0f2b22\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"74\" text-anchor=\"middle\" fill=\"#7dff9b\">10.000</text>",
+      "ate": "meu"
+     },
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ffd02e\">500</text>",
+      "quando": "meu",
+      "faz": "carimba"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Quando acaba, a perna vira poste.",
+   "quem": "davi",
+   "fundo": "cidade",
+   "destaque": [
+    "poste"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ontem eu travei na praça. Um passarinho fez ninho no meu cabelo.",
+   "quem": "davi",
+   "fundo": "cidade",
+   "destaque": [
+    "ninho"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto",
+   "cortes": [
+    {
+     "quando": "passarinho",
+     "close": {
+      "tam": 1.8,
+      "svg": "<path d=\"M-170 20Q-160 130 0 140Q160 130 170 20Z\" fill=\"#a8763e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 50Q0 100 150 50M-130 85Q0 130 130 85\" fill=\"none\" stroke=\"#6b4520\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "partes": [
+       {
+        "svg": "<ellipse cx=\"0\" cy=\"-60\" rx=\"95\" ry=\"80\" fill=\"#4aa3ff\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"70\" cy=\"-120\" r=\"55\" fill=\"#4aa3ff\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M120 -125L175 -108L120 -92Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"85\" cy=\"-132\" r=\"9\" fill=\"#22141f\" stroke=\"#22141f\" stroke-width=\"0\"/><path d=\"M-90 -70L-170 -110L-150 -40Z\" fill=\"#2f7fd6\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "faz": "pula"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "fala": "A escola fica longe. Quatrocentos e oitenta, ida e volta.",
+   "quem": "davi",
+   "fundo": "predio:ESCOLA",
+   "destaque": [
+    "Quatrocentos",
+    "oitenta"
+   ],
+   "close": {
+    "svg": "<path d=\"M-260 -70H260V90H-260Z\" fill=\"#8a5236\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-120\" width=\"300\" height=\"260\" rx=\"40\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-118\" y=\"-88\" width=\"236\" height=\"196\" rx=\"22\" fill=\"#0f2b22\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ffd02e\">500</text>",
+      "ate": "Quatrocentos"
+     },
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ff5d5d\">480</text>",
+      "quando": "Quatrocentos",
+      "ate": "volta",
+      "faz": "carimba"
+     },
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"150\" text-anchor=\"middle\" fill=\"#ff9a3d\">20</text>",
+      "quando": "volta",
+      "faz": "carimba"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Sobram vinte. E só porque eu desço a ladeira num papelão.",
+   "quem": "davi",
+   "fundo": "vila",
+   "destaque": [
+    "papelão"
+   ],
+   "close": {
+    "tam": 1.7,
+    "svg": "<path d=\"M-300 -150L300 190V260H-300Z\" fill=\"#5fae5a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+    "partes": [
+     {
+      "svg": "<path d=\"M-250 40L-170 -90H250L170 40Z\" fill=\"#d6a968\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-190 -30H200\" fill=\"none\" stroke=\"#b5843f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-250 40V70H170V40\" fill=\"#b5843f\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M170 40L250 -90V-62L170 70Z\" fill=\"#a87636\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "x": -40,
+      "y": -60,
+      "gira": 30,
+      "faz": "pula"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Escorregar não conta passo. Guarda esse detalhe.",
+   "quem": "davi",
+   "fundo": "vila",
+   "destaque": [
+    "não",
+    "conta"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "O que eu queria mesmo era jogar bola. Uma vez só.",
+   "quem": "davi",
+   "fundo": "vila",
+   "destaque": [
+    "bola"
+   ],
+   "close": {
+    "tam": 1.7,
+    "partes": [
+     {
+      "svg": "<circle cx=\"0\" cy=\"0\" r=\"150\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M0 -62L59 -19L36 50H-36L-59 -19Z\" fill=\"#22141f\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -62V-140M59 -19L134 -46M36 50L84 122M-36 50L-84 122M-59 -19L-134 -46\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "faz": "pula"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Com vinte passos? Você nem chega na bola, poste!",
+   "quem": "caio",
+   "fundo": "vila",
+   "destaque": [
+    "poste"
+   ],
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "aponta"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Todo mundo riu. Eu ri também. Por fora.",
+   "quem": "davi",
+   "fundo": "vila",
+   "destaque": [
+    "fora"
+   ],
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "comemora",
+     "lugar": [
+      250,
+      0.54
+     ]
+    },
+    {
+     "quem": "davi",
+     "pose": "feliz",
+     "lugar": [
+      545,
+      0.54
+     ]
+    },
+    {
+     "quem": "menino",
+     "pose": "comemora",
+     "lugar": [
+      840,
+      0.52
+     ]
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "Por",
+     "personagens": [
+      {
+       "quem": "davi",
+       "pose": "triste"
+      }
+     ],
+     "camera": "rosto"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "fala": "Naquela noite, a minha irmã sumiu.",
+   "quem": "davi",
+   "fundo": "vila_noite",
+   "destaque": [
+    "sumiu"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4,
+   "som": "coracao"
+  },
+  {
+   "fala": "Nina! Cadê você, minha filha?!",
+   "quem": "marina",
+   "fundo": "vila_noite",
+   "destaque": [
+    "Nina"
+   ],
+   "personagens": [
+    {
+     "quem": "marina",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A cidade inteira saiu correndo. Dez mil pra cá, dez mil pra lá.",
+   "quem": "davi",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "correndo"
+   ],
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "nervoso",
+     "lugar": [
+      240,
+      0.54
+     ],
+     "anda": 160
+    },
+    {
+     "quem": "freguesa",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.55
+     ],
+     "anda": -150
+    },
+    {
+     "quem": "cliente",
+     "pose": "nervoso",
+     "lugar": [
+      830,
+      0.57
+     ],
+     "anda": -160
+    }
+   ]
+  },
+  {
+   "fala": "E às dez e meia, foram travando. Um por um.",
+   "quem": "davi",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "travando"
+   ],
+   "close": {
+    "svg": "<path d=\"M-260 -70H260V90H-260Z\" fill=\"#8a5236\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-120\" width=\"300\" height=\"260\" rx=\"40\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-118\" y=\"-88\" width=\"236\" height=\"196\" rx=\"22\" fill=\"#0f2b22\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"150\" text-anchor=\"middle\" fill=\"#ff9a3d\">12</text>",
+      "ate": "travando"
+     },
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"170\" text-anchor=\"middle\" fill=\"#ff5d5d\">0</text>",
+      "quando": "travando",
+      "faz": "carimba"
+     }
+    ]
+   },
+   "som": {
+    "tipo": "toc",
+    "quando": "travando"
+   }
+  },
+  {
+   "fala": "Zerou! Eu travei! Alguém me ajuda!",
+   "quem": "caio",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "travei"
+   ],
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "A rua virou um monte de poste. Com a minha mãe no meio.",
+   "quem": "davi",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "mãe"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "triste",
+     "lugar": [
+      190,
+      0.52
+     ]
+    },
+    {
+     "quem": "marina",
+     "pose": "triste",
+     "lugar": [
+      430,
+      0.56
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "triste",
+     "lugar": [
+      665,
+      0.52
+     ]
+    },
+    {
+     "quem": "caio",
+     "pose": "triste",
+     "lugar": [
+      900,
+      0.52
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Só eu ainda andava. Com vinte passos.",
+   "quem": "davi",
+   "fundo": "vila_noite",
+   "destaque": [
+    "vinte"
+   ],
+   "close": {
+    "svg": "<path d=\"M-260 -70H260V90H-260Z\" fill=\"#8a5236\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-120\" width=\"300\" height=\"260\" rx=\"40\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-118\" y=\"-88\" width=\"236\" height=\"196\" rx=\"22\" fill=\"#0f2b22\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"150\" text-anchor=\"middle\" fill=\"#ff9a3d\">20</text>",
+      "faz": "treme"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Filho, vinte não dá pra nada. Fica aqui.",
+   "quem": "marina",
+   "fundo": "vila_noite",
+   "destaque": [
+    "nada"
+   ],
+   "personagens": [
+    {
+     "quem": "marina",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E eu fiquei. Sentei no chão, e chorei.",
+   "quem": "davi",
+   "fundo": "vila_noite",
+   "destaque": [
+    "chorei"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.5
+  },
+  {
+   "fala": "Aí, dali de baixo, eu vi. Uma botinha amarela, na beira do barranco.",
+   "quem": "davi",
+   "fundo": "vila_noite",
+   "destaque": [
+    "botinha",
+    "amarela"
+   ],
+   "close": {
+    "tam": 1.8,
+    "partes": [
+     {
+      "svg": "<path d=\"M-300 -120H-40L120 260H-300Z\" fill=\"#8a5a34\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-300 -150H-30L-14 -112H-300Z\" fill=\"#5fae5a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.5)\"><path d=\"M-80 -190H70V40Q190 50 200 120V160H-90Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-96 160H206V200H-96Z\" fill=\"#e08a00\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-92\" y=\"-215\" width=\"174\" height=\"46\" rx=\"14\" fill=\"#ffe07a\" stroke=\"#22141f\" stroke-width=\"12\"/></g>",
+      "x": -130,
+      "y": -250,
+      "quando": "botinha",
+      "faz": "brota"
+     }
+    ]
+   },
+   "som": {
+    "tipo": "brilho",
+    "quando": "botinha"
+   }
+  },
+  {
+   "fala": "Quem tem dez mil corre, e não olha pro chão. Eu olho cada pedrinha.",
+   "quem": "davi",
+   "fundo": "vila_noite",
+   "destaque": [
+    "pedrinha"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Dezoito passos até a beira. Eu contei.",
+   "quem": "davi",
+   "fundo": "vila_noite",
+   "destaque": [
+    "Dezoito"
+   ],
+   "close": {
+    "svg": "<path d=\"M-260 -70H260V90H-260Z\" fill=\"#8a5236\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-120\" width=\"300\" height=\"260\" rx=\"40\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-118\" y=\"-88\" width=\"236\" height=\"196\" rx=\"22\" fill=\"#0f2b22\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"150\" text-anchor=\"middle\" fill=\"#ff9a3d\">20</text>",
+      "ate": "passos"
+     },
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"150\" text-anchor=\"middle\" fill=\"#ff9a3d\">9</text>",
+      "quando": "passos",
+      "ate": "Eu",
+      "faz": "carimba"
+     },
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"170\" text-anchor=\"middle\" fill=\"#ff5d5d\">2</text>",
+      "quando": "Eu",
+      "faz": "carimba"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Davi! Eu caí aqui embaixo!",
+   "quem": "nina",
+   "fundo": "noite",
+   "destaque": [
+    "embaixo"
+   ],
+   "personagens": [
+    {
+     "quem": "nina",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Faltavam cem passos de descida. Eu tinha dois.",
+   "quem": "davi",
+   "fundo": "noite",
+   "destaque": [
+    "dois"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Mas escorregar não conta.",
+   "quem": "davi",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "não",
+    "conta"
+   ],
+   "close": {
+    "faz": "cai",
+    "tam": 1.9,
+    "svg": "<path d=\"M-250 40L-170 -90H250L170 40Z\" fill=\"#d6a968\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-190 -30H200\" fill=\"none\" stroke=\"#b5843f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-250 40V70H170V40\" fill=\"#b5843f\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M170 40L250 -90V-62L170 70Z\" fill=\"#a87636\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+   },
+   "tranco": {
+    "quando": "conta"
+   }
+  },
+  {
+   "fala": "Sentei no papelão, e me joguei!",
+   "quem": "davi",
+   "fundo": "noite",
+   "destaque": [
+    "joguei"
+   ],
+   "close": {
+    "tam": 1.6,
+    "svg": "<path d=\"M-300 -150L300 190V260H-300Z\" fill=\"#5fae5a\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+    "partes": [
+     {
+      "svg": "<path d=\"M-250 40L-170 -90H250L170 40Z\" fill=\"#d6a968\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-190 -30H200\" fill=\"none\" stroke=\"#b5843f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-250 40V70H170V40\" fill=\"#b5843f\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M170 40L250 -90V-62L170 70Z\" fill=\"#a87636\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(0 -130) rotate(0) scale(0.8)\"><circle cx=\"0\" cy=\"0\" r=\"70\" fill=\"#8a5236\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-78 -10Q-90 -110 0 -112Q90 -110 78 -10Q0 -60 -78 -10Z\" fill=\"#22141f\" stroke=\"#22141f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 5h18M14 5h18\" fill=\"none\" stroke=\"#fff\" stroke-width=\"16\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+      "x": 20,
+      "y": -50,
+      "tam": 0.75,
+      "gira": 30,
+      "faz": "desliza",
+      "de": -420
+     }
+    ]
+   },
+   "som": "sopro",
+   "tranco": {
+    "quando": "joguei"
+   }
+  },
+  {
+   "fala": "Ela estava com frio. E sem nenhum arranhão.",
+   "quem": "davi",
+   "fundo": "noite",
+   "destaque": [
+    "nenhum"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "feliz",
+     "lugar": [
+      420,
+      0.6
+     ]
+    },
+    {
+     "quem": "nina",
+     "pose": "feliz",
+     "lugar": [
+      680,
+      0.52
+     ]
+    }
+   ],
+   "camera": [
+    540,
+    1250,
+    1.5
+   ]
+  },
+  {
+   "fala": "E agora? Como a gente sobe?",
+   "quem": "nina",
+   "fundo": "noite",
+   "destaque": [
+    "sobe"
+   ],
+   "personagens": [
+    {
+     "quem": "nina",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Não sobe. A gente canta. Bem alto.",
+   "quem": "davi",
+   "fundo": "noite",
+   "destaque": [
+    "canta"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "canta"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Meia-noite. Todo mundo destravou de uma vez.",
+   "quem": "davi",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "destravou"
+   ],
+   "close": {
+    "svg": "<circle cx=\"0\" cy=\"0\" r=\"210\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><g transform=\"translate(0 0) rotate(0) scale(1)\"><path d=\"M0 -180V-155\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(30) scale(1)\"><path d=\"M0 -180V-155\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(60) scale(1)\"><path d=\"M0 -180V-155\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(90) scale(1)\"><path d=\"M0 -180V-155\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(120) scale(1)\"><path d=\"M0 -180V-155\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(150) scale(1)\"><path d=\"M0 -180V-155\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(180) scale(1)\"><path d=\"M0 -180V-155\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(210) scale(1)\"><path d=\"M0 -180V-155\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(240) scale(1)\"><path d=\"M0 -180V-155\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(270) scale(1)\"><path d=\"M0 -180V-155\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(300) scale(1)\"><path d=\"M0 -180V-155\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(330) scale(1)\"><path d=\"M0 -180V-155\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+    "partes": [
+     {
+      "svg": "<path d=\"M0 20V-120\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"22\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "faz": "gira",
+      "de": -20,
+      "para": 0
+     },
+     {
+      "svg": "<path d=\"M0 20V-160\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"14\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "faz": "gira",
+      "de": -90,
+      "para": 0
+     }
+    ]
+   },
+   "som": "relogio"
+  },
+  {
+   "fala": "E dez mil passos vieram atrás da nossa voz.",
+   "quem": "davi",
+   "fundo": "vila_noite",
+   "destaque": [
+    "voz"
+   ],
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "nervoso",
+     "lugar": [
+      240,
+      0.54
+     ]
+    },
+    {
+     "quem": "marina",
+     "pose": "nervoso",
+     "lugar": [
+      540,
+      0.58
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "nervoso",
+     "lugar": [
+      840,
+      0.56
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Me subiram no colo. O meu pé nem encostou no chão.",
+   "quem": "davi",
+   "fundo": "vila_noite",
+   "destaque": [
+    "colo"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "comemora",
+     "lugar": [
+      545,
+      0.5,
+      170
+     ]
+    },
+    {
+     "quem": "caio",
+     "pose": "comemora",
+     "lugar": [
+      330,
+      0.54
+     ]
+    },
+    {
+     "quem": "marina",
+     "pose": "comemora",
+     "lugar": [
+      760,
+      0.58
+     ]
+    }
+   ],
+   "camera": "tudo"
+  },
+  {
+   "fala": "No outro dia era domingo. Sem escola. Quinhentos passos, só pra mim.",
+   "quem": "davi",
+   "fundo": "vila",
+   "destaque": [
+    "Quinhentos"
+   ],
+   "close": {
+    "svg": "<path d=\"M-260 -70H260V90H-260Z\" fill=\"#8a5236\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-120\" width=\"300\" height=\"260\" rx=\"40\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-118\" y=\"-88\" width=\"236\" height=\"196\" rx=\"22\" fill=\"#0f2b22\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"110\" text-anchor=\"middle\" fill=\"#7dff9b\">500</text>",
+      "faz": "carimba"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Último minuto. Pênalti. Bate você, Davi.",
+   "quem": "caio",
+   "fundo": "vila",
+   "destaque": [
+    "você"
+   ],
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E pra bater um pênalti, sabe quantos passos precisa?",
+   "quem": "davi",
+   "fundo": "vila",
+   "destaque": [
+    "quantos"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Um. Dois. Três!",
+   "quem": "davi",
+   "fundo": "vila",
+   "destaque": [
+    "Três"
+   ],
+   "close": {
+    "atras": [
+     {
+      "svg": "<path d=\"M-190 -160V200M-120 -160V200M-50 -160V200M20 -160V200M90 -160V200M160 -160V200M-230 -110H230M-230 -40H230M-230 30H230M-230 100H230M-230 170H230\" fill=\"none\" stroke=\"#dfe9f2\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+     }
+    ],
+    "tam": 1.6,
+    "svg": "<path d=\"M-260 210V-190H260V210\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"46\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-260 210V-190H260V210\" fill=\"none\" stroke=\"#fff\" stroke-width=\"26\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+    "partes": [
+     {
+      "svg": "<circle cx=\"0\" cy=\"0\" r=\"150\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M0 -62L59 -19L36 50H-36L-59 -19Z\" fill=\"#22141f\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -62V-140M59 -19L134 -46M36 50L84 122M-36 50L-84 122M-59 -19L-134 -46\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "x": 0,
+      "y": 170,
+      "faz": "pula"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Gol!",
+   "quem": "davi",
+   "fundo": "raios:verde",
+   "destaque": [
+    "Gol"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": true
+  },
+  {
+   "fala": "Poste, nada! Artilheiro!",
+   "quem": "caio",
+   "fundo": "vila",
+   "destaque": [
+    "Artilheiro"
+   ],
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu gastei o resto comemorando. E travei no meio do campo.",
+   "quem": "davi",
+   "fundo": "vila",
+   "destaque": [
+    "travei"
+   ],
+   "close": {
+    "svg": "<path d=\"M-260 -70H260V90H-260Z\" fill=\"#8a5236\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-120\" width=\"300\" height=\"260\" rx=\"40\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-118\" y=\"-88\" width=\"236\" height=\"196\" rx=\"22\" fill=\"#0f2b22\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"150\" text-anchor=\"middle\" fill=\"#ffd02e\">30</text>",
+      "ate": "travei"
+     },
+     {
+      "svg": "<text x=\"0\" y=\"45\" font-size=\"170\" text-anchor=\"middle\" fill=\"#ff5d5d\">0</text>",
+      "quando": "travei",
+      "faz": "carimba"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Só que dessa vez, ninguém foi embora.",
+   "quem": "davi",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "ninguém"
+   ],
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "feliz",
+     "lugar": [
+      190,
+      0.5
+     ]
+    },
+    {
+     "quem": "davi",
+     "pose": "feliz",
+     "lugar": [
+      430,
+      0.52
+     ]
+    },
+    {
+     "quem": "nina",
+     "pose": "feliz",
+     "lugar": [
+      655,
+      0.46
+     ]
+    },
+    {
+     "quem": "marina",
+     "pose": "feliz",
+     "lugar": [
+      890,
+      0.56
+     ]
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "Sentaram do meu lado, e esperaram dar meia-noite.",
+   "quem": "davi",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "lado"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E você? Com só quinhentos passos hoje, você ia até quem?",
+   "quem": "davi",
+   "fundo": "vila",
+   "destaque": [
+    "quem"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "aponta"
+    }
+   ],
+   "camera": "rosto"
+  }
+ ]
+}

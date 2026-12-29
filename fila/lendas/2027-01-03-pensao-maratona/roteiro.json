@@ -1,0 +1,38 @@
+{
+ "serie": "pensao",
+ "avulso": true,
+ "formatos": [
+  "16x9"
+ ],
+ "titulo": "Cinco regras impossíveis, cinco histórias",
+ "maratona": [
+  "2027-01-02-pensao-cidade-08h-quinhentos-passos",
+  "2026-12-31-pensao-cidade-08h-relogio-no-zero",
+  "2026-12-29-pensao-cidade-15h-todo-mundo-me-esquece",
+  "2026-12-30-pensao-cidade-08h-sombra-de-monstro",
+  "2027-01-01-pensao-cidade-08h-gps-nao-olhe"
+ ],
+ "capa": {
+  "texto": "SÓ 500|PASSOS",
+  "quem": "nina",
+  "pose": "susto",
+  "fundo": "vila_noite",
+  "cor": "roxo",
+  "objeto": {
+   "tipo": "desenho",
+   "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.85)\"><path d=\"M-260 -70H260V90H-260Z\" fill=\"#8a5236\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-120\" width=\"300\" height=\"260\" rx=\"40\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-118\" y=\"-88\" width=\"236\" height=\"196\" rx=\"22\" fill=\"#0f2b22\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"45\" font-size=\"150\" text-anchor=\"middle\" fill=\"#ff9a3d\">20</text></g>"
+  }
+ },
+ "textos": {
+  "youtube_titulo": "Ele só podia dar 500 passos por dia, e a irmã dele sumiu | 5 histórias",
+  "descricao": "Cinco histórias completas: os quinhentos passos, o relógio no zero, a menina que todo mundo esquecia, a sombra de monstro e o GPS que mandou não olhar pra trás.\nHistórias inventadas.\n\nQual delas podia acontecer com você?\n#nestacidade #historiaanimada #desenhoanimado",
+  "tags": [
+   "histórias animadas",
+   "nesta cidade",
+   "história completa",
+   "histórias emocionantes",
+   "mistério",
+   "desenho animado"
+  ]
+ }
+}

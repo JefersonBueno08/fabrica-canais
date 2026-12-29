@@ -1,0 +1,665 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "titulo": "Nesta cidade, tudo que é DE GRAÇA cobra depois",
+ "inspirado": "3u_4i0aLnDA",
+ "tendencia": "de-graca-ficou-pago",
+ "capa": {
+  "texto": "ERA GRÁTIS|R$ 2.000",
+  "cena": 5,
+  "quem": "tonho",
+  "objeto": {
+   "tipo": "desenho",
+   "svg": "<rect x=\"-150\" y=\"-200\" width=\"300\" height=\"400\" rx=\"26\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-110\" y=\"-60\" width=\"220\" height=\"190\" rx=\"12\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-60 20H60L45 115H-45Z\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-70\" y=\"-160\" width=\"140\" height=\"56\" rx=\"12\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/>"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "Nesta cidade, tudo que é DE GRAÇA cobra depois 😳",
+  "youtube_titulo": "Peguei tudo de graça. No dia 30, chegaram R$ 2.000 de conta",
+  "descricao": "O Tonho nunca negou um brinde na vida. Aí o teste grátis acabou, e levou o dinheiro da viagem.\nDica: quando pegar um teste grátis, marque no celular o dia em que ele acaba. História inventada, valores ilustrativos, não é recomendação de investimento.\n#dinheiro #testegratis #nestacidade #historia",
+  "tags": [
+   "nesta cidade",
+   "teste grátis",
+   "educação financeira",
+   "assinatura",
+   "história animada",
+   "desenho animado"
+  ],
+  "tiktok": "Nesta cidade, tudo que é DE GRAÇA cobra depois 😳 Qual teste você esqueceu de cancelar? #dinheiro #testegratis #nestacidade #historia"
+ },
+ "cenas": [
+  {
+   "fala": "Meia-noite, dia trinta. Não abra essa porta.",
+   "quem": "tonho",
+   "fundo": "porta",
+   "destaque": [
+    "Não",
+    "abra"
+   ],
+   "close": {
+    "tam": 1.8,
+    "partes": [
+     {
+      "svg": "<rect x=\"-190\" y=\"-280\" width=\"380\" height=\"560\" rx=\"10\" fill=\"#8a5530\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"120\" cy=\"20\" r=\"24\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+      "faz": "treme"
+     }
+    ]
+   },
+   "som": "toc"
+  },
+  {
+   "fala": "Senão, dois mil reais de conta entram voando.",
+   "quem": "tonho",
+   "fundo": "sala_noite",
+   "destaque": [
+    "dois",
+    "mil"
+   ],
+   "close": {
+    "tam": 1.7,
+    "partes": [
+     {
+      "svg": "<rect x=\"-190\" y=\"-110\" width=\"380\" height=\"220\" rx=\"8\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><text x=\"0\" y=\"-30\" font-size=\"52\" text-anchor=\"middle\" fill=\"#22141f\">CAFETEIRA</text><text x=\"0\" y=\"64\" font-size=\"82\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 800</text>",
+      "x": -60,
+      "y": -110,
+      "gira": -10
+     },
+     {
+      "svg": "<rect x=\"-190\" y=\"-110\" width=\"380\" height=\"220\" rx=\"8\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><text x=\"0\" y=\"-30\" font-size=\"52\" text-anchor=\"middle\" fill=\"#22141f\">CANAL</text><text x=\"0\" y=\"64\" font-size=\"82\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 300</text>",
+      "x": 60,
+      "y": 20,
+      "gira": 8,
+      "atraso": 0.2,
+      "faz": "entra"
+     },
+     {
+      "svg": "<rect x=\"-190\" y=\"-110\" width=\"380\" height=\"220\" rx=\"8\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><text x=\"0\" y=\"-30\" font-size=\"52\" text-anchor=\"middle\" fill=\"#22141f\">ACADEMIA</text><text x=\"0\" y=\"64\" font-size=\"82\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 900</text>",
+      "x": -20,
+      "y": 150,
+      "gira": -4,
+      "atraso": 0.4,
+      "faz": "entra"
+     }
+    ]
+   },
+   "som": "papel"
+  },
+  {
+   "fala": "Nesta cidade, tudo que é de graça cobra depois.",
+   "quem": "tonho",
+   "fundo": "cidade",
+   "destaque": [
+    "cobra",
+    "depois"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "susto",
+     "lugar": [
+      250,
+      0.55
+     ]
+    },
+    {
+     "quem": "tonho",
+     "pose": "feliz",
+     "lugar": [
+      545,
+      0.57
+     ]
+    },
+    {
+     "quem": "menino",
+     "pose": "susto",
+     "lugar": [
+      840,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Mas ninguém me avisou. E eu nunca neguei um brinde na vida.",
+   "quem": "tonho",
+   "fundo": "cidade",
+   "destaque": [
+    "brinde"
+   ],
+   "personagens": [
+    {
+     "quem": "tonho",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Cafeteira grátis, meu amigo! É só botar o cartão!",
+   "quem": "chefe",
+   "fundo": "predio:TUDO GRÁTIS",
+   "destaque": [
+    "grátis",
+    "cartão"
+   ],
+   "close": {
+    "faz": "cai",
+    "tam": 1.7,
+    "svg": "<rect x=\"-150\" y=\"-200\" width=\"300\" height=\"400\" rx=\"26\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-110\" y=\"-60\" width=\"220\" height=\"190\" rx=\"12\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-60 20H60L45 115H-45Z\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-70\" y=\"-160\" width=\"140\" height=\"56\" rx=\"12\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><g transform=\"translate(95 -190) rotate(10) scale(1)\"><rect x=\"-120\" y=\"-46\" width=\"240\" height=\"92\" rx=\"14\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"24\" font-size=\"66\" text-anchor=\"middle\" fill=\"#22141f\">GRÁTIS</text></g>"
+   }
+  },
+  {
+   "fala": "Grátis? Me dá duas!",
+   "quem": "tonho",
+   "fundo": "predio:TUDO GRÁTIS",
+   "destaque": [
+    "duas"
+   ],
+   "personagens": [
+    {
+     "quem": "tonho",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Levei a cafeteira. O canal de pesca. E três meses de academia.",
+   "quem": "tonho",
+   "fundo": "sala",
+   "destaque": [
+    "pesca",
+    "academia"
+   ],
+   "close": {
+    "tam": 1.7,
+    "partes": [
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.6)\"><rect x=\"-150\" y=\"-200\" width=\"300\" height=\"400\" rx=\"26\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-110\" y=\"-60\" width=\"220\" height=\"190\" rx=\"12\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-60 20H60L45 115H-45Z\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-70\" y=\"-160\" width=\"140\" height=\"56\" rx=\"12\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/></g>",
+      "x": -150,
+      "y": -60,
+      "faz": "entra"
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.75)\"><rect x=\"-150\" y=\"-110\" width=\"300\" height=\"200\" rx=\"18\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-122\" y=\"-84\" width=\"244\" height=\"148\" rx=\"8\" fill=\"#4aa3ff\" stroke=\"#22141f\" stroke-width=\"7\"/><path d=\"M-60 -10Q0 -60 50 -10L85 -40V20L50 -10Q0 40 -60 -10Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+      "x": 130,
+      "y": -110,
+      "quando": "canal",
+      "faz": "entra"
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.8)\"><rect x=\"-150\" y=\"-18\" width=\"300\" height=\"36\" rx=\"8\" fill=\"#8593b3\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-190\" y=\"-90\" width=\"54\" height=\"180\" rx=\"12\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"136\" y=\"-90\" width=\"54\" height=\"180\" rx=\"12\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/></g>",
+      "x": 60,
+      "y": 120,
+      "quando": "academia",
+      "faz": "entra"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Academia! Eu não tenho nem joelho!",
+   "quem": "tonho",
+   "fundo": "sala",
+   "destaque": [
+    "joelho"
+   ],
+   "personagens": [
+    {
+     "quem": "tonho",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Embaixo da cafeteira, tinha umas letrinhas. Eu achei que era formiga.",
+   "quem": "tonho",
+   "fundo": "cozinha",
+   "destaque": [
+    "letrinhas",
+    "formiga"
+   ],
+   "close": {
+    "tam": 1.8,
+    "svg": "<ellipse cx=\"0\" cy=\"0\" rx=\"250\" ry=\"190\" fill=\"#b71c26\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"0\" rx=\"200\" ry=\"145\" fill=\"#d9343c\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+    "partes": [
+     {
+      "svg": "<text x=\"0\" y=\"10\" font-size=\"20\" text-anchor=\"middle\" fill=\"#22141f\">grátis por 30 dias. depois, eu cobro.</text>",
+      "quando": "letrinhas",
+      "faz": "brota"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Eu só guardava dinheiro pra uma coisa. Levar a Neide pra ver o mar.",
+   "quem": "tonho",
+   "fundo": "sala",
+   "destaque": [
+    "mar"
+   ],
+   "close": {
+    "tam": 1.7,
+    "svg": "<rect x=\"-150\" y=\"-150\" width=\"300\" height=\"370\" rx=\"50\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-165\" y=\"-205\" width=\"330\" height=\"66\" rx=\"14\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"-90\" cy=\"170\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"-25\" cy=\"170\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"40\" cy=\"170\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"100\" cy=\"170\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"-60\" cy=\"115\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"5\" cy=\"115\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"70\" cy=\"115\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"-85\" cy=\"60\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"-20\" cy=\"60\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"45\" cy=\"60\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"-50\" cy=\"5\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"20\" cy=\"5\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/>",
+    "partes": [
+     {
+      "svg": "<rect x=\"-100\" y=\"-80\" width=\"200\" height=\"84\" rx=\"8\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"-18\" font-size=\"62\" text-anchor=\"middle\" fill=\"#1d49b8\">MAR</text>",
+      "quando": "mar",
+      "faz": "carimba"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Quarenta anos de casado. E ela nunca viu.",
+   "quem": "tonho",
+   "fundo": "sala",
+   "destaque": [
+    "nunca"
+   ],
+   "personagens": [
+    {
+     "quem": "neide",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "O pote fechou dois mil. A viagem era no dia seguinte.",
+   "quem": "tonho",
+   "fundo": "sala_noite",
+   "destaque": [
+    "seguinte"
+   ],
+   "personagens": [
+    {
+     "quem": "tonho",
+     "pose": "comemora",
+     "lugar": [
+      410,
+      0.6
+     ]
+    },
+    {
+     "quem": "neide",
+     "pose": "comemora",
+     "lugar": [
+      690,
+      0.58
+     ]
+    }
+   ],
+   "camera": [
+    540,
+    1250,
+    1.5
+   ]
+  },
+  {
+   "fala": "Meia-noite. Toc. Toc. Toc.",
+   "quem": "tonho",
+   "fundo": "porta",
+   "destaque": [
+    "Toc"
+   ],
+   "personagens": [
+    {
+     "quem": "tonho",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "som": {
+    "tipo": "toc",
+    "quando": "Toc"
+   }
+  },
+  {
+   "fala": "Cafeteira, oitocentos. Canal, trezentos. Academia, novecentos.",
+   "quem": "tonho",
+   "fundo": "sala_noite",
+   "destaque": [
+    "oitocentos",
+    "trezentos",
+    "novecentos"
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Cafeteira",
+      "800"
+     ],
+     [
+      "Canal de pesca",
+      "300"
+     ],
+     [
+      "Academia",
+      "900"
+     ]
+    ],
+    "total": "R$ 2.000"
+   },
+   "cortes": [
+    {
+     "quando": "Academia",
+     "close": {
+      "faz": "cai",
+      "tam": 1.9,
+      "svg": "<rect x=\"-190\" y=\"-110\" width=\"380\" height=\"220\" rx=\"8\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><text x=\"0\" y=\"-30\" font-size=\"52\" text-anchor=\"middle\" fill=\"#22141f\">ACADEMIA</text><text x=\"0\" y=\"64\" font-size=\"82\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 900</text>"
+     }
+    }
+   ]
+  },
+  {
+   "fala": "O pote do mar ficou vazio.",
+   "quem": "tonho",
+   "fundo": "sala_noite",
+   "destaque": [
+    "vazio"
+   ],
+   "close": {
+    "tam": 1.7,
+    "svg": "<rect x=\"-150\" y=\"-150\" width=\"300\" height=\"370\" rx=\"50\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-165\" y=\"-205\" width=\"330\" height=\"66\" rx=\"14\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\"/>",
+    "partes": [
+     {
+      "svg": "<circle cx=\"-90\" cy=\"170\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"-25\" cy=\"170\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"40\" cy=\"170\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"100\" cy=\"170\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"-60\" cy=\"115\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"5\" cy=\"115\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"70\" cy=\"115\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"-85\" cy=\"60\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"-20\" cy=\"60\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"45\" cy=\"60\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"-50\" cy=\"5\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"20\" cy=\"5\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/>",
+      "ate": "ficou"
+     },
+     {
+      "svg": "<rect x=\"-100\" y=\"-80\" width=\"200\" height=\"84\" rx=\"8\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"-18\" font-size=\"62\" text-anchor=\"middle\" fill=\"#1d49b8\">MAR</text>"
+     }
+    ]
+   },
+   "pausa": 0.5
+  },
+  {
+   "fala": "Deixa, velho. A gente vê o mar no canal de pesca.",
+   "quem": "neide",
+   "fundo": "sala_noite",
+   "destaque": [
+    "canal",
+    "pesca"
+   ],
+   "personagens": [
+    {
+     "quem": "neide",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Aquilo doeu mais do que a conta.",
+   "quem": "tonho",
+   "fundo": "sala_noite",
+   "destaque": [
+    "doeu"
+   ],
+   "personagens": [
+    {
+     "quem": "tonho",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.5
+  },
+  {
+   "fala": "Eu peguei a cafeteira pra jogar fora. Ela virou. E a formiga não andava.",
+   "quem": "tonho",
+   "fundo": "cozinha_noite",
+   "destaque": [
+    "formiga"
+   ],
+   "personagens": [
+    {
+     "quem": "tonho",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto",
+   "cortes": [
+    {
+     "quando": "virou",
+     "close": {
+      "tam": 1.8,
+      "svg": "<ellipse cx=\"0\" cy=\"0\" rx=\"250\" ry=\"190\" fill=\"#b71c26\" stroke=\"#22141f\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"0\" rx=\"200\" ry=\"145\" fill=\"#d9343c\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"10\" font-size=\"20\" text-anchor=\"middle\" fill=\"#22141f\">grátis por 30 dias. depois, eu cobro.</text>",
+      "partes": [
+       {
+        "svg": "<circle cx=\"0\" cy=\"0\" r=\"215\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"26\"/><path d=\"M150 160L270 285\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"50\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-34\" font-size=\"54\" text-anchor=\"middle\" fill=\"#22141f\">GRÁTIS POR</text><text x=\"0\" y=\"28\" font-size=\"54\" text-anchor=\"middle\" fill=\"#22141f\">30 DIAS. DEPOIS</text><text x=\"0\" y=\"90\" font-size=\"54\" text-anchor=\"middle\" fill=\"#e3262e\">EU COBRO.</text>",
+        "quando": "formiga",
+        "tam": 0.85,
+        "faz": "brota"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "fala": "Tudo que é de graça cobra depois. Então valia pra ele também!",
+   "quem": "tonho",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "pra",
+    "ele"
+   ],
+   "personagens": [
+    {
+     "quem": "tonho",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "No outro dia, levei um pãozinho pro dono da loja. De graça.",
+   "quem": "tonho",
+   "fundo": "predio:TUDO GRÁTIS",
+   "destaque": [
+    "graça"
+   ],
+   "close": {
+    "tam": 1.8,
+    "svg": "<ellipse cx=\"0\" cy=\"110\" rx=\"240\" ry=\"60\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\"/>",
+    "partes": [
+     {
+      "svg": "<path d=\"M-170 50Q-180 -70 0 -80Q180 -70 170 50Q160 90 0 90Q-160 90 -170 50Z\" fill=\"#e0a04f\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -35L-50 15M0 -45L30 10M80 -35L105 15\" fill=\"none\" stroke=\"#a8662a\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "faz": "entra"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Grátis? Me dá dois!",
+   "quem": "chefe",
+   "fundo": "predio:TUDO GRÁTIS",
+   "destaque": [
+    "dois"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Todo dia, um pão, um café, e um papelzinho embaixo do prato.",
+   "quem": "tonho",
+   "fundo": "predio:TUDO GRÁTIS",
+   "destaque": [
+    "papelzinho"
+   ],
+   "close": {
+    "tam": 1.8,
+    "partes": [
+     {
+      "svg": "<ellipse cx=\"0\" cy=\"110\" rx=\"240\" ry=\"60\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-170 50Q-180 -70 0 -80Q180 -70 170 50Q160 90 0 90Q-160 90 -170 50Z\" fill=\"#e0a04f\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -35L-50 15M0 -45L30 10M80 -35L105 15\" fill=\"none\" stroke=\"#a8662a\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "ate": "papelzinho"
+     },
+     {
+      "svg": "<g transform=\"translate(0 60) rotate(0) scale(1.9)\"><rect x=\"-120\" y=\"-36\" width=\"240\" height=\"72\" rx=\"6\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#22141f\">grátis por 30 dias. depois, eu cobro.</text></g>",
+      "quando": "papelzinho",
+      "faz": "carimba"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Letrinha bem pequenininha.",
+   "quem": "tonho",
+   "fundo": "predio:TUDO GRÁTIS",
+   "destaque": [
+    "pequenininha"
+   ],
+   "personagens": [
+    {
+     "quem": "tonho",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Trinta dias. Meia-noite. E bateram na porta dele.",
+   "quem": "tonho",
+   "fundo": "predio_noite:TUDO GRÁTIS",
+   "destaque": [
+    "dele"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto",
+   "som": "toc"
+  },
+  {
+   "fala": "Dois mil reais de pãozinho?!",
+   "quem": "chefe",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "Dois",
+    "mil"
+   ],
+   "close": {
+    "faz": "cai",
+    "tam": 1.9,
+    "svg": "<rect x=\"-190\" y=\"-110\" width=\"380\" height=\"220\" rx=\"8\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><text x=\"0\" y=\"-30\" font-size=\"52\" text-anchor=\"middle\" fill=\"#22141f\">PÃOZINHO</text><text x=\"0\" y=\"64\" font-size=\"82\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 2.000</text>"
+   }
+  },
+  {
+   "fala": "Tava escrito. O senhor não leu?",
+   "quem": "tonho",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "leu"
+   ],
+   "personagens": [
+    {
+     "quem": "tonho",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu achei que era formiga!",
+   "quem": "chefe",
+   "fundo": "escritorio_noite",
+   "destaque": [
+    "formiga"
+   ],
+   "personagens": [
+    {
+     "quem": "chefe",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ele devolveu o meu dinheiro. E nunca mais escreveu pequeno.",
+   "quem": "tonho",
+   "fundo": "predio:TUDO GRÁTIS",
+   "destaque": [
+    "devolveu"
+   ],
+   "close": {
+    "tam": 1.75,
+    "partes": [
+     {
+      "svg": "<rect x=\"-150\" y=\"-150\" width=\"300\" height=\"370\" rx=\"50\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-165\" y=\"-205\" width=\"330\" height=\"66\" rx=\"14\" fill=\"#3d7bff\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"-90\" cy=\"170\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"-25\" cy=\"170\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"40\" cy=\"170\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"100\" cy=\"170\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"-60\" cy=\"115\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"5\" cy=\"115\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"70\" cy=\"115\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"-85\" cy=\"60\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"-20\" cy=\"60\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"45\" cy=\"60\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"-50\" cy=\"5\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><circle cx=\"20\" cy=\"5\" r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-100\" y=\"-80\" width=\"200\" height=\"84\" rx=\"8\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"-18\" font-size=\"62\" text-anchor=\"middle\" fill=\"#1d49b8\">MAR</text>",
+      "ate": "nunca"
+     },
+     {
+      "svg": "<rect x=\"-270\" y=\"-190\" width=\"540\" height=\"380\" rx=\"14\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\"/><text x=\"0\" y=\"-70\" font-size=\"92\" text-anchor=\"middle\" fill=\"#22141f\">GRÁTIS</text><text x=\"0\" y=\"40\" font-size=\"74\" text-anchor=\"middle\" fill=\"#22141f\">POR 30 DIAS.</text><text x=\"0\" y=\"130\" font-size=\"74\" text-anchor=\"middle\" fill=\"#e3262e\">DEPOIS COBRA!</text>",
+      "quando": "nunca",
+      "faz": "carimba"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "E no sábado, a Neide tirou o sapato, e pisou na areia.",
+   "quem": "tonho",
+   "fundo": "raios:azul",
+   "destaque": [
+    "areia"
+   ],
+   "close": {
+    "tam": 1.75,
+    "svg": "<rect x=\"-300\" y=\"-260\" width=\"600\" height=\"520\" rx=\"20\" fill=\"#8fd6ee\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"150\" cy=\"-150\" r=\"60\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"9\"/><path d=\"M-294 -30Q-220 -70 -150 -30T0 -30T150 -30T294 -30V120H-294Z\" fill=\"#2f7fd6\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-294 90Q-200 60 -100 95T100 95T294 85V254H-294Z\" fill=\"#ffe0a0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+   },
+   "som": "brilho",
+   "pausa": 0.3
+  },
+  {
+   "fala": "Velho... é maior do que no canal de pesca.",
+   "quem": "neide",
+   "fundo": "raios:azul",
+   "destaque": [
+    "maior"
+   ],
+   "personagens": [
+    {
+     "quem": "neide",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "E você? Qual teste grátis você esqueceu de cancelar?",
+   "quem": "tonho",
+   "fundo": "cidade",
+   "destaque": [
+    "teste",
+    "grátis"
+   ],
+   "personagens": [
+    {
+     "quem": "tonho",
+     "pose": "aponta"
+    }
+   ],
+   "camera": "rosto"
+  }
+ ]
+}

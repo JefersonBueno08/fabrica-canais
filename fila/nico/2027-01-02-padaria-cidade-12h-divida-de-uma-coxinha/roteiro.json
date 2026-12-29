@@ -1,0 +1,732 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "titulo": "A dívida era de uma COXINHA. Virou R$ 1.280",
+ "inspirado": "1jlzXR07uzI",
+ "tendencia": "numero-que-dobra",
+ "capa": {
+  "texto": "UMA COXINHA|R$ 1.280",
+  "cena": 7,
+  "quem": "rafa",
+  "objeto": {
+   "tipo": "desenho",
+   "svg": "<path d=\"M0 -190Q50 -90 130 20Q180 130 90 180Q0 215 -90 180Q-180 130 -130 20Q-50 -90 0 -190Z\" fill=\"#e09a3f\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 60L-40 80M30 20L50 40M-10 130L20 140M70 110L85 95\" fill=\"none\" stroke=\"#a8662a\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "A dívida era de uma COXINHA. Virou R$ 1.280 😱",
+  "youtube_titulo": "Fugi de uma dívida de R$ 5, e ela virou R$ 1.280",
+  "descricao": "Nesta cidade, a dívida dobra toda vez que você foge. O Rafa fugiu oito vezes do melhor amigo.\nNa vida real é parecido: conversar cedo com quem você deve costuma sair mais barato. História inventada, valores ilustrativos, não é recomendação de investimento.\n#dinheiro #divida #nestacidade #historia #amizade",
+  "tags": [
+   "nesta cidade",
+   "dívida",
+   "educação financeira",
+   "amizade",
+   "história animada",
+   "desenho animado"
+  ],
+  "tiktok": "A dívida era de uma COXINHA. Virou R$ 1.280 😱 De quem você está fugindo? #dinheiro #divida #nestacidade #historia"
+ },
+ "cenas": [
+  {
+   "fala": "Cinco da tarde. Não finja que não viu.",
+   "quem": "rafa",
+   "fundo": "cidade",
+   "destaque": [
+    "Não",
+    "finja"
+   ],
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto",
+   "cortes": [
+    {
+     "quando": "Não",
+     "personagens": [
+      {
+       "quem": "rafa",
+       "pose": "susto"
+      }
+     ],
+     "camera": "rosto"
+    }
+   ]
+  },
+  {
+   "fala": "Senão, cinco reais viram mil duzentos e oitenta.",
+   "quem": "rafa",
+   "fundo": "cidade",
+   "destaque": [
+    "mil",
+    "duzentos",
+    "oitenta"
+   ],
+   "close": {
+    "partes": [
+     {
+      "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"84\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 5</text>",
+      "ate": "mil"
+     },
+     {
+      "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"84\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 1.280</text>",
+      "quando": "mil",
+      "faz": "carimba"
+     }
+    ]
+   },
+   "tranco": {
+    "quando": "mil"
+   }
+  },
+  {
+   "fala": "Nesta cidade, a dívida dobra toda vez que você foge de quem te emprestou.",
+   "quem": "rafa",
+   "fundo": "cidade",
+   "destaque": [
+    "dobra",
+    "foge"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "bravo",
+     "lugar": [
+      260,
+      0.56
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "vergonha",
+     "lugar": [
+      640,
+      0.54
+     ]
+    },
+    {
+     "quem": "menino",
+     "pose": "nervoso",
+     "lugar": [
+      860,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Eu devia cinco reais pro Caio. Era uma coxinha.",
+   "quem": "rafa",
+   "fundo": "padaria",
+   "destaque": [
+    "coxinha"
+   ],
+   "close": {
+    "tam": 1.7,
+    "partes": [
+     {
+      "svg": "<path d=\"M0 -190Q50 -90 130 20Q180 130 90 180Q0 215 -90 180Q-180 130 -130 20Q-50 -90 0 -190Z\" fill=\"#e09a3f\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 60L-40 80M30 20L50 40M-10 130L20 140M70 110L85 95\" fill=\"none\" stroke=\"#a8662a\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "faz": "pula"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Ele nem cobrou. Ele só falou oi.",
+   "quem": "rafa",
+   "fundo": "cidade",
+   "destaque": [
+    "oi"
+   ],
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E eu atravessei a rua. Dez.",
+   "quem": "rafa",
+   "fundo": "cidade",
+   "destaque": [
+    "Dez"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "nervoso",
+     "lugar": [
+      380,
+      0.6
+     ],
+     "anda": 220
+    }
+   ],
+   "camera": "tudo",
+   "cortes": [
+    {
+     "quando": "Dez",
+     "close": {
+      "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"120\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 10</text>"
+     },
+     "tranco": true
+    }
+   ]
+  },
+  {
+   "fala": "No mercado, me escondi atrás do papel higiênico. Vinte.",
+   "quem": "rafa",
+   "fundo": "predio:MERCADO",
+   "destaque": [
+    "higiênico",
+    "Vinte"
+   ],
+   "close": {
+    "faz": "treme",
+    "tam": 1.7,
+    "svg": "<circle cx=\"-140\" cy=\"100\" r=\"68\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"-140\" cy=\"100\" r=\"22\" fill=\"#cbb79a\" stroke=\"#22141f\" stroke-width=\"8\"/><circle cx=\"0\" cy=\"100\" r=\"68\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"0\" cy=\"100\" r=\"22\" fill=\"#cbb79a\" stroke=\"#22141f\" stroke-width=\"8\"/><circle cx=\"140\" cy=\"100\" r=\"68\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"140\" cy=\"100\" r=\"22\" fill=\"#cbb79a\" stroke=\"#22141f\" stroke-width=\"8\"/><circle cx=\"-70\" cy=\"-22\" r=\"68\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"-70\" cy=\"-22\" r=\"22\" fill=\"#cbb79a\" stroke=\"#22141f\" stroke-width=\"8\"/><circle cx=\"70\" cy=\"-22\" r=\"68\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"70\" cy=\"-22\" r=\"22\" fill=\"#cbb79a\" stroke=\"#22141f\" stroke-width=\"8\"/><circle cx=\"0\" cy=\"-144\" r=\"68\" fill=\"#fff\" stroke=\"#22141f\" stroke-width=\"12\"/><circle cx=\"0\" cy=\"-144\" r=\"22\" fill=\"#cbb79a\" stroke=\"#22141f\" stroke-width=\"8\"/>"
+   },
+   "cortes": [
+    {
+     "quando": "Vinte",
+     "close": {
+      "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"120\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 20</text>"
+     },
+     "tranco": true
+    }
+   ]
+  },
+  {
+   "fala": "Fingi que estava no telefone. Desligado. Quarenta.",
+   "quem": "rafa",
+   "fundo": "cidade",
+   "destaque": [
+    "Desligado",
+    "Quarenta"
+   ],
+   "close": {
+    "tam": 1.7,
+    "svg": "<rect x=\"-120\" y=\"-210\" width=\"240\" height=\"420\" rx=\"38\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-96\" y=\"-170\" width=\"192\" height=\"330\" rx=\"12\" fill=\"#0b0a14\" stroke=\"#22141f\" stroke-width=\"7\"/>"
+   },
+   "cortes": [
+    {
+     "quando": "Quarenta",
+     "close": {
+      "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"120\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 40</text>"
+     },
+     "tranco": true
+    }
+   ]
+  },
+  {
+   "fala": "Parei de ir no futebol. Oitenta. Mudei até de ponto de ônibus. Cento e sessenta.",
+   "quem": "rafa",
+   "fundo": "vila",
+   "destaque": [
+    "Oitenta",
+    "Cento",
+    "sessenta"
+   ],
+   "close": {
+    "partes": [
+     {
+      "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"120\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 40</text>",
+      "ate": "Oitenta"
+     },
+     {
+      "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"120\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 80</text>",
+      "quando": "Oitenta",
+      "ate": "Cento",
+      "faz": "carimba"
+     },
+     {
+      "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"120\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 160</text>",
+      "quando": "Cento",
+      "faz": "carimba"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "E o Caio era o meu melhor amigo.",
+   "quem": "rafa",
+   "fundo": "vila",
+   "destaque": [
+    "melhor",
+    "amigo"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Rafa! O Caio está aqui na porta!",
+   "quem": "neide",
+   "fundo": "sala",
+   "destaque": [
+    "porta"
+   ],
+   "personagens": [
+    {
+     "quem": "neide",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Fala que eu não tô, vó!",
+   "quem": "rafa",
+   "fundo": "sala",
+   "destaque": [
+    "não"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "nervoso"
+    }
+   ],
+   "camera": "rosto",
+   "cortes": [
+    {
+     "quando": "tô",
+     "close": {
+      "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"120\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 320</text>"
+     },
+     "tranco": true
+    }
+   ]
+  },
+  {
+   "fala": "Trezentos e vinte. Por uma coxinha.",
+   "quem": "rafa",
+   "fundo": "sala",
+   "destaque": [
+    "coxinha"
+   ],
+   "close": {
+    "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"120\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 320</text>",
+    "faz": "treme"
+   }
+  },
+  {
+   "fala": "Aí eu vendi a minha bicicleta. Trezentos reais.",
+   "quem": "rafa",
+   "fundo": "cidade",
+   "destaque": [
+    "bicicleta"
+   ],
+   "close": {
+    "tam": 1.6,
+    "svg": "<circle cx=\"-150\" cy=\"80\" r=\"105\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"18\"/><circle cx=\"150\" cy=\"80\" r=\"105\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"18\"/><path d=\"M-150 80L-60 -70H90L0 80H-150M90 -70L150 80M0 80L-75 -110M70 -120L90 -70\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"40\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 80L-60 -70H90L0 80H-150M90 -70L150 80M0 80L-75 -110M70 -120L90 -70\" fill=\"none\" stroke=\"#e3262e\" stroke-width=\"20\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-110 -115H-45M50 -130H110\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"24\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+    "partes": [
+     {
+      "svg": "<rect x=\"-130\" y=\"-50\" width=\"260\" height=\"100\" rx=\"14\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"26\" font-size=\"70\" text-anchor=\"middle\" fill=\"#22141f\">R$ 300</text>",
+      "y": 150,
+      "quando": "Trezentos",
+      "faz": "carimba"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Botei o dinheiro no bolso, e fui na casa dele. Pra pagar tudo.",
+   "quem": "rafa",
+   "fundo": "cidade",
+   "destaque": [
+    "pagar"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Ele abriu o portão. E sorriu pra mim.",
+   "quem": "rafa",
+   "fundo": "rua",
+   "destaque": [
+    "sorriu"
+   ],
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu travei. E dei meia volta.",
+   "quem": "rafa",
+   "fundo": "rua",
+   "destaque": [
+    "meia",
+    "volta"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Seiscentos e quarenta. Sem bicicleta. E sem amigo.",
+   "quem": "rafa",
+   "fundo": "rua_noite",
+   "destaque": [
+    "amigo"
+   ],
+   "close": {
+    "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"120\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 640</text>",
+    "faz": "cai"
+   },
+   "cortes": [
+    {
+     "quando": "Sem",
+     "personagens": [
+      {
+       "quem": "rafa",
+       "pose": "triste"
+      }
+     ],
+     "camera": "rosto"
+    }
+   ]
+  },
+  {
+   "fala": "No meu aniversário, tocaram a campainha. Eu vi que era ele, e apaguei a luz.",
+   "quem": "rafa",
+   "fundo": "sala_noite",
+   "destaque": [
+    "campainha",
+    "apaguei"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Mil duzentos e oitenta.",
+   "quem": "rafa",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Mil",
+    "oitenta"
+   ],
+   "close": {
+    "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"84\" text-anchor=\"middle\" fill=\"#e3262e\">R$ 1.280</text>",
+    "faz": "treme"
+   },
+   "pausa": 0.5
+  },
+  {
+   "fala": "Quando ele foi embora, eu abri a porta. Tinha uma coisa no chão.",
+   "quem": "rafa",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "coisa"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Uma coxinha. Com uma velinha em cima.",
+   "quem": "rafa",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "coxinha",
+    "velinha"
+   ],
+   "close": {
+    "tam": 1.6,
+    "partes": [
+     {
+      "svg": "<path d=\"M0 -190Q50 -90 130 20Q180 130 90 180Q0 215 -90 180Q-180 130 -130 20Q-50 -90 0 -190Z\" fill=\"#e09a3f\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 60L-40 80M30 20L50 40M-10 130L20 140M70 110L85 95\" fill=\"none\" stroke=\"#a8662a\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "y": 60
+     },
+     {
+      "svg": "<rect x=\"-14\" y=\"-290\" width=\"28\" height=\"110\" rx=\"6\" fill=\"#ff8fb1\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M0 -350Q34 -310 0 -292Q-34 -310 0 -350Z\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "y": 60,
+      "quando": "velinha",
+      "faz": "brota"
+     }
+    ]
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "Ele nunca quis o dinheiro. Ele só queria saber por que eu sumi.",
+   "quem": "rafa",
+   "fundo": "porta_aberta",
+   "destaque": [
+    "sumi"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Se fugir dobra... e se eu for atrás dele?",
+   "quem": "rafa",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "atrás"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Caio! Espera!",
+   "quem": "rafa",
+   "fundo": "rua_noite",
+   "destaque": [
+    "Espera"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "nervoso",
+     "lugar": [
+      330,
+      0.62
+     ],
+     "anda": 260
+    }
+   ],
+   "camera": "tudo"
+  },
+  {
+   "fala": "Seiscentos e quarenta. Cento e sessenta. Quarenta. Dez.",
+   "quem": "rafa",
+   "fundo": "rua_noite",
+   "destaque": [
+    "Quarenta",
+    "Dez"
+   ],
+   "close": {
+    "partes": [
+     {
+      "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"120\" text-anchor=\"middle\" fill=\"#2f9e77\">R$ 640</text>",
+      "ate": "Cento"
+     },
+     {
+      "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"120\" text-anchor=\"middle\" fill=\"#2f9e77\">R$ 160</text>",
+      "quando": "Cento",
+      "ate": "Quarenta",
+      "faz": "carimba"
+     },
+     {
+      "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"120\" text-anchor=\"middle\" fill=\"#2f9e77\">R$ 40</text>",
+      "quando": "Quarenta.",
+      "ate": "Dez",
+      "faz": "carimba"
+     },
+     {
+      "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"120\" text-anchor=\"middle\" fill=\"#2f9e77\">R$ 10</text>",
+      "quando": "Dez",
+      "faz": "carimba"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Cinco. Cheguei sem ar.",
+   "quem": "rafa",
+   "fundo": "rua_noite",
+   "destaque": [
+    "Cinco"
+   ],
+   "close": {
+    "svg": "<path d=\"M-210 -230H210V200L160 170L110 200L60 170L10 200L-40 170L-90 200L-140 170L-210 200Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-130\" font-size=\"64\" text-anchor=\"middle\" fill=\"#22141f\">EU DEVO</text><text x=\"0\" y=\"40\" font-size=\"120\" text-anchor=\"middle\" fill=\"#2f9e77\">R$ 5</text>"
+   },
+   "cortes": [
+    {
+     "quando": "Cheguei",
+     "personagens": [
+      {
+       "quem": "rafa",
+       "pose": "nervoso"
+      }
+     ],
+     "camera": "rosto"
+    }
+   ]
+  },
+  {
+   "fala": "Eu te devo cinco reais. E um monte de desculpa.",
+   "quem": "rafa",
+   "fundo": "rua_noite",
+   "destaque": [
+    "desculpa"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.3
+  },
+  {
+   "fala": "E metade dessa coxinha!",
+   "quem": "caio",
+   "fundo": "rua_noite",
+   "destaque": [
+    "metade"
+   ],
+   "personagens": [
+    {
+     "quem": "caio",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "No outro dia, fui buscar a minha bicicleta. Custava trezentos.",
+   "quem": "rafa",
+   "fundo": "cidade",
+   "destaque": [
+    "bicicleta"
+   ],
+   "close": {
+    "tam": 1.6,
+    "svg": "<circle cx=\"-150\" cy=\"80\" r=\"105\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"18\"/><circle cx=\"150\" cy=\"80\" r=\"105\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"18\"/><path d=\"M-150 80L-60 -70H90L0 80H-150M90 -70L150 80M0 80L-75 -110M70 -120L90 -70\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"40\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 80L-60 -70H90L0 80H-150M90 -70L150 80M0 80L-75 -110M70 -120L90 -70\" fill=\"none\" stroke=\"#e3262e\" stroke-width=\"20\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-110 -115H-45M50 -130H110\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"24\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+    "partes": [
+     {
+      "svg": "<rect x=\"-130\" y=\"-50\" width=\"260\" height=\"100\" rx=\"14\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"26\" font-size=\"70\" text-anchor=\"middle\" fill=\"#22141f\">R$ 300</text>",
+      "y": 150,
+      "faz": "carimba"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Eu tinha pago os cinco. Só sobrou duzentos e noventa e cinco.",
+   "quem": "rafa",
+   "fundo": "cidade",
+   "destaque": [
+    "sobrou"
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Eu tinha",
+      "300"
+     ],
+     [
+      "Paguei o Caio",
+      "- 5"
+     ]
+    ],
+    "total": "FALTAM R$ 5"
+   }
+  },
+  {
+   "fala": "Toma. Cinco reais.",
+   "quem": "caio",
+   "fundo": "cidade",
+   "destaque": [
+    "Cinco"
+   ],
+   "close": {
+    "tam": 1.8,
+    "partes": [
+     {
+      "svg": "<rect x=\"-190\" y=\"-95\" width=\"380\" height=\"190\" rx=\"12\" fill=\"#c9a6e8\" stroke=\"#22141f\" stroke-width=\"12\"/><text x=\"0\" y=\"34\" font-size=\"100\" text-anchor=\"middle\" fill=\"#22141f\">R$ 5</text>",
+      "faz": "desliza",
+      "de": 900
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Eu peguei. E dessa vez, eu não atravessei a rua.",
+   "quem": "rafa",
+   "fundo": "cidade",
+   "destaque": [
+    "não",
+    "atravessei"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "feliz",
+     "lugar": [
+      410,
+      0.6
+     ]
+    },
+    {
+     "quem": "caio",
+     "pose": "feliz",
+     "lugar": [
+      690,
+      0.6
+     ]
+    }
+   ],
+   "camera": "tudo"
+  },
+  {
+   "fala": "E você? De quem você anda fugindo por causa de dinheiro?",
+   "quem": "rafa",
+   "fundo": "cidade",
+   "destaque": [
+    "fugindo"
+   ],
+   "personagens": [
+    {
+     "quem": "rafa",
+     "pose": "aponta"
+    }
+   ],
+   "camera": "rosto"
+  }
+ ]
+}

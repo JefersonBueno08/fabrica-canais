@@ -1,0 +1,1018 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "titulo": "Nesta cidade, todo mundo recebe o dinheiro do ANO INTEIRO de uma vez",
+ "inspirado": "oyaDPtkFKOw",
+ "tendencia": "mesmo-comeco",
+ "capa": {
+  "texto": "R$ 12 MIL|DE UMA VEZ",
+  "cena": 4,
+  "quem": "marina",
+  "objeto": {
+   "tipo": "desenho",
+   "svg": "<rect x=\"-220\" y=\"-150\" width=\"440\" height=\"300\" rx=\"10\" fill=\"#e8c37a\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-214 -144L0 20L214 -144\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"40\" width=\"300\" height=\"84\" rx=\"8\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"102\" font-size=\"60\" text-anchor=\"middle\" fill=\"#22141f\">R$ 12.000</text>"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "Nesta cidade, todo mundo recebe o ANO INTEIRO de uma vez 💰",
+  "youtube_titulo": "Recebi R$ 12 mil de uma vez. Em outubro, eu não tinha nada",
+  "descricao": "Dois irmãos, o mesmo envelope no dia primeiro. Um comprou uma televisão, a outra fez doze potes, e os dois zeraram. O que faltou?\nO seu dinheiro chega até que dia do mês? História inventada, valores ilustrativos, não é recomendação de investimento.\n#dinheiro #nestacidade #historia #organizacaofinanceira",
+  "tags": [
+   "nesta cidade",
+   "educação financeira",
+   "história animada",
+   "organizar dinheiro",
+   "reserva",
+   "desenho animado"
+  ],
+  "tiktok": "Nesta cidade, todo mundo recebe o ANO INTEIRO de uma vez 💰 O seu chega até que dia? #dinheiro #nestacidade #historia #organizacaofinanceira"
+ },
+ "cenas": [
+  {
+   "fala": "Onze da manhã. Não gaste esse envelope.",
+   "quem": "marina",
+   "fundo": "sala",
+   "destaque": [
+    "Não",
+    "gaste"
+   ],
+   "close": {
+    "partes": [
+     {
+      "svg": "<rect x=\"-220\" y=\"-150\" width=\"440\" height=\"300\" rx=\"10\" fill=\"#e8c37a\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-214 -144L0 20L214 -144\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"40\" width=\"300\" height=\"84\" rx=\"8\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"102\" font-size=\"60\" text-anchor=\"middle\" fill=\"#22141f\">R$ 12.000</text>",
+      "faz": "pula"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Senão, você passa nove meses sem um real.",
+   "quem": "marina",
+   "fundo": "sala",
+   "destaque": [
+    "nove",
+    "meses"
+   ],
+   "close": {
+    "faz": "treme",
+    "svg": "<rect x=\"-220\" y=\"-150\" width=\"440\" height=\"300\" rx=\"10\" fill=\"#e8c37a\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-214 -144L0 20L214 -144\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"40\" width=\"300\" height=\"84\" rx=\"8\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"102\" font-size=\"60\" text-anchor=\"middle\" fill=\"#22141f\">R$ 0</text>"
+   }
+  },
+  {
+   "fala": "Nesta cidade, no dia primeiro, todo mundo recebe o ano inteiro de uma vez.",
+   "quem": "marina",
+   "fundo": "cidade",
+   "destaque": [
+    "ano",
+    "inteiro"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "comemora",
+     "lugar": [
+      250,
+      0.55
+     ]
+    },
+    {
+     "quem": "marina",
+     "pose": "susto",
+     "lugar": [
+      545,
+      0.57
+     ]
+    },
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": [
+      840,
+      0.57
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Doze mil reais. Um pra mim, e um igualzinho pro meu irmão, o Joca.",
+   "quem": "marina",
+   "fundo": "sala",
+   "destaque": [
+    "Doze",
+    "mil"
+   ],
+   "close": {
+    "tam": 1.75,
+    "partes": [
+     {
+      "svg": "<rect x=\"-220\" y=\"-150\" width=\"440\" height=\"300\" rx=\"10\" fill=\"#e8c37a\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-214 -144L0 20L214 -144\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"40\" width=\"300\" height=\"84\" rx=\"8\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"102\" font-size=\"60\" text-anchor=\"middle\" fill=\"#22141f\">MARINA</text>",
+      "x": -70,
+      "y": -90,
+      "tam": 0.72,
+      "faz": "entra"
+     },
+     {
+      "svg": "<rect x=\"-220\" y=\"-150\" width=\"440\" height=\"300\" rx=\"10\" fill=\"#e8c37a\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-214 -144L0 20L214 -144\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"40\" width=\"300\" height=\"84\" rx=\"8\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"102\" font-size=\"60\" text-anchor=\"middle\" fill=\"#22141f\">JOCA</text>",
+      "x": 70,
+      "y": 120,
+      "tam": 0.72,
+      "quando": "irmão",
+      "faz": "entra"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Doze mil! Eu tô rico!",
+   "quem": "joca",
+   "fundo": "sala",
+   "destaque": [
+    "rico"
+   ],
+   "personagens": [
+    {
+     "quem": "joca",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Eu também achei. E é aí que todo mundo se ferra.",
+   "quem": "marina",
+   "fundo": "sala",
+   "destaque": [
+    "ferra"
+   ],
+   "personagens": [
+    {
+     "quem": "marina",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Em janeiro, a cidade é uma festa. Teve gente que comprou um barco. Aqui nem tem rio.",
+   "quem": "marina",
+   "fundo": "cidade",
+   "destaque": [
+    "barco"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "comemora",
+     "lugar": [
+      250,
+      0.56
+     ]
+    },
+    {
+     "quem": "menino",
+     "pose": "comemora",
+     "lugar": [
+      545,
+      0.5
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "comemora",
+     "lugar": [
+      840,
+      0.55
+     ]
+    }
+   ],
+   "cortes": [
+    {
+     "quando": "barco",
+     "close": {
+      "tam": 1.8,
+      "partes": [
+       {
+        "svg": "<path d=\"M-230 40H230L160 160H-150Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 30V-210L170 10Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 30V-160L-160 10Z\" fill=\"#8fd3f4\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "faz": "balanca"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "fala": "Mana! Olha a minha televisão! Nove mil!",
+   "quem": "joca",
+   "fundo": "sala",
+   "destaque": [
+    "Nove",
+    "mil"
+   ],
+   "close": {
+    "tam": 1.75,
+    "svg": "<rect x=\"-280\" y=\"-190\" width=\"560\" height=\"350\" rx=\"22\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-245\" y=\"-158\" width=\"490\" height=\"286\" rx=\"8\" fill=\"#8fd3f4\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M-60 160H60L90 215H-90Z\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+    "partes": [
+     {
+      "svg": "<rect x=\"-150\" y=\"-50\" width=\"300\" height=\"110\" rx=\"14\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"28\" font-size=\"74\" text-anchor=\"middle\" fill=\"#22141f\">R$ 9.000</text>",
+      "quando": "Nove",
+      "faz": "carimba"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Eu não comprei nada. E todo mundo riu de mim.",
+   "quem": "marina",
+   "fundo": "cidade",
+   "destaque": [
+    "riu"
+   ],
+   "personagens": [
+    {
+     "quem": "marina",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Doze mil na mão, e comendo pão com ovo!",
+   "quem": "freguesa",
+   "fundo": "cidade",
+   "destaque": [
+    "ovo"
+   ],
+   "personagens": [
+    {
+     "quem": "freguesa",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "É que eu fiz uma conta boba. Doze mil, dividido por doze meses.",
+   "quem": "marina",
+   "fundo": "sala",
+   "destaque": [
+    "doze"
+   ],
+   "personagens": [
+    {
+     "quem": "marina",
+     "pose": "explica"
+    }
+   ],
+   "camera": "rosto",
+   "cortes": [
+    {
+     "quando": "Doze",
+     "conta": {
+      "linhas": [
+       [
+        "No envelope",
+        "12.000"
+       ],
+       [
+        "Meses",
+        "÷ 12"
+       ]
+      ],
+      "total": "R$ 1.000 POR MÊS"
+     },
+     "personagens": []
+    }
+   ]
+  },
+  {
+   "fala": "Mil reais em cada pote. Doze potes, na prateleira.",
+   "quem": "marina",
+   "fundo": "sala",
+   "destaque": [
+    "Mil"
+   ],
+   "close": {
+    "tam": 1.65,
+    "svg": "<rect x=\"-300\" y=\"-190\" width=\"600\" height=\"420\" rx=\"14\" fill=\"#5a3a63\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+    "partes": [
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">JAN</text></g>",
+      "x": -225,
+      "y": -95,
+      "faz": "entra",
+      "atraso": 0.0
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">FEV</text></g>",
+      "x": -135,
+      "y": -95,
+      "faz": "entra",
+      "atraso": 0.09
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">MAR</text></g>",
+      "x": -45,
+      "y": -95,
+      "faz": "entra",
+      "atraso": 0.18
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">ABR</text></g>",
+      "x": 45,
+      "y": -95,
+      "faz": "entra",
+      "atraso": 0.27
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">MAI</text></g>",
+      "x": 135,
+      "y": -95,
+      "faz": "entra",
+      "atraso": 0.36
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">JUN</text></g>",
+      "x": 225,
+      "y": -95,
+      "faz": "entra",
+      "atraso": 0.44999999999999996
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">JUL</text></g>",
+      "x": -225,
+      "y": 135,
+      "faz": "entra",
+      "atraso": 0.54
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">AGO</text></g>",
+      "x": -135,
+      "y": 135,
+      "faz": "entra",
+      "atraso": 0.63
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">SET</text></g>",
+      "x": -45,
+      "y": 135,
+      "faz": "entra",
+      "atraso": 0.72
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">OUT</text></g>",
+      "x": 45,
+      "y": 135,
+      "faz": "entra",
+      "atraso": 0.8099999999999999
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">NOV</text></g>",
+      "x": 135,
+      "y": 135,
+      "faz": "entra",
+      "atraso": 0.8999999999999999
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">DEZ</text></g>",
+      "x": 225,
+      "y": 135,
+      "faz": "entra",
+      "atraso": 0.99
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Em abril, o dinheiro da cidade acabou. Apagou tudo.",
+   "quem": "marina",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "acabou"
+   ],
+   "personagens": [
+    {
+     "quem": "cliente",
+     "pose": "triste",
+     "lugar": [
+      250,
+      0.56
+     ]
+    },
+    {
+     "quem": "joca",
+     "pose": "triste",
+     "lugar": [
+      545,
+      0.58
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "triste",
+     "lugar": [
+      840,
+      0.55
+     ]
+    }
+   ],
+   "falha": true
+  },
+  {
+   "fala": "Mana... me empresta? Só até janeiro.",
+   "quem": "joca",
+   "fundo": "sala_noite",
+   "destaque": [
+    "empresta"
+   ],
+   "personagens": [
+    {
+     "quem": "joca",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Era o meu irmão. Eu dei um pote. No outro mês, dei mais um.",
+   "quem": "marina",
+   "fundo": "sala_noite",
+   "destaque": [
+    "irmão"
+   ],
+   "close": {
+    "tam": 1.65,
+    "svg": "<rect x=\"-300\" y=\"-190\" width=\"600\" height=\"420\" rx=\"14\" fill=\"#5a3a63\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+    "partes": [
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">JAN</text></g>",
+      "x": -225,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">FEV</text></g>",
+      "x": -135,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">MAR</text></g>",
+      "x": -45,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">ABR</text></g>",
+      "x": 45,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">MAI</text></g>",
+      "x": 135,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">JUN</text></g>",
+      "x": 225,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">JUL</text></g>",
+      "x": -225,
+      "y": 135
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">AGO</text></g>",
+      "x": -135,
+      "y": 135
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">SET</text></g>",
+      "x": -45,
+      "y": 135
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">OUT</text></g>",
+      "x": 45,
+      "y": 135
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">NOV</text></g>",
+      "x": 135,
+      "y": 135
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">DEZ</text></g>",
+      "x": 225,
+      "y": 135
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Aí a minha geladeira queimou. Lá se foi o terceiro.",
+   "quem": "marina",
+   "fundo": "cozinha",
+   "destaque": [
+    "queimou",
+    "terceiro"
+   ],
+   "close": {
+    "atras": [
+     {
+      "svg": "<circle cx=\"0\" cy=\"0\" r=\"34\" fill=\"#8d8799\" stroke=\"#22141f\" stroke-width=\"0\"/>",
+      "x": -60,
+      "y": -210,
+      "atraso": 0,
+      "para": 170,
+      "faz": "sobe"
+     },
+     {
+      "svg": "<circle cx=\"0\" cy=\"0\" r=\"34\" fill=\"#8d8799\" stroke=\"#22141f\" stroke-width=\"0\"/>",
+      "x": 20,
+      "y": -210,
+      "atraso": -0.5,
+      "para": 170,
+      "faz": "sobe"
+     },
+     {
+      "svg": "<circle cx=\"0\" cy=\"0\" r=\"34\" fill=\"#8d8799\" stroke=\"#22141f\" stroke-width=\"0\"/>",
+      "x": 80,
+      "y": -210,
+      "atraso": -1,
+      "para": 170,
+      "faz": "sobe"
+     }
+    ],
+    "faz": "treme",
+    "tam": 1.7,
+    "svg": "<rect x=\"-130\" y=\"-230\" width=\"260\" height=\"450\" rx=\"24\" fill=\"#dfe9f2\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-126 -70H126\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -160V-110M-90 -30V50\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"16\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+   }
+  },
+  {
+   "fala": "Em outubro, eu abri a prateleira.",
+   "quem": "marina",
+   "fundo": "sala",
+   "destaque": [
+    "outubro"
+   ],
+   "close": {
+    "tam": 1.65,
+    "svg": "<rect x=\"-300\" y=\"-190\" width=\"600\" height=\"420\" rx=\"14\" fill=\"#5a3a63\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+    "partes": [
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">JAN</text></g>",
+      "x": -225,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">FEV</text></g>",
+      "x": -135,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">MAR</text></g>",
+      "x": -45,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">ABR</text></g>",
+      "x": 45,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">MAI</text></g>",
+      "x": 135,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">JUN</text></g>",
+      "x": 225,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">JUL</text></g>",
+      "x": -225,
+      "y": 135
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">AGO</text></g>",
+      "x": -135,
+      "y": 135
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">SET</text></g>",
+      "x": -45,
+      "y": 135
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">OUT</text></g>",
+      "x": 45,
+      "y": 135
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">NOV</text></g>",
+      "x": 135,
+      "y": 135
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">DEZ</text></g>",
+      "x": 225,
+      "y": 135
+     }
+    ]
+   },
+   "pausa": 0.4
+  },
+  {
+   "fala": "Eu fiz tudo certo. E acabei igualzinha a ele. Sem nada.",
+   "quem": "marina",
+   "fundo": "sala",
+   "destaque": [
+    "nada"
+   ],
+   "personagens": [
+    {
+     "quem": "marina",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.5
+  },
+  {
+   "fala": "Eu sentei no sofá do Joca, e fiquei olhando a parede.",
+   "quem": "marina",
+   "fundo": "sala_noite",
+   "destaque": [
+    "parede"
+   ],
+   "personagens": [
+    {
+     "quem": "marina",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E aí eu vi. Aquela televisão enorme.",
+   "quem": "marina",
+   "fundo": "sala_noite",
+   "destaque": [
+    "televisão"
+   ],
+   "close": {
+    "tam": 1.75,
+    "svg": "<rect x=\"-280\" y=\"-190\" width=\"560\" height=\"350\" rx=\"22\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-245\" y=\"-158\" width=\"490\" height=\"286\" rx=\"8\" fill=\"#8fd3f4\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M-60 160H60L90 215H-90Z\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+    "partes": [
+     {
+      "svg": "<rect x=\"-280\" y=\"-190\" width=\"560\" height=\"350\" rx=\"22\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-245\" y=\"-158\" width=\"490\" height=\"286\" rx=\"8\" fill=\"#8fd3f4\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M-60 160H60L90 215H-90Z\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-245\" y=\"-158\" width=\"490\" height=\"286\" rx=\"8\" fill=\"#ffe07a\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M-60 -90L90 -15L-60 60Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "quando": "enorme",
+      "faz": "brota"
+     }
+    ]
+   },
+   "som": {
+    "tipo": "brilho",
+    "quando": "enorme"
+   }
+  },
+  {
+   "fala": "Joca! Ninguém tem dinheiro, e ninguém tem o que fazer!",
+   "quem": "marina",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "ninguém"
+   ],
+   "personagens": [
+    {
+     "quem": "marina",
+     "pose": "comemora"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "E vão pagar como, mana?",
+   "quem": "joca",
+   "fundo": "sala_noite",
+   "destaque": [
+    "como"
+   ],
+   "personagens": [
+    {
+     "quem": "joca",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Com o que tiver em casa!",
+   "quem": "marina",
+   "fundo": "sala_noite",
+   "destaque": [
+    "casa"
+   ],
+   "personagens": [
+    {
+     "quem": "marina",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Botamos a televisão na praça. Cinema toda noite.",
+   "quem": "marina",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "Cinema"
+   ],
+   "close": {
+    "faz": "cai",
+    "tam": 1.75,
+    "svg": "<rect x=\"-280\" y=\"-190\" width=\"560\" height=\"350\" rx=\"22\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\"/><rect x=\"-245\" y=\"-158\" width=\"490\" height=\"286\" rx=\"8\" fill=\"#8fd3f4\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M-60 160H60L90 215H-90Z\" fill=\"#2b2440\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-245\" y=\"-158\" width=\"490\" height=\"286\" rx=\"8\" fill=\"#ffe07a\" stroke=\"#22141f\" stroke-width=\"8\"/><path d=\"M-60 -90L90 -15L-60 60Z\" fill=\"#e3262e\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+   }
+  },
+  {
+   "fala": "Entrada: um ovo, um pão, ou um punhado de arroz.",
+   "quem": "marina",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "ovo",
+    "pão",
+    "arroz"
+   ],
+   "close": {
+    "tam": 1.8,
+    "partes": [
+     {
+      "svg": "<path d=\"M-210 20H210L160 190H-160Z\" fill=\"#c98a3f\" stroke=\"#22141f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-190 75H190M-175 130H175\" fill=\"none\" stroke=\"#8a5a24\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-190 20Q0 -260 190 20\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"20\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+     },
+     {
+      "svg": "<ellipse cx=\"0\" cy=\"0\" rx=\"44\" ry=\"56\" fill=\"#fff3dc\" stroke=\"#22141f\" stroke-width=\"9\"/>",
+      "x": -110,
+      "y": -20,
+      "quando": "ovo",
+      "faz": "entra"
+     },
+     {
+      "svg": "<ellipse cx=\"0\" cy=\"0\" rx=\"110\" ry=\"52\" fill=\"#e0a04f\" stroke=\"#22141f\" stroke-width=\"10\"/><path d=\"M-50 -20L-30 15M0 -25L20 15M50 -20L66 12\" fill=\"none\" stroke=\"#a8662a\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "x": 10,
+      "y": -30,
+      "quando": "pão",
+      "faz": "entra"
+     },
+     {
+      "svg": "<path d=\"M-60 80L-66 -60Q0 -95 66 -60L60 80Z\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"30\" font-size=\"34\" text-anchor=\"middle\" fill=\"#22141f\">ARROZ</text>",
+      "x": 125,
+      "y": -50,
+      "quando": "arroz",
+      "faz": "entra"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Em outubro, deu pra comer. Em novembro, sobrou. Em dezembro, virou ceia.",
+   "quem": "marina",
+   "fundo": "cidade_noite",
+   "destaque": [
+    "ceia"
+   ],
+   "personagens": [
+    {
+     "quem": "joca",
+     "pose": "feliz",
+     "lugar": [
+      190,
+      0.54
+     ]
+    },
+    {
+     "quem": "marina",
+     "pose": "comemora",
+     "lugar": [
+      430,
+      0.54
+     ]
+    },
+    {
+     "quem": "menino",
+     "pose": "comemora",
+     "lugar": [
+      665,
+      0.48
+     ]
+    },
+    {
+     "quem": "freguesa",
+     "pose": "feliz",
+     "lugar": [
+      900,
+      0.53
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "E chegou o dia primeiro de novo. Doze mil pra cada um.",
+   "quem": "marina",
+   "fundo": "sala",
+   "destaque": [
+    "novo"
+   ],
+   "close": {
+    "tam": 1.75,
+    "partes": [
+     {
+      "svg": "<rect x=\"-220\" y=\"-150\" width=\"440\" height=\"300\" rx=\"10\" fill=\"#e8c37a\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-214 -144L0 20L214 -144\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"40\" width=\"300\" height=\"84\" rx=\"8\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"102\" font-size=\"60\" text-anchor=\"middle\" fill=\"#22141f\">MARINA</text>",
+      "x": -70,
+      "y": -90,
+      "tam": 0.72,
+      "faz": "entra"
+     },
+     {
+      "svg": "<rect x=\"-220\" y=\"-150\" width=\"440\" height=\"300\" rx=\"10\" fill=\"#e8c37a\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-214 -144L0 20L214 -144\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"40\" width=\"300\" height=\"84\" rx=\"8\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"102\" font-size=\"60\" text-anchor=\"middle\" fill=\"#22141f\">JOCA</text>",
+      "x": 70,
+      "y": 120,
+      "tam": 0.72,
+      "atraso": 0.3,
+      "faz": "entra"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Mana, me ensina a fazer os potes?",
+   "quem": "joca",
+   "fundo": "sala",
+   "destaque": [
+    "potes"
+   ],
+   "personagens": [
+    {
+     "quem": "joca",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Fizemos os doze. E mais um, do lado.",
+   "quem": "marina",
+   "fundo": "sala",
+   "destaque": [
+    "mais",
+    "um"
+   ],
+   "close": {
+    "tam": 1.65,
+    "svg": "<rect x=\"-300\" y=\"-190\" width=\"600\" height=\"420\" rx=\"14\" fill=\"#5a3a63\" stroke=\"#22141f\" stroke-width=\"10\"/>",
+    "partes": [
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">JAN</text></g>",
+      "x": -225,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">FEV</text></g>",
+      "x": -135,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">MAR</text></g>",
+      "x": -45,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">ABR</text></g>",
+      "x": 45,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">MAI</text></g>",
+      "x": 135,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">JUN</text></g>",
+      "x": 225,
+      "y": -95
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">JUL</text></g>",
+      "x": -225,
+      "y": 135
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">AGO</text></g>",
+      "x": -135,
+      "y": 135
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">SET</text></g>",
+      "x": -45,
+      "y": 135
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">OUT</text></g>",
+      "x": 45,
+      "y": 135
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">NOV</text></g>",
+      "x": 135,
+      "y": 135
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(0.78)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">DEZ</text></g>",
+      "x": 225,
+      "y": 135
+     },
+     {
+      "svg": "<g transform=\"translate(0 0) rotate(0) scale(1.5)\"><rect x=\"-50\" y=\"-60\" width=\"100\" height=\"130\" rx=\"18\" fill=\"#d9f4ff\" stroke=\"#22141f\" stroke-width=\"9\"/><rect x=\"-38\" y=\"0\" width=\"76\" height=\"58\" rx=\"8\" fill=\"#ff6b5e\" stroke=\"#22141f\" stroke-width=\"6\"/><rect x=\"-56\" y=\"-86\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#8a3f24\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"0\" y=\"112\" font-size=\"38\" text-anchor=\"middle\" fill=\"#fffaf0\">13</text></g>",
+      "x": 0,
+      "y": 20,
+      "quando": "mais",
+      "faz": "carimba"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Treze? Mas o ano só tem doze meses!",
+   "quem": "joca",
+   "fundo": "sala",
+   "destaque": [
+    "Treze"
+   ],
+   "personagens": [
+    {
+     "quem": "joca",
+     "pose": "susto"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "O treze é pra quando a geladeira queima.",
+   "quem": "marina",
+   "fundo": "sala",
+   "destaque": [
+    "geladeira",
+    "queima"
+   ],
+   "personagens": [
+    {
+     "quem": "marina",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Doze mil por treze. Novecentos e vinte e três em cada pote.",
+   "quem": "marina",
+   "fundo": "sala",
+   "destaque": [
+    "treze"
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "No envelope",
+      "12.000"
+     ],
+     [
+      "Potes",
+      "÷ 13"
+     ]
+    ],
+    "total": "R$ 923 POR POTE"
+   }
+  },
+  {
+   "fala": "E você? O seu dinheiro chega até que dia do mês?",
+   "quem": "marina",
+   "fundo": "sala",
+   "destaque": [
+    "dia"
+   ],
+   "personagens": [
+    {
+     "quem": "marina",
+     "pose": "aponta"
+    }
+   ],
+   "camera": "rosto"
+  }
+ ]
+}
