@@ -1,0 +1,5 @@
+{
+ "tentativas": 1,
+ "erro": "render não gerou o vídeo (auto.mjs status 1) :: voz gratis: 128.8s, 36 falas, 1762 letras | desenho ok: 37 quadros, o mais longo com 7.3s, 75 sons | ERRO: um quadro fica parado 7.3s: divida com \"cortes\" (máximo 7 s) | ",
+ "quando": "2026-12-29T07:40:40.872Z"
+}
