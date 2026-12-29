@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-29T07:32:14.447Z",
+ "quando": "2026-12-29T12:59:35.063Z",
  "lendas": {
   "episodio": 8,
   "A": 1,
@@ -135,9 +135,9 @@
     "primeira_fala": "Nessa cidade, toda casa deixa um sapato a mais na porta.",
     "assistiu_pct": null,
     "quando": "2026-12-27",
-    "views_youtube": 969,
-    "curtidas_youtube": 11,
-    "curtidas_instagram": 100,
+    "views_youtube": 1014,
+    "curtidas_youtube": 13,
+    "curtidas_instagram": 99,
     "comentarios_instagram": 0
    },
    {
@@ -195,7 +195,7 @@
     "primeira_fala": "Nessa cidade, ninguém dorme de barriga pra cima.",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 155,
+    "views_youtube": 156,
     "curtidas_youtube": 4,
     "curtidas_instagram": 99,
     "comentarios_instagram": 0
@@ -261,24 +261,13 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "Seis xícaras e uma surpresa na pensão",
-    "tipo": "solta",
-    "gancho": "pergunta",
-    "inspirado": "Jswv5hvT_sE",
-    "primeira_fala": "Quem pôs seis xícaras na mesa da pensão?",
-    "assistiu_pct": 61,
-    "quando": "2026-12-19",
-    "views_youtube": 1208,
-    "curtidas_youtube": 21
-   },
-   {
     "titulo": "Nessa cidade, todo assobio de noite ganha uma resposta (Parte 1)",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Nessa cidade, todo assobio de noite ganha uma resposta.",
     "assistiu_pct": 19,
     "quando": "2026-12-26",
-    "views_youtube": 33,
+    "views_youtube": 34,
     "curtidas_youtube": 0,
     "curtidas_instagram": 34,
     "comentarios_instagram": 0
@@ -373,7 +362,7 @@
     "primeira_fala": "Nessa cidade, toda cantiga esquecida vira um bichinho de luz.",
     "assistiu_pct": 23,
     "quando": "2026-12-22",
-    "views_youtube": 58,
+    "views_youtube": 59,
     "curtidas_youtube": 1,
     "curtidas_instagram": 19,
     "comentarios_instagram": 0
@@ -397,9 +386,9 @@
     "primeira_fala": "O Homem do Saco deixou isso na nossa porta.",
     "assistiu_pct": null,
     "quando": "2026-12-27",
-    "views_youtube": 261,
-    "curtidas_youtube": 6,
-    "curtidas_instagram": 3,
+    "views_youtube": 264,
+    "curtidas_youtube": 7,
+    "curtidas_instagram": 4,
     "comentarios_instagram": 0
    },
    {
@@ -442,7 +431,17 @@
     "primeira_fala": "O poço respondeu ao Saci. Eu descobri quem foi.",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 1,
+    "views_youtube": 4,
+    "curtidas_youtube": 0
+   },
+   {
+    "titulo": "Nessa cidade, no fim do ano, tudo que você PERDEU volta",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Nessa cidade, no fim do ano, tudo que você perdeu volta.",
+    "assistiu_pct": null,
+    "quando": "2026-12-29",
+    "views_youtube": 0,
     "curtidas_youtube": 0
    }
   ],
@@ -452,12 +451,6 @@
     "videos": 1,
     "media_assistiu_pct": 45,
     "media_views": 1008
-   },
-   {
-    "gancho": "pergunta",
-    "videos": 2,
-    "media_assistiu_pct": 41,
-    "media_views": 710
    },
    {
     "gancho": "grito",
@@ -476,6 +469,12 @@
     "videos": 1,
     "media_assistiu_pct": 32,
     "media_views": 24
+   },
+   {
+    "gancho": "pergunta",
+    "videos": 1,
+    "media_assistiu_pct": 21,
+    "media_views": 211
    }
   ]
  },
@@ -664,7 +663,7 @@
     "primeira_fala": "Na minha cidade, quem te deve fica amarrado em você.",
     "assistiu_pct": null,
     "quando": "2026-12-27",
-    "views_youtube": 992,
+    "views_youtube": 1003,
     "curtidas_youtube": 31,
     "curtidas_instagram": 103,
     "comentarios_instagram": 0
@@ -700,7 +699,7 @@
     "primeira_fala": "Téo! Você esqueceu de contar o copo!",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 768,
+    "views_youtube": 770,
     "curtidas_youtube": 20,
     "curtidas_instagram": 97,
     "comentarios_instagram": 1
@@ -740,18 +739,6 @@
     "curtidas_youtube": 2,
     "curtidas_instagram": 98,
     "comentarios_instagram": 4
-   },
-   {
-    "titulo": "Todo troco que ninguém conta cria asas",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Na minha cidade, todo troco que ninguém conta cria asas.",
-    "assistiu_pct": 41,
-    "quando": "2026-12-20",
-    "views_youtube": 981,
-    "curtidas_youtube": 18,
-    "curtidas_instagram": 80,
-    "comentarios_instagram": 0
    },
    {
     "titulo": "A lista de compras desenha uma trilha no chão",
@@ -840,7 +827,7 @@
     "primeira_fala": "Na minha cidade, desconto de mentira late pra você.",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 36,
+    "views_youtube": 37,
     "curtidas_youtube": 1,
     "curtidas_instagram": 32,
     "comentarios_instagram": 0
@@ -852,7 +839,7 @@
     "primeira_fala": "Ele riu do carro velho da minha vó. Depois, pediu carona!",
     "assistiu_pct": null,
     "quando": "2026-12-27",
-    "views_youtube": 1009,
+    "views_youtube": 1012,
     "curtidas_youtube": 19
    },
    {
@@ -949,7 +936,7 @@
     "primeira_fala": "Seu Beto! O seu prazo acaba em dois dias!",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 209,
+    "views_youtube": 210,
     "curtidas_youtube": 9
    },
    {
@@ -972,6 +959,16 @@
     "quando": "2026-12-25",
     "views_youtube": 130,
     "curtidas_youtube": 3
+   },
+   {
+    "titulo": "Comece com R$ 1 e termine o ano com R$ 1.378",
+    "tipo": "solta",
+    "gancho": "numero",
+    "primeira_fala": "Um real hoje vira mil trezentos e setenta e oito no Natal!",
+    "assistiu_pct": null,
+    "quando": "2026-12-29",
+    "views_youtube": 0,
+    "curtidas_youtube": 0
    }
   ],
   "ganchos": [
@@ -995,9 +992,9 @@
    },
    {
     "gancho": "na_minha_cidade",
-    "videos": 6,
-    "media_assistiu_pct": 51,
-    "media_views": 991
+    "videos": 5,
+    "media_assistiu_pct": 53,
+    "media_views": 993
    },
    {
     "gancho": "segredo",
@@ -1020,7 +1017,7 @@
   "opcaoA": "paga dez reais pro violeiro da praça tocar pra ele ensaiar.",
   "opcaoB": "pede pra Dona Lurdes ensinar a dançar, de graça.",
   "youtube": {
-   "comentarios": 0
+   "comentarios": 1
   },
   "vencedor": null,
   "historico": [
@@ -1251,7 +1248,7 @@
     "assistiu_pct": null,
     "quando": "2026-12-28",
     "views_youtube": 13,
-    "curtidas_youtube": 0
+    "curtidas_youtube": 1
    }
   ],
   "ganchos": [
@@ -1297,8 +1294,8 @@
     "instagram": 17
    },
    "agora": {
-    "youtube": 753,
-    "instagram": 73
+    "youtube": 755,
+    "instagram": 74
    },
    "episodios": {
     "1": {
@@ -1390,14 +1387,14 @@
      "ik": 0
     },
     "12": {
-     "yc": 0,
-     "yk": 0,
-     "curtidas": 0,
-     "comentarios": 0
+     "yc": 1,
+     "yk": 1,
+     "curtidas": 1,
+     "comentarios": 1
     }
    },
-   "seguidores_novos": 168,
-   "total": 934
+   "seguidores_novos": 171,
+   "total": 941.5
   }
  }
 }
