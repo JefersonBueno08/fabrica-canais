@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-29T00:49:38.210Z",
+ "gerado": "2026-12-29T01:31:57.201Z",
  "status": "atencao",
  "buffer": {
   "quando": "2026-12-28T23:11:11.224Z",
@@ -51,7 +51,7 @@
   {
    "nome": "Produção (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "16 na fila de produção, nenhum travado",
+   "detalhe": "15 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -69,7 +69,7 @@
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "7 na fila de produção, nenhum travado",
+   "detalhe": "6 na fila de produção, nenhum travado",
    "grave": false
   },
   {
