@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-29T03:11:58.289Z",
+ "quando": "2026-12-29T07:33:25.809Z",
  "canais": {
   "lendas": {
    "avisos": [],
@@ -280,18 +280,18 @@
      "assistiu_segundos": 60
     },
     {
+     "id": "OHozSm_m8V8",
+     "titulo": "Cinco noites de regras estranhas: sombras, Cuca, relógio, assobio 🌙",
+     "dia": "2026-12-28",
+     "views": 19
+    },
+    {
      "id": "w9T5GEutFXs",
      "titulo": "E se toda mentira que você contasse virasse um BALÃO por 7 dias?",
      "dia": "2026-12-08",
      "views": 16,
      "assistiu_pct": 6,
      "assistiu_segundos": 36
-    },
-    {
-     "id": "OHozSm_m8V8",
-     "titulo": "Cinco noites de regras estranhas: sombras, Cuca, relógio, assobio 🌙",
-     "dia": "2026-12-28",
-     "views": 15
     },
     {
      "id": "UW2heAZaWgc",
@@ -538,6 +538,12 @@
      "assistiu_segundos": 214
     },
     {
+     "id": "qEIrcSixFVA",
+     "titulo": "O forno quebrou e a dívida da padaria ainda é R$ 436 🥖",
+     "dia": "2026-12-28",
+     "views": 4
+    },
+    {
      "id": "scQYx-uFbnM",
      "titulo": "Padaria da Cida: os 5 primeiros dias de uma vez 🥖",
      "dia": "2026-12-18",
@@ -568,12 +574,6 @@
      "views": 2,
      "assistiu_pct": 1,
      "assistiu_segundos": 3
-    },
-    {
-     "id": "qEIrcSixFVA",
-     "titulo": "O forno quebrou e a dívida da padaria ainda é R$ 436 🥖",
-     "dia": "2026-12-28",
-     "views": 0
     },
     {
      "id": "e2HxYAlJinM",
@@ -784,7 +784,7 @@
      "id": "v1QLi_m60Ow",
      "titulo": "E se você carregasse uma escada de 9 metros por 7 anos?",
      "dia": "2026-12-26",
-     "views": 27,
+     "views": 28,
      "curva": []
     },
     {

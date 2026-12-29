@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-29T03:11:26.455Z",
+ "quando": "2026-12-29T07:32:14.447Z",
  "lendas": {
   "episodio": 8,
   "A": 1,
@@ -135,7 +135,7 @@
     "primeira_fala": "Nessa cidade, toda casa deixa um sapato a mais na porta.",
     "assistiu_pct": null,
     "quando": "2026-12-27",
-    "views_youtube": 968,
+    "views_youtube": 969,
     "curtidas_youtube": 11,
     "curtidas_instagram": 100,
     "comentarios_instagram": 0
@@ -147,7 +147,7 @@
     "primeira_fala": "Lá de cima, alguém cantava a minha cantiga. Igualzinha. Só que mais grossa.",
     "assistiu_pct": 35,
     "quando": "2026-12-23",
-    "views_youtube": 635,
+    "views_youtube": 636,
     "curtidas_youtube": 8,
     "curtidas_instagram": 110,
     "comentarios_instagram": 0
@@ -183,7 +183,7 @@
     "primeira_fala": "Nessa cidade, a colher de pau treme quando alguém mente.",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 1090,
+    "views_youtube": 1091,
     "curtidas_youtube": 17,
     "curtidas_instagram": 87,
     "comentarios_instagram": 0
@@ -195,8 +195,8 @@
     "primeira_fala": "Nessa cidade, ninguém dorme de barriga pra cima.",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 119,
-    "curtidas_youtube": 3,
+    "views_youtube": 155,
+    "curtidas_youtube": 4,
     "curtidas_instagram": 99,
     "comentarios_instagram": 0
    },
@@ -253,7 +253,7 @@
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Nessa cidade, na noite de Natal, os bichos falam.",
-    "assistiu_pct": 35,
+    "assistiu_pct": 34,
     "quando": "2026-12-24",
     "views_youtube": 458,
     "curtidas_youtube": 7,
@@ -349,7 +349,7 @@
     "primeira_fala": "Nessa cidade, toda pegada aponta pra onde você queria ir.",
     "assistiu_pct": 37,
     "quando": "2026-12-23",
-    "views_youtube": 279,
+    "views_youtube": 280,
     "curtidas_youtube": 1,
     "curtidas_instagram": 18,
     "comentarios_instagram": 0
@@ -397,7 +397,7 @@
     "primeira_fala": "O Homem do Saco deixou isso na nossa porta.",
     "assistiu_pct": null,
     "quando": "2026-12-27",
-    "views_youtube": 248,
+    "views_youtube": 261,
     "curtidas_youtube": 6,
     "curtidas_instagram": 3,
     "comentarios_instagram": 0
@@ -409,8 +409,8 @@
     "primeira_fala": "Eu acordei sem me mexer, e tinha alguém no teto.",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 244,
-    "curtidas_youtube": 10
+    "views_youtube": 294,
+    "curtidas_youtube": 9
    },
    {
     "titulo": "A pensão passou a noite limpando e o dono chegou de manhã",
@@ -700,7 +700,7 @@
     "primeira_fala": "Téo! Você esqueceu de contar o copo!",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 765,
+    "views_youtube": 768,
     "curtidas_youtube": 20,
     "curtidas_instagram": 97,
     "comentarios_instagram": 1
@@ -796,7 +796,7 @@
     "primeira_fala": "E se o forno quebrar com só trinta e oito reais?",
     "assistiu_pct": 52,
     "quando": "2026-12-27",
-    "views_youtube": 113,
+    "views_youtube": 118,
     "curtidas_youtube": 6,
     "curtidas_instagram": 59,
     "comentarios_instagram": 1
@@ -840,9 +840,9 @@
     "primeira_fala": "Na minha cidade, desconto de mentira late pra você.",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 31,
+    "views_youtube": 36,
     "curtidas_youtube": 1,
-    "curtidas_instagram": 31,
+    "curtidas_instagram": 32,
     "comentarios_instagram": 0
    },
    {
@@ -922,6 +922,16 @@
     "curtidas_youtube": 10
    },
    {
+    "titulo": "Salário mínimo de R$ 1.743: o aumento dá quanto por dia?",
+    "tipo": "solta",
+    "gancho": "numero",
+    "primeira_fala": "Cento e vinte e dois reais a mais todo mês!",
+    "assistiu_pct": null,
+    "quando": "2026-12-27",
+    "views_youtube": 274,
+    "curtidas_youtube": 8
+   },
+   {
     "titulo": "Por que o pão subiu cinco centavos",
     "tipo": "solta",
     "gancho": "grito",
@@ -933,24 +943,14 @@
     "curtidas_youtube": 5
    },
    {
-    "titulo": "Salário mínimo de R$ 1.743: o aumento dá quanto por dia?",
-    "tipo": "solta",
-    "gancho": "numero",
-    "primeira_fala": "Cento e vinte e dois reais a mais todo mês!",
-    "assistiu_pct": null,
-    "quando": "2026-12-27",
-    "views_youtube": 268,
-    "curtidas_youtube": 8
-   },
-   {
     "titulo": "Tem gente deixando até R$ 1.621 pra trás, e vence dia 3012",
     "tipo": "solta",
     "gancho": "grito",
     "primeira_fala": "Seu Beto! O seu prazo acaba em dois dias!",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 203,
-    "curtidas_youtube": 8
+    "views_youtube": 209,
+    "curtidas_youtube": 9
    },
    {
     "titulo": "Dez reais a mais de troco comem o lucro de dez pães",
@@ -959,7 +959,7 @@
     "primeira_fala": "Moço! Você me deu dez reais a mais de troco!",
     "assistiu_pct": 42,
     "quando": "2026-12-26",
-    "views_youtube": 211,
+    "views_youtube": 212,
     "curtidas_youtube": 17
    },
    {
@@ -979,7 +979,7 @@
     "gancho": "pergunta",
     "videos": 4,
     "media_assistiu_pct": 62,
-    "media_views": 904
+    "media_views": 905
    },
    {
     "gancho": "numero",
@@ -1164,9 +1164,9 @@
     "tipo": "novela",
     "gancho": "fim_primeiro",
     "primeira_fala": "O Léo saiu do brechó com a camiseta piando!",
-    "assistiu_pct": 36,
+    "assistiu_pct": 37,
     "quando": "2026-12-24",
-    "views_youtube": 1013,
+    "views_youtube": 1014,
     "curtidas_youtube": 16,
     "curtidas_instagram": 23,
     "comentarios_instagram": 0
@@ -1250,7 +1250,7 @@
     "primeira_fala": "Léo, quem calçou um piano nos seus pés?!",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 10,
+    "views_youtube": 13,
     "curtidas_youtube": 0
    }
   ],
