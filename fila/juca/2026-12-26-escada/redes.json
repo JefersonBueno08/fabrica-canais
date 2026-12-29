@@ -34,8 +34,8 @@
  },
  "instagram_corte3": {
   "status": "ERRO",
-  "tentativas": 1,
+  "tentativas": 2,
   "erro": "HTTP 400 Request processing failed",
-  "quando": "2026-12-29T17:15:58.423Z"
+  "quando": "2026-12-29T18:57:10.845Z"
  }
 }
