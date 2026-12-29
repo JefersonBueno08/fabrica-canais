@@ -7,7 +7,7 @@
     {
      "id": "corpo-com-limite",
      "nome": "Regra que limita o corpo",
-     "criados": 0,
+     "criados": 1,
      "medidos": 0,
      "views": 0,
      "vezes": null,
@@ -42,7 +42,7 @@
     {
      "id": "numero-que-dobra",
      "nome": "Número que dobra na tela",
-     "criados": 0,
+     "criados": 1,
      "medidos": 0,
      "views": 0,
      "vezes": null,
@@ -51,7 +51,7 @@
     {
      "id": "mesmo-comeco",
      "nome": "Mesmo começo, escolhas diferentes",
-     "criados": 0,
+     "criados": 1,
      "medidos": 0,
      "views": 0,
      "vezes": null,
@@ -60,7 +60,7 @@
     {
      "id": "de-graca-ficou-pago",
      "nome": "O que era de graça ficou pago",
-     "criados": 0,
+     "criados": 1,
      "medidos": 0,
      "views": 0,
      "vezes": null,

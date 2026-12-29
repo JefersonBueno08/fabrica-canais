@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-29T03:38:40.023Z",
+ "gerado": "2026-12-29T05:51:40.192Z",
  "status": "atencao",
  "buffer": {
-  "quando": "2026-12-28T23:11:11.224Z",
-  "erro": "Buffer HTTP 429 (libera em 20165 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co"
+  "quando": "2026-12-29T05:51:38.777Z",
+  "erro": "Buffer HTTP 429 (libera em 19764 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co"
  },
  "itens": [
   {
@@ -33,7 +33,7 @@
   {
    "nome": "Buffer (publica no TikTok e no Instagram)",
    "ok": false,
-   "detalhe": "não deu pra conferir: Buffer HTTP 429 (libera em 20165 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co",
+   "detalhe": "não deu pra conferir: Buffer HTTP 429 (libera em 19764 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co",
    "grave": false
   },
   {
@@ -51,7 +51,7 @@
   {
    "nome": "Produção (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "15 na fila de produção, nenhum travado",
+   "detalhe": "19 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -69,13 +69,13 @@
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "6 na fila de produção, nenhum travado",
+   "detalhe": "10 na fila de produção, nenhum travado",
    "grave": false
   },
   {
    "nome": "Rotina diária de roteiros (Grana com Nico)",
    "ok": true,
-   "detalhe": "último roteiro de 2027-01-02",
+   "detalhe": "último roteiro de 2027-01-03",
    "grave": false
   },
   {
@@ -93,7 +93,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 0 h",
+   "detalhe": "atualizado há 3 h",
    "grave": false
   }
  ]
