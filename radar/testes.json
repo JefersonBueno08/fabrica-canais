@@ -469,6 +469,16 @@
    ],
    "o_que": "Radar de produtos em alta e lugar para anotar venda e comissão na aba TikTok Shop.",
    "por_que": "O foco é ganhar com views e com venda. Escolher produto pelo que está estourando, não no chute."
+  },
+  {
+   "data": "2026-12-28",
+   "canais": [
+    "lendas",
+    "nico",
+    "juca"
+   ],
+   "o_que": "Instagram passa a sair direto, sem o Buffer, até por volta de 11/01. No TikTok do Lendas e do Nico o vídeo chega como rascunho.",
+   "por_que": "O limite grátis do mês no Buffer acabou, porque o sistema consultava demais. As consultas foram reduzidas para não acontecer de novo."
   }
  ]
 }
