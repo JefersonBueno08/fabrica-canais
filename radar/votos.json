@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-28T23:07:58.207Z",
+ "quando": "2026-12-29T03:11:26.455Z",
  "lendas": {
   "episodio": 8,
   "A": 1,
@@ -135,7 +135,7 @@
     "primeira_fala": "Nessa cidade, toda casa deixa um sapato a mais na porta.",
     "assistiu_pct": null,
     "quando": "2026-12-27",
-    "views_youtube": 964,
+    "views_youtube": 968,
     "curtidas_youtube": 11,
     "curtidas_instagram": 100,
     "comentarios_instagram": 0
@@ -159,7 +159,7 @@
     "primeira_fala": "Nessa cidade, você só envelhece quando alguém te esquece.",
     "assistiu_pct": null,
     "quando": "2026-12-27",
-    "views_youtube": 1190,
+    "views_youtube": 1193,
     "curtidas_youtube": 37,
     "curtidas_instagram": 90,
     "comentarios_instagram": 1
@@ -171,7 +171,7 @@
     "primeira_fala": "Na minha cidade, todo mundo espirra quando falam mal.",
     "assistiu_pct": 41,
     "quando": "2026-12-20",
-    "views_youtube": 2439,
+    "views_youtube": 2440,
     "curtidas_youtube": 55,
     "curtidas_instagram": 68,
     "comentarios_instagram": 0
@@ -183,7 +183,7 @@
     "primeira_fala": "Nessa cidade, a colher de pau treme quando alguém mente.",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 1089,
+    "views_youtube": 1090,
     "curtidas_youtube": 17,
     "curtidas_instagram": 87,
     "comentarios_instagram": 0
@@ -195,7 +195,7 @@
     "primeira_fala": "Nessa cidade, ninguém dorme de barriga pra cima.",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 93,
+    "views_youtube": 119,
     "curtidas_youtube": 3,
     "curtidas_instagram": 99,
     "comentarios_instagram": 0
@@ -278,7 +278,7 @@
     "primeira_fala": "Nessa cidade, todo assobio de noite ganha uma resposta.",
     "assistiu_pct": 19,
     "quando": "2026-12-26",
-    "views_youtube": 31,
+    "views_youtube": 33,
     "curtidas_youtube": 0,
     "curtidas_instagram": 34,
     "comentarios_instagram": 0
@@ -290,7 +290,7 @@
     "primeira_fala": "Nessa cidade, a rua estica pra quem tem pressa.",
     "assistiu_pct": 48,
     "quando": "2026-12-25",
-    "views_youtube": 1285,
+    "views_youtube": 1287,
     "curtidas_youtube": 20,
     "curtidas_instagram": 3,
     "comentarios_instagram": 0
@@ -373,7 +373,7 @@
     "primeira_fala": "Nessa cidade, toda cantiga esquecida vira um bichinho de luz.",
     "assistiu_pct": 23,
     "quando": "2026-12-22",
-    "views_youtube": 54,
+    "views_youtube": 58,
     "curtidas_youtube": 1,
     "curtidas_instagram": 19,
     "comentarios_instagram": 0
@@ -397,10 +397,20 @@
     "primeira_fala": "O Homem do Saco deixou isso na nossa porta.",
     "assistiu_pct": null,
     "quando": "2026-12-27",
-    "views_youtube": 193,
-    "curtidas_youtube": 5,
+    "views_youtube": 248,
+    "curtidas_youtube": 6,
     "curtidas_instagram": 3,
     "comentarios_instagram": 0
+   },
+   {
+    "titulo": "Ela não conseguia se mexer, e a Pisadeira foi na irmã (Parte 2)",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Eu acordei sem me mexer, e tinha alguém no teto.",
+    "assistiu_pct": null,
+    "quando": "2026-12-28",
+    "views_youtube": 244,
+    "curtidas_youtube": 10
    },
    {
     "titulo": "A pensão passou a noite limpando e o dono chegou de manhã",
@@ -413,16 +423,6 @@
     "curtidas_youtube": 0,
     "curtidas_instagram": 6,
     "comentarios_instagram": 0
-   },
-   {
-    "titulo": "Ela não conseguia se mexer, e a Pisadeira foi na irmã (Parte 2)",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Eu acordei sem me mexer, e tinha alguém no teto.",
-    "assistiu_pct": null,
-    "quando": "2026-12-28",
-    "views_youtube": 31,
-    "curtidas_youtube": 1
    },
    {
     "titulo": "Por que o Lobisomem corou no corredor",
@@ -469,7 +469,7 @@
     "gancho": "na_minha_cidade",
     "videos": 15,
     "media_assistiu_pct": 35,
-    "media_views": 668
+    "media_views": 669
    },
    {
     "gancho": "segredo",
@@ -666,7 +666,7 @@
     "quando": "2026-12-27",
     "views_youtube": 992,
     "curtidas_youtube": 31,
-    "curtidas_instagram": 102,
+    "curtidas_instagram": 103,
     "comentarios_instagram": 0
    },
    {
@@ -700,7 +700,7 @@
     "primeira_fala": "Téo! Você esqueceu de contar o copo!",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 756,
+    "views_youtube": 765,
     "curtidas_youtube": 20,
     "curtidas_instagram": 97,
     "comentarios_instagram": 1
@@ -712,7 +712,7 @@
     "primeira_fala": "Você gastaria suas últimas moedas num pão que ninguém provou?",
     "assistiu_pct": 60,
     "quando": "2026-12-20",
-    "views_youtube": 947,
+    "views_youtube": 948,
     "curtidas_youtube": 29,
     "curtidas_instagram": 79,
     "comentarios_instagram": 1
@@ -796,8 +796,8 @@
     "primeira_fala": "E se o forno quebrar com só trinta e oito reais?",
     "assistiu_pct": 52,
     "quando": "2026-12-27",
-    "views_youtube": 111,
-    "curtidas_youtube": 5,
+    "views_youtube": 113,
+    "curtidas_youtube": 6,
     "curtidas_instagram": 59,
     "comentarios_instagram": 1
    },
@@ -840,7 +840,7 @@
     "primeira_fala": "Na minha cidade, desconto de mentira late pra você.",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 27,
+    "views_youtube": 31,
     "curtidas_youtube": 1,
     "curtidas_instagram": 31,
     "comentarios_instagram": 0
@@ -884,7 +884,7 @@
     "primeira_fala": "Três pães pelo preço de dois, e o lucro sumiu!",
     "assistiu_pct": 44,
     "quando": "2026-12-24",
-    "views_youtube": 502,
+    "views_youtube": 503,
     "curtidas_youtube": 11,
     "curtidas_instagram": 5,
     "comentarios_instagram": 1
@@ -939,7 +939,7 @@
     "primeira_fala": "Cento e vinte e dois reais a mais todo mês!",
     "assistiu_pct": null,
     "quando": "2026-12-27",
-    "views_youtube": 259,
+    "views_youtube": 268,
     "curtidas_youtube": 8
    },
    {
@@ -949,8 +949,8 @@
     "primeira_fala": "Seu Beto! O seu prazo acaba em dois dias!",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 199,
-    "curtidas_youtube": 7
+    "views_youtube": 203,
+    "curtidas_youtube": 8
    },
    {
     "titulo": "Dez reais a mais de troco comem o lucro de dez pães",
@@ -979,7 +979,7 @@
     "gancho": "pergunta",
     "videos": 4,
     "media_assistiu_pct": 62,
-    "media_views": 903
+    "media_views": 904
    },
    {
     "gancho": "numero",
@@ -1250,7 +1250,7 @@
     "primeira_fala": "Léo, quem calçou um piano nos seus pés?!",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 0,
+    "views_youtube": 10,
     "curtidas_youtube": 0
    }
   ],
@@ -1297,7 +1297,7 @@
     "instagram": 17
    },
    "agora": {
-    "youtube": 752,
+    "youtube": 753,
     "instagram": 73
    },
    "episodios": {
@@ -1396,8 +1396,8 @@
      "comentarios": 0
     }
    },
-   "seguidores_novos": 167,
-   "total": 932
+   "seguidores_novos": 168,
+   "total": 934
   }
  }
 }
