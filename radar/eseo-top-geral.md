@@ -1,40 +1,40 @@
 # E Se? — os 40 vídeos mais vistos de todos os tempos (premissa/título, duração, views, curtidas)
 Remodelar a PREMISSA no nosso universo (nunca copiar tema nem texto).
 
-1. E se você tivesse reflexos SOBRE-HUMANOS? — 1987852 views, 8.6 min, 12335 curtidas · https://i.ytimg.com/vi/9vUdppDD_Kw/maxresdefault.jpg
-2. E se sua velocidade DOBRASSE todo dia? — 1103863 views, 12 min, 27898 curtidas · https://i.ytimg.com/vi/aKL6HYK0mGs/maxresdefault.jpg
-3. E se sua força dobrasse TODOS os dias? — 1074904 views, 8.8 min, 7340 curtidas · https://i.ytimg.com/vi/reli3mNDgiQ/maxresdefault.jpg
-4. E se o seu pulo DOBRASSE todo dia? — 919671 views, 11.4 min, 15485 curtidas · https://i.ytimg.com/vi/n5p-2cYU3hQ/maxresdefault.jpg
-5. E se o seu QI dobrasse TODOS os dias? — 865368 views, 10.4 min, 10093 curtidas · https://i.ytimg.com/vi/xaZH30Na0ys/maxresdefault.jpg
-6. E se sua velocidade DOBRASSE a cada dia? — 664232 views, 14.9 min, 3706 curtidas · https://i.ytimg.com/vi/b3f-r8lauYw/maxresdefault.jpg
-7. E se sua beleza DOBRASSE todo dia? — 652212 views, 15 min, 5809 curtidas · https://i.ytimg.com/vi/8-g9d-braMY/maxresdefault.jpg
-8. E se você acordasse todo dia com um poder DIFERENTE? — 581629 views, 14.6 min, 3288 curtidas · https://i.ytimg.com/vi/JP5OLOBmd0k/maxresdefault.jpg
-9. E se sua coragem DOBRASSE todo dia? — 472426 views, 15 min, 2674 curtidas · https://i.ytimg.com/vi/3DC__VI5eDs/maxresdefault.jpg
-10. E se você tivesse IA em 2004? — 459335 views, 12 min, 5624 curtidas · https://i.ytimg.com/vi/yschJT3LzQY/maxresdefault.jpg
-11. E se o seu QI DOBRASSE todo dia? O FIM do poder — 459133 views, 20.3 min, 5354 curtidas · https://i.ytimg.com/vi/acj36hynpK4/maxresdefault.jpg
-12. E se você fosse simplesmente imortal? — 320379 views, 15 min, 4113 curtidas · https://i.ytimg.com/vi/iz3eO6hs-Uk/maxresdefault.jpg
-13. E se sua sorte DOBRASSE a cada dia? — 278975 views, 14.2 min, 1763 curtidas · https://i.ytimg.com/vi/WMBTO1gNuVg/maxresdefault.jpg
-14. E se você OUVISSE pensamentos? — 169266 views, 13.8 min, 1347 curtidas · https://i.ytimg.com/vi/ZtLtUdKKmD4/maxresdefault.jpg
-15. E se você DOBRASSE de tamanho todo dia? #ese #shorts #animação — 134732 views, 1.7 min, 2643 curtidas · https://i.ytimg.com/vi/Yrg0pZ5jbRg/maxresdefault.jpg
-16. Histórias "E Se?" Para DORMIR — 115434 views, 208.9 min, 549 curtidas · https://i.ytimg.com/vi/Fc19_9ntpVg/maxresdefault.jpg
-17. E se você VOLTASSE a infância com SUPER RESISTÊNCIA? — 90214 views, 25.7 min, 681 curtidas · https://i.ytimg.com/vi/8Wf_b80jwVw/maxresdefault.jpg
-18. E se você TROCASSE de vida com um bilionário? — 79790 views, 23 min, 648 curtidas · https://i.ytimg.com/vi/33tk9qo6vrY/maxresdefault.jpg
-19. E se o seu pulo DOBRASSE todo dia? (Parte 2) — 78299 views, 13.7 min, 588 curtidas · https://i.ytimg.com/vi/O3L3GaJb1Xo/maxresdefault.jpg
-20. E se você tivesse reflexos SOBRE-HUMANOS? (Parte 2) — 64832 views, 14.7 min, 724 curtidas · https://i.ytimg.com/vi/ByXTPRi9c8Q/maxresdefault.jpg
-21. E se o seu DINHEIRO dobrasse a cada hora? #ese #shorts #animação — 56182 views, 1.4 min, 1540 curtidas · https://i.ytimg.com/vi/0N1jt18dewE/maxresdefault.jpg
-22. E se o seu tamanho DIMINUÍSSE a cada dia? #ese #shorts #animação — 53627 views, 1.3 min, 608 curtidas · https://i.ytimg.com/vi/WUg2Y1DTyL0/maxresdefault.jpg
-23. E se sua habilidade no FUTEBOL dobrasse todo dia? #ese #shorts #animação — 47120 views, 2.2 min, 1158 curtidas · https://i.ytimg.com/vi/uaDn719VWgo/maxresdefault.jpg
-24. E se você tivesse IA em um APOCALIPSE ZUMBI? — 44174 views, 18.6 min, 631 curtidas · https://i.ytimg.com/vi/O23xOR1ED-4/maxresdefault.jpg
-25. E se o seu peso caísse pela METADE a cada hora? #ese #shorts #animação — 43877 views, 1.2 min, 795 curtidas · https://i.ytimg.com/vi/rOZD9xflHEo/maxresdefault.jpg
-26. E se você pudesse ver o FUTURO por 10 segundos? #ese #shorts #animação — 40461 views, 1 min, 619 curtidas · https://i.ytimg.com/vi/S3Oev7Kpr9E/maxresdefault.jpg
-27. E se você pudesse PARAR o tempo? #ese #shorts #animação — 39510 views, 1.3 min, 809 curtidas · https://i.ytimg.com/vi/DzLRQGDv-nk/maxresdefault.jpg
-28. E se a sua FAMA DOBRASSE todo dia? — 30520 views, 13.7 min, 299 curtidas · https://i.ytimg.com/vi/o_2D8HoQFZ0/maxresdefault.jpg
-29. E se você pudesse ESCOLHER o seu TAMANHO? — 29428 views, 11.8 min, 253 curtidas · https://i.ytimg.com/vi/NO0cxjLJUs0/maxresdefault.jpg
-30. E Se Você Pudesse APAGAR o Tempo? — 16487 views, 11 min, 199 curtidas · https://i.ytimg.com/vi/kkcKhM7nwqw/maxresdefault.jpg
-31. E se a sua VISÃO DOBRASSE TODO DIA? — 16255 views, 13.9 min, 182 curtidas · https://i.ytimg.com/vi/ZHTGV8ZUJkk/maxresdefault.jpg
-32. E se a LOIRA DO BANHEIRO fosse sua MÃE? — 15036 views, 9 min, 139 curtidas · https://i.ytimg.com/vi/p6VLd0--qBk/maxresdefault.jpg
-33. E se você fosse o mais FORTE do mundo… e tivesse que FINGIR ser FRACO na escola? — 14145 views, 8.9 min, 147 curtidas · https://i.ytimg.com/vi/CbB_aQB18fs/maxresdefault.jpg
-34. E se você ficasse MAIS JOVEM a cada aniversário? — 12273 views, 11 min, 95 curtidas · https://i.ytimg.com/vi/m_y64RALOx0/maxresdefault.jpg
-35. E se TODO aviso da sua MÃE virasse verdade? — 12077 views, 10.6 min, 0 curtidas · https://i.ytimg.com/vi/_KQiah7EZLM/maxresdefault.jpg
-36. E se NEVASSE no Brasil… e NUNCA MAIS parasse? — 11084 views, 11.6 min, 129 curtidas · https://i.ytimg.com/vi/V48QOAGWP70/maxresdefault.jpg
-37. E se a FORÇA do seu CHUTE dobrasse a cada dia? — 10995 views, 11.2 min, 128 curtidas · https://i.ytimg.com/vi/-BtJRiiMB9A/maxresdefault.jpg
+1. E se você tivesse reflexos SOBRE-HUMANOS? — 1988069 views, 8.6 min, 12337 curtidas · https://i.ytimg.com/vi/9vUdppDD_Kw/maxresdefault.jpg
+2. E se sua velocidade DOBRASSE todo dia? — 1104178 views, 12 min, 27902 curtidas · https://i.ytimg.com/vi/aKL6HYK0mGs/maxresdefault.jpg
+3. E se sua força dobrasse TODOS os dias? — 1074993 views, 8.8 min, 7340 curtidas · https://i.ytimg.com/vi/reli3mNDgiQ/maxresdefault.jpg
+4. E se o seu pulo DOBRASSE todo dia? — 919945 views, 11.4 min, 15487 curtidas · https://i.ytimg.com/vi/n5p-2cYU3hQ/maxresdefault.jpg
+5. E se o seu QI dobrasse TODOS os dias? — 865500 views, 10.4 min, 10093 curtidas · https://i.ytimg.com/vi/xaZH30Na0ys/maxresdefault.jpg
+6. E se sua velocidade DOBRASSE a cada dia? — 664532 views, 14.9 min, 3709 curtidas · https://i.ytimg.com/vi/b3f-r8lauYw/maxresdefault.jpg
+7. E se sua beleza DOBRASSE todo dia? — 652355 views, 15 min, 5811 curtidas · https://i.ytimg.com/vi/8-g9d-braMY/maxresdefault.jpg
+8. E se você acordasse todo dia com um poder DIFERENTE? — 582609 views, 14.6 min, 3293 curtidas · https://i.ytimg.com/vi/JP5OLOBmd0k/maxresdefault.jpg
+9. E se sua coragem DOBRASSE todo dia? — 473090 views, 15 min, 2681 curtidas · https://i.ytimg.com/vi/3DC__VI5eDs/maxresdefault.jpg
+10. E se você tivesse IA em 2004? — 460231 views, 12 min, 5630 curtidas · https://i.ytimg.com/vi/yschJT3LzQY/maxresdefault.jpg
+11. E se o seu QI DOBRASSE todo dia? O FIM do poder — 459187 views, 20.3 min, 5354 curtidas · https://i.ytimg.com/vi/acj36hynpK4/maxresdefault.jpg
+12. E se você fosse simplesmente imortal? — 320769 views, 15 min, 4115 curtidas · https://i.ytimg.com/vi/iz3eO6hs-Uk/maxresdefault.jpg
+13. E se sua sorte DOBRASSE a cada dia? — 279124 views, 14.2 min, 1764 curtidas · https://i.ytimg.com/vi/WMBTO1gNuVg/maxresdefault.jpg
+14. E se você OUVISSE pensamentos? — 169390 views, 13.8 min, 1347 curtidas · https://i.ytimg.com/vi/ZtLtUdKKmD4/maxresdefault.jpg
+15. E se você DOBRASSE de tamanho todo dia? #ese #shorts #animação — 134863 views, 1.7 min, 2644 curtidas · https://i.ytimg.com/vi/Yrg0pZ5jbRg/maxresdefault.jpg
+16. Histórias "E Se?" Para DORMIR — 116089 views, 208.9 min, 550 curtidas · https://i.ytimg.com/vi/Fc19_9ntpVg/maxresdefault.jpg
+17. E se você VOLTASSE a infância com SUPER RESISTÊNCIA? — 90543 views, 25.7 min, 682 curtidas · https://i.ytimg.com/vi/8Wf_b80jwVw/maxresdefault.jpg
+18. E se você TROCASSE de vida com um bilionário? — 79932 views, 23 min, 650 curtidas · https://i.ytimg.com/vi/33tk9qo6vrY/maxresdefault.jpg
+19. E se o seu pulo DOBRASSE todo dia? (Parte 2) — 78401 views, 13.7 min, 588 curtidas · https://i.ytimg.com/vi/O3L3GaJb1Xo/maxresdefault.jpg
+20. E se você tivesse reflexos SOBRE-HUMANOS? (Parte 2) — 64933 views, 14.7 min, 724 curtidas · https://i.ytimg.com/vi/ByXTPRi9c8Q/maxresdefault.jpg
+21. E se o seu DINHEIRO dobrasse a cada hora? #ese #shorts #animação — 56253 views, 1.4 min, 1540 curtidas · https://i.ytimg.com/vi/0N1jt18dewE/maxresdefault.jpg
+22. E se o seu tamanho DIMINUÍSSE a cada dia? #ese #shorts #animação — 53706 views, 1.3 min, 609 curtidas · https://i.ytimg.com/vi/WUg2Y1DTyL0/maxresdefault.jpg
+23. E se sua habilidade no FUTEBOL dobrasse todo dia? #ese #shorts #animação — 47182 views, 2.2 min, 1158 curtidas · https://i.ytimg.com/vi/uaDn719VWgo/maxresdefault.jpg
+24. E se você tivesse IA em um APOCALIPSE ZUMBI? — 44309 views, 18.6 min, 632 curtidas · https://i.ytimg.com/vi/O23xOR1ED-4/maxresdefault.jpg
+25. E se o seu peso caísse pela METADE a cada hora? #ese #shorts #animação — 44009 views, 1.2 min, 796 curtidas · https://i.ytimg.com/vi/rOZD9xflHEo/maxresdefault.jpg
+26. E se você pudesse ver o FUTURO por 10 segundos? #ese #shorts #animação — 40629 views, 1 min, 620 curtidas · https://i.ytimg.com/vi/S3Oev7Kpr9E/maxresdefault.jpg
+27. E se você pudesse PARAR o tempo? #ese #shorts #animação — 39580 views, 1.3 min, 809 curtidas · https://i.ytimg.com/vi/DzLRQGDv-nk/maxresdefault.jpg
+28. E se a sua FAMA DOBRASSE todo dia? — 30658 views, 13.7 min, 299 curtidas · https://i.ytimg.com/vi/o_2D8HoQFZ0/maxresdefault.jpg
+29. E se você pudesse ESCOLHER o seu TAMANHO? — 29824 views, 11.8 min, 254 curtidas · https://i.ytimg.com/vi/NO0cxjLJUs0/maxresdefault.jpg
+30. E se a sua VISÃO DOBRASSE TODO DIA? — 21911 views, 13.9 min, 228 curtidas · https://i.ytimg.com/vi/ZHTGV8ZUJkk/maxresdefault.jpg
+31. E Se Você Pudesse APAGAR o Tempo? — 16604 views, 11 min, 200 curtidas · https://i.ytimg.com/vi/kkcKhM7nwqw/maxresdefault.jpg
+32. E se a LOIRA DO BANHEIRO fosse sua MÃE? — 15152 views, 9 min, 141 curtidas · https://i.ytimg.com/vi/p6VLd0--qBk/maxresdefault.jpg
+33. E se você fosse o mais FORTE do mundo… e tivesse que FINGIR ser FRACO na escola? — 14562 views, 8.9 min, 153 curtidas · https://i.ytimg.com/vi/CbB_aQB18fs/maxresdefault.jpg
+34. E se TODO aviso da sua MÃE virasse verdade? — 12559 views, 10.6 min, 0 curtidas · https://i.ytimg.com/vi/_KQiah7EZLM/maxresdefault.jpg
+35. E se você ficasse MAIS JOVEM a cada aniversário? — 12348 views, 11 min, 97 curtidas · https://i.ytimg.com/vi/m_y64RALOx0/maxresdefault.jpg
+36. E se a FORÇA do seu CHUTE dobrasse a cada dia? — 11911 views, 11.2 min, 139 curtidas · https://i.ytimg.com/vi/-BtJRiiMB9A/maxresdefault.jpg
+37. E se NEVASSE no Brasil… e NUNCA MAIS parasse? — 11423 views, 11.6 min, 132 curtidas · https://i.ytimg.com/vi/V48QOAGWP70/maxresdefault.jpg
