@@ -1,0 +1,457 @@
+{
+ "serie": "leo",
+ "modelo": "cidade",
+ "episodio": 13,
+ "instagram": true,
+ "gancho": "fim_primeiro",
+ "titulo": "O Novo Léo: dia 13",
+ "musica": "alegre",
+ "capa": {
+  "texto": "PAGUEI R$ 40|PRA PISAR",
+  "cena": 1,
+  "quem": "leo",
+  "objeto": null
+ },
+ "placar": [
+  [
+   "DIA",
+   "13/30"
+  ],
+  [
+   "COFRE",
+   "R$ 59",
+   "verde"
+  ],
+  [
+   "BAILE EM",
+   "18 dias"
+  ]
+ ],
+ "cofre": {
+  "total_contado": 934,
+  "entrou": 24,
+  "gastou": 40,
+  "sobrou": 19
+ },
+ "leo": {
+  "sujo": false,
+  "cabelo": "cortado",
+  "roupa": "camiseta",
+  "mosca": false
+ },
+ "votacao": {
+  "quem": "leo",
+  "A": {
+   "fala": "compra um perfume de lavanda por quinze reais.",
+   "carta": [
+    "Perfume",
+    "de lavanda"
+   ],
+   "icone": "coracao"
+  },
+  "B": {
+   "fala": "ensaia de graça com os pintinhos.",
+   "carta": [
+    "Ensaio de graça",
+    "com pintinhos"
+   ],
+   "icone": "musica"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "O Léo pagou R$ 40 pra aprender a dançar e pisou no violeiro 🐥",
+  "descricao": "O Léo pagou quatro músicas pro violeiro da praça e só aprendeu a dançar quando parou de contar os passos. Perfume ou ensaio de graça? Comenta A ou B.\nO dinheiro do Léo é de mentirinha e só existe no desenho.\n#desenhoanimado #novelaanimada #historiasanimadas",
+  "tags": [
+   "desenho animado",
+   "novela animada",
+   "o novo léo",
+   "vocês decidem",
+   "comédia",
+   "dança"
+  ],
+  "tiktok": "O Léo pagou R$ 40 e pisou no violeiro 🐥 Comenta A ou B! #desenhoanimado #novelaanimada"
+ },
+ "cenas": [
+  {
+   "fala": "O Léo pagou quarenta reais e pisou no violeiro!",
+   "destaque": [
+    "quarenta",
+    "pisou"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "tonho",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "lugar": "alto_direita",
+     "texto": "AI!",
+     "quando": "pisou"
+    }
+   ],
+   "tranco": {
+    "quando": "pisou"
+   },
+   "cortes": [
+    {
+     "quando": "violeiro",
+     "fundo": "raios:amarelo",
+     "personagens": [
+      {
+       "quem": "tonho",
+       "pose": "susto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fala": "Vocês juntaram vinte e quatro reais!",
+   "destaque": [
+    "juntaram",
+    "vinte"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 24",
+    "cor": "verde",
+    "quando": "vinte"
+   },
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 59",
+     "cor": "verde",
+     "quando": "reais"
+    }
+   }
+  },
+  {
+   "fala": "Dez reais por música. Eu toco, você ensaia.",
+   "quem": "tonho",
+   "destaque": [
+    "Dez",
+    "ensaia"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "tonho",
+     "pose": "confiante",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto",
+     "quando": "toco"
+    }
+   ]
+  },
+  {
+   "fala": "Um, dois, três... ai, meu dedão!",
+   "quem": "leo",
+   "destaque": [
+    "dois",
+    "dedão"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "lugar": "alto_direita",
+     "texto": "AI!",
+     "quando": "dedão"
+    }
+   ],
+   "tranco": {
+    "quando": "dedão"
+   }
+  },
+  {
+   "fala": "Isso é dança ou fuga de formiga?",
+   "quem": "tonho",
+   "destaque": [
+    "dança",
+    "formiga"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "tonho",
+     "pose": "bravo"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Mais dez reais. Segunda música, e pisou de novo.",
+   "destaque": [
+    "dez",
+    "pisou"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "tonho",
+     "pose": "nervoso",
+     "lugar": "direita"
+    }
+   ],
+   "grande": {
+    "texto": "- R$ 10",
+    "cor": "vermelho",
+    "quando": "dez"
+   }
+  },
+  {
+   "fala": "Aí Fio, Gel e Pente entraram na roda e dançaram certinho.",
+   "destaque": [
+    "Fio",
+    "certinho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": "alto_esquerda",
+     "quando": "Fio"
+    },
+    {
+     "tipo": "pintinho",
+     "lugar": "alto",
+     "quando": "Gel"
+    },
+    {
+     "tipo": "pintinho",
+     "lugar": "alto_direita",
+     "quando": "Pente"
+    }
+   ]
+  },
+  {
+   "fala": "Os pintinhos têm ritmo. Você só tem pressa.",
+   "quem": "tonho",
+   "destaque": [
+    "ritmo",
+    "pressa"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "tonho",
+     "pose": "explica",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Eles não contam! Eles só escutam!",
+   "quem": "leo",
+   "destaque": [
+    "contam",
+    "escutam"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "rosto",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Na quarta música, o Léo parou de contar. E dançou.",
+   "destaque": [
+    "quarta",
+    "dançou"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "musica",
+     "lugar": "alto_direita",
+     "quando": "dançou"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Léo? Você dançou sem tropeçar!",
+   "quem": "clara",
+   "destaque": [
+    "dançou",
+    "tropeçar"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Guarda esse passo. Eu quero ver de novo.",
+   "quem": "clara",
+   "destaque": [
+    "passo",
+    "de novo"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Quatro músicas, quarenta reais. Sobraram dezenove.",
+   "destaque": [
+    "quarenta",
+    "dezenove"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "No cofre",
+      "59"
+     ],
+     [
+      "Violeiro",
+      "- 40"
+     ]
+    ],
+    "total": "SOBRAM R$ 19"
+   },
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 19",
+     "cor": "amarelo",
+     "quando": "dezenove"
+    }
+   }
+  },
+  {
+   "fala": "Cada curtida sua vale um real no meu cofre!",
+   "quem": "leo",
+   "destaque": [
+    "curtida",
+    "real"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "Com dezenove reais: perfume ou ensaio de graça?",
+   "destaque": [
+    "dezenove",
+    "perfume"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": "alto_esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Foi assim que ele pagou quarenta reais e pisou no violeiro. Mas dançou!",
+   "destaque": [
+    "quarenta",
+    "dançou"
+   ],
+   "fundo": "palco",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "tonho",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  }
+ ]
+}
