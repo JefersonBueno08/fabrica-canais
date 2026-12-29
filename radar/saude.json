@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-29T17:52:39.976Z",
+ "gerado": "2026-12-29T18:01:27.370Z",
  "status": "atencao",
  "buffer": {
   "quando": "2026-12-29T13:03:28.740Z",
@@ -45,7 +45,7 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "5 agendado(s)",
+   "detalhe": "4 agendado(s)",
    "grave": false
   },
   {
