@@ -4,5 +4,11 @@
   "via": "buffer",
   "post_id": "6b321abf566862e1b5b49f90",
   "quando": "2026-12-29T23:00:00.000Z"
+ },
+ "instagram": {
+  "status": "ERRO",
+  "tentativas": 1,
+  "erro": "HTTP 400 Request processing failed",
+  "quando": "2026-12-29T23:47:20.429Z"
  }
 }
