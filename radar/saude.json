@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-29T05:51:40.192Z",
+ "gerado": "2026-12-29T06:08:39.568Z",
  "status": "atencao",
  "buffer": {
   "quando": "2026-12-29T05:51:38.777Z",
@@ -51,7 +51,7 @@
   {
    "nome": "Produção (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "19 na fila de produção, nenhum travado",
+   "detalhe": "18 na fila de produção, nenhum travado",
    "grave": false
   },
   {
