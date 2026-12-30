@@ -1,0 +1,5420 @@
+{
+ "serie": "juca",
+ "formatos": [
+  "16x9"
+ ],
+ "tamanho": "medio",
+ "titulo": "E se você ficasse invisível por 30 segundos?",
+ "vinheta": [
+  "E SE VOCÊ FICASSE",
+  "INVISÍVEL",
+  "POR 30 SEGUNDOS?"
+ ],
+ "idade": 16,
+ "vitoria": 3,
+ "cortes": [
+  {
+   "cap": 1,
+   "titulo": "Ele está invisível no ônibus e o guarda-chuva só dura 30 segundos",
+   "capa": "SÓ O|GUARDA-CHUVA"
+  },
+  {
+   "cap": 3,
+   "titulo": "Ele abriu um guarda-chuva e sumiu no meio da sala 😂",
+   "capa": "FANTASMA|NA SALA"
+  }
+ ],
+ "capa": {
+  "texto": "INVISÍVEL",
+  "lado": "direita",
+  "altura": "baixo",
+  "coisa": {
+   "tipo": "guarda_chuva",
+   "tam": 1.1
+  },
+  "cena": {
+   "fundo": "vazio",
+   "camera": "aberta",
+   "pessoas": [
+    {
+     "quem": "juca",
+     "x": 560,
+     "y": 1330,
+     "tam": 1.75,
+     "cara": "susto",
+     "olha": "direita",
+     "pose": "alto",
+     "mao": "guarda_chuva"
+    },
+    {
+     "quem": "moca",
+     "x": 1500,
+     "y": 900,
+     "tam": 0.75,
+     "cara": "susto",
+     "olha": "esquerda",
+     "pose": "susto"
+    }
+   ],
+   "coisas": [
+    {
+     "tipo": "dentro_onibus",
+     "x": 960,
+     "tam": 1
+    }
+   ]
+  }
+ },
+ "textos": {
+  "youtube_titulo": "E se você ficasse invisível por 30 segundos?",
+  "descricao": "Você é o menino que todo mundo vê passar vergonha, até a senhora do ponto de ônibus te dar um guarda-chuva amarelo. Quem abre some por trinta segundos, só o guarda-chuva não, e ela só pede uma coisa: nunca use no ônibus vinte e sete.\n\nHistória inventada, com personagens inventados.\n\nE você? Se fosse a Dona Zuleide, você teria fechado o guarda-chuva? Conta nos comentários.",
+  "tags": [
+   "e se",
+   "história animada",
+   "desenho animado",
+   "vai que juca",
+   "animação brasileira",
+   "história em segunda pessoa",
+   "invisível",
+   "guarda-chuva mágico",
+   "ficar invisível",
+   "ônibus"
+  ]
+ },
+ "desenhos": {
+  "guarda_chuva": {
+   "centro": true,
+   "mao": 0.6,
+   "formas": [
+    [
+     "e",
+     0,
+     330,
+     120,
+     14,
+     "#3a2a40",
+     0
+    ],
+    [
+     "l",
+     "M0 -10V240",
+     "#22141f",
+     20
+    ],
+    [
+     "l",
+     "M0 -10V240",
+     "#7c8aa8",
+     9
+    ],
+    [
+     "l",
+     "M0 238Q0 295 -45 295Q-88 295 -88 252",
+     "#22141f",
+     28
+    ],
+    [
+     "l",
+     "M0 238Q0 295 -45 295Q-88 295 -88 252",
+     "#b5573a",
+     14
+    ],
+    [
+     "p",
+     "M-280 0Q-270 -230 0 -240Q270 -230 280 0Q233 -32 187 0Q140 -32 93 0Q47 -32 0 0Q-47 -32 -93 0Q-140 -32 -187 0Q-233 -32 -280 0Z",
+     "#ffc21a",
+     12
+    ],
+    [
+     "l",
+     "M0 -238Q-60 -120 -93 -4",
+     "#e09a0c",
+     8
+    ],
+    [
+     "l",
+     "M0 -238Q60 -120 93 -4",
+     "#e09a0c",
+     8
+    ],
+    [
+     "l",
+     "M0 -238Q-170 -130 -187 -4",
+     "#e09a0c",
+     8
+    ],
+    [
+     "l",
+     "M0 -238Q170 -130 187 -4",
+     "#e09a0c",
+     8
+    ],
+    [
+     "c",
+     0,
+     -252,
+     14,
+     "#e8363d",
+     8
+    ],
+    [
+     "l",
+     "M-215 -50Q-195 -165 -95 -205",
+     "#fff2a8",
+     14
+    ]
+   ]
+  },
+  "guarda_chuva_fechado": {
+   "centro": true,
+   "mao": 0.35,
+   "formas": [
+    [
+     "l",
+     "M0 110V215",
+     "#22141f",
+     20
+    ],
+    [
+     "l",
+     "M0 110V215",
+     "#7c8aa8",
+     9
+    ],
+    [
+     "l",
+     "M0 212Q0 265 -42 265Q-82 265 -82 228",
+     "#22141f",
+     28
+    ],
+    [
+     "l",
+     "M0 212Q0 265 -42 265Q-82 265 -82 228",
+     "#b5573a",
+     14
+    ],
+    [
+     "p",
+     "M0 -270L48 110Q0 135 -48 110Z",
+     "#ffc21a",
+     12
+    ],
+    [
+     "l",
+     "M8 -200L20 105",
+     "#e09a0c",
+     7
+    ],
+    [
+     "r",
+     -36,
+     -10,
+     72,
+     26,
+     "#e8363d",
+     8,
+     8
+    ],
+    [
+     "l",
+     "M0 -270V-310",
+     "#22141f",
+     12
+    ],
+    [
+     "l",
+     "M-12 -170L-26 90",
+     "#fff2a8",
+     10
+    ]
+   ]
+  },
+  "onibus27": {
+   "mao": 0.2,
+   "formas": [
+    [
+     "e",
+     0,
+     4,
+     580,
+     26,
+     "#3a2a40",
+     0
+    ],
+    [
+     "r",
+     -540,
+     -600,
+     1080,
+     540,
+     "#2f7fd8",
+     34,
+     13
+    ],
+    [
+     "r",
+     -540,
+     -270,
+     1080,
+     56,
+     "#ffc21a",
+     0,
+     10
+    ],
+    [
+     "r",
+     -490,
+     -530,
+     210,
+     180,
+     "#9fe0f5",
+     16,
+     9
+    ],
+    [
+     "r",
+     -250,
+     -530,
+     210,
+     180,
+     "#9fe0f5",
+     16,
+     9
+    ],
+    [
+     "r",
+     -10,
+     -530,
+     210,
+     180,
+     "#9fe0f5",
+     16,
+     9
+    ],
+    [
+     "r",
+     260,
+     -530,
+     230,
+     260,
+     "#9fe0f5",
+     16,
+     9
+    ],
+    [
+     "r",
+     300,
+     -650,
+     190,
+     74,
+     "#22141f",
+     12,
+     8
+    ],
+    [
+     "t",
+     395,
+     -593,
+     58,
+     "27",
+     "#ffc21a"
+    ],
+    [
+     "t",
+     -170,
+     -120,
+     96,
+     "27",
+     "#ffffff"
+    ],
+    [
+     "c",
+     -340,
+     -60,
+     72,
+     "#2b2438",
+     12
+    ],
+    [
+     "c",
+     340,
+     -60,
+     72,
+     "#2b2438",
+     12
+    ],
+    [
+     "c",
+     -340,
+     -60,
+     28,
+     "#c9d2e0",
+     6
+    ],
+    [
+     "c",
+     340,
+     -60,
+     28,
+     "#c9d2e0",
+     6
+    ],
+    [
+     "l",
+     "M-470 -510L-400 -370M-230 -510L-160 -370",
+     "#ffffff",
+     12
+    ]
+   ]
+  },
+  "dentro_onibus": {
+   "mao": 0.1,
+   "formas": [
+    [
+     "r",
+     -1150,
+     -1250,
+     2300,
+     1250,
+     "#f4e7c6",
+     0,
+     0
+    ],
+    [
+     "r",
+     -1150,
+     -1250,
+     2300,
+     210,
+     "#2f7fd8",
+     0,
+     0
+    ],
+    [
+     "r",
+     -1060,
+     -900,
+     430,
+     300,
+     "#9fe0f5",
+     24,
+     11
+    ],
+    [
+     "r",
+     -520,
+     -900,
+     430,
+     300,
+     "#9fe0f5",
+     24,
+     11
+    ],
+    [
+     "r",
+     20,
+     -900,
+     430,
+     300,
+     "#9fe0f5",
+     24,
+     11
+    ],
+    [
+     "r",
+     560,
+     -900,
+     430,
+     300,
+     "#9fe0f5",
+     24,
+     11
+    ],
+    [
+     "l",
+     "M-1000 -880L-900 -640M-460 -880L-360 -640M80 -880L180 -640M620 -880L720 -640",
+     "#ffffff",
+     14
+    ],
+    [
+     "l",
+     "M-1150 -985H1150",
+     "#7c8aa8",
+     18
+    ],
+    [
+     "l",
+     "M-800 -985V-930M-260 -985V-930M280 -985V-930M820 -985V-930",
+     "#7c8aa8",
+     10
+    ],
+    [
+     "r",
+     -1150,
+     -520,
+     2300,
+     40,
+     "#ffc21a",
+     0,
+     0
+    ],
+    [
+     "r",
+     -1150,
+     0,
+     2300,
+     220,
+     "#8a7a90",
+     0,
+     0
+    ],
+    [
+     "l",
+     "M-1150 4H1150",
+     "#22141f",
+     12
+    ]
+   ]
+  },
+  "pastel": {
+   "centro": true,
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     0,
+     70,
+     170,
+     14,
+     "#3a2a40",
+     0
+    ],
+    [
+     "p",
+     "M-175 45Q-175 -120 0 -130Q175 -120 175 45Z",
+     "#e9a85a",
+     12
+    ],
+    [
+     "l",
+     "M-150 5Q-140 -95 0 -105Q140 -95 150 5",
+     "#c98a3a",
+     8
+    ],
+    [
+     "l",
+     "M-60 -165q-22 -30 0 -60M0 -170q-22 -30 0 -60M60 -165q-22 -30 0 -60",
+     "#ffffff",
+     9
+    ],
+    [
+     "l",
+     "M-105 -55Q-65 -90 -5 -95",
+     "#ffd9a0",
+     10
+    ]
+   ]
+  },
+  "folhas": {
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     0,
+     4,
+     330,
+     22,
+     "#3a2a40",
+     0
+    ],
+    [
+     "e",
+     -220,
+     -22,
+     95,
+     32,
+     "#c96b2a",
+     9
+    ],
+    [
+     "e",
+     -60,
+     -30,
+     100,
+     34,
+     "#e09a0c",
+     9
+    ],
+    [
+     "e",
+     110,
+     -20,
+     95,
+     30,
+     "#b5573a",
+     9
+    ],
+    [
+     "e",
+     250,
+     -24,
+     85,
+     30,
+     "#d98a3a",
+     9
+    ],
+    [
+     "e",
+     -140,
+     -58,
+     80,
+     26,
+     "#e0a050",
+     9
+    ],
+    [
+     "e",
+     60,
+     -62,
+     85,
+     26,
+     "#c96b2a",
+     9
+    ],
+    [
+     "l",
+     "M-280 -22H-160M-120 -30H0M60 -20H160",
+     "#8a4a1f",
+     6
+    ],
+    [
+     "l",
+     "M-100 -70Q-60 -84 -10 -80",
+     "#ffd9a0",
+     8
+    ]
+   ]
+  }
+ },
+ "capitulos": [
+  {
+   "nome": "A última viagem",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Seis da tarde em ponto. Não feche esse guarda-chuva.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 960,
+         "y": 560,
+         "tam": 1.0,
+         "faz": "balanca"
+        }
+       ],
+       "move": "entra",
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ],
+       "em": "guarda_chuva"
+      },
+      {
+       "na": "feche",
+       "fundo": "vazio",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "cima",
+         "pose": "segura",
+         "mao": "guarda_chuva_fechado"
+        }
+       ],
+       "selo": {
+        "texto": "NÃO FECHE",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Senão, esse ônibus vai embora da cidade. Para sempre.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 1100,
+         "tam": 1.1,
+         "faz": "vai",
+         "ate": [
+          2300,
+          965
+         ]
+        }
+       ],
+       "move": "parada",
+       "sons": [
+        [
+         "motor",
+         0
+        ]
+       ],
+       "em": "onibus27"
+      },
+      {
+       "na": "sempre",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 700,
+         "cara": "triste",
+         "olha": "direita",
+         "pose": "baixa"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1250,
+         "texto": "PONTO"
+        }
+       ],
+       "efeitos": [
+        "escurece"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Nesta cidade, quem abre esse guarda-chuva some. Só o guarda-chuva não.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "alto",
+         "mao": "guarda_chuva"
+        }
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "some",
+       "fundo": "rua",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "guarda_chuva",
+         "x": 760,
+         "y": 560,
+         "tam": 1.0,
+         "faz": "flutua"
+        }
+       ],
+       "efeitos": [
+        "clarao"
+       ],
+       "selo": {
+        "texto": "SUMIU!",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ],
+       "em": "guarda_chuva"
+      },
+      {
+       "na": "Só",
+       "fundo": "raios:amarelo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "guarda_chuva",
+         "x": 960,
+         "y": 560,
+         "tam": 1.0,
+         "faz": "gira"
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ],
+       "em": "guarda_chuva"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você está invisível dentro do ônibus vinte e sete. Com a Dona Zuleide, invisível também.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 1450,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 1030,
+         "y": 520,
+         "tam": 1.1
+        }
+       ],
+       "selo": {
+        "texto": "ÔNIBUS 27",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "motor",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Zuleide",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 820,
+         "y": 560,
+         "tam": 1.0,
+         "faz": "balanca"
+        }
+       ],
+       "selo": {
+        "texto": "DONA ZULEIDE",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ],
+       "em": "guarda_chuva"
+      }
+     ]
+    },
+    {
+     "quem": "moca",
+     "texto": "Socorro! Um guarda-chuva andando sozinho!",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 1350,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 930,
+         "y": 520
+        }
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "andando",
+       "fundo": "vazio",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "selo": {
+        "texto": "SOCORRO!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele dura trinta segundos. Já passaram vinte.",
+     "cenas": [
+      {
+       "fundo": "raios:vermelho",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "30 s"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ],
+       "em": "cronometro"
+      },
+      {
+       "na": "passaram",
+       "fundo": "raios:vermelho",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "10 s",
+         "faz": "treme"
+        }
+       ],
+       "selo": {
+        "texto": "20 SEGUNDOS",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "alarme",
+         0.2
+        ]
+       ],
+       "em": "cronometro"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E essa senhora jurou que o motorista nunca mais ia ver a cara dela.",
+     "pausa": 0.6,
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1300,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "pose": "segura",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "em": "senhor",
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "nunca",
+       "fundo": "vazio",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "bravo",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "move": "mergulho",
+       "sons": [
+        [
+         "riser",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.4,
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 960,
+         "tam": 1.2
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 760,
+         "y": 560,
+         "tam": 0.35
+        }
+       ],
+       "noite": false,
+       "move": "sai",
+       "efeitos": [
+        "escurece"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ],
+       "em": "guarda_chuva"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Juca Vitrine",
+   "musica": "alegre",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Seis anos antes, tudo que dá errado com você, alguém vê.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "nervoso",
+         "olha": "frente",
+         "idade": 10
+        }
+       ],
+       "faixa": "SEIS ANOS ANTES",
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "vê",
+       "fundo": "escola",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "frente",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "texto": "olha"
+        }
+       ],
+       "sons": [
+        [
+         "camera",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você tropeça na fila da cantina. A bermuda rasga na quadrilha.",
+     "cenas": [
+      {
+       "fundo": "cantina",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "susto",
+         "olha": "frente",
+         "faz": "cai",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "xicara",
+         "x": 1200,
+         "y": 700,
+         "faz": "gira"
+        }
+       ],
+       "sons": [
+        [
+         "queda",
+         0
+        ],
+        [
+         "risos",
+         0.4
+        ]
+       ]
+      },
+      {
+       "na": "bermuda",
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "choro",
+         "olha": "frente",
+         "pose": "susto",
+         "idade": 10
+        }
+       ],
+       "publico": "ri",
+       "selo": {
+        "texto": "RASGOU!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "quebra",
+         0
+        ],
+        [
+         "risos",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Olha o Juca Vitrine! Todo mundo olhando!",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1200,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "pose": "aponta",
+         "idade": 10
+        },
+        {
+         "quem": "juca",
+         "x": 600,
+         "cara": "choro",
+         "olha": "direita",
+         "pose": "baixa",
+         "idade": 10
+        }
+       ],
+       "publico": "ri",
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Todo",
+       "fundo": "raios:rosa",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "aponta",
+         "idade": 10
+        }
+       ],
+       "selo": {
+        "texto": "VITRINE!",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No ponto de ônibus, a Dona Zuleide te chama. Ela vive ali, de guarda-chuva aberto. No sol.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 560,
+         "cara": "triste",
+         "olha": "direita",
+         "idade": 10
+        },
+        {
+         "quem": "senhora",
+         "x": 1150,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "segura",
+         "mao": "guarda_chuva",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1500,
+         "texto": "PONTO"
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "sol",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "segura",
+         "mao": "guarda_chuva"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "sol",
+         "x": 1500,
+         "y": 200,
+         "tam": 0.8
+        }
+       ],
+       "selo": {
+        "texto": "NO SOL?",
+        "onde": "esquerda",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Quer sumir, menino? Trinta segundos. E nunca no vinte e sete.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1150,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "pose": "oferece",
+         "mao": "guarda_chuva_fechado"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "surpreso",
+         "olha": "direita",
+         "idade": 10
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "nunca",
+       "fundo": "rua",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 960,
+         "cara": "bravo",
+         "olha": "frente",
+         "pose": "aponta"
+        }
+       ],
+       "selo": {
+        "texto": "NUNCA NO 27",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "O fantasma da sala",
+   "musica": "animada",
+   "falas": [
+    {
+     "quem": "caio",
+     "texto": "Gente! O Juca ainda dorme com a luz acesa!",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1250,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "pose": "aponta",
+         "idade": 10
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "nervoso",
+         "olha": "direita",
+         "faz": "senta",
+         "idade": 10
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0.5
+        ]
+       ]
+      },
+      {
+       "na": "luz",
+       "fundo": "sala_de_aula",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "frente",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "lampada",
+         "x": 1400,
+         "y": 300,
+         "faz": "balanca"
+        }
+       ],
+       "selo": {
+        "texto": "LUZ ACESA!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A sala inteira vira para você. Você abre o guarda-chuva. E some.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "texto": "ri"
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ],
+       "em": "turma"
+      },
+      {
+       "na": "abre",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente",
+         "pose": "alto",
+         "mao": "guarda_chuva",
+         "idade": 10
+        }
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "some",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "guarda_chuva",
+         "x": 960,
+         "y": 560,
+         "tam": 0.9
+        }
+       ],
+       "efeitos": [
+        "clarao"
+       ],
+       "selo": {
+        "texto": "PUF!",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ],
+       "em": "guarda_chuva"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No meio da sala, só fica um guarda-chuva amarelo. Parado no ar.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1450,
+         "cara": "surpreso",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_chuva",
+         "x": 1030,
+         "y": 520,
+         "tam": 0.9,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Parado",
+       "fundo": "sala_de_aula",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "susto",
+         "olha": "frente"
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele anda até o Caio. Bem devagar.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1350,
+         "cara": "nervoso",
+         "olha": "esquerda",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_chuva",
+         "x": 930,
+         "y": 520,
+         "tam": 0.9,
+         "faz": "vai",
+         "ate": [
+          1180,
+          520
+         ]
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ],
+        [
+         "passo",
+         0.8
+        ]
+       ]
+      },
+      {
+       "na": "devagar",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1250,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "susto",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_chuva",
+         "x": 830,
+         "y": 520,
+         "tam": 0.9
+        }
+       ],
+       "sons": [
+        [
+         "riser",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "O Juca virou fantasma! Socorro!",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "susto",
+         "olha": "frente",
+         "pose": "susto",
+         "idade": 10
+        }
+       ],
+       "treme": true,
+       "selo": {
+        "texto": "FANTASMA!",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Caio sobe na cadeira. Depois na mesa. A sala inteira de boca aberta.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1300,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "alto",
+         "faz": "pula",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_chuva",
+         "x": 880,
+         "y": 520,
+         "tam": 0.9
+        }
+       ],
+       "sons": [
+        [
+         "impacto",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "mesa",
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1300,
+         "cara": "choro",
+         "olha": "baixo",
+         "pose": "alto",
+         "y": 800,
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "mesa",
+         "x": 1300,
+         "tam": 1
+        }
+       ],
+       "selo": {
+        "texto": "NA MESA!",
+        "onde": "esquerda",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "quedona",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "boca",
+       "fundo": "sala_de_aula",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "texto": "susto"
+        }
+       ],
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ],
+       "em": "turma"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Trinta segundos depois, você aparece. Sentado na carteira. Lendo.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "calmo",
+         "olha": "baixo",
+         "faz": "senta",
+         "mao": "livro",
+         "idade": 10
+        }
+       ],
+       "efeitos": [
+        "clarao"
+       ],
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Lendo",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "baixo",
+         "faz": "senta",
+         "mao": "livro",
+         "idade": 10
+        }
+       ],
+       "sons": [
+        [
+         "papel",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "jucap",
+     "texto": "Alguém me chamou?",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "feliz",
+         "olha": "direita",
+         "faz": "senta",
+         "mao": "livro",
+         "idade": 10
+        },
+        {
+         "quem": "caio",
+         "x": 1200,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "susto",
+         "y": 800,
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "mesa",
+         "x": 1200,
+         "tam": 1
+        }
+       ],
+       "selo": {
+        "texto": "OI?",
+        "onde": "esquerda",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "risos",
+         0.4
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "O pastel que se come",
+   "musica": "alegre",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Só que sumir tem três problemas.",
+     "cenas": [
+      {
+       "fundo": "raios:verde",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "frente",
+         "mao": "guarda_chuva_fechado",
+         "idade": 10
+        }
+       ],
+       "selo": {
+        "texto": "3 PROBLEMAS",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "erro",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Problema um. O guarda-chuva não some. A rua inteira jura que tem um fantasma de guarda-chuva.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1400,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_chuva",
+         "x": 980,
+         "y": 520,
+         "tam": 0.9,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "fantasma",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1500,
+         "cara": "susto",
+         "olha": "esquerda",
+         "faz": "corre",
+         "ate": 1800
+        },
+        {
+         "quem": "moco",
+         "x": 1100,
+         "cara": "susto",
+         "olha": "esquerda",
+         "faz": "corre",
+         "ate": 1500
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "guarda_chuva",
+         "x": 1080,
+         "y": 520,
+         "tam": 0.8
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "selo": {
+        "texto": "FANTASMA!",
+        "onde": "cima",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "gritos",
+         0
+        ],
+        [
+         "corrida",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Problema dois. O que você segura também não some. Na cantina, um pastel se come sozinho no ar.",
+     "cenas": [
+      {
+       "fundo": "cantina",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "guarda_chuva",
+         "x": 800,
+         "y": 560,
+         "tam": 0.9
+        },
+        {
+         "tipo": "pastel",
+         "x": 960,
+         "y": 600,
+         "tam": 0.6,
+         "faz": "flutua"
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ],
+       "em": "pastel"
+      },
+      {
+       "na": "pastel",
+       "fundo": "cantina",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "pastel",
+         "x": 960,
+         "y": 560,
+         "tam": 1,
+         "faz": "balanca"
+        }
+       ],
+       "selo": {
+        "texto": "NHAC!",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "gole",
+         0
+        ]
+       ],
+       "em": "pastel"
+      }
+     ]
+    },
+    {
+     "quem": "moca",
+     "texto": "O pastel está se mordendo!",
+     "cenas": [
+      {
+       "fundo": "cantina",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 1350,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "pastel",
+         "x": 800,
+         "y": 600,
+         "tam": 0.7
+        }
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Problema três. Com trinta segundos, ele fecha sozinho. Onde você estiver.",
+     "cenas": [
+      {
+       "fundo": "raios:roxo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "30 s",
+         "faz": "treme"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ],
+       "em": "cronometro"
+      },
+      {
+       "na": "fecha",
+       "fundo": "raios:roxo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "guarda_chuva_fechado",
+         "x": 960,
+         "y": 560,
+         "tam": 1.3,
+         "faz": "gira"
+        }
+       ],
+       "sons": [
+        [
+         "clique",
+         0
+        ]
+       ],
+       "em": "guarda_chuva_fechado"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Um dia, ele fecha no meio da foto da turma. Você aparece na frente de todo mundo. De boca cheia.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 600,
+         "cara": "feliz",
+         "olha": "frente",
+         "idade": 10
+        },
+        {
+         "quem": "nilton",
+         "x": 1400,
+         "cara": "feliz",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "texto": "olha"
+        }
+       ],
+       "sons": [
+        [
+         "camera",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "aparece",
+       "fundo": "escola",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "frente",
+         "mao": "pastel",
+         "idade": 10
+        }
+       ],
+       "efeitos": [
+        "clarao"
+       ],
+       "selo": {
+        "texto": "XIIS!",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "camera",
+         0
+        ],
+        [
+         "risos",
+         0.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E toda tarde, a Dona Zuleide te faz atravessar o quintal dela. Pisando em folha seca. Com uma xícara cheia de café.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1400,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "pose": "cintura"
+        },
+        {
+         "quem": "juca",
+         "x": 600,
+         "cara": "esforco",
+         "olha": "direita",
+         "faz": "anda",
+         "ate": 900,
+         "mao": "xicara",
+         "idade": 10
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "folha",
+       "fundo": "varanda",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "baixo",
+         "mao": "xicara",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "folhas",
+         "x": 960,
+         "tam": 1,
+         "frente": true
+        }
+       ],
+       "selo": {
+        "texto": "CRAC!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "café",
+       "fundo": "varanda",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "xicara",
+         "x": 960,
+         "tam": 1.2,
+         "faz": "balanca"
+        }
+       ],
+       "sons": [
+        [
+         "gole",
+         0
+        ]
+       ],
+       "em": "xicara"
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Sem barulho e sem derramar. Quem some e faz barulho vira fantasma.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1300,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "cansado",
+         "olha": "direita",
+         "mao": "xicara",
+         "idade": 10
+        }
+       ]
+      },
+      {
+       "na": "fantasma",
+       "fundo": "varanda",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 960,
+         "cara": "desconfiado",
+         "olha": "frente"
+        }
+       ],
+       "selo": {
+        "texto": "SHHH",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela compra passe do vinte e sete todo mês. E nunca entra nele.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 900,
+         "cara": "calmo",
+         "olha": "direita",
+         "mao": {
+          "tipo": "papel",
+          "texto": "PASSE|27"
+         }
+        }
+       ],
+       "sons": [
+        [
+         "papel",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "nunca",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 600,
+         "cara": "triste",
+         "olha": "direita",
+         "faz": "senta",
+         "mao": "guarda_chuva_fechado"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 1350,
+         "tam": 0.9
+        }
+       ],
+       "sons": [
+        [
+         "motor",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E o vinte e sete para no ponto dela todo dia. Abre a porta. Espera dez segundos. E vai embora.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 1000,
+         "tam": 1,
+         "faz": "treme"
+        }
+       ],
+       "sons": [
+        [
+         "freada",
+         0
+        ]
+       ],
+       "em": "onibus27"
+      },
+      {
+       "na": "Espera",
+       "fundo": "rua",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 960,
+         "tam": 1.3
+        },
+        {
+         "tipo": "cronometro",
+         "x": 1500,
+         "y": 300,
+         "tam": 0.6,
+         "texto": "10 s"
+        }
+       ],
+       "selo": {
+        "texto": "10 SEGUNDOS",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ],
+       "em": "cronometro"
+      },
+      {
+       "na": "embora",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 550,
+         "cara": "triste",
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 1300,
+         "tam": 1,
+         "faz": "vai",
+         "ate": [
+          2400,
+          965
+         ]
+        }
+       ],
+       "sons": [
+        [
+         "motor",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "jucap",
+     "texto": "Por que a senhora nunca entra?",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "idade": 10
+        },
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "triste",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Esse não é o meu.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "direita"
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O motorista é o homem mais bravo da cidade. Você acha que a regra é por causa dele.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "bravo",
+         "olha": "frente",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "selo": {
+        "texto": "GRRR",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "batida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "regra",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "idade": 10
+        }
+       ],
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "O banco vazio",
+   "musica": "animada",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Com dezesseis anos, você está atrasado para a prova final. E só passa o vinte e sete.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "nervoso",
+         "olha": "direita",
+         "faz": "corre",
+         "ate": 1100,
+         "mao": "mochila"
+        }
+       ],
+       "faixa": "SEIS ANOS DEPOIS",
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "corrida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "vinte",
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 500,
+         "cara": "preocupado",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 1250,
+         "tam": 1
+        }
+       ],
+       "selo": {
+        "texto": "SÓ O 27",
+        "onde": "cima",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "motor",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você não tem moeda. Você abre o guarda-chuva. E entra.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "triste",
+         "olha": "baixo",
+         "mao": {
+          "tipo": "papel",
+          "texto": "0"
+         }
+        }
+       ],
+       "sons": [
+        [
+         "erro",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "abre",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "alto",
+         "mao": "guarda_chuva"
+        }
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "entra",
+       "fundo": "rua",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 1250,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 800,
+         "y": 560,
+         "tam": 0.8,
+         "faz": "vai",
+         "ate": [
+          1050,
+          560
+         ]
+        }
+       ],
+       "efeitos": [
+        "clarao"
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ],
+       "em": "guarda_chuva"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Pela primeira vez na vida, você anda de ônibus sem ninguém olhar para você.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 1400,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "faz": "senta"
+        },
+        {
+         "quem": "senhora",
+         "x": 1750,
+         "cara": "calmo",
+         "olha": "frente",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 980,
+         "y": 520,
+         "tam": 1
+        }
+       ],
+       "sons": [
+        [
+         "motor",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "ninguém",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 960,
+         "y": 560,
+         "tam": 1.0,
+         "faz": "balanca"
+        }
+       ],
+       "selo": {
+        "texto": "NINGUÉM VÊ",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ],
+       "em": "guarda_chuva"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Atrás do motorista, tem um banco vazio. Com um pastel quentinho em cima.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1400,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "cadeira",
+         "x": 800
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "pastel",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "cadeira",
+         "x": 960,
+         "tam": 1.2
+        },
+        {
+         "tipo": "pastel",
+         "x": 960,
+         "y": 640,
+         "tam": 0.7,
+         "faz": "surge"
+        }
+       ],
+       "selo": {
+        "texto": "QUENTINHO",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ],
+       "em": "pastel"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você senta. E come o pastel.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 960,
+         "y": 560,
+         "tam": 1
+        },
+        {
+         "tipo": "pastel",
+         "x": 960,
+         "y": 620,
+         "tam": 0.7,
+         "faz": "balanca"
+        }
+       ],
+       "selo": {
+        "texto": "NHAC!",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "gole",
+         0
+        ]
+       ],
+       "em": "pastel"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No espelho, o motorista vê um guarda-chuva. E um pastel sumindo. Ele sorri.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1300,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 880,
+         "y": 520,
+         "tam": 0.8
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "sorri",
+       "fundo": "vazio",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente"
+        }
+       ],
+       "move": "mergulho",
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhor",
+     "texto": "Demorou, hein.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1100,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 680,
+         "y": 520,
+         "tam": 0.9
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você esqueceu de contar. O guarda-chuva fecha sozinho.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "30 s",
+         "faz": "treme"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ],
+       "em": "cronometro"
+      },
+      {
+       "na": "fecha",
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "susto",
+         "olha": "direita",
+         "faz": "senta",
+         "mao": "pastel"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "efeitos": [
+        "clarao"
+       ],
+       "selo": {
+        "texto": "CLIQUE!",
+        "onde": "esquerda",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "clique",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.5,
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "frente",
+         "mao": "pastel"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "move": "parada",
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O motorista freia. Olha para você. O sorriso some.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1250,
+         "cara": "susto",
+         "olha": "esquerda",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 850,
+         "cara": "nervoso",
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "freada",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "sorriso",
+       "fundo": "vazio",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "triste",
+         "olha": "frente"
+        }
+       ],
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhor",
+     "texto": "Desce.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1150,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "pose": "aponta",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "sons": [
+        [
+         "batida",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No dia seguinte, o vinte e sete passa pelo ponto da Dona Zuleide. E não para.",
+     "musica": "triste",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 500,
+         "cara": "surpreso",
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 1300,
+         "tam": 1,
+         "faz": "vai",
+         "ate": [
+          2400,
+          965
+         ]
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "motor",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "não",
+       "fundo": "rua",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 960,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na janela, um papel. Sexta é a última viagem do motorista.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "papel",
+         "x": 960,
+         "tam": 1.3,
+         "texto": "SEXTA|ÚLTIMA|VIAGEM"
+        }
+       ],
+       "sons": [
+        [
+         "papel",
+         0
+        ]
+       ],
+       "em": "papel"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela fica no ponto, olhando a rua. Até escurecer.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 800,
+         "cara": "triste",
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1350,
+         "texto": "PONTO"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "sombra"
+       ],
+       "move": "sai",
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Trinta segundos por dia",
+   "musica": "triste",
+   "falas": [
+    {
+     "quem": "senhora",
+     "texto": "Ele é meu filho, Juca.",
+     "pausa": 0.8,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 960,
+         "cara": "triste",
+         "olha": "frente"
+        }
+       ],
+       "noite": true,
+       "move": "mergulho",
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Quando ele quis dirigir ônibus, eu disse que era pouco. Que eu tinha vergonha.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "pose": "aponta",
+         "novo": true
+        },
+        {
+         "quem": "senhor",
+         "x": 650,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "faixa": "QUATORZE ANOS ANTES"
+      },
+      {
+       "na": "vergonha",
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "triste",
+         "olha": "baixo"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Ele foi embora de casa. E eu tive vergonha de pedir desculpa.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1200,
+         "cara": "triste",
+         "olha": "direita",
+         "pose": "costas",
+         "faz": "anda",
+         "ate": 1600,
+         "mao": "mochila"
+        }
+       ],
+       "efeitos": [
+        "lembranca",
+        "chuva"
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "vergonha",
+       "fundo": "varanda",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 960,
+         "cara": "choro",
+         "olha": "baixo"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "sombra"
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Então ela abria o guarda-chuva. Trinta segundos por dia. Do ponto até a padaria.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 800,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "alto",
+         "mao": "guarda_chuva",
+         "novo": true
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 1400,
+         "tam": 0.9
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "Trinta",
+       "fundo": "vazio",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1250,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 830,
+         "y": 520,
+         "tam": 0.9
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "padaria",
+       "fundo": "predio:PADARIA",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 960,
+         "tam": 0.9
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "em": "onibus27"
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Era o tempo de ver a nuca dele. Oito anos assim.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1100,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "pose": "costas",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 680,
+         "y": 520,
+         "tam": 0.9
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "Oito",
+       "fundo": "varanda",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 960,
+         "cara": "choro",
+         "olha": "frente"
+        }
+       ],
+       "noite": true,
+       "selo": {
+        "texto": "8 ANOS",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Aí eu vi um menino querendo sumir. E pensei: esse não.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "choro",
+         "olha": "direita",
+         "idade": 10
+        },
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "triste",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "pensei",
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1200,
+         "cara": "triste",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O passe que ela nunca usa. Os dez segundos de porta aberta. O pastel no banco vazio.",
+     "cenas": [
+      {
+       "fundo": "raios:bege",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "papel",
+         "x": 960,
+         "tam": 1.1,
+         "texto": "PASSE|27"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "sons": [
+        [
+         "papel",
+         0
+        ]
+       ],
+       "em": "papel"
+      },
+      {
+       "na": "dez",
+       "fundo": "raios:bege",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "em": "onibus27"
+      },
+      {
+       "na": "pastel",
+       "fundo": "raios:bege",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cadeira",
+         "x": 960,
+         "tam": 1.1
+        },
+        {
+         "tipo": "pastel",
+         "x": 960,
+         "y": 640,
+         "tam": 0.7
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "em": "pastel"
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Ele esperava a senhora. Todo dia.",
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 750,
+         "cara": "triste",
+         "olha": "direita"
+        },
+        {
+         "quem": "senhora",
+         "x": 1250,
+         "cara": "choro",
+         "olha": "esquerda"
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Esperava. Até você.",
+     "pausa": 0.6,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 960,
+         "cara": "triste",
+         "olha": "baixo"
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.6,
+     "cenas": [
+      {
+       "fundo": "varanda",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "choro",
+         "olha": "baixo",
+         "faz": "senta",
+         "mao": "guarda_chuva_fechado"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "sombra"
+       ],
+       "move": "sai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Sem barulho",
+   "musica": "epica",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Sexta, seis da tarde. O vinte e sete encosta no ponto. Lotado, para a despedida.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 500,
+         "cara": "nervoso",
+         "olha": "direita",
+         "mao": "guarda_chuva_fechado"
+        },
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "decidido",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 1400,
+         "tam": 1,
+         "faz": "treme"
+        }
+       ],
+       "selo": {
+        "texto": "ÚLTIMA VIAGEM",
+        "onde": "cima",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "freada",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Lotado",
+       "fundo": "rua",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 960,
+         "tam": 1.3
+        },
+        {
+         "tipo": "turma",
+         "x": 960,
+         "y": 380,
+         "tam": 0.5,
+         "texto": "olha"
+        }
+       ],
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ],
+       "em": "onibus27"
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "Eu não entro. Ele não quer me ver.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1150,
+         "cara": "choro",
+         "olha": "esquerda",
+         "pose": "baixa"
+        },
+        {
+         "quem": "juca",
+         "x": 780,
+         "cara": "preocupado",
+         "olha": "direita"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Então ele não vê.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente",
+         "mao": "guarda_chuva_fechado"
+        }
+       ],
+       "move": "mergulho",
+       "sons": [
+        [
+         "riser",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você abre o guarda-chuva por cima de vocês dois. E vocês somem.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "alto",
+         "mao": "guarda_chuva"
+        },
+        {
+         "quem": "senhora",
+         "x": 1080,
+         "cara": "nervoso",
+         "olha": "esquerda"
+        }
+       ],
+       "junto": true,
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "somem",
+       "fundo": "rua",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "guarda_chuva",
+         "x": 900,
+         "y": 560,
+         "tam": 1.0,
+         "faz": "flutua"
+        },
+        {
+         "tipo": "onibus27",
+         "x": 1550,
+         "tam": 0.8
+        }
+       ],
+       "efeitos": [
+        "clarao"
+       ],
+       "selo": {
+        "texto": "PUF!",
+        "onde": "esquerda",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ],
+       "em": "guarda_chuva"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Primeiro, a porta. O guarda-chuva aberto não passa. Você inclina. Raspa. Passa.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 1200,
+         "tam": 1.3
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 700,
+         "y": 560,
+         "tam": 1.0,
+         "faz": "treme"
+        }
+       ],
+       "selo": {
+        "texto": "NÃO PASSA",
+        "onde": "cima",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "batida",
+         0
+        ]
+       ],
+       "em": "guarda_chuva"
+      },
+      {
+       "na": "inclina",
+       "fundo": "rua",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 1200,
+         "tam": 1.3
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 900,
+         "y": 560,
+         "tam": 1.0,
+         "faz": "gira"
+        }
+       ],
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ],
+       "em": "guarda_chuva"
+      },
+      {
+       "na": "Passa",
+       "fundo": "vazio",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 500,
+         "y": 560,
+         "tam": 1,
+         "faz": "vai",
+         "ate": [
+          750,
+          560
+         ]
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ],
+       "em": "guarda_chuva"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Segundo, o corredor. Quarenta pessoas. Você lembra das folhas secas. Pé por pé.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 1300,
+         "cara": "feliz",
+         "olha": "frente"
+        },
+        {
+         "quem": "moca",
+         "x": 1650,
+         "cara": "feliz",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 880,
+         "y": 520,
+         "tam": 0.9
+        }
+       ],
+       "selo": {
+        "texto": "40 PESSOAS",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "folhas",
+       "fundo": "varanda",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "baixo",
+         "mao": "xicara",
+         "idade": 10
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "folhas",
+         "x": 960,
+         "tam": 1,
+         "frente": true
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "Pé",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 900,
+         "y": 560,
+         "tam": 1,
+         "faz": "vai",
+         "ate": [
+          1100,
+          560
+         ]
+        }
+       ],
+       "selo": {
+        "texto": "SHHH",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "passo",
+         0
+        ],
+        [
+         "passo",
+         0.6
+        ]
+       ],
+       "em": "guarda_chuva"
+      }
+     ]
+    },
+    {
+     "quem": "moca",
+     "texto": "Socorro! Um guarda-chuva andando sozinho!",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 1450,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 1030,
+         "y": 520,
+         "tam": 1
+        }
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "andando",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 960,
+         "y": 560,
+         "tam": 1.0,
+         "faz": "treme"
+        }
+       ],
+       "efeitos": [
+        "perigo"
+       ],
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ],
+       "em": "guarda_chuva"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Terceiro, o banco vazio. Hoje ele não está vazio. O Caio está sentado nele.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1450,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "cadeira",
+         "x": 900
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Caio",
+       "fundo": "vazio",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "faz": "senta",
+         "mao": "pastel"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "selo": {
+        "texto": "O CAIO!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "erro",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Levanta, Caio. Por favor.",
+     "fora": true,
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1200,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "faz": "senta",
+         "mao": "pastel"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 780,
+         "y": 520,
+         "tam": 1
+        }
+       ],
+       "selo": {
+        "texto": "POR FAVOR",
+        "onde": "esquerda",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Caio vê um guarda-chuva pedindo por favor. E vai parar no fundo do ônibus.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "susto",
+         "olha": "frente",
+         "pose": "susto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "fundo",
+       "fundo": "vazio",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1600,
+         "cara": "susto",
+         "olha": "esquerda",
+         "faz": "corre",
+         "ate": 1850
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 1180,
+         "y": 520,
+         "tam": 0.8
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "corrida",
+         0
+        ],
+        [
+         "impacto",
+         0.6
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Eu não vi nada! De novo!",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "choro",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "selo": {
+        "texto": "DE NOVO!",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "risos",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A Dona Zuleide senta. Vinte segundos. Você conta baixinho. Vinte e cinco.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "cadeira",
+         "x": 960,
+         "tam": 1.1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 960,
+         "y": 560,
+         "tam": 1.0
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ],
+       "em": "guarda_chuva"
+      },
+      {
+       "na": "Vinte",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "10 s",
+         "faz": "treme"
+        }
+       ],
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ],
+       "em": "cronometro"
+      },
+      {
+       "na": "cinco",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "5 s",
+         "faz": "treme"
+        }
+       ],
+       "efeitos": [
+        "perigo"
+       ],
+       "selo": {
+        "texto": "25",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ],
+       "em": "cronometro"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Aí ela segura a sua mão. E fecha o guarda-chuva sozinha.",
+     "pausa": 0.7,
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "rosto",
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "mao_grande",
+         "x": 960,
+         "y": 600,
+         "tam": 0.9
+        }
+       ],
+       "sons": [
+        [
+         "lento",
+         0
+        ]
+       ],
+       "em": "mao_grande"
+      },
+      {
+       "na": "fecha",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva_fechado",
+         "x": 960,
+         "y": 560,
+         "tam": 1.3
+        }
+       ],
+       "efeitos": [
+        "clarao"
+       ],
+       "sons": [
+        [
+         "clique",
+         0
+        ]
+       ],
+       "em": "guarda_chuva_fechado"
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.5,
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 1100,
+         "cara": "nervoso",
+         "olha": "direita",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "surpreso",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "move": "parada",
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela aparece. Você também. No meio do ônibus lotado, todo mundo olhando. E, pela primeira vez, você deixa.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 1000,
+         "cara": "surpreso",
+         "olha": "esquerda"
+        },
+        {
+         "quem": "moco",
+         "x": 1350,
+         "cara": "surpreso",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "turma",
+         "x": 600,
+         "y": 600,
+         "tam": 0.5,
+         "texto": "olha"
+        }
+       ],
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "deixa",
+       "fundo": "vazio",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "orgulhoso",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "selo": {
+        "texto": "TODO MUNDO VÊ",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Reservado",
+   "musica": "feliz",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "O motorista olha no espelho. Não freia. Só desliga o motor.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1100,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "sons": [
+        [
+         "motor",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "desliga",
+       "fundo": "vazio",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente"
+        }
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhor",
+     "texto": "Oito anos, mãe. Trinta segundos por dia. Do ponto até a padaria.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1150,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "cintura"
+        },
+        {
+         "quem": "senhora",
+         "x": 780,
+         "cara": "choro",
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "padaria",
+       "fundo": "vazio",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "frente"
+        }
+       ],
+       "move": "mergulho"
+      }
+     ]
+    },
+    {
+     "quem": "senhor",
+     "texto": "A senhora achou que eu não via um guarda-chuva amarelo atrás de mim?",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1200,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "pose": "aponta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "guarda_chuva",
+         "x": 780,
+         "y": 520,
+         "tam": 0.8,
+         "faz": "flutua"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "atrás",
+       "fundo": "vazio",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente"
+        }
+       ],
+       "selo": {
+        "texto": "ELE SABIA!",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "senhora",
+     "texto": "E por que você nunca falou nada?",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 780,
+         "cara": "choro",
+         "olha": "direita",
+         "faz": "senta"
+        },
+        {
+         "quem": "senhor",
+         "x": 1150,
+         "cara": "calmo",
+         "olha": "esquerda"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "senhor",
+     "texto": "Porque a senhora ia parar de vir.",
+     "pausa": 0.5,
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 960,
+         "cara": "triste",
+         "olha": "frente"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "sons": [
+        [
+         "piano",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na parede, do lado do banco, tem uma plaquinha velha. Reservado para guarda-chuva.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 700,
+         "cara": "surpreso",
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "papel",
+         "x": 1150,
+         "y": 420,
+         "tam": 0.8,
+         "texto": "RESERVADO|GUARDA-CHUVA"
+        }
+       ],
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Reservado",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "papel",
+         "x": 960,
+         "tam": 1.2,
+         "texto": "RESERVADO|GUARDA-CHUVA"
+        }
+       ],
+       "selo": {
+        "texto": "RESERVADO",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ],
+       "em": "papel"
+      }
+     ]
+    },
+    {
+     "quem": "senhor",
+     "texto": "E a senhora nunca pagou a passagem.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhor",
+         "x": 1150,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "pose": "cintura"
+        },
+        {
+         "quem": "senhora",
+         "x": 780,
+         "cara": "nervoso",
+         "olha": "direita",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela abre a bolsa. E tira quatorze anos de passe. Sem usar nenhum.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "baixo",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "sons": [
+        [
+         "caixa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "quatorze",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        },
+        {
+         "tipo": "papel",
+         "x": 700,
+         "tam": 0.8,
+         "texto": "PASSE|27",
+         "faz": "cai"
+        },
+        {
+         "tipo": "papel",
+         "x": 960,
+         "tam": 0.8,
+         "texto": "PASSE|27",
+         "faz": "cai",
+         "atraso": 0.2
+        },
+        {
+         "tipo": "papel",
+         "x": 1220,
+         "tam": 0.8,
+         "texto": "PASSE|27",
+         "faz": "cai",
+         "atraso": 0.4
+        }
+       ],
+       "selo": {
+        "texto": "14 ANOS",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "papel",
+         0
+        ],
+        [
+         "risos",
+         0.5
+        ]
+       ],
+       "em": "papel"
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Isso dá para ir até a lua de ônibus!",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 1500,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "pose": "alto"
+        },
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "gargalha",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "lua",
+       "fundo": "ceu",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "lua",
+         "x": 1250,
+         "y": 330,
+         "tam": 0.8
+        },
+        {
+         "tipo": "onibus27",
+         "x": 760,
+         "tam": 0.45,
+         "faz": "flutua",
+         "y": 760
+        }
+       ],
+       "sons": [
+        [
+         "voo",
+         0
+        ]
+       ],
+       "em": "lua"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na segunda, o papel da janela some. E o banco da frente tem dona.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "onibus27",
+         "x": 960,
+         "tam": 1.1
+        },
+        {
+         "tipo": "papel",
+         "x": 960,
+         "y": 600,
+         "tam": 0.7,
+         "texto": "SEXTA|ÚLTIMA|VIAGEM",
+         "faz": "some",
+         "atraso": 0.8,
+         "frente": true
+        }
+       ],
+       "sons": [
+        [
+         "papel",
+         0
+        ]
+       ],
+       "em": "papel"
+      },
+      {
+       "na": "banco",
+       "fundo": "vazio",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 780,
+         "cara": "gargalha",
+         "olha": "direita",
+         "faz": "senta",
+         "mao": "guarda_chuva_fechado"
+        },
+        {
+         "quem": "senhor",
+         "x": 1150,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "dentro_onibus",
+         "x": 960,
+         "tam": 1
+        }
+       ],
+       "efeitos": [
+        "confete"
+       ],
+       "sons": [
+        [
+         "plim",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E você? Se fosse a Dona Zuleide, você teria fechado o guarda-chuva? Conta nos comentários.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "cintura",
+         "mao": "guarda_chuva_fechado"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Conta",
+       "fundo": "raios:amarelo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "guarda_chuva_fechado",
+         "x": 960,
+         "y": 560,
+         "tam": 1.3,
+         "faz": "gira"
+        }
+       ],
+       "selo": {
+        "texto": "E VOCÊ?",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ],
+       "em": "guarda_chuva_fechado"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
