@@ -16,7 +16,7 @@ const lerJ = (f, d) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } 
 
 // perfis do nicho conferidos em 16/12/2026; quem sumir ou for perfil pessoal aparece em "sem_acesso"
 const PERFIS = {
-  tiktok: { lendas: "historiadobetinho contos.de.palitoo naminhacidade_ arquivodomedo3 vieiratoons drawmaskofc desenhodedomingo ifnation quasepossivel turmadamonica gatogalactico", nico: "nathfinancas faveladoinvestidor mepoupenaweb gustavocerbasi primorico bruamilli naocainessa.oficial", shop: "achadinhostikkot" },
+  tiktok: { lendas: "historiadobetinho contos.de.palitoo naminhacidade_ .tudoencaixa aprendendocomvitinho1 stickerando brenoensina arquivodomedo3 vieiratoons drawmaskofc desenhodedomingo ifnation quasepossivel turmadamonica gatogalactico", nico: "nathfinancas faveladoinvestidor mepoupenaweb gustavocerbasi primorico bruamilli naocainessa.oficial mentedagrandeza_", shop: "achadinhostikkot" },
   instagram: { lendas: "historiadobetinho vieiratoons drawnmask desenhodedomingo turmadamonica umsabadoqualquer gatogalactico ifnation", nico: "nathfinancas faveladoinvestidor mepoupenaweb gustavocerbasi primorico primopobre bruamilli infomoney" },
 };
 const NOSSOS_TT = ["lendas.do.brasill", "grana.com.nico"];
@@ -89,6 +89,8 @@ async function principal() {
       for (const p of await postsBuffer(env.BUFFER_API_KEY)) { const c = codigo(p.externalLink), m = Object.fromEntries((p.metrics || []).map((x) => [x.type, x.value])); if (!c || !p.metrics) continue;
         const a = nossas.posts[c] || {}; nossas.posts[c] = { rede: p.channelService, views: Math.max(a.views || 0, m.views || 0), likes: Math.max(a.likes || 0, m.reactions || 0), comentarios: Math.max(a.comentarios || 0, m.comments || 0), compart: Math.max(a.compart || 0, m.shares || 0), salvos: m.saves || 0, alcance: m.reach || 0, tempo_medio_s: m.averageTimeWatched || null }; }
     } catch (e) { erros.push("Buffer: " + limpa(e.message)); }
+    // referências do dono que não estão entre os 30 vídeos mais novos do perfil: capa pedida uma a uma
+    for (const l of lerJ(R("referencias-dono.json"), []).flatMap((g) => [...g.itens, ...g.videos]).map((v) => v.link)) if (l.includes("tiktok.com") && codigo(l) && !capas[codigo(l)]) try { const c = (await roda("yt-dlp", ["--print", "thumbnail", l], { timeout: 30000 })).stdout.trim(); if (c.startsWith("https://")) capas[codigo(l)] = c; } catch {}
     if (Object.keys(capas).length) fs.writeFileSync(R("capas.json"), JSON.stringify(capas, null, 1));
     if (erros.length) nossas.erro = erros.join("; ");
     fs.writeFileSync(R("redes-nossas.json"), JSON.stringify(nossas, null, 1)); console.log("nossos posts medidos:", Object.keys(nossas.posts).length, nossas.erro || "");
