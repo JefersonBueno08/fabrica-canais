@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-30T07:32:05.746Z",
+ "quando": "2026-12-30T16:28:03.830Z",
  "lendas": {
   "episodio": 8,
   "A": 1,
@@ -135,7 +135,7 @@
     "primeira_fala": "Nessa cidade, toda casa deixa um sapato a mais na porta.",
     "assistiu_pct": 65,
     "quando": "2026-12-27",
-    "views_youtube": 1018,
+    "views_youtube": 1019,
     "curtidas_youtube": 13,
     "curtidas_instagram": 99,
     "comentarios_instagram": 0
@@ -165,18 +165,6 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "Todo mundo espirra quando falam mal dele",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Na minha cidade, todo mundo espirra quando falam mal.",
-    "assistiu_pct": 41,
-    "quando": "2026-12-20",
-    "views_youtube": 2439,
-    "curtidas_youtube": 55,
-    "curtidas_instagram": 68,
-    "comentarios_instagram": 0
-   },
-   {
     "titulo": "Nessa cidade, a colher de pau TREME quando alguém mente",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
@@ -195,8 +183,8 @@
     "primeira_fala": "Nessa cidade, ninguém dorme de barriga pra cima.",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 295,
-    "curtidas_youtube": 10,
+    "views_youtube": 330,
+    "curtidas_youtube": 11,
     "curtidas_instagram": 99,
     "comentarios_instagram": 0
    },
@@ -255,8 +243,8 @@
     "primeira_fala": "Nessa cidade, quando eu durmo, todo mundo me esquece.",
     "assistiu_pct": null,
     "quando": "2026-12-29",
-    "views_youtube": 1408,
-    "curtidas_youtube": 57
+    "views_youtube": 1462,
+    "curtidas_youtube": 58
    },
    {
     "titulo": "Nessa cidade, todo assobio de noite ganha uma resposta (Parte 1)",
@@ -280,18 +268,6 @@
     "views_youtube": 1287,
     "curtidas_youtube": 20,
     "curtidas_instagram": 3,
-    "comentarios_instagram": 0
-   },
-   {
-    "titulo": "O Saci e o Lobisomem consertaram o telhado sozinhos",
-    "tipo": "novela",
-    "gancho": "numero",
-    "primeira_fala": "Quarenta telhas, um Saci, um Lobisomem e nenhuma escada!",
-    "assistiu_pct": 45,
-    "quando": "2026-12-20",
-    "views_youtube": 1008,
-    "curtidas_youtube": 12,
-    "curtidas_instagram": 8,
     "comentarios_instagram": 0
    },
    {
@@ -343,6 +319,16 @@
     "comentarios_instagram": 0
    },
    {
+    "titulo": "Nessa cidade, NUNCA responda um assobio de noite (Parte 1)",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Nessa cidade, ninguém responde um assobio de noite.",
+    "assistiu_pct": null,
+    "quando": "2026-12-29",
+    "views_youtube": 530,
+    "curtidas_youtube": 12
+   },
+   {
     "titulo": "Nessa cidade, na noite de Natal, os bichos falam (Parte 2)",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
@@ -355,14 +341,15 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "Nessa cidade, NUNCA responda um assobio de noite (Parte 1)",
+    "titulo": "Nesta cidade, a sombra mostra quem você vai ser. A minha é um MONSTRO",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
-    "primeira_fala": "Nessa cidade, ninguém responde um assobio de noite.",
+    "inspirado": "6ErxUmHs5X4",
+    "primeira_fala": "Meio-dia em ponto. Não olhe pra minha sombra.",
     "assistiu_pct": null,
-    "quando": "2026-12-29",
-    "views_youtube": 482,
-    "curtidas_youtube": 10
+    "quando": "2026-12-30",
+    "views_youtube": 415,
+    "curtidas_youtube": 17
    },
    {
     "titulo": "O Homem do Saco deixou um sapato na nossa porta (Parte 2)",
@@ -383,8 +370,8 @@
     "primeira_fala": "Eu acordei sem me mexer, e tinha alguém no teto.",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 321,
-    "curtidas_youtube": 11
+    "views_youtube": 326,
+    "curtidas_youtube": 12
    },
    {
     "titulo": "A pensão passou a noite limpando e o dono chegou de manhã",
@@ -405,8 +392,8 @@
     "primeira_fala": "Nessa cidade, no fim do ano, tudo que você perdeu volta.",
     "assistiu_pct": null,
     "quando": "2026-12-29",
-    "views_youtube": 125,
-    "curtidas_youtube": 9
+    "views_youtube": 174,
+    "curtidas_youtube": 10
    },
    {
     "titulo": "Por que o Lobisomem corou no corredor",
@@ -420,38 +407,42 @@
     "curtidas_youtube": 0
    },
    {
-    "titulo": "Nessa cidade, todo assobio de noite ganha uma resposta (Parte 2)",
-    "tipo": "solta",
-    "gancho": "segredo",
-    "primeira_fala": "O poço respondeu ao Saci. Eu descobri quem foi.",
-    "assistiu_pct": null,
-    "quando": "2026-12-28",
-    "views_youtube": 8,
-    "curtidas_youtube": 0
-   },
-   {
     "titulo": "Ele assobiou de volta, e de manhã ela veio BUSCAR (Parte 2)",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Meu irmão respondeu o assobio. E ela veio buscar.",
     "assistiu_pct": null,
     "quando": "2026-12-29",
-    "views_youtube": 5,
+    "views_youtube": 11,
     "curtidas_youtube": 1
+   },
+   {
+    "titulo": "Nessa cidade, todo assobio de noite ganha uma resposta (Parte 2)",
+    "tipo": "solta",
+    "gancho": "segredo",
+    "primeira_fala": "O poço respondeu ao Saci. Eu descobri quem foi.",
+    "assistiu_pct": null,
+    "quando": "2026-12-28",
+    "views_youtube": 10,
+    "curtidas_youtube": 0
+   },
+   {
+    "titulo": "Nunca durma com o guarda-roupa ABERTO 😨 (Parte 1)",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Duas e dez da manhã. Não olhe pro guarda-roupa.",
+    "assistiu_pct": null,
+    "quando": "2026-12-30",
+    "views_youtube": 5,
+    "curtidas_youtube": 0
    }
   ],
   "ganchos": [
    {
-    "gancho": "numero",
-    "videos": 1,
-    "media_assistiu_pct": 45,
-    "media_views": 1008
-   },
-   {
     "gancho": "na_minha_cidade",
-    "videos": 17,
+    "videos": 16,
     "media_assistiu_pct": 40,
-    "media_views": 642
+    "media_views": 530
    },
    {
     "gancho": "grito",
@@ -646,7 +637,7 @@
     "primeira_fala": "Na minha cidade, quem te deve fica amarrado em você.",
     "assistiu_pct": 60,
     "quando": "2026-12-27",
-    "views_youtube": 1003,
+    "views_youtube": 1005,
     "curtidas_youtube": 31,
     "curtidas_instagram": 102,
     "comentarios_instagram": 0
@@ -673,18 +664,6 @@
     "views_youtube": 1131,
     "curtidas_youtube": 32,
     "curtidas_instagram": 88,
-    "comentarios_instagram": 0
-   },
-   {
-    "titulo": "Toda assinatura esquecida vira um pato faminto",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Na minha cidade, toda assinatura esquecida vira um pato faminto.",
-    "assistiu_pct": 45,
-    "quando": "2026-12-21",
-    "views_youtube": 1020,
-    "curtidas_youtube": 26,
-    "curtidas_instagram": 98,
     "comentarios_instagram": 0
    },
    {
@@ -748,6 +727,18 @@
     "comentarios_instagram": 2
    },
    {
+    "titulo": "Vó, troquei de número: o golpe que quase levou R$ 800",
+    "tipo": "solta",
+    "gancho": "grito",
+    "primeira_fala": "Vó! Eu não pedi dinheiro nenhum!",
+    "assistiu_pct": null,
+    "quando": "2026-12-29",
+    "views_youtube": 31,
+    "curtidas_youtube": 0,
+    "curtidas_instagram": 79,
+    "comentarios_instagram": 0
+   },
+   {
     "titulo": "O forno quebrou e a reserva de R$ 38 salvou o sábado",
     "tipo": "novela",
     "gancho": "pergunta",
@@ -789,7 +780,7 @@
     "primeira_fala": "Ele riu do carro velho da minha vó. Depois, pediu carona!",
     "assistiu_pct": 76,
     "quando": "2026-12-27",
-    "views_youtube": 1017,
+    "views_youtube": 1018,
     "curtidas_youtube": 19
    },
    {
@@ -820,20 +811,8 @@
     "primeira_fala": "Na minha cidade, desconto de mentira late pra você.",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 46,
+    "views_youtube": 47,
     "curtidas_youtube": 1,
-    "curtidas_instagram": 34,
-    "comentarios_instagram": 0
-   },
-   {
-    "titulo": "Vó, troquei de número: o golpe que quase levou R$ 800",
-    "tipo": "solta",
-    "gancho": "grito",
-    "primeira_fala": "Vó! Eu não pedi dinheiro nenhum!",
-    "assistiu_pct": null,
-    "quando": "2026-12-29",
-    "views_youtube": 27,
-    "curtidas_youtube": 0,
     "curtidas_instagram": 34,
     "comentarios_instagram": 0
    },
@@ -858,6 +837,18 @@
     "quando": "2026-12-22",
     "views_youtube": 559,
     "curtidas_youtube": 22
+   },
+   {
+    "titulo": "Papel HIGIÊNICO na lista de material? Você não precisa comprar",
+    "tipo": "solta",
+    "gancho": "grito",
+    "primeira_fala": "Sete da manhã. Não pague essa lista.",
+    "assistiu_pct": null,
+    "quando": "2026-12-30",
+    "views_youtube": 583,
+    "curtidas_youtube": 6,
+    "curtidas_instagram": 5,
+    "comentarios_instagram": 0
    },
    {
     "titulo": "Três pães pelo preço de dois e o lucro sumiu",
@@ -900,19 +891,8 @@
     "primeira_fala": "Cento e vinte e dois reais a mais todo mês!",
     "assistiu_pct": 53,
     "quando": "2026-12-27",
-    "views_youtube": 274,
+    "views_youtube": 275,
     "curtidas_youtube": 8
-   },
-   {
-    "titulo": "Por que o pão subiu cinco centavos",
-    "tipo": "solta",
-    "gancho": "grito",
-    "inspirado": "_WYzPXo5kFA",
-    "primeira_fala": "Atenção, freguesia! Hoje o pão custa cinco centavos a mais!",
-    "assistiu_pct": 79,
-    "quando": "2026-12-21",
-    "views_youtube": 173,
-    "curtidas_youtube": 5
    },
    {
     "titulo": "Dez reais a mais de troco comem o lucro de dez pães",
@@ -946,13 +926,14 @@
     "curtidas_youtube": 3
    },
    {
-    "titulo": "Comece com R$ 1 e termine o ano com R$ 1.378",
+    "titulo": "Nesta cidade, toda dívida vira um BICHO que mora na sua casa",
     "tipo": "solta",
-    "gancho": "numero",
-    "primeira_fala": "Um real hoje vira mil trezentos e setenta e oito no Natal!",
+    "gancho": "na_minha_cidade",
+    "inspirado": "gdej3LQv6Fk",
+    "primeira_fala": "Dez da noite. Não abra esse armário.",
     "assistiu_pct": null,
-    "quando": "2026-12-29",
-    "views_youtube": 10,
+    "quando": "2026-12-30",
+    "views_youtube": 23,
     "curtidas_youtube": 0
    },
    {
@@ -962,7 +943,17 @@
     "primeira_fala": "Na minha cidade, quando eu tenho pressa, o preço dobra.",
     "assistiu_pct": null,
     "quando": "2026-12-29",
-    "views_youtube": 10,
+    "views_youtube": 15,
+    "curtidas_youtube": 1
+   },
+   {
+    "titulo": "Comece com R$ 1 e termine o ano com R$ 1.378",
+    "tipo": "solta",
+    "gancho": "numero",
+    "primeira_fala": "Um real hoje vira mil trezentos e setenta e oito no Natal!",
+    "assistiu_pct": null,
+    "quando": "2026-12-29",
+    "views_youtube": 11,
     "curtidas_youtube": 0
    }
   ],
@@ -974,12 +965,6 @@
     "media_views": 891
    },
    {
-    "gancho": "grito",
-    "videos": 6,
-    "media_assistiu_pct": 59,
-    "media_views": 338
-   },
-   {
     "gancho": "numero",
     "videos": 6,
     "media_assistiu_pct": 57,
@@ -987,9 +972,15 @@
    },
    {
     "gancho": "na_minha_cidade",
-    "videos": 6,
+    "videos": 5,
+    "media_assistiu_pct": 56,
+    "media_views": 991
+   },
+   {
+    "gancho": "grito",
+    "videos": 5,
     "media_assistiu_pct": 55,
-    "media_views": 995
+    "media_views": 371
    },
    {
     "gancho": "fim_primeiro",
@@ -1184,7 +1175,7 @@
     "quando": "2026-12-23",
     "views_youtube": 569,
     "curtidas_youtube": 13,
-    "curtidas_instagram": 7,
+    "curtidas_instagram": 8,
     "comentarios_instagram": 0
    },
    {
@@ -1230,7 +1221,7 @@
     "primeira_fala": "Léo, quem calçou um piano nos seus pés?!",
     "assistiu_pct": null,
     "quando": "2026-12-28",
-    "views_youtube": 26,
+    "views_youtube": 31,
     "curtidas_youtube": 1
    }
   ],
@@ -1277,7 +1268,7 @@
     "instagram": 17
    },
    "agora": {
-    "youtube": 766,
+    "youtube": 769,
     "instagram": 78
    },
    "episodios": {
@@ -1332,9 +1323,9 @@
     "7": {
      "yc": 13,
      "yk": 0,
-     "curtidas": 20,
+     "curtidas": 21,
      "comentarios": 0,
-     "ic": 7,
+     "ic": 8,
      "ik": 0
     },
     "8": {
@@ -1376,8 +1367,8 @@
      "comentarios": 1
     }
    },
-   "seguidores_novos": 186,
-   "total": 971.5
+   "seguidores_novos": 189,
+   "total": 977.5
   }
  }
 }

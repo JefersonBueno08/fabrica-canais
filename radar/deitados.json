@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-30T07:32:32.832Z",
+ "quando": "2026-12-30T16:29:30.426Z",
  "canais": {
   "lendas": {
    "avisos": [],
@@ -498,18 +498,18 @@
      "assistiu_segundos": 18
     },
     {
+     "id": "NuggHjDRhCk",
+     "titulo": "E se você trocasse R$ 1 MILHÃO por 1 CENTAVO que dobra todo dia?",
+     "dia": "2026-12-04",
+     "views": 8,
+     "assistiu_pct": 34,
+     "assistiu_segundos": 302
+    },
+    {
      "id": "qEIrcSixFVA",
      "titulo": "O forno quebrou e a dívida da padaria ainda é R$ 436 🥖",
      "dia": "2026-12-28",
      "views": 7
-    },
-    {
-     "id": "NuggHjDRhCk",
-     "titulo": "E se você trocasse R$ 1 MILHÃO por 1 CENTAVO que dobra todo dia?",
-     "dia": "2026-12-04",
-     "views": 7,
-     "assistiu_pct": 34,
-     "assistiu_segundos": 302
     },
     {
      "id": "xPxQ0fPc8dc",
@@ -550,6 +550,14 @@
      "views": 3,
      "assistiu_pct": 16,
      "assistiu_segundos": 138
+    },
+    {
+     "id": "Psp48I04bKQ",
+     "titulo": "Juros compostos explicados: o dinheiro que trabalha enquanto você dorme",
+     "dia": "2026-12-02",
+     "views": 3,
+     "assistiu_pct": 9,
+     "assistiu_segundos": 24
     },
     {
      "id": "Psp48I04bKQ",
