@@ -6,9 +6,9 @@
   "quando": "2026-12-29T23:00:00.000Z"
  },
  "instagram": {
-  "status": "ERRO",
-  "tentativas": 1,
-  "erro": "HTTP 400 Request processing failed",
-  "quando": "2026-12-29T23:47:20.429Z"
+  "id": "17937932121163934",
+  "link": "https://www.instagram.com/reel/DhjWvwjiXp0/",
+  "status": "PUBLICADO",
+  "quando": "2026-12-30T00:23:30.400Z"
  }
 }
