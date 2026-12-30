@@ -1,10 +1,10 @@
 {
- "quando": "2026-12-30T16:29:30.426Z",
+ "quando": "2026-12-30T22:29:17.321Z",
  "canais": {
   "lendas": {
    "avisos": [],
    "origem": {
-    "RELATED_VIDEO": 259,
+    "RELATED_VIDEO": 278,
     "SUBSCRIBER": 62,
     "YT_CHANNEL": 18,
     "YT_OTHER_PAGE": 11,
@@ -267,7 +267,9 @@
      "id": "OHozSm_m8V8",
      "titulo": "Cinco noites de regras estranhas: sombras, Cuca, relógio, assobio 🌙",
      "dia": "2026-12-28",
-     "views": 21
+     "views": 28,
+     "assistiu_pct": 17,
+     "assistiu_segundos": 164
     },
     {
      "id": "muznDGJKhX4",
@@ -336,7 +338,7 @@
   "nico": {
    "avisos": [],
    "origem": {
-    "RELATED_VIDEO": 77,
+    "RELATED_VIDEO": 82,
     "SUBSCRIBER": 41,
     "YT_SEARCH": 9,
     "YT_CHANNEL": 7,
@@ -509,7 +511,9 @@
      "id": "qEIrcSixFVA",
      "titulo": "O forno quebrou e a dívida da padaria ainda é R$ 436 🥖",
      "dia": "2026-12-28",
-     "views": 7
+     "views": 7,
+     "assistiu_pct": 22,
+     "assistiu_segundos": 85
     },
     {
      "id": "xPxQ0fPc8dc",
@@ -560,14 +564,6 @@
      "assistiu_segundos": 24
     },
     {
-     "id": "Psp48I04bKQ",
-     "titulo": "Juros compostos explicados: o dinheiro que trabalha enquanto você dorme",
-     "dia": "2026-12-02",
-     "views": 3,
-     "assistiu_pct": 9,
-     "assistiu_segundos": 24
-    },
-    {
      "id": "pu3bSoNKUjo",
      "titulo": "Todo dia às 18h alguém me mandava R$ 50 no Pix: \"guarda\" 💸",
      "dia": "2026-12-12",
@@ -592,9 +588,9 @@
   "juca": {
    "avisos": [],
    "origem": {
-    "RELATED_VIDEO": 228,
+    "RELATED_VIDEO": 245,
     "SUBSCRIBER": 43,
-    "YT_SEARCH": 4,
+    "YT_SEARCH": 5,
     "YT_CHANNEL": 3,
     "YT_OTHER_PAGE": 1,
     "NO_LINK_OTHER": 0
@@ -785,9 +781,90 @@
      "titulo": "E se você carregasse uma escada de 9 metros por 7 anos?",
      "dia": "2026-12-26",
      "views": 37,
-     "assistiu_pct": 44,
-     "assistiu_segundos": 295,
-     "curva": []
+     "assistiu_pct": 37,
+     "assistiu_segundos": 248,
+     "curva": [
+      [
+       1,
+       100
+      ],
+      [
+       6,
+       67
+      ],
+      [
+       11,
+       57
+      ],
+      [
+       16,
+       48
+      ],
+      [
+       21,
+       48
+      ],
+      [
+       26,
+       48
+      ],
+      [
+       31,
+       38
+      ],
+      [
+       36,
+       33
+      ],
+      [
+       41,
+       33
+      ],
+      [
+       46,
+       33
+      ],
+      [
+       51,
+       33
+      ],
+      [
+       56,
+       33
+      ],
+      [
+       61,
+       33
+      ],
+      [
+       66,
+       29
+      ],
+      [
+       71,
+       29
+      ],
+      [
+       76,
+       24
+      ],
+      [
+       81,
+       24
+      ],
+      [
+       86,
+       24
+      ],
+      [
+       91,
+       24
+      ],
+      [
+       96,
+       24
+      ]
+     ]
     },
     {
      "id": "OmxMSZ-s3mE",
@@ -796,6 +873,18 @@
      "views": 6,
      "assistiu_pct": 67,
      "assistiu_segundos": 371
+    },
+    {
+     "id": "6SyJ7VvG0PU",
+     "titulo": "E se você pudesse parar o tempo por 10 segundos?",
+     "dia": "2026-12-30",
+     "views": 0
+    },
+    {
+     "id": "-mdBYEGZfNo",
+     "titulo": "E se você pudesse parar o tempo por 10 segundos?",
+     "dia": "2026-12-30",
+     "views": 0
     },
     {
      "id": "iZr0op0p2Ic",
