@@ -1,0 +1,447 @@
+{
+ "serie": "leo",
+ "modelo": "cidade",
+ "episodio": 14,
+ "instagram": true,
+ "gancho": "numero",
+ "titulo": "O Novo Léo: dia 14",
+ "musica": "alegre",
+ "capa": {
+  "texto": "O PERFUME|CHAMA ABELHA",
+  "cena": 5,
+  "quem": "leo",
+  "objeto": null
+ },
+ "placar": [
+  [
+   "DIA",
+   "14/30"
+  ],
+  [
+   "COFRE",
+   "R$ 56,50",
+   "verde"
+  ],
+  [
+   "BAILE EM",
+   "17 dias"
+  ]
+ ],
+ "cofre": {
+  "total_contado": 971.5,
+  "entrou": 37.5,
+  "gastou": 30,
+  "sobrou": 26.5
+ },
+ "leo": {
+  "sujo": false,
+  "cabelo": "cortado",
+  "roupa": "camiseta",
+  "mosca": false
+ },
+ "votacao": {
+  "quem": "leo",
+  "A": {
+   "fala": "compra um vaso de lavanda pra Clara por vinte reais.",
+   "carta": [
+    "Vaso de",
+    "lavanda"
+   ],
+   "icone": "presente"
+  },
+  "B": {
+   "fala": "ajuda a Clara a regar o canteiro, de graça.",
+   "carta": [
+    "Regar o",
+    "canteiro"
+   ],
+   "icone": "coracao"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "O Léo gastou R$ 30 em perfume e ganhou dez abelhas 🐝",
+  "descricao": "O Léo passou o frasco inteiro de lavanda e a praça virou colmeia. A Clara gostou do cheiro, mesmo assim. Vaso de lavanda ou regar o canteiro? Comenta A ou B.\nO dinheiro do Léo é de mentirinha e só existe no desenho.\n#desenhoanimado #novelaanimada #historiasanimadas",
+  "tags": [
+   "desenho animado",
+   "novela animada",
+   "história animada",
+   "o novo léo",
+   "vocês decidem",
+   "comédia",
+   "perfume"
+  ],
+  "tiktok": "O Léo gastou R$ 30 em perfume e as abelhas vieram 🐝 Comenta A ou B! #desenhoanimado #novelaanimada"
+ },
+ "cenas": [
+  {
+   "fala": "Trinta reais de perfume e uma abelha no meu nariz!",
+   "quem": "leo",
+   "destaque": [
+    "Trinta",
+    "abelha"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<ellipse cx=\"0\" cy=\"10\" rx=\"70\" ry=\"48\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\"/><path d=\"M-18 -34V54M22 -34V54\" stroke=\"#22141f\" stroke-width=\"14\"/><ellipse cx=\"-30\" cy=\"-50\" rx=\"30\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><ellipse cx=\"30\" cy=\"-50\" rx=\"30\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><circle cx=\"46\" cy=\"0\" r=\"7\" fill=\"#22141f\"/>",
+     "lugar": "alto_direita",
+     "quando": "abelha"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "abelha"
+   }
+  },
+  {
+   "fala": "Vocês juntaram trinta e sete reais e meio!",
+   "destaque": [
+    "juntaram",
+    "trinta"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 37,50",
+    "cor": "verde",
+    "quando": "trinta"
+   },
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 56,50",
+     "cor": "verde",
+     "quando": "reais"
+    }
+   }
+  },
+  {
+   "fala": "Lavanda, quinze reais. Cheiro de roupa de vovó!",
+   "quem": "joca",
+   "destaque": [
+    "Lavanda",
+    "vovó"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "joca",
+     "pose": "confiante",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Um esguicho. Dois. Três. Aí ele passou o frasco inteiro.",
+   "destaque": [
+    "Três",
+    "inteiro"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<rect x=\"-60\" y=\"-40\" width=\"120\" height=\"150\" rx=\"18\" fill=\"#c9a6ff\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-26\" y=\"-95\" width=\"52\" height=\"55\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\"/><path d=\"M-110 -70L-70 -50M-110 -100H-70\" stroke=\"#22141f\" stroke-width=\"8\"/>",
+     "lugar": "alto_direita",
+     "quando": "Um"
+    }
+   ]
+  },
+  {
+   "fala": "Na praça, chegou uma abelha. Depois, dez. Bzzz!",
+   "destaque": [
+    "abelha",
+    "dez"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<ellipse cx=\"0\" cy=\"10\" rx=\"70\" ry=\"48\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\"/><path d=\"M-18 -34V54M22 -34V54\" stroke=\"#22141f\" stroke-width=\"14\"/><ellipse cx=\"-30\" cy=\"-50\" rx=\"30\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><ellipse cx=\"30\" cy=\"-50\" rx=\"30\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><circle cx=\"46\" cy=\"0\" r=\"7\" fill=\"#22141f\"/>",
+     "lugar": "alto_direita",
+     "quando": "abelha"
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<ellipse cx=\"0\" cy=\"10\" rx=\"70\" ry=\"48\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\"/><path d=\"M-18 -34V54M22 -34V54\" stroke=\"#22141f\" stroke-width=\"14\"/><ellipse cx=\"-30\" cy=\"-50\" rx=\"30\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><ellipse cx=\"30\" cy=\"-50\" rx=\"30\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><circle cx=\"46\" cy=\"0\" r=\"7\" fill=\"#22141f\"/>",
+     "lugar": "alto",
+     "quando": "dez"
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<ellipse cx=\"0\" cy=\"10\" rx=\"70\" ry=\"48\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\"/><path d=\"M-18 -34V54M22 -34V54\" stroke=\"#22141f\" stroke-width=\"14\"/><ellipse cx=\"-30\" cy=\"-50\" rx=\"30\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><ellipse cx=\"30\" cy=\"-50\" rx=\"30\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><circle cx=\"46\" cy=\"0\" r=\"7\" fill=\"#22141f\"/>",
+     "lugar": "alto_esquerda",
+     "quando": "Bzzz"
+    }
+   ],
+   "tranco": {
+    "quando": "Bzzz"
+   }
+  },
+  {
+   "fala": "Fio, Gel e Pente correram atrás das abelhas.",
+   "destaque": [
+    "Fio",
+    "abelhas"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": "alto_esquerda",
+     "quando": "Fio"
+    },
+    {
+     "tipo": "pintinho",
+     "lugar": "alto",
+     "quando": "Gel"
+    },
+    {
+     "tipo": "pintinho",
+     "lugar": "alto_direita",
+     "quando": "Pente"
+    }
+   ]
+  },
+  {
+   "fala": "O Gel esbarrou e o frasco quebrou. Plac!",
+   "destaque": [
+    "frasco",
+    "Plac"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "balao",
+     "lugar": "alto_direita",
+     "texto": "PLAC!",
+     "quando": "Plac"
+    }
+   ],
+   "tranco": {
+    "quando": "Plac"
+   }
+  },
+  {
+   "fala": "Quebrou, pagou. Mais quinze reais.",
+   "quem": "joca",
+   "destaque": [
+    "Quebrou",
+    "quinze"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "joca",
+     "pose": "bravo",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    }
+   ],
+   "grande": {
+    "texto": "- R$ 15",
+    "cor": "vermelho",
+    "quando": "quinze"
+   }
+  },
+  {
+   "fala": "Dessa vez, um esguicho só. Um só!",
+   "quem": "leo",
+   "destaque": [
+    "um esguicho",
+    "só"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa"
+    }
+   ],
+   "camera": "aproxima",
+   "pausa": 0.4
+  },
+  {
+   "fala": "E as abelhas foram embora. Só ficou o cheirinho.",
+   "destaque": [
+    "abelhas",
+    "cheirinho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<ellipse cx=\"0\" cy=\"10\" rx=\"70\" ry=\"48\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\"/><path d=\"M-18 -34V54M22 -34V54\" stroke=\"#22141f\" stroke-width=\"14\"/><ellipse cx=\"-30\" cy=\"-50\" rx=\"30\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><ellipse cx=\"30\" cy=\"-50\" rx=\"30\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><circle cx=\"46\" cy=\"0\" r=\"7\" fill=\"#22141f\"/>",
+     "lugar": "alto_direita",
+     "quando": "embora"
+    }
+   ]
+  },
+  {
+   "fala": "Léo, você cheira ao meu canteiro de lavanda!",
+   "quem": "clara",
+   "destaque": [
+    "cheira",
+    "lavanda"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Dois frascos, trinta reais. Sobraram vinte e seis e meio.",
+   "destaque": [
+    "trinta",
+    "meio"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "No cofre",
+      "56,50"
+     ],
+     [
+      "Perfume",
+      "- 15"
+     ],
+     [
+      "Frasco quebrado",
+      "- 15"
+     ]
+    ],
+    "total": "SOBRAM R$ 26,50"
+   },
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 26,50",
+     "cor": "amarelo",
+     "quando": "meio"
+    }
+   }
+  },
+  {
+   "fala": "Cada comentário seu vale cinquenta centavos no cofre!",
+   "quem": "leo",
+   "destaque": [
+    "comentário",
+    "cinquenta"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "Com vinte e seis e meio: vaso de lavanda, ou regar o canteiro?",
+   "destaque": [
+    "vaso",
+    "regar"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<ellipse cx=\"0\" cy=\"10\" rx=\"70\" ry=\"48\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\"/><path d=\"M-18 -34V54M22 -34V54\" stroke=\"#22141f\" stroke-width=\"14\"/><ellipse cx=\"-30\" cy=\"-50\" rx=\"30\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><ellipse cx=\"30\" cy=\"-50\" rx=\"30\" ry=\"22\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"8\"/><circle cx=\"46\" cy=\"0\" r=\"7\" fill=\"#22141f\"/>",
+     "lugar": "alto_esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Foi assim que o Léo pagou trinta reais de perfume e ganhou dez abelhas. Mas a Clara sorriu!",
+   "destaque": [
+    "trinta",
+    "sorriu"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  }
+ ]
+}
