@@ -1,10 +1,25 @@
 {
- "quando": "2026-12-28T20:30:00-03:00",
- "resumo": "Banheiro domina os achadinhos que estouraram nesta semana: limpeza, organização e chão molhado. O calor de janeiro ajuda ventilador portátil. O TikTok não abre a lista de mais vendidos para fora do app, então isto mede procura por vídeos que explodiram, não vendas confirmadas.",
+ "quando": "2026-12-30T05:20:00-03:00",
+ "resumo": "O calor entrou no radar: vídeos de ventilador e ar-condicionado estouraram, e temos ventiladores baratos na vitrine. Banheiro continua forte entre os achadinhos. Isto mede vídeos que explodiram, não vendas confirmadas.",
  "produtos": [
   {
+   "nome": "Ventilador portátil (de mão ou de cintura)",
+   "por_que": "Calor de janeiro: o vídeo do ventilador quebrado estourou e a história de passar calor é fácil de contar. Temos dois na vitrine.",
+   "sinais": [
+    {
+     "texto": "Quebrei o ventilador velho da minha mãe",
+     "link": "https://youtu.be/uUmrFZ3eA4U",
+     "views": 54793,
+     "vezes": 54.8
+    }
+   ],
+   "faixa_preco": "R$ 21,46 a R$ 30,90",
+   "na_vitrine": "Ventilador portátil de cintura",
+   "situacao": "na vitrine"
+  },
+  {
    "nome": "Limpador para sujeira pesada de banheiro",
-   "por_que": "O antes e depois aparece em segundos e quase toda casa tem o problema.",
+   "por_que": "Antes e depois em segundos e quase toda casa tem o problema. Segue entre os achadinhos mais vistos da semana.",
    "sinais": [
     {
      "texto": "Vídeo de limpeza de banheiro",
@@ -19,7 +34,7 @@
   },
   {
    "nome": "Porta-escova de parede",
-   "por_que": "Resolve a bagunça da pia e é fácil de mostrar em uma história curta.",
+   "por_que": "Resolve a bagunça da pia e cabe numa história curta.",
    "sinais": [
     {
      "texto": "Banheiro organizado",
@@ -34,7 +49,7 @@
   },
   {
    "nome": "Tapete que seca rápido",
-   "por_que": "O chão molhado depois do banho é briga de toda família: história pronta.",
+   "por_que": "Chão molhado depois do banho é briga de família: história pronta.",
    "sinais": [
     {
      "texto": "Saiu do banho e molhou tudo",
@@ -48,13 +63,28 @@
    "situacao": "procurar"
   },
   {
+   "nome": "Cortador manual de legumes",
+   "por_que": "Picar legume demora e cansa: problema visível em cena. O picador elétrico da vitrine é caro, então vale procurar um manual barato.",
+   "sinais": [
+    {
+     "texto": "Ceia sem 1 hora cortando legume",
+     "link": "https://youtu.be/QUuGAAuAlw0",
+     "views": 15540,
+     "vezes": 15.5
+    }
+   ],
+   "faixa_preco": "até R$ 40",
+   "na_vitrine": null,
+   "situacao": "procurar"
+  },
+  {
    "nome": "Mini seladora de embalagens",
-   "por_que": "É o nosso melhor vídeo com produto até agora. Vale uma segunda história, com outro problema.",
+   "por_que": "Ainda é o nosso vídeo com produto de mais views, longe dos outros. Vale outra história com outro problema.",
    "sinais": [
     {
      "texto": "Nosso vídeo do salgadinho aberto",
      "link": "https://www.tiktok.com/@vaiquejuca/video/7722619608959651073",
-     "views": 6895,
+     "views": 6899,
      "vezes": null
     }
    ],
@@ -63,16 +93,23 @@
    "situacao": "na vitrine"
   },
   {
-   "nome": "Ventilador portátil de cintura",
-   "por_que": "Janeiro é o mês do calor. É uma aposta pela época, sem vídeo viral medido ainda.",
-   "sinais": [],
-   "faixa_preco": "R$ 30,90",
-   "na_vitrine": "Ventilador portátil de cintura",
+   "nome": "Fita de vedação",
+   "por_que": "Nosso segundo vídeo com mais views; barata e de compra por impulso.",
+   "sinais": [
+    {
+     "texto": "Nosso vídeo da fita de vedação",
+     "link": "https://www.tiktok.com/@vaiquejuca/video/7722634503109233921",
+     "views": 400,
+     "vezes": null
+    }
+   ],
+   "faixa_preco": "R$ 7,98",
+   "na_vitrine": "Fita de vedação 5 m",
    "situacao": "na vitrine"
   },
   {
    "nome": "Organizador de geladeira",
-   "por_que": "Procura menor que a do banheiro, mas o preço é baixo e a cena é bonita.",
+   "por_que": "Procura menor, mas é barato e a cena fica bonita.",
    "sinais": [
     {
      "texto": "Geladeira organizada",
@@ -86,14 +123,14 @@
    "situacao": "procurar"
   },
   {
-   "nome": "Box de banheiro em policarbonato",
-   "por_que": "Teve muita procura, mas é caro e precisa instalar. Não combina com compra por impulso.",
+   "nome": "Ar-condicionado portátil",
+   "por_que": "Muita procura no calor, mas é caro demais para compra por impulso.",
    "sinais": [
     {
-     "texto": "Box baratinho",
-     "link": "https://youtu.be/cUAGEnYJ7yA",
-     "views": 46467,
-     "vezes": 29.4
+     "texto": "Ar-condicionado pra refrescar a casa",
+     "link": "https://youtu.be/Ldj2gDwATaY",
+     "views": 95751,
+     "vezes": 74
     }
    ],
    "faixa_preco": "acima de R$ 100",
