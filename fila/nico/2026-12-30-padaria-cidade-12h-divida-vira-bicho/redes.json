@@ -7,8 +7,8 @@
  },
  "tiktok": {
   "status": "ERRO",
-  "tentativas": 2,
-  "erro": "tiktok: ERRO início do envio TikTok: HTTP 400 {\"error\":{\"code\":\"invalid_params\",\"message\":\"The chunk size is invalid\",\"log_id\":\"20261231053552D623155AD682F50B6570\"}}",
-  "quando": "2026-12-30T21:35:52.767Z"
+  "tentativas": 3,
+  "erro": "tiktok: ERRO início do envio TikTok: HTTP 400 {\"error\":{\"code\":\"invalid_params\",\"message\":\"The chunk size is invalid\",\"log_id\":\"20261231074742B1F6BBFB2B1FB4EDD12F\"}}",
+  "quando": "2026-12-30T23:47:42.424Z"
  }
 }
