@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-28T17:20:00-03:00",
- "resumo": "Dos 12 virais que ouvi hoje, 9 têm um som de fundo contínuo e baixo, e 3 são quase só voz. Nenhum depende de uma música famosa: o que segura é a voz, uma regra clara e um número ou prazo na tela. A nossa regra de não usar música continua, porque um dos fortes prova que funciona só com efeitos.",
+ "quando": "2026-12-30T10:40:00-03:00",
+ "resumo": "Hoje os mais fortes foram uma ordem curta no título (trança, 91 vezes o normal) no Lendas e uma ideia difícil explicada com um objeto (a ponte, 319 vezes) no Nico. As capas não abriram daqui e só um vídeo foi ouvido pelo radar. Não teve vaga para vídeo extra hoje nos dois canais.",
  "videos": {
   "https://youtu.be/uhNPsvXk4B8": {
    "canal": "lendas",
@@ -118,6 +118,78 @@
    "musica": "Sem fundo contínuo: só a voz e os efeitos, com silêncio entre as frases.",
    "porque": "A capa mistura perigo e carinho. O perigo vira família, e isso segura até o fim.",
    "usar": "Capa com uma fala curta e chocante, dita pelo Juca."
+  },
+  "https://youtu.be/9S2SIboXeIA": {
+   "canal": "lendas",
+   "capa": "Não consegui abrir a capa (a imagem não abriu daqui).",
+   "titulo": "Uma ordem curta, \"não desfaz essa trança\", e um emoji que dá a pista. Não conta o que acontece.",
+   "hashtags": "#shorts, #terror e #folclore. Poucas e do tema.",
+   "musica": "Não foi medido: o radar ainda não ouviu este vídeo.",
+   "porque": "Fez 723 mil views, 91 vezes o normal do canal, em 54 segundos. A ordem proibida dá medo antes de explicar qualquer coisa.",
+   "usar": "Título com uma ordem curta sobre um objeto do dia a dia. Sem folclore: o perigo é nosso."
+  },
+  "https://youtu.be/gFbP6zbzTHE": {
+   "canal": "lendas",
+   "capa": "Não consegui abrir a capa (a imagem não abriu daqui).",
+   "titulo": "Uma regra de sobrevivência inteira no título: se a voz conhecida pedir, olhe antes de abrir.",
+   "hashtags": "#shorts, #terror e duas de folclore.",
+   "musica": "Não foi medido: o radar ainda não ouviu este vídeo.",
+   "porque": "86 vezes o normal. A voz de quem a gente confia virando perigo mexe com todo mundo.",
+   "usar": "A pista física que separa o verdadeiro do falso (olhar antes), sem repetir o bicho do folclore."
+  },
+  "https://www.tiktok.com/@contos.de.palitoo/video/7720629270288059668": {
+   "canal": "lendas",
+   "capa": "Não consegui abrir a capa (a imagem não abriu daqui).",
+   "titulo": "\"Nessa cidade\" + todo mundo tem uma placa com o poder, e a minha era um ponto de interrogação.",
+   "hashtags": "#viral, #fyp, #nessacidade e #viralvideo. Só uma do nicho.",
+   "musica": "Voz própria, com som de fundo contínuo uns 9 dB abaixo da voz. 14 cortes por minuto.",
+   "porque": "298 comentários e 73 curtidas a cada mil. O herói começa como o inútil da cidade e vira o jogo no fim.",
+   "usar": "Quem tem o dom \"inútil\" é quem salva no final, com a pista mostrada no começo."
+  },
+  "https://youtu.be/ylWYT1si448": {
+   "canal": "nico",
+   "capa": "Não consegui abrir a capa (a imagem não abriu daqui).",
+   "titulo": "Uma pergunta que irrita (\"por que o pobre paga mais?\") e a promessa de explicar com um objeto: uma ponte.",
+   "hashtags": "Sete, todas de imposto e dinheiro, mais #shorts.",
+   "musica": "Não foi medido: o radar ainda não ouviu este vídeo.",
+   "porque": "319 vezes o normal e 955 comentários. Uma coisa difícil explicada com uma imagem simples.",
+   "usar": "Explicar uma ideia de dinheiro com um objeto que todo mundo entende. Sem o lado político do assunto."
+  },
+  "https://youtu.be/iQ7CW28TUn8": {
+   "canal": "nico",
+   "capa": "Não consegui abrir a capa (a imagem não abriu daqui).",
+   "titulo": "Conta um caso de família com final ruim: fez um favor e veio a cobrança.",
+   "hashtags": "#shorts, #impostoderenda, #receitafederal e #imóveis.",
+   "musica": "Não foi medido: o radar ainda não ouviu este vídeo.",
+   "porque": "124 vezes o normal e 582 comentários. O favor que vira conta dá medo e vontade de avisar alguém.",
+   "usar": "Alguém faz uma gentileza de dinheiro sem combinar nada e paga caro. Educação, sem regra de imposto inventada."
+  },
+  "https://youtu.be/mutohC2nwdA": {
+   "canal": "nico",
+   "capa": "Não consegui abrir a capa (a imagem não abriu daqui).",
+   "titulo": "Fala direto com quem assiste (\"ganha menos de 5 mil?\") e promete uma notícia que pesa no bolso.",
+   "hashtags": "Cinco genéricas de dinheiro e curiosidade.",
+   "musica": "Não foi medido: o radar ainda não ouviu este vídeo.",
+   "porque": "1 milhão de views e 3.498 comentários: a pessoa se reconhece no número do título.",
+   "usar": "Um número no título que a pessoa olha e diz \"sou eu\". Só com número de fonte oficial."
+  },
+  "https://youtu.be/9k0vjj-mkHI": {
+   "canal": "juca",
+   "capa": "Não consegui abrir a capa (a imagem não abriu daqui).",
+   "titulo": "\"E se\" + duas coisas opostas no mesmo corpo (um deus e um demônio).",
+   "hashtags": "#whatif, #animation e #storytime.",
+   "musica": "Não foi medido: o radar ainda não ouviu este vídeo.",
+   "porque": "1,1 milhão, 49 vezes o normal. Dois poderes brigando dentro de você dão conflito o vídeo todo.",
+   "usar": "E se você tivesse duas coisas que não combinam ao mesmo tempo, com o preço de cada uma."
+  },
+  "https://youtu.be/JjM6StimdM4": {
+   "canal": "juca",
+   "capa": "Não consegui abrir a capa (a imagem não abriu daqui).",
+   "titulo": "\"E se\" + uma regra do mundo multiplicada por 100 desde criança.",
+   "hashtags": "Não usa hashtag.",
+   "musica": "Não foi medido: o radar ainda não ouviu este vídeo.",
+   "porque": "9 milhões de views, 30 vezes o normal. A pessoa imagina o corpo mudando ano a ano.",
+   "usar": "Encaixa no nicho do treino extremo: uma regra física exagerada desde pequeno, com a idade na tela."
   }
  }
 }
