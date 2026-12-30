@@ -16,7 +16,7 @@
   "quem": "bruna",
   "objeto": {
    "tipo": "desenho",
-   "svg": "<path d=\"M-170 -130H-120L-70 70H120L160 -70H-100\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-50\" cy=\"130\" r=\"28\" fill=\"#22141f\"/><circle cx=\"100\" cy=\"130\" r=\"28\" fill=\"#22141f\"/><text x=\"30\" y=\"-5\" font-size=\"70\" text-anchor=\"middle\" fill=\"99\" font-weight=\"900\">#d3261d</text>"
+   "svg": "<path d=\"M-170 -130H-120L-70 70H120L160 -70H-100\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-50\" cy=\"130\" r=\"28\" fill=\"#22141f\"/><circle cx=\"100\" cy=\"130\" r=\"28\" fill=\"#22141f\"/><text x=\"30\" y=\"-5\" font-size=\"70\" text-anchor=\"middle\" fill=\"#d3261d\" font-weight=\"900\">99</text>"
   }
  },
  "textos": {
@@ -45,10 +45,10 @@
    ],
    "hora": "23:00",
    "close": {
-    "svg": "<rect x=\"-150\" y=\"-200\" width=\"300\" height=\"400\" rx=\"14\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><rect x=\"-150\" y=\"-200\" width=\"300\" height=\"76\" rx=\"14\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-144\" font-size=\"46\" text-anchor=\"middle\" fill=\"CARRINHO\" font-weight=\"900\">#22141f</text><text x=\"-125\" y=\"-60\" font-size=\"30\" text-anchor=\"start\" fill=\"Carregador  R$ 28\" font-weight=\"900\">#22141f</text><text x=\"-125\" y=\"10\" font-size=\"30\" text-anchor=\"start\" fill=\"Frete  R$ 12\" font-weight=\"900\">#22141f</text><path d=\"M-130 50H130\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"6\"/><text x=\"-125\" y=\"100\" font-size=\"34\" text-anchor=\"start\" fill=\"TOTAL  R$ 40\" font-weight=\"900\">#22141f</text>",
+    "svg": "<rect x=\"-150\" y=\"-200\" width=\"300\" height=\"400\" rx=\"14\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><rect x=\"-150\" y=\"-200\" width=\"300\" height=\"76\" rx=\"14\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-144\" font-size=\"46\" text-anchor=\"middle\" fill=\"#22141f\" font-weight=\"900\">CARRINHO</text><text x=\"-125\" y=\"-60\" font-size=\"30\" text-anchor=\"start\" fill=\"#22141f\" font-weight=\"900\">Carregador  R$ 28</text><text x=\"-125\" y=\"10\" font-size=\"30\" text-anchor=\"start\" fill=\"#22141f\" font-weight=\"900\">Frete  R$ 12</text><path d=\"M-130 50H130\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"6\"/><text x=\"-125\" y=\"100\" font-size=\"34\" text-anchor=\"start\" fill=\"#22141f\" font-weight=\"900\">TOTAL  R$ 40</text>",
     "partes": [
      {
-      "svg": "<text x=\"0\" y=\"0\" font-size=\"60\" text-anchor=\"middle\" fill=\"FRETE R$ 12\" font-weight=\"900\">#d3261d</text>",
+      "svg": "<text x=\"0\" y=\"0\" font-size=\"60\" text-anchor=\"middle\" fill=\"#d3261d\" font-weight=\"900\">FRETE R$ 12</text>",
       "x": 0,
       "y": 150,
       "faz": "carimba",
@@ -66,10 +66,10 @@
     "doze"
    ],
    "close": {
-    "svg": "<rect x=\"-170\" y=\"-90\" width=\"340\" height=\"180\" rx=\"14\" fill=\"#fff3c4\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-10\" font-size=\"92\" text-anchor=\"middle\" fill=\"R$ 71\" font-weight=\"900\">#d3261d</text><text x=\"0\" y=\"60\" font-size=\"36\" text-anchor=\"middle\" fill=\"PRA FUGIR DE R$ 12\" font-weight=\"900\">#22141f</text>",
+    "svg": "<rect x=\"-170\" y=\"-90\" width=\"340\" height=\"180\" rx=\"14\" fill=\"#fff3c4\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-10\" font-size=\"92\" text-anchor=\"middle\" fill=\"#d3261d\" font-weight=\"900\">R$ 71</text><text x=\"0\" y=\"60\" font-size=\"36\" text-anchor=\"middle\" fill=\"#22141f\" font-weight=\"900\">PRA FUGIR DE R$ 12</text>",
     "partes": [
      {
-      "svg": "<text x=\"0\" y=\"0\" font-size=\"56\" text-anchor=\"middle\" fill=\"R$ 12\" font-weight=\"900\">#d3261d</text>",
+      "svg": "<text x=\"0\" y=\"0\" font-size=\"56\" text-anchor=\"middle\" fill=\"#d3261d\" font-weight=\"900\">R$ 12</text>",
       "x": 120,
       "y": -120,
       "faz": "entra",
@@ -160,10 +160,10 @@
     "quatro"
    ],
    "close": {
-    "svg": "<rect x=\"-100\" y=\"-190\" width=\"200\" height=\"380\" rx=\"36\" fill=\"#2b323b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><rect x=\"-80\" y=\"-150\" width=\"160\" height=\"300\" rx=\"10\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"25\" font-size=\"84\" text-anchor=\"middle\" fill=\"3%\" font-weight=\"900\">#fffaf0</text>",
+    "svg": "<rect x=\"-100\" y=\"-190\" width=\"200\" height=\"380\" rx=\"36\" fill=\"#2b323b\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><rect x=\"-80\" y=\"-150\" width=\"160\" height=\"300\" rx=\"10\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"25\" font-size=\"84\" text-anchor=\"middle\" fill=\"#fffaf0\" font-weight=\"900\">3%</text>",
     "partes": [
      {
-      "svg": "<text x=\"0\" y=\"100\" font-size=\"50\" text-anchor=\"middle\" fill=\"BATERIA\" font-weight=\"900\">#ffe23d</text>",
+      "svg": "<text x=\"0\" y=\"100\" font-size=\"50\" text-anchor=\"middle\" fill=\"#ffe23d\" font-weight=\"900\">BATERIA</text>",
       "x": 0,
       "y": -210,
       "faz": "balanca",
@@ -238,7 +238,7 @@
     "setenta"
    ],
    "close": {
-    "svg": "<rect x=\"-190\" y=\"-110\" width=\"380\" height=\"220\" rx=\"20\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-30\" font-size=\"50\" text-anchor=\"middle\" fill=\"FALTAM R$ 71\" font-weight=\"900\">#fffaf0</text><text x=\"0\" y=\"40\" font-size=\"40\" text-anchor=\"middle\" fill=\"PRO FRETE GRÁTIS!\" font-weight=\"900\">#ffe23d</text>",
+    "svg": "<rect x=\"-190\" y=\"-110\" width=\"380\" height=\"220\" rx=\"20\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-30\" font-size=\"50\" text-anchor=\"middle\" fill=\"#fffaf0\" font-weight=\"900\">FALTAM R$ 71</text><text x=\"0\" y=\"40\" font-size=\"40\" text-anchor=\"middle\" fill=\"#ffe23d\" font-weight=\"900\">PRO FRETE GRÁTIS!</text>",
     "partes": []
    },
    "tranco": {
@@ -290,7 +290,7 @@
     "quarenta"
    ],
    "close": {
-    "svg": "<rect x=\"-170\" y=\"-90\" width=\"340\" height=\"180\" rx=\"20\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-5\" font-size=\"60\" text-anchor=\"middle\" fill=\"FALTAM\" font-weight=\"900\">#fffaf0</text><text x=\"0\" y=\"70\" font-size=\"80\" text-anchor=\"middle\" fill=\"R$ 46\" font-weight=\"900\">#ffe23d</text>",
+    "svg": "<rect x=\"-170\" y=\"-90\" width=\"340\" height=\"180\" rx=\"20\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-5\" font-size=\"60\" text-anchor=\"middle\" fill=\"#fffaf0\" font-weight=\"900\">FALTAM</text><text x=\"0\" y=\"70\" font-size=\"80\" text-anchor=\"middle\" fill=\"#ffe23d\" font-weight=\"900\">R$ 46</text>",
     "partes": []
    }
   },
@@ -323,7 +323,7 @@
     "desista"
    ],
    "close": {
-    "svg": "<rect x=\"-170\" y=\"-90\" width=\"340\" height=\"180\" rx=\"20\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-5\" font-size=\"60\" text-anchor=\"middle\" fill=\"FALTAM\" font-weight=\"900\">#fffaf0</text><text x=\"0\" y=\"70\" font-size=\"80\" text-anchor=\"middle\" fill=\"R$ 27\" font-weight=\"900\">#ffe23d</text>",
+    "svg": "<rect x=\"-170\" y=\"-90\" width=\"340\" height=\"180\" rx=\"20\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-5\" font-size=\"60\" text-anchor=\"middle\" fill=\"#fffaf0\" font-weight=\"900\">FALTAM</text><text x=\"0\" y=\"70\" font-size=\"80\" text-anchor=\"middle\" fill=\"#ffe23d\" font-weight=\"900\">R$ 27</text>",
     "partes": []
    }
   },
@@ -364,7 +364,7 @@
     "economizou"
    ],
    "close": {
-    "svg": "<rect x=\"-190\" y=\"-90\" width=\"380\" height=\"180\" rx=\"20\" fill=\"#7ed492\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"18\" font-size=\"64\" text-anchor=\"middle\" fill=\"FRETE GRÁTIS\" font-weight=\"900\">#1f6b3a</text>",
+    "svg": "<rect x=\"-190\" y=\"-90\" width=\"380\" height=\"180\" rx=\"20\" fill=\"#7ed492\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"18\" font-size=\"64\" text-anchor=\"middle\" fill=\"#1f6b3a\" font-weight=\"900\">FRETE GRÁTIS</text>",
     "partes": []
    },
    "tranco": {
@@ -670,7 +670,7 @@
     {
      "quando": "zero",
      "close": {
-      "svg": "<rect x=\"-190\" y=\"-130\" width=\"380\" height=\"260\" rx=\"20\" fill=\"#ffe23d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-40\" font-size=\"48\" text-anchor=\"middle\" fill=\"PONTO DE\" font-weight=\"900\">#22141f</text><text x=\"0\" y=\"20\" font-size=\"48\" text-anchor=\"middle\" fill=\"RETIRADA\" font-weight=\"900\">#22141f</text><text x=\"0\" y=\"90\" font-size=\"58\" text-anchor=\"middle\" fill=\"GRÁTIS\" font-weight=\"900\">#1f6b3a</text>",
+      "svg": "<rect x=\"-190\" y=\"-130\" width=\"380\" height=\"260\" rx=\"20\" fill=\"#ffe23d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-40\" font-size=\"48\" text-anchor=\"middle\" fill=\"#22141f\" font-weight=\"900\">PONTO DE</text><text x=\"0\" y=\"20\" font-size=\"48\" text-anchor=\"middle\" fill=\"#22141f\" font-weight=\"900\">RETIRADA</text><text x=\"0\" y=\"90\" font-size=\"58\" text-anchor=\"middle\" fill=\"#1f6b3a\" font-weight=\"900\">GRÁTIS</text>",
       "tam": 1.4,
       "partes": []
      }
@@ -770,7 +770,7 @@
     "cinquenta"
    ],
    "close": {
-    "svg": "<rect x=\"-190\" y=\"-110\" width=\"380\" height=\"220\" rx=\"20\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-30\" font-size=\"50\" text-anchor=\"middle\" fill=\"FALTAM R$ 50\" font-weight=\"900\">#fffaf0</text><text x=\"0\" y=\"40\" font-size=\"40\" text-anchor=\"middle\" fill=\"PRO FRETE GRÁTIS!\" font-weight=\"900\">#ffe23d</text>",
+    "svg": "<rect x=\"-190\" y=\"-110\" width=\"380\" height=\"220\" rx=\"20\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-30\" font-size=\"50\" text-anchor=\"middle\" fill=\"#fffaf0\" font-weight=\"900\">FALTAM R$ 50</text><text x=\"0\" y=\"40\" font-size=\"40\" text-anchor=\"middle\" fill=\"#ffe23d\" font-weight=\"900\">PRO FRETE GRÁTIS!</text>",
     "partes": []
    }
   },
@@ -799,10 +799,10 @@
     "cupom"
    ],
    "close": {
-    "svg": "<rect x=\"-190\" y=\"-110\" width=\"380\" height=\"220\" rx=\"20\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-30\" font-size=\"50\" text-anchor=\"middle\" fill=\"FALTAM R$ 71\" font-weight=\"900\">#fffaf0</text><text x=\"0\" y=\"40\" font-size=\"40\" text-anchor=\"middle\" fill=\"PRO FRETE GRÁTIS!\" font-weight=\"900\">#ffe23d</text>",
+    "svg": "<rect x=\"-190\" y=\"-110\" width=\"380\" height=\"220\" rx=\"20\" fill=\"#e84d3d\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-30\" font-size=\"50\" text-anchor=\"middle\" fill=\"#fffaf0\" font-weight=\"900\">FALTAM R$ 71</text><text x=\"0\" y=\"40\" font-size=\"40\" text-anchor=\"middle\" fill=\"#ffe23d\" font-weight=\"900\">PRO FRETE GRÁTIS!</text>",
     "partes": [
      {
-      "svg": "<text x=\"0\" y=\"0\" font-size=\"70\" text-anchor=\"middle\" fill=\"VOLTA!\" font-weight=\"900\">#ffe23d</text>",
+      "svg": "<text x=\"0\" y=\"0\" font-size=\"70\" text-anchor=\"middle\" fill=\"#ffe23d\" font-weight=\"900\">VOLTA!</text>",
       "x": 0,
       "y": 150,
       "faz": "balanca",
@@ -830,9 +830,15 @@
    ],
    "hora": "23:00",
    "close": {
-    "svg": "<rect x=\"-150\" y=\"-200\" width=\"300\" height=\"400\" rx=\"14\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><rect x=\"-150\" y=\"-200\" width=\"300\" height=\"76\" rx=\"14\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-144\" font-size=\"46\" text-anchor=\"middle\" fill=\"CARRINHO\" font-weight=\"900\">#22141f</text><text x=\"-125\" y=\"-60\" font-size=\"30\" text-anchor=\"start\" fill=\"Carregador  R$ 28\" font-weight=\"900\">#22141f</text><text x=\"-125\" y=\"10\" font-size=\"30\" text-anchor=\"start\" fill=\"Frete  R$ 12\" font-weight=\"900\">#22141f</text><path d=\"M-130 50H130\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"6\"/><text x=\"-125\" y=\"100\" font-size=\"34\" text-anchor=\"start\" fill=\"TOTAL  R$ 40\" font-weight=\"900\">#22141f</text>",
+    "svg": "<rect x=\"-150\" y=\"-200\" width=\"300\" height=\"400\" rx=\"14\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><rect x=\"-150\" y=\"-200\" width=\"300\" height=\"76\" rx=\"14\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-144\" font-size=\"46\" text-anchor=\"middle\" fill=\"#22141f\" font-weight=\"900\">CARRINHO</text><text x=\"-125\" y=\"-60\" font-size=\"30\" text-anchor=\"start\" fill=\"#22141f\" font-weight=\"900\">Carregador  R$ 28</text><text x=\"-125\" y=\"10\" font-size=\"30\" text-anchor=\"start\" fill=\"#22141f\" font-weight=\"900\">Frete  R$ 12</text><path d=\"M-130 50H130\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"6\"/><text x=\"-125\" y=\"100\" font-size=\"34\" text-anchor=\"start\" fill=\"#22141f\" font-weight=\"900\">TOTAL  R$ 40</text>",
     "partes": []
-   }
+   },
+   "cortes": [
+    {
+     "quando": "você",
+     "fundo": "padaria"
+    }
+   ]
   }
  ]
 }
