@@ -1,0 +1,14 @@
+{
+ "instagram": {
+  "status": "ERRO",
+  "tentativas": 1,
+  "erro": "HTTP 400 Request processing failed",
+  "quando": "2026-12-30T18:35:21.553Z"
+ },
+ "tiktok": {
+  "status": "ERRO",
+  "tentativas": 1,
+  "erro": "tiktok: ERRO início do envio TikTok: HTTP 400 {\"error\":{\"code\":\"invalid_params\",\"message\":\"The chunk size is invalid\",\"log_id\":\"202612310235228FB55CBAC134BEDBDE3F\"}}",
+  "quando": "2026-12-30T18:35:22.954Z"
+ }
+}
