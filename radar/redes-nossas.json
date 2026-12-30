@@ -1342,7 +1342,7 @@
   },
   "7722607576680221973": {
    "rede": "tiktok",
-   "views": 151,
+   "views": 152,
    "likes": 8,
    "comentarios": 0,
    "compart": 0,
@@ -1752,7 +1752,7 @@
   },
   "7724000028573863186": {
    "rede": "tiktok",
-   "views": 90,
+   "views": 91,
    "likes": 7,
    "comentarios": 0,
    "compart": 0,
@@ -1802,7 +1802,7 @@
   },
   "7723864875268672769": {
    "rede": "tiktok",
-   "views": 253,
+   "views": 255,
    "likes": 14,
    "comentarios": 0,
    "compart": 0,
@@ -1812,7 +1812,7 @@
   },
   "7723752030879190290": {
    "rede": "tiktok",
-   "views": 213,
+   "views": 216,
    "likes": 11,
    "comentarios": 0,
    "compart": 0,
@@ -1879,14 +1879,14 @@
   },
   "7724370963051203861": {
    "rede": "tiktok",
-   "views": 64,
+   "views": 65,
    "likes": 3,
    "comentarios": 0,
    "compart": 0
   },
   "7724308704270699783": {
    "rede": "tiktok",
-   "views": 129,
+   "views": 132,
    "likes": 6,
    "comentarios": 0,
    "compart": 0
@@ -1900,68 +1900,103 @@
   },
   "7724092025334680838": {
    "rede": "tiktok",
-   "views": 71,
+   "views": 72,
    "likes": 4,
    "comentarios": 0,
    "compart": 0
   },
   "7724371038808657153": {
    "rede": "tiktok",
-   "views": 150,
+   "views": 160,
    "likes": 13,
    "comentarios": 1,
    "compart": 0
   },
   "7724308810810101012": {
    "rede": "tiktok",
-   "views": 132,
-   "likes": 7,
+   "views": 133,
+   "likes": 8,
    "comentarios": 0,
    "compart": 0
   },
   "7724145636307913985": {
    "rede": "tiktok",
-   "views": 301,
-   "likes": 20,
+   "views": 305,
+   "likes": 21,
    "comentarios": 1,
    "compart": 0
   },
   "7724123027335695617": {
    "rede": "tiktok",
-   "views": 265,
-   "likes": 15,
+   "views": 331,
+   "likes": 21,
    "comentarios": 0,
    "compart": 0
   },
   "7724493899141500168": {
    "rede": "tiktok",
-   "views": 81,
+   "views": 87,
    "likes": 4,
    "comentarios": 0,
    "compart": 0
   },
   "7724463488080317697": {
    "rede": "tiktok",
-   "views": 76,
+   "views": 82,
    "likes": 2,
    "comentarios": 0,
    "compart": 0
   },
   "7724679892381470004": {
    "rede": "tiktok",
-   "views": 26,
-   "likes": 3,
+   "views": 86,
+   "likes": 8,
    "comentarios": 0,
    "compart": 0
   },
   "7724680039568117044": {
    "rede": "tiktok",
-   "views": 19,
-   "likes": 0,
+   "views": 117,
+   "likes": 6,
+   "comentarios": 0,
+   "compart": 0
+  },
+  "7724834571535109397": {
+   "rede": "tiktok",
+   "views": 83,
+   "likes": 6,
+   "comentarios": 0,
+   "compart": 0
+  },
+  "7724788749577588020": {
+   "rede": "tiktok",
+   "views": 193,
+   "likes": 30,
+   "comentarios": 1,
+   "compart": 1
+  },
+  "7724742382050217234": {
+   "rede": "tiktok",
+   "views": 58,
+   "likes": 6,
+   "comentarios": 0,
+   "compart": 0
+  },
+  "7724865293213781269": {
+   "rede": "tiktok",
+   "views": 67,
+   "likes": 1,
+   "comentarios": 0,
+   "compart": 0
+  },
+  "7724742345601666305": {
+   "rede": "tiktok",
+   "views": 70,
+   "likes": 1,
    "comentarios": 0,
    "compart": 0
   }
  },
- "quando": "2026-12-29T12:59:41.519Z",
- "erro": "Buffer: Buffer HTTP 429 (libera em 19335 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit:"
+ "quando": "2026-12-30T07:09:17.618Z",
+ "erro": "Buffer: Buffer HTTP 429 (libera em 18246 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit:"
 }
