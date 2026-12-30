@@ -4,6 +4,20 @@
  "agendamento_provado": true,
  "videos": [
   {
+   "quando": "2027-01-06 11:00",
+   "titulo": "Um ano escolhendo roupa no armário escuro",
+   "produto": "Luz noturna com sensor",
+   "produto_id": "1737142172522416041",
+   "preco": "R$ 49,00",
+   "link_produto": "https://shop.tiktok.com/br/pdp/1737142172522416041",
+   "link_video": "",
+   "status": "agendado",
+   "legenda": "Um ano escolhendo roupa no armário escuro 🧦🦖 Você escolhe no claro ou pega a de cima da pilha? História inventada, produto de verdade no carrinho laranja. #achadinhos #casa #tiktokshop",
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
    "quando": "2027-01-05 11:00",
    "titulo": "Um ano com o cabo do carregador solto no carro",
    "produto": "Carregador de carro 4 em 1",
@@ -386,7 +400,7 @@
    "id": "1737142172522416041",
    "preco": "R$ 49,00",
    "link": "https://shop.tiktok.com/br/pdp/1737142172522416041",
-   "uso": "na fila"
+   "uso": "1 vídeo agendado para 06/01"
   },
   {
    "nome": "Kit 6 sensores de lâmpada",
