@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-30T16:44:42.284Z",
+ "gerado": "2026-12-30T18:37:43.785Z",
  "status": "atencao",
  "buffer": {
   "quando": "2026-12-30T13:24:03.052Z",
@@ -45,7 +45,7 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "6 agendado(s)",
+   "detalhe": "7 agendado(s)",
    "grave": false
   },
   {
@@ -93,7 +93,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 0 h",
+   "detalhe": "atualizado há 2 h",
    "grave": false
   }
  ]
