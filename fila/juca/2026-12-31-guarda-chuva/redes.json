@@ -1,0 +1,14 @@
+{
+ "tiktok_corte1": {
+  "status": "AGENDADO",
+  "via": "buffer",
+  "post_id": "6b34d7ef816c717eb7955f1e",
+  "quando": "2027-01-01T15:00:00.000Z"
+ },
+ "tiktok_corte2": {
+  "status": "AGENDADO",
+  "via": "buffer",
+  "post_id": "6b34d7f1131484acae719072",
+  "quando": "2027-01-01T23:00:00.000Z"
+ }
+}
