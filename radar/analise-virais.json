@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-30T10:40:00-03:00",
- "resumo": "Hoje os mais fortes foram uma ordem curta no título (trança, 91 vezes o normal) no Lendas e uma ideia difícil explicada com um objeto (a ponte, 319 vezes) no Nico. As capas não abriram daqui e só um vídeo foi ouvido pelo radar. Não teve vaga para vídeo extra hoje nos dois canais.",
+ "quando": "2026-12-31T10:20:00-03:00",
+ "resumo": "Hoje os mais fortes foram uma ordem pequena que dá errado (dentista, 438 vezes o normal e 2.379 comentários) e a escolha impossível de mãe (3,9 milhões) no Lendas, e a frase que tira a culpa de quem ganha pouco (37 vezes o normal) no Nico. As capas não abriram daqui. Não teve vaga para vídeo extra hoje: o Lendas já tem 15:00 ocupado e 8 envios, e o Nico já tem 6 envios com 21:00 ocupado.",
  "videos": {
   "https://youtu.be/uhNPsvXk4B8": {
    "canal": "lendas",
@@ -190,6 +190,78 @@
    "musica": "Não foi medido: o radar ainda não ouviu este vídeo.",
    "porque": "9 milhões de views, 30 vezes o normal. A pessoa imagina o corpo mudando ano a ano.",
    "usar": "Encaixa no nicho do treino extremo: uma regra física exagerada desde pequeno, com a idade na tela."
+  },
+  "https://youtu.be/rx4C0WI1z8I": {
+   "canal": "lendas",
+   "capa": "Não consegui abrir a capa (a imagem não abriu daqui: o acesso ao i.ytimg.com foi bloqueado).",
+   "titulo": "Uma ordem pequena e normal (\"só falar A\") que promete dar errado, com 💀 no fim. Curto e sem contar o que acontece.",
+   "hashtags": "#humor #historinha #animação",
+   "musica": "Não foi medido: o radar ainda não ouviu este vídeo.",
+   "porque": "1,4 milhão de views, 438 vezes o normal e 2.379 comentários em 16 segundos: a pessoa assiste de novo para ver o desastre.",
+   "usar": "Abertura com uma ordem simples que vira problema logo no primeiro segundo. Bom para o nicho do corpo com limite."
+  },
+  "https://youtu.be/b4gNGo-PaVc": {
+   "canal": "lendas",
+   "capa": "Não consegui abrir a capa (a imagem não abriu daqui: o acesso ao i.ytimg.com foi bloqueado).",
+   "titulo": "Pergunta \"E se...\" com escolha impossível de família (salvar só um filho) e a promessa \"o final ninguém espera\".",
+   "hashtags": "#shorts #animação #comédia #irmãos #mãe",
+   "musica": "Não foi medido: o radar ainda não ouviu este vídeo.",
+   "porque": "3,9 milhões de views, 139 vezes o normal: escolha de mãe mexe com todo mundo e obriga a ver até o fim.",
+   "usar": "Uma escolha de família com preço dos dois lados, resolvida por uma pista do começo. Combina com o nicho de idade ou família trocada."
+  },
+  "https://www.tiktok.com/@contos.de.palitoo/video/7724498877025504530": {
+   "canal": "lendas",
+   "capa": "Não consegui abrir a capa (vídeo do TikTok, a imagem não vem no radar).",
+   "titulo": "Regra de corpo em primeira pessoa (ela só enxerga segurando a minha mão), sem \"Nessa cidade\".",
+   "hashtags": "#viral #viralvideo #fy #fyp",
+   "musica": "Voz própria, com som de fundo contínuo baixo (-14 dB).",
+   "porque": "134 mil views, 9,8 vezes o normal, 34 cortes por minuto: a regra é de amor e cria um preço (soltar a mão é ficar no escuro). Vira 5 vezes em 92 segundos.",
+   "usar": "Regra que liga duas pessoas pelo corpo, com perda real se separar. Ritmo de corte muito rápido, que vale copiar."
+  },
+  "https://www.instagram.com/reel/DhYeRqlSLg0/": {
+   "canal": "nico",
+   "capa": "Não consegui abrir a capa (Reel do Instagram, a imagem não vem no radar).",
+   "titulo": "Frase que corrige uma crença (\"não precisa ganhar mais, precisa parar de esperar sobrar\").",
+   "hashtags": "Não usa hashtag.",
+   "musica": "Não foi medido: o radar ainda não ouviu este vídeo.",
+   "porque": "767 mil views, 37 vezes o normal: tira a culpa de quem ganha pouco e dá uma ação simples.",
+   "usar": "Personagem que espera sobrar no fim do mês e nunca sobra, até guardar primeiro. Serve para o nicho do número que dobra, com a conta na tela."
+  },
+  "https://www.tiktok.com/@nathfinancas/video/7719958392822828306": {
+   "canal": "nico",
+   "capa": "Não consegui abrir a capa (vídeo do TikTok, a imagem não vem no radar).",
+   "titulo": "Escolha entre duas coisas certas (guardar ou pagar dívida) com resposta que surpreende.",
+   "hashtags": "Não usa hashtag.",
+   "musica": "Voz própria, sem som de outra pessoa; o fundo não foi medido.",
+   "porque": "26 vezes o normal e 170 curtidas por mil: a resposta vai contra o que a pessoa acha (guardar antes), e o motivo é o imprevisto.",
+   "usar": "Dois personagens com o mesmo dinheiro: um paga tudo, o outro guarda um pouco. Vem um imprevisto e só um aguenta. Combina com o nicho mesmo começo, escolhas diferentes."
+  },
+  "https://youtu.be/lG_-o_E7Kmk": {
+   "canal": "nico",
+   "capa": "Não consegui abrir a capa (a imagem não abriu daqui: o acesso ao i.ytimg.com foi bloqueado).",
+   "titulo": "\"POV: você começa a fazer rolo com R$ 1 mil\": valor na tela e uma meta de crescer.",
+   "hashtags": "Não usa hashtag.",
+   "musica": "Não foi medido: o radar ainda não ouviu este vídeo.",
+   "porque": "83 mil views, 23 vezes o normal, com 10 minutos: a pessoa quer ver quanto o dinheiro vira em cada troca.",
+   "usar": "Contagem de dinheiro que muda a cada cena, com um erro que custa caro no meio. Para o nicho do número que dobra."
+  },
+  "https://youtu.be/T-6pn7vGoHo": {
+   "canal": "juca",
+   "capa": "Não consegui abrir a capa (a imagem não abriu daqui: o acesso ao i.ytimg.com foi bloqueado).",
+   "titulo": "\"E se todo mundo fosse pago em segredo para te deixar calmo?\": o mundo inteiro mente só para você.",
+   "hashtags": "Não usa hashtag.",
+   "musica": "Não foi medido: o radar ainda não ouviu este vídeo.",
+   "porque": "4,2 milhões de views, 14 vezes o normal: a pessoa se imagina descobrindo o segredo e se pergunta quem da vida dela está fingindo.",
+   "usar": "\"E se você...?\" em que todos à sua volta escondem uma coisa, com as pistas aparecendo uma por uma. Encaixa no lugar errado."
+  },
+  "https://youtu.be/Y620nCmDu60": {
+   "canal": "juca",
+   "capa": "Não consegui abrir a capa (a imagem não abriu daqui: o acesso ao i.ytimg.com foi bloqueado).",
+   "titulo": "\"E se\" + identidade secreta descoberta pela turma da escola (excursão para a sua base).",
+   "hashtags": "#whatif #stickman #animation",
+   "musica": "Não foi medido: o radar ainda não ouviu este vídeo.",
+   "porque": "1,2 milhão de views, 38 vezes o normal: o prazer de ver a escola descobrir quem você é de verdade.",
+   "usar": "Você esconde um segredo grande e a turma entra no lugar dele. Serve para o nicho do treino extremo, com a vida dupla."
   }
  }
 }
