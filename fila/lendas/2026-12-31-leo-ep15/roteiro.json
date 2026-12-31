@@ -1,0 +1,454 @@
+{
+ "serie": "leo",
+ "modelo": "cidade",
+ "episodio": 15,
+ "instagram": true,
+ "gancho": "numero",
+ "titulo": "O Novo Léo: dia 15",
+ "musica": "alegre",
+ "capa": {
+  "texto": "ELE AFOGOU|A LAVANDA",
+  "cena": 5,
+  "quem": "leo",
+  "objeto": null
+ },
+ "placar": [
+  [
+   "DIA",
+   "15/30"
+  ],
+  [
+   "COFRE",
+   "R$ 35,50",
+   "verde"
+  ],
+  [
+   "BAILE EM",
+   "16 dias"
+  ]
+ ],
+ "cofre": {
+  "total_contado": 980.5,
+  "entrou": 9,
+  "gastou": 20,
+  "sobrou": 15.5
+ },
+ "leo": {
+  "sujo": false,
+  "cabelo": "cortado",
+  "roupa": "camiseta",
+  "mosca": false
+ },
+ "votacao": {
+  "quem": "leo",
+  "A": {
+   "fala": "compra uma gravata usada por dez reais pra pedir emprego.",
+   "carta": [
+    "Gravata",
+    "usada"
+   ],
+   "icone": "presente"
+  },
+  "B": {
+   "fala": "oferece carregar as flores da Clara na feira, de graça.",
+   "carta": [
+    "Carregar",
+    "as flores"
+   ],
+   "icone": "coracao"
+  }
+ },
+ "textos": {
+  "shorts_titulo": "O Léo regou a lavanda 3 vezes por dia e ela se afogou 🌿",
+  "descricao": "O Léo gastou R$ 20 num vaso de lavanda e regou até afogar. A Clara ensinou o jeito certo, e a primeira conversa de verdade dos dois começou ali. Gravata usada ou carregar as flores da Clara? Comenta A ou B.\nO dinheiro do Léo é de mentirinha e só existe no desenho.\n#desenhoanimado #novelaanimada #historiasanimadas",
+  "tags": [
+   "desenho animado",
+   "novela animada",
+   "história animada",
+   "o novo léo",
+   "vocês decidem",
+   "comédia",
+   "lavanda"
+  ],
+  "tiktok": "O Léo gastou R$ 20 num vaso e afogou a lavanda 🌿 Comenta A ou B! #desenhoanimado #novelaanimada"
+ },
+ "cenas": [
+  {
+   "fala": "Vinte reais num vaso, e a lavanda já virou sopa!",
+   "quem": "leo",
+   "destaque": [
+    "Vinte",
+    "sopa"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-50 20H50L36 100H-36Z\" fill=\"#d9794b\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-58\" y=\"0\" width=\"116\" height=\"26\" rx=\"8\" fill=\"#e8895a\" stroke=\"#22141f\" stroke-width=\"10\"/><path d=\"M0 0V-60M0 -20L-30 -50M0 -30L28 -64\" stroke=\"#22141f\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"0\" cy=\"-66\" r=\"14\" fill=\"#9aa05a\" stroke=\"#22141f\" stroke-width=\"7\"/><circle cx=\"-32\" cy=\"-56\" r=\"12\" fill=\"#9aa05a\" stroke=\"#22141f\" stroke-width=\"7\"/><circle cx=\"30\" cy=\"-70\" r=\"12\" fill=\"#9aa05a\" stroke=\"#22141f\" stroke-width=\"7\"/>",
+     "lugar": "alto_direita",
+     "quando": "vaso"
+    }
+   ],
+   "camera": "rosto",
+   "tranco": {
+    "quando": "sopa"
+   }
+  },
+  {
+   "fala": "Vocês juntaram nove reais!",
+   "destaque": [
+    "juntaram",
+    "nove"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 9",
+    "cor": "verde",
+    "quando": "nove"
+   },
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 35,50",
+     "cor": "verde",
+     "quando": "reais"
+    }
+   }
+  },
+  {
+   "fala": "Lavanda no vaso, vinte reais. Rega pouco, que ela é brava.",
+   "quem": "joca",
+   "destaque": [
+    "Lavanda",
+    "pouco"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "joca",
+     "pose": "confiante",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-50 20H50L36 100H-36Z\" fill=\"#d9794b\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-58\" y=\"0\" width=\"116\" height=\"26\" rx=\"8\" fill=\"#e8895a\" stroke=\"#22141f\" stroke-width=\"10\"/><path d=\"M0 0V-60M0 -20L-30 -50M0 -30L28 -64\" stroke=\"#22141f\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"0\" cy=\"-66\" r=\"14\" fill=\"#7ccf6a\" stroke=\"#22141f\" stroke-width=\"7\"/><circle cx=\"-32\" cy=\"-56\" r=\"12\" fill=\"#7ccf6a\" stroke=\"#22141f\" stroke-width=\"7\"/><circle cx=\"30\" cy=\"-70\" r=\"12\" fill=\"#7ccf6a\" stroke=\"#22141f\" stroke-width=\"7\"/>",
+     "lugar": "alto",
+     "quando": "Lavanda"
+    }
+   ]
+  },
+  {
+   "fala": "Pagou vinte, e sobraram quinze e meio.",
+   "destaque": [
+    "vinte",
+    "meio"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ],
+   "grande": {
+    "texto": "- R$ 20",
+    "cor": "vermelho",
+    "quando": "vinte"
+   },
+   "placar": {
+    "COFRE": {
+     "texto": "R$ 15,50",
+     "cor": "amarelo",
+     "quando": "meio"
+    }
+   }
+  },
+  {
+   "fala": "De manhã, regou. De tarde, regou. De noite, regou. Glub!",
+   "destaque": [
+    "regou",
+    "Glub"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 -50C30 -10 36 20 0 36C-36 20 -30 -10 0 -50Z\" fill=\"#6fb8ff\" stroke=\"#22141f\" stroke-width=\"9\"/>",
+     "lugar": "alto_esquerda",
+     "quando": "manhã"
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 -50C30 -10 36 20 0 36C-36 20 -30 -10 0 -50Z\" fill=\"#6fb8ff\" stroke=\"#22141f\" stroke-width=\"9\"/>",
+     "lugar": "alto",
+     "quando": "tarde"
+    },
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 -50C30 -10 36 20 0 36C-36 20 -30 -10 0 -50Z\" fill=\"#6fb8ff\" stroke=\"#22141f\" stroke-width=\"9\"/>",
+     "lugar": "alto_direita",
+     "quando": "noite"
+    }
+   ]
+  },
+  {
+   "fala": "A lavanda caiu de lado. Igualzinha à flor murcha da Clara.",
+   "destaque": [
+    "caiu",
+    "murcha"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "susto"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M-50 20H50L36 100H-36Z\" fill=\"#d9794b\" stroke=\"#22141f\" stroke-width=\"10\"/><rect x=\"-58\" y=\"0\" width=\"116\" height=\"26\" rx=\"8\" fill=\"#e8895a\" stroke=\"#22141f\" stroke-width=\"10\"/><path d=\"M0 0V-60M0 -20L-30 -50M0 -30L28 -64\" stroke=\"#22141f\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"0\" cy=\"-66\" r=\"14\" fill=\"#b59a6a\" stroke=\"#22141f\" stroke-width=\"7\"/><circle cx=\"-32\" cy=\"-56\" r=\"12\" fill=\"#b59a6a\" stroke=\"#22141f\" stroke-width=\"7\"/><circle cx=\"30\" cy=\"-70\" r=\"12\" fill=\"#b59a6a\" stroke=\"#22141f\" stroke-width=\"7\"/>",
+     "lugar": "alto_direita",
+     "quando": "caiu"
+    }
+   ],
+   "tranco": {
+    "quando": "caiu"
+   }
+  },
+  {
+   "fala": "Fio, Gel, Pente, o que eu faço? Ela morreu!",
+   "quem": "leo",
+   "destaque": [
+    "faço",
+    "morreu"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": "alto_esquerda",
+     "quando": "Fio"
+    },
+    {
+     "tipo": "pintinho",
+     "lugar": "alto",
+     "quando": "Gel"
+    },
+    {
+     "tipo": "pintinho",
+     "lugar": "alto_direita",
+     "quando": "Pente"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Léo, regar demais é gostar com pressa. A planta se afoga.",
+   "quem": "clara",
+   "destaque": [
+    "demais",
+    "pressa"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "vergonha",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Eu nunca tive planta. Só tive pintinho e um bolso.",
+   "quem": "leo",
+   "destaque": [
+    "nunca",
+    "bolso"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "vergonha"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Então fica. Sol, pouca água e paciência. Eu te ensino.",
+   "quem": "clara",
+   "destaque": [
+    "Sol",
+    "paciência"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Ela pôs a mão sobre a dele no regador. Só um fiozinho de água.",
+   "destaque": [
+    "mão",
+    "fiozinho"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "desenho",
+     "svg": "<path d=\"M0 -50C30 -10 36 20 0 36C-36 20 -30 -10 0 -50Z\" fill=\"#6fb8ff\" stroke=\"#22141f\" stroke-width=\"9\"/>",
+     "lugar": "alto",
+     "quando": "fiozinho"
+    }
+   ]
+  },
+  {
+   "fala": "E conversaram de verdade, pela primeira vez. Quase uma hora.",
+   "destaque": [
+    "conversaram",
+    "hora"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "direita"
+    },
+    {
+     "quem": "leo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    }
+   ],
+   "pausa": 0.4
+  },
+  {
+   "fala": "Do bolso dela, a flor murcha espiou outra vez.",
+   "destaque": [
+    "bolso",
+    "murcha"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "clara",
+     "pose": "feliz"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Cada curtida sua vale um real no meu cofre!",
+   "quem": "leo",
+   "destaque": [
+    "curtida",
+    "real"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "feliz"
+    }
+   ]
+  },
+  {
+   "fala": "Com quinze e meio: gravata pra pedir emprego, ou carregar flor de graça?",
+   "destaque": [
+    "gravata",
+    "carregar"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "pensa"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pintinho",
+     "lugar": "alto_esquerda"
+    }
+   ]
+  },
+  {
+   "fala": "Foi assim que o Léo pagou vinte reais num vaso e afogou a lavanda. Mas a Clara ficou pra ensinar!",
+   "destaque": [
+    "vinte",
+    "ensinar"
+   ],
+   "fundo": "cidade",
+   "personagens": [
+    {
+     "quem": "leo",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "clara",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,610 @@
+{
+ "serie": "padaria",
+ "modelo": "cidade",
+ "avulso": true,
+ "instagram": true,
+ "gancho": "na_minha_cidade",
+ "formatos": [
+  "9x16",
+  "16x9"
+ ],
+ "titulo": "Esperei sobrar do salário de R$ 2.000. Nunca sobrou nada",
+ "musica": "alegre",
+ "capa": {
+  "texto": "SOBROU|ZERO",
+  "cena": 11,
+  "quem": "davi",
+  "pose": "nervoso",
+  "objeto": {
+   "tipo": "desenho",
+   "svg": "<rect x=\"-150\" y=\"-90\" width=\"300\" height=\"190\" rx=\"24\" fill=\"#b5651d\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-150 -30H150\" stroke=\"#22141f\" stroke-width=\"8\"/><circle cx=\"90\" cy=\"30\" r=\"20\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"-30\" y=\"50\" font-size=\"64\" text-anchor=\"middle\" fill=\"#fffaf0\" font-weight=\"900\">R$ 0</text>"
+  }
+ },
+ "textos": {
+  "youtube_titulo": "Todo mês eu jurava guardar o que sobra. Sobrava R$ 0",
+  "shorts_titulo": "Esperei sobrar do salário de R$ 2.000. Nunca sobrou nada 💸",
+  "descricao": "O Davi recebeu R$ 2.000, jurou guardar o que sobrasse e viu R$ 370 sumirem em pizza, corrida e lanche. A Dona Cida mostra o jeito de guardar primeiro e gastar depois.\nNo dia do salário, quem recebe primeiro: você ou as contas? Comenta aí.\nValores ilustrativos, não é recomendação de investimento.\n#guardardinheiro #salario #dinheiro #educacaofinanceira #desenhoanimado",
+  "tags": [
+   "guardar dinheiro",
+   "salário",
+   "sobra do mês",
+   "cheque especial",
+   "dinheiro",
+   "educação financeira",
+   "desenho animado",
+   "economizar",
+   "finanças",
+   "padaria da cida"
+  ],
+  "tiktok": "Esperei sobrar do salário. Nunca sobrou nada 💸 #guardardinheiro #salario #dinheiro"
+ },
+ "cenas": [
+  {
+   "fala": "Sete da noite, dia cinco. Não espere sobrar.",
+   "quem": "teo",
+   "fundo": "raios:amarelo",
+   "destaque": [
+    "Não",
+    "sobrar"
+   ],
+   "hora": "19:00",
+   "close": {
+    "svg": "<rect x=\"-150\" y=\"-200\" width=\"300\" height=\"400\" rx=\"14\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><rect x=\"-150\" y=\"-200\" width=\"300\" height=\"76\" rx=\"14\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-144\" font-size=\"40\" text-anchor=\"middle\" fill=\"#22141f\" font-weight=\"900\">BANCO</text><text x=\"0\" y=\"-50\" font-size=\"34\" text-anchor=\"middle\" fill=\"#22141f\" font-weight=\"900\">SALÁRIO</text><text x=\"0\" y=\"16\" font-size=\"46\" text-anchor=\"middle\" fill=\"#1f6b3a\" font-weight=\"900\">R$ 2.000</text><text x=\"0\" y=\"82\" font-size=\"34\" text-anchor=\"middle\" fill=\"#d3261d\" font-weight=\"900\">SOBRA?</text>",
+    "tam": 1.9,
+    "partes": [
+     {
+      "svg": "<g transform=\"rotate(-12)\"><rect x=\"-190\" y=\"-56\" width=\"380\" height=\"112\" rx=\"16\" fill=\"#fff\" stroke=\"#d3261d\" stroke-width=\"14\"/><text x=\"0\" y=\"24\" font-size=\"84\" text-anchor=\"middle\" fill=\"#d3261d\" font-weight=\"900\">NÃO!</text></g>",
+      "quando": "sobrar",
+      "y": 110,
+      "faz": "carimba"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Senão, o salário inteiro some antes do dia vinte.",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "inteiro",
+    "some"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "susto"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 2.000",
+    "cor": "vermelho",
+    "quando": "inteiro"
+   },
+   "tranco": {
+    "quando": "some"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Nesta cidade, o Davi jurou guardar só o que sobrasse.",
+   "quem": "teo",
+   "fundo": "rua",
+   "destaque": [
+    "Davi",
+    "sobrasse"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Caiu o salário! Dois mil reais. O que sobrar, eu guardo!",
+   "quem": "davi",
+   "fundo": "padaria",
+   "destaque": [
+    "Dois",
+    "guardo"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "comemora",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "normal",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "Primeira moeda do dia, no pote. Depois eu abro o caixa.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "Primeira",
+    "pote"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto",
+   "close": {
+    "svg": "<path d=\"M-90 -80H90L80 120Q0 150 -80 120Z\" fill=\"#cfeeff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><rect x=\"-100\" y=\"-120\" width=\"200\" height=\"44\" rx=\"12\" fill=\"#d9794b\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"50\" font-size=\"64\" text-anchor=\"middle\" fill=\"#1f6b3a\" font-weight=\"900\">EU</text>",
+    "tam": 1.5,
+    "partes": [
+     {
+      "svg": "<circle r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"12\" font-size=\"36\" text-anchor=\"middle\" fill=\"#22141f\" font-weight=\"900\">1</text>",
+      "x": 0,
+      "y": -170,
+      "quando": "moeda",
+      "faz": "pinga"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Que mania, Dona Cida! Eu guardo o que sobra.",
+   "quem": "davi",
+   "fundo": "padaria",
+   "destaque": [
+    "mania",
+    "sobra"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "feliz",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "cida",
+     "pose": "explica",
+     "lugar": "direita"
+    }
+   ]
+  },
+  {
+   "fala": "Aluguel, mil. Luz, cento e oitenta. Mercado, quatrocentos e cinquenta.",
+   "quem": "cida",
+   "fundo": "cozinha",
+   "destaque": [
+    "Aluguel",
+    "mercado"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Aluguel",
+      "- 1.000"
+     ],
+     [
+      "Luz",
+      "- 180"
+     ],
+     [
+      "Mercado",
+      "- 450"
+     ]
+    ],
+    "total": "SOBRAM R$ 370"
+   }
+  },
+  {
+   "fala": "Trezentos e setenta! Dá pra uma pizza.",
+   "quem": "davi",
+   "fundo": "sala",
+   "destaque": [
+    "Trezentos",
+    "pizza"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pizza",
+     "lugar": "alto_direita",
+     "quando": "pizza"
+    }
+   ]
+  },
+  {
+   "fala": "Pizza, sessenta e oito. Corrida de carro, cinquenta e dois.",
+   "quem": "davi",
+   "fundo": "rua",
+   "destaque": [
+    "sessenta",
+    "cinquenta"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "normal"
+    }
+   ],
+   "grande": {
+    "texto": "- R$ 120",
+    "cor": "vermelho",
+    "quando": "cinquenta"
+   }
+  },
+  {
+   "fala": "Jogo novo, cento e vinte. Lanchinhos, cento e trinta.",
+   "quem": "davi",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Jogo",
+    "Lanchinhos"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "confiante"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "celular",
+     "lugar": "alto_esquerda",
+     "quando": "Jogo"
+    }
+   ],
+   "grande": {
+    "texto": "- R$ 250",
+    "cor": "vermelho",
+    "quando": "Lanchinhos"
+   }
+  },
+  {
+   "fala": "Dia trinta. Quanto sobrou, Davi?",
+   "quem": "teo",
+   "fundo": "sala_noite",
+   "destaque": [
+    "trinta",
+    "sobrou"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "susto"
+    }
+   ],
+   "hora": "23:00",
+   "camera": "aproxima",
+   "pausa": 0.4
+  },
+  {
+   "fala": "Zero. Zero reais. Eu juro que tinha trezentos e setenta!",
+   "quem": "davi",
+   "fundo": "sala_noite",
+   "destaque": [
+    "Zero",
+    "juro"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "nervoso"
+    }
+   ],
+   "close": {
+    "svg": "<rect x=\"-150\" y=\"-90\" width=\"300\" height=\"190\" rx=\"24\" fill=\"#b5651d\" stroke=\"#22141f\" stroke-width=\"12\"/><path d=\"M-150 -30H150\" stroke=\"#22141f\" stroke-width=\"8\"/><circle cx=\"90\" cy=\"30\" r=\"20\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"8\"/><text x=\"-30\" y=\"50\" font-size=\"64\" text-anchor=\"middle\" fill=\"#fffaf0\" font-weight=\"900\">R$ 0</text>",
+    "tam": 1.5,
+    "partes": []
+   },
+   "tranco": {
+    "quando": "Zero"
+   }
+  },
+  {
+   "fala": "Filho, a geladeira pifou. Preciso de quatrocentos reais.",
+   "quem": "sonia",
+   "fundo": "sala",
+   "destaque": [
+    "geladeira",
+    "quatrocentos"
+   ],
+   "personagens": [
+    {
+     "quem": "sonia",
+     "pose": "triste",
+     "lugar": "direita"
+    },
+    {
+     "quem": "davi",
+     "pose": "susto",
+     "lugar": "esquerda"
+    }
+   ],
+   "grande": {
+    "texto": "R$ 400",
+    "cor": "vermelho",
+    "quando": "quatrocentos"
+   }
+  },
+  {
+   "fala": "Peguei no cheque especial. Em um mês, trinta e dois de juros.",
+   "quem": "davi",
+   "fundo": "sala_noite",
+   "destaque": [
+    "cheque",
+    "juros"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "vergonha"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Emprestou",
+      "400"
+     ],
+     [
+      "Juros",
+      "+ 32"
+     ]
+    ],
+    "total": "DEVE R$ 432"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Eu trabalho o mês inteiro e nunca sobra nada. Desisti.",
+   "quem": "davi",
+   "fundo": "rua_noite",
+   "destaque": [
+    "nunca",
+    "Desisti"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "triste"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Dia cinco. Davi, o pote! Olha a minha primeira moeda.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "pote",
+    "primeira"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "aponta",
+     "lugar": "direita"
+    },
+    {
+     "quem": "davi",
+     "pose": "pensa",
+     "lugar": "esquerda"
+    }
+   ],
+   "close": {
+    "svg": "<path d=\"M-90 -80H90L80 120Q0 150 -80 120Z\" fill=\"#cfeeff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><rect x=\"-100\" y=\"-120\" width=\"200\" height=\"44\" rx=\"12\" fill=\"#d9794b\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"50\" font-size=\"64\" text-anchor=\"middle\" fill=\"#1f6b3a\" font-weight=\"900\">EU</text>",
+    "tam": 1.5,
+    "partes": [
+     {
+      "svg": "<circle r=\"34\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"12\" font-size=\"36\" text-anchor=\"middle\" fill=\"#22141f\" font-weight=\"900\">1</text>",
+      "x": 0,
+      "y": -170,
+      "quando": "moeda",
+      "faz": "pinga"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Eu não espero sobrar, Davi. Sobra não existe. Eu me pago primeiro.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "sobrar",
+    "primeiro"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante"
+    }
+   ],
+   "camera": "rosto"
+  },
+  {
+   "fala": "Estava na minha cara! A moeda era o plano!",
+   "quem": "davi",
+   "fundo": "padaria",
+   "destaque": [
+    "cara",
+    "plano"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "susto"
+    }
+   ],
+   "tranco": {
+    "quando": "plano"
+   },
+   "camera": "aproxima"
+  },
+  {
+   "fala": "Caiu o salário. Antes do aluguel, duzentos e cinquenta pro pote!",
+   "quem": "davi",
+   "fundo": "sala",
+   "destaque": [
+    "antes",
+    "pote"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "confiante"
+    }
+   ],
+   "grande": {
+    "texto": "- R$ 250",
+    "cor": "verde",
+    "quando": "duzentos"
+   }
+  },
+  {
+   "fala": "Dois mil, menos pote, aluguel, luz e mercado. Sobraram cento e vinte.",
+   "quem": "davi",
+   "fundo": "cozinha",
+   "destaque": [
+    "pote",
+    "cento"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "explica"
+    }
+   ],
+   "conta": {
+    "linhas": [
+     [
+      "Salário",
+      "2.000"
+     ],
+     [
+      "Pote",
+      "- 250"
+     ],
+     [
+      "Contas",
+      "- 1.630"
+     ]
+    ],
+    "total": "LIVRE R$ 120"
+   }
+  },
+  {
+   "fala": "Cento e vinte: uma pizza só. E ele aproveitou cada fatia!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "pizza",
+    "fatia"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "feliz"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pizza",
+     "lugar": "alto_direita",
+     "quando": "pizza"
+    }
+   ]
+  },
+  {
+   "fala": "Dois meses depois: quinhentos reais no pote!",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "Dois",
+    "quinhentos"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "comemora"
+    }
+   ],
+   "close": {
+    "svg": "<path d=\"M-90 -80H90L80 120Q0 150 -80 120Z\" fill=\"#cfeeff\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><rect x=\"-100\" y=\"-120\" width=\"200\" height=\"44\" rx=\"12\" fill=\"#d9794b\" stroke=\"#22141f\" stroke-width=\"10\"/><text x=\"0\" y=\"50\" font-size=\"64\" text-anchor=\"middle\" fill=\"#1f6b3a\" font-weight=\"900\">R$ 500</text>",
+    "tam": 1.5,
+    "partes": []
+   }
+  },
+  {
+   "fala": "Pagou os quatrocentos e trinta e dois do cheque especial. Sobraram sessenta e oito.",
+   "quem": "davi",
+   "fundo": "sala",
+   "destaque": [
+    "quatrocentos",
+    "sessenta"
+   ],
+   "personagens": [
+    {
+     "quem": "davi",
+     "pose": "comemora"
+    }
+   ],
+   "carimbo": {
+    "texto": "PAGO",
+    "quando": "quatrocentos"
+   }
+  },
+  {
+   "fala": "Quem guarda só o que sobra não guarda nada.",
+   "quem": "cida",
+   "fundo": "padaria",
+   "destaque": [
+    "guarda",
+    "nada"
+   ],
+   "personagens": [
+    {
+     "quem": "cida",
+     "pose": "confiante",
+     "lugar": "esquerda"
+    },
+    {
+     "quem": "davi",
+     "pose": "feliz",
+     "lugar": "direita"
+    }
+   ],
+   "balcao": true
+  },
+  {
+   "fala": "E você: no dia que o salário cai, quem recebe primeiro?",
+   "quem": "teo",
+   "fundo": "padaria",
+   "destaque": [
+    "você",
+    "primeiro"
+   ],
+   "personagens": [
+    {
+     "quem": "teo",
+     "pose": "aponta"
+    }
+   ],
+   "camera": "rosto"
+  }
+ ]
+}

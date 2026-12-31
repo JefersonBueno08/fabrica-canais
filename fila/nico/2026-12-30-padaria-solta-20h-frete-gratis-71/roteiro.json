@@ -227,6 +227,19 @@
      "lugar": "alto",
      "quando": "patins"
     }
+   ],
+   "cortes": [
+    {
+     "quando": "Sessenta",
+     "fundo": "sala",
+     "personagens": [
+      {
+       "quem": "nina",
+       "pose": "feliz",
+       "lugar": "direita"
+      }
+     ]
+    }
    ]
   },
   {
@@ -815,12 +828,12 @@
    }
   },
   {
-   "fala": "Hoje, onze da noite, o carrinho fica como está. E você: o que já comprou só pra fugir do frete?",
+   "fala": "Hoje, onze da noite, o carrinho fica como está.",
    "quem": "bruna",
    "fundo": "sala_noite",
    "destaque": [
-    "carrinho",
-    "frete"
+    "onze",
+    "carrinho"
    ],
    "personagens": [
     {
@@ -832,13 +845,23 @@
    "close": {
     "svg": "<rect x=\"-150\" y=\"-200\" width=\"300\" height=\"400\" rx=\"14\" fill=\"#fffaf0\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><rect x=\"-150\" y=\"-200\" width=\"300\" height=\"76\" rx=\"14\" fill=\"#ffc21a\" stroke=\"#22141f\" stroke-width=\"10\" stroke-linejoin=\"round\"/><text x=\"0\" y=\"-144\" font-size=\"46\" text-anchor=\"middle\" fill=\"#22141f\" font-weight=\"900\">CARRINHO</text><text x=\"-125\" y=\"-60\" font-size=\"30\" text-anchor=\"start\" fill=\"#22141f\" font-weight=\"900\">Carregador  R$ 28</text><text x=\"-125\" y=\"10\" font-size=\"30\" text-anchor=\"start\" fill=\"#22141f\" font-weight=\"900\">Frete  R$ 12</text><path d=\"M-130 50H130\" fill=\"none\" stroke=\"#22141f\" stroke-width=\"6\"/><text x=\"-125\" y=\"100\" font-size=\"34\" text-anchor=\"start\" fill=\"#22141f\" font-weight=\"900\">TOTAL  R$ 40</text>",
     "partes": []
-   },
-   "cortes": [
+   }
+  },
+  {
+   "fala": "E você: o que já comprou só pra fugir do frete?",
+   "quem": "bruna",
+   "fundo": "sala_noite",
+   "destaque": [
+    "você",
+    "frete"
+   ],
+   "personagens": [
     {
-     "quando": "você",
-     "fundo": "padaria"
+     "quem": "bruna",
+     "pose": "aponta"
     }
-   ]
+   ],
+   "camera": "rosto"
   }
  ]
 }
