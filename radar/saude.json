@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T08:10:45.018Z",
+ "gerado": "2026-12-31T08:25:27.349Z",
  "status": "atencao",
  "buffer": {
   "quando": "2026-12-31T07:52:27.726Z",
@@ -69,7 +69,7 @@
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "6 na fila de produção, nenhum travado",
+   "detalhe": "5 na fila de produção, nenhum travado",
    "grave": false
   },
   {
