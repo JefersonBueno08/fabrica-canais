@@ -1,0 +1,14 @@
+{
+ "instagram": {
+  "status": "ERRO",
+  "tentativas": 1,
+  "erro": "HTTP 400 Request processing failed",
+  "quando": "2026-12-31T23:44:04.772Z"
+ },
+ "tiktok": {
+  "status": "ERRO",
+  "tentativas": 1,
+  "erro": "tiktok: ERRO início do envio TikTok: HTTP 400 {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"2027010107440626082D7C86BBEC411B5F\"}}",
+  "quando": "2026-12-31T23:44:06.887Z"
+ }
+}
