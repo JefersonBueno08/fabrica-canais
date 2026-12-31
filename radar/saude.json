@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T22:06:52.994Z",
+ "gerado": "2026-12-31T23:47:10.838Z",
  "status": "atencao",
  "buffer": {
   "quando": "2026-12-31T21:51:56.800Z",
@@ -27,7 +27,7 @@
   {
    "nome": "Autorização do Instagram",
    "ok": true,
-   "detalhe": "funcionando, vence em 43 dias",
+   "detalhe": "funcionando, vence em 42 dias",
    "grave": false
   },
   {
@@ -45,7 +45,7 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "8 agendado(s)",
+   "detalhe": "7 agendado(s)",
    "grave": false
   },
   {
@@ -93,7 +93,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 5 h",
+   "detalhe": "atualizado há 7 h",
    "grave": false
   }
  ]
