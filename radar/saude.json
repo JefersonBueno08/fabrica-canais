@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-31T07:39:17.326Z",
+ "gerado": "2026-12-31T07:52:29.092Z",
  "status": "atencao",
  "buffer": {
-  "quando": "2026-12-31T01:42:23.735Z",
-  "erro": "Buffer HTTP 429 (libera em 17134 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co"
+  "quando": "2026-12-31T07:52:27.726Z",
+  "erro": "Buffer HTTP 429 (libera em 16763 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co"
  },
  "itens": [
   {
@@ -33,7 +33,7 @@
   {
    "nome": "Buffer (publica no TikTok e no Instagram)",
    "ok": false,
-   "detalhe": "não deu pra conferir: Buffer HTTP 429 (libera em 17134 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co",
+   "detalhe": "não deu pra conferir: Buffer HTTP 429 (libera em 16763 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co",
    "grave": false
   },
   {
@@ -45,7 +45,7 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Lendas do Brasil)",
    "ok": true,
-   "detalhe": "6 agendado(s)",
+   "detalhe": "8 agendado(s)",
    "grave": false
   },
   {
