@@ -1,41 +1,41 @@
 {
- "quando": "2026-12-30T07:55:00-03:00",
- "resumo": "Regra do dia a dia com castigo e perigo de verdade continua ganhando: a Cuca ficou em 69% assistido e o Juca com 3 palavras em 89%. Os vídeos deitados e as compilações seguem quase sem ninguém (de 0 a 179 views). Por isso as próximas ideias têm regra reconhecível, relógio e uma pessoa para salvar.",
+ "quando": "2026-12-31T07:50:00-03:00",
+ "resumo": "Regra do dia a dia com perigo de verdade segue ganhando: o Lendas chega a 1.522 views no melhor vídeo recente e a Cuca tem 69% assistido. No Nico, o panetone fez 1.515 views. No Juca, as histórias em pé passam de 900 views e o deitado quase não chega a ninguém. Vídeos com 2 views e 97% assistido não contam, a base é pequena demais.",
  "canais": {
   "lendas": {
    "certo": [
     {
-     "titulo": "Todo mundo espirra quando falam mal dele",
-     "numero": "2.438 views",
-     "por_que": "Todo mundo já teve essa dúvida. A regra cabe em uma frase e a pessoa pensa nela mesma na hora."
+     "titulo": "Nessa cidade, quando eu durmo, todo mundo me ESQUECE",
+     "numero": "1.522 views",
+     "por_que": "Medo que qualquer um entende em uma frase: perder quem você ama enquanto dorme."
     },
     {
-     "titulo": "Quem deixa a louça suja fica invisível",
-     "numero": "1.610 views",
-     "por_que": "Coisa que toda casa tem, com um castigo absurdo já no título."
+     "titulo": "Toda simpatia funciona só pro vizinho",
+     "numero": "1.340 views",
+     "por_que": "A regra é curta e a pessoa já pensa no vizinho dela."
     },
     {
      "titulo": "A Cuca só entra onde ninguém está cantando (Parte 1)",
-     "numero": "62% assistido",
-     "por_que": "Regra de sobrevivência com perigo de verdade: a pessoa fica para saber se a regra falha."
+     "numero": "1.269 views, 69% assistido",
+     "por_que": "Regra de sobrevivência com perigo real: a pessoa fica para ver se a regra falha."
     }
    ],
    "errado": [
     {
-     "titulo": "A música do rio só toca pra quem está sozinho",
-     "numero": "19 views",
-     "por_que": "É poético, mas não tem risco nem pergunta. Nada obriga a ficar."
+     "titulo": "Nessa cidade, todo relógio parado conta um segredo (Parte 2)",
+     "numero": "4 views, 26% assistido",
+     "por_que": "Quem não viu a Parte 1 não entende. A Parte 2 solta quase não chega a ninguém."
     },
     {
-     "titulo": "As Partes 2 soltas",
-     "numero": "de 4 a 634 views",
-     "por_que": "Quem não viu a Parte 1 não entende o começo. Agora toda parte abre com o perigo e explica a regra em uma frase."
+     "titulo": "Nessa cidade, toda cantiga esquecida vira um bichinho de luz",
+     "numero": "23% assistido",
+     "por_que": "É bonito, mas não tem perigo nem relógio. Nada obriga a ficar."
     }
    ],
    "fazer": [
-    "Terror em que você é o personagem: às 18h, o voto A ou B decide a parte do dia seguinte. Começa em 03/01 com A portaria.",
+    "Regra em uma frase, com perigo na primeira fala.",
     "Gente comum no lugar do Saci e do Lobisomem.",
-    "Sem música: a voz calma e os sons da casa fazem o medo."
+    "Parte 2 só abre bem se repetir o perigo e a regra logo no começo."
    ]
   },
   "nico": {
@@ -43,60 +43,60 @@
     {
      "titulo": "Por que o panetone custa mais hoje do que ontem?",
      "numero": "1.515 views, 67% assistido",
-     "por_que": "Pergunta que a pessoa já fez no mercado naquela semana."
+     "por_que": "Pergunta que a pessoa fez no mercado naquela semana."
     },
     {
-     "titulo": "Ela pagou só cem reais da fatura de quinhentos",
-     "numero": "97% assistido",
-     "por_que": "Começa com um erro comum e dá medo do que vem depois. Quase todo mundo foi até o fim."
+     "titulo": "Na minha cidade, se o dinheiro acaba, chove na sua cabeça",
+     "numero": "1.464 views, 60% assistido",
+     "por_que": "Transforma o aperto do fim do mês em algo que dá para ver."
     },
     {
-     "titulo": "Se o dinheiro acaba, chove na sua cabeça",
-     "numero": "1.464 views",
-     "por_que": "Transforma o aperto do fim do mês em uma coisa que dá para ver."
+     "titulo": "Dois ônibus pra economizar dez centavos compensa?",
+     "numero": "1.039 views, 68% assistido",
+     "por_que": "Dúvida de conta pequena que todo mundo já teve."
     }
    ],
    "errado": [
     {
-     "titulo": "A padaria de uma vez (compilações deitadas)",
-     "numero": "de 0 a 10 views",
-     "por_que": "Quem não viu os dias anteriores não tem motivo para abrir. A história solta, com erro que a pessoa já cometeu, foi muito mais longe."
+     "titulo": "O Téo recebeu metade antes de assar e o pão deu lucro",
+     "numero": "32% assistido",
+     "por_que": "O título já entrega o final, sobra pouco motivo para ficar."
     },
     {
-     "titulo": "O Téo recebeu metade antes de assar",
-     "numero": "32% assistido",
-     "por_que": "Conta o final na primeira frase, e não sobra motivo para ficar."
+     "titulo": "Comece com R$ 1 e termine o ano com R$ 1.378",
+     "numero": "14 views",
+     "por_que": "Promessa de número sem erro nem perigo. Ninguém se vê na cena."
     }
    ],
    "fazer": [
     "Toda história parte de um erro que a pessoa já cometeu com dinheiro.",
     "O valor aparece na primeira frase e vai piorando.",
-    "A saída fica guardada para o fim, com uma conta fácil de repetir em casa."
+    "Não contar o final no título."
    ]
   },
   "juca": {
    "certo": [
     {
      "titulo": "Ele só tem 3 palavras para salvar o Caio",
-     "numero": "89% assistido",
+     "numero": "1.234 views, 89% assistido",
      "por_que": "Um limite, um relógio e alguém em perigo na mesma frase."
     },
     {
-     "titulo": "Juca Mudo falou pela primeira vez em 6 anos",
-     "numero": "1.353 views, 63% assistido",
-     "por_que": "Muito tempo de espera e a recompensa logo ali."
+     "titulo": "A rua virou rio e só uma escada pode salvar o Caio",
+     "numero": "1.216 views, 83% assistido",
+     "por_que": "Perigo claro e um objeto que a pessoa já viu na história anterior."
     }
    ],
    "errado": [
     {
-     "titulo": "Os vídeos deitados",
-     "numero": "de 6 a 179 views",
-     "por_que": "Quem abre assiste bastante, mas quase ninguém recebe. O canal tem 21 inscritos e a maioria dos deitados ficou perto de zero."
+     "titulo": "Os vídeos deitados (E se você pudesse...)",
+     "numero": "de 0 a 108 views",
+     "por_que": "O canal tem 25 inscritos e o deitado quase não é entregue. O vídeo em pé com piada vai a 900 ou mais."
     }
    ],
    "fazer": [
-    "História nova todo dia às 18h.",
-    "Dois vídeos em pé por história, para trazer gente até o deitado.",
+    "Manter a história em pé todo dia às 18h.",
+    "Piada curta no título e perigo claro no vídeo de salvar o Caio.",
     "Mudar quem guarda o segredo: não ser sempre a Vó."
    ]
   }
@@ -128,11 +128,11 @@
   },
   {
    "canal": "nico",
-   "titulo": "O boleto veio com o valor certo. Só o banco estava errado",
-   "historia": "O Léo vai pagar a mensalidade do curso da irmã e o boleto parece perfeito: nome, valor e data. Falta dez minutos para vencer.",
-   "virada": "Um número do código está trocado. O nome que aparece no app não é da escola.",
-   "final": "Ele liga para a escola, descobre o golpe e a irmã faz a prova. Desde então, ele confere quem recebe antes de apertar pagar.",
-   "por_que": "Medo de perder dinheiro com relógio correndo e um hábito simples que a pessoa leva para casa."
+   "titulo": "Ele pagou o ano inteiro de uma vez e ganhou desconto. Só que a loja fechou em março",
+   "historia": "O Ney paga 12 meses de academia à vista para ganhar 20% de desconto. Em fevereiro ele já foi só duas vezes.",
+   "virada": "Em março a porta aparece com um cadeado e um aviso. O dinheiro dos 12 meses ficou lá dentro.",
+   "final": "Ele descobre que podia ter pago mês a mês e perdido só o desconto. Hoje só paga adiantado o que usa toda semana.",
+   "por_que": "Erro comum com dinheiro, perda real e uma regra fácil de levar para casa."
   },
   {
    "canal": "juca",
