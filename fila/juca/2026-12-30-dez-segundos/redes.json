@@ -1,9 +1,10 @@
 {
  "tiktok_corte1": {
-  "status": "AGENDADO",
+  "status": "PUBLICADO",
   "via": "buffer",
   "post_id": "6b2f873d9150bd720a9d79ff",
-  "quando": "2026-12-31T15:00:00.000Z"
+  "quando": "2026-12-31T15:10:34.785Z",
+  "link": "https://tiktok.com/@vaiquejuca/video/7725485330173938951"
  },
  "tiktok_corte2": {
   "status": "AGENDADO",
@@ -16,5 +17,11 @@
   "via": "buffer",
   "post_id": "6b2f87413b7750b7eaec045e",
   "quando": "2027-01-02T15:00:00.000Z"
+ },
+ "instagram_corte1": {
+  "status": "ERRO",
+  "tentativas": 1,
+  "erro": "HTTP 400 Request processing failed",
+  "quando": "2026-12-31T18:58:00.094Z"
  }
 }
