@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-31T18:58:36.363Z",
+ "gerado": "2026-12-31T21:51:58.205Z",
  "status": "atencao",
  "buffer": {
-  "quando": "2026-12-31T14:31:25.842Z",
-  "erro": "Buffer HTTP 429 (libera em 16365 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co"
+  "quando": "2026-12-31T21:51:56.800Z",
+  "erro": "Buffer HTTP 429 (libera em 15924 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co"
  },
  "itens": [
   {
@@ -33,7 +33,7 @@
   {
    "nome": "Buffer (publica no TikTok e no Instagram)",
    "ok": false,
-   "detalhe": "não deu pra conferir: Buffer HTTP 429 (libera em 16365 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co",
+   "detalhe": "não deu pra conferir: Buffer HTTP 429 (libera em 15924 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co",
    "grave": false
   },
   {
@@ -69,7 +69,7 @@
   {
    "nome": "Produção (Grana com Nico)",
    "ok": true,
-   "detalhe": "5 na fila de produção, nenhum travado",
+   "detalhe": "4 na fila de produção, nenhum travado",
    "grave": false
   },
   {
@@ -93,7 +93,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 2 h",
+   "detalhe": "atualizado há 5 h",
    "grave": false
   }
  ]
