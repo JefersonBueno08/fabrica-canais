@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-30T22:25:07.383Z",
+ "quando": "2026-12-31T07:12:19.779Z",
  "lendas": {
   "episodio": 8,
   "A": 1,
@@ -98,7 +98,7 @@
     "primeira_fala": "Nessa cidade, toda mãe canta a mesma cantiga antes de dormir.",
     "assistiu_pct": 69,
     "quando": "2026-12-23",
-    "views_youtube": 1267,
+    "views_youtube": 1269,
     "curtidas_youtube": 27,
     "curtidas_instagram": 109,
     "comentarios_instagram": 0
@@ -171,7 +171,7 @@
     "primeira_fala": "Nessa cidade, a colher de pau treme quando alguém mente.",
     "assistiu_pct": 54,
     "quando": "2026-12-28",
-    "views_youtube": 1096,
+    "views_youtube": 1101,
     "curtidas_youtube": 17,
     "curtidas_instagram": 88,
     "comentarios_instagram": 0
@@ -243,7 +243,7 @@
     "primeira_fala": "Nessa cidade, quando eu durmo, todo mundo me esquece.",
     "assistiu_pct": null,
     "quando": "2026-12-29",
-    "views_youtube": 1498,
+    "views_youtube": 1521,
     "curtidas_youtube": 59
    },
    {
@@ -265,7 +265,7 @@
     "primeira_fala": "Nessa cidade, a rua estica pra quem tem pressa.",
     "assistiu_pct": 48,
     "quando": "2026-12-25",
-    "views_youtube": 1287,
+    "views_youtube": 1288,
     "curtidas_youtube": 20,
     "curtidas_instagram": 3,
     "comentarios_instagram": 0
@@ -326,8 +326,8 @@
     "primeira_fala": "Meio-dia em ponto. Não olhe pra minha sombra.",
     "assistiu_pct": null,
     "quando": "2026-12-30",
-    "views_youtube": 642,
-    "curtidas_youtube": 19
+    "views_youtube": 761,
+    "curtidas_youtube": 21
    },
    {
     "titulo": "Nessa cidade, NUNCA responda um assobio de noite (Parte 1)",
@@ -336,8 +336,8 @@
     "primeira_fala": "Nessa cidade, ninguém responde um assobio de noite.",
     "assistiu_pct": null,
     "quando": "2026-12-29",
-    "views_youtube": 581,
-    "curtidas_youtube": 13
+    "views_youtube": 617,
+    "curtidas_youtube": 14
    },
    {
     "titulo": "Nessa cidade, na noite de Natal, os bichos falam (Parte 2)",
@@ -370,8 +370,18 @@
     "primeira_fala": "Eu acordei sem me mexer, e tinha alguém no teto.",
     "assistiu_pct": 53,
     "quando": "2026-12-28",
-    "views_youtube": 333,
+    "views_youtube": 336,
     "curtidas_youtube": 12
+   },
+   {
+    "titulo": "Nessa cidade, no fim do ano, tudo que você PERDEU volta",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Nessa cidade, no fim do ano, tudo que você perdeu volta.",
+    "assistiu_pct": null,
+    "quando": "2026-12-29",
+    "views_youtube": 330,
+    "curtidas_youtube": 13
    },
    {
     "titulo": "A pensão passou a noite limpando e o dono chegou de manhã",
@@ -386,24 +396,14 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "Nessa cidade, no fim do ano, tudo que você PERDEU volta",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Nessa cidade, no fim do ano, tudo que você perdeu volta.",
-    "assistiu_pct": null,
-    "quando": "2026-12-29",
-    "views_youtube": 241,
-    "curtidas_youtube": 11
-   },
-   {
     "titulo": "Nunca durma com o guarda-roupa ABERTO 😨 (Parte 1)",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Duas e dez da manhã. Não olhe pro guarda-roupa.",
     "assistiu_pct": null,
     "quando": "2026-12-30",
-    "views_youtube": 141,
-    "curtidas_youtube": 4
+    "views_youtube": 175,
+    "curtidas_youtube": 5
    },
    {
     "titulo": "Ele assobiou de volta, e de manhã ela veio BUSCAR (Parte 2)",
@@ -412,7 +412,7 @@
     "primeira_fala": "Meu irmão respondeu o assobio. E ela veio buscar.",
     "assistiu_pct": null,
     "quando": "2026-12-29",
-    "views_youtube": 21,
+    "views_youtube": 31,
     "curtidas_youtube": 1
    },
    {
@@ -441,7 +441,7 @@
     "gancho": "na_minha_cidade",
     "videos": 19,
     "media_assistiu_pct": 43,
-    "media_views": 539
+    "media_views": 540
    },
    {
     "gancho": "grito",
@@ -672,7 +672,7 @@
     "primeira_fala": "Téo! Você esqueceu de contar o copo!",
     "assistiu_pct": 43,
     "quando": "2026-12-28",
-    "views_youtube": 794,
+    "views_youtube": 795,
     "curtidas_youtube": 21,
     "curtidas_instagram": 97,
     "comentarios_instagram": 1
@@ -779,7 +779,7 @@
     "primeira_fala": "Ele riu do carro velho da minha vó. Depois, pediu carona!",
     "assistiu_pct": 75,
     "quando": "2026-12-27",
-    "views_youtube": 1018,
+    "views_youtube": 1019,
     "curtidas_youtube": 19
    },
    {
@@ -822,9 +822,9 @@
     "primeira_fala": "Sete da manhã. Não pague essa lista.",
     "assistiu_pct": null,
     "quando": "2026-12-30",
-    "views_youtube": 638,
+    "views_youtube": 651,
     "curtidas_youtube": 6,
-    "curtidas_instagram": 6,
+    "curtidas_instagram": 7,
     "comentarios_instagram": 0
    },
    {
@@ -880,7 +880,7 @@
     "primeira_fala": "Dez da noite. Não abra esse armário.",
     "assistiu_pct": null,
     "quando": "2026-12-30",
-    "views_youtube": 369,
+    "views_youtube": 389,
     "curtidas_youtube": 13
    },
    {
@@ -942,8 +942,8 @@
     "primeira_fala": "Na minha cidade, quando eu tenho pressa, o preço dobra.",
     "assistiu_pct": null,
     "quando": "2026-12-29",
-    "views_youtube": 21,
-    "curtidas_youtube": 1
+    "views_youtube": 28,
+    "curtidas_youtube": 2
    },
    {
     "titulo": "Comece com R$ 1 e termine o ano com R$ 1.378",
@@ -952,7 +952,7 @@
     "primeira_fala": "Um real hoje vira mil trezentos e setenta e oito no Natal!",
     "assistiu_pct": null,
     "quando": "2026-12-29",
-    "views_youtube": 11,
+    "views_youtube": 14,
     "curtidas_youtube": 0
    }
   ],
@@ -979,13 +979,13 @@
     "gancho": "fim_primeiro",
     "videos": 2,
     "media_assistiu_pct": 54,
-    "media_views": 666
+    "media_views": 667
    },
    {
     "gancho": "grito",
     "videos": 6,
     "media_assistiu_pct": 51,
-    "media_views": 346
+    "media_views": 347
    },
    {
     "gancho": "segredo",
@@ -996,13 +996,13 @@
   ]
  },
  "leo": {
-  "episodio": 12,
+  "episodio": 14,
   "A": 0,
   "B": 0,
-  "opcaoA": "paga dez reais pro violeiro da praça tocar pra ele ensaiar.",
-  "opcaoB": "pede pra Dona Lurdes ensinar a dançar, de graça.",
+  "opcaoA": "compra um vaso de lavanda pra Clara por vinte reais.",
+  "opcaoB": "ajuda a Clara a regar o canteiro, de graça.",
   "youtube": {
-   "comentarios": 1
+   "comentarios": 0
   },
   "vencedor": null,
   "historico": [
@@ -1113,6 +1113,15 @@
     "opcaoA": "paga dez reais pro violeiro da praça tocar pra ele ensaiar.",
     "opcaoB": "pede pra Dona Lurdes ensinar a dançar, de graça.",
     "vencedor": null
+   },
+   {
+    "episodio": 14,
+    "titulo": "O Novo Léo: dia 14",
+    "A": 0,
+    "B": 0,
+    "opcaoA": "compra um vaso de lavanda pra Clara por vinte reais.",
+    "opcaoB": "ajuda a Clara a regar o canteiro, de graça.",
+    "vencedor": null
    }
   ],
   "comentarios_destaque": [],
@@ -1152,18 +1161,6 @@
     "curtidas_youtube": 6,
     "curtidas_instagram": 26,
     "comentarios_instagram": 1
-   },
-   {
-    "titulo": "O Novo Léo: dia 4",
-    "tipo": "novela",
-    "gancho": "pergunta",
-    "primeira_fala": "Quanto custa consertar um sorriso amarelo?",
-    "assistiu_pct": 34,
-    "quando": "2026-12-20",
-    "views_youtube": 887,
-    "curtidas_youtube": 12,
-    "curtidas_instagram": 6,
-    "comentarios_instagram": 0
    },
    {
     "titulo": "O Novo Léo: dia 7",
@@ -1220,8 +1217,18 @@
     "primeira_fala": "Léo, quem calçou um piano nos seus pés?!",
     "assistiu_pct": 15,
     "quando": "2026-12-28",
-    "views_youtube": 43,
+    "views_youtube": 47,
     "curtidas_youtube": 1
+   },
+   {
+    "titulo": "O Novo Léo: dia 14",
+    "tipo": "novela",
+    "gancho": "numero",
+    "primeira_fala": "Trinta reais de perfume e uma abelha no meu nariz!",
+    "assistiu_pct": null,
+    "quando": "2026-12-30",
+    "views_youtube": 8,
+    "curtidas_youtube": 0
    }
   ],
   "ganchos": [
@@ -1230,12 +1237,6 @@
     "videos": 3,
     "media_assistiu_pct": 36,
     "media_views": 248
-   },
-   {
-    "gancho": "pergunta",
-    "videos": 1,
-    "media_assistiu_pct": 34,
-    "media_views": 887
    },
    {
     "gancho": "fim_primeiro",
@@ -1253,7 +1254,7 @@
     "gancho": "grito",
     "videos": 2,
     "media_assistiu_pct": 24,
-    "media_views": 91
+    "media_views": 93
    }
   ],
   "cofre": {
@@ -1267,8 +1268,8 @@
     "instagram": 17
    },
    "agora": {
-    "youtube": 771,
-    "instagram": 77
+    "youtube": 773,
+    "instagram": 76
    },
    "episodios": {
     "1": {
@@ -1364,10 +1365,16 @@
      "yk": 1,
      "curtidas": 1,
      "comentarios": 1
+    },
+    "14": {
+     "yc": 0,
+     "yk": 0,
+     "curtidas": 0,
+     "comentarios": 0
     }
    },
-   "seguidores_novos": 190,
-   "total": 978.5
+   "seguidores_novos": 191,
+   "total": 980.5
   }
  }
 }

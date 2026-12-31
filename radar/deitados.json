@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-30T22:29:17.321Z",
+ "quando": "2026-12-31T07:13:35.151Z",
  "canais": {
   "lendas": {
    "avisos": [],
@@ -17,7 +17,7 @@
      "id": "5j4w1vPqziI",
      "titulo": "A Pensão da Dona Lurdes: a primeira semana inteira de uma vez 🏠",
      "dia": "2026-12-20",
-     "views": 71,
+     "views": 72,
      "assistiu_pct": 18,
      "assistiu_segundos": 66,
      "curva": [
@@ -248,6 +248,14 @@
      "assistiu_segundos": 181
     },
     {
+     "id": "OHozSm_m8V8",
+     "titulo": "Cinco noites de regras estranhas: sombras, Cuca, relógio, assobio 🌙",
+     "dia": "2026-12-28",
+     "views": 34,
+     "assistiu_pct": 17,
+     "assistiu_segundos": 164
+    },
+    {
      "id": "Mpvylr3K3T4",
      "titulo": "Meu tio incendiou o pasto na noite em que o Boitatá acordou 🔥🐍",
      "dia": "2026-12-11",
@@ -262,14 +270,6 @@
      "views": 32,
      "assistiu_pct": 18,
      "assistiu_segundos": 117
-    },
-    {
-     "id": "OHozSm_m8V8",
-     "titulo": "Cinco noites de regras estranhas: sombras, Cuca, relógio, assobio 🌙",
-     "dia": "2026-12-28",
-     "views": 28,
-     "assistiu_pct": 17,
-     "assistiu_segundos": 164
     },
     {
      "id": "muznDGJKhX4",
@@ -482,6 +482,14 @@
      "views": 12,
      "assistiu_pct": 4,
      "assistiu_segundos": 24
+    },
+    {
+     "id": "9bxLq8jZSuE",
+     "titulo": "Padaria da Cida: do dia 2 ao dia 8 de uma vez 🥖",
+     "dia": "2026-12-21",
+     "views": 10,
+     "assistiu_pct": 15,
+     "assistiu_segundos": 58
     },
     {
      "id": "9bxLq8jZSuE",
@@ -875,6 +883,12 @@
      "assistiu_segundos": 371
     },
     {
+     "id": "iZr0op0p2Ic",
+     "titulo": "E se você desenhasse e virasse real por 1 minuto?",
+     "dia": "2026-12-29",
+     "views": 2
+    },
+    {
      "id": "6SyJ7VvG0PU",
      "titulo": "E se você pudesse parar o tempo por 10 segundos?",
      "dia": "2026-12-30",
@@ -884,12 +898,6 @@
      "id": "-mdBYEGZfNo",
      "titulo": "E se você pudesse parar o tempo por 10 segundos?",
      "dia": "2026-12-30",
-     "views": 0
-    },
-    {
-     "id": "iZr0op0p2Ic",
-     "titulo": "E se você desenhasse e virasse real por 1 minuto?",
-     "dia": "2026-12-29",
      "views": 0
     },
     {

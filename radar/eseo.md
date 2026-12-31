@@ -1,18 +1,18 @@
 # Radar E Se? (views por hora)
-Atualizado 2026-12-30T22:25:05.013Z · inscritos 47200
+Atualizado 2026-12-31T07:12:17.820Z · inscritos 47200
 
-- **E se você tivesse reflexos SOBRE-HUMANOS?** — 1179 views/h (1988472 views em 1687 h), 8.6 min, 12341 curtidas · https://youtu.be/9vUdppDD_Kw
-- **E se sua velocidade DOBRASSE todo dia?** — 683 views/h (1104613 views em 1616 h), 12 min, 27904 curtidas · https://youtu.be/aKL6HYK0mGs
-- **E se você pudesse VIAJAR entre DIMENSÕES?** — 679 views/h (5707 views em 8 h), 12.3 min, 94 curtidas · https://youtu.be/4sFbgctb6WM
-- **E se o seu pulo DOBRASSE todo dia?** — 669 views/h (920512 views em 1376 h), 11.4 min, 15492 curtidas · https://youtu.be/n5p-2cYU3hQ
-- **E se sua velocidade DOBRASSE a cada dia?** — 655 views/h (665246 views em 1015 h), 14.9 min, 3713 curtidas · https://youtu.be/b3f-r8lauYw
-- **E se sua força dobrasse TODOS os dias?** — 630 views/h (1075367 views em 1706 h), 8.8 min, 7341 curtidas · https://youtu.be/reli3mNDgiQ
-- **E se você acordasse todo dia com um poder DIFERENTE?** — 620 views/h (584477 views em 943 h), 14.6 min, 3301 curtidas · https://youtu.be/JP5OLOBmd0k
-- **E se sua coragem DOBRASSE todo dia?** — 577 views/h (475489 views em 823 h), 15 min, 2688 curtidas · https://youtu.be/3DC__VI5eDs
-- **E se sua beleza DOBRASSE todo dia?** — 510 views/h (652756 views em 1279 h), 15 min, 5814 curtidas · https://youtu.be/8-g9d-braMY
-- **E se o seu QI dobrasse TODOS os dias?** — 494 views/h (865814 views em 1753 h), 10.4 min, 10096 curtidas · https://youtu.be/xaZH30Na0ys
-- **E se a sua VISÃO DOBRASSE TODO DIA?** — 480 views/h (25655 views em 53 h), 13.9 min, 247 curtidas · https://youtu.be/ZHTGV8ZUJkk
-- **E se você tivesse IA em 2004?** — 384 views/h (463141 views em 1207 h), 12 min, 5641 curtidas · https://youtu.be/yschJT3LzQY
-- **E se o seu QI DOBRASSE todo dia? O FIM do poder** — 308 views/h (459346 views em 1493 h), 20.3 min, 5354 curtidas · https://youtu.be/acj36hynpK4
-- **E se você fosse simplesmente imortal?** — 303 views/h (321461 views em 1062 h), 15 min, 4118 curtidas · https://youtu.be/iz3eO6hs-Uk
-- **E se sua sorte DOBRASSE a cada dia?** — 251 views/h (279589 views em 1112 h), 14.2 min, 1765 curtidas · https://youtu.be/WMBTO1gNuVg
+- **E se você tivesse reflexos SOBRE-HUMANOS?** — 1173 views/h (1988678 views em 1696 h), 8.6 min, 12339 curtidas · https://youtu.be/9vUdppDD_Kw
+- **E se sua velocidade DOBRASSE todo dia?** — 680 views/h (1104871 views em 1625 h), 12 min, 27897 curtidas · https://youtu.be/aKL6HYK0mGs
+- **E se o seu pulo DOBRASSE todo dia?** — 665 views/h (920750 views em 1385 h), 11.4 min, 15487 curtidas · https://youtu.be/n5p-2cYU3hQ
+- **E se sua velocidade DOBRASSE a cada dia?** — 650 views/h (665453 views em 1024 h), 14.9 min, 3714 curtidas · https://youtu.be/b3f-r8lauYw
+- **E se sua força dobrasse TODOS os dias?** — 627 views/h (1075486 views em 1715 h), 8.8 min, 7339 curtidas · https://youtu.be/reli3mNDgiQ
+- **E se você acordasse todo dia com um poder DIFERENTE?** — 615 views/h (585142 views em 952 h), 14.6 min, 3300 curtidas · https://youtu.be/JP5OLOBmd0k
+- **E se sua coragem DOBRASSE todo dia?** — 573 views/h (476853 views em 832 h), 15 min, 2692 curtidas · https://youtu.be/3DC__VI5eDs
+- **E se sua beleza DOBRASSE todo dia?** — 507 views/h (652954 views em 1288 h), 15 min, 5813 curtidas · https://youtu.be/8-g9d-braMY
+- **E se o seu QI dobrasse TODOS os dias?** — 491 views/h (865966 views em 1762 h), 10.4 min, 10097 curtidas · https://youtu.be/xaZH30Na0ys
+- **E se você pudesse VIAJAR entre DIMENSÕES?** — 482 views/h (8293 views em 17 h), 12.3 min, 116 curtidas · https://youtu.be/4sFbgctb6WM
+- **E se a sua VISÃO DOBRASSE TODO DIA?** — 422 views/h (26237 views em 62 h), 13.9 min, 252 curtidas · https://youtu.be/ZHTGV8ZUJkk
+- **E se você tivesse IA em 2004?** — 382 views/h (464593 views em 1215 h), 12 min, 5650 curtidas · https://youtu.be/yschJT3LzQY
+- **E se o seu QI DOBRASSE todo dia? O FIM do poder** — 306 views/h (459403 views em 1502 h), 20.3 min, 5355 curtidas · https://youtu.be/acj36hynpK4
+- **E se você fosse simplesmente imortal?** — 300 views/h (321800 views em 1071 h), 15 min, 4119 curtidas · https://youtu.be/iz3eO6hs-Uk
+- **E se sua sorte DOBRASSE a cada dia?** — 250 views/h (279849 views em 1121 h), 14.2 min, 1765 curtidas · https://youtu.be/WMBTO1gNuVg
