@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-30T23:48:55.666Z",
+ "gerado": "2026-12-31T00:38:14.220Z",
  "status": "atencao",
  "buffer": {
   "quando": "2026-12-30T19:24:06.003Z",
@@ -63,7 +63,7 @@
   {
    "nome": "Vídeos agendados nas próximas 24 h (Grana com Nico)",
    "ok": true,
-   "detalhe": "5 agendado(s)",
+   "detalhe": "6 agendado(s)",
    "grave": false
   },
   {
@@ -93,7 +93,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 1 h",
+   "detalhe": "atualizado há 2 h",
    "grave": false
   }
  ]
