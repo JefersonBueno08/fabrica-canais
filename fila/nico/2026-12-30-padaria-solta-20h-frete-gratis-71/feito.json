@@ -1,0 +1,25 @@
+{
+ "quando": "2026-12-31T08:07:30.232Z",
+ "publicado": {
+  "youtube_shorts": {
+   "id": "Y0hUDNM-0b8",
+   "link": "https://youtu.be/Y0hUDNM-0b8",
+   "status": "uploaded",
+   "privacidade": "public",
+   "agendado": null,
+   "quando": "2026-12-31T08:07:32.425Z"
+  },
+  "youtube_longo": {
+   "id": "NefII424ACQ",
+   "link": "https://youtu.be/NefII424ACQ",
+   "status": "uploaded",
+   "privacidade": "public",
+   "agendado": null,
+   "quando": "2026-12-31T08:07:38.411Z"
+  }
+ },
+ "saidas": [
+  "youtube_shorts: ok https://youtu.be/Y0hUDNM-0b8 (public)",
+  "youtube_longo: ok https://youtu.be/NefII424ACQ (public)"
+ ]
+}
