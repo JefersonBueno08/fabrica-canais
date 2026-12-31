@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T10:02:04.140Z",
+ "gerado": "2026-12-31T10:03:16.645Z",
  "status": "atencao",
  "buffer": {
   "quando": "2026-12-31T07:52:27.726Z",
@@ -93,7 +93,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 2 h",
+   "detalhe": "atualizado há 3 h",
    "grave": false
   }
  ]
