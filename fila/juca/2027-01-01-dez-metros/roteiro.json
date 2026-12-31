@@ -1,0 +1,4761 @@
+{
+ "serie": "juca",
+ "formatos": [
+  "16x9"
+ ],
+ "tamanho": "medio",
+ "tendencia": "treino-extremo",
+ "inspirado": "BQgftxQ0l5U",
+ "titulo": "E se você pulasse 10 metros de altura?",
+ "vinheta": [
+  "E SE VOCÊ",
+  "PULASSE 10 METROS",
+  "DE ALTURA?"
+ ],
+ "idade": 16,
+ "vitoria": 3,
+ "cortes": [
+  {
+   "cap": 1,
+   "titulo": "O Bolacha está no alto da torre e os fogos saem em 1 minuto",
+   "capa": "MEIA-NOITE|NA TORRE"
+  },
+  {
+   "cap": 5,
+   "titulo": "Ele tirou 40 kg de ferro dos pés e pulou 10 metros 😂",
+   "capa": "TIROU O|FERRO",
+   "coisa": {
+    "tipo": "tornozeleira_aberta",
+    "tam": 1.1
+   }
+  }
+ ],
+ "capa": {
+  "texto": "10 METROS",
+  "lado": "esquerda",
+  "altura": "baixo",
+  "coisa": {
+   "tipo": "tornozeleira",
+   "tam": 1.2
+  },
+  "cena": {
+   "fundo": "praia",
+   "noite": true,
+   "camera": "aberta",
+   "pessoas": [
+    {
+     "quem": "juca",
+     "x": 1300,
+     "y": 1300,
+     "tam": 1.7,
+     "cara": "susto",
+     "olha": "esquerda",
+     "pose": "alto"
+    },
+    {
+     "quem": "bolacha",
+     "x": 520,
+     "y": 420,
+     "tam": 0.75,
+     "gordura": 0.7
+    }
+   ],
+   "coisas": [
+    {
+     "tipo": "torre",
+     "x": 520,
+     "tam": 0.85
+    },
+    {
+     "tipo": "lua",
+     "x": 900,
+     "y": 200,
+     "tam": 0.6
+    }
+   ]
+  }
+ },
+ "textos": {
+  "youtube_titulo": "E se você pulasse 10 metros de altura?",
+  "descricao": "Você é o menino que não pula nem um chinelo, até o professor de educação física prender vinte quilos de ferro em cada pé seu e mandar você cair cem vezes por noite. Ele nunca levanta da cadeira, e ninguém sabe o que tem debaixo do cobertor dele.\n\nHistória inventada, com personagens inventados. Não tente: pular ou cair de lugar alto machuca de verdade.\n\nE você? Se pulasse dez metros, você teria tirado o ferro na frente da escola? Conta nos comentários.",
+  "tags": [
+   "e se",
+   "história animada",
+   "desenho animado",
+   "vai que juca",
+   "animação brasileira",
+   "história em segunda pessoa",
+   "superpulo",
+   "pular alto",
+   "treino secreto",
+   "ano novo"
+  ]
+ },
+ "desenhos": {
+  "tornozeleira": {
+   "mao": 0.5,
+   "formas": [
+    [
+     "e",
+     0,
+     4,
+     100,
+     14,
+     "#3a2a40",
+     0
+    ],
+    [
+     "r",
+     -90,
+     -110,
+     180,
+     110,
+     "#5b6170",
+     26,
+     12
+    ],
+    [
+     "r",
+     -90,
+     -82,
+     180,
+     30,
+     "#3a3f4c",
+     0,
+     8
+    ],
+    [
+     "c",
+     -58,
+     -28,
+     11,
+     "#c9d2e0",
+     6
+    ],
+    [
+     "c",
+     58,
+     -28,
+     11,
+     "#c9d2e0",
+     6
+    ],
+    [
+     "r",
+     -34,
+     -62,
+     68,
+     50,
+     "#ffc21a",
+     8,
+     8
+    ],
+    [
+     "t",
+     0,
+     -24,
+     34,
+     "20",
+     "#22141f"
+    ],
+    [
+     "l",
+     "M-70 -100H-20",
+     "#9aa3b5",
+     8
+    ]
+   ]
+  },
+  "tornozeleira_aberta": {
+   "mao": 0.5,
+   "formas": [
+    [
+     "e",
+     0,
+     4,
+     130,
+     14,
+     "#3a2a40",
+     0
+    ],
+    [
+     "p",
+     "M-120 0Q-130 -100 -40 -110L-30 -82Q-96 -74 -90 0Z",
+     "#5b6170",
+     11
+    ],
+    [
+     "p",
+     "M120 0Q130 -100 40 -110L30 -82Q96 -74 90 0Z",
+     "#5b6170",
+     11
+    ],
+    [
+     "c",
+     -40,
+     -96,
+     12,
+     "#c9d2e0",
+     6
+    ],
+    [
+     "c",
+     40,
+     -96,
+     12,
+     "#c9d2e0",
+     6
+    ],
+    [
+     "r",
+     -24,
+     -60,
+     48,
+     36,
+     "#ffc21a",
+     8,
+     8
+    ],
+    [
+     "t",
+     0,
+     -34,
+     26,
+     "20",
+     "#22141f"
+    ],
+    [
+     "l",
+     "M-110 -40Q-112 -78 -80 -96",
+     "#9aa3b5",
+     7
+    ]
+   ]
+  },
+  "torre": {
+   "mao": 0.2,
+   "formas": [
+    [
+     "e",
+     0,
+     6,
+     260,
+     20,
+     "#3a2a40",
+     0
+    ],
+    [
+     "l",
+     "M-200 0L-120 -700M200 0L120 -700",
+     "#22141f",
+     26
+    ],
+    [
+     "l",
+     "M-200 0L-120 -700M200 0L120 -700",
+     "#c9d2e0",
+     12
+    ],
+    [
+     "l",
+     "M-185 -80L165 -260M-165 -260L150 -460M-150 -460L135 -640M185 -80L-165 -260M165 -260L-150 -460M150 -460L-135 -640",
+     "#9aa3b5",
+     10
+    ],
+    [
+     "r",
+     -190,
+     -740,
+     380,
+     50,
+     "#e8363d",
+     10,
+     12
+    ],
+    [
+     "r",
+     -150,
+     -830,
+     40,
+     90,
+     "#ffc21a",
+     6,
+     9
+    ],
+    [
+     "r",
+     -60,
+     -850,
+     40,
+     110,
+     "#2f7fd8",
+     6,
+     9
+    ],
+    [
+     "r",
+     30,
+     -830,
+     40,
+     90,
+     "#7ac74f",
+     6,
+     9
+    ],
+    [
+     "r",
+     110,
+     -850,
+     40,
+     110,
+     "#ff8fb1",
+     6,
+     9
+    ],
+    [
+     "t",
+     0,
+     -704,
+     34,
+     "FOGOS",
+     "#ffffff"
+    ],
+    [
+     "l",
+     "M-150 -700L-100 -735",
+     "#ffffff",
+     8
+    ]
+   ]
+  },
+  "cobertor": {
+   "mao": 0.3,
+   "formas": [
+    [
+     "e",
+     0,
+     4,
+     170,
+     16,
+     "#3a2a40",
+     0
+    ],
+    [
+     "p",
+     "M-150 0Q-170 -150 -120 -250Q0 -290 120 -250Q170 -150 150 0Z",
+     "#e8363d",
+     12
+    ],
+    [
+     "l",
+     "M-140 -60H140M-150 -130H150M-130 -200H130",
+     "#ffc21a",
+     14
+    ],
+    [
+     "l",
+     "M-80 -250V0M0 -270V0M80 -250V0",
+     "#b52a30",
+     8
+    ],
+    [
+     "l",
+     "M-120 -230Q-60 -260 0 -262",
+     "#ff9a9e",
+     10
+    ]
+   ]
+  },
+  "cartaz": {
+   "centro": true,
+   "mao": 0.3,
+   "formas": [
+    [
+     "r",
+     -190,
+     -260,
+     380,
+     520,
+     "#fff3dc",
+     10,
+     12
+    ],
+    [
+     "t",
+     0,
+     -190,
+     50,
+     "CAMPEÃO",
+     "#e8363d"
+    ],
+    [
+     "t",
+     0,
+     -135,
+     34,
+     "DO SALTO",
+     "#22141f"
+    ],
+    [
+     "e",
+     0,
+     40,
+     120,
+     110,
+     "#f2b48a",
+     0
+    ],
+    [
+     "p",
+     "M-70 120L-40 -80L130 -40L110 150Z",
+     "#2f7fd8",
+     11
+    ],
+    [
+     "t",
+     20,
+     45,
+     30,
+     "REVISTA",
+     "#ffffff"
+    ],
+    [
+     "t",
+     0,
+     225,
+     54,
+     "1986",
+     "#22141f"
+    ],
+    [
+     "l",
+     "M-160 -230H-60",
+     "#ffffff",
+     10
+    ]
+   ]
+  }
+ },
+ "capitulos": [
+  {
+   "nome": "Um minuto para a meia-noite",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Onze e cinquenta e nove. Não pule ainda.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "esforco",
+         "olha": "cima",
+         "pose": "segura"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1250,
+         "cara": "calmo",
+         "olha": "frente",
+         "y": 430,
+         "faz": "treme",
+         "gordura": 0.7
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "torre",
+         "x": 1250,
+         "tam": 0.65
+        }
+       ],
+       "noite": true,
+       "move": "entra",
+       "selo": {
+        "texto": "10 METROS",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "pule",
+       "fundo": "raios:vermelho",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "tornozeleira",
+         "x": 960,
+         "tam": 1.8,
+         "faz": "treme"
+        }
+       ],
+       "em": "tornozeleira",
+       "selo": {
+        "texto": "NÃO PULE",
+        "onde": "cima",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Senão, você cai em cima de três mil pessoas.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "tam": 1.1
+        }
+       ],
+       "noite": true,
+       "move": "parada",
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "três",
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 700,
+         "cara": "susto",
+         "olha": "cima",
+         "pose": "susto"
+        },
+        {
+         "quem": "moco",
+         "x": 1200,
+         "cara": "susto",
+         "olha": "cima",
+         "pose": "aponta",
+         "vira": true
+        }
+       ],
+       "noite": true,
+       "selo": {
+        "texto": "3.000 PESSOAS",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Nesta cidade, você carrega vinte quilos de ferro em cada pé. Há seis anos.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "baixo",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "tornozeleira",
+         "x": 905,
+         "frente": true
+        },
+        {
+         "tipo": "tornozeleira",
+         "x": 1015,
+         "frente": true
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "batida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "quilos",
+       "fundo": "raios:laranja",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "tornozeleira",
+         "x": 760,
+         "tam": 1.4
+        },
+        {
+         "tipo": "tornozeleira",
+         "x": 1160,
+         "tam": 1.4
+        }
+       ],
+       "em": "tornozeleira",
+       "selo": {
+        "texto": "20 KG CADA",
+        "onde": "cima",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "impacto",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "seis",
+       "fundo": "vazio",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "calendario",
+         "x": 960,
+         "texto": "6 ANOS"
+        }
+       ],
+       "em": "calendario",
+       "selo": {
+        "texto": "6 ANOS",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Lá no alto da torre dos fogos, a dez metros, está o Bolacha.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "torre",
+         "x": 960,
+         "tam": 0.65
+        }
+       ],
+       "noite": true,
+       "move": "entra",
+       "em": "torre",
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Bolacha",
+       "fundo": "ceu",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "faz": "treme",
+         "gordura": 0.7
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "estrela",
+         "x": 600,
+         "y": 300,
+         "tam": 0.5
+        }
+       ],
+       "noite": true,
+       "selo": {
+        "texto": "10 METROS",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "latido",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Em um minuto, os fogos saem de lá.",
+     "cenas": [
+      {
+       "fundo": "raios:vermelho",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "60 s",
+         "faz": "treme"
+        }
+       ],
+       "em": "cronometro",
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "fogos",
+       "fundo": "ceu",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "fogo",
+         "x": 960,
+         "y": 600,
+         "tam": 1.2,
+         "faz": "pula"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "perigo"
+       ],
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ],
+       "em": "fogo"
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Tira o ferro, Juca.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 700,
+         "cara": "preocupado",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 1200,
+         "cara": "nervoso",
+         "olha": "esquerda"
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Juca",
+       "fundo": "praia",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "direita"
+        }
+       ],
+       "noite": true,
+       "em": "nilton"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E quem pôs esse ferro no seu pé nunca mais tirou o dele.",
+     "pausa": 0.6,
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "triste",
+         "olha": "baixo",
+         "pose": "baixa"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "tornozeleira",
+         "x": 905,
+         "frente": true,
+         "tam": 0.9
+        },
+        {
+         "tipo": "tornozeleira",
+         "x": 1015,
+         "frente": true,
+         "tam": 0.9
+        }
+       ],
+       "noite": true,
+       "move": "mergulho",
+       "sons": [
+        [
+         "riser",
+         0
+        ]
+       ],
+       "em": "nilton"
+      },
+      {
+       "na": "nunca",
+       "fundo": "raios:roxo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "tornozeleira",
+         "x": 960,
+         "tam": 1.6,
+         "faz": "balanca"
+        }
+       ],
+       "em": "tornozeleira"
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.4,
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "cima",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "torre",
+         "x": 1450,
+         "tam": 0.65
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "escurece"
+       ],
+       "move": "sai",
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Juca Chão",
+   "musica": "alegre",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Seis anos antes, você não pula nada. Nem chinelo.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "baixo",
+         "idade": 10,
+         "pose": "baixa"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "chinelo",
+         "x": 1180,
+         "y": 930,
+         "tam": 0.3
+        }
+       ],
+       "faixa": "SEIS ANOS ANTES",
+       "efeitos": [
+        "lembranca"
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Nem",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "susto",
+         "olha": "baixo",
+         "idade": 10,
+         "faz": "chao"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "chinelo",
+         "x": 1150,
+         "y": 930,
+         "tam": 0.3
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "selo": {
+        "texto": "TROPEÇOU",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "queda",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na corda da escola, a corda passa. Você fica.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 600,
+         "cara": "gargalha",
+         "olha": "direita",
+         "idade": 10
+        },
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "frente",
+         "idade": 10,
+         "faz": "pula"
+        },
+        {
+         "quem": "moca",
+         "x": 1350,
+         "cara": "gargalha",
+         "olha": "esquerda"
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "fica",
+       "fundo": "escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "baixo",
+         "idade": 10,
+         "faz": "chao"
+        }
+       ],
+       "selo": {
+        "texto": "ERROU",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "erro",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Pula, Juca Chão!",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "direita",
+         "idade": 10,
+         "pose": "aponta"
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ],
+       "selo": {
+        "texto": "JUCA CHÃO",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E quando venta, você abraça o poste. Ninguém sabe por quê.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 820,
+         "cara": "susto",
+         "olha": "direita",
+         "idade": 10,
+         "pose": "abraca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1250,
+         "texto": "PONTO"
+        }
+       ],
+       "efeitos": [
+        "lembranca",
+        "linhas"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Ninguém",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "senhora",
+         "x": 700,
+         "cara": "desconfiado",
+         "olha": "direita"
+        },
+        {
+         "quem": "juca",
+         "x": 1200,
+         "cara": "nervoso",
+         "olha": "esquerda",
+         "idade": 10,
+         "pose": "abraca"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Um dia, o Professor Nilton, de educação física, tira duas tornozeleiras de ferro.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1250,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "surpreso",
+         "olha": "direita",
+         "idade": 10
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "sons": [
+        [
+         "apito",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "tornozeleiras",
+       "fundo": "quadra",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "tornozeleira",
+         "x": 820,
+         "tam": 1.3,
+         "faz": "cai"
+        },
+        {
+         "tipo": "tornozeleira",
+         "x": 1100,
+         "tam": 1.3,
+         "faz": "cai",
+         "atraso": 0.3
+        }
+       ],
+       "em": "tornozeleira",
+       "sons": [
+        [
+         "quedona",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Vinte quilos cada. Nunca tire. E toda noite, cai cem vezes no colchão.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "esquerda",
+         "pose": "aponta",
+         "vira": true
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "Nunca",
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "frente",
+         "idade": 10,
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "tornozeleira",
+         "x": 910,
+         "frente": true,
+         "tam": 0.8
+        },
+        {
+         "tipo": "tornozeleira",
+         "x": 1010,
+         "frente": true,
+         "tam": 0.8
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "selo": {
+        "texto": "40 KG",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "impacto",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "cai",
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "frente",
+         "idade": 10,
+         "faz": "cai"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cama",
+         "x": 960
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "lembranca"
+       ],
+       "selo": {
+        "texto": "100 QUEDAS",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "queda",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Um contra trinta",
+   "musica": "animada",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "No primeiro mês, você anda igual pinguim.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "esforco",
+         "olha": "frente",
+         "idade": 10,
+         "faz": "anda",
+         "ate": 1100
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "tornozeleira",
+         "x": 800,
+         "frente": true,
+         "tam": 0.8
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "pinguim",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "baixo",
+         "idade": 10,
+         "pose": "cintura"
+        }
+       ],
+       "selo": {
+        "texto": "PLOFT PLOFT",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "batida",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No primeiro ano, a escola faz cabo de guerra. Você contra a turma inteira.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 500,
+         "cara": "decidido",
+         "olha": "direita",
+         "idade": 13,
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 1350,
+         "tam": 0.9
+        }
+       ],
+       "publico": "olha",
+       "sons": [
+        [
+         "apito",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Você",
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "decidido",
+         "olha": "direita",
+         "idade": 13,
+         "pose": "segura"
+        },
+        {
+         "quem": "caio",
+         "x": 1300,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "idade": 13,
+         "pose": "segura"
+        }
+       ],
+       "publico": "ri",
+       "selo": {
+        "texto": "1 CONTRA 30",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Puxa! Todo mundo junto!",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "esquerda",
+         "idade": 13,
+         "pose": "segura"
+        }
+       ],
+       "publico": "grita",
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Trinta crianças puxam. Você não sai do lugar.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 500,
+         "cara": "calmo",
+         "olha": "direita",
+         "idade": 13,
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 1350,
+         "tam": 0.9,
+         "faz": "treme"
+        }
+       ],
+       "publico": "grita",
+       "treme": true,
+       "sons": [
+        [
+         "raspa",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "lugar",
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "direita",
+         "idade": 13,
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "tornozeleira",
+         "x": 905,
+         "frente": true,
+         "tam": 0.9
+        },
+        {
+         "tipo": "tornozeleira",
+         "x": 1015,
+         "frente": true,
+         "tam": 0.9
+        }
+       ],
+       "selo": {
+        "texto": "NEM UM CM",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "batida",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Aí você dá um passo para trás. E a turma inteira cai sentada.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "orgulhoso",
+         "olha": "direita",
+         "idade": 13,
+         "faz": "anda",
+         "ate": 650
+        }
+       ],
+       "publico": "olha",
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "turma",
+       "fundo": "quadra",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 1100,
+         "tam": 1.0,
+         "faz": "cai"
+        }
+       ],
+       "publico": "susto",
+       "treme": true,
+       "selo": {
+        "texto": "TUM!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "quedona",
+         0
+        ],
+        [
+         "gritos",
+         0.3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Como ele fez isso?",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "susto",
+         "olha": "esquerda",
+         "idade": 13,
+         "faz": "chao"
+        }
+       ],
+       "publico": "susto",
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Caio fica de boca aberta. Sentado no chão da quadra.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 600,
+         "cara": "orgulhoso",
+         "olha": "direita",
+         "idade": 13,
+         "pose": "cintura"
+        },
+        {
+         "quem": "caio",
+         "x": 1200,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "idade": 13,
+         "faz": "chao"
+        }
+       ],
+       "publico": "grita",
+       "efeitos": [
+        "confete"
+       ],
+       "sons": [
+        [
+         "torcidona",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Sentado",
+       "fundo": "quadra",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "esquerda",
+         "idade": 13
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Quarenta quilos cobram",
+   "musica": "alegre",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Só que quarenta quilos cobram.",
+     "cenas": [
+      {
+       "fundo": "raios:amarelo",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "preocupado",
+         "olha": "baixo"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "tornozeleira",
+         "x": 905,
+         "frente": true
+        },
+        {
+         "tipo": "tornozeleira",
+         "x": 1015,
+         "frente": true
+        }
+       ],
+       "sons": [
+        [
+         "moeda",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O elevador do prédio apita quando você entra. Você sobe de escada. Seis andares.",
+     "cenas": [
+      {
+       "fundo": "predio:EDIFÍCIO",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "cima"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1300,
+         "texto": "PESO|DEMAIS"
+        }
+       ],
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ],
+       "selo": {
+        "texto": "PIIII!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       }
+      },
+      {
+       "na": "escada",
+       "fundo": "predio:EDIFÍCIO",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 900,
+         "cara": "cansado",
+         "olha": "cima",
+         "pose": "segura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "escada",
+         "x": 1100,
+         "tam": 1.1
+        }
+       ],
+       "selo": {
+        "texto": "6 ANDARES",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A cadeira da escola quebra. Toda segunda-feira.",
+     "cenas": [
+      {
+       "fundo": "sala_de_aula",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "frente",
+         "faz": "senta"
+        }
+       ],
+       "sons": [
+        [
+         "ranger",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Toda",
+       "fundo": "sala_de_aula",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "baixo",
+         "faz": "chao"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cadeira",
+         "x": 1250,
+         "tam": 0.8,
+         "faz": "cai"
+        }
+       ],
+       "selo": {
+        "texto": "CRACK!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "quebra",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E na festa junina, você pisa no pé do Caio. Uma vez.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 720,
+         "cara": "feliz",
+         "olha": "direita",
+         "pose": "alto"
+        },
+        {
+         "quem": "caio",
+         "x": 1200,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "barraca",
+         "x": 1700,
+         "tam": 0.8
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "pisa",
+       "fundo": "escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 760,
+         "cara": "susto",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1160,
+         "cara": "esforco",
+         "olha": "esquerda",
+         "faz": "pula"
+        }
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "impacto",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Meu pé! Meu pé!",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "choro",
+         "olha": "frente",
+         "pose": "susto",
+         "faz": "pula"
+        }
+       ],
+       "selo": {
+        "texto": "AAAI!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele dança o resto do ano de gesso.",
+     "cenas": [
+      {
+       "fundo": "escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "gesso": true,
+         "pose": "alto"
+        }
+       ],
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "gesso",
+       "fundo": "escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "nervoso",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1150,
+         "cara": "bravo",
+         "olha": "esquerda",
+         "gesso": true,
+         "pose": "cintura"
+        }
+       ],
+       "selo": {
+        "texto": "GESSO",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E toda noite, cem quedas na cama. Para trás. De lado. Rolando.",
+     "cenas": [
+      {
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "esforco",
+         "olha": "frente",
+         "faz": "cai"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cama",
+         "x": 1000
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "queda",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "lado",
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "esforco",
+         "olha": "esquerda",
+         "faz": "cai"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cama",
+         "x": 1000
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "queda",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Rolando",
+       "fundo": "quarto",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "frente",
+         "faz": "dorme"
+        }
+       ],
+       "noite": true,
+       "selo": {
+        "texto": "100 QUEDAS",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "batidinha",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Professor Nilton confere da cadeira. Sempre sentado. Com um cobertor nas pernas. Num verão de quarenta graus.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1200,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "cansado",
+         "olha": "direita"
+        }
+       ],
+       "sons": [
+        [
+         "apito",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "cobertor",
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cobertor",
+         "x": 960,
+         "frente": true
+        }
+       ],
+       "em": "nilton",
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "verão",
+       "fundo": "raios:laranja",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "sol",
+         "x": 960,
+         "tam": 1.3,
+         "faz": "gira"
+        }
+       ],
+       "em": "sol",
+       "selo": {
+        "texto": "40 GRAUS",
+        "onde": "baixo",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Por que o senhor nunca levanta?",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "desconfiado",
+         "olha": "direita"
+        },
+        {
+         "quem": "nilton",
+         "x": 1200,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cobertor",
+         "x": 1200,
+         "frente": true
+        }
+       ],
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Porque o apito funciona sentado.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "desconfiado",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "selo": {
+        "texto": "PRIIII!",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "apito",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na parede do ginásio, um cartaz velho. Campeão do salto, mil novecentos e oitenta e seis. A cara do campeão está tampada por uma revista.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cartaz",
+         "x": 960,
+         "y": 560,
+         "tam": 1.2
+        }
+       ],
+       "em": "cartaz",
+       "sons": [
+        [
+         "papel",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "oitenta",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cartaz",
+         "x": 960,
+         "y": 560,
+         "tam": 1.25
+        }
+       ],
+       "move": "mergulho",
+       "em": "cartaz",
+       "selo": {
+        "texto": "1986",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      },
+      {
+       "na": "tampada",
+       "fundo": "fundos_escola",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "desconfiado",
+         "olha": "direita",
+         "pose": "toca"
+        }
+       ],
+       "sons": [
+        [
+         "grilo",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Dez metros",
+   "musica": "epica",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Com dezesseis anos, a escola faz a final do salto em altura. O professor assiste da cadeira de sempre.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "nervoso",
+         "olha": "direita"
+        }
+       ],
+       "publico": "olha",
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ],
+       "selo": {
+        "texto": "FINAL",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      },
+      {
+       "na": "professor",
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1300,
+         "cara": "preocupado",
+         "olha": "esquerda",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "nervoso",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cobertor",
+         "x": 1300,
+         "frente": true
+        }
+       ],
+       "publico": "olha"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O Caio pula um metro e oitenta. A torcida explode.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "cima",
+         "faz": "salta"
+        }
+       ],
+       "publico": "olha",
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "torcida",
+       "fundo": "quadra",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "publico": "grita",
+       "efeitos": [
+        "confete"
+       ],
+       "selo": {
+        "texto": "1,80 M",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "torcidona",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Vai, Juca Chão! Pula o chinelo!",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "esquerda",
+         "pose": "aponta",
+         "vira": true
+        }
+       ],
+       "publico": "ri",
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você olha para o ferro. E abre as duas tornozeleiras.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "baixo",
+         "pose": "baixa"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "tornozeleira",
+         "x": 905,
+         "frente": true
+        },
+        {
+         "tipo": "tornozeleira",
+         "x": 1015,
+         "frente": true
+        }
+       ],
+       "publico": "olha",
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "abre",
+       "fundo": "raios:amarelo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "tornozeleira_aberta",
+         "x": 760,
+         "tam": 1.3
+        },
+        {
+         "tipo": "tornozeleira_aberta",
+         "x": 1160,
+         "tam": 1.3
+        }
+       ],
+       "em": "tornozeleira_aberta",
+       "sons": [
+        [
+         "clique",
+         0
+        ],
+        [
+         "clique",
+         0.4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você pula. E não para.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "cima",
+         "faz": "salta",
+         "pe": "tenis"
+        }
+       ],
+       "publico": "susto",
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "voo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "não",
+       "fundo": "ceu",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "baixo",
+         "pose": "alto"
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Dois metros. Cinco. Dez. Você vê o bairro inteiro.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "baixo"
+        }
+       ],
+       "selo": {
+        "texto": "2 M",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      },
+      {
+       "na": "Dez",
+       "fundo": "ceu",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "baixo",
+         "pose": "alto"
+        }
+       ],
+       "selo": {
+        "texto": "10 M!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "riser",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "bairro",
+       "fundo": "ceu",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "baixo"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "sol",
+         "x": 1500,
+         "y": 300,
+         "tam": 0.8
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "moca",
+     "texto": "Ele está voando!",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "moca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "cima",
+         "pose": "aponta"
+        }
+       ],
+       "publico": "grita",
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A torcida grita o seu nome. Na descida, você rola igual na cama. E cai em cima da cadeira do professor.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960,
+         "tam": 1.0
+        }
+       ],
+       "publico": "grita",
+       "efeitos": [
+        "confete"
+       ],
+       "selo": {
+        "texto": "JUCA! JUCA!",
+        "onde": "cima",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "torcidona",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "descida",
+       "fundo": "ceu",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "baixo",
+         "pose": "susto"
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "cadeira",
+       "fundo": "quadra",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "cadeira",
+         "x": 960,
+         "faz": "cai"
+        },
+        {
+         "tipo": "cobertor",
+         "x": 1250,
+         "faz": "vai",
+         "ate": [
+          1500,
+          400
+         ]
+        }
+       ],
+       "treme": true,
+       "sons": [
+        [
+         "quedona",
+         0
+        ],
+        [
+         "quebra",
+         0.2
+        ]
+       ],
+       "em": "cadeira"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A cadeira desaba. O cobertor voa. E ali, no chão, está o Professor Nilton. Com dois ferros nos pés. Do tamanho de panelas.",
+     "pausa": 0.5,
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 600,
+         "cara": "susto",
+         "olha": "direita",
+         "faz": "chao"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cadeira",
+         "x": 1250,
+         "faz": "treme"
+        },
+        {
+         "tipo": "cobertor",
+         "x": 1000,
+         "y": 380,
+         "faz": "gira"
+        }
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Nilton",
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "susto",
+         "olha": "frente",
+         "faz": "chao"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "tornozeleira",
+         "x": 880,
+         "tam": 1.3,
+         "frente": true
+        },
+        {
+         "tipo": "tornozeleira",
+         "x": 1040,
+         "tam": 1.3,
+         "frente": true
+        }
+       ],
+       "move": "mergulho",
+       "em": "nilton",
+       "sons": [
+        [
+         "grave",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "tamanho",
+       "fundo": "raios:roxo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "tornozeleira",
+         "x": 960,
+         "tam": 1.6
+        }
+       ],
+       "em": "tornozeleira",
+       "selo": {
+        "texto": "PANELAS",
+        "onde": "cima",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "impacto",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "moco",
+     "texto": "Olha o professor do ferro!",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "moco",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "direita",
+         "pose": "aponta"
+        }
+       ],
+       "publico": "ri",
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A quadra inteira ri. O professor não. Ele pega o apito. E vai embora. Devagar. No dia seguinte, a cadeira dele está vazia.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960
+        }
+       ],
+       "publico": "ri",
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "professor",
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1100,
+         "cara": "triste",
+         "olha": "baixo",
+         "pose": "baixa"
+        },
+        {
+         "quem": "juca",
+         "x": 600,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "efeitos": [
+        "escurece"
+       ]
+      },
+      {
+       "na": "embora",
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "triste",
+         "olha": "baixo",
+         "pose": "costas",
+         "faz": "anda",
+         "ate": 1300
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "seguinte",
+       "fundo": "quadra",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "cadeira",
+         "x": 960
+        }
+       ],
+       "efeitos": [
+        "sombra"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ],
+       "em": "cadeira"
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.6,
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "triste",
+         "olha": "direita",
+         "pose": "baixa"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cadeira",
+         "x": 1300
+        },
+        {
+         "tipo": "tornozeleira_aberta",
+         "x": 560,
+         "tam": 0.6
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "sombra"
+       ],
+       "move": "sai",
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "O campeão de oitenta e seis",
+   "musica": "triste",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "À noite, você bate na porta da casa dele.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "porta",
+         "x": 1200
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "batida",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Em oitenta e seis, eu tirei o ferro na frente da cidade. Pulei doze metros.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "triste",
+         "olha": "esquerda",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "Pulei",
+       "fundo": "ceu",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "baixo",
+         "novo": true,
+         "pose": "alto"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "selo": {
+        "texto": "12 METROS",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "voo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Ninguém tinha me ensinado a cair. Quebrei os dois joelhos.",
+     "cenas": [
+      {
+       "na": "cair",
+       "fundo": "ceu",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "susto",
+         "olha": "baixo",
+         "pose": "susto"
+        }
+       ],
+       "efeitos": [
+        "lembranca",
+        "linhas"
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Quebrei",
+       "fundo": "hospital",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "choro",
+         "olha": "frente",
+         "faz": "dorme"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "sons": [
+        [
+         "quedona",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "E por que o senhor ainda usa?",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "triste",
+         "olha": "direita"
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "O joelho quebrou. O pulo, não. Sem ferro, até um espirro me leva para o telhado.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "noite": true,
+       "move": "mergulho"
+      },
+      {
+       "na": "espirro",
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "tornozeleira",
+         "x": 905,
+         "frente": true,
+         "tam": 0.9
+        },
+        {
+         "tipo": "tornozeleira",
+         "x": 1015,
+         "frente": true,
+         "tam": 0.9
+        }
+       ],
+       "noite": true,
+       "em": "nilton"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Por isso o cobertor. E a cara tampada no cartaz.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "faz": "senta"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cobertor",
+         "x": 960,
+         "frente": true
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "cara",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cartaz",
+         "x": 960,
+         "y": 560,
+         "tam": 1.4
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ],
+       "em": "cartaz"
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Aí eu vi um menino abraçado no poste num dia de vento. Igual a mim.",
+     "pausa": 0.6,
+     "cenas": [
+      {
+       "na": "menino",
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 820,
+         "cara": "susto",
+         "olha": "direita",
+         "idade": 10,
+         "pose": "abraca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1250,
+         "texto": "PONTO"
+        }
+       ],
+       "efeitos": [
+        "lembranca",
+        "linhas"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Igual",
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "triste",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "O ferro não era para você pular. Era para você ficar no chão. Até aprender a cair.",
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1150,
+         "cara": "calmo",
+         "olha": "esquerda",
+         "faz": "senta"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "choro",
+         "olha": "direita"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "aprender",
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "esforco",
+         "olha": "frente",
+         "idade": 10,
+         "faz": "cai"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cama",
+         "x": 1000
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "lembranca"
+       ],
+       "sons": [
+        [
+         "queda",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Seis anos. Cem quedas por noite. Mais de duzentas mil quedas.",
+     "cenas": [
+      {
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 960,
+         "valor": 219000,
+         "texto": "QUEDAS"
+        }
+       ],
+       "em": "contador",
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "duzentas",
+       "fundo": "vazio",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "contador",
+         "x": 960,
+         "valor": 219000,
+         "texto": "QUEDAS",
+         "faz": "pula"
+        }
+       ],
+       "em": "contador",
+       "selo": {
+        "texto": "219 MIL",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "A escola inteira riu de mim. Mas você sabe cair. Eu nunca soube.",
+     "pausa": 0.4,
+     "cenas": [
+      {
+       "fundo": "sala",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "triste",
+         "olha": "esquerda",
+         "faz": "senta"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "sombra"
+       ]
+      },
+      {
+       "na": "nunca",
+       "fundo": "sala",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "choro",
+         "olha": "baixo",
+         "pose": "baixa"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "sombra"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Três, dois, um",
+   "musica": "tensao",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Trinta e um de dezembro. Praia lotada. Três mil pessoas.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "turma",
+         "x": 960
+        },
+        {
+         "tipo": "torre",
+         "x": 1550,
+         "tam": 0.6
+        }
+       ],
+       "noite": true,
+       "faixa": "31 DE DEZEMBRO",
+       "sons": [
+        [
+         "torcida",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Três",
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 700,
+         "cara": "feliz",
+         "olha": "direita"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1100,
+         "cara": "calmo",
+         "olha": "frente",
+         "gordura": 0.7
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Um fogo estoura antes da hora. E o Bolacha some.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "fogo",
+         "x": 960,
+         "y": 500,
+         "tam": 1.1,
+         "faz": "surge"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "clarao"
+       ],
+       "sons": [
+        [
+         "explosao",
+         0
+        ]
+       ],
+       "em": "fogo"
+      },
+      {
+       "na": "Bolacha",
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "susto"
+        }
+       ],
+       "noite": true,
+       "selo": {
+        "texto": "CADÊ?",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "latido",
+         0.2
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Lá no alto da torre, um latido.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "torre",
+         "x": 960,
+         "tam": 0.65
+        }
+       ],
+       "noite": true,
+       "move": "entra",
+       "em": "torre",
+       "sons": [
+        [
+         "latido",
+         0.3
+        ]
+       ]
+      },
+      {
+       "na": "latido",
+       "fundo": "ceu",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "faz": "treme",
+         "gordura": 0.7
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "latido",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Tira o ferro, Juca. Agora.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 700,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "aponta"
+        },
+        {
+         "quem": "juca",
+         "x": 1200,
+         "cara": "nervoso",
+         "olha": "esquerda"
+        }
+       ],
+       "noite": true
+      },
+      {
+       "na": "Agora",
+       "fundo": "praia",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "bravo",
+         "olha": "direita"
+        }
+       ],
+       "noite": true,
+       "em": "nilton"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você abre as tornozeleiras. E pula.",
+     "cenas": [
+      {
+       "fundo": "raios:amarelo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "tornozeleira_aberta",
+         "x": 760,
+         "tam": 1.3
+        },
+        {
+         "tipo": "tornozeleira_aberta",
+         "x": 1160,
+         "tam": 1.3
+        }
+       ],
+       "em": "tornozeleira_aberta",
+       "sons": [
+        [
+         "clique",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "pula",
+       "fundo": "praia",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "cima",
+         "faz": "salta"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "voo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Primeiro, o vento do mar empurra você para o lado. Você lembra do poste. E abraça a torre.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "susto",
+         "olha": "esquerda"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "linhas"
+       ],
+       "selo": {
+        "texto": "VENTO!",
+        "onde": "direita",
+        "cor": "#ff5d4f",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "poste",
+       "fundo": "rua",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 820,
+         "cara": "susto",
+         "olha": "direita",
+         "idade": 10,
+         "pose": "abraca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 1250,
+         "texto": "PONTO"
+        }
+       ],
+       "efeitos": [
+        "lembranca"
+       ]
+      },
+      {
+       "na": "abraça",
+       "fundo": "ceu",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "abraca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "torre",
+         "x": 1250,
+         "tam": 1.4
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "batida",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Segundo, o Bolacha foge para a ponta da torre.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "esforco",
+         "olha": "direita",
+         "pose": "segura"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1300,
+         "cara": "calmo",
+         "olha": "frente",
+         "faz": "treme",
+         "gordura": 0.7
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "latido",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "ponta",
+       "fundo": "ceu",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "faz": "treme",
+         "gordura": 0.7
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "fogo",
+         "x": 1300,
+         "y": 500,
+         "tam": 0.8,
+         "faz": "balanca"
+        }
+       ],
+       "noite": true
+      }
+     ]
+    },
+    {
+     "quem": "juca",
+     "texto": "Bolacha. Olha a bola.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "direita",
+         "pose": "oferece",
+         "mao": "bola"
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "bola",
+       "fundo": "ceu",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "gordura": 0.7
+        }
+       ],
+       "noite": true,
+       "selo": {
+        "texto": "BOLA!",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "latido",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Terceiro, um fogo acende do seu lado. Faltam dez segundos.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "fogo",
+         "x": 960,
+         "y": 560,
+         "tam": 1.3,
+         "faz": "cresce"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "perigo"
+       ],
+       "sons": [
+        [
+         "alarme",
+         0
+        ]
+       ],
+       "em": "fogo"
+      },
+      {
+       "na": "Faltam",
+       "fundo": "raios:vermelho",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "cronometro",
+         "x": 960,
+         "texto": "10 s",
+         "faz": "treme"
+        }
+       ],
+       "em": "cronometro",
+       "sons": [
+        [
+         "relogio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Você abraça o Bolacha. E se joga. De costas. Como na cama.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "decidido",
+         "olha": "frente",
+         "pose": "abraca"
+        },
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "gordura": 0.7
+        }
+       ],
+       "noite": true,
+       "junto": true
+      },
+      {
+       "na": "joga",
+       "fundo": "ceu",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "cima",
+         "pose": "abraca"
+        },
+        {
+         "quem": "bolacha",
+         "x": 960,
+         "cara": "calmo",
+         "olha": "frente",
+         "gordura": 0.7
+        }
+       ],
+       "junto": true,
+       "noite": true,
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "whoosh",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Como",
+       "fundo": "quarto",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "esforco",
+         "olha": "frente",
+         "idade": 10,
+         "faz": "cai"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "cama",
+         "x": 1000
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "lembranca"
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Dez metros. Você rola na areia. Uma vez. Duas. Três.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "aberta",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "frente",
+         "faz": "chao"
+        }
+       ],
+       "noite": true,
+       "treme": true,
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "areia",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Duas",
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "esforco",
+         "olha": "frente",
+         "faz": "chao"
+        }
+       ],
+       "noite": true,
+       "sons": [
+        [
+         "areia",
+         0
+        ]
+       ],
+       "selo": {
+        "texto": "TRÊS!",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      }
+     ]
+    },
+    {
+     "quem": null,
+     "mudo": 1.2,
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "cansado",
+         "olha": "cima",
+         "faz": "chao"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "escurece"
+       ],
+       "sons": [
+        [
+         "silencio",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Meia-noite. O céu explode em cima de vocês. E o Bolacha lambe a sua cara.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "camera": "aberta",
+       "coisas": [
+        {
+         "tipo": "estrela",
+         "x": 600,
+         "y": 300
+        },
+        {
+         "tipo": "estrela",
+         "x": 1300,
+         "y": 250,
+         "tam": 1.2
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "confete",
+        "clarao"
+       ],
+       "sons": [
+        [
+         "explosao",
+         0
+        ],
+        [
+         "torcidona",
+         0.4
+        ]
+       ],
+       "selo": {
+        "texto": "FELIZ ANO NOVO",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       }
+      },
+      {
+       "na": "lambe",
+       "fundo": "praia",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 800,
+         "cara": "gargalha",
+         "olha": "direita",
+         "faz": "chao"
+        },
+        {
+         "quem": "bolacha",
+         "x": 1150,
+         "cara": "calmo",
+         "olha": "frente",
+         "gordura": 0.7
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "confete"
+       ],
+       "sons": [
+        [
+         "latido",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Você caiu melhor que eu, menino.",
+     "cenas": [
+      {
+       "fundo": "praia",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1250,
+         "cara": "feliz",
+         "olha": "esquerda",
+         "pose": "oferece"
+        },
+        {
+         "quem": "juca",
+         "x": 650,
+         "cara": "feliz",
+         "olha": "direita",
+         "faz": "chao"
+        }
+       ],
+       "noite": true,
+       "efeitos": [
+        "confete"
+       ]
+      },
+      {
+       "na": "melhor",
+       "fundo": "praia",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "esquerda"
+        }
+       ],
+       "noite": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "O espirro",
+   "musica": "feliz",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Em janeiro, a cadeira da quadra continua vazia. Até que o professor chega. E fica de pé.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "coisas": [
+        {
+         "tipo": "cadeira",
+         "x": 960
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ],
+       "em": "cadeira"
+      },
+      {
+       "na": "chega",
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente",
+         "pose": "cintura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "tornozeleira",
+         "x": 905,
+         "frente": true,
+         "tam": 0.9
+        },
+        {
+         "tipo": "tornozeleira",
+         "x": 1015,
+         "frente": true,
+         "tam": 0.9
+        }
+       ],
+       "sons": [
+        [
+         "passo",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "pé",
+       "fundo": "quadra",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "caio",
+     "texto": "Professor! O senhor tem perna!",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "caio",
+         "x": 960,
+         "cara": "susto",
+         "olha": "esquerda",
+         "pose": "aponta",
+         "vira": true
+        }
+       ],
+       "publico": "susto",
+       "sons": [
+        [
+         "gritos",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "perna",
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 650,
+         "cara": "gargalha",
+         "olha": "direita"
+        },
+        {
+         "quem": "caio",
+         "x": 1250,
+         "cara": "surpreso",
+         "olha": "esquerda"
+        }
+       ],
+       "publico": "ri",
+       "sons": [
+        [
+         "risos",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Na parede do ginásio, ele pendura o cartaz de novo. Sem revista na cara.",
+     "cenas": [
+      {
+       "fundo": "fundos_escola",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 1300,
+         "cara": "orgulhoso",
+         "olha": "esquerda",
+         "pose": "toca"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "placa",
+         "x": 760,
+         "texto": "CAMPEÃO|1986"
+        }
+       ],
+       "sons": [
+        [
+         "papel",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "revista",
+       "fundo": "fundos_escola",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "orgulhoso",
+         "olha": "frente"
+        }
+       ],
+       "selo": {
+        "texto": "CAMPEÃO",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E, pela primeira vez em quarenta anos, ele abre o ferro.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "baixo",
+         "pose": "baixa"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "tornozeleira_aberta",
+         "x": 880,
+         "tam": 1.0,
+         "frente": true
+        },
+        {
+         "tipo": "tornozeleira_aberta",
+         "x": 1040,
+         "tam": 1.0,
+         "frente": true
+        }
+       ],
+       "sons": [
+        [
+         "clique",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "abre",
+       "fundo": "raios:verde",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "tornozeleira_aberta",
+         "x": 960,
+         "tam": 1.5,
+         "faz": "pula"
+        }
+       ],
+       "em": "tornozeleira_aberta"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Uma brisa passa. Ele espirra. E sobe até a cesta de basquete. Rindo.",
+     "cenas": [
+      {
+       "fundo": "quadra",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "surpreso",
+         "olha": "cima"
+        }
+       ],
+       "efeitos": [
+        "linhas"
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "espirra",
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "susto",
+         "olha": "frente",
+         "faz": "pula"
+        }
+       ],
+       "selo": {
+        "texto": "ATCHIM!",
+        "onde": "direita",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "cesta",
+       "fundo": "ceu",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "frente",
+         "pose": "alto"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "bola",
+         "x": 1300,
+         "y": 400,
+         "tam": 0.7
+        }
+       ],
+       "sons": [
+        [
+         "voo",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Ah. Eu tinha esquecido como é bom aqui em cima.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "baixo"
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "nilton",
+     "texto": "Juca. Me desce daqui.",
+     "cenas": [
+      {
+       "fundo": "ceu",
+       "camera": "rosto",
+       "pessoas": [
+        {
+         "quem": "nilton",
+         "x": 960,
+         "cara": "nervoso",
+         "olha": "baixo",
+         "pose": "susto"
+        }
+       ],
+       "sons": [
+        [
+         "vento",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "desce",
+       "fundo": "quadra",
+       "camera": "perto",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "gargalha",
+         "olha": "cima",
+         "pose": "segura"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E você? Se pulasse dez metros, você teria tirado o ferro na frente da escola? Conta nos comentários.",
+     "cenas": [
+      {
+       "fundo": "rua",
+       "camera": "media",
+       "pessoas": [
+        {
+         "quem": "juca",
+         "x": 960,
+         "cara": "feliz",
+         "olha": "frente",
+         "pose": "cintura"
+        }
+       ],
+       "coisas": [
+        {
+         "tipo": "tornozeleira_aberta",
+         "x": 1250,
+         "tam": 0.7
+        }
+       ],
+       "sons": [
+        [
+         "brilho",
+         0
+        ]
+       ]
+      },
+      {
+       "na": "Conta",
+       "fundo": "raios:amarelo",
+       "camera": "perto",
+       "coisas": [
+        {
+         "tipo": "tornozeleira",
+         "x": 960,
+         "tam": 1.6,
+         "faz": "gira"
+        }
+       ],
+       "em": "tornozeleira",
+       "selo": {
+        "texto": "E VOCÊ?",
+        "onde": "baixo",
+        "cor": "#ffe23d",
+        "atraso": 0.3
+       },
+       "sons": [
+        [
+         "pop",
+         0
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
