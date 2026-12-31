@@ -1802,8 +1802,8 @@
   },
   "7723864875268672769": {
    "rede": "tiktok",
-   "views": 255,
-   "likes": 14,
+   "views": 307,
+   "likes": 17,
    "comentarios": 0,
    "compart": 0,
    "salvos": 0,
@@ -1879,14 +1879,14 @@
   },
   "7724370963051203861": {
    "rede": "tiktok",
-   "views": 66,
+   "views": 68,
    "likes": 3,
    "comentarios": 0,
    "compart": 0
   },
   "7724308704270699783": {
    "rede": "tiktok",
-   "views": 132,
+   "views": 143,
    "likes": 6,
    "comentarios": 0,
    "compart": 0
@@ -1921,14 +1921,14 @@
   },
   "7724145636307913985": {
    "rede": "tiktok",
-   "views": 503,
-   "likes": 32,
+   "views": 549,
+   "likes": 34,
    "comentarios": 2,
    "compart": 0
   },
   "7724123027335695617": {
    "rede": "tiktok",
-   "views": 347,
+   "views": 349,
    "likes": 22,
    "comentarios": 0,
    "compart": 0
@@ -1942,7 +1942,7 @@
   },
   "7724463488080317697": {
    "rede": "tiktok",
-   "views": 82,
+   "views": 83,
    "likes": 2,
    "comentarios": 0,
    "compart": 0
@@ -1956,37 +1956,37 @@
   },
   "7724680039568117044": {
    "rede": "tiktok",
-   "views": 167,
+   "views": 187,
    "likes": 6,
    "comentarios": 0,
    "compart": 0
   },
   "7724834571535109397": {
    "rede": "tiktok",
-   "views": 91,
+   "views": 92,
    "likes": 6,
    "comentarios": 0,
    "compart": 0
   },
   "7724788749577588020": {
    "rede": "tiktok",
-   "views": 232,
+   "views": 233,
    "likes": 32,
    "comentarios": 1,
    "compart": 1
   },
   "7724742382050217234": {
    "rede": "tiktok",
-   "views": 61,
+   "views": 62,
    "likes": 6,
    "comentarios": 0,
    "compart": 0
   },
   "7724865293213781269": {
    "rede": "tiktok",
-   "views": 101,
-   "likes": 3,
-   "comentarios": 0,
+   "views": 154,
+   "likes": 9,
+   "comentarios": 1,
    "compart": 0
   },
   "7724742345601666305": {
@@ -1997,6 +1997,6 @@
    "compart": 0
   }
  },
- "quando": "2026-12-30T22:25:16.206Z",
- "erro": "Buffer: Buffer HTTP 429 (libera em 17329 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit:"
+ "quando": "2026-12-31T16:42:00.584Z",
+ "erro": "Buffer: Buffer HTTP 429 (libera em 16233 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit:"
 }

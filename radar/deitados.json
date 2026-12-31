@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-31T07:32:59.302Z",
+ "quando": "2026-12-31T16:44:50.684Z",
  "canais": {
   "lendas": {
    "avisos": [],
@@ -142,94 +142,50 @@
      ]
     },
     {
+     "id": "lv8PFnEyDjM",
+     "titulo": "Meu tio incendiou o pasto na noite em que o Boitatá acordou 🔥🐍",
+     "dia": "2026-12-11",
+     "views": 45,
+     "assistiu_pct": 5,
+     "assistiu_segundos": 31,
+     "curva": [
+      [
+       1,
+       119
+      ],
+      [
+       6,
+       30
+      ],
+      [
+       11,
+       15
+      ],
+      [
+       16,
+       7
+      ],
+      [
+       21,
+       7
+      ],
+      [
+       26,
+       7
+      ],
+      [
+       31,
+       4
+      ]
+     ]
+    },
+    {
      "id": "6ew6-Khg0yo",
      "titulo": "E se o seu REFLEXO tirasse folga todo dia?",
      "dia": "2026-12-04",
      "views": 45,
      "assistiu_pct": 20,
-     "assistiu_segundos": 179,
-     "curva": [
-      [
-       1,
-       111
-      ],
-      [
-       6,
-       54
-      ],
-      [
-       11,
-       43
-      ],
-      [
-       16,
-       30
-      ],
-      [
-       21,
-       30
-      ],
-      [
-       26,
-       27
-      ],
-      [
-       31,
-       19
-      ],
-      [
-       36,
-       19
-      ],
-      [
-       41,
-       19
-      ],
-      [
-       46,
-       16
-      ],
-      [
-       51,
-       16
-      ],
-      [
-       56,
-       14
-      ],
-      [
-       61,
-       14
-      ],
-      [
-       66,
-       11
-      ],
-      [
-       71,
-       11
-      ],
-      [
-       76,
-       11
-      ],
-      [
-       81,
-       11
-      ],
-      [
-       86,
-       11
-      ],
-      [
-       91,
-       11
-      ],
-      [
-       96,
-       11
-      ]
-     ]
+     "assistiu_segundos": 179
     },
     {
      "id": "bvA8XWdqoIE",
@@ -251,7 +207,7 @@
      "id": "OHozSm_m8V8",
      "titulo": "Cinco noites de regras estranhas: sombras, Cuca, relógio, assobio 🌙",
      "dia": "2026-12-28",
-     "views": 34,
+     "views": 35,
      "assistiu_pct": 17,
      "assistiu_segundos": 164
     },
@@ -338,12 +294,12 @@
   "nico": {
    "avisos": [],
    "origem": {
-    "RELATED_VIDEO": 82,
-    "SUBSCRIBER": 41,
+    "RELATED_VIDEO": 79,
+    "SUBSCRIBER": 36,
     "YT_SEARCH": 9,
-    "YT_CHANNEL": 7,
-    "NOTIFICATION": 3,
-    "NO_LINK_OTHER": 2
+    "YT_CHANNEL": 4,
+    "NO_LINK_OTHER": 2,
+    "NOTIFICATION": 2
    },
    "videos": [
     {
@@ -474,22 +430,6 @@
      "views": 12,
      "assistiu_pct": 24,
      "assistiu_segundos": 169
-    },
-    {
-     "id": "j-ZdttEwy0A",
-     "titulo": "E se o seu dinheiro DOBRASSE todo dia?",
-     "dia": "2026-12-02",
-     "views": 12,
-     "assistiu_pct": 4,
-     "assistiu_segundos": 24
-    },
-    {
-     "id": "9bxLq8jZSuE",
-     "titulo": "Padaria da Cida: do dia 2 ao dia 8 de uma vez 🥖",
-     "dia": "2026-12-21",
-     "views": 10,
-     "assistiu_pct": 15,
-     "assistiu_segundos": 58
     },
     {
      "id": "9bxLq8jZSuE",

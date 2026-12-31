@@ -1,6 +1,6 @@
 {
  "sobre": "Vídeos com produto da @vaiquejuca. Quem posta acrescenta a linha; radar-redes.mjs atualiza views, curtidas e comentários uma vez por dia.",
- "medido": "2026-12-30T22:25:16.206Z",
+ "medido": "2026-12-31T16:42:00.584Z",
  "agendamento_provado": true,
  "videos": [
   {
@@ -94,12 +94,13 @@
    "produto_id": "1731942778145244313",
    "preco": "R$ 27,90",
    "link_produto": "https://shop.tiktok.com/br/pdp/1731942778145244313",
-   "link_video": "",
-   "status": "agendado",
+   "link_video": "https://www.tiktok.com/@vaiquejuca/video/7722877485033131282",
+   "status": "publicado",
    "legenda": "Um ano usando o cinto furado com prego 🔨🎆 Você fura em casa ou compra outro? História inventada, produto de verdade no carrinho laranja. #achadinhos #anonovo #tiktokshop",
-   "views": 0,
-   "likes": 0,
-   "comentarios": 0
+   "views": 60,
+   "likes": 5,
+   "comentarios": 0,
+   "compart": 0
   },
   {
    "quando": "2026-12-30 11:00",
@@ -111,8 +112,8 @@
    "link_video": "https://www.tiktok.com/@vaiquejuca/video/7722869097419132178",
    "status": "publicado",
    "legenda": "Um ano jogando óleo de fritura na pia 🍳🚰 O seu vai pra garrafa ou vai pra pia? História inventada, produto de verdade no carrinho laranja. #achadinhos #cozinha #tiktokshop",
-   "views": 83,
-   "likes": 3,
+   "views": 0,
+   "likes": 0,
    "comentarios": 0,
    "compart": 0
   },
@@ -126,8 +127,8 @@
    "link_video": "https://www.tiktok.com/@vaiquejuca/video/7722868443514506504",
    "status": "publicado",
    "legenda": "Água gelada na garrafinha comum num dia de quarenta graus 🥵🧊 A sua chega gelada ou vira sopa? História inventada, produto de verdade no carrinho laranja. #achadinhos #verao #tiktokshop",
-   "views": 323,
-   "likes": 1,
+   "views": 361,
+   "likes": 2,
    "comentarios": 0,
    "compart": 0
   },
@@ -142,7 +143,7 @@
    "status": "publicado",
    "legenda": "Seis meses com o papel higiênico em cima do vaso 🧻🐱 O seu fica no suporte ou em cima da caixa? História inventada, produto de verdade no carrinho laranja. #achadinhos #banheiro #tiktokshop",
    "views": 120,
-   "likes": 1,
+   "likes": 2,
    "comentarios": 0,
    "compart": 0
   },
@@ -156,8 +157,8 @@
    "link_video": "https://www.tiktok.com/@vaiquejuca/video/7722860306896047367",
    "status": "publicado",
    "legenda": "Um ano usando o mesmo rodo velho 💦🐾 O seu seca o chão ou só passeia com a água? História inventada, produto de verdade no carrinho laranja. #achadinhos #limpeza #tiktokshop",
-   "views": 210,
-   "likes": 4,
+   "views": 211,
+   "likes": 5,
    "comentarios": 0,
    "compart": 0
   },
@@ -172,7 +173,7 @@
    "status": "publicado",
    "legenda": "Um ano esquecendo a luz do corredor acesa 💡💸 Quem esquece aí na sua casa, você ou os outros? História inventada, produto de verdade no carrinho laranja. #achadinhos #casa #tiktokshop",
    "views": 136,
-   "likes": 2,
+   "likes": 3,
    "comentarios": 0,
    "compart": 0
   },
@@ -186,8 +187,8 @@
    "link_video": "https://www.tiktok.com/@vaiquejuca/video/7722856264358792454",
    "status": "publicado",
    "legenda": "Um ano deixando a porta bater com o vento 🚪💨 Na sua casa ela para no chinelo ou bate até hoje? História inventada, produto de verdade no carrinho laranja. #achadinhos #casa #tiktokshop",
-   "views": 137,
-   "likes": 2,
+   "views": 140,
+   "likes": 3,
    "comentarios": 0,
    "compart": 0
   },
@@ -202,7 +203,7 @@
    "status": "publicado",
    "legenda": "Um ano ignorando a frestinha no pé do vaso 🚽🦠 A sua casa tem essa fresta ou você nunca olhou? História inventada, produto de verdade no carrinho laranja. #achadinhos #banheiro #tiktokshop",
    "views": 418,
-   "likes": 4,
+   "likes": 5,
    "comentarios": 0,
    "compart": 0
   },
