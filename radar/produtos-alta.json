@@ -1,137 +1,94 @@
 {
- "quando": "2026-12-30T05:20:00-03:00",
- "resumo": "O calor entrou no radar: vídeos de ventilador e ar-condicionado estouraram, e temos ventiladores baratos na vitrine. Banheiro continua forte entre os achadinhos. Isto mede vídeos que explodiram, não vendas confirmadas.",
+ "quando": "2026-12-31T05:20:00-03:00",
+ "resumo": "Banheiro segue dominando os achadinhos dos últimos 7 dias (limpeza pesada, porta-escova, tapete que seca). O calor mantém o ventilador em alta e ele já está na vitrine. Isto mede vídeos que explodiram, não vendas confirmadas.",
  "produtos": [
   {
-   "nome": "Ventilador portátil (de mão ou de cintura)",
-   "por_que": "Calor de janeiro: o vídeo do ventilador quebrado estourou e a história de passar calor é fácil de contar. Temos dois na vitrine.",
+   "nome": "Limpador para sujeira pesada de banheiro",
+   "por_que": "Maior sinal da semana entre produtos baratos: antes e depois em segundos, e quase toda casa tem o problema.",
    "sinais": [
-    {
-     "texto": "Quebrei o ventilador velho da minha mãe",
-     "link": "https://youtu.be/uUmrFZ3eA4U",
-     "views": 54793,
-     "vezes": 54.8
-    }
+    {"texto": "Adeus sujeira pesada no banheiro", "link": "https://youtu.be/8siApUqyY_0", "views": 132334, "vezes": 48.3}
+   ],
+   "faixa_preco": "até R$ 40 (aposta, preço não visto)",
+   "na_vitrine": null,
+   "situacao": "procurar"
+  },
+  {
+   "nome": "Porta-escova de parede",
+   "por_que": "Bagunça da pia é problema visível e a solução cabe numa história curta.",
+   "sinais": [
+    {"texto": "Porta escova de parede que deixa o banheiro organizado", "link": "https://youtu.be/sKRi-ik7emI", "views": 71961, "vezes": 47.7}
+   ],
+   "faixa_preco": "até R$ 40 (aposta, preço não visto)",
+   "na_vitrine": null,
+   "situacao": "procurar"
+  },
+  {
+   "nome": "Ventilador portátil (de mão ou de cintura)",
+   "por_que": "Calor de janeiro e vídeo de ventilador estourado. O de mão já tem vídeo agendado para 04/01; o de cintura ainda está na fila.",
+   "sinais": [
+    {"texto": "Quebrei o ventilador velho da minha mãe", "link": "https://youtu.be/uUmrFZ3eA4U", "views": 54793, "vezes": 54.8}
    ],
    "faixa_preco": "R$ 21,46 a R$ 30,90",
    "na_vitrine": "Ventilador portátil de cintura",
    "situacao": "na vitrine"
   },
   {
-   "nome": "Limpador para sujeira pesada de banheiro",
-   "por_que": "Antes e depois em segundos e quase toda casa tem o problema. Segue entre os achadinhos mais vistos da semana.",
-   "sinais": [
-    {
-     "texto": "Vídeo de limpeza de banheiro",
-     "link": "https://youtu.be/8siApUqyY_0",
-     "views": 132334,
-     "vezes": 48.3
-    }
-   ],
-   "faixa_preco": "até R$ 40",
-   "na_vitrine": null,
-   "situacao": "procurar"
-  },
-  {
-   "nome": "Porta-escova de parede",
-   "por_que": "Resolve a bagunça da pia e cabe numa história curta.",
-   "sinais": [
-    {
-     "texto": "Banheiro organizado",
-     "link": "https://youtu.be/sKRi-ik7emI",
-     "views": 71961,
-     "vezes": 47.7
-    }
-   ],
-   "faixa_preco": "até R$ 40",
-   "na_vitrine": null,
-   "situacao": "procurar"
-  },
-  {
    "nome": "Tapete que seca rápido",
-   "por_que": "Chão molhado depois do banho é briga de família: história pronta.",
+   "por_que": "Chão molhado depois do banho é briga de família: história pronta. Continua subindo dia após dia.",
    "sinais": [
-    {
-     "texto": "Saiu do banho e molhou tudo",
-     "link": "https://youtu.be/YoMPrcQEkOM",
-     "views": 25639,
-     "vezes": 25.6
-    }
+    {"texto": "Saiu do banho e molhou tudo? Esse tapete resolve", "link": "https://youtu.be/YoMPrcQEkOM", "views": 25929, "vezes": 25.9},
+    {"texto": "Jogo de banheiro 3 peças macio", "link": "https://youtu.be/mtgJO-RZxaM", "views": 7130, "vezes": 7.1}
    ],
-   "faixa_preco": "até R$ 60",
+   "faixa_preco": "até R$ 60 (aposta, preço não visto)",
    "na_vitrine": null,
    "situacao": "procurar"
   },
   {
    "nome": "Cortador manual de legumes",
-   "por_que": "Picar legume demora e cansa: problema visível em cena. O picador elétrico da vitrine é caro, então vale procurar um manual barato.",
+   "por_que": "Picar legume demora e cansa: problema visível em cena. O picador elétrico da vitrine é caro; vale um manual barato.",
    "sinais": [
-    {
-     "texto": "Ceia sem 1 hora cortando legume",
-     "link": "https://youtu.be/QUuGAAuAlw0",
-     "views": 15540,
-     "vezes": 15.5
-    }
+    {"texto": "Ceia de Natal sem 1 hora cortando legume", "link": "https://youtu.be/QUuGAAuAlw0", "views": 15540, "vezes": 15.5}
    ],
-   "faixa_preco": "até R$ 40",
+   "faixa_preco": "até R$ 40 (aposta, preço não visto)",
    "na_vitrine": null,
    "situacao": "procurar"
   },
   {
    "nome": "Mini seladora de embalagens",
-   "por_que": "Ainda é o nosso vídeo com produto de mais views, longe dos outros. Vale outra história com outro problema.",
+   "por_que": "Ainda é, de longe, o nosso vídeo com produto de mais views. Vale outra história com outro problema.",
    "sinais": [
-    {
-     "texto": "Nosso vídeo do salgadinho aberto",
-     "link": "https://www.tiktok.com/@vaiquejuca/video/7722619608959651073",
-     "views": 6899,
-     "vezes": null
-    }
+    {"texto": "Nosso vídeo do salgadinho aberto", "link": "https://www.tiktok.com/@vaiquejuca/video/7722619608959651073", "views": 6899, "vezes": null}
    ],
    "faixa_preco": "R$ 29,90",
    "na_vitrine": "Mini seladora de embalagens USB",
    "situacao": "na vitrine"
   },
   {
-   "nome": "Fita de vedação",
-   "por_que": "Nosso segundo vídeo com mais views; barata e de compra por impulso.",
-   "sinais": [
-    {
-     "texto": "Nosso vídeo da fita de vedação",
-     "link": "https://www.tiktok.com/@vaiquejuca/video/7722634503109233921",
-     "views": 400,
-     "vezes": null
-    }
-   ],
-   "faixa_preco": "R$ 7,98",
-   "na_vitrine": "Fita de vedação 5 m",
-   "situacao": "na vitrine"
-  },
-  {
    "nome": "Organizador de geladeira",
    "por_que": "Procura menor, mas é barato e a cena fica bonita.",
    "sinais": [
-    {
-     "texto": "Geladeira organizada",
-     "link": "https://youtu.be/94JtyD3LMSE",
-     "views": 5760,
-     "vezes": 4
-    }
+    {"texto": "Geladeira organizada e tudo à vista", "link": "https://youtu.be/94JtyD3LMSE", "views": 5760, "vezes": 4}
    ],
-   "faixa_preco": "até R$ 40",
+   "faixa_preco": "até R$ 40 (aposta, preço não visto)",
    "na_vitrine": null,
    "situacao": "procurar"
+  },
+  {
+   "nome": "Fita de vedação e garrafa térmica",
+   "por_que": "Nossos vídeos com produto mais vistos depois da seladora; baratos e de compra por impulso. A garrafa com filtro ainda está na fila.",
+   "sinais": [
+    {"texto": "Nosso vídeo da fita de vedação", "link": "https://www.tiktok.com/@vaiquejuca/video/7722634503109233921", "views": 418, "vezes": null},
+    {"texto": "Nosso vídeo da garrafa térmica", "link": "https://www.tiktok.com/@vaiquejuca/video/7722868443514506504", "views": 323, "vezes": null}
+   ],
+   "faixa_preco": "R$ 7,98 a R$ 36,89",
+   "na_vitrine": "Garrafa térmica 1 L com filtro",
+   "situacao": "na vitrine"
   },
   {
    "nome": "Ar-condicionado portátil",
    "por_que": "Muita procura no calor, mas é caro demais para compra por impulso.",
    "sinais": [
-    {
-     "texto": "Ar-condicionado pra refrescar a casa",
-     "link": "https://youtu.be/Ldj2gDwATaY",
-     "views": 95751,
-     "vezes": 74
-    }
+    {"texto": "Ar-condicionado pra refrescar a casa", "link": "https://youtu.be/Ldj2gDwATaY", "views": 100567, "vezes": 82.2}
    ],
    "faixa_preco": "acima de R$ 100",
    "na_vitrine": null,
