@@ -1,9 +1,9 @@
 {
- "gerado": "2027-01-01T22:27:20.816Z",
+ "gerado": "2027-01-01T23:54:49.397Z",
  "status": "atencao",
  "buffer": {
-  "quando": "2027-01-01T17:25:34.408Z",
-  "erro": "Buffer HTTP 429 (libera em 14750 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co"
+  "quando": "2027-01-01T23:54:47.464Z",
+  "erro": "Buffer HTTP 429 (libera em 14361 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co"
  },
  "itens": [
   {
@@ -27,13 +27,13 @@
   {
    "nome": "Autorização do Instagram",
    "ok": true,
-   "detalhe": "funcionando, vence em 42 dias",
+   "detalhe": "funcionando, vence em 41 dias",
    "grave": false
   },
   {
    "nome": "Buffer (publica no TikTok e no Instagram)",
    "ok": false,
-   "detalhe": "não deu pra conferir: Buffer HTTP 429 (libera em 14750 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co",
+   "detalhe": "não deu pra conferir: Buffer HTTP 429 (libera em 14361 min) Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.co",
    "grave": false
   },
   {
@@ -93,7 +93,7 @@
   {
    "nome": "Radar do E Se? (referência)",
    "ok": true,
-   "detalhe": "atualizado há 0 h",
+   "detalhe": "atualizado há 1 h",
    "grave": false
   }
  ]
