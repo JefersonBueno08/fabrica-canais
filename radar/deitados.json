@@ -1,5 +1,5 @@
 {
- "quando": "2027-01-01T01:37:54.406Z",
+ "quando": "2027-01-01T13:12:01.141Z",
  "canais": {
   "lendas": {
    "avisos": [],
@@ -235,7 +235,7 @@
      "id": "OHozSm_m8V8",
      "titulo": "Cinco noites de regras estranhas: sombras, Cuca, relógio, assobio 🌙",
      "dia": "2026-12-28",
-     "views": 42,
+     "views": 44,
      "assistiu_pct": 16,
      "assistiu_segundos": 149
     },
@@ -328,6 +328,14 @@
      "assistiu_segundos": 113
     },
     {
+     "id": "5mmCW8FaCtM",
+     "titulo": "A voz da minha prima chamou de dentro da mata, mas ela estava do meu lado 🌳👁️",
+     "dia": "2026-12-12",
+     "views": 2,
+     "assistiu_pct": 18,
+     "assistiu_segundos": 113
+    },
+    {
      "id": "zWSYJAjZxjM",
      "titulo": "E se seu APELIDO virasse sua profissão?",
      "dia": "2026-12-06",
@@ -338,12 +346,12 @@
   "nico": {
    "avisos": [],
    "origem": {
-    "RELATED_VIDEO": 81,
-    "SUBSCRIBER": 36,
+    "RELATED_VIDEO": 84,
+    "SUBSCRIBER": 41,
     "YT_SEARCH": 10,
-    "YT_CHANNEL": 4,
-    "NO_LINK_OTHER": 2,
-    "NOTIFICATION": 2
+    "YT_CHANNEL": 7,
+    "NOTIFICATION": 3,
+    "NO_LINK_OTHER": 2
    },
    "videos": [
     {
@@ -468,20 +476,20 @@
      ]
     },
     {
-     "id": "I8qlR0ZeLDQ",
-     "titulo": "E se o Pix e o cartão saíssem do ar por 7 DIAS e você só tivesse R$ 200 em dinheiro?",
-     "dia": "2026-12-11",
-     "views": 15,
-     "assistiu_pct": 3,
-     "assistiu_segundos": 22
-    },
-    {
      "id": "-JSSpulRdhc",
      "titulo": "E se o seu saldo aparecesse na testa por 30 DIAS?",
      "dia": "2026-12-08",
      "views": 12,
      "assistiu_pct": 24,
      "assistiu_segundos": 169
+    },
+    {
+     "id": "j-ZdttEwy0A",
+     "titulo": "E se o seu dinheiro DOBRASSE todo dia?",
+     "dia": "2026-12-02",
+     "views": 12,
+     "assistiu_pct": 4,
+     "assistiu_segundos": 24
     },
     {
      "id": "9bxLq8jZSuE",
@@ -878,7 +886,7 @@
      "id": "iZr0op0p2Ic",
      "titulo": "E se você desenhasse e virasse real por 1 minuto?",
      "dia": "2026-12-29",
-     "views": 3
+     "views": 4
     },
     {
      "id": "6SyJ7VvG0PU",
