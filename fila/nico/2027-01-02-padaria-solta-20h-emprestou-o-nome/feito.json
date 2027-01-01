@@ -1,0 +1,25 @@
+{
+ "quando": "2027-01-01T07:24:10.782Z",
+ "publicado": {
+  "youtube_shorts": {
+   "id": "lWC3CF6orL0",
+   "link": "https://youtu.be/lWC3CF6orL0",
+   "status": "uploaded",
+   "privacidade": "private",
+   "agendado": "2027-01-02T23:00:00Z",
+   "quando": "2027-01-01T07:24:13.290Z"
+  },
+  "youtube_longo": {
+   "id": "DYfUK-mwyzg",
+   "link": "https://youtu.be/DYfUK-mwyzg",
+   "status": "uploaded",
+   "privacidade": "private",
+   "agendado": "2027-01-03T00:00:00Z",
+   "quando": "2027-01-01T07:24:18.158Z"
+  }
+ },
+ "saidas": [
+  "youtube_shorts: ok https://youtu.be/lWC3CF6orL0 (private)",
+  "youtube_longo: ok https://youtu.be/DYfUK-mwyzg (private)"
+ ]
+}
