@@ -1,0 +1,14 @@
+{
+ "instagram": {
+  "status": "ERRO",
+  "tentativas": 1,
+  "erro": "fetch failed",
+  "quando": "2027-01-01T17:25:55.516Z"
+ },
+ "tiktok": {
+  "status": "ERRO",
+  "tentativas": 1,
+  "erro": "tiktok: ERRO início do envio TikTok: HTTP 400 {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20270102012557E8F1B2F0E96DF7D607C2\"}}",
+  "quando": "2027-01-01T17:25:57.825Z"
+ }
+}
