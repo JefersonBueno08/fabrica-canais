@@ -1,5 +1,5 @@
 {
- "quando": "2027-01-01T13:08:01.392Z",
+ "quando": "2027-01-01T22:25:58.556Z",
  "lendas": {
   "episodio": 8,
   "A": 1,
@@ -92,18 +92,6 @@
   "comentarios_destaque": [],
   "ultimos_videos": [
    {
-    "titulo": "Nessa cidade, a Cuca só entra onde ninguém está cantando 🌙 (Parte 1)",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Nessa cidade, toda mãe canta a mesma cantiga antes de dormir.",
-    "assistiu_pct": 69,
-    "quando": "2026-12-23",
-    "views_youtube": 1280,
-    "curtidas_youtube": 27,
-    "curtidas_instagram": 109,
-    "comentarios_instagram": 0
-   },
-   {
     "titulo": "Nessa cidade, todo pedido de estrela vai pra casa errada",
     "tipo": "solta",
     "gancho": "grito",
@@ -161,7 +149,7 @@
     "quando": "2026-12-28",
     "views_youtube": 1103,
     "curtidas_youtube": 17,
-    "curtidas_instagram": 88,
+    "curtidas_instagram": 87,
     "comentarios_instagram": 0
    },
    {
@@ -169,7 +157,7 @@
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Nessa cidade, ninguém dorme de barriga pra cima.",
-    "assistiu_pct": 54,
+    "assistiu_pct": 55,
     "quando": "2026-12-28",
     "views_youtube": 329,
     "curtidas_youtube": 11,
@@ -217,9 +205,9 @@
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Nessa cidade, quando eu durmo, todo mundo me esquece.",
-    "assistiu_pct": 64,
+    "assistiu_pct": 63,
     "quando": "2026-12-29",
-    "views_youtube": 1525,
+    "views_youtube": 1527,
     "curtidas_youtube": 59
    },
    {
@@ -241,10 +229,21 @@
     "primeira_fala": "Nessa cidade, todo assobio de noite ganha uma resposta.",
     "assistiu_pct": 30,
     "quando": "2026-12-26",
-    "views_youtube": 37,
+    "views_youtube": 38,
     "curtidas_youtube": 0,
     "curtidas_instagram": 33,
     "comentarios_instagram": 0
+   },
+   {
+    "titulo": "Nesta cidade, a sombra mostra quem você vai ser. A minha é um MONSTRO",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "inspirado": "6ErxUmHs5X4",
+    "primeira_fala": "Meio-dia em ponto. Não olhe pra minha sombra.",
+    "assistiu_pct": 52,
+    "quando": "2026-12-30",
+    "views_youtube": 1023,
+    "curtidas_youtube": 30
    },
    {
     "titulo": "O meu relógio parou no ZERO. Tenho 9 anos",
@@ -254,31 +253,8 @@
     "primeira_fala": "Sete da manhã. O meu relógio parou no zero.",
     "assistiu_pct": null,
     "quando": "2026-12-31",
-    "views_youtube": 1023,
+    "views_youtube": 1020,
     "curtidas_youtube": 36
-   },
-   {
-    "titulo": "Nesta cidade, a sombra mostra quem você vai ser. A minha é um MONSTRO",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "inspirado": "6ErxUmHs5X4",
-    "primeira_fala": "Meio-dia em ponto. Não olhe pra minha sombra.",
-    "assistiu_pct": null,
-    "quando": "2026-12-30",
-    "views_youtube": 1022,
-    "curtidas_youtube": 30
-   },
-   {
-    "titulo": "Nessa cidade, toda pegada aponta pra onde você queria ir",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Nessa cidade, toda pegada aponta pra onde você queria ir.",
-    "assistiu_pct": 37,
-    "quando": "2026-12-23",
-    "views_youtube": 282,
-    "curtidas_youtube": 1,
-    "curtidas_instagram": 18,
-    "comentarios_instagram": 0
    },
    {
     "titulo": "Nessa cidade, a música do rio só toca pra quem está sozinho",
@@ -299,8 +275,28 @@
     "primeira_fala": "Nessa cidade, ninguém responde um assobio de noite.",
     "assistiu_pct": 59,
     "quando": "2026-12-29",
-    "views_youtube": 635,
+    "views_youtube": 636,
     "curtidas_youtube": 14
+   },
+   {
+    "titulo": "Nessa cidade, no fim do ano, tudo que você PERDEU volta",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Nessa cidade, no fim do ano, tudo que você perdeu volta.",
+    "assistiu_pct": 91,
+    "quando": "2026-12-29",
+    "views_youtube": 336,
+    "curtidas_youtube": 13
+   },
+   {
+    "titulo": "O GPS mandou: não olhe pra trás",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Meia-noite. Não olhe pra trás.",
+    "assistiu_pct": null,
+    "quando": "2027-01-01",
+    "views_youtube": 584,
+    "curtidas_youtube": 29
    },
    {
     "titulo": "Nessa cidade, na noite de Natal, os bichos falam (Parte 2)",
@@ -309,20 +305,10 @@
     "primeira_fala": "Na despensa, uma voz pediu segredo. Não era bicho.",
     "assistiu_pct": 29,
     "quando": "2026-12-24",
-    "views_youtube": 294,
+    "views_youtube": 297,
     "curtidas_youtube": 2,
     "curtidas_instagram": 9,
     "comentarios_instagram": 0
-   },
-   {
-    "titulo": "Nessa cidade, no fim do ano, tudo que você PERDEU volta",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Nessa cidade, no fim do ano, tudo que você perdeu volta.",
-    "assistiu_pct": 74,
-    "quando": "2026-12-29",
-    "views_youtube": 335,
-    "curtidas_youtube": 13
    },
    {
     "titulo": "O Homem do Saco deixou um sapato na nossa porta (Parte 2)",
@@ -341,7 +327,7 @@
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Eu acordei sem me mexer, e tinha alguém no teto.",
-    "assistiu_pct": 51,
+    "assistiu_pct": 50,
     "quando": "2026-12-28",
     "views_youtube": 336,
     "curtidas_youtube": 12
@@ -351,9 +337,9 @@
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Duas e dez da manhã. Não olhe pro guarda-roupa.",
-    "assistiu_pct": null,
+    "assistiu_pct": 68,
     "quando": "2026-12-30",
-    "views_youtube": 233,
+    "views_youtube": 239,
     "curtidas_youtube": 7
    },
    {
@@ -363,28 +349,58 @@
     "primeira_fala": "Onze e cinquenta e nove. Não brigue com ninguém.",
     "assistiu_pct": null,
     "quando": "2026-12-31",
-    "views_youtube": 119,
-    "curtidas_youtube": 1
-   },
-   {
-    "titulo": "O GPS mandou: não olhe pra trás",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Meia-noite. Não olhe pra trás.",
-    "assistiu_pct": null,
-    "quando": "2027-01-01",
-    "views_youtube": 35,
-    "curtidas_youtube": 3
+    "views_youtube": 132,
+    "curtidas_youtube": 2
    },
    {
     "titulo": "Ele assobiou de volta, e de manhã ela veio BUSCAR (Parte 2)",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Meu irmão respondeu o assobio. E ela veio buscar.",
-    "assistiu_pct": 43,
+    "assistiu_pct": 52,
     "quando": "2026-12-29",
     "views_youtube": 36,
     "curtidas_youtube": 1
+   },
+   {
+    "titulo": "Nunca deixe o PÉ pra fora da cama (Parte 1)",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Duas e quarenta da manhã. Não ponha o pé pra fora da cama.",
+    "assistiu_pct": null,
+    "quando": "2027-01-01",
+    "views_youtube": 33,
+    "curtidas_youtube": 1
+   },
+   {
+    "titulo": "Nessa cidade, todo assobio de noite ganha uma resposta (Parte 2)",
+    "tipo": "solta",
+    "gancho": "segredo",
+    "primeira_fala": "O poço respondeu ao Saci. Eu descobri quem foi.",
+    "assistiu_pct": 54,
+    "quando": "2026-12-28",
+    "views_youtube": 12,
+    "curtidas_youtube": 0
+   },
+   {
+    "titulo": "Nunca durma com o guarda-roupa ABERTO 😨 (Final)",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Duas e meia da manhã. Não feche essa porta.",
+    "assistiu_pct": null,
+    "quando": "2026-12-31",
+    "views_youtube": 10,
+    "curtidas_youtube": 0
+   },
+   {
+    "titulo": "O ano da cidade TRAVOU por causa de um pudim (Parte 2)",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Onze e cinquenta e nove. O ano travou.",
+    "assistiu_pct": null,
+    "quando": "2026-12-31",
+    "views_youtube": 6,
+    "curtidas_youtube": 0
    },
    {
     "titulo": "Nunca durma com o guarda-roupa ABERTO 😨 (Parte 2)",
@@ -397,54 +413,34 @@
     "curtidas_youtube": 1
    },
    {
-    "titulo": "Nunca durma com o guarda-roupa ABERTO 😨 (Final)",
+    "titulo": "Nunca deixe o PÉ pra fora da cama (Parte 2)",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
-    "primeira_fala": "Duas e meia da manhã. Não feche essa porta.",
+    "primeira_fala": "Duas e quarenta da manhã. Não abra o armário.",
     "assistiu_pct": null,
-    "quando": "2026-12-31",
-    "views_youtube": 4,
-    "curtidas_youtube": 0
-   },
-   {
-    "titulo": "O ano da cidade TRAVOU por causa de um pudim (Parte 2)",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Onze e cinquenta e nove. O ano travou.",
-    "assistiu_pct": null,
-    "quando": "2026-12-31",
-    "views_youtube": 4,
-    "curtidas_youtube": 0
-   },
-   {
-    "titulo": "Nessa cidade, todo assobio de noite ganha uma resposta (Parte 2)",
-    "tipo": "solta",
-    "gancho": "segredo",
-    "primeira_fala": "O poço respondeu ao Saci. Eu descobri quem foi.",
-    "assistiu_pct": 9,
-    "quando": "2026-12-28",
-    "views_youtube": 11,
+    "quando": "2027-01-01",
+    "views_youtube": 2,
     "curtidas_youtube": 0
    }
   ],
   "ganchos": [
    {
+    "gancho": "segredo",
+    "videos": 1,
+    "media_assistiu_pct": 54,
+    "media_views": 12
+   },
+   {
     "gancho": "na_minha_cidade",
     "videos": 19,
-    "media_assistiu_pct": 49,
-    "media_views": 591
+    "media_assistiu_pct": 51,
+    "media_views": 575
    },
    {
     "gancho": "grito",
     "videos": 2,
     "media_assistiu_pct": 40,
     "media_views": 580
-   },
-   {
-    "gancho": "segredo",
-    "videos": 1,
-    "media_assistiu_pct": 9,
-    "media_views": 11
    }
   ]
  },
@@ -651,7 +647,7 @@
     "primeira_fala": "Na minha cidade, dinheiro no colchão encolhe de noite.",
     "assistiu_pct": 60,
     "quando": "2026-12-23",
-    "views_youtube": 1131,
+    "views_youtube": 1133,
     "curtidas_youtube": 32,
     "curtidas_instagram": 88,
     "comentarios_instagram": 0
@@ -685,7 +681,7 @@
     "tipo": "solta",
     "gancho": "grito",
     "primeira_fala": "Vó! Eu não pedi dinheiro nenhum!",
-    "assistiu_pct": 102,
+    "assistiu_pct": 101,
     "quando": "2026-12-29",
     "views_youtube": 31,
     "curtidas_youtube": 0,
@@ -738,17 +734,6 @@
     "curtidas_youtube": 19
    },
    {
-    "titulo": "Dois ônibus pra economizar dez centavos compensa?",
-    "tipo": "solta",
-    "gancho": "pergunta",
-    "inspirado": "wWKlLYjU2h8",
-    "primeira_fala": "Você pegaria dois ônibus pra economizar dez centavos?",
-    "assistiu_pct": 68,
-    "quando": "2026-12-23",
-    "views_youtube": 1039,
-    "curtidas_youtube": 27
-   },
-   {
     "titulo": "Ela pagou só cem reais da fatura de quinhentos",
     "tipo": "solta",
     "gancho": "numero",
@@ -775,7 +760,7 @@
     "tipo": "solta",
     "gancho": "grito",
     "primeira_fala": "Sete da manhã. Não pague essa lista.",
-    "assistiu_pct": null,
+    "assistiu_pct": 66,
     "quando": "2026-12-30",
     "views_youtube": 682,
     "curtidas_youtube": 6,
@@ -807,6 +792,17 @@
     "comentarios_instagram": 1
    },
    {
+    "titulo": "Nesta cidade, toda dívida vira um BICHO que mora na sua casa",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "inspirado": "gdej3LQv6Fk",
+    "primeira_fala": "Dez da noite. Não abra esse armário.",
+    "assistiu_pct": 53,
+    "quando": "2026-12-30",
+    "views_youtube": 390,
+    "curtidas_youtube": 13
+   },
+   {
     "titulo": "Zero real de extra na conta de luz de janeiro",
     "tipo": "solta",
     "gancho": "numero",
@@ -818,15 +814,14 @@
     "curtidas_youtube": 12
    },
    {
-    "titulo": "Nesta cidade, toda dívida vira um BICHO que mora na sua casa",
+    "titulo": "A MESMA compra no cartão: 8 dias ou 37 dias pra pagar?",
     "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "inspirado": "gdej3LQv6Fk",
-    "primeira_fala": "Dez da noite. Não abra esse armário.",
+    "gancho": "numero",
+    "primeira_fala": "Dia quatro, oito da noite. Não passe o cartão.",
     "assistiu_pct": null,
-    "quando": "2026-12-30",
-    "views_youtube": 390,
-    "curtidas_youtube": 13
+    "quando": "2027-01-01",
+    "views_youtube": 299,
+    "curtidas_youtube": 8
    },
    {
     "titulo": "Salário mínimo de R$ 1.743: o aumento dá quanto por dia?",
@@ -849,14 +844,14 @@
     "curtidas_youtube": 17
    },
    {
-    "titulo": "A MESMA compra no cartão: 8 dias ou 37 dias pra pagar?",
+    "titulo": "Ela pagou R$ 400 pra suar 40 minutos",
     "tipo": "solta",
     "gancho": "numero",
-    "primeira_fala": "Dia quatro, oito da noite. Não passe o cartão.",
+    "primeira_fala": "Seis da manhã. Não assine esse plano.",
     "assistiu_pct": null,
-    "quando": "2027-01-01",
-    "views_youtube": 173,
-    "curtidas_youtube": 5
+    "quando": "2026-12-31",
+    "views_youtube": 146,
+    "curtidas_youtube": 3
    },
    {
     "titulo": "O décimo terceiro do Seu Beto acabou antes de janeiro",
@@ -867,16 +862,6 @@
     "assistiu_pct": 54,
     "quando": "2026-12-25",
     "views_youtube": 130,
-    "curtidas_youtube": 3
-   },
-   {
-    "titulo": "Ela pagou R$ 400 pra suar 40 minutos",
-    "tipo": "solta",
-    "gancho": "numero",
-    "primeira_fala": "Seis da manhã. Não assine esse plano.",
-    "assistiu_pct": null,
-    "quando": "2026-12-31",
-    "views_youtube": 140,
     "curtidas_youtube": 3
    },
    {
@@ -907,15 +892,15 @@
     "primeira_fala": "Onze e cinquenta da noite. Não guarde o seu dinheiro.",
     "assistiu_pct": null,
     "quando": "2026-12-31",
-    "views_youtube": 68,
-    "curtidas_youtube": 3
+    "views_youtube": 77,
+    "curtidas_youtube": 5
    },
    {
     "titulo": "Na minha cidade, quando eu tenho pressa, o preço DOBRA",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Na minha cidade, quando eu tenho pressa, o preço dobra.",
-    "assistiu_pct": 74,
+    "assistiu_pct": 53,
     "quando": "2026-12-29",
     "views_youtube": 44,
     "curtidas_youtube": 4
@@ -927,7 +912,7 @@
     "primeira_fala": "Oito da manhã. Não aposte o dinheiro do aluguel.",
     "assistiu_pct": null,
     "quando": "2026-12-31",
-    "views_youtube": 18,
+    "views_youtube": 22,
     "curtidas_youtube": 0
    },
    {
@@ -935,18 +920,29 @@
     "tipo": "solta",
     "gancho": "numero",
     "primeira_fala": "Um real hoje vira mil trezentos e setenta e oito no Natal!",
-    "assistiu_pct": 45,
+    "assistiu_pct": 48,
     "quando": "2026-12-29",
     "views_youtube": 14,
+    "curtidas_youtube": 0
+   },
+   {
+    "titulo": "Nesta cidade, todo mundo recebe o dinheiro do ANO INTEIRO de uma vez",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "inspirado": "oyaDPtkFKOw",
+    "primeira_fala": "Onze da manhã. Não gaste esse envelope.",
+    "assistiu_pct": null,
+    "quando": "2027-01-01",
+    "views_youtube": 4,
     "curtidas_youtube": 0
    }
   ],
   "ganchos": [
    {
     "gancho": "pergunta",
-    "videos": 3,
-    "media_assistiu_pct": 111,
-    "media_views": 891
+    "videos": 2,
+    "media_assistiu_pct": 132,
+    "media_views": 817
    },
    {
     "gancho": "fim_primeiro",
@@ -955,16 +951,16 @@
     "media_views": 1023
    },
    {
-    "gancho": "na_minha_cidade",
-    "videos": 6,
-    "media_assistiu_pct": 59,
-    "media_views": 811
+    "gancho": "grito",
+    "videos": 7,
+    "media_assistiu_pct": 57,
+    "media_views": 319
    },
    {
-    "gancho": "grito",
-    "videos": 6,
+    "gancho": "na_minha_cidade",
+    "videos": 7,
     "media_assistiu_pct": 55,
-    "media_views": 258
+    "media_views": 751
    },
    {
     "gancho": "numero",
@@ -1187,23 +1183,13 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "O Novo Léo: dia 14",
-    "tipo": "novela",
-    "gancho": "numero",
-    "primeira_fala": "Trinta reais de perfume e uma abelha no meu nariz!",
-    "assistiu_pct": null,
-    "quando": "2026-12-30",
-    "views_youtube": 27,
-    "curtidas_youtube": 1
-   },
-   {
     "titulo": "O Novo Léo: dia 12",
     "tipo": "novela",
     "gancho": "grito",
     "primeira_fala": "Léo, quem calçou um piano nos seus pés?!",
-    "assistiu_pct": 23,
+    "assistiu_pct": 28,
     "quando": "2026-12-28",
-    "views_youtube": 48,
+    "views_youtube": 49,
     "curtidas_youtube": 1
    },
    {
@@ -1213,17 +1199,21 @@
     "primeira_fala": "Vinte reais num vaso, e a lavanda já virou sopa!",
     "assistiu_pct": null,
     "quando": "2026-12-31",
-    "views_youtube": 7,
+    "views_youtube": 25,
     "curtidas_youtube": 0
+   },
+   {
+    "titulo": "O Novo Léo: dia 14",
+    "tipo": "novela",
+    "gancho": "numero",
+    "primeira_fala": "Trinta reais de perfume e uma abelha no meu nariz!",
+    "assistiu_pct": 0,
+    "quando": "2026-12-30",
+    "views_youtube": 28,
+    "curtidas_youtube": 1
    }
   ],
   "ganchos": [
-   {
-    "gancho": "numero",
-    "videos": 2,
-    "media_assistiu_pct": 35,
-    "media_views": 224
-   },
    {
     "gancho": "fim_primeiro",
     "videos": 2,
@@ -1239,8 +1229,14 @@
    {
     "gancho": "grito",
     "videos": 2,
-    "media_assistiu_pct": 28,
-    "media_views": 94
+    "media_assistiu_pct": 31,
+    "media_views": 95
+   },
+   {
+    "gancho": "numero",
+    "videos": 3,
+    "media_assistiu_pct": 23,
+    "media_views": 159
    }
   ],
   "cofre": {
@@ -1254,7 +1250,7 @@
     "instagram": 17
    },
    "agora": {
-    "youtube": 778,
+    "youtube": 780,
     "instagram": 75
    },
    "episodios": {
@@ -1365,7 +1361,7 @@
      "comentarios": 0
     }
    },
-   "seguidores_novos": 195,
+   "seguidores_novos": 197,
    "total": 993.5
   }
  }
