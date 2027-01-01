@@ -7,15 +7,22 @@
   "link": "https://tiktok.com/@vaiquejuca/video/7725855668439158036"
  },
  "tiktok_corte2": {
-  "status": "AGENDADO",
+  "status": "PUBLICADO",
   "via": "buffer",
   "post_id": "6b34d7f1131484acae719072",
-  "quando": "2027-01-01T23:00:00.000Z"
+  "quando": "2027-01-01T23:04:14.877Z",
+  "link": "https://tiktok.com/@vaiquejuca/video/7725978712667098386"
  },
  "instagram_corte1": {
   "id": "18210125722380998",
   "link": "https://www.instagram.com/reel/DhqVuQslTKL/",
   "status": "PUBLICADO",
   "quando": "2027-01-01T17:29:11.543Z"
+ },
+ "instagram_corte2": {
+  "id": "17908687071609790",
+  "link": "https://www.instagram.com/reel/DhrByj3MVjP/",
+  "status": "PUBLICADO",
+  "quando": "2027-01-01T23:54:16.748Z"
  }
 }
