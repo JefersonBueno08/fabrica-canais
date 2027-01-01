@@ -1,9 +1,9 @@
 {
  "instagram": {
   "status": "ERRO",
-  "tentativas": 1,
+  "tentativas": 2,
   "erro": "HTTP 400 Request processing failed",
-  "quando": "2027-01-01T17:26:35.236Z"
+  "quando": "2027-01-01T18:56:40.295Z"
  },
  "tiktok": {
   "status": "RASCUNHO",
