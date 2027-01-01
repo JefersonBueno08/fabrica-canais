@@ -1,12 +1,12 @@
 {
- "quando": "2026-12-31T16:44:50.684Z",
+ "quando": "2027-01-01T01:37:54.406Z",
  "canais": {
   "lendas": {
    "avisos": [],
    "origem": {
-    "RELATED_VIDEO": 278,
+    "RELATED_VIDEO": 280,
     "SUBSCRIBER": 62,
-    "YT_CHANNEL": 18,
+    "YT_CHANNEL": 22,
     "YT_OTHER_PAGE": 11,
     "NO_LINK_OTHER": 9,
     "YT_SEARCH": 8,
@@ -142,50 +142,102 @@
      ]
     },
     {
-     "id": "lv8PFnEyDjM",
-     "titulo": "Meu tio incendiou o pasto na noite em que o Boitatá acordou 🔥🐍",
-     "dia": "2026-12-11",
-     "views": 45,
-     "assistiu_pct": 5,
-     "assistiu_segundos": 31,
-     "curva": [
-      [
-       1,
-       119
-      ],
-      [
-       6,
-       30
-      ],
-      [
-       11,
-       15
-      ],
-      [
-       16,
-       7
-      ],
-      [
-       21,
-       7
-      ],
-      [
-       26,
-       7
-      ],
-      [
-       31,
-       4
-      ]
-     ]
-    },
-    {
      "id": "6ew6-Khg0yo",
      "titulo": "E se o seu REFLEXO tirasse folga todo dia?",
      "dia": "2026-12-04",
      "views": 45,
      "assistiu_pct": 20,
-     "assistiu_segundos": 179
+     "assistiu_segundos": 174,
+     "curva": [
+      [
+       1,
+       111
+      ],
+      [
+       6,
+       53
+      ],
+      [
+       11,
+       42
+      ],
+      [
+       16,
+       29
+      ],
+      [
+       21,
+       29
+      ],
+      [
+       26,
+       26
+      ],
+      [
+       31,
+       18
+      ],
+      [
+       36,
+       18
+      ],
+      [
+       41,
+       18
+      ],
+      [
+       46,
+       16
+      ],
+      [
+       51,
+       16
+      ],
+      [
+       56,
+       13
+      ],
+      [
+       61,
+       13
+      ],
+      [
+       66,
+       11
+      ],
+      [
+       71,
+       11
+      ],
+      [
+       76,
+       11
+      ],
+      [
+       81,
+       11
+      ],
+      [
+       86,
+       11
+      ],
+      [
+       91,
+       11
+      ],
+      [
+       96,
+       11
+      ]
+     ]
+    },
+    {
+     "id": "OHozSm_m8V8",
+     "titulo": "Cinco noites de regras estranhas: sombras, Cuca, relógio, assobio 🌙",
+     "dia": "2026-12-28",
+     "views": 42,
+     "assistiu_pct": 16,
+     "assistiu_segundos": 149
     },
     {
      "id": "bvA8XWdqoIE",
@@ -202,14 +254,6 @@
      "views": 38,
      "assistiu_pct": 22,
      "assistiu_segundos": 181
-    },
-    {
-     "id": "OHozSm_m8V8",
-     "titulo": "Cinco noites de regras estranhas: sombras, Cuca, relógio, assobio 🌙",
-     "dia": "2026-12-28",
-     "views": 35,
-     "assistiu_pct": 17,
-     "assistiu_segundos": 164
     },
     {
      "id": "Mpvylr3K3T4",
@@ -294,9 +338,9 @@
   "nico": {
    "avisos": [],
    "origem": {
-    "RELATED_VIDEO": 79,
+    "RELATED_VIDEO": 81,
     "SUBSCRIBER": 36,
-    "YT_SEARCH": 9,
+    "YT_SEARCH": 10,
     "YT_CHANNEL": 4,
     "NO_LINK_OTHER": 2,
     "NOTIFICATION": 2
@@ -424,6 +468,14 @@
      ]
     },
     {
+     "id": "I8qlR0ZeLDQ",
+     "titulo": "E se o Pix e o cartão saíssem do ar por 7 DIAS e você só tivesse R$ 200 em dinheiro?",
+     "dia": "2026-12-11",
+     "views": 15,
+     "assistiu_pct": 3,
+     "assistiu_segundos": 22
+    },
+    {
      "id": "-JSSpulRdhc",
      "titulo": "E se o seu saldo aparecesse na testa por 30 DIAS?",
      "dia": "2026-12-08",
@@ -460,8 +512,8 @@
      "titulo": "O forno quebrou e a dívida da padaria ainda é R$ 436 🥖",
      "dia": "2026-12-28",
      "views": 7,
-     "assistiu_pct": 22,
-     "assistiu_segundos": 85
+     "assistiu_pct": 19,
+     "assistiu_segundos": 72
     },
     {
      "id": "xPxQ0fPc8dc",
@@ -536,10 +588,10 @@
   "juca": {
    "avisos": [],
    "origem": {
-    "RELATED_VIDEO": 245,
+    "RELATED_VIDEO": 252,
     "SUBSCRIBER": 43,
+    "YT_CHANNEL": 5,
     "YT_SEARCH": 5,
-    "YT_CHANNEL": 3,
     "YT_OTHER_PAGE": 1,
     "NO_LINK_OTHER": 0
    },
@@ -730,19 +782,19 @@
      "dia": "2026-12-26",
      "views": 37,
      "assistiu_pct": 37,
-     "assistiu_segundos": 248,
+     "assistiu_segundos": 249,
      "curva": [
       [
        1,
-       100
+       96
       ],
       [
        6,
-       67
+       63
       ],
       [
        11,
-       57
+       56
       ],
       [
        16,
@@ -758,15 +810,15 @@
       ],
       [
        31,
-       38
+       41
       ],
       [
        36,
-       33
+       37
       ],
       [
        41,
-       33
+       37
       ],
       [
        46,
@@ -786,31 +838,31 @@
       ],
       [
        66,
-       29
+       30
       ],
       [
        71,
-       29
+       30
       ],
       [
        76,
-       24
+       26
       ],
       [
        81,
-       24
+       22
       ],
       [
        86,
-       24
+       22
       ],
       [
        91,
-       24
+       22
       ],
       [
        96,
-       24
+       22
       ]
      ]
     },
@@ -826,12 +878,18 @@
      "id": "iZr0op0p2Ic",
      "titulo": "E se você desenhasse e virasse real por 1 minuto?",
      "dia": "2026-12-29",
-     "views": 2
+     "views": 3
     },
     {
      "id": "6SyJ7VvG0PU",
      "titulo": "E se você pudesse parar o tempo por 10 segundos?",
      "dia": "2026-12-30",
+     "views": 1
+    },
+    {
+     "id": "lK1wTiSN3ts",
+     "titulo": "E se você ficasse invisível por 30 segundos?",
+     "dia": "2026-12-31",
      "views": 0
     },
     {
