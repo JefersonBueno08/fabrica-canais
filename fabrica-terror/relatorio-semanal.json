@@ -1,477 +1,407 @@
 {
  "canal": "lendas",
  "periodo": [
-  "2026-12-17",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-31"
  ],
- "gerado": "2026-12-25T18:01:05.779Z",
+ "gerado": "2027-01-01T19:11:25.488Z",
  "placar": {
-  "media_geral_views": 251,
+  "media_geral_views": 139,
   "vencedoras": [],
   "para_testar": [
-   "premissa=cuca-cantiga-de-ninar",
-   "premissa=caipora-mentira-do-cacador",
-   "genero=pescaria",
-   "premissa=iara",
-   "legenda=pop",
-   "genero=fofura",
    "gancho=numero",
    "premissa=lobisomem-setimo-filho",
-   "genero=encontro-na-estrada",
-   "premissa=mula-sem-cabeca",
-   "duracao=30-40s",
-   "legenda=caixa",
-   "genero=encontro-na-mata",
-   "premissa=curupira",
-   "premissa=matinta-pereira-promessa-de-cafe",
-   "cta=segue",
+   "premissa=cuca-cantiga-de-ninar",
+   "cta=parte-2",
+   "gancho=e-se",
+   "premissa=caipora-mentira-do-cacador",
+   "legenda=pop",
+   "gancho=regra-absurda",
+   "genero=fantasia",
+   "premissa=saudade",
+   "tom=emocionante",
+   "premissa=boitata-fazenda-seca",
    "duracao=10-11min",
+   "genero=pescaria",
+   "premissa=iara",
    "gancho=confissao",
    "genero=aposta-com-a-lenda",
    "premissa=saci-redemoinho-chapeu",
    "genero=festa-junina",
    "premissa=boto",
    "tom=misterioso",
-   "premissa=saudade",
+   "genero=encontro-na-mata",
+   "premissa=curupira",
+   "genero=encontro-na-estrada",
+   "premissa=mula-sem-cabeca",
    "genero=ficcao-cientifica",
    "premissa=tempo",
    "duracao=25-30s",
-   "gancho=e-se",
-   "genero=comedia",
-   "premissa=palavra",
-   "duracao=10-12min",
+   "legenda=caixa",
    "gancho=se-x-nao-y",
-   "gancho=regra-absurda",
-   "genero=fantasia",
    "genero=acao",
+   "duracao=30-40s",
    "cta=enquete",
    "tom=epico",
-   "gancho=imagina-se",
-   "premissa=mapinguari-voz-imitada",
-   "premissa=lembranca",
-   "cta=comenta",
-   "tom=misterio"
+   "genero=comedia"
   ],
   "regra": "vencedora = 3+ vídeos e média de views >= 1,5x a média geral"
  },
  "melhores_variantes": [
   {
-   "variante": "premissa=cuca-cantiga-de-ninar",
-   "videos": 1,
-   "views_medias": 20,
-   "retencao_media": 48.7,
-   "inscritos": 0
-  },
-  {
-   "variante": "premissa=caipora-mentira-do-cacador",
-   "videos": 1,
-   "views_medias": 15,
-   "retencao_media": 17.9,
-   "inscritos": 0
-  },
-  {
-   "variante": "genero=pescaria",
-   "videos": 1,
-   "views_medias": 14,
-   "retencao_media": 96.1,
-   "inscritos": 0
-  },
-  {
-   "variante": "premissa=iara",
-   "videos": 1,
-   "views_medias": 14,
-   "retencao_media": 96.1,
-   "inscritos": 0
-  },
-  {
-   "variante": "gancho=dialogo",
-   "videos": 3,
-   "views_medias": 11,
-   "retencao_media": 46.4,
-   "inscritos": 0
-  }
- ],
- "todas_variantes": [
-  {
-   "variante": "premissa=cuca-cantiga-de-ninar",
-   "videos": 1,
-   "views_medias": 20,
-   "retencao_media": 48.7,
-   "inscritos": 0
-  },
-  {
-   "variante": "premissa=caipora-mentira-do-cacador",
-   "videos": 1,
-   "views_medias": 15,
-   "retencao_media": 17.9,
-   "inscritos": 0
-  },
-  {
-   "variante": "genero=pescaria",
-   "videos": 1,
-   "views_medias": 14,
-   "retencao_media": 96.1,
-   "inscritos": 0
-  },
-  {
-   "variante": "premissa=iara",
-   "videos": 1,
-   "views_medias": 14,
-   "retencao_media": 96.1,
-   "inscritos": 0
-  },
-  {
-   "variante": "gancho=dialogo",
-   "videos": 3,
-   "views_medias": 11,
-   "retencao_media": 46.4,
-   "inscritos": 0
-  },
-  {
-   "variante": "genero=lenda-folclore",
-   "videos": 5,
-   "views_medias": 9,
-   "retencao_media": 28.3,
-   "inscritos": 0
-  },
-  {
-   "variante": "legenda=quadrinho",
-   "videos": 3,
-   "views_medias": 9,
-   "retencao_media": 38.7,
-   "inscritos": 0
-  },
-  {
-   "variante": "legenda=pop",
-   "videos": 2,
-   "views_medias": 9,
-   "retencao_media": 47.5,
-   "inscritos": 0
-  },
-  {
-   "variante": "tom=tenso",
-   "videos": 9,
-   "views_medias": 8,
-   "retencao_media": 36.3,
-   "inscritos": 0
-  },
-  {
-   "variante": "gancho=cena-de-acao",
-   "videos": 5,
-   "views_medias": 7,
-   "retencao_media": 46.4,
-   "inscritos": 0
-  },
-  {
-   "variante": "duracao=30s",
-   "videos": 10,
-   "views_medias": 7,
-   "retencao_media": 43.3,
-   "inscritos": 0
-  },
-  {
-   "variante": "cta=pergunta",
-   "videos": 18,
-   "views_medias": 6,
-   "retencao_media": 42.9,
-   "inscritos": 0
-  },
-  {
-   "variante": "genero=fofura",
-   "videos": 1,
-   "views_medias": 5,
-   "retencao_media": 54.2,
-   "inscritos": 0
-  },
-  {
    "variante": "gancho=numero",
    "videos": 1,
-   "views_medias": 5,
-   "retencao_media": 4.4,
+   "views_medias": 10,
+   "retencao_media": 82.6,
    "inscritos": 0
   },
   {
    "variante": "premissa=lobisomem-setimo-filho",
    "videos": 1,
-   "views_medias": 5,
-   "retencao_media": 4.4,
+   "views_medias": 10,
+   "retencao_media": 82.6,
    "inscritos": 0
   },
   {
-   "variante": "genero=encontro-na-estrada",
+   "variante": "premissa=cuca-cantiga-de-ninar",
    "videos": 1,
-   "views_medias": 5,
-   "retencao_media": 24,
+   "views_medias": 9,
+   "retencao_media": 29.6,
    "inscritos": 0
   },
   {
-   "variante": "premissa=mula-sem-cabeca",
+   "variante": "genero=lenda-folclore",
+   "videos": 4,
+   "views_medias": 6,
+   "retencao_media": 35.1,
+   "inscritos": 0
+  },
+  {
+   "variante": "tom=tenso",
+   "videos": 8,
+   "views_medias": 4,
+   "retencao_media": 17.5,
+   "inscritos": 0
+  }
+ ],
+ "todas_variantes": [
+  {
+   "variante": "gancho=numero",
    "videos": 1,
-   "views_medias": 5,
-   "retencao_media": 24,
+   "views_medias": 10,
+   "retencao_media": 82.6,
    "inscritos": 0
   },
   {
-   "variante": "legenda=padrao",
-   "videos": 10,
-   "views_medias": 4,
-   "retencao_media": 39.7,
-   "inscritos": 0
-  },
-  {
-   "variante": "duracao=30-40s",
-   "videos": 2,
-   "views_medias": 4,
-   "retencao_media": 65.6,
-   "inscritos": 0
-  },
-  {
-   "variante": "legenda=caixa",
-   "videos": 2,
-   "views_medias": 4,
-   "retencao_media": 73.2,
-   "inscritos": 0
-  },
-  {
-   "variante": "genero=encontro-na-mata",
+   "variante": "premissa=lobisomem-setimo-filho",
    "videos": 1,
-   "views_medias": 4,
-   "retencao_media": 25.2,
+   "views_medias": 10,
+   "retencao_media": 82.6,
    "inscritos": 0
   },
   {
-   "variante": "premissa=curupira",
+   "variante": "premissa=cuca-cantiga-de-ninar",
    "videos": 1,
-   "views_medias": 4,
-   "retencao_media": 25.2,
+   "views_medias": 9,
+   "retencao_media": 29.6,
    "inscritos": 0
   },
   {
-   "variante": "premissa=matinta-pereira-promessa-de-cafe",
-   "videos": 1,
+   "variante": "genero=lenda-folclore",
+   "videos": 4,
+   "views_medias": 6,
+   "retencao_media": 35.1,
+   "inscritos": 0
+  },
+  {
+   "variante": "tom=tenso",
+   "videos": 8,
    "views_medias": 4,
-   "retencao_media": 40.1,
+   "retencao_media": 17.5,
+   "inscritos": 0
+  },
+  {
+   "variante": "legenda=quadrinho",
+   "videos": 3,
+   "views_medias": 4,
+   "retencao_media": 13,
    "inscritos": 0
   },
   {
    "variante": "gancho=na-minha-cidade",
-   "videos": 10,
+   "videos": 6,
    "views_medias": 3,
-   "retencao_media": 46,
+   "retencao_media": 3.7,
    "inscritos": 0
   },
   {
    "variante": "premissa=outra",
-   "videos": 13,
+   "videos": 8,
    "views_medias": 3,
-   "retencao_media": 34.2,
+   "retencao_media": 4.7,
+   "inscritos": 0
+  },
+  {
+   "variante": "cta=pergunta",
+   "videos": 16,
+   "views_medias": 3,
+   "retencao_media": 10,
    "inscritos": 0
   },
   {
    "variante": "tom=engracado",
-   "videos": 11,
+   "videos": 7,
    "views_medias": 3,
-   "retencao_media": 31,
+   "retencao_media": 3.3,
    "inscritos": 0
   },
   {
-   "variante": "cta=segue",
-   "videos": 2,
+   "variante": "duracao=30s",
+   "videos": 9,
    "views_medias": 3,
-   "retencao_media": 27.1,
+   "retencao_media": 14.6,
    "inscritos": 0
   },
   {
-   "variante": "tom=emocionante",
+   "variante": "legenda=padrao",
+   "videos": 7,
+   "views_medias": 3,
+   "retencao_media": 11.8,
+   "inscritos": 0
+  },
+  {
+   "variante": "gancho=cena-de-acao",
    "videos": 4,
    "views_medias": 3,
-   "retencao_media": 58.6,
+   "retencao_media": 9.7,
    "inscritos": 0
   },
   {
-   "variante": "duracao=10-11min",
+   "variante": "cta=parte-2",
    "videos": 2,
    "views_medias": 3,
-   "retencao_media": 35.2,
-   "inscritos": 0
-  },
-  {
-   "variante": "gancho=confissao",
-   "videos": 1,
-   "views_medias": 3,
-   "retencao_media": 40,
-   "inscritos": 0
-  },
-  {
-   "variante": "genero=aposta-com-a-lenda",
-   "videos": 1,
-   "views_medias": 3,
-   "retencao_media": 40,
-   "inscritos": 0
-  },
-  {
-   "variante": "premissa=saci-redemoinho-chapeu",
-   "videos": 1,
-   "views_medias": 3,
-   "retencao_media": 40,
-   "inscritos": 0
-  },
-  {
-   "variante": "genero=festa-junina",
-   "videos": 1,
-   "views_medias": 3,
-   "retencao_media": 88.8,
-   "inscritos": 0
-  },
-  {
-   "variante": "premissa=boto",
-   "videos": 1,
-   "views_medias": 3,
-   "retencao_media": 88.8,
-   "inscritos": 0
-  },
-  {
-   "variante": "tom=misterioso",
-   "videos": 1,
-   "views_medias": 3,
-   "retencao_media": 88.8,
-   "inscritos": 0
-  },
-  {
-   "variante": "premissa=saudade",
-   "videos": 1,
-   "views_medias": 3,
-   "retencao_media": 87.9,
-   "inscritos": 0
-  },
-  {
-   "variante": "genero=ficcao-cientifica",
-   "videos": 1,
-   "views_medias": 3,
-   "retencao_media": 92.2,
-   "inscritos": 0
-  },
-  {
-   "variante": "premissa=tempo",
-   "videos": 1,
-   "views_medias": 3,
-   "retencao_media": 92.2,
-   "inscritos": 0
-  },
-  {
-   "variante": "duracao=25-30s",
-   "videos": 2,
-   "views_medias": 3,
-   "retencao_media": 46.1,
+   "retencao_media": 1.7,
    "inscritos": 0
   },
   {
    "variante": "gancho=e-se",
    "videos": 1,
    "views_medias": 3,
-   "retencao_media": 27.4,
+   "retencao_media": 1.1,
    "inscritos": 0
   },
   {
-   "variante": "genero=comedia",
+   "variante": "premissa=caipora-mentira-do-cacador",
+   "videos": 1,
+   "views_medias": 3,
+   "retencao_media": 18.8,
+   "inscritos": 0
+  },
+  {
+   "variante": "gancho=dialogo",
+   "videos": 3,
+   "views_medias": 2,
+   "retencao_media": 6.3,
+   "inscritos": 0
+  },
+  {
+   "variante": "legenda=pop",
    "videos": 2,
-   "views_medias": 3,
-   "retencao_media": 13.7,
+   "views_medias": 2,
+   "retencao_media": 16.6,
    "inscritos": 0
   },
   {
-   "variante": "premissa=palavra",
+   "variante": "gancho=regra-absurda",
    "videos": 1,
-   "views_medias": 3,
-   "retencao_media": 27.4,
+   "views_medias": 2,
+   "retencao_media": 0,
    "inscritos": 0
   },
   {
-   "variante": "duracao=10-12min",
+   "variante": "genero=fantasia",
    "videos": 1,
-   "views_medias": 3,
-   "retencao_media": 27.4,
+   "views_medias": 2,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "premissa=saudade",
+   "videos": 1,
+   "views_medias": 2,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "tom=emocionante",
+   "videos": 2,
+   "views_medias": 2,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "premissa=boitata-fazenda-seca",
+   "videos": 1,
+   "views_medias": 2,
+   "retencao_media": 9.3,
+   "inscritos": 0
+  },
+  {
+   "variante": "duracao=10-11min",
+   "videos": 1,
+   "views_medias": 2,
+   "retencao_media": 9.3,
+   "inscritos": 0
+  },
+  {
+   "variante": "genero=pescaria",
+   "videos": 1,
+   "views_medias": 2,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "premissa=iara",
+   "videos": 1,
+   "views_medias": 2,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "gancho=confissao",
+   "videos": 1,
+   "views_medias": 1,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "genero=aposta-com-a-lenda",
+   "videos": 1,
+   "views_medias": 1,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "premissa=saci-redemoinho-chapeu",
+   "videos": 1,
+   "views_medias": 1,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "genero=festa-junina",
+   "videos": 1,
+   "views_medias": 1,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "premissa=boto",
+   "videos": 1,
+   "views_medias": 1,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "tom=misterioso",
+   "videos": 1,
+   "views_medias": 1,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "genero=encontro-na-mata",
+   "videos": 1,
+   "views_medias": 1,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "premissa=curupira",
+   "videos": 1,
+   "views_medias": 1,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "genero=encontro-na-estrada",
+   "videos": 1,
+   "views_medias": 1,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "premissa=mula-sem-cabeca",
+   "videos": 1,
+   "views_medias": 1,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "genero=ficcao-cientifica",
+   "videos": 1,
+   "views_medias": 1,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "premissa=tempo",
+   "videos": 1,
+   "views_medias": 1,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "duracao=25-30s",
+   "videos": 2,
+   "views_medias": 1,
+   "retencao_media": 0,
+   "inscritos": 0
+  },
+  {
+   "variante": "legenda=caixa",
+   "videos": 1,
+   "views_medias": 1,
+   "retencao_media": 0,
    "inscritos": 0
   },
   {
    "variante": "gancho=se-x-nao-y",
    "videos": 2,
-   "views_medias": 3,
-   "retencao_media": 38.5,
-   "inscritos": 0
-  },
-  {
-   "variante": "cta=parte-2",
-   "videos": 5,
-   "views_medias": 2,
-   "retencao_media": 32.8,
-   "inscritos": 0
-  },
-  {
-   "variante": "gancho=regra-absurda",
-   "videos": 2,
-   "views_medias": 2,
-   "retencao_media": 44,
-   "inscritos": 0
-  },
-  {
-   "variante": "genero=fantasia",
-   "videos": 2,
-   "views_medias": 2,
-   "retencao_media": 44,
+   "views_medias": 1,
+   "retencao_media": 7.2,
    "inscritos": 0
   },
   {
    "variante": "genero=acao",
    "videos": 1,
-   "views_medias": 2,
-   "retencao_media": 77,
+   "views_medias": 1,
+   "retencao_media": 14.4,
+   "inscritos": 0
+  },
+  {
+   "variante": "duracao=30-40s",
+   "videos": 1,
+   "views_medias": 1,
+   "retencao_media": 14.4,
    "inscritos": 0
   },
   {
    "variante": "cta=enquete",
    "videos": 1,
-   "views_medias": 2,
-   "retencao_media": 77,
+   "views_medias": 1,
+   "retencao_media": 14.4,
    "inscritos": 0
   },
   {
    "variante": "tom=epico",
    "videos": 1,
-   "views_medias": 2,
-   "retencao_media": 77,
-   "inscritos": 0
-  },
-  {
-   "variante": "gancho=imagina-se",
-   "videos": 2,
    "views_medias": 1,
-   "retencao_media": 0,
+   "retencao_media": 14.4,
    "inscritos": 0
   },
   {
-   "variante": "premissa=mapinguari-voz-imitada",
-   "videos": 1,
-   "views_medias": 1,
-   "retencao_media": 30.3,
-   "inscritos": 0
-  },
-  {
-   "variante": "premissa=lembranca",
-   "videos": 1,
-   "views_medias": 1,
-   "retencao_media": 0,
-   "inscritos": 0
-  },
-  {
-   "variante": "cta=comenta",
-   "videos": 1,
-   "views_medias": 1,
-   "retencao_media": 0,
-   "inscritos": 0
-  },
-  {
-   "variante": "tom=misterio",
+   "variante": "genero=comedia",
    "videos": 1,
    "views_medias": 1,
    "retencao_media": 0,
@@ -480,251 +410,215 @@
  ],
  "videos": [
   {
-   "id": "2KSRMK6MjJU",
-   "link": "https://youtu.be/2KSRMK6MjJU",
-   "views": 2422,
-   "minutos": 773,
-   "retencao_pct": 41.2,
-   "inscritos": 19,
-   "item": "2026-12-20-pensao-solta-12h-espirro-de-fofoca",
+   "id": "GOdQyKwqDAg",
+   "link": "https://youtu.be/GOdQyKwqDAg",
+   "views": 1422,
+   "minutos": 1507,
+   "retencao_pct": 63.9,
+   "inscritos": 9,
+   "item": "2026-12-29-pensao-cidade-15h-todo-mundo-me-esquece",
    "tipo": "youtube_shorts",
-   "titulo": "Todo mundo espirra quando falam mal dele",
+   "titulo": "Nessa cidade, quando eu durmo, todo mundo me ESQUECE",
    "variante": null
   },
   {
-   "id": "aC0DoqgDpBU",
-   "link": "https://youtu.be/aC0DoqgDpBU",
-   "views": 1610,
-   "minutos": 327,
-   "retencao_pct": 27.6,
-   "inscritos": 8,
-   "item": "2026-12-19-pensao-solta-12h-louca-invisivel",
+   "id": "Ix4w8HvHWTg",
+   "link": "https://youtu.be/Ix4w8HvHWTg",
+   "views": 1287,
+   "minutos": 610,
+   "retencao_pct": 47.6,
+   "inscritos": 2,
+   "item": "2026-12-25-pensao-cidade-08h-rua-estica-pra-quem-tem-pressa",
    "tipo": "youtube_shorts",
-   "titulo": "Quem deixa a louça suja fica invisível",
+   "titulo": "Nessa cidade, a rua estica pra quem tem pressa",
    "variante": null
   },
   {
-   "id": "fabFtPVSemQ",
-   "link": "https://youtu.be/fabFtPVSemQ",
-   "views": 1478,
-   "minutos": 388,
-   "retencao_pct": 56.7,
-   "inscritos": 3,
-   "item": "2026-12-18-pensao-solta-08h-foto-de-natal",
-   "tipo": "youtube_shorts",
-   "titulo": "Cinco minutos pra foto de Natal na pensão",
-   "variante": null
-  },
-  {
-   "id": "2SCxD7FgVW0",
-   "link": "https://youtu.be/2SCxD7FgVW0",
-   "views": 1377,
-   "minutos": 302,
-   "retencao_pct": 49.4,
-   "inscritos": 18,
-   "item": "2026-12-17-leo-ep1",
-   "tipo": "youtube_shorts",
-   "titulo": "O Novo Léo: dia 1",
-   "variante": null
-  },
-  {
-   "id": "Pyl96LngIMw",
-   "link": "https://youtu.be/Pyl96LngIMw",
-   "views": 1336,
-   "minutos": 434,
-   "retencao_pct": 39.6,
-   "inscritos": 3,
-   "item": "2026-12-21-pensao-solta-12h-simpatia-do-vizinho",
-   "tipo": "youtube_shorts",
-   "titulo": "Toda simpatia funciona só pro vizinho",
-   "variante": null
-  },
-  {
-   "id": "L0BZ9-y7A7E",
-   "link": "https://youtu.be/L0BZ9-y7A7E",
-   "views": 1221,
-   "minutos": 268,
-   "retencao_pct": 41.1,
-   "inscritos": 6,
-   "item": "2026-12-17-pensao-solta-08h-caixa-de-vento",
-   "tipo": "youtube_shorts",
-   "titulo": "A caixa cheia de vento da Dona Lurdes",
-   "variante": null
-  },
-  {
-   "id": "ofVP11MCUEI",
-   "link": "https://youtu.be/ofVP11MCUEI",
-   "views": 1208,
-   "minutos": 285,
-   "retencao_pct": 61,
-   "inscritos": 0,
-   "item": "2026-12-19-pensao-solta-08h-seis-xicaras",
-   "tipo": "youtube_shorts",
-   "titulo": "Seis xícaras e uma surpresa na pensão",
-   "variante": null
-  },
-  {
-   "id": "xWvCuXLRIdM",
-   "link": "https://youtu.be/xWvCuXLRIdM",
-   "views": 1165,
-   "minutos": 240,
-   "retencao_pct": 42.3,
-   "inscritos": 0,
-   "item": "2026-12-20-pensao-solta-08h-acucar-por-sal",
-   "tipo": "youtube_shorts",
-   "titulo": "Quem trocou o açúcar por sal na pensão?",
-   "variante": null
-  },
-  {
-   "id": "cZfrXTuItgg",
-   "link": "https://youtu.be/cZfrXTuItgg",
-   "views": 1164,
-   "minutos": 322,
-   "retencao_pct": 38.2,
-   "inscritos": 3,
-   "item": "2026-12-18-pensao-solta-12h-promessa-bate-na-porta",
-   "tipo": "youtube_shorts",
-   "titulo": "Promessa quebrada bate na porta",
-   "variante": null
-  },
-  {
-   "id": "wkck_AFxL1Q",
-   "link": "https://youtu.be/wkck_AFxL1Q",
-   "views": 1122,
-   "minutos": 320,
-   "retencao_pct": 35.6,
+   "id": "d91QU564JoM",
+   "link": "https://youtu.be/d91QU564JoM",
+   "views": 1198,
+   "minutos": 500,
+   "retencao_pct": 53.2,
    "inscritos": 5,
-   "item": "2026-12-17-pensao-solta-12h-desculpa-redemoinho",
+   "item": "2026-12-27-pensao-cidade-08h-so-envelhece-quem-e-esquecido",
    "tipo": "youtube_shorts",
-   "titulo": "Toda desculpa vira redemoinho",
+   "titulo": "Nessa cidade, você só envelhece quando alguém te esquece",
    "variante": null
   },
   {
-   "id": "bf_U2iHQnu4",
-   "link": "https://youtu.be/bf_U2iHQnu4",
-   "views": 1075,
-   "minutos": 372,
-   "retencao_pct": 72.4,
+   "id": "ePGtjz-fcf0",
+   "link": "https://youtu.be/ePGtjz-fcf0",
+   "views": 1153,
+   "minutos": 650,
+   "retencao_pct": 53.2,
    "inscritos": 6,
-   "item": "2026-12-17-pensao-ep5",
+   "item": "2026-12-26-pensao-cidade-08h-pedido-de-estrela-casa-errada",
    "tipo": "youtube_shorts",
-   "titulo": "O Saci cantou ao vivo, e o Lobisomem uivou junto",
+   "titulo": "Nessa cidade, todo pedido de estrela vai pra casa errada",
    "variante": null
   },
   {
-   "id": "-0CqM_ZJXos",
-   "link": "https://youtu.be/-0CqM_ZJXos",
-   "views": 1074,
-   "minutos": 536,
-   "retencao_pct": 75,
-   "inscritos": 3,
-   "item": "2026-12-19-leo-ep3",
-   "tipo": "youtube_shorts",
-   "titulo": "O Novo Léo: dia 3",
-   "variante": null
-  },
-  {
-   "id": "_M6f6dFTQY8",
-   "link": "https://youtu.be/_M6f6dFTQY8",
-   "views": 1005,
-   "minutos": 244,
-   "retencao_pct": 44.6,
-   "inscritos": 0,
-   "item": "2026-12-20-pensao-ep8",
-   "tipo": "youtube_shorts",
-   "titulo": "O Saci e o Lobisomem consertaram o telhado sozinhos",
-   "variante": null
-  },
-  {
-   "id": "cm-s6vFabVY",
-   "link": "https://youtu.be/cm-s6vFabVY",
-   "views": 1000,
-   "minutos": 330,
-   "retencao_pct": 60.2,
+   "id": "8h4I7wsMUak",
+   "link": "https://youtu.be/8h4I7wsMUak",
+   "views": 1096,
+   "minutos": 404,
+   "retencao_pct": 54.3,
    "inscritos": 8,
-   "item": "2026-12-18-leo-ep2",
+   "item": "2026-12-28-pensao-cidade-08h-colher-de-pau-treme",
    "tipo": "youtube_shorts",
-   "titulo": "O Novo Léo: dia 2",
+   "titulo": "Nessa cidade, a colher de pau TREME quando alguém mente",
    "variante": null
   },
   {
-   "id": "Apv6rC9wA4I",
-   "link": "https://youtu.be/Apv6rC9wA4I",
-   "views": 919,
-   "minutos": 117,
-   "retencao_pct": 30.2,
+   "id": "_7noGEeX2SA",
+   "link": "https://youtu.be/_7noGEeX2SA",
+   "views": 1018,
+   "minutos": 373,
+   "retencao_pct": 64.8,
+   "inscritos": 5,
+   "item": "2026-12-27-pensao-cidade-12h-sapato-a-mais-parte1",
+   "tipo": "youtube_shorts",
+   "titulo": "Nessa cidade, toda casa deixa um sapato A MAIS na porta (Parte 1)",
+   "variante": null
+  },
+  {
+   "id": "Pn_vrVjTUwE",
+   "link": "https://youtu.be/Pn_vrVjTUwE",
+   "views": 1014,
+   "minutos": 174,
+   "retencao_pct": 36.6,
+   "inscritos": 3,
+   "item": "2026-12-24-leo-ep8",
+   "tipo": "youtube_shorts",
+   "titulo": "O Novo Léo: dia 8",
+   "variante": null
+  },
+  {
+   "id": "NRz6KkkbkHs",
+   "link": "https://youtu.be/NRz6KkkbkHs",
+   "views": 582,
+   "minutos": 113,
+   "retencao_pct": 39.4,
+   "inscritos": 1,
+   "item": null,
+   "tipo": null,
+   "titulo": null,
+   "variante": null
+  },
+  {
+   "id": "k5wGpMQwPzw",
+   "link": "https://youtu.be/k5wGpMQwPzw",
+   "views": 546,
+   "minutos": 135,
+   "retencao_pct": 35.5,
    "inscritos": 4,
-   "item": "2026-12-18-pensao-ep6",
+   "item": "2026-12-23-pensao-cidade-18h-cantiga-da-cuca-parte2",
    "tipo": "youtube_shorts",
-   "titulo": "A festa da pensão foi um desastre e deu lucro",
+   "titulo": "Nessa cidade, a cantiga não espantava a Cuca 🌙 (Parte 2)",
    "variante": null
   },
   {
-   "id": "MmGv6Qwzlyk",
-   "link": "https://youtu.be/MmGv6Qwzlyk",
-   "views": 884,
-   "minutos": 143,
-   "retencao_pct": 34.3,
+   "id": "M1OsvM5dKS4",
+   "link": "https://youtu.be/M1OsvM5dKS4",
+   "views": 481,
+   "minutos": 166,
+   "retencao_pct": 58.8,
+   "inscritos": 4,
+   "item": "2026-12-29-pensao-cidade-12h-assobio-da-matinta-parte1",
+   "tipo": "youtube_shorts",
+   "titulo": "Nessa cidade, NUNCA responda um assobio de noite (Parte 1)",
+   "variante": null
+  },
+  {
+   "id": "NZK244AR6DY",
+   "link": "https://youtu.be/NZK244AR6DY",
+   "views": 459,
+   "minutos": 151,
+   "retencao_pct": 34,
+   "inscritos": 3,
+   "item": "2026-12-24-pensao-cidade-12h-bichos-falam-no-natal-parte1",
+   "tipo": "youtube_shorts",
+   "titulo": "Nessa cidade, na noite de Natal, os bichos falam (Parte 1)",
+   "variante": null
+  },
+  {
+   "id": "eq3fZuubQ6U",
+   "link": "https://youtu.be/eq3fZuubQ6U",
+   "views": 320,
+   "minutos": 74,
+   "retencao_pct": 51,
+   "inscritos": 2,
+   "item": "2026-12-28-pensao-cidade-18h-pisadeira-parte2",
+   "tipo": "youtube_shorts",
+   "titulo": "Ela não conseguia se mexer, e a Pisadeira foi na irmã (Parte 2)",
+   "variante": null
+  },
+  {
+   "id": "ydmHhfDvAL0",
+   "link": "https://youtu.be/ydmHhfDvAL0",
+   "views": 304,
+   "minutos": 44,
+   "retencao_pct": 39,
+   "inscritos": 2,
+   "item": "2026-12-25-leo-ep9",
+   "tipo": "youtube_shorts",
+   "titulo": "O Novo Léo: dia 9",
+   "variante": null
+  },
+  {
+   "id": "hCADb_UqbzI",
+   "link": "https://youtu.be/hCADb_UqbzI",
+   "views": 295,
+   "minutos": 101,
+   "retencao_pct": 54,
    "inscritos": 1,
-   "item": "2026-12-20-leo-ep4",
+   "item": "2026-12-28-pensao-cidade-12h-pisadeira-parte1",
    "tipo": "youtube_shorts",
-   "titulo": "O Novo Léo: dia 4",
+   "titulo": "Nessa cidade, ninguém dorme de barriga pra cima (Parte 1)",
    "variante": null
   },
   {
-   "id": "zLjm2z-f_FM",
-   "link": "https://youtu.be/zLjm2z-f_FM",
-   "views": 506,
-   "minutos": 152,
-   "retencao_pct": 66.1,
-   "inscritos": 1,
-   "item": "2026-12-16-pensao-solta-08h-lobisomem-ninar",
-   "tipo": "youtube_shorts",
-   "titulo": "O Lobisomem uivou música de ninar",
-   "variante": null
-  },
-  {
-   "id": "DgAbWJlE_vE",
-   "link": "https://youtu.be/DgAbWJlE_vE",
-   "views": 296,
-   "minutos": 47,
-   "retencao_pct": 37.7,
+   "id": "ZKt4eP59hks",
+   "link": "https://youtu.be/ZKt4eP59hks",
+   "views": 290,
+   "minutos": 69,
+   "retencao_pct": 29,
    "inscritos": 0,
-   "item": "2026-12-21-leo-ep5",
+   "item": "2026-12-24-pensao-cidade-18h-bichos-falam-no-natal-parte2",
    "tipo": "youtube_shorts",
-   "titulo": "O Novo Léo: dia 5",
+   "titulo": "Nessa cidade, na noite de Natal, os bichos falam (Parte 2)",
    "variante": null
   },
   {
-   "id": "7LlqZDx4IsM",
-   "link": "https://youtu.be/7LlqZDx4IsM",
-   "views": 211,
-   "minutos": 19,
-   "retencao_pct": 20.8,
+   "id": "NfoElwtZsbc",
+   "link": "https://youtu.be/NfoElwtZsbc",
+   "views": 268,
+   "minutos": 86,
+   "retencao_pct": 58,
    "inscritos": 0,
-   "item": "2026-12-19-pensao-ep7",
+   "item": "2026-12-27-pensao-cidade-18h-sapato-a-mais-parte2",
    "tipo": "youtube_shorts",
-   "titulo": "A pensão pagou o dono antes do café",
+   "titulo": "O Homem do Saco deixou um sapato na nossa porta (Parte 2)",
    "variante": null
   },
   {
-   "id": "cOvgI0YU9M0",
-   "link": "https://youtu.be/cOvgI0YU9M0",
-   "views": 197,
-   "minutos": 33,
-   "retencao_pct": 35.9,
-   "inscritos": 0,
-   "item": "2026-12-16-pensao-ep4",
+   "id": "gYyCR6f0prA",
+   "link": "https://youtu.be/gYyCR6f0prA",
+   "views": 241,
+   "minutos": 25,
+   "retencao_pct": 20.9,
+   "inscritos": 2,
+   "item": "2026-12-23-leo-ep7",
    "tipo": "youtube_shorts",
-   "titulo": "A Iara abriu uma escolinha de canto no chuveiro",
+   "titulo": "O Novo Léo: dia 7",
    "variante": null
   },
   {
    "id": "DWdaG4e1p5U",
    "link": "https://youtu.be/DWdaG4e1p5U",
-   "views": 196,
-   "minutos": 42,
-   "retencao_pct": 68.8,
+   "views": 143,
+   "minutos": 32,
+   "retencao_pct": 58.2,
    "inscritos": 1,
    "item": null,
    "tipo": null,
@@ -732,143 +626,119 @@
    "variante": null
   },
   {
-   "id": "cNrVYLkVlTU",
-   "link": "https://youtu.be/cNrVYLkVlTU",
-   "views": 132,
-   "minutos": 28,
-   "retencao_pct": 26.8,
+   "id": "wPHOhCqBt4Q",
+   "link": "https://youtu.be/wPHOhCqBt4Q",
+   "views": 143,
+   "minutos": 16,
+   "retencao_pct": 31.3,
    "inscritos": 0,
-   "item": "2026-12-22-pensao-cidade-18h-sombras-parte2",
+   "item": "2026-12-26-leo-ep10",
    "tipo": "youtube_shorts",
-   "titulo": "Nessa cidade, toda sombra sai à meia-noite (Parte 2)",
+   "titulo": "O Novo Léo: dia 10",
    "variante": null
   },
   {
-   "id": "DPUfyU_OlSU",
-   "link": "https://youtu.be/DPUfyU_OlSU",
-   "views": 112,
-   "minutos": 39,
-   "retencao_pct": 72.6,
+   "id": "OIsEG3u6zNQ",
+   "link": "https://youtu.be/OIsEG3u6zNQ",
+   "views": 127,
+   "minutos": 53,
+   "retencao_pct": 45.9,
+   "inscritos": 0,
+   "item": "2026-12-25-pensao-cidade-12h-relogio-parado-parte1",
+   "tipo": "youtube_shorts",
+   "titulo": "Nessa cidade, todo relógio parado conta um segredo (Parte 1)",
+   "variante": null
+  },
+  {
+   "id": "GlS1pIaAcKs",
+   "link": "https://youtu.be/GlS1pIaAcKs",
+   "views": 125,
+   "minutos": 64,
+   "retencao_pct": 74.4,
+   "inscritos": 0,
+   "item": "2026-12-29-pensao-cidade-08h-tudo-que-perdeu-volta",
+   "tipo": "youtube_shorts",
+   "titulo": "Nessa cidade, no fim do ano, tudo que você PERDEU volta",
+   "variante": null
+  },
+  {
+   "id": "fWD4Kr4TpuQ",
+   "link": "https://youtu.be/fWD4Kr4TpuQ",
+   "views": 116,
+   "minutos": 19,
+   "retencao_pct": 54.9,
+   "inscritos": 0,
+   "item": null,
+   "tipo": null,
+   "titulo": null,
+   "variante": null
+  },
+  {
+   "id": "l2SNGs9YaGQ",
+   "link": "https://youtu.be/l2SNGs9YaGQ",
+   "views": 111,
+   "minutos": 92,
+   "retencao_pct": 137.3,
    "inscritos": 1,
-   "item": "2026-12-16-pensao-solta-12h-quem-comeu-o-bolo",
+   "item": "2026-12-23-pensao-cidade-12h-cantiga-da-cuca-parte1",
    "tipo": "youtube_shorts",
-   "titulo": "Quem comeu o bolo da Dona Lurdes?",
+   "titulo": "Nessa cidade, a Cuca só entra onde ninguém está cantando 🌙 (Parte 1)",
    "variante": null
   },
   {
-   "id": "o1ltXSnN4Zg",
-   "link": "https://youtu.be/o1ltXSnN4Zg",
-   "views": 103,
-   "minutos": 14,
-   "retencao_pct": 33.3,
-   "inscritos": 1,
-   "item": "2026-12-22-leo-ep6",
-   "tipo": "youtube_shorts",
-   "titulo": "O Novo Léo: dia 6",
-   "variante": null
-  },
-  {
-   "id": "mmu1dEPliKk",
-   "link": "https://youtu.be/mmu1dEPliKk",
-   "views": 73,
-   "minutos": 13,
-   "retencao_pct": 47.1,
+   "id": "ebTlGiUmxK0",
+   "link": "https://youtu.be/ebTlGiUmxK0",
+   "views": 95,
+   "minutos": 27,
+   "retencao_pct": 37.1,
    "inscritos": 0,
-   "item": "2026-12-15-pensao-solta-12h-lobisomem-baba",
+   "item": "2026-12-23-pensao-cidade-08h-pegada-aponta-onde-queria",
    "tipo": "youtube_shorts",
-   "titulo": "O Lobisomem virou babá",
+   "titulo": "Nessa cidade, toda pegada aponta pra onde você queria ir",
    "variante": null
   },
   {
-   "id": "5j4w1vPqziI",
-   "link": "https://youtu.be/5j4w1vPqziI",
-   "views": 71,
-   "minutos": 75,
-   "retencao_pct": 18.1,
+   "id": "NgN-AOyoDyc",
+   "link": "https://youtu.be/NgN-AOyoDyc",
+   "views": 52,
+   "minutos": 4,
+   "retencao_pct": 19.8,
    "inscritos": 0,
-   "item": "2026-12-20-pensao-maratona",
-   "tipo": "youtube_longo",
-   "titulo": "A Pensão da Dona Lurdes: a primeira semana inteira de uma vez",
+   "item": null,
+   "tipo": null,
+   "titulo": null,
    "variante": null
   },
   {
-   "id": "5c2lkm-ZYNE",
-   "link": "https://youtu.be/5c2lkm-ZYNE",
-   "views": 47,
-   "minutos": 8,
-   "retencao_pct": 51.2,
-   "inscritos": 0,
-   "item": "2026-12-15-pensao-solta-20h-saci-cedo-demais",
-   "tipo": "youtube_shorts",
-   "titulo": "O Saci chegou cedo demais",
-   "variante": null
-  },
-  {
-   "id": "iV2udcsvPgQ",
-   "link": "https://youtu.be/iV2udcsvPgQ",
+   "id": "DYtgw8bbhUw",
+   "link": "https://youtu.be/DYtgw8bbhUw",
    "views": 35,
-   "minutos": 7,
-   "retencao_pct": 44.7,
+   "minutos": 11,
+   "retencao_pct": 29.8,
    "inscritos": 0,
-   "item": "2026-12-15-pensao-ep3",
+   "item": "2026-12-26-pensao-cidade-12h-assobio-parte1",
    "tipo": "youtube_shorts",
-   "titulo": "A Iara levou o chuveiro pra rádio",
+   "titulo": "Nessa cidade, todo assobio de noite ganha uma resposta (Parte 1)",
    "variante": null
   },
   {
-   "id": "lpP-0xvzOZA",
-   "link": "https://youtu.be/lpP-0xvzOZA",
-   "views": 27,
-   "minutos": 6,
-   "retencao_pct": 66,
-   "inscritos": 0,
-   "item": "2026-12-14-pensao-solta-12h-pizza-no-teto",
-   "tipo": "youtube_shorts",
-   "titulo": "O Saci entregou a pizza no teto",
-   "variante": null
-  },
-  {
-   "id": "_N9t57MkSTw",
-   "link": "https://youtu.be/_N9t57MkSTw",
-   "views": 26,
-   "minutos": 6,
-   "retencao_pct": 55.3,
-   "inscritos": 0,
-   "item": null,
-   "tipo": null,
-   "titulo": null,
-   "variante": null
-  },
-  {
-   "id": "zef5GutKerA",
-   "link": "https://youtu.be/zef5GutKerA",
+   "id": "wKt9HGc9kuY",
+   "link": "https://youtu.be/wKt9HGc9kuY",
    "views": 26,
    "minutos": 4,
-   "retencao_pct": 47.5,
+   "retencao_pct": 22.8,
    "inscritos": 0,
-   "item": "2026-12-14-pensao-solta-20h-iara-cano-do-chuveiro",
+   "item": "2026-12-28-leo-ep12",
    "tipo": "youtube_shorts",
-   "titulo": "A Iara cantou no chuveiro e a rua ouviu",
-   "variante": null
-  },
-  {
-   "id": "R5130MOXJ_I",
-   "link": "https://youtu.be/R5130MOXJ_I",
-   "views": 22,
-   "minutos": 5,
-   "retencao_pct": 46.6,
-   "inscritos": 0,
-   "item": "2026-12-14-pensao-ep2",
-   "tipo": "youtube_shorts",
-   "titulo": "O Lobisomem contou a verdade na entrevista",
+   "titulo": "O Novo Léo: dia 12",
    "variante": null
   },
   {
    "id": "-hpE0Cf14z4",
    "link": "https://youtu.be/-hpE0Cf14z4",
    "views": 21,
-   "minutos": 5,
-   "retencao_pct": 30.9,
+   "minutos": 2,
+   "retencao_pct": 18.9,
    "inscritos": 0,
    "item": "2026-12-22-pensao-cidade-08h-cantiga-esquecida",
    "tipo": "youtube_shorts",
@@ -876,11 +746,120 @@
    "variante": null
   },
   {
+   "id": "OHozSm_m8V8",
+   "link": "https://youtu.be/OHozSm_m8V8",
+   "views": 21,
+   "minutos": 47,
+   "retencao_pct": 15.9,
+   "inscritos": 0,
+   "item": "2026-12-27-pensao-maratona",
+   "tipo": "youtube_longo",
+   "titulo": "Cinco noites de regras estranhas: sombras, Cuca, relógio, assobio 🌙",
+   "variante": null
+  },
+  {
+   "id": "_agQg_itZdE",
+   "link": "https://youtu.be/_agQg_itZdE",
+   "views": 21,
+   "minutos": 4,
+   "retencao_pct": 30.6,
+   "inscritos": 0,
+   "item": "2026-12-24-pensao-cidade-08h-musica-do-rio",
+   "tipo": "youtube_shorts",
+   "titulo": "Nessa cidade, a música do rio só toca pra quem está sozinho",
+   "variante": null
+  },
+  {
+   "id": "2KSRMK6MjJU",
+   "link": "https://youtu.be/2KSRMK6MjJU",
+   "views": 16,
+   "minutos": 1,
+   "retencao_pct": 10.2,
+   "inscritos": 0,
+   "item": "2026-12-20-pensao-solta-12h-espirro-de-fofoca",
+   "tipo": "youtube_shorts",
+   "titulo": "Todo mundo espirra quando falam mal dele",
+   "variante": null
+  },
+  {
+   "id": "o1ltXSnN4Zg",
+   "link": "https://youtu.be/o1ltXSnN4Zg",
+   "views": 14,
+   "minutos": 2,
+   "retencao_pct": 41.2,
+   "inscritos": 0,
+   "item": "2026-12-22-leo-ep6",
+   "tipo": "youtube_shorts",
+   "titulo": "O Novo Léo: dia 6",
+   "variante": null
+  },
+  {
+   "id": "zef5GutKerA",
+   "link": "https://youtu.be/zef5GutKerA",
+   "views": 14,
+   "minutos": 1,
+   "retencao_pct": 56.5,
+   "inscritos": 0,
+   "item": "2026-12-14-pensao-solta-20h-iara-cano-do-chuveiro",
+   "tipo": "youtube_shorts",
+   "titulo": "A Iara cantou no chuveiro e a rua ouviu",
+   "variante": null
+  },
+  {
+   "id": "gXGZ8M336Eg",
+   "link": "https://youtu.be/gXGZ8M336Eg",
+   "views": 12,
+   "minutos": 1,
+   "retencao_pct": 18.7,
+   "inscritos": 0,
+   "item": "2026-12-06-superpoder-curto1",
+   "tipo": "youtube_shorts",
+   "titulo": "Na minha cidade, todo dia você acorda com um super-poder diferente",
+   "variante": {
+    "gancho": "na-minha-cidade",
+    "premissa": "outra",
+    "cta": "pergunta",
+    "tom": "engracado"
+   }
+  },
+  {
+   "id": "k7o7qT085MY",
+   "link": "https://youtu.be/k7o7qT085MY",
+   "views": 12,
+   "minutos": 1,
+   "retencao_pct": 26.3,
+   "inscritos": 0,
+   "item": "2026-12-27-leo-ep11",
+   "tipo": "youtube_shorts",
+   "titulo": "O Novo Léo: dia 11",
+   "variante": null
+  },
+  {
+   "id": "MUidu_R-Ep0",
+   "link": "https://youtu.be/MUidu_R-Ep0",
+   "views": 10,
+   "minutos": 0,
+   "retencao_pct": 82.6,
+   "inscritos": 0,
+   "item": "2026-12-12-lobisomem-setimo-filho-curto1",
+   "tipo": "youtube_shorts",
+   "titulo": "Sete filhos homens. O sétimo nunca dorme na lua cheia 🐺🌕",
+   "variante": {
+    "gancho": "numero",
+    "genero": "lenda-folclore",
+    "premissa": "lobisomem-setimo-filho",
+    "duracao": "30s",
+    "legenda": "padrao",
+    "cta": "pergunta",
+    "tom": "tenso"
+   }
+  },
+  {
    "id": "CODkD5W2Ntk",
    "link": "https://youtu.be/CODkD5W2Ntk",
-   "views": 20,
-   "minutos": 1,
-   "retencao_pct": 48.7,
+   "views": 9,
+   "minutos": 0,
+   "retencao_pct": 29.6,
    "inscritos": 0,
    "item": "2026-12-13-cuca-cantiga-errada-curto1",
    "tipo": "youtube_shorts",
@@ -896,98 +875,41 @@
    }
   },
   {
-   "id": "IWVrG5rpi6Y",
-   "link": "https://youtu.be/IWVrG5rpi6Y",
-   "views": 19,
-   "minutos": 2,
-   "retencao_pct": 32.8,
-   "inscritos": 0,
-   "item": "2026-12-21-pensao-solta-08h-lobisomem-corou",
-   "tipo": "youtube_shorts",
-   "titulo": "Por que o Lobisomem corou no corredor",
-   "variante": null
-  },
-  {
-   "id": "HaQsoOuwXf8",
-   "link": "https://youtu.be/HaQsoOuwXf8",
-   "views": 18,
-   "minutos": 4,
-   "retencao_pct": 72.7,
-   "inscritos": 0,
-   "item": "2026-12-12-pensao-ep1",
-   "tipo": "youtube_shorts",
-   "titulo": "A Pensão da Dona Lurdes",
-   "variante": null
-  },
-  {
-   "id": "GvpGxcrayng",
-   "link": "https://youtu.be/GvpGxcrayng",
-   "views": 15,
+   "id": "2pEyb4ANoY8",
+   "link": "https://youtu.be/2pEyb4ANoY8",
+   "views": 8,
    "minutos": 0,
-   "retencao_pct": 17.9,
+   "retencao_pct": 8.7,
    "inscritos": 0,
-   "item": "2026-12-13-caipora-trilha-circular-curto2",
+   "item": "2026-12-26-pensao-cidade-18h-assobio-parte2",
    "tipo": "youtube_shorts",
-   "titulo": "A trilha voltou ao mesmo lugar três vezes: a Caipora sabia da mentira 🔥",
-   "variante": {
-    "gancho": "dialogo",
-    "genero": "lenda-folclore",
-    "premissa": "caipora-mentira-do-cacador",
-    "duracao": "30s",
-    "legenda": "pop",
-    "cta": "pergunta",
-    "tom": "tenso"
-   }
-  },
-  {
-   "id": "cIrgJyF-VWU",
-   "link": "https://youtu.be/cIrgJyF-VWU",
-   "views": 14,
-   "minutos": 1,
-   "retencao_pct": 96.1,
-   "inscritos": 0,
-   "item": "2026-12-11-iara-canto-do-rio-curto2",
-   "tipo": "youtube_shorts",
-   "titulo": "A voz no rio chamou o Juca pelo nome e ele entrou na água 😨🌊",
-   "variante": {
-    "gancho": "dialogo",
-    "genero": "pescaria",
-    "premissa": "iara",
-    "duracao": "30s",
-    "legenda": "padrao",
-    "cta": "pergunta",
-    "tom": "tenso"
-   }
-  },
-  {
-   "id": "zkQYJh-Fpzs",
-   "link": "https://youtu.be/zkQYJh-Fpzs",
-   "views": 13,
-   "minutos": 1,
-   "retencao_pct": 8.5,
-   "inscritos": 0,
-   "item": "2026-12-22-pensao-cidade-12h-sombras-parte1",
-   "tipo": "youtube_shorts",
-   "titulo": "Nessa cidade, toda sombra sai à meia-noite (Parte 1)",
+   "titulo": "Nessa cidade, todo assobio de noite ganha uma resposta (Parte 2)",
    "variante": null
   },
   {
-   "id": "gXGZ8M336Eg",
-   "link": "https://youtu.be/gXGZ8M336Eg",
+   "id": "cOvgI0YU9M0",
+   "link": "https://youtu.be/cOvgI0YU9M0",
    "views": 7,
-   "minutos": 1,
-   "retencao_pct": 66,
+   "minutos": 0,
+   "retencao_pct": 4.1,
    "inscritos": 0,
-   "item": "2026-12-06-superpoder-curto1",
+   "item": "2026-12-16-pensao-ep4",
    "tipo": "youtube_shorts",
-   "titulo": "Na minha cidade, todo dia você acorda com um super-poder diferente",
-   "variante": {
-    "gancho": "na-minha-cidade",
-    "premissa": "outra",
-    "cta": "pergunta",
-    "tom": "engracado"
-   }
+   "titulo": "A Iara abriu uma escolinha de canto no chuveiro",
+   "variante": null
+  },
+  {
+   "id": "zLjm2z-f_FM",
+   "link": "https://youtu.be/zLjm2z-f_FM",
+   "views": 7,
+   "minutos": 0,
+   "retencao_pct": 34.8,
+   "inscritos": 0,
+   "item": "2026-12-16-pensao-solta-08h-lobisomem-ninar",
+   "tipo": "youtube_shorts",
+   "titulo": "O Lobisomem uivou música de ninar",
+   "variante": null
   }
  ],
- "leitura": "Melhor até agora: premissa=cuca-cantiga-de-ninar (20 views em média, retenção 48.7%)."
+ "leitura": "Melhor até agora: gancho=numero (10 views em média, retenção 82.6%)."
 }

@@ -1,29 +1,29 @@
-# Análise semanal (2026-12-17 a 2026-12-24)
+# Análise semanal (2026-12-24 a 2026-12-31)
 
 ## lendas
-Melhor até agora: premissa=cuca-cantiga-de-ninar (20 views em média, retenção 48.7%).
+Melhor até agora: gancho=numero (10 views em média, retenção 82.6%).
 
-- Todo mundo espirra quando falam mal dele: 2422 views, retenção 41.2%, +19 inscritos  https://youtu.be/2KSRMK6MjJU
-- Quem deixa a louça suja fica invisível: 1610 views, retenção 27.6%, +8 inscritos  https://youtu.be/aC0DoqgDpBU
-- Cinco minutos pra foto de Natal na pensão: 1478 views, retenção 56.7%, +3 inscritos  https://youtu.be/fabFtPVSemQ
-- O Novo Léo: dia 1: 1377 views, retenção 49.4%, +18 inscritos  https://youtu.be/2SCxD7FgVW0
-- Toda simpatia funciona só pro vizinho: 1336 views, retenção 39.6%, +3 inscritos  https://youtu.be/Pyl96LngIMw
-- A caixa cheia de vento da Dona Lurdes: 1221 views, retenção 41.1%, +6 inscritos  https://youtu.be/L0BZ9-y7A7E
-- Seis xícaras e uma surpresa na pensão: 1208 views, retenção 61%, +0 inscritos  https://youtu.be/ofVP11MCUEI
-- Quem trocou o açúcar por sal na pensão?: 1165 views, retenção 42.3%, +0 inscritos  https://youtu.be/xWvCuXLRIdM
-- Promessa quebrada bate na porta: 1164 views, retenção 38.2%, +3 inscritos  https://youtu.be/cZfrXTuItgg
-- Toda desculpa vira redemoinho: 1122 views, retenção 35.6%, +5 inscritos  https://youtu.be/wkck_AFxL1Q
+- Nessa cidade, quando eu durmo, todo mundo me ESQUECE: 1422 views, retenção 63.9%, +9 inscritos  https://youtu.be/GOdQyKwqDAg
+- Nessa cidade, a rua estica pra quem tem pressa: 1287 views, retenção 47.6%, +2 inscritos  https://youtu.be/Ix4w8HvHWTg
+- Nessa cidade, você só envelhece quando alguém te esquece: 1198 views, retenção 53.2%, +5 inscritos  https://youtu.be/d91QU564JoM
+- Nessa cidade, todo pedido de estrela vai pra casa errada: 1153 views, retenção 53.2%, +6 inscritos  https://youtu.be/ePGtjz-fcf0
+- Nessa cidade, a colher de pau TREME quando alguém mente: 1096 views, retenção 54.3%, +8 inscritos  https://youtu.be/8h4I7wsMUak
+- Nessa cidade, toda casa deixa um sapato A MAIS na porta (Parte 1): 1018 views, retenção 64.8%, +5 inscritos  https://youtu.be/_7noGEeX2SA
+- O Novo Léo: dia 8: 1014 views, retenção 36.6%, +3 inscritos  https://youtu.be/Pn_vrVjTUwE
+- NRz6KkkbkHs: 582 views, retenção 39.4%, +1 inscritos  https://youtu.be/NRz6KkkbkHs
+- Nessa cidade, a cantiga não espantava a Cuca 🌙 (Parte 2): 546 views, retenção 35.5%, +4 inscritos  https://youtu.be/k5wGpMQwPzw
+- Nessa cidade, NUNCA responda um assobio de noite (Parte 1): 481 views, retenção 58.8%, +4 inscritos  https://youtu.be/M1OsvM5dKS4
 
 ## nico
-Melhor até agora: premissa=pague-se-primeiro (11 views em média, retenção 41.4%).
+Melhor até agora: gancho=e-se (1 views em média, retenção 1.2%).
 
-- Todo preço grita quantos dias de trabalho custa: 1077 views, retenção 62.1%, +2 inscritos  https://youtu.be/WUgTtJIYFyc
-- Moeda guardada acende uma luz: 1056 views, retenção 55.6%, +3 inscritos  https://youtu.be/GhJOtE3U7RM
-- O Téo prometeu quinhentos pães e entregou menos: 1029 views, retenção 54.5%, +1 inscritos  https://youtu.be/H7qfR_VLh-g
-- Toda assinatura esquecida vira um pato faminto: 1017 views, retenção 44.8%, +9 inscritos  https://youtu.be/cv4WxwM8wPE
-- Por que o pão sobe quando o dólar sobe: 1009 views, retenção 45.3%, +4 inscritos  https://youtu.be/LzlX2ShGdh4
-- O restaurante quis pagar menos pelo pão: 997 views, retenção 48%, +0 inscritos  https://youtu.be/akY88g1mBoE
-- Os envelopes secretos da Dona Cida: 995 views, retenção 48.4%, +3 inscritos  https://youtu.be/pAZ_G7F1kFE
-- Aumento de quarenta reais não é dinheiro novo: 992 views, retenção 57.4%, +1 inscritos  https://youtu.be/30baWwVZ1nU
-- Todo troco que ninguém conta cria asas: 980 views, retenção 40.6%, +5 inscritos  https://youtu.be/dkN6I7esCE4
-- Quatro reais por dia compraram o tênis: 976 views, retenção 48.9%, +1 inscritos  https://youtu.be/XBbnh9O8Ipg
+- Por que o panetone custa mais hoje do que ontem?: 1515 views, retenção 66.6%, +3 inscritos  https://youtu.be/VyJAdxlha38
+- Na minha cidade, se o dinheiro acaba, chove na sua cabeça: 1464 views, retenção 59.7%, +4 inscritos  https://youtu.be/_ddPwYrMZKM
+- Na minha cidade, toda conta atrasada ganha um rabo: 1171 views, retenção 51.5%, +5 inscritos  https://youtu.be/NHLLBEiRXOM
+- Ele riu do carro velho da vó. Depois pediu carona: 1017 views, retenção 75.2%, +1 inscritos  https://youtu.be/EmAz70Hqboc
+- Na minha cidade, quem te deve fica AMARRADO em você: 1005 views, retenção 59.2%, +4 inscritos  https://youtu.be/03Xbgz_AMsQ
+- O Téo esqueceu o copo na conta do combo de R$ 4: 795 views, retenção 43%, +1 inscritos  https://youtu.be/QW82co7ScWQ
+- Ela pagou só cem reais da fatura de quinhentos: 742 views, retenção 95.2%, +0 inscritos  https://youtu.be/lJEyWOhiWvM
+- Três pães pelo preço de dois e o lucro sumiu: 503 views, retenção 43.8%, +2 inscritos  https://youtu.be/DjnjRLhJuMo
+- Lgqdyf_qKAc: 396 views, retenção 43.6%, +0 inscritos  https://youtu.be/Lgqdyf_qKAc
+- Zero real de extra na conta de luz de janeiro: 375 views, retenção 51.8%, +0 inscritos  https://youtu.be/3vCkAqyieX8
