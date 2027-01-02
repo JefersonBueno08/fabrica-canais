@@ -1,5 +1,5 @@
 {
- "quando": "2027-01-01T22:25:58.556Z",
+ "quando": "2027-01-02T06:59:53.833Z",
  "lendas": {
   "episodio": 8,
   "A": 1,
@@ -207,7 +207,7 @@
     "primeira_fala": "Nessa cidade, quando eu durmo, todo mundo me esquece.",
     "assistiu_pct": 63,
     "quando": "2026-12-29",
-    "views_youtube": 1527,
+    "views_youtube": 1534,
     "curtidas_youtube": 59
    },
    {
@@ -217,7 +217,7 @@
     "primeira_fala": "Nessa cidade, a rua estica pra quem tem pressa.",
     "assistiu_pct": 48,
     "quando": "2026-12-25",
-    "views_youtube": 1289,
+    "views_youtube": 1290,
     "curtidas_youtube": 20,
     "curtidas_instagram": 3,
     "comentarios_instagram": 0
@@ -253,7 +253,7 @@
     "primeira_fala": "Sete da manhã. O meu relógio parou no zero.",
     "assistiu_pct": null,
     "quando": "2026-12-31",
-    "views_youtube": 1020,
+    "views_youtube": 1021,
     "curtidas_youtube": 36
    },
    {
@@ -275,8 +275,18 @@
     "primeira_fala": "Nessa cidade, ninguém responde um assobio de noite.",
     "assistiu_pct": 59,
     "quando": "2026-12-29",
-    "views_youtube": 636,
+    "views_youtube": 638,
     "curtidas_youtube": 14
+   },
+   {
+    "titulo": "O GPS mandou: não olhe pra trás",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Meia-noite. Não olhe pra trás.",
+    "assistiu_pct": null,
+    "quando": "2027-01-01",
+    "views_youtube": 638,
+    "curtidas_youtube": 28
    },
    {
     "titulo": "Nessa cidade, no fim do ano, tudo que você PERDEU volta",
@@ -287,16 +297,6 @@
     "quando": "2026-12-29",
     "views_youtube": 336,
     "curtidas_youtube": 13
-   },
-   {
-    "titulo": "O GPS mandou: não olhe pra trás",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Meia-noite. Não olhe pra trás.",
-    "assistiu_pct": null,
-    "quando": "2027-01-01",
-    "views_youtube": 584,
-    "curtidas_youtube": 29
    },
    {
     "titulo": "Nessa cidade, na noite de Natal, os bichos falam (Parte 2)",
@@ -329,7 +329,7 @@
     "primeira_fala": "Eu acordei sem me mexer, e tinha alguém no teto.",
     "assistiu_pct": 50,
     "quando": "2026-12-28",
-    "views_youtube": 336,
+    "views_youtube": 338,
     "curtidas_youtube": 12
    },
    {
@@ -343,14 +343,34 @@
     "curtidas_youtube": 7
    },
    {
+    "titulo": "Nunca deixe o PÉ pra fora da cama (Parte 2)",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Duas e quarenta da manhã. Não abra o armário.",
+    "assistiu_pct": null,
+    "quando": "2027-01-01",
+    "views_youtube": 275,
+    "curtidas_youtube": 8
+   },
+   {
     "titulo": "Nesta cidade, o ano só vira se NINGUÉM estiver brigado (Parte 1)",
     "tipo": "solta",
     "gancho": "na_minha_cidade",
     "primeira_fala": "Onze e cinquenta e nove. Não brigue com ninguém.",
     "assistiu_pct": null,
     "quando": "2026-12-31",
-    "views_youtube": 132,
-    "curtidas_youtube": 2
+    "views_youtube": 145,
+    "curtidas_youtube": 3
+   },
+   {
+    "titulo": "Nunca deixe o PÉ pra fora da cama (Parte 1)",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Duas e quarenta da manhã. Não ponha o pé pra fora da cama.",
+    "assistiu_pct": null,
+    "quando": "2027-01-01",
+    "views_youtube": 100,
+    "curtidas_youtube": 1
    },
    {
     "titulo": "Ele assobiou de volta, e de manhã ela veio BUSCAR (Parte 2)",
@@ -360,16 +380,6 @@
     "assistiu_pct": 52,
     "quando": "2026-12-29",
     "views_youtube": 36,
-    "curtidas_youtube": 1
-   },
-   {
-    "titulo": "Nunca deixe o PÉ pra fora da cama (Parte 1)",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Duas e quarenta da manhã. Não ponha o pé pra fora da cama.",
-    "assistiu_pct": null,
-    "quando": "2027-01-01",
-    "views_youtube": 33,
     "curtidas_youtube": 1
    },
    {
@@ -389,7 +399,7 @@
     "primeira_fala": "Duas e meia da manhã. Não feche essa porta.",
     "assistiu_pct": null,
     "quando": "2026-12-31",
-    "views_youtube": 10,
+    "views_youtube": 11,
     "curtidas_youtube": 0
    },
    {
@@ -399,7 +409,7 @@
     "primeira_fala": "Onze e cinquenta e nove. O ano travou.",
     "assistiu_pct": null,
     "quando": "2026-12-31",
-    "views_youtube": 6,
+    "views_youtube": 7,
     "curtidas_youtube": 0
    },
    {
@@ -411,16 +421,6 @@
     "quando": "2026-12-30",
     "views_youtube": 4,
     "curtidas_youtube": 1
-   },
-   {
-    "titulo": "Nunca deixe o PÉ pra fora da cama (Parte 2)",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Duas e quarenta da manhã. Não abra o armário.",
-    "assistiu_pct": null,
-    "quando": "2027-01-01",
-    "views_youtube": 2,
-    "curtidas_youtube": 0
    }
   ],
   "ganchos": [
@@ -434,7 +434,7 @@
     "gancho": "na_minha_cidade",
     "videos": 19,
     "media_assistiu_pct": 51,
-    "media_views": 575
+    "media_views": 576
    },
    {
     "gancho": "grito",
@@ -641,18 +641,6 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "Dinheiro no colchão encolhe de noite",
-    "tipo": "solta",
-    "gancho": "na_minha_cidade",
-    "primeira_fala": "Na minha cidade, dinheiro no colchão encolhe de noite.",
-    "assistiu_pct": 60,
-    "quando": "2026-12-23",
-    "views_youtube": 1133,
-    "curtidas_youtube": 32,
-    "curtidas_instagram": 88,
-    "comentarios_instagram": 0
-   },
-   {
     "titulo": "O Téo esqueceu o copo na conta do combo de R$ 4",
     "tipo": "novela",
     "gancho": "grito",
@@ -730,7 +718,7 @@
     "primeira_fala": "Ele riu do carro velho da minha vó. Depois, pediu carona!",
     "assistiu_pct": 75,
     "quando": "2026-12-27",
-    "views_youtube": 1023,
+    "views_youtube": 1027,
     "curtidas_youtube": 19
    },
    {
@@ -820,7 +808,7 @@
     "primeira_fala": "Dia quatro, oito da noite. Não passe o cartão.",
     "assistiu_pct": null,
     "quando": "2027-01-01",
-    "views_youtube": 299,
+    "views_youtube": 316,
     "curtidas_youtube": 8
    },
    {
@@ -850,7 +838,7 @@
     "primeira_fala": "Seis da manhã. Não assine esse plano.",
     "assistiu_pct": null,
     "quando": "2026-12-31",
-    "views_youtube": 146,
+    "views_youtube": 148,
     "curtidas_youtube": 3
    },
    {
@@ -892,7 +880,7 @@
     "primeira_fala": "Onze e cinquenta da noite. Não guarde o seu dinheiro.",
     "assistiu_pct": null,
     "quando": "2026-12-31",
-    "views_youtube": 77,
+    "views_youtube": 90,
     "curtidas_youtube": 5
    },
    {
@@ -912,7 +900,7 @@
     "primeira_fala": "Oito da manhã. Não aposte o dinheiro do aluguel.",
     "assistiu_pct": null,
     "quando": "2026-12-31",
-    "views_youtube": 22,
+    "views_youtube": 23,
     "curtidas_youtube": 0
    },
    {
@@ -933,7 +921,17 @@
     "primeira_fala": "Onze da manhã. Não gaste esse envelope.",
     "assistiu_pct": null,
     "quando": "2027-01-01",
-    "views_youtube": 4,
+    "views_youtube": 10,
+    "curtidas_youtube": 0
+   },
+   {
+    "titulo": "Esperei sobrar do salário de R$ 2.000. Nunca sobrou nada",
+    "tipo": "solta",
+    "gancho": "na_minha_cidade",
+    "primeira_fala": "Sete da noite, dia cinco. Não espere sobrar.",
+    "assistiu_pct": null,
+    "quando": "2027-01-01",
+    "views_youtube": 5,
     "curtidas_youtube": 0
    }
   ],
@@ -948,7 +946,7 @@
     "gancho": "fim_primeiro",
     "videos": 1,
     "media_assistiu_pct": 75,
-    "media_views": 1023
+    "media_views": 1027
    },
    {
     "gancho": "grito",
@@ -958,9 +956,9 @@
    },
    {
     "gancho": "na_minha_cidade",
-    "videos": 7,
-    "media_assistiu_pct": 55,
-    "media_views": 751
+    "videos": 6,
+    "media_assistiu_pct": 54,
+    "media_views": 687
    },
    {
     "gancho": "numero",
@@ -1159,18 +1157,6 @@
     "comentarios_instagram": 0
    },
    {
-    "titulo": "O Novo Léo: dia 6",
-    "tipo": "novela",
-    "gancho": "grito",
-    "primeira_fala": "Clara! Trouxe um buquê novinho pra você!",
-    "assistiu_pct": 33,
-    "quando": "2026-12-22",
-    "views_youtube": 140,
-    "curtidas_youtube": 3,
-    "curtidas_instagram": 8,
-    "comentarios_instagram": 1
-   },
-   {
     "titulo": "O Novo Léo: dia 10",
     "tipo": "novela",
     "gancho": "numero",
@@ -1183,6 +1169,16 @@
     "comentarios_instagram": 0
    },
    {
+    "titulo": "O Novo Léo: dia 15",
+    "tipo": "novela",
+    "gancho": "numero",
+    "primeira_fala": "Vinte reais num vaso, e a lavanda já virou sopa!",
+    "assistiu_pct": null,
+    "quando": "2026-12-31",
+    "views_youtube": 29,
+    "curtidas_youtube": 0
+   },
+   {
     "titulo": "O Novo Léo: dia 12",
     "tipo": "novela",
     "gancho": "grito",
@@ -1193,23 +1189,13 @@
     "curtidas_youtube": 1
    },
    {
-    "titulo": "O Novo Léo: dia 15",
-    "tipo": "novela",
-    "gancho": "numero",
-    "primeira_fala": "Vinte reais num vaso, e a lavanda já virou sopa!",
-    "assistiu_pct": null,
-    "quando": "2026-12-31",
-    "views_youtube": 25,
-    "curtidas_youtube": 0
-   },
-   {
     "titulo": "O Novo Léo: dia 14",
     "tipo": "novela",
     "gancho": "numero",
     "primeira_fala": "Trinta reais de perfume e uma abelha no meu nariz!",
     "assistiu_pct": 0,
     "quando": "2026-12-30",
-    "views_youtube": 28,
+    "views_youtube": 35,
     "curtidas_youtube": 1
    }
   ],
@@ -1228,15 +1214,15 @@
    },
    {
     "gancho": "grito",
-    "videos": 2,
-    "media_assistiu_pct": 31,
-    "media_views": 95
+    "videos": 1,
+    "media_assistiu_pct": 28,
+    "media_views": 49
    },
    {
     "gancho": "numero",
     "videos": 3,
     "media_assistiu_pct": 23,
-    "media_views": 159
+    "media_views": 161
    }
   ],
   "cofre": {
@@ -1250,8 +1236,8 @@
     "instagram": 17
    },
    "agora": {
-    "youtube": 780,
-    "instagram": 75
+    "youtube": 781,
+    "instagram": 73
    },
    "episodios": {
     "1": {
@@ -1361,7 +1347,7 @@
      "comentarios": 0
     }
    },
-   "seguidores_novos": 197,
+   "seguidores_novos": 196,
    "total": 993.5
   }
  }

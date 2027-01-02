@@ -1,5 +1,5 @@
 {
- "quando": "2027-01-01T22:26:35.583Z",
+ "quando": "2027-01-02T07:04:01.368Z",
  "canais": {
   "lendas": {
    "avisos": [],
@@ -13,6 +13,13 @@
     "NOTIFICATION": 3
    },
    "videos": [
+    {
+     "id": "dfO9PZI5-ds",
+     "titulo": "Nunca durma com o guarda-roupa aberto | História completa 😨",
+     "dia": "2027-01-01",
+     "views": 119,
+     "curva": []
+    },
     {
      "id": "5j4w1vPqziI",
      "titulo": "A Pensão da Dona Lurdes: a primeira semana inteira de uma vez 🏠",
@@ -199,37 +206,7 @@
      "dia": "2026-12-11",
      "views": 45,
      "assistiu_pct": 5,
-     "assistiu_segundos": 31,
-     "curva": [
-      [
-       1,
-       119
-      ],
-      [
-       6,
-       30
-      ],
-      [
-       11,
-       15
-      ],
-      [
-       16,
-       7
-      ],
-      [
-       21,
-       7
-      ],
-      [
-       26,
-       7
-      ],
-      [
-       31,
-       4
-      ]
-     ]
+     "assistiu_segundos": 31
     },
     {
      "id": "6ew6-Khg0yo",
@@ -259,7 +236,7 @@
      "id": "Mpvylr3K3T4",
      "titulo": "Meu tio incendiou o pasto na noite em que o Boitatá acordou 🔥🐍",
      "dia": "2026-12-11",
-     "views": 33,
+     "views": 34,
      "assistiu_pct": 17,
      "assistiu_segundos": 114
     },
@@ -302,12 +279,6 @@
      "views": 10,
      "assistiu_pct": 18,
      "assistiu_segundos": 112
-    },
-    {
-     "id": "dfO9PZI5-ds",
-     "titulo": "Nunca durma com o guarda-roupa aberto | História completa 😨",
-     "dia": "2027-01-01",
-     "views": 8
     },
     {
      "id": "b_fK7WvxcjE",
@@ -520,6 +491,14 @@
      "views": 7,
      "assistiu_pct": 19,
      "assistiu_segundos": 72
+    },
+    {
+     "id": "xPxQ0fPc8dc",
+     "titulo": "E se tudo ficasse mais CARO a cada compra sua?",
+     "dia": "2026-12-03",
+     "views": 7,
+     "assistiu_pct": 1,
+     "assistiu_segundos": 4
     },
     {
      "id": "xPxQ0fPc8dc",
@@ -884,7 +863,7 @@
      "id": "iZr0op0p2Ic",
      "titulo": "E se você desenhasse e virasse real por 1 minuto?",
      "dia": "2026-12-29",
-     "views": 4,
+     "views": 5,
      "assistiu_pct": 11,
      "assistiu_segundos": 35
     },

@@ -1,6 +1,6 @@
 {
  "sobre": "Vídeos com produto da @vaiquejuca. Quem posta acrescenta a linha; radar-redes.mjs atualiza views, curtidas e comentários uma vez por dia.",
- "medido": "2027-01-01T13:08:56.497Z",
+ "medido": "2027-01-02T07:00:51.832Z",
  "agendamento_provado": true,
  "videos": [
   {
@@ -80,12 +80,13 @@
    "produto_id": "1734420185980830987",
    "preco": "R$ 14,90",
    "link_produto": "https://shop.tiktok.com/br/pdp/1734420185980830987",
-   "link_video": "",
-   "status": "agendado",
+   "link_video": "https://www.tiktok.com/@vaiquejuca/video/7723158061661146376",
+   "status": "publicado",
    "legenda": "Um ano com a tela da cerca amarrada com barbante 🐔🪢 Você amarra com barbante ou com arame? História inventada, produto de verdade no carrinho laranja. #achadinhos #quintal #tiktokshop",
-   "views": 0,
-   "likes": 0,
-   "comentarios": 0
+   "views": 229,
+   "likes": 1,
+   "comentarios": 0,
+   "compart": 0
   },
   {
    "quando": "2026-12-31 11:00",
@@ -97,7 +98,7 @@
    "link_video": "https://www.tiktok.com/@vaiquejuca/video/7722877485033131282",
    "status": "publicado",
    "legenda": "Um ano usando o cinto furado com prego 🔨🎆 Você fura em casa ou compra outro? História inventada, produto de verdade no carrinho laranja. #achadinhos #anonovo #tiktokshop",
-   "views": 154,
+   "views": 156,
    "likes": 6,
    "comentarios": 0,
    "compart": 0
@@ -112,7 +113,7 @@
    "link_video": "https://www.tiktok.com/@vaiquejuca/video/7722869097419132178",
    "status": "publicado",
    "legenda": "Um ano jogando óleo de fritura na pia 🍳🚰 O seu vai pra garrafa ou vai pra pia? História inventada, produto de verdade no carrinho laranja. #achadinhos #cozinha #tiktokshop",
-   "views": 132,
+   "views": 136,
    "likes": 5,
    "comentarios": 0,
    "compart": 0
@@ -127,7 +128,7 @@
    "link_video": "https://www.tiktok.com/@vaiquejuca/video/7722868443514506504",
    "status": "publicado",
    "legenda": "Água gelada na garrafinha comum num dia de quarenta graus 🥵🧊 A sua chega gelada ou vira sopa? História inventada, produto de verdade no carrinho laranja. #achadinhos #verao #tiktokshop",
-   "views": 403,
+   "views": 507,
    "likes": 3,
    "comentarios": 0,
    "compart": 0
@@ -157,7 +158,7 @@
    "link_video": "https://www.tiktok.com/@vaiquejuca/video/7722860306896047367",
    "status": "publicado",
    "legenda": "Um ano usando o mesmo rodo velho 💦🐾 O seu seca o chão ou só passeia com a água? História inventada, produto de verdade no carrinho laranja. #achadinhos #limpeza #tiktokshop",
-   "views": 214,
+   "views": 217,
    "likes": 5,
    "comentarios": 0,
    "compart": 0
@@ -216,7 +217,7 @@
    "link_produto": "https://shop.tiktok.com/br/pdp/1733418961241015369",
    "link_video": "https://www.tiktok.com/@vaiquejuca/video/7722619608959651073",
    "status": "publicado",
-   "views": 6899,
+   "views": 6900,
    "likes": 22,
    "comentarios": 0,
    "compart": 0
